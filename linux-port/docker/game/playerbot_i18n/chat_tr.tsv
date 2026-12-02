@@ -2661,11 +2661,29 @@ ready timeout	hazır olma süresi doldu
 accept refused	kabul reddedildi
 {1}Czekam na {2} pod wejsciem	{1}Girişte {2} bekleniyor
 {1}Waiting for {2} at the entrance	{1}Girişte {2} bekleniyor
+bibliotekę wiedzy	Bilgi Kütüphanesi
+wieżę demonów	Şeytan Kulesi
+wieży demonów	Şeytan Kulesi
+wzgórze wukonga	Wukong Tepesi
+wzgórza wukonga	Wukong Tepesi
+czyściec ognia	Ateş Araf'ı
+czyśćca ognia	Ateş Araf'ı
 ruiny skorpiona	akrep harabeleri
 ruin skorpiona	akrep harabeleri
+katakumby diabła	Şeytan Katakombu
+lodową krainę	Buz Diyarı
 lodowej krainy	buz diyari
+leża smoka	Ejderha Yuvası
+starożytną dżunglę	Antik Orman
 ruiny atlantydy	atlantis harabeleri
 ruin atlantydy	atlantis harabeleri
+łatwe małpy	kolay maymunlar
+dung małp	maymun zindanı
+lochu małp	maymun zindanı
+średnie małpy	orta maymunlar
+trudne małpy	zor maymunlar
+loch pająków	örümcek zindanı
+lochu pająków	örümcek zindanı
 wieza demonow	seytan kulesi
 jak najbardziej	kesinlikle
 pewnie ze	tabii ki
@@ -2708,22 +2726,30 @@ wojownik body	bedensel savasci
 woj body	bedensel war
 wojo body	body savasci
 body woj	war body
+wojownik ciało	savaşçı beden
 wojownik na body	body savas
 warrior body	savasci body
 wojownik mental	zihinsel savasci
 woj mental	mental war
 wojo mental	mental savasci
 mental woj	war mental
+wojownik umysł	savaşçı zihin
 wojownik na mentalu	mental savas
 ninja sztylet	bicakci ninja
 ninja sztylety	bicakli ninja
 ninja dagger	ninja bicak
 ninja skryto	gizli ninja
 ninja na sztyletach	bicak ninja
+ninja łuk	ninja yay
+ninja łucznik	ninja okçu
+ninja z łukiem	yaylı ninja
 ninja archer	okcu ninja
+łuk ninja	ninja yayı
 sura wp	bs sura
+sura broń	sura silah
 surka wp	buyulu silah sura
 wp sura	sura bs
+sura magiczna broń	sura büyülü silah
 sura na wp	silah sura
 sura bm	kb sura
 sura czarna magia	kara buyu sura
@@ -2743,6 +2769,7 @@ szamanka heal	heal samanci
 szaman od leczenia	iyilestirici saman
 heal szaman	heal saman
 szaman lecz	sifaci saman
+Cześć $NICK	slm $NICK
 Siema $NICK	Slm $NICK
 Hej $NICK	Selam $NICK
 Elo $NICK	Naber $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	$LVL seviyeyim, $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	$LVL lvl $CLS yim
+mogę iść z tobą	seninle gelebilirim
+mogę iść na $NA	$NA gelebilirim
+chętnie pójdę	severek gelirim
+ja się piszę	varım
+piszę się na $NA	$NA varım
+mogę się dołączyć	katılabilir miyim
+weź mnie	al beni
+wbiję z tobą	seninle girerim
+też chciałem iść na $NA	ben de $NA gitmek istiyordum
+szukasz jeszcze kogoś? ja mogę	başka kimse arıyor musun? ben varım
+pomogę ci na $NA	$NA sana yardım ederim
+akurat nic nie robię, mogę iść	şu an boşum, gelebilirim
+mam czas, mogę iść	vaktim var, gelebilirim
+jestem chętny	varım abi
+idę z tobą jak chcesz	istersen seninle gelirim
+mogę wbić na $NA	$NA girebilirim
+chętnie wpadnę na $NA	$NA severek uğrarım
+mogę przyjść?	gelebilir miyim?
+to jak, przyjść pod wejście?	e ne yapıyoruz, girişe geleyim mi?
 co ty na to?	ne dersin?
+lecieć pod wejście?	girişe uçayım mı?
+weźmiesz mnie?	beni alır mısın?
+mam przyjść?	geleyim mi?
+przyjść pod wejście do $GEN?	$GEN girişine geleyim mi?
+mogę wpaść?	uğrayabilir miyim?
 $G, na jaki dung idziesz? $S	$G, hangi zindana gidiyorsun? $S
+a gdzie dokładnie? mogę iść, $S	tam olarak nerede? gelebilirim, $S
+$G, mogę iść, tylko na jaki dung?	$G, gelebilirim, sadece hangi zindan?
+na co idziesz? $S, mogę się dołączyć	nereye gidiyorsun? $S, katılabilirim
 jaki dung? jak co to $S	hangi zindan? lazim olursa $S
+$S, ja chętnie, tylko powiedz gdzie	$S, ben varım, sadece nereye söyle
 $G, a jaki dung? $S	$G, hangi zindan? $S
+gdzie idziesz? mogę z tobą, $S	nereye gidiyorsun? seninle gelebilirim, $S
 na jaki loch? $S, mam czas	hangi zindan? $S, vaktim var
+$NA? spoko, mogę iść. przyjść?	$NA? tamam, gelebilirim. geleyim mi?
+ok, $NA mi pasuje. przyjść pod wejście?	tamam, $NA bana uyar. girişe geleyim mi?
+dobra, na $NA mogę. lecieć?	tamam, $NA olur. uçayım mı?
+$NA? jasne, wbić?	$NA? tabi, gireyim mi?
+git, $NA to dobry pomysł. mam przyjść?	güzel, $NA iyi fikir. geleyim mi?
+spoko, na $NA pójdę. dawać?	tamam, $NA gideyim. başlayalım mı?
+na $NA mam za mały lvl, sorki	$NA için lvl'm çok düşük, kusura bakma
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA mi? bana yuksek, daha $LVL yim
+ehh na $NA jeszcze za słaby jestem, sorki	ehh $NA için daha çok zayıfım, kusura bakma
+tam mnie zabiją xd mam $LVL, sorki	orada beni öldürürler xd $LVL'im, kusura bakma
+na $NA to ja już za wysoki lvl xd sorki	$NA için artık lvl'm çok yüksek xd kusura bakma
 $NA to dla mnie za nisko, mam $LVL	$NA bana dusuk, ben $LVL yim
+tam nic już dla mnie nie ma, mam $LVL, sorki	orada artık bana göre bir şey yok, $LVL'im, kusura bakma
+tam nie dam rady dotrzeć, sorki	oraya ulaşamam, kusura bakma
+tam nie wbiję, sorki	oraya giremem, kusura bakma
+tam nie mogę iść, sorki	oraya gidemem, kusura bakma
 ale na jaki dung?	hangi zindan peki?
 spoko, tylko gdzie? na jaki dung?	tamam da nereye? hangi zindan?
 ok, ale gdzie idziemy?	tamam ama nereye gidiyoruz?
 dobra, a jaki loch?	tamam, hangi zindan?
 no ok, ale na co? :D	tamam ama ne icin? :D
+Czekam pod wejściem, będę tutaj 5 minut	Girişte bekliyorum, burada 5 dakika olurum
+jestem już pod wejściem do $GEN, czekam 5 min	$GEN girişindeyim zaten, 5 dk bekliyorum
+stoję przy wejściu, daj pt jak będziesz	girişte duruyorum, gelince pt at
+jestem na miejscu, poczekam jakieś 5 minut	buradayım, 5 dakika kadar beklerim
+już jestem pod wejściem, zaproś mnie do grupy	girişteyim zaten, beni gruba davet et
+czekam przy wejściu do $GEN, mam 5 min	$GEN girişinde bekliyorum, 5 dk'm var
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	$GEN girişindeyim, bana pt daveti at, 5 dakika bekliyorum
+dotarłem, czekam pod wejściem jakieś 5 minut	geldim, girişte 5 dakika kadar bekliyorum
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	$GEN girişinde duruyorum. 5 dakika bekliyorum, sonra giderim
+na miejscu :) zaproś do pt, będę tu 5 min	buradayım :) pt'ye davet et, 5 dk buradayım
+jestem przy wejściu, daj pt. czekam 5 minut	girişteyim, pt at. 5 dakika bekliyorum
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	$GEN girişinde duruyorum zaten, seni 5 dakika kadar bekliyorum
+już idę pod wejście, poczekam tam 5 minut	girişe geliyorum, orada 5 dakika beklerim
+lecę pod wejście do $GEN, będę czekał 5 min	$GEN girişine uçuyorum, 5 dk beklerim
+idę pod wejście, zaproś do pt jak będziesz	girişe gidiyorum, gelince pt'ye davet et
+zaraz będę pod wejściem, poczekam 5 minut	birazdan girişte olurum, 5 dakika beklerim
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	$GEN girişine koşuyorum, orada 5 dk kadar beklerim
+przecież już czekam pod wejściem :)	yav zaten girişte bekliyorum :)
+już tu stoję, zaproś do pt	zaten burada duruyorum, pt'ye davet et
+jestem pod wejściem do $GEN, czekam na ciebie	$GEN girişindeyim, seni bekliyorum
 czekam czekam, daj pt	bekliyorum bekliyorum, pt at
+no jestem już, zaproś mnie	ya buradayım zaten, davet et beni
+kurde, nie dam rady teraz przyjść, sorki	ya olmaz, şu an gelemem, kusura bakma
+sorki, coś mi wypadło, nie przyjdę	kusura bakma, bir işim çıktı, gelmeyeceğim
+ehh nie mogę się teraz ruszyć, sorry	ehh şu an kımıldayamam, kusura bakma
 jednak nie dam rady, sorki :(	yetisemeyecegim, kusura bakma :(
+nie wyjdzie, sorki, może innym razem	olmaz, kusura bakma, belki başka sefer
+sorki, już jestem zajęty, nie dam rady	kusura bakma, zaten meşgulüm, yetişemem
+eh, już gdzieś indziej lecę, sorki	eh, zaten başka yere gidiyorum, kusura bakma
+za późno, już robię coś innego, sorki	geç kaldın, başka bir şey yapıyorum, kusura bakma
+sorry, już nieaktualne, zajęłem się czymś innym	kusura bakma, artık geçerli değil, başka işe daldım
 ok, spoko	tamam, olur
 jasne, powodzenia	tabii, iyi sanslar
 dobra, to nara	tamam, gorusuruz
+ok, miłego dunga	tamam, iyi zindanlar
 luz, gl	tamam, bol sans
+rozumiem, może następnym razem	anladım, belki bir dahaki sefere
 spoko, powodzenia :)	tamam, iyi sanslar :)
 ok, gl	tamam, bol sans
 dobra, to innym razem	tamam, baska zaman
 ok to nara	tamam bb
 spoko, udanego dropu	tamam, bol droplar
+jasne, baw się dobrze	tabi, iyi eğlenceler
 okej, powodzenia na $NA	tamam, $NA da bol sans
+ok, to lecę dalej	tamam, ben devam ediyorum
+dobra, wracam expić	tamam, kasmaya dönüyorum
 spoko, to spadam	tamam, ben kaciyorum
 ok, nara :)	tamam, bb :)
 jasne, to wracam do swoich spraw	tabii, kendi isime donuyorum
+szkoda, no to lecę	yazık, ben gidiyorum
 dobra, jakby co pisz	tamam, bir sey olursa yaz
+nie doczekałem się, lecę dalej	beklemekten yoruldum, devam ediyorum
+czekałem 5 minut, nikt nie przyszedł, wracam expić	5 dakika bekledim, kimse gelmedi, kasmaya dönüyorum
+dobra, nie ma cię, to spadam	tamam, sen yoksun, ben kaçtım
+ehh nie doczekałem się, nara	ehh bekledim bekledim, görüşürüz
+5 minut minęło, lecę dalej, jakby co pisz	5 dakika bitti, devam ediyorum, bir şey olursa yaz
+nie przyszedłeś, więc wracam na exp	gelmedin, ben de kasmaya dönüyorum
+no nic, nie doczekałem się. powodzenia	neyse, bekledim olmadı. kolay gelsin
+muszę lecieć, czekałem dość długo	gitmem lazım, yeterince bekledim
 nikogo nie ma, wracam do swoich spraw	kimse yok, kendi isime donuyorum
+czekałem pod wejściem do $GEN, ale nic. lecę	$GEN girişinde bekledim ama yok. ben gidiyorum
+dzięki za pt, prowadź	pt için tşk, önden git
 ok jestem w pt, idziemy	tamam pt deyim, gidelim
+dzięki, to lecimy	tşk, hadi o zaman
 git, idziemy	super, gidelim
+jestem, prowadź	buradayım, sen götür
 ok, wchodzimy?	tamam, giriyor muyuz?
+sorki, musiałem odejść, coś mi wypadło	kusura bakma, ayrılmam gerekti, bir işim çıktı
+sorry, muszę lecieć, pilna sprawa	kusura bakma, gitmem lazım, acil iş
+wybacz, musiałem się zwinąć, może innym razem	kusura bakma, sıvışmam gerekti, belki başka sefer
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	$NA pt arıyorum $MIN-$MAX lvl, kim var?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	$NA için ekip topluyorum, kim var? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	$NA icin pt, $NEED kisi daha lazim, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	$NA kim var? $MIN-$MAX party topluyorum, yazın
 lf $NEED na $NA ($MIN-$MAX lvl)	$NA icin $NEED kisi araniyor ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	$NA gidiyorum, hâlâ kişi lazım, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	$NA yapıyor muyuz? ekip topluyorum, 2 dk sonra giriş
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - pt kuruyorum, $MIN-$MAX olan yazsin
 szukam ludzi na $NA, jestem $CLS $LVL	$NA icin adam ariyorum, ben $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	$NA giriyoruz, kim geliyor? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	$NA için ekip, toplanma $GEN girişinde
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	$NA isteyen var mı? $MIN-$MAX, birazdan giriyoruz
+zbieram skład na $NA, wolnych miejsc: $NEED	$NA için kadro topluyorum, boş yer: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	$NA için pt $MIN-$MAX, isteyenleri çağırıyorum
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	$NA için pt arıyorum, lvl $MIN-$MAX, toplanma girişte
 szukam jeszcze $NEED do pt na $NA, kto wbija?	$NA pt si icin $NEED kisi daha ariyorum, gelen?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA kim? $MIN-$MAX lvl, topluyorum
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	$NA ekiple gidiyorum, hâlâ yer var ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	$NA için şaman lazım, diğerleri de olur ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	$NA icin pt kuruyorum, saman ve dps lazim, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - saman ve $NEED dps eksik, lvl $MIN+
+ja idę, $LVL $CLS	ben gidiyorum, $LVL $CLS
 jestem, $CLS $LVL	buradayim, $CLS $LVL
+mogę iść	gelebilirim
 zapisz mnie	beni de yaz
+lecę pod wejście	girişe uçuyorum
 ja, $LVL lvl	ben, $LVL lvl
+dawaj, idę	hadi, ben varım
 ja ja	ben ben
+piszę się	varım
 ja na $NA	$NA icin ben
+jestem chętny, $CLS	varım, $CLS
 ja, $CLS	ben, $CLS
+idę z wami	sizinle geliyorum
+biorę się, $LVL	ben varım, $LVL
 ja, czekajcie	ben, bekleyin
 o, ja wbijam	oo, ben geliyorum
+ja mogę, $LVL $CLS	ben olurum, $LVL $CLS
+ja, już lecę	ben, hemen uçuyorum
+mamy skład, wchodzimy na $NA	kadro tamam, $NA giriyoruz
 komplet, idziemy	tamamiz, gidelim
+wbijamy, dzięki za zgłoszenia	giriyoruz, başvuranlara tşk
+pt pełne, wchodzimy	pt dolu, giriyoruz
+ok, skład jest, wchodzimy do $GEN	tamam, kadro hazır, $GEN giriyoruz
 zamykam zapisy, idziemy na $NA	kayit kapandi, $NA gidiyoruz
+dzięki, mamy ekipę na $NA	tşk, $NA için ekibimiz var
 jest ekipa, lecimy	ekip hazir, gidelim
+wchodzimy, kto nie zdążył ten następnym razem	giriyoruz, yetişemeyen bir dahaki sefere
+nikt nie przyszedł, rozwiązuję pt	kimse gelmedi, pt'yi dağıtıyorum
+nie zebrało się, może później	toplanmadı, belki sonra
+za mało ludzi na $NA, odpuszczam	$NA için kişi az, vazgeçtim
+rozwiązuję ekipę, sorki	ekibi dağıtıyorum, kusura bakmayın
+nic z tego, nie ma chętnych na $NA	olmadı, $NA isteyen yok
+dobra, nie ma składu, innym razem	tamam, kadro yok, başka sefer
+$NA odpada, za mało osób	$NA iptal, kişi az
+sorki ludzie, nie uzbierałem pt	kusura bakmayın millet, pt toplayamadım
+nie ma kompletu, rozwiązuje	tam olmadı, dağıtıyorum
+zrobiliśmy $NA w $TIME min, dzięki ekipa	$NA'yı $TIME dk'da yaptık, tşk ekip
+gg, zaliczyliśmy $NA	gg, $NA'yı bitirdik
 gg wp, $NA za nami ($TIME min)	gg wp, $NA bitti ($TIME dk)
+dzięki za $NA, dobra ekipa	$NA için tşk, iyi ekipti
+koniec, $NA przeszliśmy, dzięki wszystkim	bitti, $NA'yı geçtik, herkese tşk
 gg, $TIME minut na $NA	gg, $NA $TIME dakikada
+przeszliśmy $NA, dzięki pt	$NA'yı geçtik, pt'ye tşk
 gg ez, $NA w $TIME min	gg ez, $NA $TIME dkda
+dobra robota, $NA przeszliśmy	aferin, $NA'yı geçtik
+nie daliśmy rady na $NA, następnym razem	$NA'da başaramadık, bir dahaki sefere
+wywaliło nas z $GEN, słabo	$GEN'den atıldık, kötü
+$NA nie przeszliśmy, trzeba podexpić	$NA'yı geçemedik, biraz kasmak lazım
+eh, nie dało rady na $NA dzisiaj	eh, bugün $NA olmadı
+nie wyszło na $NA, sorki ekipa	$NA olmadı, kusura bakmayın ekip
+padliśmy na $NA, następnym razem lepiej	$NA'da öldük, bir dahaki sefere daha iyi
 stone dagger	taş hançer
 backup weapon	yedek silah
 backup armor	yedek zırh
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Bu çekirdekteki
 nie trwa	sürmüyor
 {1} przyjmuje zaproszenie do gildii {2}.	{1}, {2} loncasının davetini kabul ediyor.
 handlarzu zbrojami	zirhci
+handlarzu zbroją	zırh satıcısı
 sklepie ze zbrojami	zirh dukkani
+handlarce różności	çeşitli eşya satıcısı
+sklepie z różnościami	çeşitli eşya dükkanı
+handlarzu bronią	silah satıcısı
+sklepie z bronią	silah dükkanı
 starszej pani	yasli hanim
 starej kobiecie	yasli kadin
+babci od resetów	reset nine
 przy tobie	senin yaninda
 obok ciebie	yaninda
+koło ciebie	senin yanında
 tam gdzie stoisz	durdugun yerde
 w M1 przy $NPC	M1 de $NPC yaninda
 przy $NPC w M1	M1 de $NPC yaninda
@@ -2915,27 +3091,74 @@ na CH{1}	CH{1} de
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	beni loncaya ekler misin?
 przyjmiesz mnie do gildii?	beni loncaya alir misin?
+weźmiesz mnie do gildii?	beni loncaya alır mısın?
 dodasz mnie?	ekler misin beni?
 przyjmiesz mnie?	alir misin beni?
+jest jeszcze miejsce? chętnie dołączę	yer var mı hâlâ? severek katılırım
+mogę do ciebie do gildii?	senin loncana girebilir miyim?
+szukasz jeszcze? chętnie wbiję do gildii	hâlâ arıyor musun? severek loncaya girerim
 dodasz do gildii?	loncaya ekler misin?
+mogę dołączyć?	katılabilir miyim?
 przyjmiecie mnie do gildii?	beni loncaya alir misiniz?
+chętnie dołączę do gildii, dodasz?	severek loncaya katılırım, ekler misin?
+jak co to ja się piszę, dodasz?	olursa ben varım, ekler misin?
 nie mam gildii	loncam yok
 szukam gildii	lonca ariyorum
 jestem bez gildii	loncasizim
 akurat nie mam gildii	su an loncam yok
+szukam jakiejś gildii	bir lonca arıyorum
 moja gildia jest martwa	loncam olu
 w mojej gildii nikogo nie ma	loncamda kimse yok
 moja gildia nie gra	loncam oynamiyor
+mam słabą gildię, chcę zmienić	loncam zayıf, değiştirmek istiyorum
 u mnie w gildii pusto	loncam bos
+przecież nie masz gildii xd	zaten loncan yok ki xd
+a ty masz w ogóle gildię? :D	senin hiç loncan var mı? :D
+najpierw załóż gildię xd	önce lonca kur xd
+do jakiej gildii, przecież nie masz :D	hangi lonca, senin yok ki :D
 ale ty nie masz gildii xd	ama senin loncan yok xd
+czekam $WHERE, będę tam 5 minut	$WHERE bekliyorum, orada 5 dakika olurum
+jestem już $WHERE, zaproś mnie jak będziesz	$WHERE zaten, gelince davet et
+stoję $WHERE, czekam 5 min	$WHERE duruyorum, 5 dk bekliyorum
+czekam na ciebie $WHERE, mam jakieś 5 minut	seni $WHERE bekliyorum, 5 dakikam var
 jestem $WHERE, daj zaproszenie do gildii	$WHERE, lonca daveti at
+będę $WHERE przez 5 minut, wpadnij i zaproś	5 dakika $WHERE olurum, uğra ve davet et
+czekam $WHERE. 5 minut, potem muszę lecieć	$WHERE bekliyorum. 5 dakika, sonra gitmem lazım
+już idę, poczekam $WHERE 5 minut	geliyorum, $WHERE 5 dakika beklerim
+już biegnę, będę czekał $WHERE	koşuyorum, $WHERE bekleyeceğim
+zaraz będę $WHERE, zaproś mnie tam	birazdan $WHERE olurum, beni orada davet et
+lecę, czekam $WHERE 5 min	uçuyorum, $WHERE 5 dk bekliyorum
 czekam $WHERE	$WHERE bekliyorum
+stoję $WHERE :)	$WHERE duruyorum :)
+jestem $WHERE, zaproś mnie	$WHERE'yim, davet et
+przecież już czekam $WHERE :)	zaten $WHERE bekliyorum :)
+już tu stoję, $WHERE	zaten burada duruyorum, $WHERE
 czekam czekam, $WHERE	bekliyorum bekliyorum, $WHERE
 jestem $WHERE, daj zaproszenie	$WHERE, davet at
+jasne, powodzenia z rekrutacją	tabi, işe alımda kolay gelsin
 dobra, nara	tamam, bb
+luz, może innym razem	sorun değil, belki başka sefer
 ok, szkoda	tamam, yazik
 spoko, powodzenia	tamam, iyi sanslar
 rozumiem, nara	anladim, bb
+dzięki za zaproszenie!	davet için tşk!
+dzięki, jestem :)	tşk, buradayım :)
+super, dzięki!	süper, tşk!
+dzięki za gildię	lonca için tşk
+jestem w gildii, dzięki :)	loncadayım, tşk :)
+dzięx, to do zobaczenia	tşk, görüşürüz o zaman
+dzięki! jakby co pisz	tşk! bir şey olursa yaz
+czekałem 5 minut $WHERE, ale muszę już iść	$WHERE 5 dakika bekledim ama artık gitmem lazım
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	davet gelmedi, devam ediyorum, başka vaktim yok
+czekałem, ale nikt nie przyszedł. muszę już lecieć	bekledim ama kimse gelmedi. artık gitmem lazım
+dobra, czekałem, ale już nie mam czasu. nara	tamam, bekledim ama vaktim kalmadı. görüşürüz
+sorki, czekałem $WHERE, ale muszę już iść	kusura bakma, $WHERE bekledim ama artık gitmem lazım
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	neyse, 5 dakika bekledim. gitmem lazım, bir şey olursa yaz
+czekałem i czekałem, ale muszę już iść. może innym razem	bekledim bekledim ama artık gitmem lazım. belki başka sefer
+nie mam już czasu czekać, lecę. jakby co pisz	beklemeye vaktim kalmadı, gidiyorum. bir şey olursa yaz
+sorki, ktoś mnie już wziął do gildii	kusura bakma, beni zaten biri loncaya aldı
+sorry, już mam gildię, nieaktualne	kusura bakma, zaten loncam var, geçerli değil
+już jestem w innej gildii, sorki	zaten başka bir loncadayım, kusura bakma
 {1}Czekam na zaproszenie do gildii od {2}	{1}{2} kişisinden lonca daveti bekleniyor
 {1}Waiting for {2}'s guild invitation	{1}{2} kişisinden lonca daveti bekleniyor
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Lonca] Hiçbir lonca botu sana gelmiyordu.

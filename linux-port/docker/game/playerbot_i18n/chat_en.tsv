@@ -2661,11 +2661,29 @@ ready timeout	ready timeout
 accept refused	accept refused
 {1}Czekam na {2} pod wejsciem	{1}Waiting for {2} at the entrance
 {1}Waiting for {2} at the entrance	{1}Waiting for {2} at the entrance
+bibliotekę wiedzy	Library of Knowledge
+wieżę demonów	Demon Tower
+wieży demonów	Demon Tower
+wzgórze wukonga	Wukong's Hill
+wzgórza wukonga	Wukong's Hill
+czyściec ognia	Fire Purgatory
+czyśćca ognia	Fire Purgatory
 ruiny skorpiona	scorpion ruins
 ruin skorpiona	scorpion ruins
+katakumby diabła	Devil's Catacomb
+lodową krainę	Ice Land
 lodowej krainy	ice land
+leża smoka	Dragon's Lair
+starożytną dżunglę	Ancient Jungle
 ruiny atlantydy	atlantis ruins
 ruin atlantydy	atlantis ruins
+łatwe małpy	easy monkeys
+dung małp	monkey dungeon
+lochu małp	monkey dungeon
+średnie małpy	medium monkeys
+trudne małpy	hard monkeys
+loch pająków	spider dungeon
+lochu pająków	spider dungeon
 wieza demonow	demon tower
 jak najbardziej	absolutely
 pewnie ze	sure
@@ -2708,22 +2726,30 @@ wojownik body	body warrior
 woj body	body war
 wojo body	body warri
 body woj	war body
+wojownik ciało	warrior body
 wojownik na body	warrior on body
 warrior body	warrior body
 wojownik mental	mental warrior
 woj mental	mental war
 wojo mental	mental warri
 mental woj	war mental
+wojownik umysł	warrior mental
 wojownik na mentalu	warrior on mental
 ninja sztylet	dagger ninja
 ninja sztylety	dagger ninja
 ninja dagger	ninja dagger
 ninja skryto	stealth ninja
 ninja na sztyletach	ninja on daggers
+ninja łuk	ninja bow
+ninja łucznik	ninja archer
+ninja z łukiem	ninja with a bow
 ninja archer	ninja archer
+łuk ninja	ninja bow
 sura wp	sura wp
+sura broń	sura weapon
 surka wp	sura weapon
 wp sura	wp sura
+sura magiczna broń	sura magic weapon
 sura na wp	sura on wp
 sura bm	sura bm
 sura czarna magia	sura black magic
@@ -2743,6 +2769,7 @@ szamanka heal	shaman heal girl
 szaman od leczenia	shaman of healing
 heal szaman	heal shaman
 szaman lecz	heal sham
+Cześć $NICK	hey $NICK
 Siema $NICK	Hey $NICK
 Hej $NICK	Hi $NICK
 Elo $NICK	Yo $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	I'm level $LVL and I'm $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	I'm $CLS at $LVL lvl
+mogę iść z tobą	i can go with you
+mogę iść na $NA	i can go to $NA
+chętnie pójdę	sure, i'll go
+ja się piszę	count me in
+piszę się na $NA	i'm in for $NA
+mogę się dołączyć	can i join
+weź mnie	take me
+wbiję z tobą	i'll go in with you
+też chciałem iść na $NA	i wanted to go to $NA too
+szukasz jeszcze kogoś? ja mogę	still looking for someone? i can go
+pomogę ci na $NA	i'll help you with $NA
+akurat nic nie robię, mogę iść	not doing anything rn, i can go
+mam czas, mogę iść	got time, i can go
+jestem chętny	i'm up for it
+idę z tobą jak chcesz	i'll go with you if you want
+mogę wbić na $NA	i can hop in for $NA
+chętnie wpadnę na $NA	gladly drop by for $NA
+mogę przyjść?	can i come?
+to jak, przyjść pod wejście?	so, should i come to the entrance?
 co ty na to?	what do you say?
+lecieć pod wejście?	fly to the entrance?
+weźmiesz mnie?	will you take me?
+mam przyjść?	should i come?
+przyjść pod wejście do $GEN?	come to the entrance to $GEN?
+mogę wpaść?	can i drop by?
 $G, na jaki dung idziesz? $S	$G, which dungeon are you doing? $S
+a gdzie dokładnie? mogę iść, $S	where exactly? i can go, $S
+$G, mogę iść, tylko na jaki dung?	$G, i can go, which dung tho?
+na co idziesz? $S, mogę się dołączyć	what are you going to? $S, i can join
 jaki dung? jak co to $S	which dungeon? if anything, $S
+$S, ja chętnie, tylko powiedz gdzie	$S, i'm in, just tell me where
 $G, a jaki dung? $S	$G, which dungeon? $S
+gdzie idziesz? mogę z tobą, $S	where are you going? i can come with you, $S
 na jaki loch? $S, mam czas	which dungeon? $S, I've got time
+$NA? spoko, mogę iść. przyjść?	$NA? nice, i can go. come over?
+ok, $NA mi pasuje. przyjść pod wejście?	ok, $NA works for me. come to the entrance?
+dobra, na $NA mogę. lecieć?	ok, i can do $NA. fly?
+$NA? jasne, wbić?	$NA? sure, hop in?
+git, $NA to dobry pomysł. mam przyjść?	nice, $NA is a good idea. should i come?
+spoko, na $NA pójdę. dawać?	cool, i'll go to $NA. go go?
+na $NA mam za mały lvl, sorki	my lvl is too low for $NA, sry
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA? too high for me, I'm only $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ehh i'm still too weak for $NA, sry
+tam mnie zabiją xd mam $LVL, sorki	i'd get killed there xd i'm $LVL, sry
+na $NA to ja już za wysoki lvl xd sorki	i'm too high lvl for $NA xd sry
 $NA to dla mnie za nisko, mam $LVL	$NA is too low for me, I'm $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	nothing left there for me, i'm $LVL, sry
+tam nie dam rady dotrzeć, sorki	can't make it there, sry
+tam nie wbiję, sorki	can't get in there, sry
+tam nie mogę iść, sorki	can't go there, sry
 ale na jaki dung?	but which dungeon?
 spoko, tylko gdzie? na jaki dung?	cool, but where? which dungeon?
 ok, ale gdzie idziemy?	ok, but where are we going?
 dobra, a jaki loch?	ok, and which dungeon?
 no ok, ale na co? :D	ok, but for what? :D
+Czekam pod wejściem, będę tutaj 5 minut	Waiting at the entrance, i'll be here for 5 minutes
+jestem już pod wejściem do $GEN, czekam 5 min	i'm already at the entrance to $GEN, waiting 5 min
+stoję przy wejściu, daj pt jak będziesz	standing at the entrance, send a pt invite when you're here
+jestem na miejscu, poczekam jakieś 5 minut	i'm here, i'll wait like 5 minutes
+już jestem pod wejściem, zaproś mnie do grupy	i'm at the entrance already, invite me to the group
+czekam przy wejściu do $GEN, mam 5 min	waiting at the entrance to $GEN, got 5 min
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	i'm at the entrance to $GEN, send me a pt invite, waiting 5 minutes
+dotarłem, czekam pod wejściem jakieś 5 minut	got here, waiting at the entrance for like 5 minutes
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	standing at the entrance to $GEN. waiting 5 minutes, then i'm off
+na miejscu :) zaproś do pt, będę tu 5 min	here already :) invite me to the pt, i'll be here 5 min
+jestem przy wejściu, daj pt. czekam 5 minut	i'm at the entrance, send pt. waiting 5 minutes
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	already at the entrance to $GEN, waiting for you for like 5 minutes
+już idę pod wejście, poczekam tam 5 minut	on my way to the entrance, i'll wait there 5 minutes
+lecę pod wejście do $GEN, będę czekał 5 min	flying to the entrance to $GEN, i'll wait 5 min
+idę pod wejście, zaproś do pt jak będziesz	heading to the entrance, invite me to pt when you're there
+zaraz będę pod wejściem, poczekam 5 minut	i'll be at the entrance soon, waiting 5 minutes
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	running to the entrance to $GEN, i'll wait there for like 5 min
+przecież już czekam pod wejściem :)	dude i'm already waiting at the entrance :)
+już tu stoję, zaproś do pt	i'm standing here already, invite me to the pt
+jestem pod wejściem do $GEN, czekam na ciebie	i'm at the entrance to $GEN, waiting for you
 czekam czekam, daj pt	waiting waiting, send party
+no jestem już, zaproś mnie	well i'm here already, invite me
+kurde, nie dam rady teraz przyjść, sorki	damn, can't come right now, sry
+sorki, coś mi wypadło, nie przyjdę	sry, something came up, i won't come
+ehh nie mogę się teraz ruszyć, sorry	ehh can't move right now, sorry
 jednak nie dam rady, sorki :(	can't make it after all, sorry :(
+nie wyjdzie, sorki, może innym razem	won't work, sry, maybe next time
+sorki, już jestem zajęty, nie dam rady	sry, i'm already busy, can't make it
+eh, już gdzieś indziej lecę, sorki	eh, already heading somewhere else, sry
+za późno, już robię coś innego, sorki	too late, already doing something else, sry
+sorry, już nieaktualne, zajęłem się czymś innym	sorry, not relevant anymore, got busy with something else
 ok, spoko	ok, cool
 jasne, powodzenia	sure, good luck
 dobra, to nara	ok, bye then
+ok, miłego dunga	ok, have a good dung
 luz, gl	np, gl
+rozumiem, może następnym razem	got it, maybe next time
 spoko, powodzenia :)	cool, good luck :)
 ok, gl	ok, gl
 dobra, to innym razem	ok, another time then
 ok to nara	ok bye then
 spoko, udanego dropu	cool, good drops
+jasne, baw się dobrze	sure, have fun
 okej, powodzenia na $NA	okay, good luck in $NA
+ok, to lecę dalej	ok, i'll keep going then
+dobra, wracam expić	alright, going back to grind
 spoko, to spadam	cool, I'm off then
 ok, nara :)	ok, bye :)
 jasne, to wracam do swoich spraw	sure, back to my own stuff then
+szkoda, no to lecę	too bad, well i'm off
 dobra, jakby co pisz	ok, message me if anything
+nie doczekałem się, lecę dalej	got tired of waiting, moving on
+czekałem 5 minut, nikt nie przyszedł, wracam expić	waited 5 minutes, nobody came, going back to grind
+dobra, nie ma cię, to spadam	ok, you're not here, so i'm out
+ehh nie doczekałem się, nara	ehh got tired of waiting, cya
+5 minut minęło, lecę dalej, jakby co pisz	5 minutes are up, moving on, pm me if anything
+nie przyszedłeś, więc wracam na exp	you didn't come so i'm going back to exp
+no nic, nie doczekałem się. powodzenia	well, got tired of waiting. good luck
+muszę lecieć, czekałem dość długo	gotta go, i waited long enough
 nikogo nie ma, wracam do swoich spraw	nobody's here, back to my own stuff
+czekałem pod wejściem do $GEN, ale nic. lecę	waited at the entrance to $GEN, but nothing. i'm off
+dzięki za pt, prowadź	thx for the pt, lead the way
 ok jestem w pt, idziemy	ok I'm in the party, let's go
+dzięki, to lecimy	thx, let's go then
 git, idziemy	cool, let's go
+jestem, prowadź	here, lead the way
 ok, wchodzimy?	ok, going in?
+sorki, musiałem odejść, coś mi wypadło	sry, had to leave, something came up
+sorry, muszę lecieć, pilna sprawa	sorry, gotta run, urgent stuff
+wybacz, musiałem się zwinąć, może innym razem	sorry, had to bail, maybe next time
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	lf pt for $NA lvl $MIN-$MAX, who's in?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	gathering a team for $NA, who's in? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	party for $NA, looking for $NEED more, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	who's up for $NA? making a party $MIN-$MAX, pm me
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED for $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	going to $NA, still need people, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	doing $NA? gathering a team, entering in 2 min
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - gathering party, anyone $MIN-$MAX message me
 szukam ludzi na $NA, jestem $CLS $LVL	looking for people for $NA, I'm $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	going into $NA, who's coming? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	team for $NA, meet at the entrance to $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	anyone up for $NA? $MIN-$MAX, going in soon
+zbieram skład na $NA, wolnych miejsc: $NEED	gathering a squad for $NA, free slots: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	pt for $NA $MIN-$MAX, calling everyone who's in
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF pt for $NA, lvl $MIN-$MAX, meet at the entrance
 szukam jeszcze $NEED do pt na $NA, kto wbija?	looking for $NEED more for party to $NA, who's joining?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA anyone? $MIN-$MAX lvl, gathering
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	going to $NA with a team, still got slots ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	need a shaman for $NA, the rest are welcome too ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	gathering party for $NA, need a shaman and dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - missing a shaman and $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	i'm going, $LVL $CLS
 jestem, $CLS $LVL	here, $CLS $LVL
+mogę iść	i can go
 zapisz mnie	sign me up
+lecę pod wejście	flying to the entrance
 ja, $LVL lvl	me, $LVL lvl
+dawaj, idę	come on, i'm in
 ja ja	me me
+piszę się	count me in
 ja na $NA	me for $NA
+jestem chętny, $CLS	i'm up for it, $CLS
 ja, $CLS	me, $CLS
+idę z wami	i'm going with you guys
+biorę się, $LVL	i'm in, $LVL
 ja, czekajcie	me, wait for me
 o, ja wbijam	oh, I'm in
+ja mogę, $LVL $CLS	i can, $LVL $CLS
+ja, już lecę	me, flying there now
+mamy skład, wchodzimy na $NA	we've got a squad, entering $NA
 komplet, idziemy	full, let's go
+wbijamy, dzięki za zgłoszenia	going in, thx for signing up
+pt pełne, wchodzimy	pt is full, entering
+ok, skład jest, wchodzimy do $GEN	ok, squad's ready, entering $GEN
 zamykam zapisy, idziemy na $NA	closing signups, going to $NA
+dzięki, mamy ekipę na $NA	thx, we've got a team for $NA
 jest ekipa, lecimy	team's ready, let's go
+wchodzimy, kto nie zdążył ten następnym razem	entering, if you didn't make it, next time
+nikt nie przyszedł, rozwiązuję pt	nobody came, disbanding the pt
+nie zebrało się, może później	didn't fill up, maybe later
+za mało ludzi na $NA, odpuszczam	too few people for $NA, giving up
+rozwiązuję ekipę, sorki	disbanding the team, sry
+nic z tego, nie ma chętnych na $NA	no luck, no one's up for $NA
+dobra, nie ma składu, innym razem	ok, no squad, another time
+$NA odpada, za mało osób	$NA is off, too few people
+sorki ludzie, nie uzbierałem pt	sry guys, couldn't get a pt together
+nie ma kompletu, rozwiązuje	not enough people, disbanding
+zrobiliśmy $NA w $TIME min, dzięki ekipa	did $NA in $TIME min, thx team
+gg, zaliczyliśmy $NA	gg, we cleared $NA
 gg wp, $NA za nami ($TIME min)	gg wp, $NA done ($TIME min)
+dzięki za $NA, dobra ekipa	thx for $NA, good team
+koniec, $NA przeszliśmy, dzięki wszystkim	that's it, we cleared $NA, thx everyone
 gg, $TIME minut na $NA	gg, $TIME minutes in $NA
+przeszliśmy $NA, dzięki pt	cleared $NA, thx pt
 gg ez, $NA w $TIME min	gg ez, $NA in $TIME min
+dobra robota, $NA przeszliśmy	nice work, we cleared $NA
+nie daliśmy rady na $NA, następnym razem	we couldn't make it in $NA, next time
+wywaliło nas z $GEN, słabo	got kicked out of $GEN, bad
+$NA nie przeszliśmy, trzeba podexpić	didn't clear $NA, need to grind more
+eh, nie dało rady na $NA dzisiaj	eh, couldn't do $NA today
+nie wyszło na $NA, sorki ekipa	failed $NA, sry team
+padliśmy na $NA, następnym razem lepiej	we wiped in $NA, better next time
 stone dagger	stone dagger
 backup weapon	backup weapon
 backup armor	backup armor
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Islands on this 
 nie trwa	not running
 {1} przyjmuje zaproszenie do gildii {2}.	{1} accepts the invitation to the guild {2}.
 handlarzu zbrojami	armour dealer
+handlarzu zbroją	the armor merchant
 sklepie ze zbrojami	armour shop
+handlarce różności	the general goods merchant
+sklepie z różnościami	the general store
+handlarzu bronią	the weapon merchant
+sklepie z bronią	the weapon shop
 starszej pani	old lady
 starej kobiecie	old woman
+babci od resetów	the reset granny
 przy tobie	by you
 obok ciebie	next to you
+koło ciebie	next to you
 tam gdzie stoisz	where you're standing
 w M1 przy $NPC	in M1 by $NPC
 przy $NPC w M1	by $NPC in M1
@@ -2915,27 +3091,74 @@ na CH{1}	on CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	will you add me to the guild?
 przyjmiesz mnie do gildii?	will you take me into the guild?
+weźmiesz mnie do gildii?	will you take me into the guild?
 dodasz mnie?	will you add me?
 przyjmiesz mnie?	will you take me?
+jest jeszcze miejsce? chętnie dołączę	is there still room? i'd gladly join
+mogę do ciebie do gildii?	can i join your guild?
+szukasz jeszcze? chętnie wbiję do gildii	still looking? i'd gladly jump into the guild
 dodasz do gildii?	add me to the guild?
+mogę dołączyć?	can i join?
 przyjmiecie mnie do gildii?	will you guys take me into the guild?
+chętnie dołączę do gildii, dodasz?	i'd gladly join the guild, will you add me?
+jak co to ja się piszę, dodasz?	if so, count me in, will you add me?
 nie mam gildii	I don't have a guild
 szukam gildii	looking for a guild
 jestem bez gildii	I'm guildless
 akurat nie mam gildii	I don't have a guild right now
+szukam jakiejś gildii	looking for a guild
 moja gildia jest martwa	my guild is dead
 w mojej gildii nikogo nie ma	nobody's in my guild
 moja gildia nie gra	my guild doesn't play
+mam słabą gildię, chcę zmienić	my guild is weak, wanna switch
 u mnie w gildii pusto	my guild is empty
+przecież nie masz gildii xd	you don't even have a guild xd
+a ty masz w ogóle gildię? :D	do you even have a guild? :D
+najpierw załóż gildię xd	make a guild first xd
+do jakiej gildii, przecież nie masz :D	which guild, you don't have one :D
 ale ty nie masz gildii xd	but you don't have a guild xd
+czekam $WHERE, będę tam 5 minut	waiting $WHERE, i'll be there 5 minutes
+jestem już $WHERE, zaproś mnie jak będziesz	i'm already $WHERE, invite me when you're here
+stoję $WHERE, czekam 5 min	standing $WHERE, waiting 5 min
+czekam na ciebie $WHERE, mam jakieś 5 minut	waiting for you $WHERE, got like 5 minutes
 jestem $WHERE, daj zaproszenie do gildii	I'm $WHERE, send a guild invite
+będę $WHERE przez 5 minut, wpadnij i zaproś	i'll be $WHERE for 5 minutes, come by and invite me
+czekam $WHERE. 5 minut, potem muszę lecieć	waiting $WHERE. 5 minutes, then i gotta go
+już idę, poczekam $WHERE 5 minut	on my way, i'll wait $WHERE 5 minutes
+już biegnę, będę czekał $WHERE	running there now, i'll be waiting $WHERE
+zaraz będę $WHERE, zaproś mnie tam	i'll be $WHERE soon, invite me there
+lecę, czekam $WHERE 5 min	flying there, waiting $WHERE 5 min
 czekam $WHERE	waiting $WHERE
+stoję $WHERE :)	standing $WHERE :)
+jestem $WHERE, zaproś mnie	i'm $WHERE, invite me
+przecież już czekam $WHERE :)	i'm already waiting $WHERE :)
+już tu stoję, $WHERE	i'm standing here already, $WHERE
 czekam czekam, $WHERE	waiting waiting, $WHERE
 jestem $WHERE, daj zaproszenie	I'm $WHERE, send the invite
+jasne, powodzenia z rekrutacją	sure, good luck with recruiting
 dobra, nara	ok, bye
+luz, może innym razem	np, maybe next time
 ok, szkoda	ok, shame
 spoko, powodzenia	cool, good luck
 rozumiem, nara	I get it, bye
+dzięki za zaproszenie!	thx for the invite!
+dzięki, jestem :)	thx, i'm in :)
+super, dzięki!	awesome, thx!
+dzięki za gildię	thx for the guild
+jestem w gildii, dzięki :)	i'm in the guild, thx :)
+dzięx, to do zobaczenia	thx, see you around
+dzięki! jakby co pisz	thx! pm me if anything
+czekałem 5 minut $WHERE, ale muszę już iść	waited 5 minutes $WHERE, but i gotta go now
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	didn't get an invite, moving on, no more time
+czekałem, ale nikt nie przyszedł. muszę już lecieć	waited but nobody came. gotta go now
+dobra, czekałem, ale już nie mam czasu. nara	ok, i waited, but i'm out of time. cya
+sorki, czekałem $WHERE, ale muszę już iść	sry, waited $WHERE, but i gotta go now
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	oh well, waited 5 minutes. gotta run, pm me if anything
+czekałem i czekałem, ale muszę już iść. może innym razem	waited and waited, but i gotta go now. maybe next time
+nie mam już czasu czekać, lecę. jakby co pisz	no time left to wait, i'm off. pm me if anything
+sorki, ktoś mnie już wziął do gildii	sry, someone already took me into a guild
+sorry, już mam gildię, nieaktualne	sorry, i already have a guild, not relevant
+już jestem w innej gildii, sorki	i'm already in another guild, sry
 {1}Czekam na zaproszenie do gildii od {2}	{1}Waiting for {2}'s guild invitation
 {1}Waiting for {2}'s guild invitation	{1}Waiting for {2}'s guild invitation
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Guild] No guild bot was coming to you.

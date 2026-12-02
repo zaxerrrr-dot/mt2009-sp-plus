@@ -2661,11 +2661,29 @@ ready timeout	tiempo de listo agotado
 accept refused	aceptación rechazada
 {1}Czekam na {2} pod wejsciem	{1}Espero a {2} en la entrada
 {1}Waiting for {2} at the entrance	{1}Espero a {2} en la entrada
+bibliotekę wiedzy	Biblioteca del Conocimiento
+wieżę demonów	Torre Demoníaca
+wieży demonów	Torre Demoníaca
+wzgórze wukonga	Colina de Wukong
+wzgórza wukonga	Colina de Wukong
+czyściec ognia	Purgatorio de Fuego
+czyśćca ognia	Purgatorio de Fuego
 ruiny skorpiona	ruinas del escorpión
 ruin skorpiona	ruinas del escorpión
+katakumby diabła	Catacumbas del Diablo
+lodową krainę	Tierra de Hielo
 lodowej krainy	tierra de hielo
+leża smoka	Guarida del Dragón
+starożytną dżunglę	Jungla Ancestral
 ruiny atlantydy	ruinas de la atlántida
 ruin atlantydy	ruinas de la atlántida
+łatwe małpy	monos fáciles
+dung małp	dung de monos
+lochu małp	dungeon de monos
+średnie małpy	monos medios
+trudne małpy	monos difíciles
+loch pająków	dungeon de arañas
+lochu pająków	dungeon de arañas
 wieza demonow	torre demoníaca
 jak najbardziej	por supuesto
 pewnie ze	claro que
@@ -2708,22 +2726,30 @@ wojownik body	guerrero body
 woj body	guerre body
 wojo body	war body
 body woj	body guerrero
+wojownik ciało	guerrero cuerpo
 wojownik na body	guerrero de body
 warrior body	warrior body
 wojownik mental	guerrero mental
 woj mental	guerre mental
 wojo mental	war mental
 mental woj	mental guerrero
+wojownik umysł	guerrero mental
 wojownik na mentalu	guerrero de mental
 ninja sztylet	ninja daga
 ninja sztylety	ninja dagas
 ninja dagger	ninja dagger
 ninja skryto	ninja sigilo
 ninja na sztyletach	ninja de dagas
+ninja łuk	ninja arco
+ninja łucznik	ninja arquero
+ninja z łukiem	ninja con arco
 ninja archer	ninja arquero
+łuk ninja	arco ninja
 sura wp	sura wp
+sura broń	sura arma
 surka wp	surita wp
 wp sura	wp sura
+sura magiczna broń	sura arma mágica
 sura na wp	sura de wp
 sura bm	sura bm
 sura czarna magia	sura magia negra
@@ -2743,6 +2769,7 @@ szamanka heal	chamana heal
 szaman od leczenia	chamán de cura
 heal szaman	heal chamán
 szaman lecz	chamán sanador
+Cześć $NICK	Hola $NICK
 Siema $NICK	Holi $NICK
 Hej $NICK	Hola $NICK
 Elo $NICK	Buenas $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	tengo nivel $LVL y soy $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	soy $CLS de $LVL lvl
+mogę iść z tobą	puedo ir contigo
+mogę iść na $NA	puedo ir a $NA
+chętnie pójdę	encantado de ir
+ja się piszę	me apunto
+piszę się na $NA	me apunto a $NA
+mogę się dołączyć	puedo unirme
+weź mnie	llévame
+wbiję z tobą	entro contigo
+też chciałem iść na $NA	yo también quería ir a $NA
+szukasz jeszcze kogoś? ja mogę	¿buscas a alguien más? yo puedo
+pomogę ci na $NA	te ayudo en $NA
+akurat nic nie robię, mogę iść	ahora no hago nada, puedo ir
+mam czas, mogę iść	tengo tiempo, puedo ir
+jestem chętny	estoy dispuesto
+idę z tobą jak chcesz	voy contigo si quieres
+mogę wbić na $NA	puedo entrar a $NA
+chętnie wpadnę na $NA	encantado de pasarme por $NA
+mogę przyjść?	¿puedo ir?
+to jak, przyjść pod wejście?	entonces, ¿voy a la entrada?
 co ty na to?	qué dices?
+lecieć pod wejście?	¿voy volando a la entrada?
+weźmiesz mnie?	¿me llevas?
+mam przyjść?	¿voy?
+przyjść pod wejście do $GEN?	¿voy a la entrada de $GEN?
+mogę wpaść?	¿puedo pasarme?
 $G, na jaki dung idziesz? $S	$G, a qué dungeon vas? $S
+a gdzie dokładnie? mogę iść, $S	¿y dónde exactamente? puedo ir, $S
+$G, mogę iść, tylko na jaki dung?	$G, puedo ir, pero ¿a qué dung?
+na co idziesz? $S, mogę się dołączyć	¿a qué vas? $S, puedo unirme
 jaki dung? jak co to $S	qué dungeon? si eso $S
+$S, ja chętnie, tylko powiedz gdzie	$S, yo encantado, solo dime dónde
 $G, a jaki dung? $S	$G, qué dungeon? $S
+gdzie idziesz? mogę z tobą, $S	¿adónde vas? puedo ir contigo, $S
 na jaki loch? $S, mam czas	a qué mazmorra? $S, tengo tiempo
+$NA? spoko, mogę iść. przyjść?	¿$NA? vale, puedo ir. ¿voy?
+ok, $NA mi pasuje. przyjść pod wejście?	ok, $NA me viene bien. ¿voy a la entrada?
+dobra, na $NA mogę. lecieć?	vale, a $NA puedo. ¿voy?
+$NA? jasne, wbić?	¿$NA? claro, ¿entro?
+git, $NA to dobry pomysł. mam przyjść?	guay, $NA es buena idea. ¿voy?
+spoko, na $NA pójdę. dawać?	vale, a $NA voy. ¿dale?
+na $NA mam za mały lvl, sorki	para $NA tengo muy poco lvl, sorry
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA? demasiado alto para mí, solo tengo $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ehh para $NA aún soy muy flojo, sorry
+tam mnie zabiją xd mam $LVL, sorki	ahí me matan xd tengo $LVL, sorry
+na $NA to ja już za wysoki lvl xd sorki	para $NA ya tengo demasiado lvl xd sorry
 $NA to dla mnie za nisko, mam $LVL	$NA es demasiado bajo para mí, tengo $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	ahí ya no hay nada para mí, tengo $LVL, sorry
+tam nie dam rady dotrzeć, sorki	no puedo llegar ahí, sorry
+tam nie wbiję, sorki	ahí no entro, sorry
+tam nie mogę iść, sorki	ahí no puedo ir, sorry
 ale na jaki dung?	pero a qué dungeon?
 spoko, tylko gdzie? na jaki dung?	vale, pero a dónde? qué dungeon?
 ok, ale gdzie idziemy?	ok, pero a dónde vamos?
 dobra, a jaki loch?	vale, y qué mazmorra?
 no ok, ale na co? :D	ok, pero para qué? :D
+Czekam pod wejściem, będę tutaj 5 minut	Espero en la entrada, estaré aquí 5 minutos
+jestem już pod wejściem do $GEN, czekam 5 min	ya estoy en la entrada de $GEN, espero 5 min
+stoję przy wejściu, daj pt jak będziesz	estoy en la entrada, dame pt cuando llegues
+jestem na miejscu, poczekam jakieś 5 minut	estoy aquí, esperaré unos 5 minutos
+już jestem pod wejściem, zaproś mnie do grupy	ya estoy en la entrada, invítame al grupo
+czekam przy wejściu do $GEN, mam 5 min	espero en la entrada de $GEN, tengo 5 min
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	estoy en la entrada de $GEN, invítame al pt, espero 5 minutos
+dotarłem, czekam pod wejściem jakieś 5 minut	he llegado, espero en la entrada unos 5 minutos
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	estoy en la entrada de $GEN. espero 5 minutos y me voy
+na miejscu :) zaproś do pt, będę tu 5 min	ya estoy :) invítame al pt, estaré aquí 5 min
+jestem przy wejściu, daj pt. czekam 5 minut	estoy en la entrada, dame pt. espero 5 minutos
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	ya estoy en la entrada de $GEN, te espero unos 5 minutos
+już idę pod wejście, poczekam tam 5 minut	ya voy a la entrada, esperaré allí 5 minutos
+lecę pod wejście do $GEN, będę czekał 5 min	voy volando a la entrada de $GEN, esperaré 5 min
+idę pod wejście, zaproś do pt jak będziesz	voy a la entrada, invítame al pt cuando llegues
+zaraz będę pod wejściem, poczekam 5 minut	enseguida estoy en la entrada, esperaré 5 minutos
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	corro a la entrada de $GEN, esperaré allí unos 5 min
+przecież już czekam pod wejściem :)	pero si ya estoy esperando en la entrada :)
+już tu stoję, zaproś do pt	ya estoy aquí, invítame al pt
+jestem pod wejściem do $GEN, czekam na ciebie	estoy en la entrada de $GEN, te espero
 czekam czekam, daj pt	espero espero, manda pt
+no jestem już, zaproś mnie	bueno, ya estoy, invítame
+kurde, nie dam rady teraz przyjść, sorki	joder, ahora no puedo ir, sorry
+sorki, coś mi wypadło, nie przyjdę	sorry, me ha surgido algo, no voy
+ehh nie mogę się teraz ruszyć, sorry	ehh ahora no puedo moverme, sorry
 jednak nie dam rady, sorki :(	al final no llego, sorry :(
+nie wyjdzie, sorki, może innym razem	no sale, sorry, quizá otro día
+sorki, już jestem zajęty, nie dam rady	sorry, ya estoy ocupado, no puedo
+eh, już gdzieś indziej lecę, sorki	eh, ya voy a otro sitio, sorry
+za późno, już robię coś innego, sorki	demasiado tarde, ya estoy con otra cosa, sorry
+sorry, już nieaktualne, zajęłem się czymś innym	sorry, ya no vale, me puse con otra cosa
 ok, spoko	ok, vale
 jasne, powodzenia	claro, suerte
 dobra, to nara	vale, pues chao
+ok, miłego dunga	ok, que disfrutes el dung
 luz, gl	tranqui, gl
+rozumiem, może następnym razem	entiendo, quizá la próxima
 spoko, powodzenia :)	vale, suerte :)
 ok, gl	ok, gl
 dobra, to innym razem	vale, otra vez será
 ok to nara	ok pues chao
 spoko, udanego dropu	vale, buen drop
+jasne, baw się dobrze	claro, pásalo bien
 okej, powodzenia na $NA	okey, suerte en $NA
+ok, to lecę dalej	ok, sigo mi camino
+dobra, wracam expić	vale, vuelvo a expear
 spoko, to spadam	vale, pues me piro
 ok, nara :)	ok, chao :)
 jasne, to wracam do swoich spraw	claro, pues vuelvo a lo mío
+szkoda, no to lecę	qué pena, pues me voy
 dobra, jakby co pisz	vale, si eso escribe
+nie doczekałem się, lecę dalej	no te esperé más, sigo
+czekałem 5 minut, nikt nie przyszedł, wracam expić	esperé 5 minutos, no vino nadie, vuelvo a expear
+dobra, nie ma cię, to spadam	vale, no estás, me largo
+ehh nie doczekałem się, nara	ehh no te esperé más, chao
+5 minut minęło, lecę dalej, jakby co pisz	pasaron 5 minutos, sigo, si algo escríbeme
+nie przyszedłeś, więc wracam na exp	no viniste, así que vuelvo a expear
+no nic, nie doczekałem się. powodzenia	bueno, no te esperé más. suerte
+muszę lecieć, czekałem dość długo	tengo que irme, esperé bastante
 nikogo nie ma, wracam do swoich spraw	no hay nadie, vuelvo a lo mío
+czekałem pod wejściem do $GEN, ale nic. lecę	esperé en la entrada de $GEN, pero nada. me voy
+dzięki za pt, prowadź	gracias por el pt, guía tú
 ok jestem w pt, idziemy	ok estoy en el pt, vamos
+dzięki, to lecimy	gracias, pues vamos
 git, idziemy	genial, vamos
+jestem, prowadź	ya estoy, guía tú
 ok, wchodzimy?	ok, entramos?
+sorki, musiałem odejść, coś mi wypadło	sorry, tuve que irme, me surgió algo
+sorry, muszę lecieć, pilna sprawa	sorry, tengo que irme, tema urgente
+wybacz, musiałem się zwinąć, może innym razem	perdona, tuve que irme, quizá otro día
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	busco pt para $NA lvl $MIN-$MAX, ¿quién se apunta?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	reúno equipo para $NA, ¿quién se apunta? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	pt para $NA, busco $NEED más, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	¿quién para $NA? reúno party $MIN-$MAX, escribid
 lf $NEED na $NA ($MIN-$MAX lvl)	busco $NEED para $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	voy a $NA, faltan aún personas, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	¿hacemos $NA? reúno equipo, entramos en 2 min
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - monto pt, quien tenga $MIN-$MAX que escriba
 szukam ludzi na $NA, jestem $CLS $LVL	busco gente para $NA, soy $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	entramos a $NA, quién viene? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	equipo para $NA, quedada en la entrada de $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	¿alguien para $NA? $MIN-$MAX, entramos ya
+zbieram skład na $NA, wolnych miejsc: $NEED	reúno equipo para $NA, huecos libres: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	pt para $NA $MIN-$MAX, llamo a voluntarios
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF pt para $NA, lvl $MIN-$MAX, quedada en la entrada
 szukam jeszcze $NEED do pt na $NA, kto wbija?	busco $NEED más para el pt a $NA, quién se apunta?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA quién? $MIN-$MAX lvl, juntando
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	voy a $NA con el equipo, aún hay sitio ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	necesito un chamán para $NA, los demás también bienvenidos ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	monto pt para $NA, busco chamán y dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - falta un chamán y $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	voy yo, $LVL $CLS
 jestem, $CLS $LVL	aquí, $CLS $LVL
+mogę iść	puedo ir
 zapisz mnie	apúntame
+lecę pod wejście	voy a la entrada
 ja, $LVL lvl	yo, $LVL lvl
+dawaj, idę	venga, voy
 ja ja	yo yo
+piszę się	me apunto
 ja na $NA	yo para $NA
+jestem chętny, $CLS	estoy dispuesto, $CLS
 ja, $CLS	yo, $CLS
+idę z wami	voy con vosotros
+biorę się, $LVL	me apunto, $LVL
 ja, czekajcie	yo, esperad
 o, ja wbijam	oh, me apunto
+ja mogę, $LVL $CLS	yo puedo, $LVL $CLS
+ja, już lecę	yo, ya voy
+mamy skład, wchodzimy na $NA	tenemos equipo, entramos a $NA
 komplet, idziemy	completos, vamos
+wbijamy, dzięki za zgłoszenia	entramos, gracias por apuntaros
+pt pełne, wchodzimy	pt lleno, entramos
+ok, skład jest, wchodzimy do $GEN	ok, hay equipo, entramos a $GEN
 zamykam zapisy, idziemy na $NA	cierro inscripciones, vamos a $NA
+dzięki, mamy ekipę na $NA	gracias, tenemos equipo para $NA
 jest ekipa, lecimy	equipo listo, vamos
+wchodzimy, kto nie zdążył ten następnym razem	entramos, quien no llegó, la próxima
+nikt nie przyszedł, rozwiązuję pt	no vino nadie, disuelvo el pt
+nie zebrało się, może później	no se juntó nadie, quizá luego
+za mało ludzi na $NA, odpuszczam	muy poca gente para $NA, lo dejo
+rozwiązuję ekipę, sorki	disuelvo el equipo, sorry
+nic z tego, nie ma chętnych na $NA	nada, no hay voluntarios para $NA
+dobra, nie ma składu, innym razem	vale, no hay equipo, otra vez será
+$NA odpada, za mało osób	$NA se cancela, muy poca gente
+sorki ludzie, nie uzbierałem pt	sorry gente, no logré juntar pt
+nie ma kompletu, rozwiązuje	no está completo, disuelvo
+zrobiliśmy $NA w $TIME min, dzięki ekipa	hicimos $NA en $TIME min, gracias equipo
+gg, zaliczyliśmy $NA	gg, completamos $NA
 gg wp, $NA za nami ($TIME min)	gg wp, $NA hecho ($TIME min)
+dzięki za $NA, dobra ekipa	gracias por $NA, buen equipo
+koniec, $NA przeszliśmy, dzięki wszystkim	fin, pasamos $NA, gracias a todos
 gg, $TIME minut na $NA	gg, $TIME minutos en $NA
+przeszliśmy $NA, dzięki pt	pasamos $NA, gracias pt
 gg ez, $NA w $TIME min	gg ez, $NA en $TIME min
+dobra robota, $NA przeszliśmy	buen trabajo, pasamos $NA
+nie daliśmy rady na $NA, następnym razem	no pudimos con $NA, la próxima
+wywaliło nas z $GEN, słabo	nos echaron de $GEN, flojo
+$NA nie przeszliśmy, trzeba podexpić	$NA no lo pasamos, hay que subir exp
+eh, nie dało rady na $NA dzisiaj	eh, hoy no pudo ser $NA
+nie wyszło na $NA, sorki ekipa	no salió $NA, sorry equipo
+padliśmy na $NA, następnym razem lepiej	caímos en $NA, la próxima mejor
 stone dagger	daga de piedra
 backup weapon	arma de reserva
 backup armor	armadura de reserva
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Islas en este n�
 nie trwa	no activo
 {1} przyjmuje zaproszenie do gildii {2}.	{1} acepta la invitación al gremio {2}.
 handlarzu zbrojami	vendedor de armaduras
+handlarzu zbroją	al comerciante de armaduras
 sklepie ze zbrojami	tienda de armaduras
+handlarce różności	a la vendedora de variedades
+sklepie z różnościami	a la tienda de variedades
+handlarzu bronią	al comerciante de armas
+sklepie z bronią	a la tienda de armas
 starszej pani	señora mayor
 starej kobiecie	anciana
+babci od resetów	a la abuela de los resets
 przy tobie	junto a ti
 obok ciebie	a tu lado
+koło ciebie	cerca de ti
 tam gdzie stoisz	donde estás
 w M1 przy $NPC	en M1 junto a $NPC
 przy $NPC w M1	junto a $NPC en M1
@@ -2915,27 +3091,74 @@ na CH{1}	en el CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	me agregas al gremio?
 przyjmiesz mnie do gildii?	me aceptas en el gremio?
+weźmiesz mnie do gildii?	¿me llevas a tu gremio?
 dodasz mnie?	me agregas?
 przyjmiesz mnie?	me aceptas?
+jest jeszcze miejsce? chętnie dołączę	¿aún hay sitio? me uniría encantado
+mogę do ciebie do gildii?	¿puedo entrar a tu gremio?
+szukasz jeszcze? chętnie wbiję do gildii	¿aún buscas? entro encantado al gremio
 dodasz do gildii?	agregas al gremio?
+mogę dołączyć?	¿puedo unirme?
 przyjmiecie mnie do gildii?	me aceptáis en el gremio?
+chętnie dołączę do gildii, dodasz?	me uniría encantado al gremio, ¿me añades?
+jak co to ja się piszę, dodasz?	si quieres me apunto, ¿me añades?
 nie mam gildii	no tengo gremio
 szukam gildii	busco gremio
 jestem bez gildii	estoy sin gremio
 akurat nie mam gildii	justo no tengo gremio
+szukam jakiejś gildii	busco algún gremio
 moja gildia jest martwa	mi gremio está muerto
 w mojej gildii nikogo nie ma	en mi gremio no hay nadie
 moja gildia nie gra	mi gremio no juega
+mam słabą gildię, chcę zmienić	tengo un gremio flojo, quiero cambiar
 u mnie w gildii pusto	mi gremio está vacío
+przecież nie masz gildii xd	pero si no tienes gremio xd
+a ty masz w ogóle gildię? :D	¿tú tienes siquiera gremio? :D
+najpierw załóż gildię xd	primero crea un gremio xd
+do jakiej gildii, przecież nie masz :D	¿a qué gremio, si no tienes? :D
 ale ty nie masz gildii xd	pero si tú no tienes gremio xd
+czekam $WHERE, będę tam 5 minut	espero $WHERE, estaré allí 5 minutos
+jestem już $WHERE, zaproś mnie jak będziesz	ya estoy $WHERE, invítame cuando llegues
+stoję $WHERE, czekam 5 min	estoy $WHERE, espero 5 min
+czekam na ciebie $WHERE, mam jakieś 5 minut	te espero $WHERE, tengo unos 5 minutos
 jestem $WHERE, daj zaproszenie do gildii	estoy $WHERE, manda invitación al gremio
+będę $WHERE przez 5 minut, wpadnij i zaproś	estaré $WHERE 5 minutos, pásate e invita
+czekam $WHERE. 5 minut, potem muszę lecieć	espero $WHERE. 5 minutos, luego tengo que irme
+już idę, poczekam $WHERE 5 minut	ya voy, esperaré $WHERE 5 minutos
+już biegnę, będę czekał $WHERE	ya corro, esperaré $WHERE
+zaraz będę $WHERE, zaproś mnie tam	enseguida estoy $WHERE, invítame allí
+lecę, czekam $WHERE 5 min	voy volando, espero $WHERE 5 min
 czekam $WHERE	espero $WHERE
+stoję $WHERE :)	estoy $WHERE :)
+jestem $WHERE, zaproś mnie	estoy $WHERE, invítame
+przecież już czekam $WHERE :)	pero si ya estoy esperando $WHERE :)
+już tu stoję, $WHERE	ya estoy aquí, $WHERE
 czekam czekam, $WHERE	espero espero, $WHERE
 jestem $WHERE, daj zaproszenie	estoy $WHERE, manda la invitación
+jasne, powodzenia z rekrutacją	claro, suerte con el reclutamiento
 dobra, nara	vale, chao
+luz, może innym razem	tranqui, quizá otro día
 ok, szkoda	ok, qué pena
 spoko, powodzenia	vale, suerte
 rozumiem, nara	entiendo, chao
+dzięki za zaproszenie!	¡gracias por la invitación!
+dzięki, jestem :)	gracias, ya estoy :)
+super, dzięki!	¡genial, gracias!
+dzięki za gildię	gracias por el gremio
+jestem w gildii, dzięki :)	estoy en el gremio, gracias :)
+dzięx, to do zobaczenia	gracias, nos vemos
+dzięki! jakby co pisz	¡gracias! si algo escríbeme
+czekałem 5 minut $WHERE, ale muszę już iść	esperé 5 minutos $WHERE, pero tengo que irme
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	no recibí invitación, sigo, no tengo más tiempo
+czekałem, ale nikt nie przyszedł. muszę już lecieć	esperé, pero no vino nadie. tengo que irme
+dobra, czekałem, ale już nie mam czasu. nara	vale, esperé, pero ya no tengo tiempo. chao
+sorki, czekałem $WHERE, ale muszę już iść	sorry, esperé $WHERE, pero tengo que irme
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	bueno, esperé 5 minutos. tengo que irme, si algo escríbeme
+czekałem i czekałem, ale muszę już iść. może innym razem	esperé y esperé, pero tengo que irme. quizá otro día
+nie mam już czasu czekać, lecę. jakby co pisz	ya no tengo tiempo para esperar, me voy. si algo escríbeme
+sorki, ktoś mnie już wziął do gildii	sorry, alguien ya me llevó a su gremio
+sorry, już mam gildię, nieaktualne	sorry, ya tengo gremio, ya no vale
+już jestem w innej gildii, sorki	ya estoy en otro gremio, sorry
 {1}Czekam na zaproszenie do gildii od {2}	{1}Espero la invitación al gremio de {2}
 {1}Waiting for {2}'s guild invitation	{1}Espero la invitación al gremio de {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Gremio] Ningún bot del gremio iba hacia ti.

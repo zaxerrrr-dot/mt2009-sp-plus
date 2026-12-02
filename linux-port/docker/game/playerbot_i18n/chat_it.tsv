@@ -2661,11 +2661,29 @@ ready timeout	tempo di prontezza scaduto
 accept refused	accettazione rifiutata
 {1}Czekam na {2} pod wejsciem	{1}Aspetto {2} all'ingresso
 {1}Waiting for {2} at the entrance	{1}Aspetto {2} all'ingresso
+bibliotekę wiedzy	Biblioteca della Conoscenza
+wieżę demonów	Torre dei Demoni
+wieży demonów	Torre dei Demoni
+wzgórze wukonga	Collina di Wukong
+wzgórza wukonga	Collina di Wukong
+czyściec ognia	Purgatorio di Fuoco
+czyśćca ognia	Purgatorio di Fuoco
 ruiny skorpiona	rovine dello scorpione
 ruin skorpiona	rovine dello scorpione
+katakumby diabła	Catacombe del Diavolo
+lodową krainę	Terra di Ghiaccio
 lodowej krainy	terra del ghiaccio
+leża smoka	Tana del Drago
+starożytną dżunglę	Giungla Antica
 ruiny atlantydy	rovine di atlantide
 ruin atlantydy	rovine di atlantide
+łatwe małpy	scimmie facili
+dung małp	dung delle scimmie
+lochu małp	dungeon delle scimmie
+średnie małpy	scimmie medie
+trudne małpy	scimmie difficili
+loch pająków	dungeon dei ragni
+lochu pająków	dungeon dei ragni
 wieza demonow	torre dei demoni
 jak najbardziej	assolutamente
 pewnie ze	certo che
@@ -2708,22 +2726,30 @@ wojownik body	guerriero body
 woj body	war body
 wojo body	guerri body
 body woj	body war
+wojownik ciało	guerriero corpo
 wojownik na body	guerriero a body
 warrior body	warrior body
 wojownik mental	guerriero mental
 woj mental	war mental
 wojo mental	guerri mental
 mental woj	mental war
+wojownik umysł	guerriero mentale
 wojownik na mentalu	guerriero a mental
 ninja sztylet	ninja pugnale
 ninja sztylety	ninja pugnali
 ninja dagger	ninja dagger
 ninja skryto	ninja furtivo
 ninja na sztyletach	ninja a pugnali
+ninja łuk	ninja arco
+ninja łucznik	ninja arciere
+ninja z łukiem	ninja con arco
 ninja archer	ninja archer
+łuk ninja	arco ninja
 sura wp	sura am
+sura broń	sura arma
 surka wp	sura arma magica
 wp sura	am sura
+sura magiczna broń	sura arma magica
 sura na wp	sura ad am
 sura bm	sura mn
 sura czarna magia	sura magia nera
@@ -2743,6 +2769,7 @@ szamanka heal	sciamana heal
 szaman od leczenia	sciamano da cura
 heal szaman	heal sciamano
 szaman lecz	sciamano curatore
+Cześć $NICK	Ciao $NICK
 Siema $NICK	Ciao $NICK
 Hej $NICK	Ehi $NICK
 Elo $NICK	Ciaoo $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	sono livello $LVL e sono $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	sono $CLS al $LVL lvl
+mogę iść z tobą	posso venire con te
+mogę iść na $NA	posso venire a $NA
+chętnie pójdę	ci vengo volentieri
+ja się piszę	ci sto
+piszę się na $NA	ci sto per $NA
+mogę się dołączyć	posso unirmi
+weź mnie	prendimi con te
+wbiję z tobą	entro con te
+też chciałem iść na $NA	volevo andare anch'io a $NA
+szukasz jeszcze kogoś? ja mogę	cerchi ancora qualcuno? io posso
+pomogę ci na $NA	ti aiuto a $NA
+akurat nic nie robię, mogę iść	al momento non faccio nulla, posso venire
+mam czas, mogę iść	ho tempo, posso venire
+jestem chętny	sono disponibile
+idę z tobą jak chcesz	vengo con te se vuoi
+mogę wbić na $NA	posso entrare a $NA
+chętnie wpadnę na $NA	passo volentieri a $NA
+mogę przyjść?	posso venire?
+to jak, przyjść pod wejście?	allora, vengo all'ingresso?
 co ty na to?	che ne dici?
+lecieć pod wejście?	volo all'ingresso?
+weźmiesz mnie?	mi prendi?
+mam przyjść?	vengo?
+przyjść pod wejście do $GEN?	vengo all'ingresso di $GEN?
+mogę wpaść?	posso passare?
 $G, na jaki dung idziesz? $S	$G, in che dungeon vai? $S
+a gdzie dokładnie? mogę iść, $S	e dove esattamente? posso venire, $S
+$G, mogę iść, tylko na jaki dung?	$G, posso venire, ma in che dung?
+na co idziesz? $S, mogę się dołączyć	dove vai? $S, posso unirmi
 jaki dung? jak co to $S	che dungeon? in caso $S
+$S, ja chętnie, tylko powiedz gdzie	$S, io volentieri, dimmi solo dove
 $G, a jaki dung? $S	$G, e che dungeon? $S
+gdzie idziesz? mogę z tobą, $S	dove vai? posso venire con te, $S
 na jaki loch? $S, mam czas	che dungeon? $S, ho tempo
+$NA? spoko, mogę iść. przyjść?	$NA? ok, posso venire. vengo?
+ok, $NA mi pasuje. przyjść pod wejście?	ok, $NA mi va bene. vengo all'ingresso?
+dobra, na $NA mogę. lecieć?	ok, a $NA posso. volo?
+$NA? jasne, wbić?	$NA? certo, entro?
+git, $NA to dobry pomysł. mam przyjść?	bene, $NA è una buona idea. vengo?
+spoko, na $NA pójdę. dawać?	ok, a $NA ci vado. diamo il via?
+na $NA mam za mały lvl, sorki	per $NA ho un lvl troppo basso, scusa
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA? troppo alto per me, sono solo $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ehh per $NA sono ancora troppo debole, scusa
+tam mnie zabiją xd mam $LVL, sorki	lì mi ammazzano xd ho $LVL, scusa
+na $NA to ja już za wysoki lvl xd sorki	per $NA ho già un lvl troppo alto xd scusa
 $NA to dla mnie za nisko, mam $LVL	$NA è troppo basso per me, sono $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	lì non c'è più niente per me, ho $LVL, scusa
+tam nie dam rady dotrzeć, sorki	non riesco ad arrivarci, scusa
+tam nie wbiję, sorki	lì non entro, scusa
+tam nie mogę iść, sorki	lì non posso andare, scusa
 ale na jaki dung?	ma che dungeon?
 spoko, tylko gdzie? na jaki dung?	ok, ma dove? che dungeon?
 ok, ale gdzie idziemy?	ok, ma dove andiamo?
 dobra, a jaki loch?	ok, e che dungeon?
 no ok, ale na co? :D	va bene, ma per cosa? :D
+Czekam pod wejściem, będę tutaj 5 minut	Aspetto all'ingresso, resto qui 5 minuti
+jestem już pod wejściem do $GEN, czekam 5 min	sono già all'ingresso di $GEN, aspetto 5 min
+stoję przy wejściu, daj pt jak będziesz	sono all'ingresso, dammi il pt quando arrivi
+jestem na miejscu, poczekam jakieś 5 minut	sono qui, aspetto circa 5 minuti
+już jestem pod wejściem, zaproś mnie do grupy	sono già all'ingresso, invitami nel gruppo
+czekam przy wejściu do $GEN, mam 5 min	aspetto all'ingresso di $GEN, ho 5 min
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	sono all'ingresso di $GEN, mandami l'invito al pt, aspetto 5 minuti
+dotarłem, czekam pod wejściem jakieś 5 minut	sono arrivato, aspetto all'ingresso circa 5 minuti
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	sono all'ingresso di $GEN. aspetto 5 minuti, poi vado
+na miejscu :) zaproś do pt, będę tu 5 min	sono qui :) invitami nel pt, resto qui 5 min
+jestem przy wejściu, daj pt. czekam 5 minut	sono all'ingresso, dammi il pt. aspetto 5 minuti
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	sono già all'ingresso di $GEN, ti aspetto circa 5 minuti
+już idę pod wejście, poczekam tam 5 minut	sto già andando all'ingresso, aspetto lì 5 minuti
+lecę pod wejście do $GEN, będę czekał 5 min	volo all'ingresso di $GEN, aspetto 5 min
+idę pod wejście, zaproś do pt jak będziesz	vado all'ingresso, invitami nel pt quando arrivi
+zaraz będę pod wejściem, poczekam 5 minut	sono all'ingresso tra poco, aspetto 5 minuti
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	corro all'ingresso di $GEN, aspetto lì circa 5 min
+przecież już czekam pod wejściem :)	ma sto già aspettando all'ingresso :)
+już tu stoję, zaproś do pt	sono già qui, invitami nel pt
+jestem pod wejściem do $GEN, czekam na ciebie	sono all'ingresso di $GEN, ti aspetto
 czekam czekam, daj pt	aspetto aspetto, dammi la pt
+no jestem już, zaproś mnie	eccomi, invitami
+kurde, nie dam rady teraz przyjść, sorki	cavolo, ora non riesco a venire, scusa
+sorki, coś mi wypadło, nie przyjdę	scusa, mi è saltato fuori un impegno, non vengo
+ehh nie mogę się teraz ruszyć, sorry	ehh ora non posso muovermi, scusa
 jednak nie dam rady, sorki :(	alla fine non ce la faccio, scusa :(
+nie wyjdzie, sorki, może innym razem	non si può, scusa, magari un'altra volta
+sorki, już jestem zajęty, nie dam rady	scusa, sono già impegnato, non posso
+eh, już gdzieś indziej lecę, sorki	eh, sto già andando altrove, scusa
+za późno, już robię coś innego, sorki	troppo tardi, sto già facendo altro, scusa
+sorry, już nieaktualne, zajęłem się czymś innym	scusa, non vale più, mi sono messo a fare altro
 ok, spoko	ok, tranquillo
 jasne, powodzenia	certo, in bocca al lupo
 dobra, to nara	ok, ciao
+ok, miłego dunga	ok, buon dung
 luz, gl	tranquillo, gl
+rozumiem, może następnym razem	capito, magari la prossima volta
 spoko, powodzenia :)	ok, buona fortuna :)
 ok, gl	ok, gl
 dobra, to innym razem	ok, un'altra volta
 ok to nara	ok allora ciao
 spoko, udanego dropu	ok, buon drop
+jasne, baw się dobrze	certo, divertiti
 okej, powodzenia na $NA	ok, buona fortuna in $NA
+ok, to lecę dalej	ok, allora proseguo
+dobra, wracam expić	ok, torno a farmare exp
 spoko, to spadam	ok, vado
 ok, nara :)	ok, ciao :)
 jasne, to wracam do swoich spraw	certo, torno alle mie cose
+szkoda, no to lecę	peccato, allora vado
 dobra, jakby co pisz	ok, in caso scrivi
+nie doczekałem się, lecę dalej	non ti ho aspettato oltre, vado avanti
+czekałem 5 minut, nikt nie przyszedł, wracam expić	ho aspettato 5 minuti, non è venuto nessuno, torno a farmare exp
+dobra, nie ma cię, to spadam	ok, non ci sei, quindi vado
+ehh nie doczekałem się, nara	ehh non ti ho aspettato oltre, ciao
+5 minut minęło, lecę dalej, jakby co pisz	sono passati 5 minuti, vado avanti, se serve scrivimi
+nie przyszedłeś, więc wracam na exp	non sei venuto, quindi torno a farmare exp
+no nic, nie doczekałem się. powodzenia	vabbè, non ti ho aspettato. in bocca al lupo
+muszę lecieć, czekałem dość długo	devo andare, ho aspettato abbastanza
 nikogo nie ma, wracam do swoich spraw	non c'è nessuno, torno alle mie cose
+czekałem pod wejściem do $GEN, ale nic. lecę	ho aspettato all'ingresso di $GEN, ma niente. vado
+dzięki za pt, prowadź	grazie per il pt, guida tu
 ok jestem w pt, idziemy	ok sono in pt, andiamo
+dzięki, to lecimy	grazie, allora andiamo
 git, idziemy	ottimo, andiamo
+jestem, prowadź	sono qui, guida tu
 ok, wchodzimy?	ok, entriamo?
+sorki, musiałem odejść, coś mi wypadło	scusa, sono dovuto andare, mi è capitato un impegno
+sorry, muszę lecieć, pilna sprawa	scusa, devo andare, faccenda urgente
+wybacz, musiałem się zwinąć, może innym razem	perdona, ho dovuto levarmi, magari un'altra volta
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	cerco pt per $NA lvl $MIN-$MAX, chi ci sta?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	raccolgo squadra per $NA, chi ci sta? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	pt per $NA, cerco ancora $NEED, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	chi per $NA? raccolgo party $MIN-$MAX, scrivete
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED per $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	vado a $NA, mancano ancora persone, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	facciamo $NA? raccolgo squadra, entriamo tra 2 min
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - faccio pt, chi è $MIN-$MAX scriva
 szukam ludzi na $NA, jestem $CLS $LVL	cerco gente per $NA, sono $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	entriamo in $NA, chi viene? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	squadra per $NA, ritrovo all'ingresso di $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	qualcuno per $NA? $MIN-$MAX, entriamo subito
+zbieram skład na $NA, wolnych miejsc: $NEED	raccolgo la squadra per $NA, posti liberi: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	pt per $NA $MIN-$MAX, chiamo i volontari
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF pt per $NA, lvl $MIN-$MAX, ritrovo all'ingresso
 szukam jeszcze $NEED do pt na $NA, kto wbija?	cerco ancora $NEED per la pt in $NA, chi entra?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA chi viene? $MIN-$MAX lvl, raduno
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	vado a $NA con la squadra, c'è ancora posto ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	serve uno sciamano per $NA, gli altri sono ben accetti ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	faccio pt per $NA, cerco sciamano e dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - manca uno sciamano e $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	vengo io, $LVL $CLS
 jestem, $CLS $LVL	ci sono, $CLS $LVL
+mogę iść	posso venire
 zapisz mnie	segnami
+lecę pod wejście	volo all'ingresso
 ja, $LVL lvl	io, $LVL lvl
+dawaj, idę	dai, vengo
 ja ja	io io
+piszę się	ci sto
 ja na $NA	io per $NA
+jestem chętny, $CLS	sono disponibile, $CLS
 ja, $CLS	io, $CLS
+idę z wami	vengo con voi
+biorę się, $LVL	ci sto, $LVL
 ja, czekajcie	io, aspettate
 o, ja wbijam	oh, entro io
+ja mogę, $LVL $CLS	io posso, $LVL $CLS
+ja, już lecę	io, arrivo subito
+mamy skład, wchodzimy na $NA	abbiamo la squadra, entriamo a $NA
 komplet, idziemy	al completo, andiamo
+wbijamy, dzięki za zgłoszenia	entriamo, grazie per le adesioni
+pt pełne, wchodzimy	pt pieno, entriamo
+ok, skład jest, wchodzimy do $GEN	ok, la squadra c'è, entriamo a $GEN
 zamykam zapisy, idziemy na $NA	chiudo le iscrizioni, andiamo in $NA
+dzięki, mamy ekipę na $NA	grazie, abbiamo la squadra per $NA
 jest ekipa, lecimy	squadra pronta, via
+wchodzimy, kto nie zdążył ten następnym razem	entriamo, chi non ha fatto in tempo, alla prossima
+nikt nie przyszedł, rozwiązuję pt	non è venuto nessuno, sciolgo il pt
+nie zebrało się, może później	non si è formato nulla, magari più tardi
+za mało ludzi na $NA, odpuszczam	troppa poca gente per $NA, lascio perdere
+rozwiązuję ekipę, sorki	sciolgo la squadra, scusate
+nic z tego, nie ma chętnych na $NA	niente, non ci sono volontari per $NA
+dobra, nie ma składu, innym razem	ok, niente squadra, un'altra volta
+$NA odpada, za mało osób	$NA salta, troppa poca gente
+sorki ludzie, nie uzbierałem pt	scusate ragazzi, non sono riuscito a fare il pt
+nie ma kompletu, rozwiązuje	non è completo, sciolgo
+zrobiliśmy $NA w $TIME min, dzięki ekipa	abbiamo fatto $NA in $TIME min, grazie squadra
+gg, zaliczyliśmy $NA	gg, abbiamo completato $NA
 gg wp, $NA za nami ($TIME min)	gg wp, $NA fatto ($TIME min)
+dzięki za $NA, dobra ekipa	grazie per $NA, bella squadra
+koniec, $NA przeszliśmy, dzięki wszystkim	finito, abbiamo passato $NA, grazie a tutti
 gg, $TIME minut na $NA	gg, $TIME minuti per $NA
+przeszliśmy $NA, dzięki pt	abbiamo passato $NA, grazie pt
 gg ez, $NA w $TIME min	gg ez, $NA in $TIME min
+dobra robota, $NA przeszliśmy	bel lavoro, abbiamo passato $NA
+nie daliśmy rady na $NA, następnym razem	non ce l'abbiamo fatta a $NA, la prossima volta
+wywaliło nas z $GEN, słabo	ci hanno sbattuto fuori da $GEN, male
+$NA nie przeszliśmy, trzeba podexpić	$NA non l'abbiamo passato, serve più exp
+eh, nie dało rady na $NA dzisiaj	eh, oggi non è andata a $NA
+nie wyszło na $NA, sorki ekipa	non è andata a $NA, scusate squadra
+padliśmy na $NA, następnym razem lepiej	siamo morti a $NA, la prossima volta meglio
 stone dagger	pugnale di pietra
 backup weapon	arma di riserva
 backup armor	armatura di riserva
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Isole su questo 
 nie trwa	non in corso
 {1} przyjmuje zaproszenie do gildii {2}.	{1} accetta l'invito nella gilda {2}.
 handlarzu zbrojami	armaiolo
+handlarzu zbroją	al mercante di armature
 sklepie ze zbrojami	emporio di armature
+handlarce różności	alla venditrice di cianfrusaglie
+sklepie z różnościami	al negozio di cianfrusaglie
+handlarzu bronią	al mercante di armi
+sklepie z bronią	al negozio di armi
 starszej pani	anziana signora
 starej kobiecie	anziana
+babci od resetów	alla nonna dei reset
 przy tobie	vicino a te
 obok ciebie	accanto a te
+koło ciebie	vicino a te
 tam gdzie stoisz	lì dove stai
 w M1 przy $NPC	in M1 vicino all'$NPC
 przy $NPC w M1	vicino all'$NPC in M1
@@ -2915,27 +3091,74 @@ na CH{1}	su CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	mi aggiungi alla gilda?
 przyjmiesz mnie do gildii?	mi prendi in gilda?
+weźmiesz mnie do gildii?	mi prendi nella gilda?
 dodasz mnie?	mi aggiungi?
 przyjmiesz mnie?	mi prendi?
+jest jeszcze miejsce? chętnie dołączę	c'è ancora posto? mi unirei volentieri
+mogę do ciebie do gildii?	posso entrare nella tua gilda?
+szukasz jeszcze? chętnie wbiję do gildii	cerchi ancora? entro volentieri in gilda
 dodasz do gildii?	aggiungi in gilda?
+mogę dołączyć?	posso unirmi?
 przyjmiecie mnie do gildii?	mi prendete in gilda?
+chętnie dołączę do gildii, dodasz?	mi unirei volentieri alla gilda, mi aggiungi?
+jak co to ja się piszę, dodasz?	se vuoi ci sto, mi aggiungi?
 nie mam gildii	non ho una gilda
 szukam gildii	cerco gilda
 jestem bez gildii	sono senza gilda
 akurat nie mam gildii	al momento non ho gilda
+szukam jakiejś gildii	cerco una gilda
 moja gildia jest martwa	la mia gilda è morta
 w mojej gildii nikogo nie ma	nella mia gilda non c'è nessuno
 moja gildia nie gra	la mia gilda non gioca
+mam słabą gildię, chcę zmienić	ho una gilda scarsa, voglio cambiare
 u mnie w gildii pusto	nella mia gilda è vuoto
+przecież nie masz gildii xd	ma se non hai una gilda xd
+a ty masz w ogóle gildię? :D	ma hai una gilda, almeno? :D
+najpierw załóż gildię xd	prima crea una gilda xd
+do jakiej gildii, przecież nie masz :D	a quale gilda, se non ce l'hai? :D
 ale ty nie masz gildii xd	ma tu non hai una gilda xd
+czekam $WHERE, będę tam 5 minut	aspetto $WHERE, resto lì 5 minuti
+jestem już $WHERE, zaproś mnie jak będziesz	sono già $WHERE, invitami quando arrivi
+stoję $WHERE, czekam 5 min	sto $WHERE, aspetto 5 min
+czekam na ciebie $WHERE, mam jakieś 5 minut	ti aspetto $WHERE, ho circa 5 minuti
 jestem $WHERE, daj zaproszenie do gildii	sono $WHERE, mandami l'invito alla gilda
+będę $WHERE przez 5 minut, wpadnij i zaproś	resto $WHERE 5 minuti, passa e invita
+czekam $WHERE. 5 minut, potem muszę lecieć	aspetto $WHERE. 5 minuti, poi devo andare
+już idę, poczekam $WHERE 5 minut	arrivo, aspetto $WHERE 5 minuti
+już biegnę, będę czekał $WHERE	corro, aspetto $WHERE
+zaraz będę $WHERE, zaproś mnie tam	sono $WHERE tra poco, invitami lì
+lecę, czekam $WHERE 5 min	volo, aspetto $WHERE 5 min
 czekam $WHERE	aspetto $WHERE
+stoję $WHERE :)	sto $WHERE :)
+jestem $WHERE, zaproś mnie	sono $WHERE, invitami
+przecież już czekam $WHERE :)	ma sto già aspettando $WHERE :)
+już tu stoję, $WHERE	sono già qui, $WHERE
 czekam czekam, $WHERE	aspetto aspetto, $WHERE
 jestem $WHERE, daj zaproszenie	sono $WHERE, manda l'invito
+jasne, powodzenia z rekrutacją	certo, in bocca al lupo col reclutamento
 dobra, nara	ok, ciao
+luz, może innym razem	tranquillo, magari un'altra volta
 ok, szkoda	ok, peccato
 spoko, powodzenia	ok, in bocca al lupo
 rozumiem, nara	capisco, ciao
+dzięki za zaproszenie!	grazie per l'invito!
+dzięki, jestem :)	grazie, eccomi :)
+super, dzięki!	ottimo, grazie!
+dzięki za gildię	grazie per la gilda
+jestem w gildii, dzięki :)	sono in gilda, grazie :)
+dzięx, to do zobaczenia	grazie, a dopo
+dzięki! jakby co pisz	grazie! se serve scrivimi
+czekałem 5 minut $WHERE, ale muszę już iść	ho aspettato 5 minuti $WHERE, ma devo andare
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	non ho ricevuto l'invito, vado avanti, non ho più tempo
+czekałem, ale nikt nie przyszedł. muszę już lecieć	ho aspettato, ma non è venuto nessuno. devo andare
+dobra, czekałem, ale już nie mam czasu. nara	ok, ho aspettato, ma non ho più tempo. ciao
+sorki, czekałem $WHERE, ale muszę już iść	scusa, ho aspettato $WHERE, ma devo andare
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	vabbè, ho aspettato 5 minuti. devo andare, se serve scrivimi
+czekałem i czekałem, ale muszę już iść. może innym razem	ho aspettato e aspettato, ma devo andare. magari un'altra volta
+nie mam już czasu czekać, lecę. jakby co pisz	non ho più tempo di aspettare, vado. se serve scrivimi
+sorki, ktoś mnie już wziął do gildii	scusa, qualcuno mi ha già preso in gilda
+sorry, już mam gildię, nieaktualne	scusa, ho già una gilda, non vale più
+już jestem w innej gildii, sorki	sono già in un'altra gilda, scusa
 {1}Czekam na zaproszenie do gildii od {2}	{1}Aspetto l'invito in gilda da {2}
 {1}Waiting for {2}'s guild invitation	{1}Aspetto l'invito in gilda da {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Gilda] Nessun bot della gilda stava venendo da te.

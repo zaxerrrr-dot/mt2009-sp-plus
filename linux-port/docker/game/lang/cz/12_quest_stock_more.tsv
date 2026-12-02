@@ -1,0 +1,933 @@
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>cz (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
+ Wymagane Punkty Rangi: %d	 Požadované body hodnosti: %d
+ Wymagane Punkty Rangi: %d -> %d	 Požadované body hodnosti: %d -> %d
+%d dni i %d godzin	%d dní a %d hodin
+%d dni, %d godzin i %d minut	%d dní, %d hodin a %d minut
+%s[ENTER]Mam Kawał Lodu na Bingsu dla Taurean.[ENTER]Zanieś go do Octavio. 	%s[ENTER]Máš kus ledu na bingsu pro Taureana.[ENTER]Odnes ho Octaviovi. 
+* Czujesz się obserwowany. *	* Máš pocit, že tě někdo sleduje. *
+* Ktoś inny rozpoczął tę misję. Zaczekaj. *	* Tento úkol už začal někdo jiný. Počkej. *
+** Uriel łączy składniki, tworząc amulet. **	** Uriel míchá přísady a vytváří amulet. **
+- %s (pozostało %d z %d)	- %s (zbývá %d z %d)
+- 5 szt. Materiał Rzemieślniczy (zdobędziesz od Dozorcy)	- 5 ks řemeslného materiálu (získáš od Správce)
+- Czas na wykonanie zadania: 10 minut[ENTER]- Do docelowego miejsca musisz dotrzeć pieszo	- Čas na splnění úkolu: 10 minut[ENTER]- Na místo určení musíš dojít pěšky
+- Doświadczenie: %d%% wymaganego doś. na poziomie %d.	- Zkušenosti: %d%% potřebných zkušeností na úrovni %d.
+- Medal Konny	- Koňská medaile
+- Octavio da ci skórę, jeśli mu przyniesiesz[ENTER]żółć z niedźwiedzi. 	- Octavio ti dá kůži, když mu přineseš[ENTER]žluč z medvědů. 
+- Przedmiot: %s	- Předmět: %s
+- Uriel da Ci Rudę Żelaza, jeśli przyniesiesz mu[ENTER]Książkę od Dzikich Psów. 	- Uriel ti dá železnou rudu, když mu přineseš[ENTER]knihu od divokých psů. 
+- Yonah da ci węgiel, jeśli przyniesiesz mu glinę.[ENTER]Musisz zapolować za to na Czerwone Dziki. 	- Yonah ti dá uhlí, když mu přineseš hlínu.[ENTER]Musíš na ni jít lovit červená divoká prasata. 
+... porażka? Nie, wie wierzę. Nie poddawaj się[ENTER]tak szybko. Spróbuj ponownie, a tym razem na[ENTER]pewno sobie z nim poradzisz! 	... porážka? Ne, tomu nevěřím. Nevzdávej se[ENTER]tak rychle. Zkus to znovu a tentokrát[ENTER]ho určitě porazíš! 
+1 poziom - Zwykły Koń 	1. úroveň - Obyčejný kůň 
+11 poziom - Koń Bojowy	11. úroveň - Bojový kůň
+21 poziom - Koń Militarny	21. úroveň - Vojenský kůň
+@Kupie/Sprzedam FMS	@Koupím/Prodám FMS
+A niech to, coś poszło nie tak.[ENTER]Wybacz, poziom kilofu został zredukowany, a punkty wyzerowane. Przepraszam... 	Ale ne, něco se pokazilo.[ENTER]Odpusť, úroveň krumpáče se snížila a jeho body se vynulovaly. Omlouvám se... 
+A teraz znikaj stąd! Muszę oczyścić Futra. 	A teď zmiz! Musím vyčistit kožešiny. 
+A więc chcesz Kulę Polimorfii? Aby wykonać kulę,[ENTER]potrzebuję 150 000 Yang oraz %s szt.[ENTER]następujących materiałów: 	Takže chceš Kouli proměny? Abych ji vytvořil,[ENTER]potřebuji 150 000 Yang a %s ks[ENTER]těchto materiálů: 
+A więc, nie byli w stanie osiągnąć celu w Smoczej[ENTER]Dolinie. Hm... Pustynia Yongbi? Zazwyczaj trudno[ENTER]spotkać tam jakichś ludzi, a wiele obszarów w[ENTER]tamtej okolicy nie zostało jeszcze przebadanych.[ENTER]Jednak to bardzo skomplikowane. Gdzie dokładnie[ENTER]jest obszar, o którym oni mówią? Zgaduję, że[ENTER]chodzi o Loch Małp Jungsun Dong. To głęboka[ENTER]jaskinia, w której na pewno można zgromadzić[ENTER]bardzo dużo negatywnej energii. 	Takže se jim v Dračím údolí nepodařilo dosáhnout[ENTER]cíle. Hm... Poušť Yongbi? Málokdy tam[ENTER]někoho potkáš a mnoho oblastí v okolí ještě[ENTER]nebylo prozkoumáno. Ale je to všechno[ENTER]hodně složité. Kde přesně je ta oblast,[ENTER]o které mluví? Hádám, že myslí[ENTER]Opičí kobku Jungsun Dong. Je to hluboká jeskyně,[ENTER]kde se jistě dá nashromáždit[ENTER]velké množství negativní energie. 
+Aaa, świetnie! Udało ci się znaleźć dziesięć[ENTER]Odłamków Smoczego Kamienia. Poczekaj chwilkę.[ENTER]...[ENTER]Udało się! Niesamowite... w wyniku transmutacji[ENTER]powstało Cor Draconis, kryształowe smocze serce,[ENTER]które otula smoczy kamień.[ENTER]Musisz wpierw rozbić, aby się przekonać, jaki[ENTER]znajduje się w środku kamień. Natychmiast[ENTER]zostanie on dodany do ekwipunku alchemii Smoczych[ENTER]Kamieni.[ENTER]Pamiętaj, że Smocze Kamienie można uszlachetniać. 	Aha, výborně! Podařilo se ti najít deset[ENTER]střepů dračího kamene. Chvilku počkej.[ENTER]...[ENTER]Povedlo se! Neuvěřitelné... transmutací[ENTER]vzniklo Cor Draconis, krystalové dračí srdce,[ENTER]které obaluje dračí kámen.[ENTER]Musíš ho nejdřív rozbít, abys zjistil, jaký[ENTER]kámen se uvnitř skrývá. Hned bude přidán[ENTER]do inventáře alchymie dračích kamenů.[ENTER]Pamatuj, že dračí[ENTER]kameny lze zdokonalovat. 
+Aby przedłużyć czas trwania tej mikstury o %d%%, będę potrzebował %d szt. Magicznego Pyłu oraz %s Yang. Czy zgadzasz się na to?	Abych prodloužil trvání tohoto lektvaru o %d%%, budu potřebovat %d ks magického prachu a %s Yang. Souhlasíš?
+Aby przerwać klątwę Małp, musisz zjeść Zioło z Lochu Małp.	Abys zlomil opičí kletbu, musíš sníst bylinu z Opičí kobky.
+Aby trenować, udaj się do stajennego w %s (M1). 	Pro trénink zajdi ke stájníkovi v %s (M1). 
+Aby wykupić tą działkę, poziom gildii musi[ENTER]wynosić powyżej %s.[ENTER]Cena wynosi %s Yang.	Aby sis koupil tento pozemek, musí být úroveň[ENTER]cechu vyšší než %s.[ENTER]Cena je %s Yang.
+Aby wytwarzać mikstury będziesz potrzebował odpowiednich składników. Listę składników poznasz kiedy przeczytasz recepturę.	K výrobě lektvarů budeš potřebovat správné přísady. Jejich seznam se dozvíš, až si přečteš recept.
+Aby łowić potrzebujesz przede wszystkim wędki. Poza wędką potrzebna będzie przynęta. Im lepsza przynęta tym cenniejsze ryby możesz wyłowić.	K rybaření potřebuješ především prut. Kromě prutu budeš potřebovat i návnadu. Čím lepší návnada, tím cennější ryby můžeš chytit.
+Ach so Gute Arbeit Dank dir konnten wir es so weit bringen Ich habe bereits mit Yon I Walker 20380 gesprochen und überlegt was wir nun tun können Meine Männer werden weiterhin die Lage beobachten und wir werden ach anderen Methoden suchen wie wir die Verbannung vollziehen können Wenn wir eine perfekte Methoe gefunden haben den Rotdrachen zu verbannen werde ich nach dir rufen lassen Gute Arbeit 	Á, dobrá práce. Díky tobě jsme to dotáhli až sem. Už jsem si promluvil s Yon-I-Walkerem (20380) a přemýšleli jsme, co teď udělat. Moji muži budou situaci dál sledovat a my budeme hledat jiné způsoby, jak provést vyhnání. Až najdeme dokonalý způsob, jak vyhnat rudého draka, nechám pro tebe poslat. Dobrá práce! 
+Ach tak. Skoro nie mogą złożyć w ofierze ludzi,[ENTER]zdecydowali się użyć Wężowych Wojowników. Nie[ENTER]mogę powiedzieć, żeby podobał mi się ten nowy[ENTER]sposób myślenia. Źle to się może skończyć...[ENTER]Mimo to musimy podążać za ich śladem. Udaj się do[ENTER]Pustyni i zabij tam parę Wężowych Mieczników oraz[ENTER]Wężowych Łuczników. Kto wie, co jeszcze tam[ENTER]znajdziemy. A propos znalezienia: w tej sakiewce[ENTER]znajdziesz swoje wynagrodzenie! 	Aha. Takže když nemohou obětovat lidi,[ENTER]rozhodli se použít hadí bojovníky. Nemůžu říct,[ENTER]že by se mi tenhle nový vývoj líbil. Skončí to[ENTER]špatně... Přesto musíme jít po jejich stopě.[ENTER]Vydej se na poušť a zabij tam pár hadích[ENTER]šermířů a hadích lučištníků. Kdo ví, co tam[ENTER]ještě najdeme. Mimochodem: tvoje[ENTER]odměna je[ENTER]v tomto váčku! 
+Ach, Kapitan nie da ci nagrody? To nie moja[ENTER]sprawa. A jeśli spróbujesz mnie zdradzić, to[ENTER]możesz zapomnieć o Futrach. Nigdy nie dostaniesz[ENTER]je w swoje ręce! 	Á, kapitán ti odměnu nedá? To není moje[ENTER]věc. A jestli se mě pokusíš zradit, můžeš[ENTER]na kožešiny zapomenout. Nikdy je[ENTER]nedostaneš do rukou! 
+Ach, ten poczciwy Yonah. Martwi się o swoją[ENTER]porcelanę i podejrzewa dzieciaki z wioski. Winne[ENTER]są jednak Kamienie Metin, odkąd zatruły nasz kraj[ENTER]nie są nasze surowce takie jak dawniej. Nawet[ENTER]porcelana stała się bardziej krucha. Jednak Yonah[ENTER]nie chce o tym słyszeć... 	Á, ten dobrý Yonah. Bojí se o svůj[ENTER]porcelán a podezírá vesnické děti. Ale za všechno[ENTER]můžou kameny Metin - od té doby, co otrávily naši[ENTER]zemi, nejsou naše suroviny jako dřív. Dokonce[ENTER]i porcelán se stal křehčím. Ale Yonah[ENTER]o tom nechce ani slyšet... 
+Ah so wie ich es erwartet hatte Das ist höchst bemerkenswert Ich werde dieses Papier etwas näher untersuchen Ruhe dich solange aus 	Aha, přesně jak jsem čekal! To je nanejvýš pozoruhodné. Ten papír prozkoumám trochu podrobněji. Zatím si odpočiň. 
+Ah willkommen Du hast das Reine Lumen bei dir Phantastisch 	Á, vítej! Máš u sebe čisté lumen? Fantastické! 
+Ah! Bym zapomniał, mam dla Ciebie mały prezent.	Ach! Skoro bych zapomněl, mám pro tebe malý dárek.
+Ah, doskonały okaz. Jeszcze tylko %s sztuk! 	Á, výborný kus. Ještě %s ks! 
+Aha... Pieczęć Wielkich Smoków. Wydaje mi się, że[ENTER]twierdza, którą odkryliśmy jest legendarną[ENTER]Twierdzą Czerwonego Smoka! Podobno uwięziony jest[ENTER]tam jeden ze smoków, którego muszą zabić Wasale[ENTER]Mroku, aby zdobyć Perły Nocy. Proszę, weź tę[ENTER]Przepustkę, ale dobrze ją schowaj. Wkrótce na[ENTER]pewno będziesz ją potrzebować... 	Aha... Pečeť velkých draků. Zdá se mi, že[ENTER]pevnost, kterou jsme objevili, je legendární[ENTER]Pevnost červeného draka! Prý je tam uvězněn[ENTER]jeden z draků, kterého musí zabít vazalové[ENTER]temnoty, aby získali perly noci. Tady, vezmi si tuto[ENTER]propustku, ale dobře ji schovej. Brzy[ENTER]ji určitě budeš potřebovat... 
+Aktywny loch: %s	Aktivní kobka: %s
+Ale jeśli wkrótce się porządnie nie wyśpię to[ENTER]niedługo zwariuje. Wygląda na to, że muszę...[ENTER]Ale pamiętaj, to co ci teraz powiem przeznaczone[ENTER]jest tylko dla ciebie. Każdej nocy odwiedzają[ENTER]mnie duchy... to nie jest jeszcze takie[ENTER]straszne... Jestem odpowiedzialny za ich śmierć. 	Ale jestli se brzy pořádně nevyspím,[ENTER]brzy se zblázním. Zdá se, že musím...[ENTER]Ale pamatuj, to, co ti teď řeknu, je[ENTER]určeno jen pro tebe. Každou noc mě navštěvují[ENTER]duchové... to ještě není tak hrozné...[ENTER]Jsem zodpovědný za jejich smrt. 
+Ale pamiętaj o tym, że potrzebuję czasu na[ENTER]analizę. Kolejną Pamiątkę Po Demonie będę mógł[ENTER]zbadać dopiero jutro.	Ale pamatuj, že potřebuji čas na[ENTER]rozbor. Další upomínku na démona budu moci[ENTER]prozkoumat až zítra.
+Ale zapamiętaj jedno… jak ktoś zacznie pytać, nigdy się nie spotkaliśmy. A teraz… hik!… naleję sobie jeszcze trochę sake.	Ale zapamatuj si jedno... jestli se někdo začne vyptávat, nikdy jsme se nepotkali. A teď... škyt!... si naliju ještě trochu sake.
+Analiza Biologa (lv. 10)	Analýza biologa (úr. 10)
+Analiza Biologa (lv. 15)	Analýza biologa (úr. 15)
+Analiza Biologa (lv. 20)	Analýza biologa (úr. 20)
+Analiza Biologa (lv. 25)	Analýza biologa (úr. 25)
+Analiza Biologa (lv. 4)	Analýza biologa (úr. 4)
+Analiza Biologa (lv. 7)	Analýza biologa (úr. 7)
+Anuluj misję.	Zrušit úkol.
+Ariyoung stworzy dla Ciebie Nici, jednak, aby miała czas musisz jej pomóc i zanieść Ubrania dla Ah-Yu.	Ariyoung pro tebe vytvoří nitě, ale aby na to měla čas, musíš jí pomoct a odnést oblečení Ah-Yu.
+Atak +51 	Útok +51 
+Atak +60 	Útok +60 
+Atak Szarych Wilków I 	Útok šedých vlků I 
+Atak Szarych Wilków II 	Útok šedých vlků II 
+Aura erforschen 	Prozkoumat auru 
+Baek-Go chcę sprawdzić Twoje umiejętności alchemiczne. Zapoznaj się z recepturą fioletowej mikstury, którą od niego otrzymałeś, następnie spróbuj wytworzyć tę miksturę otwierając okno wytwarzania u Baek-Go.	Baek-Go chce ověřit tvé alchymistické schopnosti. Prostuduj recept na fialový lektvar, který jsi od něj dostal, a pak se ho pokus vyrobit tak, že otevřeš okno výroby u Baek-Go.
+Baek-Go potrafi przyrządzić lekarstwo na chorobę[ENTER]Zdrajcy Balso. Potrzebuję jednak Zioło z Trudnych[ENTER]Małp. Otrzymasz je od Lorda Małp w Trudnym Lochu[ENTER]Małp. 	Baek-Go umí připravit lék na nemoc[ENTER]zrádce Balsa. Potřebuje ale bylinu z těžkých[ENTER]opic. Získáš ji od opičího lorda v těžké[ENTER]Opičí kobce. 
+Baek-Go powiedział, że tylko ty możesz pomóc oczyścić nasze wody.	Baek-Go řekl, že jen ty můžeš pomoct vyčistit naše vody.
+Baek-Go zwrócił uwagę na magiczny wpływ Kamieni Metin na wody, który może być trudny do rozwiązania konwencjonalnymi metodami. Zasugerował rozmowę z Urielem, który powinien lepiej znać temat Kamieni Metin.	Baek-Go upozornil na magický vliv kamenů Metin na vody, který může být obtížné řešit běžnými metodami. Navrhl, abys promluvil s Urielem, který by měl o kamenech Metin vědět víc.
+Bardzo chciałbym przeczytać tę Księgę. Czy[ENTER]mógłbyś ją dla mnie zdobyć? Jeśli to zrobisz, dam[ENTER]Ci coś w zamian, nawet jeśli musiałbym sprzedać[ENTER]swój dom. 	Moc rád bych si tu knihu přečetl. Mohl[ENTER]bys mi ji sehnat? Pokud ano, dám ti[ENTER]něco na oplátku, i kdybych měl prodat[ENTER]vlastní dům. 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, uskrzydli Cię.[ENTER]Ruszaj w drogę i odszukaj Baek-Go. Przyrządzi dla[ENTER]Ciebie ten napój.[ENTER]Z Twoją pomocą dowiedziałem się wielu istotnych[ENTER]rzeczy o Orkach! 	Moc děkuji![ENTER]Jako odměnu dostaneš recept. Jeho přísady jsou[ENTER]pečlivě střeženy a znají je jen[ENTER]někteří. Lektvar, který podle tohoto[ENTER]receptu uvaříš, ti dodá křídla.[ENTER]Vydej se na cestu a najdi Baek-Go. Připraví ti[ENTER]ten nápoj.[ENTER]S tvou pomocí jsem se dozvěděl mnoho důležitého[ENTER]o orcích! 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, wzmocni Twoją siłę ataku. Ruszaj w[ENTER]drogę i odszukaj Baek-Go. On przyrządzi dla Ciebie[ENTER]ten napój. Niech Ci szczęście sprzyja, mój[ENTER]przyjacielu. Z Twoją pomocą dowiedziałem się[ENTER]wielu istotnych rzeczy o Lodowej Ziemi! 	Moc děkuji![ENTER]Jako odměnu dostaneš recept. Jeho přísady jsou[ENTER]pečlivě střeženy a znají je jen[ENTER]někteří. Lektvar, který podle tohoto[ENTER]receptu uvaříš, posílí tvou sílu útoku. Vydej se[ENTER]na cestu a najdi Baek-Go. Ten ti připraví[ENTER]ten nápoj. Hodně štěstí, příteli.[ENTER]S tvou pomocí jsem se dozvěděl mnoho[ENTER]důležitého o ledové zemi! 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, wzmocni Twoją siłę ataku. Ruszaj w[ENTER]drogę i odszukaj Baek-Go. On przyrządzi dla Ciebie[ENTER]ten napój. Niech Ci szczęście sprzyja, mój[ENTER]przyjacielu. Z Twoją pomocą dowiedziałem się[ENTER]wielu istotnych rzeczy o Olbrzymach z Krainy[ENTER]Gigantów! 	Moc děkuji![ENTER]Jako odměnu dostaneš recept. Jeho přísady jsou[ENTER]pečlivě střeženy a znají je jen[ENTER]někteří. Lektvar, který podle tohoto[ENTER]receptu uvaříš, posílí tvou sílu útoku. Vydej se[ENTER]na cestu a najdi Baek-Go. Ten ti připraví[ENTER]ten nápoj. Hodně štěstí,[ENTER]příteli. S tvou pomocí jsem se dozvěděl[ENTER]mnoho[ENTER]důležitého o obrech ze Země obrů! 
+Beschaffe die Magmakerne der Flammendämonen 	Obstarej magmatická jádra plamenných démonů 
+Beschaffe jeweils fünf Magmakerne dieser Gegner Glut Flammenkönig Glut Flammenbart Glut Flammengolem Glut Flammengeneral Glut Flammenfürst Kehre damit zu Yon I Walker zurück 	Obstarej vždy pět magmatických jader od těchto nepřátel: žhavý plamenný král, žhavý plamenný vous, žhavý plamenný golem, žhavý plamenný generál, žhavý plamenný pán. S nimi se vrať k Yon-I-Walkerovi. 
+Besiege 30 Dämonen in der Rotdrachenfestung und bringe Yak Hwan ihre Dämonenkrallen als Beweis 	Poraz 30 démonů v Pevnosti červeného draka a přines Yak Hwanovi jejich démonské drápy jako důkaz. 
+Besiege jeweils 10 Glut Flammenkönige Glut Flammenbärte Glut Flammengolem Glut Flammengeneräle und Glut Flammenfürste 	Poraz vždy 10 žhavých plamenných králů, žhavých plamenných vousů, žhavých plamenných golemů, žhavých plamenných generálů a žhavých plamenných pánů. 
+Besorge die Zutaten mit denen der Alchemist die Nimbustinktur herstellen kann 	Sehnat přísady, ze kterých alchymista dokáže připravit tinkturu nimbu. 
+BETA: Bonusy Biologa	BETA: Bonusy biologa
+BETA: Daj Konia	BETA: Dej koně
+BETA: Daj Kupon SM	BETA: Dej kupon DM
+BETA: Daj trochę Yang	BETA: Dej trochu Yang
+BETA: Odbierz EQ	BETA: Vyzvedni výbavu
+BETA: Otwórz sklep	BETA: Otevři obchod
+BETA: Reset profesji	BETA: Reset povolání
+BETA: Ustaw poziom postaci	BETA: Nastav úroveň postavy
+BETA: Ustaw reputacje	BETA: Nastav reputaci
+BETA: Ustaw skille na G1	BETA: Nastav dovednosti na G1
+BETA: Ustaw skille na P	BETA: Nastav dovednosti na P
+BETA: Zmiana rat doświadczenia	BETA: Změna dílů zkušeností
+Białe Tygrysy, majestatyczne, lecz niezwykle niebezpieczne stworzenia, sieją postrach w okolicznych terenach. Ich nagłe ataki sprawiają, że region staje się coraz mniej bezpieczny. Musisz wyruszyć na polowanie i wyeliminować te drapieżniki, aby zabezpieczyć teren i przywrócić spokój wśród lokalnych mieszkańców.	Bílí tygři, majestátní, ale nesmírně nebezpeční tvorové, šíří strach v okolních oblastech. Jejich náhlé útoky činí region stále méně bezpečným. Musíš se vydat na lov a vyhubit tyto šelmy, abys zajistil oblast a vrátil klid místním obyvatelům.
+Bingsu? Oczywiście że wiem, co to jest. Każdy[ENTER]dobry kucharz wie, jak przyrządzić Bingsu! Na[ENTER]początek potrzebny jest drobno kruszony lód.[ENTER]Do tego dochodzi cukier, cienko pocięte ciastko[ENTER]ryżowe oraz świeże owoce dla ozdoby. 	Bingsu? Samozřejmě, že vím, co to je. Každý[ENTER]dobrý kuchař ví, jak se bingsu připravuje! Nejdřív[ENTER]je potřeba jemně drcený led.[ENTER]K tomu cukr, tence nakrájený rýžový[ENTER]koláček a čerstvé ovoce na ozdobu. 
+Biolog Chaegirab dał Ci:	Biolog Chaegirab ti dal:
+Biolog Chaegirab, uczeń Uriela, zbiera informacje[ENTER]o Krainie Gigantów.[ENTER]Do swoich badań potrzebuje 30 Certyfikatów Tugyi.[ENTER]W jednym momencie może przebadać tylko jeden[ENTER]certyfikat.[ENTER]Możesz je zdobyć z ogrów. 	Biolog Chaegirab, Urielův žák, sbírá informace[ENTER]o Zemi obrů.[ENTER]Pro svůj výzkum potřebuje 30 tabulek Tugyise.[ENTER]Naráz dokáže prozkoumat jen jednu[ENTER]tabulku.[ENTER]Můžeš je získat ze zlobrů. 
+Biolog potrzebuje jeszcze %s do analizy poprzedniego przedmiotu.	Biolog ještě potřebuje %s k analýze předchozího předmětu.
+Brak odpowiednich materiałów.	Chybí vhodné materiály.
+Brawo! Zerwałeś piękny kwiat!	Bravo! Utrhl jsi krásný květ!
+Bringe Yon I Walker fünf Stücke aus der Flügelhaut Martyaxwars 	Přines Yon-I-Walkerovi pět kusů křídelní kůže Martyaxwara. 
+Bringe Yon I Walker fünf Stücke aus der Flügelhaut Martyaxwars in guter Qualität 	Přines Yon-I-Walkerovi pět kusů kvalitní křídelní kůže Martyaxwara. 
+Bronie 70/75 lvl	Zbraně úr. 70/75
+Będę czekał na ciebie w Diabelskich Katakumbach![ENTER]Jeśli pójdziesz za mną, mój gniew zmiażdży cię[ENTER]niczym robaka! 	Budu na tebe čekat v Ďáblových katakombách![ENTER]Pokud půjdeš za mnou, můj hněv tě rozdrtí[ENTER]jako červa! 
+Błagam... nie, proszę, nie zostawiaj mnie tutaj!	Prosím... ne, prosím, nenechávej mě tady!
+Certyfikaty z Krainy Gigantów 	Tabulky ze Země obrů 
+Chcesz dołączyć? Oczywiście możesz też po prostu popatrzeć 	Chceš se přidat? Samozřejmě se můžeš jen dívat. 
+Chcesz jeszcze jedno Cor Draconis?[ENTER]Cóż, nie jestem już młodzikiem a fuzja tak[ENTER]skomplikowanego przedmiotu wymaga wielkiego[ENTER]wysiłku.[ENTER]Ale dla ciebie mogę się nieco poświęcić.[ENTER]Pamiętaj jednak, że więcej niż dziesięć sztuk[ENTER]dziennie nie wchodzi w rachubę! 	Chceš ještě jedno Cor Draconis?[ENTER]No, už nejsem nejmladší a spojení tak[ENTER]složitého předmětu vyžaduje velké[ENTER]úsilí.[ENTER]Ale pro tebe se můžu trochu obětovat.[ENTER]Pamatuj ale, že víc než deset kusů[ENTER]denně nepřichází v úvahu! 
+Chcą zemsty! Co trzeba zrobić? Jeśli wyruszę, aby[ENTER]pomścić, to wioska nie będzie miała przywódcy i[ENTER]zostanie spustoszona. Ale jeśli nie pójdę to[ENTER]wkrótce zwariuję. 	Chtějí pomstu! Co mám dělat? Jestli se vydám[ENTER]pomstít je, vesnice zůstane bez vůdce a[ENTER]bude zpustošena. Ale když nepůjdu, brzy[ENTER]se zblázním. 
+Chcę opuścić to miejsce! 	Chci odsud pryč! 
+Chcę powrócić do Świątyni Smoka! 	Chci se vrátit do Dračího chrámu! 
+Chcę ulepszyć Nóż.	Chci vylepšit nůž.
+Choć twoja droga była pełna wyzwań, jesteś teraz na granicy prawdziwej potęgi. A ja... mogę ci w tym pomóc. Widzisz, za drobną przysługę mogę zaoferować ci coś wyjątkowego – zbroję wykutą z Czarnej Stali. Pancerz, który uczyni cię niemal niepokonanym.	Přestože tvá cesta byla plná výzev, nyní stojíš na prahu skutečné moci. A já ti v tom mohu pomoci. Víš, za malou službu ti mohu nabídnout něco výjimečného - zbroj vykovanou z černé oceli. Brnění, které tě učiní téměř nepřemožitelným.
+Ciepło przepływa przez twoje ciało 	Tělem ti proudí teplo 
+Cień Ogrów	Stín zlobrů
+Cień Śnieżnych Kłów	Stín sněžných tesáků
+Cisza Strzał 	Ticho šípů 
+Co nie jest możliwe w MT2009 PLUS 	Co není v MT2009 PLUS možné 
+Co trzeba zrobić, aby się pozbyć tych duchów? 	Co je třeba udělat, abychom se těch duchů zbavili? 
+Co tu robisz?	Co tu děláš?
+Co, chcesz mnie przekupić tymi marnymi Futrami? W[ENTER]ten sposób mój dług... wydaje mi się, że drogi[ENTER]nie będą nigdy bezpieczne. 	Cože, chceš mě uplatit těmi mizernými kožešinami?[ENTER]Takhle se můj dluh... zdá se mi, že[ENTER]cesty nikdy nebudou bezpečné. 
+Co?! Chcesz udać się na 6. poziom Wieży?[ENTER]Wyprawa na wyższe poziomy wymaga naprawdę dobrego[ENTER]przygotowania.[ENTER]Jeżeli osiągnąłeś 75. poziom mogę przenieść Cię[ENTER]na wyższe piętro. 	Co?! Chceš na 6. patro věže?[ENTER]Výprava do vyšších pater vyžaduje opravdu dobrou[ENTER]přípravu.[ENTER]Pokud jsi dosáhl 75. úrovně, mohu tě přenést[ENTER]do vyššího patra. 
+Co?! Spadaj do siebie, nie sprzedajemy ziemii wrogim królestwom.	Co?! Zmiz si domů, neprodáváme půdu nepřátelským královstvím.
+Czarna Stal jest potężna, lecz jej przerobienie wymaga precyzji i odpowiednich materiałów. Teraz, gdy mi pomogłeś, w zamian możesz wrócić do mnie, kiedy tylko będziesz gotów, a ja pomogę ci wytworzyć zbroję. Ale pamiętaj – każdy wybór, każda decyzja ma swoje konsekwencje.	Černá ocel je mocná, ale její zpracování vyžaduje přesnost a správné materiály. Teď, když jsi mi pomohl, můžeš se na oplátku vrátit, kdykoli budeš připraven, a já ti pomohu zbroj vyrobit. Ale pamatuj - každá volba, každé rozhodnutí má své následky.
+Czas nam ucieka. Próbowaliśmy zastosować sekretną[ENTER]magię nawet w Lochu Pająków, bezskutecznie. Czego[ENTER]nam jeszcze brakuje? Niektórzy z naszych mistyków[ENTER]uważają, że sekretna magia wymaga wyższych ofiar.[ENTER]Jeśli to prawda, to musi być rzeczywiście potężna. 	Čas nám utíká. Zkoušeli jsme použít tajnou[ENTER]magii dokonce i v Pavoučí kobce, bez úspěchu. Co[ENTER]nám ještě chybí? Někteří z našich mystiků[ENTER]se domnívají, že tajná magie vyžaduje vyšší oběti.[ENTER]Pokud je to pravda, musí být opravdu mocná. 
+Czas to tylko iluzja, młody wędrowcze, a jednak jego zębate koła mielą bezwzględnie nasze losy. Odmawiasz mi teraz, ale pamiętaj, że niektóre chwile, raz stracone, nigdy nie powrócą. A z moimi słowami znikają też szanse, które mogły zmienić twoje przeznaczenie.	Čas je jen iluze, mladý poutníku, a přesto jeho ozubená kola nemilosrdně melou naše osudy. Teď mě odmítáš, ale pamatuj, že některé okamžiky, jednou ztracené, se už nevrátí. A s mými slovy mizí i šance, které mohly změnit tvůj osud.
+Czas wrócić do Min-Sun i przekonać się, czy to, co mi obiecała, naprawdę przyniesie mi siłę...	Je čas vrátit se k Min-Sun a zjistit, jestli mi to, co slíbila, opravdu přinese sílu...
+Czat Handlowy	Obchodní chat
+Czat handlowy jako jedyny jest czatem globalnym dla wszystkich królestw. Domyślny Czat Wołaj, widoczny jest tylko dla Twojego królestwa.	Obchodní chat je jediný chat globální pro všechna království. Výchozí chat Volání je vidět jen ve tvém království.
+Czerwone Driady przejęły kontrolę nad Czerwonym Lasem, siejąc strach i zniszczenie wśród wszystkich, którzy zbliżą się do ich terytorium. Ich gniew jest nieokiełznany, a ich liczba stale rośnie. Aby powstrzymać ich złośliwość i oczyścić las, musisz zniszczyć te poteżne stworzenia.	Červené dryády se zmocnily Červeného lesa a šíří strach a zkázu mezi všemi, kdo se přiblíží k jejich území. Jejich hněv je nezkrotný a jejich počet stále roste. Abys zastavil jejich zlobu a očistil les, musíš zničit tyto mocné tvory.
+Czerwone Złe Drzewa rozrosły się w Czerwonym Lesie, przekształcając go w miejsce pełne mroku i zagrożeń. Ich złośliwa natura sprawia, że las staje się coraz bardziej niebezpieczny. Aby powstrzymać tę klątwę, musisz wyruszyć do lasu i zniszczyć 70 z tych złośliwych drzew, przywracając spokój i równowagę w tej przeklętej krainie.	Červené zlé stromy se rozrostly po Červeném lese a proměnily ho v místo plné temnoty a nebezpečí. Jejich zlá povaha činí les stále nebezpečnějším. Abys zastavil tuto kletbu, musíš se vydat do lesa a zničit 70 těchto zlých stromů a vrátit klid a rovnováhu do této prokleté země.
+Czerwony Wódz 	Červený náčelník 
+Czerwony Wódz nosi specjalną pelerynę, symbol[ENTER]siły i zwycięstwa. Odbierz mu tę pelerynę, aby[ENTER]osłabić morale Czerwonych! 	Červený náčelník nosí zvláštní plášť, symbol[ENTER]síly a vítězství. Seber mu ten plášť, abys[ENTER]oslabil morálku Červených! 
+Czerwony Wódz poległ. 	Červený náčelník padl. 
+Czerwony Wódz? Nie będzie to prosta sprawa... 	Červený náčelník? To nebude jednoduchá záležitost... 
+Cześć małpo!	Ahoj, opičáku!
+Cześć! Nawet dla mnie jest dość trudno stworzyć zwoj teleportacyjny. Mogę ci dać tylko jeden dziennie, więc wróć jutro 	Ahoj! I pro mě je dost těžké vyrobit teleportační svitek. Mohu ti dát jen jeden denně, tak se vrať zítra. 
+Czy chcesz aktywować benefity subskrypcji premium? Jeżeli masz aktywne inne efekty VIP, bonus nie połączy się, a zostanie zastąpiony przez benefity subskrypcji. Czy chcesz kontynuować?	Chceš aktivovat výhody prémiového předplatného? Pokud máš aktivní jiné efekty VIP, bonus se nespojí a bude nahrazen výhodami předplatného. Chceš pokračovat?
+Czy chcesz EQ? Możesz to zrobić tylko raz na postać. Na który poziom postaci chcesz otrzymać EQ?	Chceš výbavu? Můžeš to udělat jen jednou na postavu. Pro jakou úroveň postavy chceš výbavu získat?
+Czy chcesz mi dać %s szt. tego materiału? 	Chceš mi dát %s ks tohoto materiálu? 
+Czy chcesz wyłączyć raty doświadczenia na swojej postaci?	Chceš vypnout díly zkušeností na své postavě?
+Czy chcesz włączyć raty doświadczenia na swojej postaci?	Chceš zapnout díly zkušeností na své postavě?
+Czy chcesz zakończyć Ślub? 	Chceš ukončit svatbu? 
+Czy chcesz zmienić raty doświadczenia?	Chceš změnit díly zkušeností?
+Czy chcesz zresetować profesję? Wszystkie umiejętności zostaną zresetowane, a Ty będziesz mógł wybrać profesję od nowa (tak jak reset u Staruszki).	Chceš resetovat povolání? Všechny dovednosti budou resetovány a budeš si moci povolání vybrat znovu (jako reset u Stařenky).
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na G1? Muszą być one na poziomie od M1 do M10, abym zmienił ich poziom.	Chceš, abych nastavil všechny tvé třídní dovednosti na G1? Musí mít úroveň od M1 do M10, abych jim mohl změnit úroveň.
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na P? Muszą być one na poziomie od M1 do G10, abym zmienił ich poziom.	Chceš, abych nastavil všechny tvé třídní dovednosti na P? Musí mít úroveň od M1 do G10, abych jim mohl změnit úroveň.
+Czy moje zadanie jest dla Ciebie za trudne? Nie[ENTER]wierzę! Przyjdź ponownie, jak zmienisz zdanie. 	Je pro tebe můj úkol příliš těžký? Tomu[ENTER]nevěřím! Přijď znovu, až si to rozmyslíš. 
+Czy możesz zanieść tę Książkę do mojego ojca? Ja[ENTER]muszę zostać na stanowisku. Proszę zrób dla mnie[ENTER]tę przysługę.[ENTER]Jeżeli to zrobisz, wynagrodzę Cię. 	Mohl bys odnést tuto knihu mému otci? Já[ENTER]musím zůstat na svém místě. Prosím, udělej mi[ENTER]tuto službu.[ENTER]Pokud to uděláš, odměním tě. 
+Czy na pewno chcesz przerwać obecną misję? Koszt przerwania to %s Yang.	Opravdu chceš přerušit aktuální úkol? Přerušení stojí %s Yang.
+Czy nadać Ci bonusy z badań biologa?	Mám ti udělit bonusy z výzkumů biologa?
+Czy nadać ci Yang?	Mám ti dát Yang?
+Czy przybywasz po składniki czy narzędzia potrzebne do tworzenia mikstur? Powiedz tylko, czego potrzebujesz, a z pewnością ci pomogę.	Přicházíš pro přísady, nebo pro nástroje potřebné k výrobě lektvarů? Řekni, co potřebuješ, a určitě ti pomůžu.
+Czy Twój partner jest w ogóle zainteresowany tym co się ma zaraz wydarzyć? Ślub to decyzja na całe życie!	Zajímá tvého partnera vůbec to, co se chystá? Svatba je rozhodnutí na celý život!
+Czy ustawić poziom Twojego rumaka?	Mám nastavit úroveň tvého koně?
+Czy zebrałbyś dla mnie kilka próbek? Wystarczy mi po 5 futer z Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. 	Nasbíral bys pro mě pár vzorků? Stačí mi po 5 kožešinách prokletého vlka, 5 kůžích prokletého medvěda a 5 kůžích prokletého tygra. 
+Daj Jaskiniowy Grzyb	Dej jeskynní houbu
+Daj mi zwoj teleportacyjny 	Dej mi teleportační svitek 
+Danke Hier sind die Fundamentsteine Und bringe ihm diesen Korb mit Leckereien als Entschuldigung 	Díky. Tady jsou základní kameny. A přines mu tento košík s pamlsky jako omluvu. 
+Danke Ich wünsche dir das Beste 	Díky. Přeji ti vše nejlepší. 
+Das Element des Rotdrachen ist das Feuer und Feuer bekämpft man am Besten mit Feuer Jeder Flammendämon trägt einen Magmakern in sich Beschaffe mir jeweils fünf Kerne der folgenden Monster Glut Flammenkönig Glut Flammenbart Glut Flammengolem Glut Flammengeneral und Glut Flammenfürst 	Živlem červeného draka je oheň a oheň se nejlépe zdolává ohněm. Každý plamenný démon v sobě nese magmatické jádro. Obstarej mi vždy pět jader od těchto příšer: žhavý plamenný král, žhavý plamenný vous, žhavý plamenný golem, žhavý plamenný generál a žhavý plamenný pán. 
+Dasz sobie radę.	Zvládneš to.
+Decydując się na naukę zawodu, otrzymujesz 4 punkty umiejętności. Możesz je wykorzystać, aby poprawić wybrane przez siebie umiejętności. 	Když se rozhodneš pro povolání, získáš 4 body dovedností. Můžeš je použít ke zlepšení dovedností, které si vybereš. 
+Deine Aufgabe wird es nun sein in die Festung einzufallen so viele Dämonen wie möglich unschädlich zu machen und herauszufinden ob darin tatsächlich der legendäre Rotdrache gefangen ist 	Tvým úkolem teď bude vtrhnout do pevnosti, vyřadit co nejvíce démonů a zjistit, jestli je v ní opravdu uvězněn legendární červený drak. 
+Der Späher ist schon eine Weile tot In seiner Tasche findest du einen Brief Überbringe ihn Yak Hwan 	Zvěd je již nějakou dobu mrtvý. V jeho brašně najdeš dopis. Doruč ho Yak Hwanovi. 
+Die Verbannung ist fehlgeschlagen Wie konnte das passieren 	Vyhnání se nezdařilo. Jak se to mohlo stát? 
+Dies ist der Ort den Yak Hwan auf der Karte markiert hat Schaue dich um und kehre dann zu Yak Hwan zurück 	Toto je místo, které Yak Hwan označil na mapě. Rozhlédni se a pak se vrať k Yak Hwanovi. 
+Dlaczego jest on tak ważny?	Proč je tak důležitý?
+Dlatego potrzebujemy Ciebie! Udaj się do Góry[ENTER]Sohan. Tam musisz pozabijać Zarażonych Łuczników[ENTER]i pozbierać ich Groty Strzał. Groty te są[ENTER]zatrute. Pomoże na to niezmiernie podczas[ENTER]zrażenia z wrogiem. Potrzebne nam 2000 sztuk. Co[ENTER]Ty na to? 	Proto potřebujeme tebe! Vydej se na horu[ENTER]Sohan. Tam musíš pobít nakažené lučištníky[ENTER]a nasbírat jejich hroty šípů. Ty hroty jsou[ENTER]otrávené. To nám nesmírně pomůže v boji[ENTER]s nepřítelem. Potřebujeme jich 2000 kusů. Co[ENTER]na to říkáš? 
+Dlatego też musisz zwrócić się do Yang-Shin. Jest[ENTER]członkiem bractwa łowieckiego. Może on ci pomoże[ENTER]uporać się z Tygrysami. 	Proto se musíš obrátit na Yang-Shina. Je[ENTER]členem lovecké družiny. Možná ti pomůže[ENTER]poradit si s tygry. 
+Dobra robota! Oto wyjście z labiryntu. Zejdź[ENTER]teraz do poziomu 5. 	Dobrá práce! Tady je východ z labyrintu. Sestup[ENTER]nyní na 5. patro. 
+Dobrze idziemy!	Jde nám to dobře!
+Dobrze, twoja decyzja. 	Dobře, tvé rozhodnutí. 
+Dolina Cyklopów	Údolí kyklopů
+Dolina Seungryong jest od lat miejscem mrocznych wydarzeń i nieustannego zagrożenia. Królewska Gwardia, otrzymała rozkaz od samego Cesarza, aby nieustannie patrolować te tereny i trzymać potwory w ryzach. Jeżeli chcesz, możesz wesprzeć nasze działania. Potwory w Dolinie stają się coraz bardziej agresywne, a nasze szeregi maleją.	Údolí Seungryong je už léta místem temných událostí a neustálého nebezpečí. Královská garda dostala rozkaz od samotného císaře, aby tato místa neustále hlídkovala a držela příšery na uzdě. Pokud chceš, můžeš naši snahu podpořit. Příšery v údolí jsou stále agresivnější a naše řady řídnou.
+Doskonale cię widzieć, wędrowcze. Twoja droga przez labirynt była oznaką prawdziwej determinacji i siły. Teraz nadszedł czas, abyśmy powrócili do świata, który znamy. Czekają nas ważne rozmowy, a twoje osiągnięcia zasługują na odpowiednią nagrodę. Śledź mnie, a otworzę portal, który nas stamtąd wyprowadzi.	Rád tě vidím, poutníku. Tvá cesta labyrintem byla důkazem pravé odhodlanosti a síly. Nyní je čas, abychom se vrátili do světa, který známe. Čekají nás důležité rozhovory a tvé úspěchy si zaslouží odpovídající odměnu. Následuj mě a otevřu portál, který nás odtud vyvede.
+Doskonale rozumiesz ten przepis.	Tomuto receptu dokonale rozumíš.
+Doskonale! Nie wiesz, jak bardzo jestem ci wdzięczny za twoją pomoc. Zdobywanie tego kamienia nie było łatwe, a ty wykazałeś się odwagą i determinacją. Chciałbym zaoferować ci coś specjalnego w podziękowaniu za twoje wysiłki — Maskę Sabaha.	Výborně! Nevíš, jak jsem ti vděčný za tvou pomoc. Získat ten kámen nebylo snadné a ty jsi prokázal odvahu a odhodlání. Rád bych ti na poděkování za tvé úsilí nabídl něco zvláštního - Sabahovu masku.
+Doskonale! Twoja odwaga i zręczność będą kluczowe. Dziękuję za pomoc w tej krytycznej sytuacji.	Výborně! Tvá odvaha a obratnost budou klíčové. Děkuji za pomoc v této kritické situaci.
+Doskonale, to, co udało ci się zdobyć, jest niezwykle cenne. Teraz możemy przystąpić do stworzenia Oczyszczającego Amuletu Wód.	Výborně, to, co se ti podařilo získat, je mimořádně cenné. Nyní můžeme přistoupit k výrobě Očistného amuletu vod.
+Doskonale. Mój brat czeka w %s, aby osobiście podziękować ci za pomoc i wręczyć twoją nagrodę. Wróć do niego, gdy tylko będziesz mógł.	Výborně. Můj bratr na tebe čeká v %s, aby ti osobně poděkoval za pomoc a předal ti odměnu. Vrať se k němu, jakmile budeš moci.
+Doskonała robota! Widzę, że masz talent do zielarstwa. Kwiat Brzoskwini jest niezwykle cenny i może być używany w wielu eliksirach.	Skvělá práce! Vidím, že máš talent na bylinkářství. Broskvový květ je nesmírně cenný a dá se použít v mnoha elixírech.
+Dostaniesz Ozdoby Diament od Handlarki w zamian za zdobycie dla niej 10 szt. Wątroby Tygrysa oraz sztukę Zioła Leczniczego. Oba przedmioty zdobędziesz z białych lub zwykłych Tygrysów.	Ozdoby Diamant dostaneš od Obchodnice výměnou za to, že jí přineseš 10 ks tygří játra a jednu léčivou bylinu. Oba předměty získáš z bílých nebo obyčejných tygrů.
+Dostarcz Urielowi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. Futra i skóry możesz pozyskać z dowolnej odmiany przeklętego zwierzęcia. 	Dones Urielovi 5 kožešin prokletého vlka, 5 kůží prokletého medvěda a 5 kůží prokletého tygra. Kožešiny a kůže můžeš získat z libovolného druhu prokletého zvířete. 
+Dostarcz Urielowi zebrane futra przeklętych zwierząt. 	Dones Urielovi nasbírané kožešiny prokletých zvířat. 
+Dostawa w cieniu	Zásilka ve stínu
+Dotarłeś do Bramy Wyboru na 3. piętrze. Wiele[ENTER]kamieni Metin będzie drażnić Twoje oczy i uszy.[ENTER]Znajdź właściwy kamień Metin i zniszcz go w ciągu[ENTER]15 minut! To jedyny sposób aby przejść dalej. 	Dostal ses k Bráně volby ve 3. patře. Mnoho[ENTER]kamenů Metin ti bude dráždit oči i uši.[ENTER]Najdi ten správný kámen Metin a znič ho během[ENTER]15 minut! Je to jediná cesta dál. 
+Dotarłeś do zamkniętej Bramy na 4. piętrze![ENTER]Znajduje się tu wiele potworów, które strzegą[ENTER]tajemniczych kamieni - będziesz ich potrzebował.[ENTER]Bez nich nie dostaniesz się na 5. poziom Wieży.[ENTER]Zdobądź Kamienie od potworów i użyj ich, aby[ENTER]odblokować Starożytne Pieczęcie. Na wykonanie[ENTER]tego zadania masz tylko 20 minut - spiesz się! 	Dostal ses k uzavřené bráně ve 4. patře![ENTER]Je tu mnoho příšer, které střeží[ENTER]tajemné kameny - budeš je potřebovat.[ENTER]Bez nich se nedostaneš do 5. patra věže.[ENTER]Získej kameny od příšer a použij je, abys[ENTER]odemkl prastaré pečeti. Na splnění[ENTER]tohoto úkolu máš jen 20 minut - pospěš si! 
+Doyyumhwaji jest obszarem lawowym, który jest[ENTER]zasiedlony przez nieznane bestie. Musimy zbadać[ENTER]ten teren. Czy możesz nam w tym pomóc? 	Doyyumhwaji je lávová oblast, kterou[ENTER]obývají neznámé bestie. Musíme tuto oblast[ENTER]prozkoumat. Pomůžeš nám s tím? 
+Doyyumhwaji to duży i gorący obszar, który jest[ENTER]pełen dzikich zwierząt. Spotykają się tam[ENTER]wojownicy z Chunjo, Jinno i Shinsoo. Czekają tam[ENTER]na nich przerażające i potężne potwory. Ludzie[ENTER]Wojny są jednymi z tych, którzy kontrolują[ENTER]Doyyumhwaji.[ENTER]Chcesz się z nimi zmierzyć? Jeśli zabijesz 20 z[ENTER]nich, otrzymasz następującą nagrodę: 	Doyyumhwaji je velká a horká oblast plná[ENTER]divokých zvířat. Setkávají se tam bojovníci[ENTER]z Chunjo, Jinno a Shinsoo. Čekají na ně[ENTER]strašlivé a mocné příšery. Lidé[ENTER]války patří mezi ty, kdo ovládají[ENTER]Doyyumhwaji.[ENTER]Chceš se s nimi utkat? Pokud jich zabiješ 20,[ENTER]získáš následující odměnu: 
+Dringe erneut in die Rotdrachenfestung ein und besiege jeweils 50 Glut Flammenkönige Glut Flammenbärte Glut Flammengolem Glut Flammengeneräle und Glut Flammenfürste 	Znovu vtrhni do Pevnosti červeného draka a poraz vždy 50 žhavých plamenných králů, žhavých plamenných vousů, žhavých plamenných golemů, žhavých plamenných generálů a žhavých plamenných pánů. 
+Drugi przedmiot jest równie trudny do zdobycia – Korzeń Czerwonego Lasu. Będziesz musiał dotrzeć do samego serca tego przeklętego miejsca, głęboko w Czerwonym Lesie. Tam, gdzie mrok stapia się z naturą, rośnie korzeń, który czerpie moc z pradawnej krwi przelanej na tej ziemi.	Druhý předmět je stejně těžké získat - kořen Červeného lesa. Budeš muset dojít do samého srdce tohoto prokletého místa, hluboko v Červeném lese. Tam, kde se temnota slévá s přírodou, roste kořen, který čerpá sílu z prastaré krve prolité na této zemi.
+Du benötigst eine Gruppe und einen Passierschein 	Potřebuješ družinu a propustku. 
+Du bist noch hier Es eilt sehr Bringe das Reine Lumen zu Yak Hwan 	Ty tu ještě jsi? Spěchá to! Přines čisté lumen Yak Hwanovi. 
+Du hast noch nicht genügend Dämonen besiegt Erledige insgesamt 30 Stück und bringe mir ihre Dämonenkrallen als Beweis 	Ještě jsi neporazil dost démonů. Zabij jich celkem 30 a přines mi jejich démonské drápy jako důkaz. 
+Du kannst diesen Dungeon nicht alleine betreten Bilde eine Gruppe um passieren zu dürfen Du erhältst keinen weiteren Passierschein 	Do této kobky nemůžeš vstoupit sám. Sestav družinu, aby ses mohl dostat dál. Další propustku už nedostaneš. 
+Dzisiaj pokłóciłem się z Harang. Mógłbym ją[ENTER]normalnie...[ENTER]Twierdzi, że istnieje bardzo smaczna potrawa,[ENTER]przyrządzana z drobno kruszonego Lodu. Nazywa[ENTER]się Bingsu. 	Dnes jsem se pohádal s Harang. Mohl bych ji[ENTER]normálně...[ENTER]Tvrdí, že existuje velmi chutný pokrm,[ENTER]připravovaný z jemně drceného ledu. Jmenuje[ENTER]se bingsu. 
+Dzięki temu zwojowi możesz cofnąć wszystkie[ENTER]dotychczasowe rozwinięcia statusu. Dotyczy to[ENTER]wszystkich twoich parametrów: WIT, INT, SIŁ oraz[ENTER]ZRĘ zostaną zresetowane do minimalnej wartości.[ENTER]Uzyskane w ten sposób punkty możesz[ENTER]porozdawać na nowo.[ENTER][ENTER]Czy chcesz użyć zwoju? 	Díky tomuto svitku můžeš zrušit všechna[ENTER]dosavadní vylepšení statusu. Týká se to[ENTER]všech tvých parametrů: VIT, INT, SIL a[ENTER]OBR se resetují na minimální hodnotu.[ENTER]Takto získané body můžeš[ENTER]rozdělit znovu.[ENTER][ENTER]Chceš svitek použít? 
+Dziękuje ze zechciałeś poświęcić dla mnie swój[ENTER]czas! Teraz zbieram informacje o Krainie Gigantów. To[ENTER]bardzo trudne zadanie i oczywiście potrzebuję[ENTER]informacji z pierwszej reki. Czy zechciał byś[ENTER]pojechać dla mnie do Krainy Gigantów? Wiesz, że nie[ENTER]zapomnę o nagrodzie. 	Děkuji, že sis na mě chtěl udělat čas![ENTER]Teď sbírám informace o Zemi obrů. Je to[ENTER]velmi těžký úkol a samozřejmě potřebuji[ENTER]informace z první ruky. Zajel bys[ENTER]pro mě do Země obrů? Víš, že na odměnu[ENTER]nezapomenu. 
+Dziękujemy za udział w testach. Bardzo prosimy zgłaszać przez support po zalogowaniu na stronę.	Děkujeme za účast v testech. Prosíme, hlaste chyby přes podporu po přihlášení na webu.
+Dziękuję Ci bardzo. Nareszcie mogę pogrzebać swą[ENTER]wierną, lecz już bardzo zużytą starą wędkę.[ENTER]Łowienie ryb to dla mnie nie tylko zarobek, ale[ENTER]również największa przyjemność dnia! 	Moc ti děkuji. Konečně mohu pohřbít svůj[ENTER]věrný, ale už velmi obnošený starý prut.[ENTER]Rybaření pro mě není jen obživa, ale[ENTER]i největší radost dne! 
+Dziękuję Ci, chodź razem ze mną, ale powoli, nie dam rady się spieszyć...	Děkuji ti, pojď se mnou, ale pomalu, nezvládnu spěchat...
+Dziękuję ci, to na pewno wymagało od ciebie sporo[ENTER]wysiłku.[ENTER]Wszystko poszło zgodnie z planem. Moje kości[ENTER]jeszcze nie zerdzewiały. Weź to: 	Děkuji ti, to na tebe jistě bylo dost[ENTER]namáhavé.[ENTER]Všechno šlo podle plánu. Mé kosti[ENTER]ještě nezrezivěly. Vezmi si tohle: 
+Dziękuję, że przyniosłeś mi ten list. W końcu wiem, co się[ENTER]naprawdę wydarzyło. 	Děkuji, že jsi mi přinesl ten dopis. Konečně vím, co se[ENTER]doopravdy stalo. 
+Dämonenkralle des Stück Dämonenkralle des Stück 	Démonský dráp, kusů Démonský dráp, kusů 
+Efetku nie można cofnąć, przedłużyć można tylko raz!	Účinek nelze vrátit zpět, prodloužit ho lze jen jednou!
+Ein Brief den mir mein Späher hinterlassen hat Ich bin erschüttert Lass uns gemeinsam seine letzten Worte lesen 	Dopis, který mi zanechal můj zvěd. Jsem otřesen. Přečtěme si spolu jeho poslední slova. 
+Eine geheimnisvolle Aura die aus dem Inneren einer Festung strömt Interessant Schaue dich zunächst einmal in der näheren Umgebung dort um Ich habe da einen Verdacht worum es sich bei dieser Aura handeln könnte Hier nimm dieses Papier und wickel es um deine Waffe Wenn sich mein Verdacht bestätigt sollte sich das Papier schwarz färben sobald du damit Dämonen tötest die unter dem Einfluss der dunklen Aura stehen 	Tajemná aura proudící z nitra pevnosti. Zajímavé. Nejdřív se rozhlédni v nejbližším okolí. Mám podezření, co by ta aura mohla být. Tady, vezmi tento papír a obmotej ho kolem své zbraně. Pokud se mé podezření potvrdí, papír zčerná, jakmile s ním zabiješ démony pod vlivem temné aury. 
+Ekscytujące przygody w MT2009 PLUS to dopiero[ENTER]początek. Na rozpoczęcie dostaniesz kilka[ENTER]podstawowych informacji i różnych zadań od[ENTER]Strażnika Miejskiego. Proszę, udaj się do niego,[ENTER]już na Ciebie czeka.[ENTER][ENTER]Jeśli będziesz chciał zapolować, znajdziesz kilka[ENTER]dzikich zwierząt na zewnątrz wioski, które są[ENTER]oznaczone na czerwono na Mini-Mapie. Na początek[ENTER]powinieneś polować na najłatwiejsze zwierzęta,[ENTER]np. Dzikie Psy.[ENTER]Powodzenia! 	Vzrušující dobrodružství v MT2009 PLUS jsou teprve[ENTER]začátek. Na úvod dostaneš několik[ENTER]základních informací a různé úkoly od[ENTER]městského strážce. Prosím, zajdi za ním,[ENTER]už na tebe čeká.[ENTER][ENTER]Pokud budeš chtít lovit, najdeš několik[ENTER]divokých zvířat mimo vesnici, která jsou[ENTER]na minimapě označena červeně. Na začátek[ENTER]bys měl lovit nejsnazší zvířata,[ENTER]např. divoké psy.[ENTER]Hodně štěstí! 
+Eliminacja Sekty w Dolinie I 	Vyhlazení sekty v údolí I 
+Eliminacja Sekty w Dolinie II 	Vyhlazení sekty v údolí II 
+Eliminacja Sekty w Dolinie III 	Vyhlazení sekty v údolí III 
+Entzünde die Bannkreise und schicke den Rotdrachen in die Verbannung 	Zažehni kruhy vyhnání a pošli červeného draka do vyhnanství. 
+Entzünde mithilfe der Bannbeutel die magischen Kreissymbole und schicke den Rotdrachen in die Verbannung 	Pomocí váčků vyhnání zažehni magické kruhy a pošli červeného draka do vyhnanství. 
+Erledige 30 Dämonen und bringe mir als Beweis dafür ihre Dämonenkrallen 	Poraz 30 démonů a přines mi jejich démonské drápy jako důkaz. 
+Erledige 30 Dämonen und bringe Yak Hwan als Beweis ihre Dämonenkrallen 	Poraz 30 démonů a přines Yak Hwanovi jejich démonské drápy jako důkaz. 
+Erledige 300 Feuerland Dämonen in der Nähe der Festung und dem Fundort der Sonnenkräuter 	Poraz 300 démonů Ohnivé země poblíž pevnosti a nalezišť slunečních bylin. 
+Esencja Natury - Można ją zdobyć z niedźwiedzi, ale największa szansa na zdobycie jest u półbożka natury Bera.	Esence přírody - Lze ji získat z medvědů, ale největší šanci máš u polobožského ochránce přírody Bera.
+Esencja Wody - Można ją znaleźć w oazie na pustyni.	Esence vody - Najdeš ji v oáze na poušti.
+Esencję Natury - mogę ją zdobyć z niedźwiedzi, jednak najlepiej będzie upolować półbożka natury Bera.	Esence přírody - mohu ji získat z medvědů, ale nejlepší bude ulovit polobožského ochránce přírody Bera.
+Esencję Wody - podobno znajdę ją w oazie na pustyni.	Esence vody - prý ji najdu v oáze na poušti.
+Festung erkunden 	Prozkoumat pevnost 
+Flammen des Fegefeuers 	Plameny očistce 
+Folge dem Angriffstrupp in die Rotdrachenfestung und suche nach dem Kommandanten 	Následuj útočnou jednotku do Pevnosti červeného draka a hledej velitele. 
+Folge ihnen und treffe sie in der Rotdrachenfestung Suche nach dem Kommandanten Er wird dich in den Angriffsplan einweihen 	Následuj je a setkej se s nimi v Pevnosti červeného draka. Hledej velitele. Zasvětí tě do plánu útoku. 
+Futra Mu-Rang? Na pewno przydadzą mi się. Zrobię[ENTER]sobie z nich nową bieliznę. Proszę, oto woreczek[ENTER]Yang za twój trud. Spójrz, znalazłem wczoraj[ENTER]stary zwój, może ci się przyda. 	Kožešiny Mu-Rang? Určitě se mi budou hodit. Udělám[ENTER]si z nich nové spodní prádlo. Tady je váček[ENTER]Yang za tvou námahu. Podívej, včera jsem našel[ENTER]starý svitek, třeba se ti bude hodit. 
+Futro Tygrysa 	Tygří kožešina 
+Gdybyś zgodził się mi pomóc i udało Ci się dostarczyć przesyłkę w ciągu 10 minut, zdołam zorganizować dla Ciebie dodatkowe 45 miejsc w Twoim depozycie jako forma podziękowania. To zadanie nie jest łatwe, ale wiem, że mogę na Tobie polegać. Czy chcesz mi pomóc?	Pokud mi pomůžeš a podaří se ti doručit zásilku do 10 minut, dokážu ti jako poděkování zařídit dalších 45 míst ve tvém skladu. Ten úkol není lehký, ale vím, že se na tebe můžu spolehnout. Chceš mi pomoct?
+Gedulde dich noch Stunde n und Minute n 	Vydrž ještě hodin a minut 
+Gniew Pająka I 	Hněv pavouka I 
+Gniew Pająka II 	Hněv pavouka II 
+Gotowe! Twój koń ma teraz juki, dzięki którym będziesz mógł zabrać ze sobą znacznie więcej podczas swoich podróży. Traktuj go dobrze i powodzenia	Hotovo! Tvůj kůň má teď brašny, díky kterým budeš moci na cesty vzít mnohem víc věcí. Chovej se k němu dobře a hodně štěstí!
+Gratulacje! Udało Ci się zerwać kwiat!	Gratuluji! Podařilo se ti utrhnout květ!
+Gravur entschlüsseln 	Rozluštit rytinu 
+Grota Wygnańców V1	Jeskyně vyhnanců V1
+Grota Wygnańców V2	Jeskyně vyhnanců V2
+Grupa %s próbuje zabić Niebieskiego Smoka! 	Skupina %s se pokouší zabít Modrého draka! 
+Grupa %s zabiła Niebieskiego Smoka! 	Skupina %s zabila Modrého draka! 
+Gunst und Groll 	Přízeň a zášť 
+Gut dass du hier bist Wir wurden entdeckt und mussten die Festung früher als geplant stürmen Zuerst lief es gut doch dann gegen Razador waren wir chancenlos das ganze Bataillon ist gefallen Ich bin der letzte Kannst du Yak Hwan Bericht erstatten Danke 	Dobře, že jsi tady. Byli jsme odhaleni a museli jsme pevnost napadnout dřív, než jsme plánovali. Zpočátku to šlo dobře, ale proti Razadorovi jsme neměli šanci, celý prapor padl. Jsem poslední. Můžeš podat hlášení Yak Hwanovi? Děkuji. 
+Gute Arbeit Die Verteidigungslinien der Flammendämonen wurde durch dich empfindlich geschwächt Warte einen Moment während ich mich mit meinen Strategen über das weitere Vorgehen berate 	Dobrá práce. Obranné linie plamenných démonů jsi citelně oslabil. Počkej chvíli, než se se svými stratégy poradím o dalším postupu. 
+Gute Arbeit Nun können wir der Schlange den Kopf abschlagen Diesmal werden wir Razador vernichten Nimm schon mal das Reine Lumen an dich Ich werde ein paar letzte Vorbereitungen treffen Ruhe dich so lange aus 	Dobrá práce. Teď můžeme hadovi uříznout hlavu. Tentokrát Razadora zničíme. Vezmi si už to čisté lumen. Provedu ještě pár posledních příprav. Zatím si odpočiň. 
+Gwiazdy nie pojawiły się na niebie. Jeszcze jest[ENTER]za wcześnie. Musisz poczekać jeszcze %s. 	Hvězdy se na nebi neobjevily. Ještě je[ENTER]příliš brzy. Musíš počkat ještě %s. 
+Halo! Pobudka, skup się! nie możesz mieć otwartych innych okien.	Haló! Vzbuď se, soustřeď se! Nesmíš mít otevřená jiná okna.
+Handlarka wręczyła Ci Ozdoby Diament za pomoc.	Obchodnice ti za pomoc předala Ozdoby Diamant.
+Hast du Neuigkeiten 	Máš nějaké novinky? 
+Heh… widzę, że masz oko do interesów. Wiesz, kiedyś sam byłem w tym fachu… skrzynie, skarby, szybkie ręce – piękne czasy. Teraz wolę spokojniejsze życie… ale stare nawyki nie rdzewieją, heh.	Hehe... vidím, že máš na obchody čich. Víš, kdysi jsem v tom řemesle byl sám... truhly, poklady, hbité ruce - krásné časy. Teď mám radši klidnější život... ale staré zvyky nerezavějí, hehe.
+Hej - ty! Tak, ty - wyglądasz na inteligentną[ENTER]osobę... Jest konkurs, który nazywa sie Konkurs[ENTER]OX. Możesz wykazać się w nim swoją wiedzą.[ENTER]Jeżeli wygrasz, otrzymasz niezłą nagrodę. 	Hej - ty! Ano, ty - vypadáš jako inteligentní[ENTER]člověk... Je tu soutěž, které se říká Soutěž[ENTER]OX. Můžeš v ní předvést své vědomosti.[ENTER]Pokud vyhraješ, dostaneš pěknou odměnu. 
+Hej! Na co się tak gapisz?! 	Hej! Na co se tak díváš?! 
+Hej! Uciekanie jak zwykły tchórz Ci nie pomoże. 	Hej! Utíkat jako obyčejný zbabělec ti nepomůže. 
+Hej, mam pytanie! Wiem, że ktoś inny jest[ENTER]odpowiedzialny za Konie, ale osoba ta ma duży[ENTER]problem... Konie są bardzo wyczerpane przez[ENTER]wojnę. Jak wszystkie zwierzęta, one również muszą[ENTER]coś jeść... 	Hej, mám otázku! Vím, že za koně je zodpovědný[ENTER]někdo jiný, ale ten člověk má velký[ENTER]problém... Koně jsou válkou velmi vyčerpaní.[ENTER]Jako všechna zvířata musí také[ENTER]něco jíst... 
+Hej, masz chwilkę? Jak widzisz, jestem Łowcą,[ENTER]moja rodzina poluje od pokoleń. Wszyscy w mojej[ENTER]rodzinie byli łowcami, to rodzina z tradycjami.[ENTER]Ale ja popełniłem wielki błąd, który zhańbi mnie[ENTER]w oczach rodziny... 	Hej, máš chvilku? Jak vidíš, jsem lovec,[ENTER]moje rodina loví po generace. Všichni v mé[ENTER]rodině byli lovci, je to rodina s tradicí.[ENTER]Ale já jsem udělal velkou chybu, která mě zostudí[ENTER]před rodinou... 
+Hej, słyszałeś już? Odkryto wielką ruinę na Ziemi Ognistej. Gdybym był takim wojownikiem jak ty, odważyłbym się tam wyruszyć, jednak moje umiejętności na to nie wystarczają 	Hej, už jsi slyšel? V Ohnivé zemi objevili velkou zříceninu. Kdybych byl takový bojovník jako ty, odvážil bych se tam vydat, ale na to moje schopnosti nestačí. 
+Hej, ty tam! Podejdź tutaj, chcę przeprowadzić na tobie kilka eksperymentów! 	Hej, ty tam! Pojď sem, chci na tobě provést pár pokusů! 
+Hej, ty! Jeżeli chcesz walczyć, podejdź tu! 	Hej, ty! Jestli chceš bojovat, pojď sem! 
+Hm wir tappen im Dunkeln Ich habe rein gar nichts über diese geheimnisvolle Festung herausfinden können In diesem Brief habe ich alles zusammengetragen was wir bis jetzt wissen Bitte überbringe ihn Yon I Walker Er wird wissen was zu tun ist 	Hm, tápeme ve tmě. O té tajemné pevnosti jsem nedokázal zjistit vůbec nic. V tomto dopise jsem shrnul všechno, co zatím víme. Prosím, doruč ho Yon-I-Walkerovi. On bude vědět, co dělat. 
+Hm, niestety ten Matowy Lód jest nadtopiony i[ENTER]bezużyteczny dla mnie. Proszę przynieś mi jakiś[ENTER]inny!	Hm, tenhle matný led je bohužel natažený a[ENTER]pro mě nepoužitelný. Prosím, přines mi nějaký[ENTER]jiný!
+Hm, papier ma dziwny kolor, a pieczęć jest jakaś[ENTER]krzywa. To chyba falsyfikat. Proszę, zdobądź dla[ENTER]mnie prawdziwe Notatki! Fałszywe są bezużyteczne.	Hm, papír má divnou barvu a pečeť je nějak[ENTER]křivá. To bude asi padělek. Prosím, sežeň pro[ENTER]mě pravé poznámky! Falešné jsou k ničemu.
+Hm, Tej Księgi nie da się w ogóle czytać, a do[ENTER]tego wypadają z niej strony... Przykro mi. Jest[ENTER]dla mnie bezużyteczna. Proszę, przynieś mi inną.	Hm, tuhle knihu se vůbec nedá číst, a navíc[ENTER]z ní vypadávají stránky... Je mi líto. Je[ENTER]pro mě k ničemu. Prosím, přines mi jinou.
+Hm, ten certyfikat wygląda na zwietrzały.[ENTER]Popatrz, łamie się i kruszy a tylko go dotknąłem.[ENTER]Obawiam się, że nie mogę go użyć do badań.[ENTER]Proszę, przynieś mi jakiś inny! 	Hm, ta tabulka vypadá zvětralá.[ENTER]Podívej, láme se a drolí, a jen jsem se jí dotkl.[ENTER]Obávám se, že ji nemohu použít k výzkumu.[ENTER]Prosím, přines mi nějakou jinou! 
+Hm, ten konar jest bardzo cienki i lekko wygięty.[ENTER]Obawiam się, że nie nada się do moich badań.[ENTER]Proszę, znajdź inny! 	Hm, ta větev je velmi tenká a lehce ohnutá.[ENTER]Obávám se, že se pro můj výzkum nehodí.[ENTER]Prosím, najdi jinou! 
+Hm, ten konar jest cienki i karłowaty. Obawiam[ENTER]się, że jest zbyt słaby dla mnie. Przynieś mi[ENTER]inny!	Hm, ta větev je tenká a zakrslá. Obávám[ENTER]se, že je pro mě příliš slabá. Přines mi[ENTER]jinou!
+Hm, widzisz tę głęboką rysę? Przykro mi, ale ta[ENTER]Pamiątka Po Demonie jest uszkodzona, z niej[ENTER]niczego się już nie dowiem. Proszę przynieś mi[ENTER]inną!	Hm, vidíš tu hlubokou rýhu? Je mi líto, ale ta[ENTER]upomínka na démona je poškozená, z ní[ENTER]se už nic nedozvím. Prosím, přines mi[ENTER]jinou!
+Hm. Lochy Małp nie są miejscem, którego szukamy.[ENTER]Musimy spróbować jeszcze raz! Zgodnie z tym co[ENTER]jest tutaj napisane, musimy udać się do Lochu[ENTER]Pająków. Jednak najpierw musimy zająć się[ENTER]ważniejszą sprawą: Kapitan jest zaniepokojony,[ENTER]ponieważ do wioski regularnie przybywają[ENTER]nieznajomi i zadają dziwne pytania. Udaj się do[ENTER]Kapitana i zbadaj tę sprawę. 	Hm. Opičí kobky nejsou místem, které hledáme.[ENTER]Musíme to zkusit znovu! Podle toho, co[ENTER]je tady napsáno, musíme zamířit do Pavoučí[ENTER]kobky. Nejdřív se ale musíme postarat o[ENTER]důležitější věc: Kapitán je znepokojený,[ENTER]protože do vesnice pravidelně přicházejí[ENTER]cizinci a kladou podivné otázky. Zajdi ke[ENTER]kapitánovi a zjisti, o co jde. 
+Hm.... Ząb wygląda na popsuty...[ENTER]Prawdopodobnie nie będę mógł użyć go do moich[ENTER]badań. Proszę, przynieś mi inny!	Hm.... Zub vypadá poškozeně...[ENTER]Pravděpodobně ho nebudu moci použít pro svůj[ENTER]výzkum. Prosím, přines mi jiný!
+Hmm, widzę, że jeszcze nie masz wszystkiego, czego potrzebuję. Pamiętaj, że potrzebujesz Medalu Konnego oraz 5 sztuk Materiału Rzemieślniczego. Wróć, gdy będziesz miał te przedmioty, a przygotuję dla ciebie juki. Twój koń zasługuje na to, by być lepiej wyposażonym!	Hmm, vidím, že ještě nemáš všechno, co potřebuji. Pamatuj, že potřebuješ koňskou medaili a 5 ks řemeslného materiálu. Vrať se, až budeš ty předměty mít, a připravím pro tebe brašny. Tvůj kůň si zaslouží být lépe vybaven!
+Hmm... wróć później, abym mógł dać ci zwoj teleportacyjny z współrzędnymi ruin... czy wyruszysz tam i opowiesz mi o tym? Jestem bardzo ciekawy... hoho 	Hmm... vrať se později, abych ti mohl dát teleportační svitek se souřadnicemi zříceniny... vydáš se tam a povíš mi o tom? Jsem hodně zvědavý... hoho 
+Ich komme gut voran mir der Suspension Doch ein weiteres Mal bin ich noch auf deine Hilfe angewiesen 	S odvoláním mi to jde dobře. Ale ještě jednou jsem odkázán na tvou pomoc. 
+Ich wusste du würdest es schaffen Großartig Nun werden wir alles für die Verbannung des Rotdrachen vorbereiten Ich lasse dich rufen sobald wir bereit sind 	Věděl jsem, že to zvládneš. Skvělé! Teď připravíme všechno pro vyhnání červeného draka. Nechám pro tebe poslat, jakmile budeme připraveni. 
+Idź do Handlarki Różności. 	Jdi za Obchodnicí s různostmi. 
+Idź do Handlarki Różnościami. 	Jdi za Obchodnicí s různostmi. 
+Idź do Handlarza Bronią 	Jdi za Obchodníkem se zbraněmi 
+Idź do Uriela, ma dla Ciebie zadanie.	Jdi za Urielem, má pro tebe úkol.
+Im lepiej rozumiesz recepturę, tym lepszą miksturę będziesz mógł wytworzyć. Zapoznaj się z przepisem i spróbuj wytworzyć Fioletową Miksturę. Wytwarzając miksturę musisz ją gdzieś przechować, dlatego będziesz potrzebować jeszcze Pustą Butelkę. Ta mała butelka będzie wystarczająca do wytworzenia tej mikstury. Trzymaj.	Čím lépe recept chápeš, tím lepší lektvar dokážeš vyrobit. Prostuduj recept a zkus vyrobit fialový lektvar. Až ho vyrobíš, musíš ho někam uložit, proto budeš potřebovat ještě prázdnou lahvičku. Tahle malá lahvička bude na výrobu tohoto lektvaru stačit. Tady, vezmi.
+Informacja	Informace
+Informacja: Handlarka Różności sprzedaje mikstury[ENTER]regeneracyjne oraz inne przedmioty, które w[ENTER]przyszłości mogą Ci się przydać. Nie zaszkodzi[ENTER]zatem, zrobić na niej dobre wrażenie. A teraz[ENTER]idź. 	Informace: Obchodnice s různostmi prodává regenerační[ENTER]lektvary a další předměty, které se ti[ENTER]v budoucnu mohou hodit. Neuškodí tedy[ENTER]udělat na ni dobrý dojem. A teď[ENTER]běž. 
+Istnieje %d%% szansa na pomyślne ulepszenie, w przypadku niepowodzenia poziom kilofa zostanie zredukowany o 1, a punkty wyzerowane. To co, ulepszamy?	Šance na úspěšné vylepšení je %d%%, v případě nezdaru se úroveň krumpáče sníží o 1 a body se vynulují. Tak co, vylepšíme?
+Istnieje na to sposób. Możemy stworzyć Oczyszczający Amulet Wód, który posiada magiczne właściwości oczyszczania skażonych wód i przywracania im naturalnej równowagi. Jednak do jego stworzenia potrzebujemy specjalnych składników.	Existuje na to způsob. Můžeme vytvořit Očistný amulet vod, který má magické schopnosti očišťovat znečištěné vody a vracet jim přirozenou rovnováhu. K jeho výrobě ale potřebujeme zvláštní přísady.
+Itemy +9	Předměty +9
+Itemy +9 i KD+4	Předměty +9 a KD+4
+Ja Eigentlich wurden die Bannkreise aktiviert und die Entflammung hat auch stattgefunden und die Verbannung hatte begonnen aber der Rotdrache war so mächtig dass dies fehlgeschlagen ist Er sagte dass er Yamachun 6091 wiederbeleben wird und er die Versiegelung entfernen wird Aber er hat auch großen Schaden durch unseren Verbannungs Versuch erlitten 	Ano, vlastně se kruhy vyhnání aktivovaly a zažehnutí také proběhlo a vyhnání začalo, ale červený drak byl tak mocný, že to selhalo. Řekl, že vzkřísí Yamachuna (6091) a odstraní pečeť. Ale náš pokus o vyhnání mu také způsobil velké škody. 
+Ja hier sind sie 	Ano, tady jsou. 
+Ja postaram się zbadać tak dużo jak to możliwe z[ENTER]tej stopionej brei. Nie będę mógł przebadać[ENTER]kolejnego Matowego Lodu aż do jutra.	Pokusím se prozkoumat co nejvíc z té rozteklé[ENTER]hmoty. Další matný led nebudu moci prozkoumat[ENTER]až do zítřka.
+Jako nagrodę otrzymasz od Biologa Chaegirab:	Jako odměnu dostaneš od biologa Chaegiraba:
+Jednak będę potrzebował czasu, aby uratować[ENTER]przynajmniej parę stron, dlatego też kolejną[ENTER]Księgę będę w stanie zbadać dopiero jutro.	Ale budu potřebovat čas, abych zachránil[ENTER]alespoň pár stránek, proto další[ENTER]knihu budu moci prozkoumat až zítra.
+Jednak będę potrzebował trochę czasu na[ENTER]zanalizowanie go i dopiero jutro mogę przebadać[ENTER]kolejny Ząb. 	Budu ale potřebovat trochu času, abych ho[ENTER]rozebral, a další zub budu moci[ENTER]prozkoumat až zítra. 
+jest resetowany do minimalnej wartości. 	se resetuje na minimální hodnotu. 
+Jest to fragment Smoczego Kamienia, bardzo[ENTER]rzadkiego i cennego kryształu o niebywałej mocy.[ENTER]Mówi się, że drzemie w nim dusza smoka. Ach,[ENTER]jakie to piękne![ENTER]Czujesz, jak przepełnia cię jego moc?[ENTER]Przynieś mi łącznie dziesięć takich fragmentów, a[ENTER]zespolę je w jeden kamień. 	To je úlomek dračího kamene, velmi[ENTER]vzácného a cenného krystalu nevídané síly.[ENTER]Říká se, že v něm dřímá duše draka. Ach,[ENTER]jak je to krásné![ENTER]Cítíš, jak tě jeho síla naplňuje?[ENTER]Přines mi celkem deset takových úlomků a[ENTER]spojím je v jeden kámen. 
+Jestem gotowy! 	Jsem připraven! 
+Jestem gotowy.	Jsem připraven.
+Jestem pod wrażeniem, jak daleko zaszedłeś. Widziałam wielu, którzy upadli znacznie wcześniej, ale ty masz w sobie coś wyjątkowego. Potencjał, którego nie widuje się często.	Jsem ohromená, jak daleko jsi došel. Viděla jsem mnoho těch, kdo padli mnohem dřív, ale ty v sobě máš něco výjimečného. Potenciál, který se nevidí často.
+Jesteś chroniony przed Klątwą Małp.	Jsi chráněn před opičí kletbou.
+Jesteś gotów, by poznać tajniki zielarstwa. Zielarstwo to sztuka zbierania rzadkich i cennych roślin, które mogą być używane do tworzenia eliksirów, mikstur i innych przedmiotów. Jest to umiejętność wymagająca precyzji i wiedzy, ale przynosi wiele korzyści.	Jsi připraven poznat tajemství bylinkářství. Bylinkářství je umění sbírat vzácné a cenné rostliny, které lze použít k výrobě elixírů, lektvarů a dalších předmětů. Je to dovednost vyžadující přesnost a znalosti, ale přináší mnoho výhod.
+Jesteś naszym wybawcą! Jestem ci dozgonnie[ENTER]wdzięczna. Proszę, to moje Yang. Zabierz,[ENTER]wprawdzie nie jest zbyt dużo, ale w pełni[ENTER]zasłużyłeś. 	Jsi náš zachránce! Jsem ti nesmírně[ENTER]vděčná. Prosím, tady jsou moje Yang. Vezmi si je,[ENTER]sice není moc, ale plně sis je[ENTER]zasloužil. 
+Jesteś pierwszym, który domaga się dostępu do[ENTER]Świątyni Smoka. Wpuszczę cię, o ile posiadasz[ENTER]wystarczającą ilość Krętych Kluczy. Na początku[ENTER]musisz jednak ustalić tajemną liczbę. W przeciągu[ENTER]następnych 5 minut możesz ją przekazać swoim[ENTER]kompanom, którzy wtedy też udzielę dostępu.[ENTER]Pamiętaj również, że moc Kluczy wystarczy jedynie[ENTER]na 60 minut. W przeciągu tego czasu musicie[ENTER]pokonać Smoka! 	Jsi první, kdo žádá o přístup do[ENTER]Dračího chrámu. Pustím tě dál, pokud máš[ENTER]dostatek klikatých klíčů. Nejdřív[ENTER]ale musíš určit tajné číslo. Během[ENTER]následujících 5 minut ho můžeš sdělit svým[ENTER]společníkům, kterým pak také udělím přístup.[ENTER]Pamatuj také, že síla klíčů vystačí jen[ENTER]na 60 minut. Během této doby musíte[ENTER]porazit draka! 
+Jesteś przemieniony.	Jsi proměněn.
+Jesteś za daleko, podejdź bliżej.	Jsi příliš daleko, přistup blíž.
+Jesteśmy tak blisko celu – nie rezygnuj! Przynieś[ENTER]mi Skóry Mantykory! 	Jsme tak blízko cíli - nevzdávej to! Přines[ENTER]mi kůže mantikor! 
+Jeszcze troszkę 	Ještě troška 
+Jeśli chcesz wyposażyć swojego konia w juki, będę potrzebował od ciebie dwóch rzeczy:	Pokud chceš svého koně vybavit brašnami, budu od tebe potřebovat dvě věci:
+Jeśli chcesz zabiorę cię bezpośrednio do jaskini[ENTER]Smoka. Daj mi teraz 	Jestli chceš, zavedu tě přímo do jeskyně[ENTER]draka. Dej mi teď 
+Jeśli kiedykolwiek będziesz potrzebował więcej Masek Sabaha, śmiało podejdź i kup je ode mnie. Każda z nich oferuje te same moce i ochronę przed klątwą w Świątyni Hwang.	Pokud někdy budeš potřebovat další Sabahovy masky, klidně přijď a kup si je u mě. Každá z nich nabízí stejné schopnosti a ochranu před kletbou v Chrámu Hwang.
+Jeśli Min-Sun naprawdę potrzebuje tej księgi, to znaczy, że coś większego się dzieje. Pamiętaj o moich słowach, kiedy wrócisz do niej. Nie wszyscy, którzy oferują pomoc, mają na myśli twoje dobro.	Pokud Min-Sun tu knihu opravdu potřebuje, znamená to, že se děje něco většího. Pamatuj na má slova, až se k ní vrátíš. Ne každý, kdo nabízí pomoc, myslí na tvé dobro.
+Jeśli pomożesz nam w tej sprawie, to otrzymasz[ENTER]drogocenną Księgę, która należała do[ENTER]mojego poległego towarzysza Mi-Songa. Za to[ENTER]musisz znacznie przerzedzić populację Tygrysów. 	Pokud nám v této věci pomůžeš, dostaneš[ENTER]vzácnou knihu, která patřila[ENTER]mému padlému druhovi Mi-Songovi. Za to[ENTER]musíš výrazně prořídit populaci tygrů. 
+Jeżeli chcesz rady, udaj się z tą Księgą do Uriela, jeśli ktokolwiek miałby Ci pomóc to na pewno nie będzie to Min-Sun.	Pokud chceš radu, zajdi s touto knihou za Urielem, jestli ti někdo pomůže, určitě to nebude Min-Sun.
+Jeżeli masz odpowiednio dużo szczęścia będziesz mógl zawalczyć o wyłowienie ryby. Zobaczysz wtedy okno mini-gry. Gra aktywuje się po 3 sekundach, dlatego masz chwilę na przygotowanie się. Kiedy zostanie aktywowana, Twoim zdaniem jest utrzymanie ryby w zielonym polu. Kiedy klikasz spację, rybka zostanie pchnięta do góry.	Pokud budeš mít dost štěstí, budeš moci bojovat o vylovení ryby. Uvidíš pak okno minihry. Hra se aktivuje po 3 sekundách, takže máš chvilku na přípravu. Jakmile se aktivuje, tvým úkolem je udržet rybu v zeleném poli. Když stiskneš mezerník, ryba se vymrští nahoru.
+Jeżeli nie interesuje ciebie bieganie za kwiatkami, możesz je zdobyć na rynku od innych graczy, albo zdobyć zabijając potwory. Sam zdecyduj co będzie dla Ciebie lepsze!	Pokud tě nebaví běhat za kytičkami, můžeš je získat na tržišti od jiných hráčů, nebo je získat zabíjením příšer. Rozhodni se sám, co je pro tebe lepší!
+Jeżeli przyniesiesz odrobinę Yang i pyłu, mogę dla Ciebie to zrobić. Daj mi miksturę, której efekt chcesz przedłużyć.	Pokud přineseš trochu Yang a prachu, můžu to pro tebe udělat. Dej mi lektvar, jehož účinek chceš prodloužit.
+Juki Konne	Koňské brašny
+Juki Konne zostały poszerzone o dodatkowe miejsce.	Koňské brašny byly rozšířeny o další místo.
+Juki to specjalne sakwy, które możesz zamontować na swoim koniu. Dzięki nim będziesz mógł przenosić więcej przedmiotów w trakcie swoich podróży. Bez nich twój koń nie pokaże pełni swoich możliwości!	Brašny jsou zvláštní vaky, které můžeš připevnit na svého koně. Díky nim budeš moci na cestách nést více předmětů. Bez nich kůň neukáže své plné schopnosti!
+Już nie potrzebuję tego starego, dziwacznego,[ENTER]trójkątnego przedmiotu. 	Tenhle starý, divný,[ENTER]trojúhelníkový předmět už nepotřebuji. 
+Kamienie Metin zakłócają spokój pustyni, a ich moc przyciąga coraz groźniejsze stworzenia. Musimy je zniszczyć, aby ochronić naszą ziemię. Pokaż, że możesz stawić czoła tej sile.	Kameny Metin narušují klid pouště a jejich síla přitahuje stále nebezpečnější tvory. Musíme je zničit, abychom ochránili naši zem. Ukaž, že se této síle dokážeš postavit.
+Kamień ma wielką moc, którą muszę wykorzystać. To wszystko, co mogę powiedzieć. Proszę, zdobądź go dla mnie. Członkowie sekty są niebezpieczni i nie cofną się przed niczym, aby chronić to, co uważają za swoje. Nie rzucaj się w oczy i działaj ostrożnie.	Ten kámen má velkou moc, kterou musím využít. To je vše, co mohu říct. Prosím, získej ho pro mě. Členové sekty jsou nebezpeční a před ničím nezaváhají, aby ochránili to, co považují za své. Nevystrkuj hlavu a jednej opatrně.
+Kamień Tygrysa	Tygří kámen
+Kapelusz nie jest zrobiony ze słomy tylko z[ENTER]włókien kokosowych. A one nie przydadzą mi się nanic. 	Klobouk není ze slámy, ale z[ENTER]kokosových vláken. A ta se mi k ničemu nehodí. 
+Każdy posiadacz Demonicznego Klucza może wejść do Wieży pomimo osiągnięcia standardowego limitu wejść.	Každý držitel Démonického klíče může vstoupit do věže, i když dosáhl běžného limitu vstupů.
+Kehre mit dem Reinen Lumen zu Yak Hwan zurück 	Vrať se s čistým lumen k Yak Hwanovi. 
+Kiedy będziesz gotowy podejdź do zbiornika wodnego w Mieście Pierwszym, mocno się zamachnij i zarzuć wędkę. Teraz czekaj i bądź cierpliwy.	Až budeš připraven, přistup k vodní nádrži v Prvním městě, silně se rozmáchni a hoď prut. Teď čekej a buď trpělivý.
+Kiedy zdobędziesz Esencję Natury i Esencję Wody, wróć do mnie. Wspólnie stworzymy amulet, który oczyści nasze wody i przywróci życie rybom. Powodzenia!	Až získáš esenci přírody a esenci vody, vrať se ke mně. Společně vytvoříme amulet, který očistí naše vody a vrátí život rybám. Hodně štěstí!
+Kiedy złapiesz rybę na przynęte zostanie to zakomunikowane poprzez chmurkę z ikoną ryby nad głową postaci. Kiedy chmurka zniknie musisz nacisnąć spacje.	Když ryba zabere, oznámí se to obláčkem s ikonou ryby nad hlavou postavy. Až obláček zmizí, musíš stisknout mezerník.
+Klejnoty dla badań nad bronią 	Drahokamy pro výzkum zbraní 
+Klucz możesz kupić ode mnie. Cena klucza zmienia się codziennie o godz. 5:00.	Klíč si můžeš koupit u mě. Cena klíče se mění každý den v 5:00.
+Klucz zostanie zabrany przy wejściu do Wieży.	Klíč bude při vstupu do věže odebrán.
+Klątwa Czerwonego Lasu I	Kletba Červeného lesa I
+Klątwa Czerwonego Lasu II	Kletba Červeného lesa II
+Klątwa Lasu Duchów	Kletba Lesa duchů
+Klątwa Wieży Demonów przenika Twoje ciało,[ENTER]sprawiając, że stajesz się bardziej podatny na obrażenia.[ENTER]Opuszczaj to miejsce albo przygotuj się na ból i cierpienie! 	Kletba Věže démonů proniká tvým tělem a[ENTER]činí tě náchylnějším k zranění.[ENTER]Opusť toto místo, nebo se připrav na bolest a utrpení! 
+Kogo my tu mamy? Ja właśnie złowiłem swoją pierwszą rybę od dawna! Dzięki Tobie nasze wody znowu są czyste. Może chcesz się dołączyć i pokaże Ci jak poprawnie łowić?	Koho tu máme? Já jsem právě chytil první rybu po dlouhé době! Díky tobě jsou naše vody zase čisté. Nechceš se přidat a ukážu ti, jak se správně rybaří?
+Kompania Martwych I 	Setnina mrtvých I 
+Kompania Martwych II 	Setnina mrtvých II 
+Konnte Yon I Walker die Gravur lesen Oh ein Brief mit allen Informationen von ihm Sehr gut zeig her 	Dokázal Yon-I-Walker přečíst rytinu? Ó, dopis se všemi informacemi od něj. Výborně, ukaž. 
+Kowal potrzebuje rudę na wykucie nowej zbroi.[ENTER]Przynieś mu 100 Rud Miedzi, 100 Kawałków Pereł i[ENTER]100 sztuk Rudy Ebonitu. Materiały możesz zdobyć[ENTER]używając Kilofa i umiejętności górnictwa na całej[ENTER]mapie. Możesz również handlować z innymi graczami[ENTER]i kupić u nich rudę. 	Kovář potřebuje rudu na výrobu nové zbroje.[ENTER]Přines mu 100 měděných rud, 100 kusů perel a[ENTER]100 ks ebonitové rudy. Materiály můžeš získat[ENTER]pomocí krumpáče a dovednosti těžby na celé[ENTER]mapě. Můžeš také obchodovat s ostatními hráči[ENTER]a koupit u nich rudu. 
+Koń jest już przywołany.	Kůň už je přivolán.
+Kraina Gigantów znajduje się pomiędzy górami, na[ENTER]skraju pustyni. Miejsce to jest zamieszkiwane[ENTER]przez Gigantów. Są oni nie tylko niesamowicie[ENTER]silni, ale również bardzo agresywni. Każdy z nich[ENTER]nosi przy sobie małe tabliczki... zastanawiam[ENTER]się, czy to właśnie one kryją sekret ich mocy. 	Země obrů leží mezi horami, na[ENTER]okraji pouště. Toto místo obývají[ENTER]obři. Jsou nejen neuvěřitelně[ENTER]silní, ale také velmi agresivní. Každý z nich[ENTER]nosí u sebe malé tabulky... zajímalo by[ENTER]mě, jestli právě ony ukrývají tajemství jejich síly. 
+Kronika Rzemieślników	Kronika řemeslníků
+Kronika? To nie jest coś, co po prostu oddaje się każdemu, kto o nią poprosi. Skąd wiesz o tej księdze?	Kronika? To není něco, co se jen tak dává každému, kdo o ni požádá. Odkud o té knize víš?
+Królestwo możesz zmienić tylko raz na 4 dni. 	Království můžeš změnit jen jednou za 4 dny. 
+Królewska Gwardia	Královská garda
+Kto budzi Strażnika Lasu?	Kdo budí Strážce lesa?
+Która Strzała nie występuje w MT2009 PLUS? 	Který šíp se v MT2009 PLUS nevyskytuje? 
+Która Tarcza nie występuje w MT2009 PLUS 	Který štít se v MT2009 PLUS nevyskytuje 
+Która umiejętność nie występuje w MT2009 PLUS? 	Která dovednost se v MT2009 PLUS nevyskytuje? 
+Która ze wskazanych nie jest drugą wioską w[ENTER]MT2009 PLUS? 	Která z uvedených není druhou vesnicí v[ENTER]MT2009 PLUS? 
+Która ze wskazanych nie jest pierwszą wioską w[ENTER]MT2009 PLUS? 	Která z uvedených není první vesnicí v[ENTER]MT2009 PLUS? 
+Które Królestwo nie istnieje w MT2009 PLUS? 	Které království v MT2009 PLUS neexistuje? 
+Który kolor Konia jest niedostępny w MT2009 PLUS 	Která barva koně není v MT2009 PLUS dostupná 
+Który kolor włosów jest niedostępny w MT2009 PLUS 	Která barva vlasů není v MT2009 PLUS dostupná 
+Który Naszyjnik nie występuje w MT2009 PLUS 	Který náhrdelník se v MT2009 PLUS nevyskytuje 
+Który Potwór nie występuje w MT2009 PLUS? 	Která příšera se v MT2009 PLUS nevyskytuje? 
+Który z wymienionych to teren nie neutralny w[ENTER]MT2009 PLUS? 	Které z uvedených území není v[ENTER]MT2009 PLUS neutrální? 
+Któryś z graczy jest zajęty, nie możesz teraz zakończyć ślubu.	Některý z hráčů je zaneprázdněný, teď nemůžeš ukončit svatbu.
+Kwiatek jest za trudny do zerwania. Spróbuj znów!	Květina se příliš těžko trhá. Zkus to znovu!
+Las Duchów Lungsam	Les duchů Lungsam
+Lee Chung, komendant Wojowników Cieni, dowiedział[ENTER]się czegoś więcej o Czerwonym Kwarcu Piekieł. Aby[ENTER]go wyprodukować potrzeba trzech różnych[ENTER]substancji: Ziemię Wulkaniczną Doyyumhwaji,[ENTER]Płonącą Grzywę oraz Kamień Węgielny. Poluj na[ENTER]Płomienie, Ognistych Wojowników oraz Walczące[ENTER]Tygrysy w Ognistej Ziemi, aby zdobyć substancje.[ENTER]Następnie daj do uformowania 20 szt. Czerwonego[ENTER]Kwarcu Piekieł. Zanim jednak wyruszysz do walki,[ENTER]odszukaj Lee Chung. 	Lee Chung, velitel Stínových bojovníků, zjistil[ENTER]něco víc o Červeném pekelném křemeni. K jeho[ENTER]výrobě jsou potřeba tři různé[ENTER]látky: sopečná půda z Doyyumhwaji,[ENTER]Planoucí hříva a Základní kámen. Lov na[ENTER]Plameny, Ohnivé bojovníky a Bojující[ENTER]tygry v Ohnivé zemi, abys tyto látky získal.[ENTER]Pak nech vytvarovat 20 ks Červeného[ENTER]pekelného křemene. Než se ale vydáš do boje,[ENTER]vyhledej Lee Chunga. 
+Liczba ta może się składać jedynie z cyfr. 	Toto číslo se může skládat pouze z číslic. 
+Limit jest resetowany codziennie o godzinie 5:00.	Limit se resetuje každý den v 5:00.
+Limit wejść 	Limit vstupů 
+lipa	šmejd
+List Gończy	Zatykač
+List Gończy:	Zatykač:
+Loch Pająków Poz. 2	Pavoučí kobka, úr. 2
+Magiczny Pył 	Magický prach 
+Mają 8 nóg I 	Mají 8 nohou I 
+Mają 8 nóg II 	Mají 8 nohou II 
+Mają 8 nóg II unused 	Mají 8 nohou II unused 
+Mają 8 nóg III 	Mají 8 nohou III 
+Mam 10 sztuk Kwiatu Brzoskwini, tak jak prosił mnie Baek-Go, powinienem do niego pójść.	Mám 10 ks broskvového květu, jak mě požádal Baek-Go, měl bych za ním zajít.
+Mam cie!	Mám tě!
+Mam Futro Tygrysa. 	Mám tygří kožešinu. 
+Mam Kwiaty Brzoskwini	Mám broskvové květy
+Mam obie esencje.	Mám obě esence.
+Mam Oczyszczający Amulet Wód, muszę teraz podejść pod dowolny zbiornik wodny i użyć amuletu.	Mám Očistný amulet vod, teď musím přijít k libovolné vodní nádrži a amulet použít.
+Mam tu wszystko, co może ci być potrzebne - świeże składniki i najlepsze narzędzia, które ułatwią ci pracę.	Mám tu všechno, co můžeš potřebovat - čerstvé přísady a nejlepší nástroje, které ti usnadní práci.
+Mam wszystkie przedmioty.	Mám všechny předměty.
+Mam wszystkie składniki.	Mám všechny přísady.
+Mapa Zin-Sa-Gui otwiera drogę na następne piętro.[ENTER]Zniszcz kamienie Metin, aby ją odnaleźć. 	Mapa Zin-Sa-Gui otevírá cestu do dalšího patra.[ENTER]Znič kameny Metin, abys ji našel. 
+Mapa Ślubna	Svatební mapa
+Mapę znajdziesz jeszcze u %s.	Mapu najdeš ještě u %s.
+Maska Sabaha?	Sabahova maska?
+Masz 5 minut, aby przekazać liczbę %s! 	Máš 5 minut na předání čísla %s! 
+Masz mniej niż 5? Szkoda. Z tym nic nie mogę[ENTER]zrobić. Może następnym razem. 	Máš míň než 5? Škoda. S tím nic nezmůžu.[ENTER]Možná příště. 
+Masz na myśli tę Księgę? 	Myslíš tuhle knihu? 
+Masz przy sobie Eliksir Słońca lub Księżyca? Czy wiesz, że możesz je napełnić energią życia lub magii? Dzięki temu będą one mogły przez cały czas utrzymać Ciebie przy życiu, kiedy Ty będziesz walczyć z przeciwnikami! Przynieś trochę Czerwonych Mikstur lub Niebieskich Mikstur, aby wypełnić Eliksir ich mocą.	Máš u sebe Elixír slunce nebo měsíce? Víš, že je můžeš naplnit energií života nebo magie? Díky tomu tě budou moci po celou dobu udržovat naživu, zatímco ty budeš bojovat s protivníky! Přines nějaké červené nebo modré lektvary, aby ses mohl elixír naplnit jejich silou.
+Masz specjalną Książkę Kucharskę? 	Máš speciální kuchařku? 
+Masz wszystkie 2000 Grotów Strzał.[ENTER]Zanieś je Kapitanowi. 	Máš všech 2000 hrotů šípů.[ENTER]Odnes je kapitánovi. 
+Masz za mało Punktów Energii. Aby przywołać konia, potrzebujesz ich co najmniej %d. 	Máš příliš málo bodů energie. K přivolání koně jich potřebuješ alespoň %d. 
+Masz za wysoki poziom.	Máš příliš vysokou úroveň.
+Materiały do Kuli Polimorfii 	Materiály na Kouli proměny 
+Materiały Rzemieślnicze	Řemeslné materiály
+Małpa patrzy się na Ciebie i macha rękami. Może coś chce? Może jest głodna? Znajdź jej coś do jedzenia. Przynieś Jaskiniowy Grzyb.	Opice se na tebe dívá a mává rukama. Možná něco chce? Možná má hlad? Najdi jí něco k jídlu. Přines jeskynní houbu.
+Meine Männer haben bereits bereits zwei Bannkreise aufgestellt Deine Aufgabe ist es nun sie zu entzünden Wirf den Bannbeutel auf die Kreise und sie werden sich entflammen Das wird die Verbannung des Rotdrachen vollziehen 	Moji muži už postavili dva kruhy vyhnání. Tvým úkolem je je zažehnout. Hoď váček vyhnání na kruhy a ty se vznítí. To vyhnání červeného draka dokoná. 
+Mimo wszystko, zamierzam przebadać tę Notatkę.[ENTER]Może dowiem się chociaż kto ją podrobił. Nie będę[ENTER]w stanie przebadać kolejnych Notatek aż do jutra.	I přesto tuto poznámku prozkoumám.[ENTER]Možná se aspoň dozvím, kdo ji padělal. Další[ENTER]poznámky nebudu moci prozkoumat až do zítřka.
+Min-Sun ma swoje plany, a ci, którzy jej pomagają, często nie wiedzą, w co się pakują. Jej przysługi mogą cię wiele kosztować. Przekażę ci Kronikę, ale wiedz jedno – uważaj na nią. Ta księga jest potężna, ale wiedza, którą z niej czerpiesz, może okazać się równie niebezpieczna, jak twoi wrogowie.	Min-Sun má své plány a ti, kdo jí pomáhají, často nevědí, do čeho se pouštějí. Její služby tě mohou stát hodně. Předám ti kroniku, ale věz jedno - dávej na ni pozor. Ta kniha je mocná, ale vědění, které z ní čerpáš, může být stejně nebezpečné jako tví nepřátelé.
+Min-Sun pomoże mi stworzyć potężną zbroję z Czarnej Stali, muszę najpierw zdobyć trzy przedmioty: Kronikę Rzemieślników od Płatnerza z Wieży Demonów, Korzeń z głębi Czerwonego Lasu oraz Płomień Potępionych, który zdobędziesz od potężnych istot w Piekle – Płomiennego Egzekutora i Piekielnego Żarłacza Dusz.	Min-Sun mi pomůže vytvořit mocnou zbroj z černé oceli, musím nejdřív získat tři předměty: Kroniku řemeslníků od platnéře z Věže démonů, kořen z hloubi Červeného lesa a Plamen zatracených, který získáš od mocných bytostí v pekle - Plamenného popravčího a Pekelného žrouta duší.
+Min-Sun z Głuchej Przełęczy wysłała mnie po nią.	Min-Sun z Hluchého průsmyku mě pro ni poslala.
+Min-Sun, mówisz? Ty naprawdę z nią współpracujesz?	Min-Sun, říkáš? Ty s ní opravdu spolupracuješ?
+Misja %d zakończona. 	Úkol %d dokončen. 
+Misja dostarczenia skrzyni zakończyła się sukcesem! Teraz, by zakończyć swoje zadanie, musisz wrócić do M1 i spotkać się z dozorcą, który czeka na Ciebie, aby osobiście podziękować za Twoje wysiłki i oddanie. To czas, by odebrać zasłużoną nagrodę, którą dozorca przygotował specjalnie dla Ciebie jako wyraz wdzięczności.	Úkol doručení truhly skončil úspěchem! Nyní, abys svůj úkol dokončil, musíš se vrátit do M1 a setkat se se správcem, který na tebe čeká, aby ti osobně poděkoval za tvé úsilí a oddanost. Je čas převzít zasloženou odměnu, kterou pro tebe správce připravil jako výraz vděčnosti.
+Misja została przyjęta. Zabij %sx %s!	Úkol přijat. Zabij %sx %s!
+Misja została wykonana, możesz odebrać nagrodę.	Úkol byl splněn, můžeš si vyzvednout odměnu.
+Misje możesz wykonać raz dziennie.	Úkoly můžeš plnit jednou denně.
+Mit dieser Magmasuspension werden wir den Rotdrachen verbannen können Yak Hwan wird dich dann später über das genaue Prozedere aufklären Bitte beschaffe mir nun 100 Flaschen Dok Wasser Ich mache hier so lange weiter 	S touto magmatickou suspenzí budeme moci červeného draka vyhnat. Yak Hwan tě pak později informuje o přesném postupu. Prosím, sežeň mi teď 100 lahví vody Dok. Já tu zatím budu pokračovat. 
+Mogę dać ci trochę skóry.[ENTER]Ale nic na tym świecie nie jest za darmo.[ENTER]Co powiesz na wymianę? Dostaniesz ode mnie trochę[ENTER]skóry, jeśli dostarczysz mi żółć z niedźwiedzi.[ENTER]Często potrzebuję żółci do gotowania moich[ENTER]ulubionych smakołyków.[ENTER]Jeśli nie chcesz mi pomóc, no cóż, jakoś sobie[ENTER]sam poradzę. 	Můžu ti dát trochu kůže.[ENTER]Ale nic na tomto světě není zadarmo.[ENTER]Co říkáš na výměnu? Dostaneš ode mě trochu[ENTER]kůže, když mi přineseš žluč z medvědů.[ENTER]Často potřebuji žluč k vaření svých[ENTER]oblíbených pochoutek.[ENTER]Pokud mi nechceš pomoct, no což, nějak si[ENTER]poradím sám. 
+Mogę prosić Cię o przysługę? Jak wiesz jestem[ENTER]zdrajcą, a jako zdrajca ciężko teraz wyżyć.[ENTER]Kiedyś żyłem bardzo dostatnio, ale teraz jest[ENTER]dokładnie na odwrót... Od tamtej pory zawsze[ENTER]uciekam i nie mogę odpocząć. A dodatkowo mam[ENTER]kontakt z dużą ilością chorób. 	Mohu tě požádat o laskavost? Jak víš, jsem[ENTER]zrádce a jako zrádce je dnes těžké přežít.[ENTER]Kdysi jsem žil velmi zámožně, ale teď je to[ENTER]přesně naopak... Od té doby neustále[ENTER]utíkám a nemohu si odpočinout. A navíc jsem[ENTER]v kontaktu s velkým množstvím nemocí. 
+Mogę wynająć Ci konia, jednak koń musi odpocząć po ostatniej jeździe.. Wystarczy mu godzina odpoczynku. 	Mohu ti půjčit koně, ale kůň si musí po poslední jízdě odpočinout.. Stačí mu hodina odpočinku. 
+Możesz dzisiaj wejść jeszcze %d razy (używasz klucza).	Dnes můžeš vstoupit ještě %d krát (používáš klíč).
+Możesz dzisiaj wejść jeszcze %d razy.	Dnes můžeš vstoupit ještě %d krát.
+Możesz go zdobyć z ogrów w Krainie Gigantów. 	Můžeš ho získat ze zlobrů v Zemi obrů. 
+Możesz posiadać maksymalnie %d aktywne efekty z tej grupy.	Z této skupiny můžeš mít nejvýše %d aktivní efekty.
+Możesz zwiększyć szansę na pomyślne przywołanie poprzez trening swoich umiejętności. 	Šanci na úspěšné přivolání můžeš zvýšit tréninkem svých dovedností. 
+Mrok i światło są tylko stronami tej samej monety. Czy jesteś gotów stanąć twarzą w twarz z tym, co skrywa się w cieniu twojej duszy? Chciałabym cię zaprosić do miejsca, które istnieje poza granicami naszego świata. To labirynt, w którym twoja odwaga, spryt i siła zostaną poddane próbie. Czy odważysz się wkroczyć na tę ścieżkę i stawić czoła wyzwaniom, które cię tam czekają?	Temnota a světlo jsou jen strany téže mince. Jsi připraven postavit se tváří v tvář tomu, co se skrývá ve stínu tvé duše? Ráda bych tě pozvala na místo, které existuje za hranicemi našeho světa. Je to labyrint, v němž bude tvá odvaha, vtip a síla podrobena zkoušce. Odvážíš se vstoupit na tuto cestu a postavit se výzvám, které tě tam čekají?
+Musisz mieć większy lub równy poziom od wybranego.	Musíš mít úroveň vyšší nebo rovnou vybrané.
+Musisz odczekać %s do następnego odbioru.	Do dalšího vyzvednutí musíš počkat %s.
+Musisz polować na: %s	Musíš lovit: %s
+Musisz posiadać przynajmniej %d poziom, aby uczyć się tego przepisu..	Musíš mít alespoň %d. úroveň, aby ses mohl učit tento recept..
+Musisz stać obok zbiornika wodnego.	Musíš stát vedle vodní nádrže.
+Musisz zebrać jeszcze %s szt. następujących[ENTER]materiałów: 	Musíš ještě sehnat %s ks těchto[ENTER]materiálů: 
+Muszę zdobyć Kamień Tygrysa, który jest w posiadaniu członków sekty niedaleko wejścia do Świątyni Hwang. Jest mi on potrzebny... aby spełnić moje cele. Nie mogę zdradzić więcej na ten moment, ale uwierz mi, jest to kluczowe.	Musím získat Tygří kámen, který mají členové sekty nedaleko vchodu do Chrámu Hwang. Potřebuji ho... abych splnil své cíle. Nemohu teď prozradit víc, ale věř mi, je to zásadní.
+Mądry Uriel uważa, że czwarta Strona może zostać[ENTER]odnaleziona w Lochu Małp Jungsun Dong na Pustyni[ENTER]Yongbi. Są tam dwa pomniki. Prawdopodobnie[ENTER]czwarta Strona znajduje się przy jednym z nich.[ENTER]Udaj się na Pustynię Yongbi i poszukaj pomników w[ENTER]Jungsun Dong. 	Moudrý Uriel se domnívá, že čtvrtou stránku lze[ENTER]najít v Opičí kobce Jungsun Dong na poušti[ENTER]Yongbi. Jsou tam dva pomníky. Čtvrtá stránka[ENTER]je pravděpodobně u jednoho z nich.[ENTER]Zamiř na poušť Yongbi a hledej pomníky v[ENTER]Jungsun Dong. 
+Na %d wytworzeń %d zakończyło się pomyślnie.	Z %d výrob se %d podařilo.
+Na ciele znalezionym w Dolinie Seungryong,[ENTER]znajdował się Amulet, na którym jest[ENTER]wygrawerowane imię Mirine. Idź do Mirine i daj[ENTER]jej znaleziony Jadeitowy Naszyjnik+2 i Amulet. 	Na těle nalezeném v Údolí Seungryong[ENTER]byl amulet, na kterém je[ENTER]vyryto jméno Mirine. Zajdi za Mirine a dej[ENTER]jí nalezený nefritový náhrdelník+2 a amulet. 
+Na dzisiaj już wystarczy. Więcej niż dziesięć Cor[ENTER]Draconis na dzień jest ponad moje siły.[ENTER]Jestem wycieńczony i muszę trochę odpocząć.[ENTER]Przyjdź ponownie jutro. 	Pro dnešek stačí. Víc než deset Cor[ENTER]Draconis denně je nad mé síly.[ENTER]Jsem vyčerpaný a musím si trochu odpočinout.[ENTER]Přijď zase zítra. 
+Na obecnym poziomie otrzymasz %s Yang. Możesz je odbierać co 1 dzień (wyjątek etap4).	Na současné úrovni dostaneš %s Yang. Můžeš si je vyzvedávat každý 1 den (výjimka: etapa 4).
+Na pewno podexpić Cię do %d poziomu?	Opravdu tě mám vytáhnout na %d. úroveň?
+Na polowanie![ENTER]Upolowanie Pół-Boga niedźwiedzia Bera to[ENTER]najlepsza możliwość zdobycia Łapy Niedźwiedzia. 	Na lov![ENTER]Ulovení polobožského medvěda Bera je[ENTER]nejlepší možnost, jak získat medvědí tlapu. 
+Na przejście labiryntu masz 10 minut.	Na projití labyrintu máš 10 minut.
+Na razie przebadam ten. Do jutra nie będę mógł[ENTER]zająć się kolejnym Konarem Zelkova.	Zatím prozkoumám tuhle. Do zítřka se nebudu moci[ENTER]věnovat další zelkovové větvi.
+Naara, pradawna Strażniczka Lasu Duchów, chroni tajemnice tego miejsca i utrzymuje klątwę przy życiu. Jej moc jest ogromna, a obecność przytłaczająca. Aby ostatecznie uwolnić las od mroku, musisz pokonać Naarę i zakończyć jej panowanie nad tą przeklętą krainą.	Naara, prastará strážkyně Lesa duchů, chrání tajemství tohoto místa a udržuje kletbu při životě. Její moc je obrovská a její přítomnost ohromující. Abys les definitivně osvobodil od temnoty, musíš porazit Naaru a ukončit její vládu nad touto prokletou zemí.
+Nabira, były członek sekty ezoteryków, jest teraz poszukiwany i ukrywa się przed swoimi dawnymi współtowarzyszami. Nabira wyraził swoje zaniepokojenie listem gończym i poprosił o pomoc w zdobyciu Kamienia Tygrysa. Stwierdził, że kamień ten jest niezbędny do spełnienia jego tajemniczych celów, które na razie pozostają nieujawnione. Kamień Tygrysa znajduje się w posiadaniu członków sekty ezoteryków, niedaleko wejścia do Świątyni Hwang.	Nabira, bývalý člen sekty ezoteriků, je nyní hledaný a skrývá se před svými dřívějšími druhy. Nabira vyjádřil znepokojení nad zatykačem a požádal o pomoc při získání Tygřího kamene. Prohlásil, že tento kámen je nezbytný pro splnění jeho tajemných cílů, které zatím zůstávají neodhaleny. Tygří kámen drží členové sekty ezoteriků nedaleko vchodu do Chrámu Hwang.
+Nadano EQ.	Výbava byla udělena.
+Nagroda za ukończoną misję:	Odměna za dokončený úkol:
+Najtrudniejszy do zdobycia będzie Płomień Potępionych. Tego ognia nie znajdziesz na powierzchni tego świata. Musisz zejść do Piekła, gdzie spotkasz istoty o mrocznej potędze – Płomiennego Egzekutora oraz Piekielnego Żarłacza Dusz. Każdy z nich nosi w sobie fragment piekielnej mocy, uwięzionej w skamieniałym płomieniu. Zdobycie tego nie będzie łatwe, ale wiem, że jesteś w stanie to zrobić.	Nejtěžší bude získat Plamen zatracených. Tento oheň na povrchu tohoto světa nenajdeš. Musíš sestoupit do pekla, kde potkáš bytosti temné moci - Plamenného popravčího a Pekelného žrouta duší. Každý z nich v sobě nosí střípek pekelné moci, uvězněné ve zkamenělém plameni. Získat to nebude snadné, ale vím, že to dokážeš.
+Następna zmiana za: %s.	Další změna za: %s.
+Następne ulepszenie u Kowala będzie posiadać bonus.	Příští vylepšení u kováře bude mít bonus.
+Następną skrzynie możesz otworzyć za %s.	Další truhlu můžeš otevřít za %s.
+Nasze zapasy zaczynają się kurczyć, a potrzebujemy konkretnych przedmiotów, by przetrwać w trudnych warunkach pustyni. Jeśli naprawdę chcesz nam pomóc, przynieś, czego potrzebujemy. Twoje wsparcie będzie niezapomniane.	Naše zásoby začínají docházet a potřebujeme konkrétní předměty, abychom přežili v tvrdých podmínkách pouště. Pokud nám opravdu chceš pomoct, přines, co potřebujeme. Tvá podpora nebude zapomenuta.
+Naszej armii brakuje strzał. Zabij Zarażonych[ENTER]Łuczników na górze Sohan i pozbieraj ich Groty[ENTER]Strzał dla Kapitana. 2000 sztuk powinno[ENTER]wystarczyć. 	Naší armádě chybí šípy. Zabij nakažené[ENTER]lučištníky na hoře Sohan a nasbírej jejich hroty[ENTER]šípů pro kapitána. 2000 kusů by[ENTER]mělo stačit. 
+Neutralny	Neutrální
+Niczego nie można porównać do Doyyumhwaji. 	Nic se nedá s Doyyumhwaji srovnat. 
+Nie dziękuję, zatrzymam je! 	Ne, děkuji, nechám si je! 
+Nie idź prosto do Min-Sun. Zanim się zaangażujesz, porozmawiaj z Urielem. Ta zbroja może być dla ciebie wielką mocą... albo klątwą, jeśli nie będziesz wiedział, z czym masz do czynienia.	Nechoď rovnou k Min-Sun. Než se zapleteš, promluv si s Urielem. Ta zbroj může být pro tebe velkou mocí... nebo kletbou, pokud nebudeš vědět, s čím máš tu čest.
+Nie jesteś pierwszym, który domaga się przejścia.[ENTER]Podaj mi tajemną liczbę, w przeciwnym przypadku[ENTER]nie mogę cię wpuścić! 	Nejsi první, kdo žádá o průchod.[ENTER]Řekni mi tajné číslo, jinak[ENTER]tě nemohu pustit dál! 
+Nie jesteś sam. Przygoda, którą mam dla ciebie, wymaga odosobnienia. Powinieneś stawić czoła temu wyzwaniu sam, bez żadnej pomocy. Wróć do mnie, gdy będziesz gotów kontynuować samotnie.	Nejsi sám. Dobrodružství, které pro tebe mám, vyžaduje samotu. Měl bys tuto výzvu podstoupit sám, bez jakékoli pomoci. Vrať se ke mně, až budeš připraven pokračovat osamotě.
+Nie mam czasu...	Nemám čas...
+Nie masz co robić?	Nemáš co dělat?
+Nie masz dość siły, by zerwać kwiat. Próbuj dalej!	Nemáš dost síly utrhnout květ. Zkoušej dál!
+Nie masz wystarczającej ilości próbek. Przynieś mi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa 	Nemáš dostatek vzorků. Přines mi 5 kožešin prokletého vlka, 5 kůží prokletého medvěda a 5 kůží prokletého tygra 
+Nie masz wystarczającej ilości próbek. Przynieś mi:[ENTER]5 futr przeklętego wilka,[ENTER]5 skur przeklętego niedźwiedzia,[ENTER]5 skur przeklętego tygrysa 	Nemáš dostatek vzorků. Přines mi:[ENTER]5 kožešin prokletého vlka,[ENTER]5 kůží prokletého medvěda,[ENTER]5 kůží prokletého tygra 
+Nie możesz dzisiaj wejść do Wieży Demonów. Wróć jutro (reset codziennie o godz. 5:00).	Dnes už do Věže démonů nemůžeš. Vrať se zítra (reset každý den v 5:00).
+Nie możesz kontynuować jeżeli inne okno jest otwarte.	Nemůžeš pokračovat, pokud je otevřené jiné okno.
+Nie możesz otworzyć skrzyni konno.	Na koni nemůžeš otevřít truhlu.
+Nie możesz przedłużyć tej mikstury.	Tento lektvar nemůžeš prodloužit.
+Nie możesz rozpocząć misji będąc na koniu.	Na koni nemůžeš zahájit úkol.
+Nie możesz rozwiązać gildii kiedy jest w trakcie wojny.	Cech nemůžeš rozpustit, když probíhá válka.
+Nie możesz teraz tego zrobić. Odczekaj.	Teď to udělat nemůžeš. Počkej.
+Nie możesz usunąć tego przedmiotu.	Tento předmět nemůžeš odstranit.
+Nie możesz użyc przepustki kiedy benefity premium są aktywne.	Propustku nemůžeš použít, když jsou aktivní prémiové výhody.
+Nie możesz w tym momencie usunąć przedmiotu.	V tuto chvíli předmět nemůžeš odstranit.
+Nie możesz wejść na wojne siedząc na koniu.	Do války nemůžeš vstoupit na koni.
+Nie możesz zbierać roślin konno.	Na koni nemůžeš sbírat rostliny.
+Nie możesz zmienić Królestwa, ponieważ jesteś[ENTER]członkiem grupy. 	Nemůžeš změnit království, protože jsi[ENTER]členem skupiny. 
+Nie podexpiam do tyłu.	Dozadu nelevelím.
+Nie posiadasz %s Yang. 	Nemáš %s Yang. 
+Nie posiadasz wymaganych przedmiotów.	Nemáš požadované předměty.
+Nie posiadasz wystarczającej ilości Magicznego Pyłu.	Nemáš dostatek magického prachu.
+Nie przewal na głupoty!	Neplýtvej na hlouposti!
+Nie spodziewałem się, że sięgną tak daleko. To oznacza tylko jedno – są mi na tropie, a to stawia nas obu w niebezpieczeństwie. Muszę działać szybko i nie mogę tego zrobić sam.	Nečekal jsem, že dosáhnou tak daleko. To znamená jediné - jsou mi na stopě, a to nás oba ohrožuje. Musím jednat rychle a nemohu to dělat sám.
+Nie tak chyżo. Potrzebuję dziesięciu odłamków,[ENTER]aby połączyć je w Smoczy Kamień.[ENTER]Kontynuuj poszukiwania! 	Ne tak rychle. Potřebuji deset střepů,[ENTER]abych je spojil v dračí kámen.[ENTER]Hledej dál! 
+Nie udało ci się zebrać potrzebnych materiałów w[ENTER]wyznaczonym czasie. 	Nepodařilo se ti nasbírat potřebné materiály ve[ENTER]stanoveném čase. 
+Nie udało się otworzyć skrzyni..	Truhlu se nepodařilo otevřít..
+Nie udało się zebrać rośliny.	Rostlinu se nepodařilo sebrat.
+Nie udało się zerwać kwiatka. Spróbuj ponownie!	Květinu se nepodařilo utrhnout. Zkus to znovu!
+Nie udało się! Powinienem uderzać mocniej, to twardy kamień!	Nepovedlo se! Měl jsem udeřit silněji, je to tvrdý kámen!
+Nie wiem, zastanowie się 	Nevím, rozmyslím si to 
+Nie znalazłem skilla, który mógłbym ustawić na G1.	Nenašel jsem dovednost, kterou bych mohl nastavit na G1.
+Nie znalazłem skilla, który mógłbym ustawić na P.	Nenašel jsem dovednost, kterou bych mohl nastavit na P.
+Nie znam cię i nie mam czasu na rozprawianie z losowymi podróżnikami. Znikaj z moich oczu, zanim nie przyciągniesz tutaj prawdziwych kłopotów.	Neznám tě a nemám čas na řeči s náhodnými poutníky. Zmiz mi z očí, než sem přitáhneš skutečné potíže.
+Nie, to będzie dla mnie zbyt męczące. 	Ne, bylo by to pro mě příliš vyčerpávající. 
+Nie, wolę nie ryzykować...	Ne, raději nebudu riskovat...
+Nie, zostaliśmy zmyleni przez sobowtóra.[ENTER]Prawdziwa kapłanka mogła w spokoju przygotować[ENTER]wskrzeszanie zmarłych. Ale udało mi się znaleźć[ENTER]ten dokument. 	Ne, nechali jsme se oklamat dvojnicí.[ENTER]Skutečná kněžka mohla v klidu připravovat[ENTER]vzkříšení mrtvých. Ale podařilo se mi najít[ENTER]tento dokument. 
+Niebieski Smok nadal żyje! 	Modrý drak stále žije! 
+Niebieski Smok powrócił! 	Modrý drak se vrátil! 
+Niech no zerknę... 10 Wątrób Tygrysów i Zioła[ENTER]Lecznicze, wszystko się zgadza. Dziękuję Ci[ENTER]bardzo! Proszę, zasłużyłeś sobie na ten Ozdobny[ENTER]Diament. Na razie! 	Nech mě mrknout... 10 tygřích jater a léčivá[ENTER]bylina, všechno sedí. Moc ti[ENTER]děkuji! Tady, zasloužil sis tento ozdobný[ENTER]diamant. Zatím se měj! 
+Nieczęsto widzę tu śmiałków, którzy docierają aż na to piętro. Co cię tu sprowadza?	Málokdy tu vidím smělce, kteří se dostanou až do tohoto patra. Co tě sem přivádí?
+Niepowodzenie! Kwiat nadal rośnie w ziemi.	Nezdar! Květ stále roste v zemi.
+Niestety Loch został już zamknięty.	Bohužel kobka už byla uzavřena.
+Niestety nie udało mi się ulepszyć Twojej wędki, ale na szczęście jakość też nie uległa pogorszeniu. Może następnym razem będziemy mieli więcej szczęścia.	Bohužel se mi tvůj prut nepodařilo vylepšit, ale naštěstí se ani nezhoršila jeho kvalita. Třeba budeme mít příště víc štěstí.
+Niestety, misja nie powiodła się. Skrzynia z cennymi artefaktami została przejęta przez gang Czarnego Wiatru. Twoja odwaga jest godna podziwu, lecz tym razem nie udało się zabezpieczyć przesyłki w wyznaczonym czasie.	Bohužel, úkol se nezdařil. Truhlu s cennými artefakty převzal gang Černého větru. Tvá odvaha je obdivuhodná, ale tentokrát se zásilku nepodařilo zajistit ve stanoveném čase.
+Niestety, nie stać cię na moje usługi.[ENTER]Moja stawka to 150 000 Yang. 	Bohužel, na mé služby nemáš.[ENTER]Moje sazba je 150 000 Yang. 
+Niestety, nie zajmuję się ulepszaniem noży do zielarstwa. Słyszałem jednak, że zielarz w drugim mieście, Yu-Hwan, zna się na tym doskonale. Powinieneś go odwiedzić, na pewno Ci pomoże.	Bohužel se nezabývám vylepšováním bylinkářských nožíků. Slyšel jsem ale, že bylinkář ve druhém městě, Yu-Hwan, se v tom výborně vyzná. Měl bys ho navštívit, určitě ti pomůže.
+Nigdy nie zaszedłem głęboko do Lochu Małp i nie[ENTER]wiem jak on wygląda. Potrzebuję twojej pomocy.[ENTER]Słyszałem od kilku osób, że jesteś bardzo[ENTER]utalentowaną osobą. Dlatego proszę właśnie Ciebie[ENTER]o tę przysługę. Nie mogę iść do rodziny bez tego[ENTER]Łuku. 	Nikdy jsem se nedostal hluboko do Opičí kobky a[ENTER]nevím, jak vypadá. Potřebuji tvou pomoc.[ENTER]Od několika lidí jsem slyšel, že jsi velmi[ENTER]nadaný. Proto žádám právě tebe[ENTER]o tuto laskavost. Nemohu jít k rodině bez tohoto[ENTER]luku. 
+No cóż, Nóż jest świetnej jakości, ale dlaczego z nim do mnie przychodzisz? Nie nadaje się on do ulepszenia. Wróć kiedy więcej potrenujesz.	No, nůž je výborné kvality, ale proč s ním chodíš ke mně? Nehodí se k vylepšení. Vrať se, až se víc vytrénuješ.
+Normalny Loch Małp Jungsun Dong	Běžná Opičí kobka Jungsun Dong
+Nożyk jest gotowy do próby ulepszenia, idź do pobliskiego Zielarza!	Nožík je připraven na pokus o vylepšení, zajdi k bylinkáři poblíž!
+Nożyk Zielarza został ulepszony o 1 punkt (%d/%d).	Bylinkářský nožík byl vylepšen o 1 bod (%d/%d).
+NPC Testowego znajdziesz w każdym M1 w środku miasta.	NPC Testu najdeš v každém M1 uprostřed města.
+Nun benötige ich noch ein geeignetes Gefäß für den Verbannungszauber Die Flügelhaut Martyaxwars Häuptling der Mantikore sollte uns gute Dienste leisten Beschaffe fünf Stücke 	Teď ještě potřebuji vhodnou nádobu pro kouzlo vyhnání. Křídelní kůže Martyaxwara, náčelníka mantikor, by nám měla dobře posloužit. Sežeň pět kusů. 
+Nun habe ich alles beisammen und kann den Verbannungszauber herstellen 	Teď mám všechno pohromadě a mohu vytvořit kouzlo vyhnání. 
+O ile chcesz przedłużyc efekt mikstury?	O kolik chceš prodloužit účinek lektvaru?
+O ile mi wiadomo zioło te rośnie jedynie w[ENTER]Sangsun Dong. Ścinane jest zawsze dla Lorda Małp,[ENTER]który je bardzo chętnie je. Będziesz go musiał[ENTER]zabić, aby uzyskać te zioło.[ENTER]Jeśli mi je przyniesiesz, przygotuję Ci z niego[ENTER]odpowiednie lekarstwo. 	Pokud vím, tato bylina roste jen v[ENTER]Sangsun Dong. Vždy se sklízí pro opičího lorda,[ENTER]který ji velmi rád jí. Budeš ho muset[ENTER]zabít, abys tu bylinu získal.[ENTER]Pokud mi ji přineseš, připravím z ní pro tebe[ENTER]odpovídající lék. 
+O posiadłościach wiejskich I 	O venkovských usedlostech I 
+O posiadłościach wiejskich II 	O venkovských usedlostech II 
+Obecne raty doświadczenia: %d%%	Současné díly zkušeností: %d%%
+Obecnie aktywny jest silniejszy lub ten sam efekt.	Právě je aktivní silnější nebo stejný efekt.
+obecnie ma minimalną wartość. 	má nyní minimální hodnotu. 
+Obrona +120 	Obrana +120 
+Obrona +140 	Obrana +140 
+Obrona Pustynnych Szlaków	Obrana pouštních stezek
+Och, udało ci się zdobyć małpie Zioło. Wspaniale![ENTER]Mam nadzieję, że dzięki niemu uda nam się pokonać[ENTER]tę tajemniczą chorobę! Zaczekaj chwilę, zaraz[ENTER]sporządzę lekarstwo... 	Ó, podařilo se ti získat opičí bylinu. Skvělé![ENTER]Doufám, že díky ní porazíme[ENTER]tuto tajemnou nemoc! Počkej chvilku, hned[ENTER]připravím lék... 
+Oczyszczenie Doliny	Očista údolí
+Odbierz Dzikim Generałom ukochany Złoty Topór[ENTER]Deokbae. 	Vezmi divokým generálům oblíbenou zlatou sekeru[ENTER]Deokbae. 
+Odblokowano 5 miejsc w sklepiku osobistym.	Odemčeno 5 míst v osobním obchodě.
+Odblokowałeś już wszystkie możliwe miejsca w sklepiku.	Už jsi odemkl všechna možná místa v obchodě.
+Odczekaj 10 sekund po zakończeniu handlu.	Po skončení obchodování počkej 10 sekund.
+Odczekaj chwilę przed ponownym otwarciem okna.	Chvilku počkej, než okno otevřeš znovu.
+Odebrałeś już EQ.	Výbavu jsi už převzal.
+Odmawiając, wybierasz bezpieczną drogę, ale czy na pewno jest ona wolna od ryzyka? Każdy krok wstecz to opuszczenie szansy na odkrycie, co mogłoby zmienić twój los. Wyzwanie, którego unikasz, nie jest niczym innym niż odbiciem twoich własnych lęków. Czy naprawdę chcesz żyć w cieniu tego, co mogłeś przezwyciężyć?	Odmítnutím volíš bezpečnou cestu, ale je opravdu bez rizika? Každý krok zpět je zahozená šance zjistit, co by mohlo změnit tvůj osud. Výzva, které se vyhýbáš, není ničím jiným než odrazem tvých vlastních obav. Opravdu chceš žít ve stínu toho, co jsi mohl překonat?
+Odnalazłeś ostatniego z morderców! Właśnie ukazał[ENTER]mi się ostatni duch z czterech poległych[ENTER]żołnierzy i prosił, abym ci podziękował za twoją[ENTER]odwagę. 	Vypátral jsi posledního z vrahů! Právě se mi[ENTER]zjevil poslední duch ze čtyř padlých[ENTER]vojáků a prosil mě, abych ti poděkoval za tvou[ENTER]odvahu. 
+Odnalazłeś Złoty Topór. Wróć do Kowala z dobrą wieścią!	Našel jsi zlatou sekeru. Vrať se ke kováři s dobrou zprávou!
+Odszukaj Yang-Shin i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	Vyhledej Yang-Shina a pokus se ho přesvědčit, aby[ENTER]zajistil obchodní stezky před tygry. 
+Odwal się!	Vypadni!
+Oferuje sprzedaż cennych przedmiotów małżeńskich. Pomagają małżeństwom przetrwać najtrudniejsze chwile. Niestety przez chaotyczne czasy w którym przyszło nam być, muszę dostosować ceny do realiów. Dzisiaj jest lepiej, jutro będzie gorzej... sam wiesz jak to jest. Ceny sklepu zmieniają się regularnie co 12 godzin.	Nabízí k prodeji cenné manželské předměty. Pomáhají manželstvím přečkat nejtěžší chvíle. Bohužel kvůli chaotickým časům, v nichž nám bylo dáno žít, musím ceny přizpůsobit realitě. Dnes je lépe, zítra bude hůř... sám víš, jak to chodí. Ceny v obchodě se pravidelně mění každých 12 hodin.
+Ogr Rzeźnicy, znani ze swojej brutalności, przemierzają ziemie, zostawiając za sobą zniszczenie i strach. Ich ataki są coraz bardziej zuchwałe, a liczba ofiar rośnie. Musisz stawić im czoła i położyć kres ich rzezi, aby ocalić niewinnych i przywrócić spokój w okolicy.	Zlobři řezníci, známí svou brutalitou, putují zemí a zanechávají za sebou zkázu a strach. Jejich útoky jsou stále troufalejší a počet obětí roste. Musíš se jim postavit a skoncovat s jejich řáděním, abys zachránil nevinné a vrátil okolí klid.
+Ogólne	Všeobecný
+Oh fein wie Babypuder ausgezeichnet Der alte Sturkopf kann es also doch hehe Nun kann ich die Nimbustinktur mischen Ruhe dich etwas aus Ich werde dich rufen wenn sie fertig ist 	Ó, jemné jako dětský pudr, výborné! Takže ten starý tvrdohlavec to přece umí, hehe. Teď můžu namíchat tinkturu nimbu. Trochu si odpočiň. Zavolám tě, až bude hotová. 
+Oh ho, jesteś naprawdę odważny. Masz śmiałość wyruszyć do Ziemi Ognistej, gdzie jest duszno i gorąco. Tylko prawdziwy wojownik może to powiedzieć. No to zobaczmy.. 	Ó ho, ty jsi opravdu odvážný. Troufneš si vydat do Ohnivé země, kde je dusno a horko. To může říct jen skutečný válečník. No tak se podíváme.. 
+Oh ja du hast schon einige gefunden Bringe noch das sollte dann reichen 	Ó ano, už jsi pár našel. Přines ještě, to by pak mělo stačit. 
+Oh nie, tę Stronę naprawdę bardzo trudno[ENTER]rozszyfrować. Potrzebuję na to trochę więcej[ENTER]czasu. Zawartość wydaje się być bardzo[ENTER]interesująca. Może pomoże nam zrozumieć na czym[ENTER]dokładnie polega ten rytuał. Przecież nie bez[ENTER]powodu został on zakazany. 	Ach ne, tuhle stránku je opravdu velmi těžké[ENTER]rozluštit. Potřebuji na to trochu víc[ENTER]času. Obsah se zdá být velmi[ENTER]zajímavý. Možná nám pomůže pochopit, v čem[ENTER]přesně tento rituál spočívá. Vždyť nebyl[ENTER]zakázán bez důvodu. 
+Ojej, moje stare, spracowane ręce zawiodły mnie.[ENTER]Nie udało mi się wykonać Kuli Polimorfii. Jako[ENTER]rekompensatę podaruję ci ten oto przedmiot: 	Ach jé, mé staré, zapracované ruce mě zradily.[ENTER]Nepodařilo se mi vyrobit Kouli proměny. Jako[ENTER]náhradu ti věnuji tento předmět: 
+Opowiedz o Min-Sun	Pověz mi o Min-Sun
+Opowiedz o łowieniu	Pověz mi o rybaření
+Oraz Kamień Duszy (+0 do +2). 	A kámen duše (+0 až +2). 
+Osiągnąłeś 20 poziom, gratulacje! To oznacza, że możesz pisać na czacie handlowym, aby wysłać wiadomość zacznij od znaku '@':	Dosáhl jsi 20. úrovně, gratulujeme! To znamená, že můžeš psát do obchodního chatu, zprávu pošleš tak, že ji začneš znakem '@':
+Ostatnia Straż 	Poslední stráž 
+Ostatnio przeżywamy istny kryzys. Odkąd spadły Kamienie Metin, nasze wody stały się kwaśne. Ryby mają ogromne trudności z rozmnażaniem się, a ich populacja drastycznie spadła. Potrzebuję twojej pomocy w stworzeniu przedmiotu, który pomoże poprawić jakość wód. Niestety, nie mam odpowiedniej wiedzy, aby to zrobić samodzielnie.	Poslední dobou prožíváme skutečnou krizi. Od té doby, co spadly kameny Metin, naše vody zkyselily. Ryby se velmi těžce rozmnožují a jejich populace drasticky klesla. Potřebuji tvou pomoc při vytvoření předmětu, který pomůže zlepšit kvalitu vod. Bohužel nemám dost znalostí, abych to zvládl sám.
+Oszalałeś?![ENTER]Ta księga jest mi potrzebna. Nie masz pojęcia co robisz. Skoro już masz Kronikę, to teraz idź po resztę przedmiotów, których cię prosiłam.	Zbláznil ses?![ENTER]Tu knihu potřebuji. Nemáš tušení, co děláš. Když už máš kroniku, jdi teď pro zbylé předměty, o které jsem tě žádala.
+Oto 2000 Grotów Strzał! 	Tady je 2000 hrotů šípů! 
+Oto on – Oczyszczający Amulet Wód. Jego magiczne właściwości pozwolą oczyścić skażone wody i przywrócić naturalną równowagę. Teraz musisz podejść do najbliższego zbiornika wodnego i użyć amuletu. Gdy to zrobisz, wody zaczną się oczyszczać, a życie w nich powróci do normy.	Tady je - Očistný amulet vod. Jeho magické schopnosti dokážou očistit znečištěné vody a vrátit jim přirozenou rovnováhu. Teď musíš přijít k nejbližší vodní nádrži a amulet použít. Až to uděláš, vody se začnou čistit a život v nich se vrátí do normálu.
+Oto receptura na Fioletową Miksturę.	Tady je recept na fialový lektvar.
+Oto wymagane przedmioty.	Tady jsou požadované předměty.
+Otrzymano nową misję do listy zadań - %s.	Do seznamu úkolů byl přidán nový úkol - %s.
+Otrzymasz %dx %s.	Dostaneš %dx %s.
+Otrzymasz %s Pkt. Doświadczenia	Dostaneš %s bodů zkušeností
+Otrzymasz %s Pkt. Rangi	Dostaneš %s bodů hodnosti
+Otrzymasz %s Yang.	Dostaneš %s Yang.
+Otrzymasz %s.	Dostaneš %s.
+Otrzymasz go od złowrogich przywódców Yonghan i[ENTER]Huashin. 	Získáš ho od zlověstných vůdců Yonghana a[ENTER]Huashina. 
+Otrzymałeś %dx %s.	Získal jsi %dx %s.
+Otrzymałeś %s 	Získal jsi %s 
+Otrzymałeś %s Pkt. Doświadczenia	Získal jsi %s bodů zkušeností
+Otrzymałeś %s Pkt. Rangi	Získal jsi %s bodů hodnosti
+Otrzymałeś 3.750.000 Punktów Doświadczenia 	Získal jsi 3.750.000 bodů zkušeností 
+Otrzymałeś Księgę Umiejętności. 	Získal jsi knihu dovedností. 
+Otrzymujesz %d reputacji (%s).	Získáváš %d reputace (%s).
+Otrzymujesz 250 punktów doświadczenia.[ENTER]Otrzymujesz 1 000 Yang. 	Získáváš 250 bodů zkušeností.[ENTER]Získáváš 1 000 Yang. 
+Otrzymujesz Amulet Mirine i Jadeitowy Naszyjnik+2. Zanieś oba przedmioty do Mirine.	Získáváš Mirinin amulet a nefritový náhrdelník+2. Odnes oba předměty Mirine.
+Otwórz list z misją, aby poznać rezultat treningu.	Otevři dopis s úkolem, abys zjistil výsledek tréninku.
+Pamiątka po Bracie Mirine. 	Památka po Mirinině bratrovi. 
+Pamiętaj, że cena klucza zmienia się codziennie o godz. 5:00.	Pamatuj, že cena klíče se mění každý den v 5:00.
+Peleryna! Wiedziałem, że ci się uda. Teraz[ENTER]powiesimy ją na widoku gdzieś w pobliżu ich[ENTER]obozu.[ENTER]Taka akcja powinna ich nieźle zdezorientować.[ENTER]Moi ludzie już tym się zajmą, a ty możesz nieco[ENTER]odpocząć. 	Plášť! Věděl jsem, že to dokážeš. Teď[ENTER]ho pověsíme na viditelné místo někde poblíž jejich[ENTER]tábora.[ENTER]Taková akce by je měla pořádně zmást.[ENTER]Moji lidé se o to už postarají a ty si můžeš trochu[ENTER]odpočinout. 
+Perfekt Die Flügelhaut ist sehr widerstandsfähig Aus ihr kann ich nun Lederbeutel für den Verbannungszauber herstellen Yak Hwan wird dich später noch genauer instruieren Aber nun mache ich mich erstmal an die Arbeit 	Skvělé! Křídelní kůže je velmi odolná. Můžu z ní teď vyrobit koženě váčky pro kouzlo vyhnání. Yak Hwan tě později ještě podrobněji zasvětí. Ale teď se pustím do práce. 
+Pismo na pożółkłym pergaminie, w połowie już[ENTER]wyblakłe, nie można do końca odczytać. Wygląda na[ENTER]to, że zostało napisane przez starego człowieka[ENTER]lub bardzo słabego, bo litery są bardzo[ENTER]niewyraźne, napisane trzęsącą się ręką "...[ENTER]Lodowe Stworzenia. Nawet ja waleczny Sura nie[ENTER]byłem w stanie ich doszczętnie wytępić. Kilka z[ENTER]nich wędruje jeszcze po świecie. Do tej pory[ENTER]kryjówka była moim pewnym schronieniem, lecz[ENTER]wkrótce... w tym miejscu wyblakły litery. 	Písmo na zažloutlém pergamenu, už z poloviny[ENTER]vybledlé, nelze úplně přečíst. Vypadá[ENTER]to, že ho napsal starý člověk[ENTER]nebo velmi slabý, protože písmena jsou velmi[ENTER]nezřetelná, psaná třesoucí se rukou "...[ENTER]Ledoví tvorové. Ani já, statečná Sura, jsem[ENTER]je nedokázala úplně vyhubit. Několik z[ENTER]nich se ještě potlouká po světě. Až dosud[ENTER]byl úkryt mým jistým útočištěm, ale[ENTER]brzy... na tomto místě písmena vybledla. 
+Pkt. Doś.	Body zk.
+Plaga Kamieni Metin ma negatywny wpływ także na lokalne wody. Przez drastyczny spadek populacji ryb, wiosce brakuje jedzenia. Muszę udać się do Baek-Go, on może wiedzieć jak rozwiązać ten problem.	Pohroma kamenů Metin má negativní vliv i na místní vody. Kvůli drastickému poklesu populace ryb vesnici chybí jídlo. Musím zajít za Baek-Go, ten možná ví, jak tento problém vyřešit.
+Po namyśle, jednak przyglądnę się mu uważniej i[ENTER]przeprowadzę na nim kilka eksperymentów. Kolejny[ENTER]konar czerwonego Drzewa Duchów zbadam dopiero[ENTER]jutro.	Po zralé úvaze si ho přece jen prohlédnu pozorněji a[ENTER]provedu na něm pár pokusů. Další[ENTER]větev červeného stromu duchů prozkoumám až[ENTER]zítra.
+Po użyciu nie będziesz mógł ulepszyć innego przedmiotu niż wskazany w Gwarancji Rzemiosła. Efekt działa tylko na jednorazowe ulepszenie. Czy chcesz kontynuować?	Po použití nebudeš moci vylepšit jiný předmět než ten, který je uveden v Záruce řemesla. Účinek funguje jen na jedno vylepšení. Chceš pokračovat?
+Podejmujesz następujące wyzwanie: zapoluj na %s 	Přijímáš následující výzvu: vyraz na lov %s 
+Podexpić Cię?	Mám tě vytáhnout?
+Pogadaj z Baek-Go.	Promluv si s Baek-Go.
+Pokonaj Czerwonego Wodza i odbierz mu jego[ENTER]pelerynę. 	Poraz Červeného náčelníka a vezmi mu jeho[ENTER]plášť. 
+Pokonaj demoniczne straże, aby otrzymać Upiorny[ENTER]Totem, który otworzy ci wrota do 6. poziomu. 	Poraz démonické strážce, abys získal Přízračný[ENTER]totem, který ti otevře bránu do 6. patra. 
+Pokonajcie Niebieskiego Smoka 	Porazte Modrého draka 
+Polowanie %s	Lov %s
+Polowanie, zabij %s 	Lov, zabij %s 
+Poluj na %s!	Lov %s!
+Poluj tak długo, aż zdobędziesz %s Futer! 	Lov, dokud nezískáš %s kožešin! 
+Pomocy... potrzebuje pilnie pomocy, jestem ranny, czy możesz zaprowadzić mnie do najbliższego obozu? Tam... to jest niedaleko, błagam Ciebie, jeżeli mi nie pomożesz zginę tutaj w męczarniach...	Pomoc... potřebuji naléhavě pomoc, jsem zraněný, můžeš mě odvést do nejbližšího tábora? Tam... je to nedaleko, prosím tě, jestli mi nepomůžeš, zahynu tu v mukách...
+Pomogę ci przetopić te rudy w Przetopiony Kruszec – kluczowy składnik do tworzenia najpotężniejszych mikstur. Alchemia to sztuka łączenia żywiołów i energii, a bez tego kruszcu wiele receptur byłoby niemożliwych do wykonania.	Pomůžu ti přetavit tyto rudy na přetavenou rudu - klíčovou přísadu pro výrobu nejmocnějších lektvarů. Alchymie je umění spojování živlů a energií a bez této rudy by mnoho receptů nešlo vyrobit.
+Pomyślne szkolenie receptury.	Recept byl úspěšně procvičen.
+Pomyślne wytworzenie przedmiotu.	Předmět byl úspěšně vyroben.
+Pomyślnie nadano bonus i ukończono misję biologa.	Bonus byl úspěšně udělen a úkol biologa dokončen.
+Pomyślnie nadano Yang.	Yang byly úspěšně uděleny.
+Pomyślnie naładowano eliksir.	Elixír byl úspěšně nabit.
+Pomyślnie ustawiono poziom skilli na G1.	Úroveň dovedností byla úspěšně nastavena na G1.
+Pomyślnie ustawiono poziom skilli na P.	Úroveň dovedností byla úspěšně nastavena na P.
+Pomyślnie ustawiono poziom.	Úroveň byla úspěšně nastavena.
+Pomyślnie ustawiono raty doświadczenia.	Díly zkušeností byly úspěšně nastaveny.
+Pomyślnie usunięto %dx %s.	Úspěšně odebráno %dx %s.
+Pomyślnie usunięto %s.	Úspěšně odebráno %s.
+Posiadasz aktywną misję z Księgi Misji, musisz ją ukończyć lub przerwać.	Máš aktivní úkol z Knihy úkolů, musíš ho dokončit nebo přerušit.
+Posiadasz niewykorzystany bonus do ulepszania u Kowala.	Máš nevyužitý bonus k vylepšování u kováře.
+Posidasz wszystkie potrzebne składniki do stworzenia amuletu, udaj się do Uriela.	Máš všechny potřebné přísady k výrobě amuletu, zajdi za Urielem.
+Post für Yak Hwan 	Pošta pro Yak Hwana 
+Postanawiasz zostawić świecącą gwiazdę w wodzie. Może wrócisz tu później.	Rozhodneš se nechat zářící hvězdu ve vodě. Možná se sem později vrátíš.
+Postaram się wykonać kilka prostych badań z tym[ENTER]certyfikatem. Do jutra nie będę mógł przebadać[ENTER]kolejnego Certyfikatu Tugyji.	Pokusím se s touto tabulkou provést pár jednoduchých[ENTER]výzkumů. Do zítřka nebudu moci prozkoumat[ENTER]další tabulku Tugyise.
+Poszukiwany jest Nabira, niegdyś jeden z nas, widziany ostatnio w Dolinie Seungryong. Ukrywa się prawdopodobnie na południowym zachodzie doliny. Jest poszukiwany za zdradę i kradzież tajemnic. Zachowaj ostrożność, może być niebezpieczny.	Hledá se Nabira, kdysi jeden z nás, naposledy spatřen v Údolí Seungryong. Skrývá se pravděpodobně na jihozápadě údolí. Je hledán za zradu a krádež tajemství. Buď opatrný, může být nebezpečný.
+Posłuchaj, wiem, że jesteś tu w poszukiwaniu potęgi, ale Min-Sun… ona nie jest tym, kim się wydaje. To, co robi, ma zawsze ukryty cel. Ludzie, którzy z nią współpracowali, często kończyli znacznie gorzej, niż zaczynali.	Poslouchej, vím, že tu hledáš moc, ale Min-Sun... ta není tím, čím se zdá. To, co dělá, má vždy skrytý účel. Lidé, kteří s ní spolupracovali, často skončili mnohem hůř, než začali.
+Potrzebujemy dwóch kluczowych esencji:	Potřebujeme dvě klíčové esence:
+Potrzebujesz %d poziom, aby otworzyć tę skrzynię.	K otevření této truhly potřebuješ %d. úroveň.
+Potrzebujesz %d poziom, aby przyjąć tę misję.	K přijetí tohoto úkolu potřebuješ %d. úroveň.
+Potrzebujesz %d poziom, aby zebrać tę roślinę.	K sebrání této rostliny potřebuješ %d. úroveň.
+Potrzebujesz %d poziom.	Potřebuješ %d. úroveň.
+Potrzebujesz 100 %s oraz Kamienia Duszy (+0, +1 lub +2), aby mogę wyprodukować %s 	Potřebuješ 100 ks %s a kámen duše (+0, +1 nebo +2), abych mohl vyrobit %s 
+Potrzebujesz jeszcze %s x Wątroby Tygrysa. (%s) 	Potřebuješ ještě %s x tygří játra. (%s) 
+Potrzebujesz jeszcze %s x Zioła Lecznicze. (%s) 	Potřebuješ ještě %s x léčivá bylina. (%s) 
+Potrzebujesz jeszcze %s x Łapy Niedźwiedzi.[ENTER]Poluj na Pół-Boga niedźwiedzia Bera,[ENTER]aby je zdobyć.	Potřebuješ ještě %s x medvědí tlapa.[ENTER]Lov polobožského medvěda Bera,[ENTER]abys je získal.
+Potrzebujesz Krwistego Kamienia aby Strażnik[ENTER]Zakonu Cię przepuścił? W takim razie zdobądź[ENTER]siedem Skamieniałych Łez i cztery kawałki[ENTER]Obsydianu na Ognistej Ziemi Doyyumhwaji. 	Potřebuješ Krvavý kámen, aby tě Strážce[ENTER]řádu pustil dál? Tak sežeň[ENTER]sedm zkamenělých slz a čtyři kusy[ENTER]obsidiánu v Ohnivé zemi Doyyumhwaji. 
+Potrzebujesz Materiałów Rzemieślniczych? Dobrze trafiłeś. Przechowuję w tym magazynie mnóstwo przedmiotów i zawsze znajdzie się miejsce na więcej. Jeśli masz ulepszacze, mogę je wymienić – uczciwy handel, żadnych haczyków. Co powiesz? Tylko się pospiesz, mam tu trochę rzeczy na głowie.	Potřebuješ řemeslné materiály? Přišel jsi správně. V tomto skladu uchovávám spoustu předmětů a vždy se najde místo na další. Pokud máš vylepšovače, mohu je vyměnit - poctivý obchod, žádné háčky. Co říkáš? Jen si pospěš, mám tu hodně věcí na práci.
+Potrzebujesz Nożyk Zielarza.	Potřebuješ bylinkářský nožík.
+Potrzebujesz odpowiednich narzędzi. Pierwszym z nich jest Nożyk Zielarza. Możesz go kupić ode mnie za drobną kwotę. Gdy będziesz go miał, będziesz mógł zbierać pierwsze rośliny.	Potřebuješ vhodné nástroje. Prvním z nich je bylinkářský nožík. Můžeš si ho u mě koupit za drobnou částku. Až ho budeš mít, budeš moci sbírat první rostliny.
+Potrzebujesz wytrychu, aby otworzyć skrzynię.	K otevření truhly potřebuješ paklíč.
+Potrzebuję 100 Rudy Złota, 100 Rudy Srebra i 100[ENTER]Rudy Ebonitu. Możesz myśleć, że to dużo, ale podczas[ENTER]wydobywania dostajesz dużo materiału na raz.[ENTER]Dlatego powinieneś je znaleźć bez problemu. Jeśli[ENTER]okaże się to dla Ciebie za trudne, zawsze możesz[ENTER]spróbować je od kogoś kupić. Tak czy inaczej,[ENTER]powodzenia! 	Potřebuji 100 zlatých rud, 100 stříbrných rud a 100[ENTER]ebonitových rud. Možná si myslíš, že je to hodně, ale při[ENTER]těžbě dostaneš hodně materiálu najednou.[ENTER]Proto bys je měl najít bez problému. Pokud[ENTER]se ti to zdá příliš těžké, můžeš se vždycky[ENTER]pokusit je od někoho koupit. Tak či tak,[ENTER]hodně štěstí! 
+Potrzebuję jeszcze %s x Lśniące Futra Tygrysa 	Potřebuji ještě %s x zářící tygří kožešina 
+Potrzebuję specjalnego Pustynnego Piasku na[ENTER]glinę, 50 szt. Rudy Kryształu, oraz Krew Małpy.[ENTER]Jeśli zmiesza się te składniki i doda się je do Gliny,[ENTER]stanie się ona podczas wypalania bardzo twarda.[ENTER]Glazura nabiera wtedy typowy seledynowy odcień[ENTER]przypominający Jadeit. Kolor ten jest bardzo[ENTER]popularny wśród klientów i muszę jak najprędzej[ENTER]sprzedać więcej! 	Potřebuji zvláštní pouštní písek do[ENTER]hlíny, 50 ks křišťálové rudy a opičí krev.[ENTER]Když se tyto přísady smíchají a přidají do hlíny,[ENTER]při vypalování z ní vznikne velmi tvrdý materiál.[ENTER]Glazura pak získá typický celadonově zelený odstín[ENTER]připomínající nefrit. Tato barva je u zákazníků velmi[ENTER]oblíbená a musím co nejdřív[ENTER]prodat víc! 
+Powiększ magazyn.	Zvětšit sklad.
+Powiększono magazyn o dodatkowe 45 miejsc.	Sklad byl zvětšen o dalších 45 míst.
+Powrót do Lochu	Návrat do kobky
+Powróć do Nabiry z Kamieniem Tygrysa. Oczekuje on na Ciebie w swojej kryjówce w Dolinie Seungryong.	Vrať se k Nabirovi s Tygřím kamenem. Čeká na tebe ve svém úkrytu v Údolí Seungryong.
+Poza tym żołnierze nie mogą polować na Tygrysy i[ENTER]tylko myśliwi z łowieckiego bractwa posiadają[ENTER]takie prawo. A naruszenie tego prawa nie[ENTER]sprzyjałoby w utrzymaniu pokoju w wiosce. 	Kromě toho vojáci nesmějí lovit tygry a[ENTER]jen lovci z loveckého bratrstva mají[ENTER]toto právo. A porušení tohoto práva by[ENTER]neprospělo udržení míru ve vesnici. 
+Poziom jeździectwa jest za niski.	Úroveň jezdectví je příliš nízká.
+Poziom konia został ustawiony.	Úroveň koně byla nastavena.
+Pozostało %d.	Zbývá %d.
+Pozostało do zabicia: %s	Zbývá zabít: %s
+Pozostało Jin-Hee %d	Zbývá Jin-Hee %d
+Pracując dniem i nocą, nauczyłem się, jak wykorzystać Magiczny Pył do wzmocnienia mikstur, które mogą Ci pomóc w najtrudniejszych bitwach.	Prací ve dne v noci jsem se naučil, jak využít magický prach k posílení lektvarů, které ti mohou pomoct v nejtěžších bitvách.
+Prawdziwy Kamień Metin został zniszczony. Możesz[ENTER]teraz przejść do 4. poziomu. 	Pravý kámen Metin byl zničen. Nyní můžeš[ENTER]postoupit do 4. patra. 
+Probleme im Feuerland 	Potíže v Ohnivé zemi 
+Proszę udaj się do Handlarki Różności i dowiedz[ENTER]się co się dzieje. 	Prosím, zajdi za Obchodnicí s různostmi a zjisti,[ENTER]co se děje. 
+Proszę, wróć do mnie gdy znajdziesz kolejny[ENTER]Certyfikat Tugyisa. 	Prosím, vrať se ke mně, až najdeš další[ENTER]tabulku Tugyise. 
+Proszę, wróć do mnie gdy znajdziesz kolejny[ENTER]czerwony konar Drzewa Duchów. 	Prosím, vrať se ke mně, až najdeš další[ENTER]červenou větev stromu duchů. 
+Proszę, zdobądź 30 certyfikatów z ogrów w[ENTER]Krainie Gigantów. Przynoś mi za każdym razem po[ENTER]jednym, abym mógł go indywidualnie zbadać. Proszę[ENTER]Cie, żebyś pamiętał, że ja mogę użyć tylko[ENTER]nieuszkodzony certyfikat. 	Prosím, získej 30 tabulek ze zlobrů v[ENTER]Zemi obrů. Přinášej mi je vždy po[ENTER]jedné, abych ji mohl samostatně prozkoumat. Prosím[ENTER]tě, pamatuj, že mohu použít jen[ENTER]nepoškozenou tabulku. 
+Przedmiot otrzymasz po zabiciu 	Předmět získáš po zabití 
+Przedmiot.	Předmět.
+Przedłużenie efektu mikstur	Prodloužení účinku lektvarů
+Przeklęte Bestie	Prokleté bestie
+Przeklęte Niedźwiedzie Grizzly, pod wpływem złowrogiej magii, stały się dzikimi i nieprzewidywalnymi drapieżnikami. Ich ataki zagrażają bezpieczeństwu całej okolicy. Aby powstrzymać ich rozprzestrzeniającą się grozę, musisz wyruszyć na ich trop i wyeliminować te niebezpieczne bestie.	Prokletí medvědi grizzly se vlivem zlověstné magie stali divokými a nevyzpytatelnými šelmami. Jejich útoky ohrožují bezpečí celého okolí. Abys zastavil jejich šířící se hrůzu, musíš se vydat po jejich stopě a vyhubit tyto nebezpečné bestie.
+Przeszedłem labirynt.	Prošel jsem labyrintem.
+Przetopiony Kruszec	Přetavená ruda
+Przyjazny	Přátelský
+Przyjdź do mnie, kiedy zdobędziesz potrzebne nam przedmioty!	Přijď ke mně, až získáš předměty, které potřebujeme!
+Przyjęto misję %s.	Úkol %s přijat.
+Przynieś %dx %s.	Přines %dx %s.
+Przynieś mi materiały i 150 000 Yang, a ja[ENTER]wykonam Kulę Polimorfii. Może się jednak zdarzyć,[ENTER]że moim starym, spracowanym rękom nie uda się[ENTER]wykonać kuli. 	Přines mi materiály a 150 000 Yang a já[ENTER]vyrobím Kouli proměny. Může se ale stát,[ENTER]že se mým starým, zapracovaným rukám[ENTER]nepodaří kouli vyrobit. 
+Przysługa	Laskavost
+Przysługa dla Min-Sun	Laskavost pro Min-Sun
+Przywołaj konia.	Přivolej koně.
+Przywołanie konia nie powiodło się. 	Přivolání koně se nezdařilo. 
+Punkty Życia +1000 	Body života +1000 
+Punkty Życia +1100 	Body života +1100 
+Pustkowie Faraona	Faraonova pustina
+Pustynia była kiedyś spokojnym miejscem, ale ostatnio roi się tu od wrogich stworzeń. Przez te ataki nasi ludzie nie mogą spać spokojnie. Pomóż nam przegnać te bestie i przywrócić równowagę na pustyni!	Poušť bývala klidným místem, ale v poslední době se to tu hemží nepřátelskými tvory. Kvůli těmto útokům naši lidé nemohou klidně spát. Pomoz nám tyto bestie zahnat a vrátit na poušti rovnováhu!
+PUŁAPKA 	PAST 
+Receptury	Recepty
+Relacja naocznego świadka z pierwszych dni naszej[ENTER]ery. Absolutnie bezcenna! Ach właśnie, zapłata.[ENTER]Oto twoja nagroda za znakomitą robotę! 	Svědectví očitého svědka z prvních dnů naší[ENTER]éry. Naprosto k nezaplacení! Ach ano, platba.[ENTER]Tady je tvá odměna za výbornou práci! 
+Restliche Verbannungsanzahl 	Zbývající počet vyhnání 
+Rosy i Mikstury	Rosy a lektvary
+Rotdrachen Flammenschauspiel 	Ohnivá podívaná červeného draka 
+Ruda na nową broń 	Ruda na novou zbraň 
+Ruda na nową broń. 	Ruda na novou zbraň. 
+Ruda na nową zbroje 	Ruda na novou zbroj 
+Ruda na nową zbroje. 	Ruda na novou zbroj. 
+Ruszaj! Najlepszą możliwością, aby dowiedzieć się[ENTER]czegoś o pochodzeniu Wonda-Rima, jest zabicie Orków[ENTER]Wojowników albo Elitarnych Orków Wojowników.[ENTER]Może mają przy sobie odpowiednią[ENTER]wskazówkę! 	Vyraž! Nejlepší možností, jak se dozvědět[ENTER]něco o původu Wonda-Rima, je zabít orky[ENTER]bojovníky nebo elitní orky bojovníky.[ENTER]Možná mají u sebe vhodnou[ENTER]stopu! 
+Ruszaj, nie ma czasu do stracenia! Pamiętaj, że futra i skóry możesz pozyskać z dowolnej odmiany Przeklętego Wilka, Niedźwiedzia czy Tygrysa! 	Vyraž, není čas ztrácet! Pamatuj, že kožešiny a kůže můžeš získat z libovolného druhu prokletého vlka, medvěda nebo tygra! 
+Rüstungsfragment des Stück Waffenfragment des Stück 	Fragment zbroje, kusů Fragment zbraně, kusů 
+Sie verrät uns dass die Diener der Dunkelheit einen der mächtigesten Feuerdämonen entsandt haben um die Siegel der Tore zu schmelzen hinter denen die Sechs Drachen an einem verborgenen Ort gefangen gehalten werden Es wird auch ein spezieller Schmelzofen erwähnt Ich habe alles in diesem Schreiben an Yak Hwan festgehalten Bringe es bitte zu ihm 	Prozrazuje nám, že služebníci temnoty vyslali jednoho z nejmocnějších ohnivých démonů, aby roztavil pečetě bran, za nimiž je na skrytém místě uvězněno Šest draků. Zmiňuje se také o zvláštní tavicí peci. Vše jsem zaznamenal v tomto dopise pro Yak Hwana. Prosím, odnes mu ho. 
+Skoro mają korę, to na pewno znajdą jakiś sposób[ENTER]na rzucenie Klątwy Życia. W takim razie nie[ENTER]pozostaje nam nic innego, jak szykować się do[ENTER]wojny. Banshee nadal bawi się z nami w chowanego,[ENTER]ale moi ludzie depczą jej już po piętach. Poślę[ENTER]po ciebie, gdy dowiem się czegoś nowego. 	Když mají kůru, jistě najdou způsob,[ENTER]jak seslat Kletbu života. V tom případě nám[ENTER]nezbývá nic jiného než se připravit na[ENTER]válku. Banshee si s námi dál hraje na schovávanou,[ENTER]ale moji lidé jí už šlapou na paty. Pošlu[ENTER]pro tebe, až se dozvím něco nového. 
+Skorpion!	Štír!
+Skrzynia była pusta...	Truhla byla prázdná...
+Sojusznik	Spojenec
+Sonnenkräuter besorgen 	Sehnat sluneční byliny 
+Spadaj...	Padej...
+Starożytne zaklęcia mówią, że mogę to zrobić, ale potrzebuję specjalnych składników.	Prastará kouzla říkají, že to dokážu, ale potřebuji zvláštní přísady.
+Starte die Offensive 	Zahájit ofenzivu 
+Straciłeś %s Pkt. Rangi	Ztratil jsi %s bodů hodnosti
+Straciłeś kilka Punktów Rangi i zużyłeś Kamień[ENTER]Duchowy. 	Ztratil jsi několik bodů hodnosti a spotřeboval jsi kámen[ENTER]duše. 
+Strefa Bakra (M2)	Zóna Bakra (M2)
+Strefa Bokjung (M2)	Zóna Bokjung (M2)
+Strefa Jayang (M2)	Zóna Jayang (M2)
+Strefa Joan (M1)	Zóna Joan (M1)
+Strefa Pyungmoo (M1)	Zóna Pyungmoo (M1)
+Strefa Yongan (M1)	Zóna Yongan (M1)
+Super, super! Gotowe! Efekt Mikstury został przedłużony.	Skvěle, skvěle! Hotovo! Účinek lektvaru byl prodloužen.
+Synowie Pustyni	Synové pouště
+Szanowany	Ctěný
+Szarpnięcie spowodowało zerwanie się paru kwiatów, są świetnej jakości!	Škubnutím se utrhlo pár květů, jsou skvělé kvality!
+Szkoda, że nie masz przy sobie cennej Wątroby Wilka, wróć kiedy ją zdobędziesz!	Škoda, že nemáš u sebe cenná vlčí játra, vrať se, až je získáš!
+Szkolenie receptury zakończone niepowodzeniem.	Procvičení receptu skončilo nezdarem.
+Szukam Kroniki Rzemieślników. Powiedziano mi, że jest w twoim posiadaniu.	Hledám Kroniku řemeslníků. Řekli mi, že ji máš ty.
+Szukasz najlepszych zasobów do tworzenia mikstur? U mnie znajdziesz wszystko.	Hledáš nejlepší suroviny na výrobu lektvarů? U mě najdeš všechno.
+Szukasz Ozdobnego Diamentu? Mogę Ci go dać, jeśli[ENTER]mi trochę pomożesz. W tym momencie pracuje nad[ENTER]lekiem na ból, ale brakuje mi jednego składnika.[ENTER]Do leku potrzebuję Wątroby Tygrysów. Są one[ENTER]ciężkie do zdobycia a potrzebuje aż 10 sztuk. 	Hledáš ozdobný diamant? Mohu ti ho dát, jestli[ENTER]mi trochu pomůžeš. Právě teď pracuji na[ENTER]léku proti bolesti, ale chybí mi jedna přísada.[ENTER]Na lék potřebuji tygří játra. Je těžké je[ENTER]sehnat a potřebuji jich celých 10 kusů. 
+Szukasz problemów?	Hledáš problémy?
+Szybko się uwinąłeś, przyjmij tą nagrodę jako dowód wdzięczności.[ENTER]Do zobaczenia wkrótce. 	Byl jsi rychlý, přijmi tuto odměnu jako projev vděčnosti.[ENTER]Brzy na viděnou. 
+Szybko się uwinąłeś, przyjmij tę nagrodę jako dowód wdzięczności. Do zobaczenia wkrótce. 	Byl jsi rychlý, přijmi tuto odměnu jako projev vděčnosti. Brzy na viděnou. 
+Słabo 	Slabě 
+Słoneczne Zioła rosną w gorących i suchych[ENTER]miejscach np. możesz je znaleźć przez cały rok w[ENTER]Ognistej Ziemi . Zaznaczę ci na mapie ostatnie[ENTER]miejsce, gdzie znalazłem te zioła. Chociaż... nie[ENTER]jestem teraz pewny, czy rzeczywiście one tam[ENTER]właśnie rosły. 	Sluneční byliny rostou na horkých a suchých[ENTER]místech, např. je najdeš po celý rok v[ENTER]Ohnivé zemi. Označím ti na mapě poslední[ENTER]místo, kde jsem ty byliny našel. Ačkoli... teď[ENTER]si nejsem jistý, jestli tam opravdu[ENTER]rostly. 
+Słuchaj… mam wytrychy, a ty masz materiały rzemieślnicze. Żelazo, drewno, skóra – po co ci to, jak w skrzyniach czeka coś lepszego? Wymienimy się, każdy wygrywa.	Poslouchej... já mám paklíče a ty máš řemeslné materiály. Železo, dřevo, kůže - načpak ti to je, když v truhlách čeká něco lepšího? Vyměníme si to, každý vyhraje.
+Ta liczba nie jest poprawna! 	Toto číslo není správné! 
+Ta misja jest już aktywna lub została zakończona.	Tento úkol je již aktivní nebo byl dokončen.
+Tablica w Dolinie Seungryong 	Tabule v Údolí Seungryong 
+Tajemnica Lasu Duchów I 	Tajemství Lesa duchů I 
+Tajemnica Lasu Duchów II 	Tajemství Lesa duchů II 
+Tajemnica Normalnego Lochu Małp I 	Tajemství běžné Opičí kobky I 
+Tajemnica Normalnego Lochu Małp II 	Tajemství běžné Opičí kobky II 
+Tajemnica Trudnego Lochu I 	Tajemství těžké kobky I 
+Tajemnica Trudnego Lochu II 	Tajemství těžké kobky II 
+Tajemnica Łatwego Lochu Małp I 	Tajemství lehké Opičí kobky I 
+Tajemnica Łatwego Lochu Małp II 	Tajemství lehké Opičí kobky II 
+Tak, nie poradzę sobie z tym zadaniem. 	Ano, s tímto úkolem si neporadím. 
+Tak, ostatnio mam sporo kłopotów z dostawą[ENTER]dodatkowego zaopatrzenia. Szlaki handlowe stały[ENTER]się niebezpieczne, coraz częściej na nich[ENTER]pojawiają się rabusie oraz dzikie bestie.[ENTER]Podróżujący handlarze nie mają żadnych szans, gdy[ENTER]na drodze pojawią się groźne Tygrysy. 	Ano, poslední dobou mám hodně potíží s dodávkou[ENTER]dalších zásob. Obchodní stezky se staly[ENTER]nebezpečnými, stále častěji se na nich[ENTER]objevují lupiči a divoké bestie.[ENTER]Cestující obchodníci nemají žádnou šanci, když[ENTER]jim v cestě stanou hroziví tygři. 
+Tak, oto ona. Jak obiecałem, daję ci zwoj teleportacyjny z współrzędnymi ruin. Dołączam też przepustkę. Wyruszaj i później opowiedz mi, co tam znajdziesz. Uważaj na siebie 	Ano, tady je. Jak jsem slíbil, dávám ti teleportační svitek se souřadnicemi zříceniny. Přikládám také propustku. Vyraž a později mi pověz, co tam najdeš. Dej na sebe pozor 
+Tak, słyszałem o problemach z wodami, ale moje umiejętności nie będą wystarczające. Jeśli źródłem problemu są Kamienie Metin, potrzebne będzie magiczne rozwiązanie. Moje leczenie byłoby tylko tymczasowe.	Ano, slyšel jsem o potížích s vodami, ale mé schopnosti nebudou stačit. Pokud je zdrojem problému kameny Metin, bude potřeba magické řešení. Mé léčení by bylo jen dočasné.
+Tak, słyszałem o problemie. Kamienie Metin spadły na nasze ziemie, przynosząc ze sobą chaos i zanieczyszczenie wód. Ich magiczna energia zakłóca naturalną równowagę, uniemożliwiając rybom rozmnażanie się i zagrażając całemu ekosystemowi.	Ano, slyšel jsem o tom problému. Kameny Metin dopadly na naše země a přinesly s sebou chaos a znečištění vod. Jejich magická energie narušuje přirozenou rovnováhu, brání rybám v rozmnožování a ohrožuje celý ekosystém.
+Tak, to magiczna maska, zawierająca moc Sabaha, boga tygrysów. Pozwoli ci wejść do Świątyni Hwang bez obawy przed klątwą, która dotykałaby każdego nieupoważnionego intruza. Dzięki niej będziesz mógł stawić czoła nowym wyzwaniom i tajemnicom tej świętej przestrzeni.	Ano, je to magická maska obsahující sílu Sabaha, boha tygrů. Umožní ti vstoupit do Chrámu Hwang bez obav z kletby, která by postihla každého nepovolaného vetřelce. Díky ní se budeš moci postavit novým výzvám a tajemstvím tohoto svatého místa.
+Takie coś jest zazwyczaj możliwe jedynie podczas[ENTER]zimy, gdy jest bardzo zimno. A ona cały czas[ENTER]twierdzi, że to jest możliwe. Mógłbyś się[ENTER]dowiedzieć, czy można przyrządzić Bingsu także w[ENTER]lecie? Jeśli takie coś w ogóle istnieje... 	Něco takového je obvykle možné jen v[ENTER]zimě, když je velká zima. A ona stále[ENTER]tvrdí, že to možné je. Mohl by ses[ENTER]dozvědět, jestli se dá bingsu připravit i v[ENTER]létě? Pokud něco takového vůbec existuje... 
+Taurean daje Ci nagrodę za pomoc w kłamaniu: 	Taurean ti dává odměnu za pomoc při lhaní: 
+Tchórzliwi Zaprzysiężeni Łucznicy są mistrzami ataku z ukrycia, wykorzystując swoją zręczność i celność, aby siać zamęt i strach wśród wrogów. Działając z cienia, stanowią poważne zagrożenie dla każdego, kto wkroczy na ich teren. Twoim zadaniem jest wyeliminowanie tych niebezpiecznych łuczników, aby przywrócić spokój i bezpieczeństwo w regionie.	Zbabělí přísežní lučištníci jsou mistři útoku ze zálohy, využívají svou obratnost a přesnost, aby mezi nepřáteli rozsévali zmatek a strach. Jednají ze stínu a představují vážnou hrozbu pro každého, kdo vkročí na jejich území. Tvým úkolem je vyřadit tyto nebezpečné lučištníky, abys vrátil do regionu klid a bezpečí.
+Ten bonus został już przyznany.	Tento bonus již byl udělen.
+To był ostatni punkt, wróć do Stajennego.	To byl poslední bod, vrať se ke stájníkovi.
+To była niełatwa podróż, ale wszystko jest w porządku. Skrzynia jest bezpieczna.	Byla to náročná cesta, ale je všechno v pořádku. Truhla je v bezpečí.
+To było bardzo trudne, ale w końcu udało Ci się[ENTER]zawiesić Dzwonek na Młodym Pająku. Wróć teraz do[ENTER]Yu-Rang i powiedz jej, że Dzwonek na Pająku[ENTER]zawiesił Taurean. 	Bylo to velmi těžké, ale nakonec se ti podařilo[ENTER]pověsit zvonek na mladého pavouka. Vrať se nyní k[ENTER]Yu-Rang a řekni jí, že zvonek na pavouka[ENTER]pověsil Taurean. 
+To Futro Tygrysa jest bezużyteczne. 	Tato tygří kožešina je nepoužitelná. 
+To jedyny sposób, bym mógł przygotować dla ciebie odpowiednie sakwy.	To je jediný způsob, jak ti mohu připravit vhodné brašny.
+To miejsce, choć dzikie i pełne niebezpieczeństw, kryje też swoje sekrety. Mógłbym przenieść Cię stąd do bezpieczniejszej lokalizacji,	Toto místo, i když divoké a plné nebezpečí, skrývá také svá tajemství. Mohl bych tě odsud přenést na bezpečnější místo,
+To musi być to miejsce. Cholera, ziemia w tym[ENTER]miejscu jest wyjątkowo twarda. Hmm...[ENTER][ENTER]Hej, widzę jakąś Skrzynkę! 	Tohle musí být to místo. Sakra, země na tomhle[ENTER]místě je mimořádně tvrdá. Hmm...[ENTER][ENTER]Hej, vidím nějakou truhličku! 
+To nie tak miało być...	Tak to nemělo být...
+To nie wina Taureana, że Porcelana Yonaha jest[ENTER]rozbita. To promieniowanie Kamieni Metin wpływa[ENTER]na to, że wszystko staje się tak bardzo kruche.[ENTER]Nazbieraj Siana dla Yonaha, aby mógł bezpieczniej[ENTER]przechowywać swoją porcelanę! Kilku mieszkańców[ENTER]wioski na pewno będzie w stanie ci trochę[ENTER]odstąpić. 	Není to Taureanova vina, že je Yonahův porcelán[ENTER]rozbitý. Za to může záření kamenů Metin,[ENTER]kvůli kterému se všechno stává tak křehkým.[ENTER]Nasbírej seno pro Yonaha, aby mohl bezpečněji[ENTER]uchovávat svůj porcelán! Někteří z vesničanů[ENTER]ti jistě[ENTER]trochu pomůžou. 
+To stara i wartościowa Zbroja. Jedna z lepszych[ENTER]zrobionych przez Kowala. 	To je stará a cenná zbroj. Jedna z nejlepších,[ENTER]které kovář vyrobil. 
+To w zasadzie tyle, zresztą sprawdź sam, trening czyni mistrza, na pewno dasz sobie rade!	To je v podstatě všechno, ostatně zkus to sám, trénink dělá mistra, určitě to zvládneš!
+To ładna wioska... Ale czy w ogóle coś się tu[ENTER]dzieje? Jest specjalne miejsce, gdzie mogę Cię[ENTER]przenieść. Jednak zła siła znowu rośnie, czas i[ENTER]przestrzeń powoli ulegają chaosowi. Dlatego[ENTER]powrót nie zawsze się udaje... Hmm. Czy chcesz[ENTER]się gdzieś przenieść?	To je hezká vesnice... Ale děje se tu vůbec něco?[ENTER]Je tu zvláštní místo, kam tě mohu[ENTER]přenést. Zlá síla ale zase roste, čas a[ENTER]prostor pomalu propadají chaosu. Proto[ENTER]se návrat ne vždy podaří... Hmm. Chceš[ENTER]se někam přenést?
+Transmutacja Smoczego Kamienia 	Transmutace dračího kamene 
+Trudny Loch Małp Sangsun Dong	Těžká Opičí kobka Sangsun Dong
+Trzymaj i wpuść mnie! 	Drž a pusť mě dál! 
+Trzymaj jeszcze trochę Yang ode mnie. A teraz idę się[ENTER]przespać. 	Drž ještě trochu Yang ode mě. A teď jdu[ENTER]spát. 
+Trzymasz amulet wysoko, a jego magiczna energia zaczyna się rozprzestrzeniać po powierzchni wody. Jasne światło emanuje z amuletu, przenikając przez wodę, oczyszczając ją z zanieczyszczeń. Widzisz, jak woda stopniowo staje się krystalicznie czysta, a życie powraca do zbiornika. Ryby zaczynają się swobodnie poruszać, a rośliny odzyskują swoją zieloną barwę.	Držíš amulet vysoko a jeho magická energie se začíná šířit po hladině vody. Z amuletu vyzařuje jasné světlo, proniká vodou a čistí ji od nečistot. Vidíš, jak se voda postupně stává křišťálově čistou a do nádrže se vrací život. Ryby se začínají volně pohybovat a rostliny získávají zpět svou zelenou barvu.
+Twoim zadaniem jest bezpieczne przetransportowanie skrzyni pełnej cennych artefaktów do %s, gdzie czeka na nią brat dozorcy. Misja jest ryzykowna, gdyż drogi te są patrolowane przez niebezpieczny gang Czarnego Wiatru, który nie zawaha się przed atakiem w celu przejęcia cennych przedmiotów. Twoje umiejętności walki, szybkość i czujność zostaną wystawione na próbę, gdyż masz zaledwie 10 minut na dotarcie do celu.	Tvým úkolem je bezpečně přepravit truhlu plnou cenných artefaktů do %s, kde na ni čeká bratr správce. Úkol je riskantní, protože tyto cesty hlídkuje nebezpečný gang Černého větru, který neváhá zaútočit, aby se zmocnil cenných předmětů. Tvé bojové schopnosti, rychlost a ostražitost budou vyzkoušeny, protože na dosažení cíle máš pouhých 10 minut.
+Twoja odwaga i determinacja w obliczu niewyobrażalnych wyzwań pokazały mi, że jesteś godzien więcej niż tylko słów uznania. Jesteś gotów odkrywać głębsze tajemnice naszego świata. Dlatego ofiaruję ci dostęp do starożytnych receptur na mikstury, które mogą odmienić losy bitew. Używaj ich mądrze i pamiętaj, że każda wiedza niesie za sobą odpowiedzialność.	Tvá odvaha a odhodlání tváří v tvář nepředstavitelným výzvám mi ukázaly, že jsi hoden víc než jen slov uznání. Jsi připraven odhalovat hlubší tajemství našeho světa. Proto ti nabízím přístup k prastarým receptům na lektvary, které mohou změnit osudy bitev. Používej je moudře a pamatuj, že každé vědění s sebou nese zodpovědnost.
+Twoja postać może zutylizować punkty staminy (żółty pasek pod paskiem PE), a ty dojdziesz do docelowego miejsca szybciej. Sprawdź umiejętność Sprintu, która dostępna jest w oknie Umiejętności.	Tvá postava může spotřebovat body výdrže (žlutý pruh pod pruhem MB) a ty se dostaneš na místo určení rychleji. Vyzkoušej dovednost Sprint, která je dostupná v okně dovedností.
+Twoje działania nie przeszły niezauważone, przyjacielu. Synowie Pustyni są Ci wdzięczni za wsparcie i oddanie.	Tvé činy nezůstaly bez povšimnutí, příteli. Synové pouště jsou ti vděční za podporu a oddanost.
+Twoje działania w Dolinie Seungryong przyniosły wymierne rezultaty. Potwory zostały wybite, a zagrożenie tymczasowo zażegnane. Bez Ciebie sytuacja mogłaby wymknąć się spod kontroli.	Tvé činy v Údolí Seungryong přinesly viditelné výsledky. Příšery byly pobity a hrozba je dočasně zažehnána. Bez tebe by se situace mohla vymknout z rukou.
+Twoje pozostałe punkty zostaną dodane jako punkty[ENTER]statusu. 	Tvé zbývající body budou přidány jako body[ENTER]statusu. 
+Twoje wysiłki na pewno nie poszły na marne. Jak obiecałem, mam dla Ciebie specjalną nagrodę. Oto dodatkowe 45 miejsc w Twoim depozycie. Teraz będziesz mógł przechowywać więcej przedmiotów i lepiej przygotować się na przyszłe wyzwania.	Tvé úsilí rozhodně nebylo marné. Jak jsem slíbil, mám pro tebe zvláštní odměnu. Tady je dalších 45 míst ve tvém skladu. Nyní budeš moci uchovávat více předmětů a lépe se připravit na budoucí výzvy.
+Töte den Flammenkönig und fange sein brennendes Blut auf 	Zabij plamenného krále a zachyť jeho hořící krev 
+Ucieczka Nabiry	Nabirův útěk
+Udaj się do Baek-Go, naszego miejscowego lekarza. Być może on będzie miał odpowiednią wiedzę i pomoże nam stworzyć przedmiot, który oczyści wody. Znajdziesz go w wiosce, niedaleko rynku.	Zajdi za Baek-Go, naším místním lékařem. Možná bude mít vhodné znalosti a pomůže nám vytvořit předmět, který vody očistí. Najdeš ho ve vesnici, nedaleko tržiště.
+Udaj się do Doliny Seungryong i poluj na Orków[ENTER]Wojowników albo Elitarnych Orków Wojowników,[ENTER]aż znajdziesz jakąś wskazówkę[ENTER]dotyczącą pochodzenia Wonda-Rima. 	Zamiř do Údolí Seungryong a lov orky[ENTER]bojovníky nebo elitní orky bojovníky,[ENTER]dokud nenajdeš nějakou stopu[ENTER]týkající se původu Wonda-Rima. 
+Udaj się do Handlarki Różności i dowiedz się,[ENTER]dlaczego są opóźnienia w dostawie dodatkowego[ENTER]zaopatrzenia w mikstury. 	Zajdi za Obchodnicí s různostmi a zjisti,[ENTER]proč je zpoždění v dodávce dalších[ENTER]zásob lektvarů. 
+Udaj się do Kapitana i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	Zajdi ke kapitánovi a pokus se ho přesvědčit, aby[ENTER]zajistil obchodní stezky před tygry. 
+Udaj się do Rybaka, aby powiadomić go o tym co udało Ci się zrobić.	Zajdi za Rybářem a oznam mu, co se ti podařilo udělat.
+Udaj się do Uriela. On może mieć odpowiednią wiedzę, aby rozwiązać ten problem na stałe.	Zajdi za Urielem. Ten může mít vhodné znalosti, aby tento problém vyřešil natrvalo.
+Udaj się na Ogniste Ziemie Doyyumhwaji i poszukaj[ENTER]Skamieniałych Łez Smoczego Boga Baljit Elvedin.[ENTER]Zbierz od razu trochę Obsydianu, znajdziesz go u[ENTER]Płomieni. 	Zamiř do Ohnivé země Doyyumhwaji a vyhledej[ENTER]zkamenělé slzy dračího boha Baljit Elvedina.[ENTER]Nasbírej hned také trochu obsidiánu, najdeš ho u[ENTER]Plamenů. 
+Udało Ci się otrzymać Nici od Ariyoung.	Podařilo se ti získat nitě od Ariyoung.
+Udało Ci się wytworzyć Fioletową Miksturę, pogadaj z Baek-Go.	Podařilo se ti vyrobit fialový lektvar, promluv si s Baek-Go.
+Udało Ci się zdobyć %s.	Podařilo se ti získat %s.
+Udało Ci się zdobyć Esencję Natury.	Podařilo se ti získat esenci přírody.
+Udało Ci się zdobyć wszystkie materiały? Pokaż[ENTER]no... Rzeczywiście, wszystko jest. Dzięki twojej[ENTER]pomocy mogę poszerzyć swoją ofertę, wspaniale![ENTER]W ramach podziękowania przygotowałem dla Ciebie[ENTER]coś specjalnego. Sam zobacz i wybierz, które[ENTER]najbardziej Ci się podobają.	Podařilo se ti získat všechny materiály? Ukaž[ENTER]se... Opravdu, všechno tu je. Díky tvé[ENTER]pomoci mohu rozšířit svou nabídku, skvělé![ENTER]Na poděkování jsem pro tebe připravil[ENTER]něco zvláštního. Podívej se sám a vyber si, co[ENTER]se ti nejvíc líbí.
+Udało ci się zdobyć wszystkie sztuki Skóry[ENTER]Mantykory. Zanieś je do Yon-I-Walker. 	Podařilo se ti získat všechny kusy kůže[ENTER]mantikor. Odnes je Yon-I-Walkerovi. 
+Udało ci się zebrać wszystkie potrzebne materiały.Wróć do Ducha Wojownika. Znajdziesz go na 2.[ENTER]piętrze Groty Wygnańców. Potrzebujesz ponadto[ENTER]150 000 Yang, by otrzymać marmur. 	Podařilo se ti sebrat všechny potřebné materiály. Vrať se k Duchu bojovníka. Najdeš ho ve 2.[ENTER]patře Jeskyně vyhnanců. Navíc potřebuješ[ENTER]150 000 Yang, abys získal mramor. 
+Udało ci się znaleźć rybaka?[ENTER]Wspaniale. Dzięki twojej eskapadzie zaoszczędzę[ENTER]sporo czasu. W nagrodę dostaniesz ode mnie trochę[ENTER]Yang i doświadczenia. 	Podařilo se ti najít rybáře?[ENTER]Skvělé. Díky tvé výpravě ušetřím[ENTER]spoustu času. Jako odměnu ode mě dostaneš trochu[ENTER]Yang a zkušeností. 
+Udało mi się zdobyć wszystkie potrzebne składniki do stworzenia Amuletu. Muszę udać się do Uriela.	Podařilo se mi získat všechny potřebné přísady k vytvoření amuletu. Musím zajít za Urielem.
+Udało się wytworzyć miksturę.	Lektvar se podařilo vyrobit.
+Udało się! To Twoja pierwsza mikstura! Pogadaj z Baek-Go.	Povedlo se! To je tvůj první lektvar! Promluv si s Baek-Go.
+Ulepszacze Dolina/Hwang/Pustynia	Vylepšovače Údolí/Hwang/Poušť
+Ulepszacze M1/M2	Vylepšovače M1/M2
+Ulepszacze Sohan/Piekło/Las/DT	Vylepšovače Sohan/Peklo/Les/VM
+Upiorna Kula Polimorfii 	Přízračná koule proměny 
+Uriel dokładnie przeanalizował[ENTER]Piątą Stronę tajemniczej Książki,[ENTER]którą zdobyłeś od Bestialskiego Kapitana.[ENTER]Powinieneś jak najszybciej się z nim [ENTER]skontaktować. 	Uriel důkladně prozkoumal[ENTER]pátou stránku tajemné knihy,[ENTER]kterou jsi získal od Brutálního velitele.[ENTER]Měl by ses s ním co nejdříve[ENTER]spojit. 
+Ustawiono maksymalny poziom reputacji wszystkich frakcji.	Byla nastavena maximální úroveň reputace všech frakcí.
+Uwaga![ENTER]Na czat handlowy wysyłaj tylko oferty handlu, w przeciwnym wypadku narażasz się na czasową blokadę czatu.	Pozor![ENTER]Do obchodního chatu posílej jen nabídky obchodu, jinak se vystavuješ dočasnému zákazu chatu.
+Uwolniłeś się od Klątwy Małp.	Zbavil ses opičí kletby.
+Uzbierałeś wystarczająco dużo doświadczenia, aby[ENTER]móc służyć twojemu królestwu jako[ENTER]pełnowartościowy wojownik. Od tej chwili Kapitan[ENTER]będzie twoim zleceniodawcą. Znajdziesz go w[ENTER]pierwszej wiosce. Nie zwlekaj zbyt długo. 	Nasbíral jsi dost zkušeností, abys[ENTER]mohl sloužit svému království jako[ENTER]plnohodnotný válečník. Od této chvíle bude[ENTER]tvým zadavatelem kapitán. Najdeš ho v[ENTER]první vesnici. Neváhej příliš dlouho. 
+Użyłeś Oczyszczającego Amuletu Wód. Wody zostały oczyszczone, a życie powraca do zbiornika. Wykonałeś ważny krok w przywracaniu równowagi w naturze.	Použil jsi Očistný amulet vod. Vody byly očištěny a do nádrže se vrací život. Udělal jsi důležitý krok k obnově rovnováhy v přírodě.
+Verbannung des Rotdrachen 	Vyhnání červeného draka 
+Verbleibende Zutaten 	Zbývající přísady 
+W jaki sposób ma ustalić, czy szlaki są[ENTER]bezpieczne. Tych kilka Futer to nie jest żaden[ENTER]dowód. 	Jak má zjistit, jestli jsou stezky[ENTER]bezpečné. Těch pár kožešin není žádný[ENTER]důkaz. 
+W końcu Futra przyniosą mi duży zysk...eh![ENTER]Jeszcze jesteś tutaj? Dzięki tobie szlaki są[ENTER]znowu bezpieczne! Jestem przekonany, że Kapitan[ENTER]wynagrodzi cię po królewsku. 	Konečně mi kožešiny přinesou velký zisk...ech![ENTER]Ty tu ještě jsi? Díky tobě jsou stezky[ENTER]zase bezpečné! Jsem přesvědčen, že kapitán[ENTER]tě odmění po královsku. 
+W mojej pracowni zamieniam Księgi Umiejętności na potężne Pergaminy. Te księgi zawierają wiedzę z dalekich krain i czasów, a ja potrafię wydobyć z nich esencję, aby stworzyć pergamin zdolny przenosić nowe zaklęcia. Pomyśl tylko, jak wiele możesz osiągnąć, posiadając jeden z nich! Jaką księgę pragniesz przekształcić dzisiaj?	Ve své dílně měním knihy dovedností na mocné svitky. Tyto knihy obsahují vědění z dalekých zemí a časů a já z nich umím vydestilovat esenci, abych vytvořil svitek schopný přenést nová kouzla. Jen si představ, kolik toho můžeš dokázat, když jeden z nich vlastníš! Jakou knihu si přeješ dnes přeměnit?
+W mrocznych zakamarkach Wieży Demonów, Brutalne Demony Przywódcy i Brutalne Duchy Żalu kontrolują zło, które przenika przez jej mury. Ich obecność stawia pod znakiem zapytania bezpieczeństwo całej krainy. Twoim zadaniem jest oczyścić Wieżę z tych potężnych wrogów, aby zapobiec rozprzestrzenianiu się ich wpływów i przywrócić porządek w tym przeklętym miejscu.	V temných zákoutích Věže démonů ovládají zlo, které prosakuje jejími zdmi, brutální vůdčí démoni a brutální duchové žalu. Jejich přítomnost ohrožuje bezpečí celé země. Tvým úkolem je věž od těchto mocných nepřátel očistit, aby se jejich vliv dál nešířil, a vrátit pořádek na toto prokleté místo.
+W okolicy rośnie rzadki Kwiat Brzoskwini. Znajdź go, użyj swojego nożyka, aby go zebrać, a następnie wróć do mnie. Wystarczy 10 sztuk. Pamiętaj, że precyzja i delikatność są kluczowe podczas zbierania ziół.	V okolí roste vzácný broskvový květ. Najdi ho, použij svůj nožík k jeho sebrání a pak se vrať ke mně. Stačí 10 kusů. Pamatuj, že přesnost a jemnost jsou při sběru bylin klíčové.
+W ramach wprowadzenia do Zielarstwa Baek-Go poprosił mnie o zdobycie 10 sztuk Kwiatu Brzoskwini, roślinę mogę znaleźć w okolicy Miasta Pierwszego. Do zebrania Kwiatu będę potrzebować Nożyk Zielarza, który mogę zakupić u samego Baek-Go. Zaznaczył też, że nie muszę zbierać kwiatków, mogę je zdobyć z potworów lub od innych graczy.	Jako úvod do bylinkářství mě Baek-Go požádal o získání 10 ks broskvového květu, rostlinu najdu v okolí Prvního města. Ke sběru květu budu potřebovat bylinkářský nožík, který si mohu koupit přímo u Baek-Go. Zdůraznil také, že květy sbírat nemusím, mohu je získat z příšer nebo od jiných hráčů.
+W sercu Lasu Duchów, Metiny Pung-Ma emanują mroczną energią, wzmacniając siły zła. Zniszcz je, aby przerwać klątwę i oczyścić las z ciemnych mocy.	V srdci Lesa duchů vyzařují Metiny Pung-Ma temnou energii a posilují síly zla. Znič je, abys zlomil kletbu a očistil les od temných sil.
+W takim razie ustal teraz liczbę: 	V tom případě teď urči číslo: 
+W twojej dłoni spoczywa fragment kamienia. Mieni[ENTER]się on dziwnym blaskiem, a ty czujesz jak[ENTER]przepełnia cię jego moc.[ENTER]Cóż to za tajemniczy kamień? Zanieś go do[ENTER]alchemika. Na pewno będzie w stanie ci pomóc. 	V tvé dlani leží úlomek kamene. Třpytí[ENTER]se podivným leskem a ty cítíš, jak tě[ENTER]jeho síla naplňuje.[ENTER]Co je to za tajemný kámen? Odnes ho k[ENTER]alchymistovi. Určitě ti dokáže pomoct. 
+W zabrudzonej torbie jednego z zabitych Orków[ENTER]Wojowników znalazłeś stary List. Ledwo można go[ENTER]odczytać, ale rozpoznałeś na nim imię Wonda-Rima.[ENTER]Właśnie znalazłeś poczebną wskazówkę. Zanieś[ENTER]natychmiast List Wonda-Rima. 	V špinavé brašně jednoho ze zabitých orků[ENTER]bojovníků jsi našel starý dopis. Je sotva[ENTER]čitelný, ale poznal jsi na něm jméno Wonda-Rim.[ENTER]Právě jsi našel potřebnou stopu. Odnes[ENTER]dopis neprodleně Wonda-Rimovi. 
+Was kann ich für dich tun Ah ein Brief Yak Hwan bittet also um meine Hilfe Dann werden wir mal versuchen Licht in die Dunkelheit zu bringen 	Co pro tebe mohu udělat? Á, dopis. Yak Hwan mě tedy žádá o pomoc. Tak se pokusíme vnést do temnoty trochu světla. 
+Was Süßes 	Něco sladkého 
+Według informacji od Uriela, sposobem na zanieczyszczone wody będzie wytworzenie specjalnego Amuletu, który posiada magiczne właściwości. Do jego stworzenia potrzebuję:	Podle informací od Uriela bude způsobem, jak vyřešit znečištěné vody, výroba zvláštního amuletu, který má magické vlastnosti. K jeho výrobě potřebuji:
+Według przeprowadzonych badań przez Uriela siedem[ENTER]Smoczych Kapłanek należało do Mrocznego Narodu.[ENTER]Zbadaj Stary Nagrobek na Górze Sohan. Tam miała[ENTER]znajdować się wieki temu stolica Mrocznego[ENTER]Narodu. 	Podle výzkumů, které Uriel provedl, patřilo sedm[ENTER]dračích kněžek k Temnému národu.[ENTER]Prozkoumej starý náhrobek na hoře Sohan. Tam prý[ENTER]před věky stálo hlavní město Temného[ENTER]národa. 
+Wejście bez przepustki możliwe jest dopiero od %d poziomu.	Vstup bez propustky je možný až od %d. úrovně.
+Wejście za pomocą kluczy jest również objęte limitem.	Vstup pomocí klíčů je rovněž omezen limitem.
+Wenn du das Blut erhalten hast musst du so schnell wie möglich zu mir zurückkehren Denn selbst dieses Gefäß kann seine Hitze nur für eine begrenzte Zeit ohne Schaden überstehen 	Až získáš krev, musíš se ke mně vrátit co nejrychleji. I tato nádoba totiž dokáže své horko vydržet bez poškození jen omezenou dobu. 
+Wenn du es schaffst 1000 Flammendämonen zu besiegen wird die Verteidigungslinien um Razador empfindlich schwächen 	Pokud dokážeš porazit 1000 plamenných démonů, citelně to oslabí obranné linie kolem Razadora. 
+Weź Posępną Drewnianą Maskę i udaj się do[ENTER]Doyyumhwaji. Poszukaj tam Ognistych Duchów.[ENTER]Możliwe, że już je kiedyś spotkałeś - są to[ENTER]stworzenia, które cały czas otacza ogień. 	Vezmi Ponurou dřevěnou masku a zamiř do[ENTER]Doyyumhwaji. Vyhledej tam ohnivé duchy.[ENTER]Možná jsi je už někdy potkal - jsou to[ENTER]tvorové, které neustále obklopuje oheň. 
+Widzisz w wodzie świecącą gwiazdę. Czy chcesz ją podnieść?	Ve vodě vidíš zářící hvězdu. Chceš ji zvednout?
+Widzisz? Tam!	Vidíš? Támhle!
+Widzę ogień walki w twoich oczach. Moje imię to Min-Sun, to wszystko co powinno cię interesować. Może zechcesz porozmawiać, bo mam dla ciebie zadanie, które tylko ktoś tak biegły jak ty mógłby wykonać.	Vidím v tvých očích oheň boje. Jmenuji se Min-Sun, to je vše, co by tě mělo zajímat. Možná si budeš chtít promluvit, protože mám pro tebe úkol, který by zvládl jen někdo tak zdatný jako ty.
+Widzę, że interesuje Cię łowienie ryb. Niestety, nie mogę ci teraz pomóc. Musisz zdobyć więcej doświadczenia, aby móc zrozumieć i poradzić sobie z wyzwaniami, jakie niosą ze sobą nasze zanieczyszczone wody. Wróć do mnie, gdy osiągniesz 30 poziom.	Vidím, že tě zajímá rybaření. Bohužel ti teď nemohu pomoct. Musíš získat víc zkušeností, abys mohl pochopit a zvládnout výzvy, které přinášejí naše znečištěné vody. Vrať se ke mně, až dosáhneš 30. úrovně.
+Widzę, że interesujesz się zielarstwem, ale obawiam się, że nie jesteś jeszcze wystarczająco doświadczony. Powróć, gdy osiągniesz poziom 15, a wtedy chętnie wprowadzę Cię w tajniki zielarstwa.	Vidím, že tě zajímá bylinkářství, ale obávám se, že ještě nejsi dost zkušený. Vrať se, až dosáhneš 15. úrovně, a rád tě zasvětím do tajů bylinkářství.
+Widzę, że niesiesz ze sobą Kamienie Duszy, te rzadkie i potężne artefakty, które skrywają w sobie tajemnice starych światów. Moje umiejętności pozwalają mi przekształcić ich mistyczną energię w Magiczny Pyl. Każdy kamień kryje w sobie inny rodzaj mocy, więc wybierz mądrze, którego pragniesz oddać. Pamiętaj, wędrowcze, że każda wymiana to także pewien rodzaj pożegnania z fragmentem starej magii. Czy jesteś gotów na ten rytuał? Jakie Kamienie Duszy chciałbyś przekazać na przemianę?	Vidím, že s sebou neseš kameny duše, ty vzácné a mocné artefakty, které v sobě ukrývají tajemství starých světů. Mé schopnosti mi umožňují přeměnit jejich mystickou energii na magický prach. Každý kámen skrývá jiný druh moci, vyber tedy moudře, který chceš obětovat. Pamatuj, poutníku, že každá výměna je také jistým druhem rozloučení s úlomkem staré magie. Jsi připraven na tento rituál? Které kameny duše bys chtěl předat k přeměně?
+Widzę, że powróciłeś. I co najważniejsze – przyniosłeś to, o co cię prosiłam. Teraz otrzymasz coś wyjątkowego.	Vidím, že ses vrátil. A hlavně - přinesl jsi to, o co jsem tě žádala. Nyní dostaneš něco výjimečného.
+Widzę, że udało ci się dotrzeć, i to w jednym kawałku! Dziękuję za dostarczenie tej skrzyni. Wiesz, nie każdy miałby odwagę stawić czoła wyzwaniom, które na ciebie czyhały po drodze.	Vidím, že ses dostal až sem, a to vcelku! Děkuji za doručení té truhly. Víš, ne každý by měl odvahu postavit se výzvám, které na tebe cestou číhaly.
+Wiedziałem, że Ci się uda, nie było to trudne, no nie? Masz pełen zestaw umiejętności do wytwarzania mikstur samodzielnie.	Věděl jsem, že to zvládneš, nebylo to těžké, že? Máš plnou sadu dovedností k samostatné výrobě lektvarů.
+Wiele lat temu odkryłem recepturę, która pozwala przedłużać działanie mikstur. Była to tajemnica, którą odziedziczyłem od mojego mentora, starożytnego alchemika z dalekiego wschodu.	Před mnoha lety jsem objevil recept, který umožňuje prodlužovat účinek lektvarů. Bylo to tajemství, které jsem zdědil po svém mentorovi, prastarém alchymistovi z dalekého východu.
+Wielka Rewolta Orków I 	Velká vzpoura orků I 
+Wielka Rewolta Orków II 	Velká vzpoura orků II 
+Wielu moich myśliwych było powołanych jako[ENTER]wojownicy do walki i zginęli. Stało się[ENTER]niemożliwe zachowanie równowagi w populacji[ENTER]dzikich zwierząt. Szczególnie dzikie koty[ENTER]powiększają swój rewir i zagrażają podróżującym. 	Mnoho mých lovců bylo povoláno jako[ENTER]válečníci do boje a zahynuli. Stalo se[ENTER]nemožným udržet rovnováhu v populaci[ENTER]divokých zvířat. Zejména divoké kočky[ENTER]rozšiřují své teritorium a ohrožují cestující. 
+Wiemy o już o pięciu poziomach w Diabelskich[ENTER]Katakumbach. Na piątym i ostatnim nam znanym[ENTER]poziomie spotkasz Tartar, to okrutny generał[ENTER]Agwi, który jest trzeci w hierarchii po królu[ENTER]Azrael, oraz księciu o imieniu Charon. Zniszcz[ENTER]go, używając do tego Łzy Niebios! 	O pěti patrech v Ďáblových[ENTER]katakombách už víme. V pátém a posledním nám[ENTER]známém patře potkáš Tartara, krutého generála[ENTER]Agwi, který je třetí v hierarchii po králi[ENTER]Azraelovi a princi jménem Charon. Znič[ENTER]ho pomocí Slzy nebes! 
+Willkommen ich habe dich bereits erwartet Ich brauche etwas Hilfe dabei die Gravur in diesem Nietenhalsband zu entschlüsseln 	Vítej, už jsem na tebe čekal. Potřebuji trochu pomoci s rozluštěním rytiny na tomto nýtovaném obojku. 
+Witaj na serwerze testowym MT2009 PLUS!	Vítej na testovacím serveru MT2009 PLUS!
+Witaj![ENTER]Niestety ktoś wpadł na ten sam trop, co my. [ENTER]Nie mam zatem czasu do stracenia. Pod[ENTER]koniec  piątej strony napisane jest, że Lee Seop[ENTER]następnie szukał złej energii w Lochu Pająków.[ENTER]Jeśli tam coś znajdziesz, przyjdź natychmiast do[ENTER]mnie! Spalam się z niecierpliwości! 	Vítej![ENTER]Bohužel někdo narazil na stejnou stopu jako my.[ENTER]Nemám tedy čas nazbyt. Na[ENTER]konci páté stránky je napsáno, že Lee Seop[ENTER]poté hledal zlou energii v Pavoučí kobce.[ENTER]Pokud tam něco najdeš, přijď ihned ke[ENTER]mně! Pálím se netrpělivostí! 
+Witaj, dobrze Cię znowu widzieć. Bardzo niepokoi mnie ilość przeklętych zwierząt. 	Vítej, rád tě zase vidím. Velmi mě znepokojuje množství prokletých zvířat. 
+Witaj, smakoszu! Jeśli masz składniki, mogę zamienić je w kulinarne arcydzieło. Przygotuję potrawę, która nie tylko nasyci Twoje ciało, ale i zachwyci Twoje zmysły.	Vítej, labužníku! Pokud máš přísady, mohu je proměnit v kulinářské mistrovské dílo. Připravím pokrm, který nejen zasytí tvé tělo, ale i nadchne tvé smysly.
+Witaj, widzę, że twój koń wygląda na dobrze zadbanego, ale brakuje mu jednej rzeczy, która uczyniłaby twoje podróże znacznie łatwiejszymi. Wiesz, o czym mówię? O jukach!	Vítej, vidím, že tvůj kůň vypadá dobře opečovaný, ale chybí mu jedna věc, která by tvé cesty značně usnadnila. Víš, o čem mluvím? O brašnách!
+Witaj, śmiałku. Moje umiejętności są tak tajemnicze, jak moje pochodzenie. Znajdziesz tu moc tkwiącą w magicznych składnikach, które przyniosłeś. Jako Sura, istota na pograniczu światów, jestem w stanie odkryć ich ukryte możliwości. Przekaż mi te artefakty, a połączę je w przedmiot o niezwykłej mocy.	Vítej, smělče. Mé schopnosti jsou stejně tajemné jako můj původ. Najdeš tu sílu skrytou v magických přísadách, které jsi přinesl. Jako Sura, bytost na pomezí světů, dokážu odhalit jejich skryté možnosti. Předej mi tyto artefakty a já je spojím v předmět neobyčejné moci.
+Witaj. Zwracam się do Ciebie z pilnym zadaniem. Potrzebuję, abyś dostarczył skrzynię pełną cennych artefaktów do mojego brata, który jest dozorcą w %s. Niestety, trasa, którą musisz przebyć, jest niebezpieczna — gang Czarnego Wiatru nie cofnie się przed niczym, aby przejąć skrzynię.	Vítej. Obracím se na tebe s naléhavým úkolem. Potřebuji, abys doručil truhlu plnou cenných artefaktů mému bratrovi, který je správcem v %s. Bohužel trasa, kterou musíš projít, je nebezpečná - gang Černého větru před ničím nezaváhá, aby se truhly zmocnil.
+Witamy w MT2009 PLUS 	Vítej v MT2009 PLUS 
+Woda w oazie jest krystalicznie czysta, błyszcząca w promieniach słońca. W głębinach dostrzegasz migoczącą, świetlistą gwiazdę, która zdaje się przyciągać twoją uwagę.	Voda v oáze je křišťálově čistá a třpytí se ve slunečních paprscích. V hlubinách zahlédneš mihotavou zářící hvězdu, která jako by přitahovala tvou pozornost.
+Wody są już czyste.	Vody jsou již čisté.
+Wody zostały oczyszczone. Idź do Rybaka, aby powiedzieć mu o wszystkim.	Vody byly očištěny. Zajdi za Rybářem a řekni mu o všem.
+Wróciłeś już. Zapomniałeś symptomy? Musisz[ENTER]uważniej słuchać, gdy ktoś mówi coś do ciebie.[ENTER]Mojego brata boli głowa i ma zaczerwienioną[ENTER]skórę. Przekaż to Baek-Go! 	Už ses vrátil. Zapomněl jsi příznaky? Musíš[ENTER]pozorněji poslouchat, když ti někdo něco říká.[ENTER]Mého bratra bolí hlava a má zarudlou[ENTER]kůži. Řekni to Baek-Go! 
+Wróć do Handlarki Różności 	Vrať se k Obchodnici s různostmi 
+Wróć do Handlarza Zbrojami. 	Vrať se k Obchodníkovi se zbrojemi. 
+Wróć do Mirine! 	Vrať se k Mirine! 
+Wróć do Rybaka	Vrať se k Rybáři
+Wróć do Strażnika Wsi 	Vrať se ke Strážci vesnice 
+Wróć do Strażnika Wsi i daj mu jego Mikstury. 	Vrať se ke Strážci vesnice a dej mu jeho lektvary. 
+Wróć do Uriela z próbkami 	Vrať se k Urielovi se vzorky 
+Wróć do Uriela! 	Vrať se k Urielovi! 
+Wróć kiedy wykonasz misję.	Vrať se, až úkol splníš.
+Wróć pochwal się urielowi 	Vrať se pochlubit Urielovi 
+Wskazówka: do następnego zadania musisz mieć co[ENTER]najmniej 55 poziom. 	Rada: pro další úkol musíš mít alespoň[ENTER]55. úroveň. 
+Wskrzeszanie zmarłych... sama myśl o tym[ENTER]przyprawia mnie palpitacje serca. Wasale Mroku[ENTER]wykorzystują Czarne Złoto w celach zestawienia[ENTER]całej armii nieumarłych. Musimy ich powstrzymać! 	Vzkřisování mrtvých... už jen pomyšlení na to[ENTER]mi způsobuje bušení srdce. Vazalové temnoty[ENTER]využívají černé zlato k sestavení[ENTER]celé armády nemrtvých. Musíme je zastavit! 
+Wszyscy bardzo cierpimy z powodu straty Bae-Yong.[ENTER]Jednak jesteśmy dumni z niego. Wykonał swoją[ENTER]misję do końca - mamy teraz wszystkie części[ENTER]listu. 	Všichni velmi trpíme ztrátou Bae-Yonga.[ENTER]Přesto jsme na něj hrdí. Svůj úkol splnil[ENTER]do konce - nyní máme všechny části[ENTER]dopisu. 
+Wszystkie siły w przyrodzie posiadają swoją[ENTER]przeciwwagę – światło i ciemność, ogień i woda,[ENTER]dobro i zło. Czarna Materia również posiada swoje[ENTER]przeciwieństwo, które jest w stanie ją[ENTER]zneutralizować - to Czysty Lumen. 	Všechny síly v přírodě mají svou[ENTER]protiváhu - světlo a tmu, oheň a vodu,[ENTER]dobro a zlo. Také černá hmota má svůj[ENTER]protějšek, který ji dokáže[ENTER]zneutralizovat - je to čisté lumen. 
+Wszystkie Starożytne Pieczęcie zostały otwarte.[ENTER]Teraz dotrzesz na 5. poziom Wieży Demonów.[ENTER]Zabij wszystkie potwory na 5. piętrze, jednak[ENTER]uważaj! Piętro to należy do Elitarnego Króla[ENTER]Demonów! 	Všechny prastaré pečeti byly otevřeny.[ENTER]Nyní se dostaneš do 5. patra Věže démonů.[ENTER]Zabij všechny příšery v 5. patře, ale[ENTER]pozor! Toto patro patří elitnímu králi[ENTER]démonů! 
+Wszystko co wiedziałem, to ci już powiedziałem.[ENTER]Jedyną wskazówką, która może nam jeszcze pomóc,[ENTER]są Orkowie Wojownicy. Niestety z nimi nie można[ENTER]rozsądnie porozmawiać... 	Všechno, co jsem věděl, jsem ti už řekl.[ENTER]Jedinou stopou, která nám ještě může pomoct,[ENTER]jsou orkové bojovníci. Bohužel s nimi se nedá[ENTER]rozumně mluvit... 
+Wszystko zaczęło się od Łez, którymi Smoczy Bóg[ENTER]opłakiwał śmierć swojej siostry. Z chwilą upadku[ENTER]na ziemię nagle skamieniały.[ENTER]Nadal można je znaleźć na Ognistej Ziemi[ENTER]Doyyumhwaji. Zdobądź siedem Łez i cztery kawałki[ENTER]Obsydianu od Płomieni, które tam żyją. Gdy tylko[ENTER]uporasz się z tym zadaniem, wróć do mnie. 	Všechno začalo slzami, jimiž drak bůh[ENTER]oplakával smrt své sestry. V okamžiku dopadu[ENTER]na zem náhle zkameněly.[ENTER]Pořád je lze najít v Ohnivé zemi[ENTER]Doyyumhwaji. Získej sedm slz a čtyři kusy[ENTER]obsidiánu od Plamenů, kteří tam žijí. Jakmile[ENTER]tento úkol splníš, vrať se ke mně. 
+Wybierz broń:	Vyber zbraň:
+Wybierz, jaki cel chcesz przyjąć do polowania:	Vyber, jaký cíl chceš pro lov přijmout:
+Wydobyłeś trochę Diamentowego Kamienia!	Vytěžil jsi trochu diamantového kamene!
+Wygląda na to, że Twój zaciekły wróg Razador,[ENTER]wziął ci za złe, że go zabiłeś. Jego wycie odbija[ENTER]się echem nad Równiny Doyyumhwaji głośniej niż[ENTER]kiedykolwiek. 	Zdá se, že tvůj zuřivý nepřítel Razador ti[ENTER]zazlívá, že jsi ho zabil. Jeho vytí se rozlévá[ENTER]nad pláněmi Doyyumhwaji hlasitěji než[ENTER]kdy dřív. 
+Wygląda na to, że zgubiłeś Lekarstwo. Proszę,[ENTER]udaj się jeszcze raz na polowanie i zdobądź[ENTER]składniki potrzebne do przyrządzenia nowego[ENTER]Lekarstwa i dostarcz je Baek-Go. W przeciwnym[ENTER]razie sam stanę się demonem, bo dłużej nie[ENTER]wytrzymam tego bólu. 	Zdá se, že jsi ztratil lék. Prosím,[ENTER]vyraz ještě jednou na lov a sežeň[ENTER]přísady potřebné k přípravě nového[ENTER]léku a doruč ho Baek-Go. Jinak se[ENTER]sám stanu démonem, protože tu bolest[ENTER]už dlouho nevydržím. 
+Wykazałeś się doskonałym słuchem i instynktem.[ENTER]Zniszczyłeś prawidłowy kamień Metin! Za chwilę[ENTER]dotrzesz na 4. piętro! 	Prokázal jsi výborný sluch a instinkt.[ENTER]Zničil jsi správný kámen Metin! Za chvilku[ENTER]dorazíš do 4. patra! 
+Wymagana reputacja %s, aby rozpocząć misję.	K zahájení úkolu je potřeba reputace %s.
+Wymagany %d poziom, aby rozpocząć misję.	K zahájení úkolu je potřeba %d. úroveň.
+Wymagany %d poziom.	Požadována %d. úroveň.
+Wymiana Alchemika	Alchymistova výměna
+Wynik: %d pomyślnych na %d prób.	Výsledek: %d úspěšných z %d pokusů.
+Wyrusz na wojnę przeciwko ogrom i zbieraj[ENTER]Sakiewki z Monetami. Nie wszystkie monety służą[ENTER]jako medium, Yon-I-Walker potrafi jednak[ENTER]stwierdzić, które są naznaczone mroczną aurą. 	Vyraz do boje proti obrům a sbírej[ENTER]váčky s mincemi. Ne všechny mince slouží[ENTER]jako prostředek, Yon-I-Walker však dokáže[ENTER]určit, které jsou poznamenány temnou aurou. 
+Wytrychy	Paklíče
+Wytwarzanie Czarnego Pancerza	Výroba černého brnění
+Wytwarzanie Pergaminów	Výroba svitků
+Wytwarzanie przedmiotu nie powiodło się.	Výroba předmětu se nezdařila.
+Wytwarzanie Strzał 	Výroba šípů 
+Wytwórz Miksturę 	Vyrob lektvar 
+Wyłącz	Vypnout
+Wyświadczyłeś mi oraz mojej wiosce ogromną[ENTER]przysługę. Oto twoja nagroda, którą pozostawił[ENTER]dla ciebie duch. 	Prokázal jsi mně i mé vesnici obrovskou[ENTER]službu. Tady je tvá odměna, kterou pro tebe[ENTER]zanechal duch. 
+Während meine Männer vor den Toren der Rotdrachenfestung Wache halten und alle Gegner erledigen die ins Freie stürmen wirst du hinein gehen und die Flammendämonen im Inneren bekämpfen Das Reine Lumen wird dich vor dem Einfluss der Schwarzen Materie schützen und ihre Kraft neutralisieren 	Zatímco moji muži budou držet stráž před branami Pevnosti červeného draka a vyřizovat všechny protivníky, kteří se vyřítí ven, ty půjdeš dovnitř a budeš bojovat s plamennými démony uvnitř. Čisté lumen tě ochrání před vlivem černé hmoty a zneutralizuje její sílu. 
+Yang Bündel einlösen 	Vyměnit svazek Yang 
+Yay! Wreszcie mam moją Książkę! Dziękuję Ci. Nie[ENTER]zostało dużo książek, których jeszcze nie[ENTER]przeczytałem...[ENTER]Zapiszę Ci wszystko, co wiem o tej Seledynowej[ENTER]Porcelanie. Trzymaj się wskazówek, a[ENTER]wyprodukujesz cudowną porcelanę. A teraz czas na[ENTER]czytanie nowej książki. Żegnaj. 	Jééé! Konečně mám svou knihu! Děkuji ti.[ENTER]Moc knih, které jsem ještě nečetl,[ENTER]už nezbylo...[ENTER]Sepíšu ti všechno, co vím o celadonovém[ENTER]porcelánu. Drž se pokynů a[ENTER]vyrobíš nádherný porcelán. A teď je čas[ENTER]číst novou knihu. Sbohem. 
+Yonah może wytworzyć Seledynową Porcelanę,[ENTER]potrzebuje on jednak następujących materiałów:[ENTER]Pustynny Piasek od Pustynnych Zawadiaków na[ENTER]Pustyni Yongbi, 50x RudyKryształu z Żyły Kryształu[ENTER]i Krew Małpy z Silnych Kamiennych Małp lub Silnych[ENTER]Złotych Małp. Zdobądź wszystkie składniki i[ENTER]dostarcz je do Yonah. 	Yonah umí vyrobit celadonový porcelán,[ENTER]ale potřebuje k tomu tyto materiály:[ENTER]pouštní písek od pouštních rošťáků na[ENTER]poušti Yongbi, 50x křišťálovou rudu z křišťálové žíly[ENTER]a opičí krev ze silných kamenných opic nebo silných[ENTER]zlatých opic. Sežeň všechny přísady a[ENTER]doruč je Yonahovi. 
+Z powodów bezpieczeństwa, powinieneś je zmienić.[ENTER][ENTER]Możesz pomyśleć, że 45. miejsc to za mało.[ENTER]Kto wie, może gdy poznamy się lepiej dam Ci[ENTER]więcej miejsca. Hehe! 	Z bezpečnostních důvodů bys je měl změnit.[ENTER][ENTER]Možná si myslíš, že 45 míst je málo.[ENTER]Kdo ví, třeba až se lépe poznáme, dám ti[ENTER]víc místa. Hehe! 
+Za %s Yang możesz zatrudnić innego[ENTER]Alchemika. 	Za %s Yang můžeš najmout jiného[ENTER]alchymistu. 
+Za mną!	Za mnou!
+Za zabicie Dzikich Psów otrzymasz: 	Za zabití divokých psů dostaneš: 
+Zabezpieczyć szlaki handlowe? Tak... w zasadzie[ENTER]chętnie bym to zrobił, tylko nie posiadam[ENTER]wystarczającą ilość żołnierzy, aby ochronić[ENTER]podróżujących handlarzy z innych królestw. 	Zajistit obchodní stezky? Ano... vlastně[ENTER]bych to rád udělal, jen nemám[ENTER]dost vojáků, abych ochránil[ENTER]cestující obchodníky z jiných království. 
+Zabij 15 Ogr Rzeźników.	Zabij 15 zlobrů řezníků.
+Zabij 15 Tchórz Zaprzys. Łuczników.	Zabij 15 zbab. přísežných lučištníků.
+Zabij 25 Białych Tygrysów.	Zabij 25 bílých tygrů.
+Zabij 25 Przeklętych Niedźw. Grizzly	Zabij 25 prokl. medvědů grizzly
+Zabij 30 Brutalnych Demonów Przywódców i 25 Brutalnych Duchów Żalu.	Zabij 30 brutálních vůdčích démonů a 25 brutálních duchů žalu.
+Zabij 50 Czerwonych Driad.	Zabij 50 červených dryád.
+Zabij 70 Czerwonych Złych Drzew.	Zabij 70 červených zlých stromů.
+Zabij Chuong Z Gangu Czarnego Wiatru. 	Zabij Chuonga z gangu Černého větru. 
+Zabij Gu-Ryung Czarnego Wiatru podczas[ENTER]jazdy konnej. Jeżeli zejdziesz z konia,[ENTER]misja zakończy się niepowodzeniem. 	Zabij Gu-Ryunga z Černého větru při[ENTER]jízdě na koni. Pokud z koně sesedneš,[ENTER]úkol skončí nezdarem. 
+Zabij Gu-Ryung! 	Zabij Gu-Ryunga! 
+Zabij Naara, Strażniczkę Lasu.	Zabij Naaru, strážkyni lesa.
+Zabij Pustynne Lataj. Oko podczas jazdy konnej.[ENTER]Jeżeli zejdziesz z konia, misja zakończy się[ENTER]niepowodzeniem. 	Zabij pouštní létající oko při jízdě na koni.[ENTER]Pokud z koně sesedneš, úkol skončí[ENTER]nezdarem. 
+Zabij Pustynne Oko! 	Zabij pouštní oko! 
+Zabij wszystkie potwory na 6. piętrze! 	Zabij všechny příšery v 6. patře! 
+Zabiłeś Eun-Jung z Klanu Zaprzysiężonych. Udaj[ENTER]się do Strażnika Wsi i poinformuj go o tym. 	Zabil jsi Eun-Jung z klanu Přísežných. Zajdi[ENTER]za Strážcem vesnice a oznam mu to. 
+Zabiłeś wszystkie potwory, jako nagrodę otrzymasz[ENTER]możliwość ulepszenia jednego z Twoich przedmiotów[ENTER]u Kowala. Po prostu przeciągnij przedmiot, który[ENTER]chcesz ulepszyć na Kowala. 	Zabil jsi všechny příšery, jako odměnu získáš[ENTER]možnost vylepšit jeden ze svých předmětů[ENTER]u kováře. Stačí přetáhnout předmět, který[ENTER]chceš vylepšit, na kováře. 
+Zadanie: %d	Úkol: %d
+Zadanie: Znajdź Złotą Zębatkę i aktywuj za jej[ENTER]pomocą mechanizm skryty w Steli Isfet. 	Úkol: Najdi zlaté ozubené kolo a pomocí něj aktivuj[ENTER]mechanismus ukrytý ve Stéle Isfet. 
+Zagrożenie Kamieni Metin	Hrozba kamenů Metin
+Zaklęty Las	Zakletý les
+Zalecam ci zdobycie większego doświadczenia i powrót do mnie, gdy będziesz gotów stawić czoła temu wyzwaniu. Zapewniam cię, że nagroda w postaci dodatkowych miejsc w depozycie będzie nadal dostępna dla tych, którzy udowodnią swoją wartość.[ENTER]Wróć kiedy osiągniesz 30 poziom.	Doporučuji ti získat víc zkušeností a vrátit se ke mně, až budeš připraven čelit této výzvě. Ujišťuji tě, že odměna v podobě dalších míst ve skladu bude stále dostupná pro ty, kdo prokážou svou hodnotu.[ENTER]Vrať se, až dosáhneš 30. úrovně.
+Zamieniam się w słuch.	Poslouchám.
+Zanieczyszczone Wody	Znečištěné vody
+Zanim będziesz mógł otrzymać ten potężny pancerz, musisz zdobyć trzy wyjątkowe przedmioty. Każdy z nich nosi w sobie pradawną energię. Pierwszym jest Kronika Rzemieślników, starożytna księga, którą znajdziesz u pewnego Płatnerza. Znajduje się on w Wieży Demonów, na szóstym piętrze. To miejsce pełne niebezpieczeństw, ale w jego posiadaniu jest to, czego potrzebujesz.	Než budeš moci získat tuto mocnou zbroj, musíš sehnat tři výjimečné předměty. Každý z nich v sobě nese prastarou energii. Prvním je Kronika řemeslníků, prastará kniha, kterou najdeš u jistého platnéře. Nachází se ve Věži démonů, v šestém patře. Je to místo plné nebezpečí, ale on vlastní to, co potřebuješ.
+Zanim będziesz mógł wejść do lochu, musisz pokonać kilka cyklopów. Powodzenia! 	Než budeš moci vstoupit do kobky, musíš porazit pár kyklopů. Hodně štěstí! 
+Zanurzasz rękę w wodzie i delikatnie chwytasz świecącą gwiazdę. Czujesz, jak energia przepływa przez twoje palce. Otrzymałeś Esencję Wody.	Ponoříš ruku do vody a jemně uchopíš zářící hvězdu. Cítíš, jak ti energie proudí prsty. Získal jsi esenci vody.
+Zaprowadzę cię z powrotem do wejścia Groty. 	Zavedu tě zpátky ke vchodu do jeskyně. 
+Zaraz, chwilka..	Hned, chvilku..
+Zaraz, gdzie to było?	Počkat, kde to bylo?
+Zasoby dla Synów	Zásoby pro Syny
+Zawiodłeś 	Selhal jsi 
+Załatwię wam te napoje! 	Ty nápoje vám obstarám! 
+Zbadaj Doyyumhwaji 	Prozkoumat Doyyumhwaji 
+Zbadaj Przeklęte Zwierzęta 	Prozkoumat prokletá zvířata 
+Zbadaj przeklęte zwierzęta 	Prozkoumej prokletá zvířata 
+Zbierz 7 Skamieniałych Łez i 4 sztuki Obsydianu w[ENTER]Doyyumhwaji. 	Sežeň 7 zkamenělých slz a 4 kusy obsidiánu v[ENTER]Doyyumhwaji. 
+Zbierz materiały 	Sebrat materiály 
+Zdobyłeś Pamiątkę po Bracie.[ENTER]Wróć i przekaż ją Mirine! 	Získal jsi památku po bratrovi.[ENTER]Vrať se a předej ji Mirine! 
+Zdobyłeś żądane Łapy Niedźwiedzia. Zanieś je do[ENTER]Yang-Shin i spłać dług Ah-Yu. 	Získal jsi požadované medvědí tlapy. Odnes je[ENTER]Yang-Shinovi a splať Ah-Yuin dluh. 
+Zdobądź Lśniące Futra Tygrysa od Przeklętych[ENTER]Białych Tygrysów. 	Získej zářící tygří kožešiny od prokletých[ENTER]bílých tygrů. 
+Zebrane materiały 	Sebrané materiály 
+Zebrano wszystkie materiały 	Všechny materiály sebrány 
+Zebrałeś 30 Certyfikatów Tugyisa. Dziękuję Ci.[ENTER]Teraz potrzebuję tylko Kamień Duchowy Tugyi aby[ENTER]pojąć źródło mocy olbrzymów. Czy mógłbyś to[ENTER]zrobić dla mnie? Możesz je otrzymać z Ogrów w[ENTER]Krainie Gigantów. 	Nasbíral jsi 30 tabulek Tugyise. Děkuji ti.[ENTER]Teď potřebuji už jen kámen duše Tugyisů, abych[ENTER]pochopil zdroj moci obrů. Mohl bys to[ENTER]pro mě udělat? Můžeš je získat ze zlobrů v[ENTER]Zemi obrů. 
+Zebrałeś wszystkie materiały dla Handlarki Różności. 	Nasbíral jsi všechny materiály pro Obchodnici s různostmi. 
+Zew Mroku	Volání temnoty
+Zgodnie z rozkazem Cesarza, wejście do Wieży Demonów jest ograniczone, nie możesz wchodzić i wychodzić jak chcesz. Im wyższy Twój poziom doświadczenia, tym większy limit wejść. Zostaje ono zużyte jeżeli Twoja postać spróbuje ulepszyć przedmiot u Kowala, lub przejdzie dalej.	Podle císařova rozkazu je vstup do Věže démonů omezen, nemůžeš vcházet a vycházet, jak se ti zlíbí. Čím vyšší máš úroveň zkušeností, tím větší je limit vstupů. Spotřebuje se, pokud se tvá postava pokusí vylepšit předmět u kováře nebo postoupí dál.
+Znajdź wyjście z labiryntu, aby dotrzeć do 5.[ENTER]poziomu! 	Najdi východ z labyrintu, abys se dostal do 5.[ENTER]patra! 
+Znalazłem cię.	Našel jsem tě.
+Znalazłem Pamiątkę po Twoim Bracie! 	Našel jsem památku po tvém bratrovi! 
+Znalazłem ten list gończy u ezoteryków. Wygląda na to, że bardzo chcą cię znaleźć.	Našel jsem tento zatykač u ezoteriků. Vypadá to, že tě moc chtějí najít.
+Znalazłeś Kiszkę Wilka.[ENTER]Zanieś ją do Octavio. 	Našel jsi vlčí střevo.[ENTER]Odnes ho Octaviovi. 
+Znalazłeś Ozdobiony Łuk! 	Našel jsi zdobený luk! 
+Znalazłeś Sekretną Księgę Świątyni. Wróć do Soon. 	Našel jsi tajnou knihu chrámu. Vrať se k Soonovi. 
+Znam na pamięć metody produkcji Seledynowej[ENTER]Porcelany, ale dlaczego mam Ci je wyjaśnić? Hmm,[ENTER]poczekaj. Mam pomysł! Poprosiłem jednego[ENTER]Domokrążcę z sąsiadującej wioski o książkę, którą[ENTER]potrzebuję, ale nie mam czasu sam jej odebrać.[ENTER]Proszę, przynieś mi ją, a pomogę Ci z porcelaną.[ENTER]Ruszaj! 	Postup výroby celadonového porcelánu znám[ENTER]nazpaměť, ale proč bych ti ho měl vysvětlovat? Hmm,[ENTER]počkej. Mám nápad! Požádal jsem jednoho[ENTER]podomního obchodníka ze sousední vesnice o knihu,[ENTER]kterou potřebuji, ale nemám čas si pro ni zajít.[ENTER]Prosím, přines mi ji a já ti s porcelánem pomůžu.[ENTER]Vyraz! 
+Znam starą recepturę, która pozwala przedłużyć jej działanie.	Znám starý recept, který umožňuje prodloužit jeho účinek.
+Zniszcz %dx %s.	Znič %dx %s.
+Zniszcz 2 Metiny Ciemności 	Znič 2 Metiny temnoty 
+Zniszcz 2 Metiny Pung-Ma.	Znič 2 Metiny Pung-Ma.
+Zniszcz 2 Metiny Walki. 	Znič 2 Metiny boje. 
+Zobaczymy jak sprawdzisz się jako alchemik, spróbuj wytworzyć pierwszą miksturę. Wypicie Fioletowej Mikstury pozwala na zwiększenie szybkości ruchu. Jej głównym składnikiem jest właśnie Kwiat Brzoskwini.	Uvidíme, jak se osvědčíš jako alchymista, zkus vyrobit první lektvar. Vypití fialového lektvaru zvyšuje rychlost pohybu. Jeho hlavní přísadou je právě broskvový květ.
+Zostałeś wyrzucony z Lochu, możesz od niego wrócić do 5 minut od wyjścia. Jeżeli byłeś w grupie, a grupa przeszła na kolejny poziom lochu, niestety zostaniesz ponownie wyrzucony z lochu. Czy chcesz wrócić do lochu?	Byl jsi vyhozen z kobky, můžeš se do ní vrátit do 5 minut od odchodu. Pokud jsi byl ve skupině a skupina postoupila na další úroveň kobky, budeš bohužel znovu vyhozen. Chceš se do kobky vrátit?
+Zostało Gu-Ryung 	Zbývá Gu-Ryung 
+Zostało jeszcze %d minut na zabicie Niebieskiego[ENTER]Smoka! 	Zbývá ještě %d minut na zabití Modrého[ENTER]draka! 
+Zostało Oko 	Zbývá Oko 
+Zresetowano profesję.	Povolání bylo resetováno.
+~ Nagroda ~	~ Odměna ~
+Überbringe Yak Hwan den Brief von Yon I Walker 	Doruč Yak Hwanovi dopis od Yon-I-Walkera 
+Ładowanie Eliksiru	Nabíjení elixíru
+Łatwy Loch Małp Hasun Dong	Lehká Opičí kobka Hasun Dong
+Ślub, powiedziałeś? To bardzo ważny moment w[ENTER]życiu każdej kobiety. Każdy szczegół musi być[ENTER]dopracowany, począwszy od Sukni Ślubnej czy[ENTER]Smokingu, a skończywszy na Pierścionkach[ENTER]Zaręczynowych, które podczas ceremonii staną się[ENTER]Obrączkami Ślubnymi. Jeśli ojciec panny młodej[ENTER]wyraził pozwolenie i zapłacił odpowiednią ilość[ENTER]Yang, wtedy dopiero można zorganizować wspaniałe[ENTER]wesele. 	Svatba, říkáš? To je velmi důležitý okamžik v[ENTER]životě každé ženy. Každý detail musí být[ENTER]dopracován, počínaje svatebními šaty či[ENTER]smokingem a konče zásnubními[ENTER]prsteny, které se během obřadu stanou[ENTER]snubními prsteny. Pokud otec nevěsty[ENTER]vyslovil souhlas a zaplatil odpovídající počet[ENTER]Yang, teprve potom lze uspořádat nádhernou[ENTER]svatbu. 
+Świetnie się składa bo oferuję takie usługi, ponieważ za czasów wojny zajmowałem się zbieraniem ziół dla rannych żołnierzy. Moje doświadczenie pozwoliło mi opanować sztukę tworzenia wyjątkowo ostrych i trwałych narzędzi. Daj mi swój nóż, a sprawię, że będzie jeszcze lepszy.	Skvěle se to hodí, protože takové služby nabízím, neboť za časů války jsem sbíral byliny pro raněné vojáky. Moje zkušenosti mi umožnily zvládnout umění výroby mimořádně ostrých a trvanlivých nástrojů. Dej mi svůj nůž a udělám ho ještě lepší.
+Świetnie! Teraz muszę je dokładnie zbadać. Dam Ci później znać czego się dowiedziałem i powiem Ci co dalej. 	Skvěle! Teď je musím důkladně prozkoumat. Později ti dám vědět, co jsem zjistil, a řeknu ti, co dál. 
+Świetnie! Teraz muszę je dokładnie zbadać.[ENTER]Dam Ci później znać czego się dowiedziałem[ENTER]i powiem Ci co dalej. 	Skvěle! Teď je musím důkladně prozkoumat.[ENTER]Později ti dám vědět, co jsem zjistil,[ENTER]a řeknu ti, co dál. 
+Świetnie, pomyślnie wykonałeś misję. 	Skvěle, úkol jsi úspěšně splnil. 
+Świetny wybór! Oto twoja działka.[ENTER]Niechaj Ci dobrze posłuży![ENTER]Do mnie ludzie, do mnie! Dla każdego coś dobrego! 	Skvělá volba! Tady je tvůj pozemek.[ENTER]Ať ti dobře slouží![ENTER]Ke mně, lidi, ke mně! Pro každého něco dobrého! 

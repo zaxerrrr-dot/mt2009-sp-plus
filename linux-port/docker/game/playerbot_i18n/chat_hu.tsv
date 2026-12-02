@@ -2659,11 +2659,29 @@ ready timeout	kész időtúllépés
 accept refused	elfogadás elutasítva
 {1}Czekam na {2} pod wejsciem	{1}Várok a bejáratnál: {2}
 {1}Waiting for {2} at the entrance	{1}Várok a bejáratnál: {2}
+bibliotekę wiedzy	Tudás Könyvtárát
+wieżę demonów	Démontornyot
+wieży demonów	Démontorony
+wzgórze wukonga	Wukong-dombot
+wzgórza wukonga	Wukong-domb
+czyściec ognia	Tűz Purgatóriumot
+czyśćca ognia	Tűz Purgatórium
 ruiny skorpiona	skorpióromok
 ruin skorpiona	skorpióromok
+katakumby diabła	Ördög Katakombáit
+lodową krainę	Jégföldet
 lodowej krainy	jégország
+leża smoka	Sárkány odúját
+starożytną dżunglę	Ősi Dzsungelt
 ruiny atlantydy	atlantisz romjai
 ruin atlantydy	atlantisz romjai
+łatwe małpy	könnyű majmokat
+dung małp	majom dung
+lochu małp	majom dung
+średnie małpy	közepes majmokat
+trudne małpy	nehéz majmokat
+loch pająków	pók dungot
+lochu pająków	pók dung
 wieza demonow	démontorony
 jak najbardziej	mindenképp
 pewnie ze	persze hogy
@@ -2706,22 +2724,30 @@ wojownik body	body harcos
 woj body	body harcos
 wojo body	body harcos
 body woj	body harcos
+wojownik ciało	harcos test
 wojownik na body	body harcos
 warrior body	body harcos
 wojownik mental	mental harcos
 woj mental	harcos mental
 wojo mental	harci mental
 mental woj	mental harcos
+wojownik umysł	harcos mentál
 wojownik na mentalu	harcos mentálon
 ninja sztylet	ninja tőr
 ninja sztylety	ninja tőrök
 ninja dagger	ninja dagger
 ninja skryto	rejtőzős ninja
 ninja na sztyletach	ninja tőrökön
+ninja łuk	ninja íj
+ninja łucznik	ninja íjász
+ninja z łukiem	íjas ninja
 ninja archer	ninja íjász
+łuk ninja	ninja íj
 sura wp	sura wp
+sura broń	sura fegyver
 surka wp	sura wp lány
 wp sura	wp sura
+sura magiczna broń	sura mágikus fegyver
 sura na wp	sura wp-n
 sura bm	sura bm
 sura czarna magia	sura fekete mágia
@@ -2741,6 +2767,7 @@ szamanka heal	sámánlány heal
 szaman od leczenia	gyógyító sámán
 heal szaman	heal sámán
 szaman lecz	sámán gyógy
+Cześć $NICK	Szia $NICK
 Siema $NICK	Szia $NICK
 Hej $NICK	Hali $NICK
 Elo $NICK	Hello $NICK
@@ -2756,61 +2783,203 @@ mam $LVL poziom i jestem $CLS	$LVL szintű vagyok és $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	$CLS vagyok, $LVL lvl
+mogę iść z tobą	mehetek veled
+mogę iść na $NA	mehetek én is: $NA
+chętnie pójdę	szívesen jövök
+ja się piszę	benne vagyok
+piszę się na $NA	benne vagyok: $NA
+mogę się dołączyć	csatlakozhatok
+weź mnie	vigyél magaddal
+wbiję z tobą	bepattanok veled
+też chciałem iść na $NA	én is mennék: $NA
+szukasz jeszcze kogoś? ja mogę	még keresel valakit? én mehetek
+pomogę ci na $NA	segítek: $NA
+akurat nic nie robię, mogę iść	épp semmit sem csinálok, mehetek
+mam czas, mogę iść	van időm, mehetek
+jestem chętny	benne vagyok
+idę z tobą jak chcesz	megyek veled, ha akarod
+mogę wbić na $NA	bepattanhatok: $NA
+chętnie wpadnę na $NA	szívesen beugrok: $NA
+mogę przyjść?	jöhetek?
+to jak, przyjść pod wejście?	na akkor, menjek a bejárathoz?
 co ty na to?	mit szólsz?
+lecieć pod wejście?	repüljek a bejárathoz?
+weźmiesz mnie?	elviszel?
+mam przyjść?	menjek?
+przyjść pod wejście do $GEN?	menjek a $GEN bejáratához?
+mogę wpaść?	beugorhatok?
 $G, na jaki dung idziesz? $S	$G, melyik dungra mész? $S
+a gdzie dokładnie? mogę iść, $S	és pontosan hova? mehetek, $S
+$G, mogę iść, tylko na jaki dung?	$G, mehetek, de melyik dungba?
+na co idziesz? $S, mogę się dołączyć	hova mész? $S, csatlakozhatok
 jaki dung? jak co to $S	melyik dung? ha már, akkor $S
+$S, ja chętnie, tylko powiedz gdzie	$S, szívesen, csak mondd hova
 $G, a jaki dung? $S	$G, és melyik dung? $S
+gdzie idziesz? mogę z tobą, $S	hova mész? mehetek veled, $S
 na jaki loch? $S, mam czas	melyik börtönbe? $S, ráérek
+$NA? spoko, mogę iść. przyjść?	$NA? oké, mehetek. menjek?
+ok, $NA mi pasuje. przyjść pod wejście?	oké, $NA jó nekem. menjek a bejárathoz?
+dobra, na $NA mogę. lecieć?	jó, $NA mehet. repüljek?
+$NA? jasne, wbić?	$NA? persze, bepattanjak?
+git, $NA to dobry pomysł. mam przyjść?	király, $NA jó ötlet. menjek?
+spoko, na $NA pójdę. dawać?	oké, $NA mehet. nyomjuk?
+na $NA mam za mały lvl, sorki	$NA-hoz kicsi a lvlem, bocsi
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA? túl magas nekem, még csak $LVL vagyok
+ehh na $NA jeszcze za słaby jestem, sorki	ehh $NA-hoz még gyenge vagyok, bocsi
+tam mnie zabiją xd mam $LVL, sorki	ott megölnek xd $LVL vagyok, bocsi
+na $NA to ja już za wysoki lvl xd sorki	$NA-hoz már túl magas a lvlem xd bocsi
 $NA to dla mnie za nisko, mam $LVL	$NA túl alacsony nekem, $LVL vagyok
+tam nic już dla mnie nie ma, mam $LVL, sorki	ott már nincs nekem semmi, $LVL vagyok, bocsi
+tam nie dam rady dotrzeć, sorki	oda nem jutok el, bocsi
+tam nie wbiję, sorki	oda nem megyek be, bocsi
+tam nie mogę iść, sorki	oda nem mehetek, bocsi
 ale na jaki dung?	de melyik dungra?
 spoko, tylko gdzie? na jaki dung?	oké, de hova? melyik dungra?
 ok, ale gdzie idziemy?	ok, de hova megyünk?
 dobra, a jaki loch?	jó, és melyik börtön?
 no ok, ale na co? :D	na oké, de mire? :D
+Czekam pod wejściem, będę tutaj 5 minut	Várok a bejáratnál, itt leszek 5 percig
+jestem już pod wejściem do $GEN, czekam 5 min	már a $GEN bejáratánál vagyok, várok 5 percet
+stoję przy wejściu, daj pt jak będziesz	a bejáratnál állok, adj pt-t ha jössz
+jestem na miejscu, poczekam jakieś 5 minut	itt vagyok, várok vagy 5 percet
+już jestem pod wejściem, zaproś mnie do grupy	már a bejáratnál vagyok, hívj meg a csapatba
+czekam przy wejściu do $GEN, mam 5 min	várok a $GEN bejáratánál, van 5 percem
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	a $GEN bejáratánál vagyok, küldj pt meghívót, várok 5 percet
+dotarłem, czekam pod wejściem jakieś 5 minut	megérkeztem, várok a bejáratnál vagy 5 percet
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	a $GEN bejáratánál állok. 5 percet várok, aztán lépek
+na miejscu :) zaproś do pt, będę tu 5 min	itt vagyok :) hívj meg pt-be, 5 percig leszek itt
+jestem przy wejściu, daj pt. czekam 5 minut	a bejáratnál vagyok, adj pt-t. várok 5 percet
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	már a $GEN bejáratánál állok, várlak vagy 5 percet
+już idę pod wejście, poczekam tam 5 minut	már megyek a bejárathoz, ott várok 5 percet
+lecę pod wejście do $GEN, będę czekał 5 min	repülök a $GEN bejáratához, 5 percig várok
+idę pod wejście, zaproś do pt jak będziesz	megyek a bejárathoz, hívj meg pt-be ha jössz
+zaraz będę pod wejściem, poczekam 5 minut	mindjárt a bejáratnál leszek, várok 5 percet
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	szaladok a $GEN bejáratához, ott várok vagy 5 percet
+przecież już czekam pod wejściem :)	hát már várok a bejáratnál :)
+już tu stoję, zaproś do pt	már itt állok, hívj meg pt-be
+jestem pod wejściem do $GEN, czekam na ciebie	a $GEN bejáratánál vagyok, várlak
 czekam czekam, daj pt	várok várok, küldd a partyt
+no jestem już, zaproś mnie	na itt vagyok már, hívj meg
+kurde, nie dam rady teraz przyjść, sorki	a fenébe, most nem tudok menni, bocsi
+sorki, coś mi wypadło, nie przyjdę	bocsi, közbejött valami, nem jövök
+ehh nie mogę się teraz ruszyć, sorry	ehh most nem tudok mozdulni, bocs
 jednak nie dam rady, sorki :(	mégsem megy, bocs :(
+nie wyjdzie, sorki, może innym razem	nem fog menni, bocsi, talán legközelebb
+sorki, już jestem zajęty, nie dam rady	bocsi, már le vagyok kötve, nem megy
+eh, już gdzieś indziej lecę, sorki	eh, már máshova megyek, bocsi
+za późno, już robię coś innego, sorki	túl késő, már mást csinálok, bocsi
+sorry, już nieaktualne, zajęłem się czymś innym	bocs, már nem aktuális, mással kezdtem el foglalkozni
 ok, spoko	ok, semmi gáz
 jasne, powodzenia	persze, sok sikert
 dobra, to nara	jó, akkor cső
+ok, miłego dunga	oké, jó dungot
 luz, gl	nyugi, gl
+rozumiem, może następnym razem	értem, talán legközelebb
 spoko, powodzenia :)	oké, sok sikert :)
 ok, gl	ok, gl
 dobra, to innym razem	jó, akkor legközelebb
 ok to nara	ok akkor cső
 spoko, udanego dropu	oké, jó dropot
+jasne, baw się dobrze	persze, érezd jól magad
 okej, powodzenia na $NA	oké, sok sikert: $NA
+ok, to lecę dalej	oké, akkor megyek tovább
+dobra, wracam expić	jó, megyek vissza expolni
 spoko, to spadam	oké, akkor lelépek
 ok, nara :)	ok, cső :)
 jasne, to wracam do swoich spraw	persze, akkor megyek a dolgomra
+szkoda, no to lecę	kár, akkor megyek
 dobra, jakby co pisz	jó, ha valami, írj
+nie doczekałem się, lecę dalej	nem vártam meg, megyek tovább
+czekałem 5 minut, nikt nie przyszedł, wracam expić	vártam 5 percet, senki nem jött, megyek vissza expolni
+dobra, nie ma cię, to spadam	jó, nem vagy itt, lépek
+ehh nie doczekałem się, nara	ehh nem vártam meg, cső
+5 minut minęło, lecę dalej, jakby co pisz	letelt az 5 perc, megyek tovább, ha kell, írj
+nie przyszedłeś, więc wracam na exp	nem jöttél, úgyhogy megyek vissza expolni
+no nic, nie doczekałem się. powodzenia	na jó, nem vártam meg. sok sikert
+muszę lecieć, czekałem dość długo	mennem kell, elég sokat vártam
 nikogo nie ma, wracam do swoich spraw	nincs itt senki, megyek a dolgomra
+czekałem pod wejściem do $GEN, ale nic. lecę	vártam a $GEN bejáratánál, de semmi. megyek
+dzięki za pt, prowadź	kösz a pt-t, vezess
 ok jestem w pt, idziemy	ok partyban vagyok, mehetünk
+dzięki, to lecimy	kösz, akkor megyünk
 git, idziemy	jó, megyünk
+jestem, prowadź	itt vagyok, vezess
 ok, wchodzimy?	ok, bemegyünk?
+sorki, musiałem odejść, coś mi wypadło	bocsi, el kellett mennem, közbejött valami
+sorry, muszę lecieć, pilna sprawa	bocs, mennem kell, sürgős dolog
+wybacz, musiałem się zwinąć, może innym razem	bocs, le kellett lépnem, talán legközelebb
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	pt-t keresek ide: $NA $MIN-$MAX lvl, ki jön?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	csapatot gyűjtök ide: $NA, ki jön? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	party $NA, még $NEED kell, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	ki jön ide: $NA? pt-t szervezek $MIN-$MAX, írjatok
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	megyek ide: $NA, még kellenek emberek, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	csináljuk: $NA? csapatot gyűjtök, 2 perc múlva bemegyünk
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - gyűjtök partyt, akinek $MIN-$MAX van, írjon
 szukam ludzi na $NA, jestem $CLS $LVL	embereket keresek $NA, $CLS $LVL vagyok
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	megyünk $NA, ki jön? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	csapat ide: $NA, gyülekező a $GEN bejáratánál
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	van valaki ide: $NA? $MIN-$MAX, mindjárt bemegyünk
+zbieram skład na $NA, wolnych miejsc: $NEED	csapatot gyűjtök ide: $NA, szabad hely: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	pt ide: $NA $MIN-$MAX, hívom a jelentkezőket
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF pt ide: $NA, lvl $MIN-$MAX, gyülekező a bejáratnál
 szukam jeszcze $NEED do pt na $NA, kto wbija?	még $NEED kell a partyba $NA, ki jön?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA ki? $MIN-$MAX lvl, gyűjtök
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	megyek ide: $NA a csapattal, van még hely ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	kell egy samán ide: $NA, a többiek is jöhetnek ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	partyt gyűjtök $NA, sámán és dps kell, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - hiányzik egy sámán és $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	én megyek, $LVL $CLS
 jestem, $CLS $LVL	itt vagyok, $CLS $LVL
+mogę iść	mehetek
 zapisz mnie	írj fel
+lecę pod wejście	repülök a bejárathoz
 ja, $LVL lvl	én, $LVL lvl
+dawaj, idę	mehet, megyek
 ja ja	én én
+piszę się	benne vagyok
 ja na $NA	én $NA
+jestem chętny, $CLS	benne vagyok, $CLS
 ja, $CLS	én, $CLS
+idę z wami	megyek veletek
+biorę się, $LVL	bepattanok, $LVL
 ja, czekajcie	én, várjatok
 o, ja wbijam	ó, én jövök
+ja mogę, $LVL $CLS	én mehetek, $LVL $CLS
+ja, już lecę	én, már repülök
+mamy skład, wchodzimy na $NA	megvan a csapat, bemegyünk ide: $NA
 komplet, idziemy	tele, mehetünk
+wbijamy, dzięki za zgłoszenia	nyomjuk, kösz a jelentkezést
+pt pełne, wchodzimy	pt tele, bemegyünk
+ok, skład jest, wchodzimy do $GEN	oké, megvan a csapat, bemegyünk: $GEN
 zamykam zapisy, idziemy na $NA	zárom a jelentkezést, megyünk $NA
+dzięki, mamy ekipę na $NA	kösz, megvan a csapat ide: $NA
 jest ekipa, lecimy	megvan a csapat, indulunk
+wchodzimy, kto nie zdążył ten następnym razem	bemegyünk, aki lemaradt, legközelebb
+nikt nie przyszedł, rozwiązuję pt	senki nem jött, feloszlatom a pt-t
+nie zebrało się, może później	nem jött össze, talán később
+za mało ludzi na $NA, odpuszczam	túl kevesen vagyunk ide: $NA, kihagyom
+rozwiązuję ekipę, sorki	feloszlatom a csapatot, bocsi
+nic z tego, nie ma chętnych na $NA	nem lett belőle semmi, nincs jelentkező ide: $NA
+dobra, nie ma składu, innym razem	jó, nincs csapat, legközelebb
+$NA odpada, za mało osób	$NA kiesik, túl kevesen vagyunk
+sorki ludzie, nie uzbierałem pt	bocs emberek, nem sikerült pt-t összehozni
+nie ma kompletu, rozwiązuje	nincs meg a létszám, feloszlatom
+zrobiliśmy $NA w $TIME min, dzięki ekipa	megcsináltuk $TIME perc alatt: $NA, kösz csapat
+gg, zaliczyliśmy $NA	gg, teljesítettük: $NA
 gg wp, $NA za nami ($TIME min)	gg wp, $NA kész ($TIME perc)
+dzięki za $NA, dobra ekipa	kösz: $NA, jó csapat volt
+koniec, $NA przeszliśmy, dzięki wszystkim	vége, $NA megvan, kösz mindenkinek
 gg, $TIME minut na $NA	gg, $TIME perc $NA
+przeszliśmy $NA, dzięki pt	megvan $NA, kösz a pt-t
 gg ez, $NA w $TIME min	gg ez, $NA $TIME perc alatt
+dobra robota, $NA przeszliśmy	jó munka, $NA megvan
+nie daliśmy rady na $NA, następnym razem	nem sikerült: $NA, legközelebb
+wywaliło nas z $GEN, słabo	kidobott minket innen: $GEN, gáz
+$NA nie przeszliśmy, trzeba podexpić	$NA nem ment, kell még expolni
+eh, nie dało rady na $NA dzisiaj	eh, ma nem ment: $NA
+nie wyszło na $NA, sorki ekipa	nem sikerült: $NA, bocsi csapat
+padliśmy na $NA, następnym razem lepiej	elhullottunk: $NA, legközelebb jobb lesz
 stone dagger	kő tőr
 backup weapon	tartalék fegyver
 backup armor	tartalék páncél
@@ -2877,11 +3046,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Szigetek ezen a 
 nie trwa	nem megy
 {1} przyjmuje zaproszenie do gildii {2}.	{1} elfogadja a meghívást a(z) {2} klánba.
 handlarzu zbrojami	páncélkereskedőnél
+handlarzu zbroją	páncélkereskedőnél
 sklepie ze zbrojami	páncélboltban
+handlarce różności	vegyeskereskedőnél
+sklepie z różnościami	vegyesboltban
+handlarzu bronią	fegyverkereskedőnél
+sklepie z bronią	fegyverboltban
 starszej pani	az idős hölgynél
 starej kobiecie	az öregasszonynál
+babci od resetów	a reset nagyinál
 przy tobie	nálad
 obok ciebie	melletted
+koło ciebie	melletted
 tam gdzie stoisz	ott, ahol állsz
 w M1 przy $NPC	M1-ben $NPC mellett
 przy $NPC w M1	$NPC mellett M1-ben
@@ -2892,27 +3068,74 @@ na CH{1}	CH{1}-en
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	felveszel a klánba?
 przyjmiesz mnie do gildii?	befogadsz a klánba?
+weźmiesz mnie do gildii?	felveszel a gildedbe?
 dodasz mnie?	felveszel?
 przyjmiesz mnie?	befogadsz?
+jest jeszcze miejsce? chętnie dołączę	van még hely? szívesen csatlakoznék
+mogę do ciebie do gildii?	csatlakozhatok a gildedhez?
+szukasz jeszcze? chętnie wbiję do gildii	még keresel? szívesen bejönnék a gildbe
 dodasz do gildii?	felveszel a klánba?
+mogę dołączyć?	csatlakozhatok?
 przyjmiecie mnie do gildii?	befogadtok a klánba?
+chętnie dołączę do gildii, dodasz?	szívesen csatlakoznék a gildhez, felveszel?
+jak co to ja się piszę, dodasz?	ha kell, én benne vagyok, felveszel?
 nie mam gildii	nincs klánom
 szukam gildii	klánt keresek
 jestem bez gildii	klán nélkül vagyok
 akurat nie mam gildii	épp nincs klánom
+szukam jakiejś gildii	keresek egy gildet
 moja gildia jest martwa	a klánom halott
 w mojej gildii nikogo nie ma	a klánomban nincs senki
 moja gildia nie gra	a klánom nem játszik
+mam słabą gildię, chcę zmienić	gyenge a gildem, váltanék
 u mnie w gildii pusto	nálam a klánban üres
+przecież nie masz gildii xd	hát nincs is gilded xd
+a ty masz w ogóle gildię? :D	neked egyáltalán van gilded? :D
+najpierw załóż gildię xd	előbb alapíts gildet xd
+do jakiej gildii, przecież nie masz :D	milyen gildhez, hisz nincs is :D
 ale ty nie masz gildii xd	de neked nincs klánod xd
+czekam $WHERE, będę tam 5 minut	várok $WHERE, 5 percig leszek ott
+jestem już $WHERE, zaproś mnie jak będziesz	már $WHERE vagyok, hívj meg ha jössz
+stoję $WHERE, czekam 5 min	állok $WHERE, várok 5 percet
+czekam na ciebie $WHERE, mam jakieś 5 minut	várlak $WHERE, van vagy 5 percem
 jestem $WHERE, daj zaproszenie do gildii	$WHERE vagyok, küldj klánmeghívót
+będę $WHERE przez 5 minut, wpadnij i zaproś	$WHERE leszek 5 percig, ugorj be és hívj meg
+czekam $WHERE. 5 minut, potem muszę lecieć	várok $WHERE. 5 perc, aztán mennem kell
+już idę, poczekam $WHERE 5 minut	már megyek, várok $WHERE 5 percet
+już biegnę, będę czekał $WHERE	már szaladok, várni fogok $WHERE
+zaraz będę $WHERE, zaproś mnie tam	mindjárt ott leszek $WHERE, hívj meg oda
+lecę, czekam $WHERE 5 min	megyek, várok $WHERE 5 percet
 czekam $WHERE	várok $WHERE
+stoję $WHERE :)	állok $WHERE :)
+jestem $WHERE, zaproś mnie	$WHERE vagyok, hívj meg
+przecież już czekam $WHERE :)	hát már várok $WHERE :)
+już tu stoję, $WHERE	már itt állok, $WHERE
 czekam czekam, $WHERE	várok várok, $WHERE
 jestem $WHERE, daj zaproszenie	$WHERE vagyok, küldd a meghívót
+jasne, powodzenia z rekrutacją	persze, sok sikert a toborzáshoz
 dobra, nara	jó, cső
+luz, może innym razem	nyugi, talán legközelebb
 ok, szkoda	ok, kár
 spoko, powodzenia	oké, sok sikert
 rozumiem, nara	értem, cső
+dzięki za zaproszenie!	kösz a meghívást!
+dzięki, jestem :)	kösz, itt vagyok :)
+super, dzięki!	szuper, kösz!
+dzięki za gildię	kösz a gildért
+jestem w gildii, dzięki :)	bent vagyok a gildben, kösz :)
+dzięx, to do zobaczenia	kösz, akkor cső
+dzięki! jakby co pisz	kösz! ha kell, írj
+czekałem 5 minut $WHERE, ale muszę już iść	vártam 5 percet $WHERE, de mennem kell
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	nem kaptam meg a meghívást, megyek tovább, nincs több időm
+czekałem, ale nikt nie przyszedł. muszę już lecieć	vártam, de senki nem jött. mennem kell
+dobra, czekałem, ale już nie mam czasu. nara	jó, vártam, de nincs több időm. cső
+sorki, czekałem $WHERE, ale muszę już iść	bocsi, vártam $WHERE, de mennem kell
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	na jó, vártam 5 percet. mennem kell, ha kell, írj
+czekałem i czekałem, ale muszę już iść. może innym razem	vártam és vártam, de mennem kell. talán legközelebb
+nie mam już czasu czekać, lecę. jakby co pisz	nincs már időm várni, lépek. ha kell, írj
+sorki, ktoś mnie już wziął do gildii	bocsi, már felvett valaki a gildjébe
+sorry, już mam gildię, nieaktualne	bocs, már van gildem, nem aktuális
+już jestem w innej gildii, sorki	már másik gildben vagyok, bocsi
 {1}Czekam na zaproszenie do gildii od {2}	{1}Várom a klánmeghívót tőle: {2}
 {1}Waiting for {2}'s guild invitation	{1}Várom a klánmeghívót tőle: {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Klán] Egyik klánbot sem ment hozzád.

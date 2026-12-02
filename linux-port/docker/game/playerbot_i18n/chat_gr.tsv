@@ -2661,11 +2661,29 @@ ready timeout	λήξη χρόνου ετοιμότητας
 accept refused	η αποδοχή απορρίφθηκε
 {1}Czekam na {2} pod wejsciem	{1}Περιμένω τον/την {2} στην είσοδο
 {1}Waiting for {2} at the entrance	{1}Περιμένω τον/την {2} στην είσοδο
+bibliotekę wiedzy	τη Βιβλιοθήκη της Γνώσης
+wieżę demonów	τον Πύργο των Δαιμόνων
+wieży demonów	του Πύργου των Δαιμόνων
+wzgórze wukonga	τον Λόφο του Γουκόνγκ
+wzgórza wukonga	του Λόφου του Γουκόνγκ
+czyściec ognia	το Καθαρτήριο της Φωτιάς
+czyśćca ognia	του Καθαρτηρίου της Φωτιάς
 ruiny skorpiona	ερείπια σκορπιού
 ruin skorpiona	ερείπια σκορπιού
+katakumby diabła	τις Κατακόμβες του Διαβόλου
+lodową krainę	τη Γη του Πάγου
 lodowej krainy	παγωμένης χώρας
+leża smoka	τη φωλιά του δράκου
+starożytną dżunglę	την Αρχαία Ζούγκλα
 ruiny atlantydy	ερείπια ατλαντίδας
 ruin atlantydy	ερείπια ατλαντίδας
+łatwe małpy	τους εύκολους πιθήκους
+dung małp	dung πιθήκων
+lochu małp	του dung πιθήκων
+średnie małpy	τους μεσαίους πιθήκους
+trudne małpy	τους δύσκολους πιθήκους
+loch pająków	το dung αραχνών
+lochu pająków	του dung αραχνών
 wieza demonow	πύργος δαιμόνων
 jak najbardziej	απολύτως
 pewnie ze	φυσικά
@@ -2708,22 +2726,30 @@ wojownik body	πολεμιστής body
 woj body	πολεμιστής body
 wojo body	πολεμιστής body
 body woj	body πολεμιστής
+wojownik ciało	πολεμιστής σώμα
 wojownik na body	πολεμιστής σε body
 warrior body	πολεμιστής body
 wojownik mental	πολεμιστής mental
 woj mental	πολεμιστής mental
 wojo mental	πολεμιστής mental
 mental woj	mental πολεμιστής
+wojownik umysł	πολεμιστής νους
 wojownik na mentalu	πολεμιστής σε mental
 ninja sztylet	νίντζα με στιλέτα
 ninja sztylety	νίντζα με στιλέτα
 ninja dagger	νίντζα με στιλέτα
 ninja skryto	νίντζα stealth
 ninja na sztyletach	νίντζα με στιλέτα
+ninja łuk	νίντζα τόξο
+ninja łucznik	νίντζα τοξότης
+ninja z łukiem	νίντζα με τόξο
 ninja archer	νίντζα τοξότης
+łuk ninja	τόξο νίντζα
 sura wp	sura wp
+sura broń	σούρα όπλο
 surka wp	sura wp
 wp sura	wp sura
+sura magiczna broń	σούρα μαγικό όπλο
 sura na wp	sura σε wp
 sura bm	sura bm
 sura czarna magia	sura μαύρη μαγεία
@@ -2743,6 +2769,7 @@ szamanka heal	σαμάνα heal
 szaman od leczenia	σαμάνος θεραπευτής
 heal szaman	heal σαμάνος
 szaman lecz	σαμάνος heal
+Cześć $NICK	Γεια $NICK
 Siema $NICK	γεια $NICK
 Hej $NICK	ε $NICK
 Elo $NICK	ρε $NICK
@@ -2758,61 +2785,203 @@ mam $LVL poziom i jestem $CLS	είμαι επίπεδο $LVL και $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	είμαι $CLS στο $LVL lvl
+mogę iść z tobą	μπορώ να έρθω μαζί σου
+mogę iść na $NA	μπορώ να έρθω για $NA
+chętnie pójdę	με χαρά θα έρθω
+ja się piszę	είμαι μέσα
+piszę się na $NA	είμαι μέσα για $NA
+mogę się dołączyć	μπορώ να μπω;
+weź mnie	πάρε με μαζί σου
+wbiję z tobą	θα μπω μαζί σου
+też chciałem iść na $NA	ήθελα κι εγώ να πάω για $NA
+szukasz jeszcze kogoś? ja mogę	ψάχνεις κανέναν ακόμα; εγώ μπορώ
+pomogę ci na $NA	θα σε βοηθήσω για $NA
+akurat nic nie robię, mogę iść	τώρα δεν κάνω τίποτα, μπορώ να έρθω
+mam czas, mogę iść	έχω χρόνο, μπορώ να έρθω
+jestem chętny	είμαι πρόθυμος
+idę z tobą jak chcesz	έρχομαι μαζί σου αν θες
+mogę wbić na $NA	μπορώ να μπω για $NA
+chętnie wpadnę na $NA	με χαρά θα ρθω για $NA
+mogę przyjść?	μπορώ να έρθω;
+to jak, przyjść pod wejście?	λοιπόν, να έρθω στην είσοδο;
 co ty na to?	εσύ τι λες;
+lecieć pod wejście?	να πετάξω στην είσοδο;
+weźmiesz mnie?	θα με πάρεις;
+mam przyjść?	να έρθω;
+przyjść pod wejście do $GEN?	να έρθω στην είσοδο του $GEN;
+mogę wpaść?	μπορώ να περάσω;
 $G, na jaki dung idziesz? $S	$G, σε ποιο dung πας; $S
+a gdzie dokładnie? mogę iść, $S	και πού ακριβώς; μπορώ να έρθω, $S
+$G, mogę iść, tylko na jaki dung?	$G, μπορώ να έρθω, αλλά σε ποιο dung;
+na co idziesz? $S, mogę się dołączyć	πού πας; $S, μπορώ να μπω
 jaki dung? jak co to $S	ποιο dung; αν θες $S
+$S, ja chętnie, tylko powiedz gdzie	$S, με χαρά, πες μου μόνο πού
 $G, a jaki dung? $S	$G, και ποιο dung; $S
+gdzie idziesz? mogę z tobą, $S	πού πας; μπορώ να έρθω μαζί σου, $S
 na jaki loch? $S, mam czas	σε ποιο dung; $S, έχω χρόνο
+$NA? spoko, mogę iść. przyjść?	$NA; οκ, μπορώ να έρθω. να έρθω;
+ok, $NA mi pasuje. przyjść pod wejście?	οκ, το $NA μου κάνει. να έρθω στην είσοδο;
+dobra, na $NA mogę. lecieć?	καλά, για $NA μπορώ. να πετάξω;
+$NA? jasne, wbić?	$NA; φυσικά, να μπω;
+git, $NA to dobry pomysł. mam przyjść?	τέλεια, το $NA είναι καλή ιδέα. να έρθω;
+spoko, na $NA pójdę. dawać?	οκ, για $NA θα έρθω. πάμε;
+na $NA mam za mały lvl, sorki	για $NA έχω μικρό lvl, sorry
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA; πολύ ψηλά για μένα, είμαι μόλις $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ωχ για $NA είμαι ακόμα αδύναμος, sorry
+tam mnie zabiją xd mam $LVL, sorki	εκεί θα με σκοτώσουν xd έχω $LVL, sorry
+na $NA to ja już za wysoki lvl xd sorki	για $NA είμαι πια πολύ ψηλό lvl xd sorry
 $NA to dla mnie za nisko, mam $LVL	το $NA είναι πολύ χαμηλά για μένα, είμαι $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	εκεί δεν έχω τίποτα να κάνω πια, έχω $LVL, sorry
+tam nie dam rady dotrzeć, sorki	εκεί δεν μπορώ να φτάσω, sorry
+tam nie wbiję, sorki	εκεί δεν μπαίνω, sorry
+tam nie mogę iść, sorki	εκεί δεν μπορώ να πάω, sorry
 ale na jaki dung?	αλλά σε ποιο dung;
 spoko, tylko gdzie? na jaki dung?	οκ, αλλά πού; σε ποιο dung;
 ok, ale gdzie idziemy?	οκ, αλλά πού πάμε;
 dobra, a jaki loch?	οκ, και ποιο dung;
 no ok, ale na co? :D	καλά οκ, αλλά για τι; :D
+Czekam pod wejściem, będę tutaj 5 minut	Περιμένω στην είσοδο, θα είμαι εδώ 5 λεπτά
+jestem już pod wejściem do $GEN, czekam 5 min	είμαι ήδη στην είσοδο του $GEN, περιμένω 5 λεπτά
+stoję przy wejściu, daj pt jak będziesz	στέκομαι στην είσοδο, δώσε pt όταν έρθεις
+jestem na miejscu, poczekam jakieś 5 minut	είμαι εδώ, θα περιμένω κανένα 5λεπτο
+już jestem pod wejściem, zaproś mnie do grupy	είμαι ήδη στην είσοδο, πρόσκαλέ με στην ομάδα
+czekam przy wejściu do $GEN, mam 5 min	περιμένω στην είσοδο του $GEN, έχω 5 λεπτά
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	είμαι στην είσοδο του $GEN, στείλε πρόσκληση για pt, περιμένω 5 λεπτά
+dotarłem, czekam pod wejściem jakieś 5 minut	έφτασα, περιμένω στην είσοδο κανένα 5λεπτο
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	στέκομαι στην είσοδο του $GEN. περιμένω 5 λεπτά και μετά φεύγω
+na miejscu :) zaproś do pt, będę tu 5 min	εδώ είμαι :) πρόσκαλέ με στο pt, θα είμαι εδώ 5 λεπτά
+jestem przy wejściu, daj pt. czekam 5 minut	είμαι στην είσοδο, δώσε pt. περιμένω 5 λεπτά
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	στέκομαι ήδη στην είσοδο του $GEN, σε περιμένω κανένα 5λεπτο
+już idę pod wejście, poczekam tam 5 minut	πάω ήδη στην είσοδο, θα περιμένω εκεί 5 λεπτά
+lecę pod wejście do $GEN, będę czekał 5 min	πετάω στην είσοδο του $GEN, θα περιμένω 5 λεπτά
+idę pod wejście, zaproś do pt jak będziesz	πάω στην είσοδο, πρόσκαλέ με στο pt όταν έρθεις
+zaraz będę pod wejściem, poczekam 5 minut	σε λίγο θα είμαι στην είσοδο, θα περιμένω 5 λεπτά
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	τρέχω στην είσοδο του $GEN, θα περιμένω εκεί κανένα 5λεπτο
+przecież już czekam pod wejściem :)	μα ήδη περιμένω στην είσοδο :)
+już tu stoję, zaproś do pt	στέκομαι ήδη εδώ, πρόσκαλέ με στο pt
+jestem pod wejściem do $GEN, czekam na ciebie	είμαι στην είσοδο του $GEN, σε περιμένω
 czekam czekam, daj pt	περιμένω περιμένω, στείλε party
+no jestem już, zaproś mnie	άντε, είμαι ήδη εδώ, πρόσκαλέ με
+kurde, nie dam rady teraz przyjść, sorki	πω πω, δεν μπορώ να έρθω τώρα, sorry
+sorki, coś mi wypadło, nie przyjdę	sorry, μου προέκυψε κάτι, δεν έρχομαι
+ehh nie mogę się teraz ruszyć, sorry	ωχ δεν μπορώ να κουνηθώ τώρα, sorry
 jednak nie dam rady, sorki :(	τελικά δεν μπορώ, συγγνώμη :(
+nie wyjdzie, sorki, może innym razem	δεν γίνεται, sorry, ίσως άλλη φορά
+sorki, już jestem zajęty, nie dam rady	sorry, είμαι ήδη απασχολημένος, δεν μπορώ
+eh, już gdzieś indziej lecę, sorki	ε, πάω ήδη αλλού, sorry
+za późno, już robię coś innego, sorki	πολύ αργά, κάνω ήδη κάτι άλλο, sorry
+sorry, już nieaktualne, zajęłem się czymś innym	sorry, δεν ισχύει πια, ασχολήθηκα με κάτι άλλο
 ok, spoko	οκ, κουλ
 jasne, powodzenia	φυσικά, καλή τύχη
 dobra, to nara	οκ, τα λέμε τότε
+ok, miłego dunga	οκ, καλό dung
 luz, gl	όλα καλά, gl
+rozumiem, może następnym razem	κατάλαβα, ίσως την επόμενη φορά
 spoko, powodzenia :)	κουλ, καλή τύχη :)
 ok, gl	οκ, gl
 dobra, to innym razem	οκ, άλλη φορά τότε
 ok to nara	οκ τα λέμε
 spoko, udanego dropu	κουλ, καλά drops
+jasne, baw się dobrze	φυσικά, καλά να περάσεις
 okej, powodzenia na $NA	οκ, καλή τύχη στο $NA
+ok, to lecę dalej	οκ, τότε συνεχίζω
+dobra, wracam expić	καλά, γυρνάω για exp
 spoko, to spadam	κουλ, φεύγω τότε
 ok, nara :)	οκ, τα λέμε :)
 jasne, to wracam do swoich spraw	φυσικά, γυρνάω στα δικά μου τότε
+szkoda, no to lecę	κρίμα, τότε φεύγω
 dobra, jakby co pisz	οκ, αν χρειαστείς γράψε μου
+nie doczekałem się, lecę dalej	δεν σε περίμενα άλλο, φεύγω
+czekałem 5 minut, nikt nie przyszedł, wracam expić	περίμενα 5 λεπτά, δεν ήρθε κανείς, γυρνάω για exp
+dobra, nie ma cię, to spadam	καλά, δεν είσαι εδώ, φεύγω
+ehh nie doczekałem się, nara	ωχ δεν σε περίμενα, γεια
+5 minut minęło, lecę dalej, jakby co pisz	πέρασαν τα 5 λεπτά, συνεχίζω, αν θες γράψε μου
+nie przyszedłeś, więc wracam na exp	δεν ήρθες, οπότε γυρνάω για exp
+no nic, nie doczekałem się. powodzenia	τέλος πάντων, δεν σε περίμενα. καλή επιτυχία
+muszę lecieć, czekałem dość długo	πρέπει να φύγω, περίμενα αρκετά
 nikogo nie ma, wracam do swoich spraw	δεν είναι κανείς, γυρνάω στα δικά μου
+czekałem pod wejściem do $GEN, ale nic. lecę	περίμενα στην είσοδο του $GEN, αλλά τίποτα. φεύγω
+dzięki za pt, prowadź	ευχαριστώ για το pt, οδήγησε
 ok jestem w pt, idziemy	οκ είμαι στο party, πάμε
+dzięki, to lecimy	ευχαριστώ, πάμε τότε
 git, idziemy	οκ, πάμε
+jestem, prowadź	είμαι εδώ, οδήγησε
 ok, wchodzimy?	οκ, μπαίνουμε;
+sorki, musiałem odejść, coś mi wypadło	sorry, έπρεπε να φύγω, μου προέκυψε κάτι
+sorry, muszę lecieć, pilna sprawa	sorry, πρέπει να φύγω, επείγον
+wybacz, musiałem się zwinąć, może innym razem	συγγνώμη, έπρεπε να φύγω, ίσως άλλη φορά
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	ψάχνω pt για $NA $MIN-$MAX lvl, ποιος θέλει;
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	μαζεύω παρέα για $NA, ποιος θέλει; $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	party για $NA, ψάχνω ακόμα $NEED, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	ποιος για $NA; μαζεύω party $MIN-$MAX, γράψτε
 lf $NEED na $NA ($MIN-$MAX lvl)	ψάχνω $NEED για $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	πάω για $NA, λείπουν ακόμα άτομα, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	κάνουμε $NA; μαζεύω παρέα, είσοδος σε 2 λεπτά
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - μαζεύω party, όποιος είναι $MIN-$MAX ας γράψει
 szukam ludzi na $NA, jestem $CLS $LVL	ψάχνω κόσμο για $NA, είμαι $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	μπαίνουμε στο $NA, ποιος έρχεται; lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	παρέα για $NA, συγκέντρωση στην είσοδο του $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	κανείς για $NA; $MIN-$MAX, μπαίνουμε τώρα
+zbieram skład na $NA, wolnych miejsc: $NEED	μαζεύω ομάδα για $NA, ελεύθερες θέσεις: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	pt για $NA $MIN-$MAX, φωνάζω όσους θέλουν
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF pt για $NA, lvl $MIN-$MAX, συγκέντρωση στην είσοδο
 szukam jeszcze $NEED do pt na $NA, kto wbija?	ψάχνω ακόμα $NEED για party στο $NA, ποιος μπαίνει;
 $NA kto? $MIN-$MAX lvl, zbieram	$NA κανείς; $MIN-$MAX lvl, μαζεύω
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	πάω για $NA με παρέα, έχει ακόμα θέσεις ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	χρειάζομαι σαμάνο για $NA, οι υπόλοιποι είναι επίσης ευπρόσδεκτοι ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	μαζεύω party για $NA, ψάχνω σαμάνο και dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - λείπει σαμάνος και $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	εγώ πάω, $LVL $CLS
 jestem, $CLS $LVL	εδώ, $CLS $LVL
+mogę iść	μπορώ να έρθω
 zapisz mnie	γράψε με
+lecę pod wejście	πετάω στην είσοδο
 ja, $LVL lvl	εγώ, $LVL lvl
+dawaj, idę	πάμε, έρχομαι
 ja ja	εγώ εγώ
+piszę się	είμαι μέσα
 ja na $NA	εγώ για $NA
+jestem chętny, $CLS	είμαι πρόθυμος, $CLS
 ja, $CLS	εγώ, $CLS
+idę z wami	έρχομαι μαζί σας
+biorę się, $LVL	μπαίνω, $LVL
 ja, czekajcie	εγώ, περιμένετε με
 o, ja wbijam	α, μπαίνω κι εγώ
+ja mogę, $LVL $CLS	μπορώ εγώ, $LVL $CLS
+ja, już lecę	εγώ, πετάω ήδη
+mamy skład, wchodzimy na $NA	έχουμε ομάδα, μπαίνουμε για $NA
 komplet, idziemy	πλήρες, πάμε
+wbijamy, dzięki za zgłoszenia	μπαίνουμε, ευχαριστώ για τις αιτήσεις
+pt pełne, wchodzimy	pt γεμάτο, μπαίνουμε
+ok, skład jest, wchodzimy do $GEN	οκ, η ομάδα είναι έτοιμη, μπαίνουμε στο $GEN
 zamykam zapisy, idziemy na $NA	κλείνω τις εγγραφές, πάμε για $NA
+dzięki, mamy ekipę na $NA	ευχαριστώ, έχουμε παρέα για $NA
 jest ekipa, lecimy	η παρέα είναι έτοιμη, πάμε
+wchodzimy, kto nie zdążył ten następnym razem	μπαίνουμε, όποιος άργησε, την επόμενη φορά
+nikt nie przyszedł, rozwiązuję pt	δεν ήρθε κανείς, διαλύω το pt
+nie zebrało się, może później	δεν μαζεύτηκε κανείς, ίσως αργότερα
+za mało ludzi na $NA, odpuszczam	λίγοι για $NA, το αφήνω
+rozwiązuję ekipę, sorki	διαλύω την παρέα, sorry
+nic z tego, nie ma chętnych na $NA	τίποτα, δεν υπάρχουν ενδιαφερόμενοι για $NA
+dobra, nie ma składu, innym razem	οκ, δεν υπάρχει ομάδα, άλλη φορά
+$NA odpada, za mało osób	το $NA αναβάλλεται, λίγα άτομα
+sorki ludzie, nie uzbierałem pt	sorry παιδιά, δεν μάζεψα pt
+nie ma kompletu, rozwiązuje	δεν συμπληρώθηκε, διαλύω
+zrobiliśmy $NA w $TIME min, dzięki ekipa	κάναμε $NA σε $TIME λεπτά, ευχαριστώ παρέα
+gg, zaliczyliśmy $NA	gg, τελειώσαμε $NA
 gg wp, $NA za nami ($TIME min)	gg wp, το $NA τελείωσε ($TIME λεπτά)
+dzięki za $NA, dobra ekipa	ευχαριστώ για $NA, καλή παρέα
+koniec, $NA przeszliśmy, dzięki wszystkim	τέλος, περάσαμε $NA, ευχαριστώ όλους
 gg, $TIME minut na $NA	gg, $TIME λεπτά στο $NA
+przeszliśmy $NA, dzięki pt	περάσαμε $NA, ευχαριστώ pt
 gg ez, $NA w $TIME min	gg ez, το $NA σε $TIME λεπτά
+dobra robota, $NA przeszliśmy	καλή δουλειά, περάσαμε $NA
+nie daliśmy rady na $NA, następnym razem	δεν τα καταφέραμε για $NA, την επόμενη φορά
+wywaliło nas z $GEN, słabo	μας πέταξε έξω από $GEN, χάλια
+$NA nie przeszliśmy, trzeba podexpić	το $NA δεν το περάσαμε, πρέπει να κάνουμε λίγο exp
+eh, nie dało rady na $NA dzisiaj	ε, δεν έγινε $NA σήμερα
+nie wyszło na $NA, sorki ekipa	δεν βγήκε $NA, sorry παρέα
+padliśmy na $NA, następnym razem lepiej	πεθάναμε στο $NA, την επόμενη φορά καλύτερα
 stone dagger	πέτρινο στιλέτο
 backup weapon	εφεδρικό όπλο
 backup armor	εφεδρική πανοπλία
@@ -2879,11 +3048,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Νησιά σε 
 nie trwa	δεν τρέχει
 {1} przyjmuje zaproszenie do gildii {2}.	Ο/Η {1} δέχεται την πρόσκληση στη συντεχνία {2}.
 handlarzu zbrojami	στον έμπορο πανοπλιών
+handlarzu zbroją	στον έμπορο πανοπλιών
 sklepie ze zbrojami	στο κατάστημα πανοπλιών
+handlarce różności	στην έμπορο διάφορων
+sklepie z różnościami	στο κατάστημα διάφορων
+handlarzu bronią	στον έμπορο όπλων
+sklepie z bronią	στο κατάστημα όπλων
 starszej pani	στη γριά κυρία
 starej kobiecie	στη γριά γυναίκα
+babci od resetów	στη γιαγιά των reset
 przy tobie	δίπλα σου
 obok ciebie	κοντά σου
+koło ciebie	δίπλα σου
 tam gdzie stoisz	εκεί που στέκεσαι
 w M1 przy $NPC	στο M1 δίπλα στον/στην $NPC
 przy $NPC w M1	δίπλα στον/στην $NPC στο M1
@@ -2894,27 +3070,74 @@ na CH{1}	στο CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	θα με βάλεις στη συντεχνία;
 przyjmiesz mnie do gildii?	θα με δεχτείς στη συντεχνία;
+weźmiesz mnie do gildii?	θα με πάρεις στο guild;
 dodasz mnie?	θα με βάλεις;
 przyjmiesz mnie?	θα με δεχτείς;
+jest jeszcze miejsce? chętnie dołączę	έχει ακόμα θέση; θα μπω με χαρά
+mogę do ciebie do gildii?	μπορώ να έρθω στο guild σου;
+szukasz jeszcze? chętnie wbiję do gildii	ψάχνεις ακόμα; θα μπω με χαρά στο guild
 dodasz do gildii?	βάζεις στη συντεχνία;
+mogę dołączyć?	μπορώ να μπω;
 przyjmiecie mnie do gildii?	θα με δεχτείτε στη συντεχνία;
+chętnie dołączę do gildii, dodasz?	θα μπω με χαρά στο guild, θα με προσθέσεις;
+jak co to ja się piszę, dodasz?	αν χρειαστεί, εγώ είμαι μέσα, θα με προσθέσεις;
 nie mam gildii	δεν έχω συντεχνία
 szukam gildii	ψάχνω συντεχνία
 jestem bez gildii	είμαι χωρίς συντεχνία
 akurat nie mam gildii	δεν έχω συντεχνία αυτή τη στιγμή
+szukam jakiejś gildii	ψάχνω κάποιο guild
 moja gildia jest martwa	η συντεχνία μου είναι νεκρή
 w mojej gildii nikogo nie ma	στη συντεχνία μου δεν υπάρχει κανείς
 moja gildia nie gra	η συντεχνία μου δεν παίζει
+mam słabą gildię, chcę zmienić	έχω αδύναμο guild, θέλω να αλλάξω
 u mnie w gildii pusto	στη συντεχνία μου είναι άδειο
+przecież nie masz gildii xd	μα δεν έχεις guild xd
+a ty masz w ogóle gildię? :D	έχεις καν guild; :D
+najpierw załóż gildię xd	πρώτα φτιάξε guild xd
+do jakiej gildii, przecież nie masz :D	σε ποιο guild, αφού δεν έχεις :D
 ale ty nie masz gildii xd	μα εσύ δεν έχεις συντεχνία xd
+czekam $WHERE, będę tam 5 minut	περιμένω $WHERE, θα είμαι εκεί 5 λεπτά
+jestem już $WHERE, zaproś mnie jak będziesz	είμαι ήδη $WHERE, πρόσκαλέ με όταν έρθεις
+stoję $WHERE, czekam 5 min	στέκομαι $WHERE, περιμένω 5 λεπτά
+czekam na ciebie $WHERE, mam jakieś 5 minut	σε περιμένω $WHERE, έχω κανένα 5λεπτο
 jestem $WHERE, daj zaproszenie do gildii	είμαι $WHERE, στείλε πρόσκληση στη συντεχνία
+będę $WHERE przez 5 minut, wpadnij i zaproś	θα είμαι $WHERE για 5 λεπτά, πέρνα και πρόσκαλέ με
+czekam $WHERE. 5 minut, potem muszę lecieć	περιμένω $WHERE. 5 λεπτά, μετά πρέπει να φύγω
+już idę, poczekam $WHERE 5 minut	έρχομαι ήδη, θα περιμένω $WHERE 5 λεπτά
+już biegnę, będę czekał $WHERE	τρέχω ήδη, θα περιμένω $WHERE
+zaraz będę $WHERE, zaproś mnie tam	σε λίγο θα είμαι $WHERE, πρόσκαλέ με εκεί
+lecę, czekam $WHERE 5 min	πετάω, περιμένω $WHERE 5 λεπτά
 czekam $WHERE	περιμένω $WHERE
+stoję $WHERE :)	στέκομαι $WHERE :)
+jestem $WHERE, zaproś mnie	είμαι $WHERE, πρόσκαλέ με
+przecież już czekam $WHERE :)	μα ήδη περιμένω $WHERE :)
+już tu stoję, $WHERE	στέκομαι ήδη εδώ, $WHERE
 czekam czekam, $WHERE	περιμένω περιμένω, $WHERE
 jestem $WHERE, daj zaproszenie	είμαι $WHERE, στείλε την πρόσκληση
+jasne, powodzenia z rekrutacją	φυσικά, καλή επιτυχία με τη στρατολόγηση
 dobra, nara	οκ, τα λέμε
+luz, może innym razem	χαλαρά, ίσως άλλη φορά
 ok, szkoda	οκ, κρίμα
 spoko, powodzenia	κουλ, καλή τύχη
 rozumiem, nara	κατάλαβα, τα λέμε
+dzięki za zaproszenie!	ευχαριστώ για την πρόσκληση!
+dzięki, jestem :)	ευχαριστώ, είμαι εδώ :)
+super, dzięki!	τέλειο, ευχαριστώ!
+dzięki za gildię	ευχαριστώ για το guild
+jestem w gildii, dzięki :)	είμαι στο guild, ευχαριστώ :)
+dzięx, to do zobaczenia	ευχαριστώ, τα λέμε
+dzięki! jakby co pisz	ευχαριστώ! αν χρειαστεί γράψε μου
+czekałem 5 minut $WHERE, ale muszę już iść	περίμενα 5 λεπτά $WHERE, αλλά πρέπει να φύγω
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	δεν περίμενα την πρόσκληση, φεύγω, δεν έχω άλλο χρόνο
+czekałem, ale nikt nie przyszedł. muszę już lecieć	περίμενα, αλλά δεν ήρθε κανείς. πρέπει να φύγω
+dobra, czekałem, ale już nie mam czasu. nara	καλά, περίμενα, αλλά δεν έχω άλλο χρόνο. γεια
+sorki, czekałem $WHERE, ale muszę już iść	sorry, περίμενα $WHERE, αλλά πρέπει να φύγω
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	τέλος πάντων, περίμενα 5 λεπτά. πρέπει να φύγω, αν θες γράψε μου
+czekałem i czekałem, ale muszę już iść. może innym razem	περίμενα και περίμενα, αλλά πρέπει να φύγω. ίσως άλλη φορά
+nie mam już czasu czekać, lecę. jakby co pisz	δεν έχω άλλο χρόνο να περιμένω, φεύγω. αν θες γράψε μου
+sorki, ktoś mnie już wziął do gildii	sorry, με πήρε ήδη κάποιος σε guild
+sorry, już mam gildię, nieaktualne	sorry, έχω ήδη guild, δεν ισχύει
+już jestem w innej gildii, sorki	είμαι ήδη σε άλλο guild, sorry
 {1}Czekam na zaproszenie do gildii od {2}	{1}Περιμένω πρόσκληση στη συντεχνία από τον/την {2}
 {1}Waiting for {2}'s guild invitation	{1}Περιμένω πρόσκληση στη συντεχνία από τον/την {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Συντεχνία] Κανένα bot της συντεχνίας δεν ερχόταν σε σένα.

@@ -2661,11 +2661,29 @@ ready timeout	vypršení času připravenosti
 accept refused	přijetí odmítnuto
 {1}Czekam na {2} pod wejsciem	{1}Čekám na {2} u vchodu
 {1}Waiting for {2} at the entrance	{1}Čekám na {2} u vchodu
+bibliotekę wiedzy	Knihovnu vědění
+wieżę demonów	Démonskou věž
+wieży demonów	Démonské věže
+wzgórze wukonga	Wukongův kopec
+wzgórza wukonga	Wukongova kopce
+czyściec ognia	Ohnivý očistec
+czyśćca ognia	Ohnivého očistce
 ruiny skorpiona	štíří ruiny
 ruin skorpiona	štířích ruin
+katakumby diabła	Ďáblovy katakomby
+lodową krainę	Ledovou zemi
 lodowej krainy	ledové země
+leża smoka	Dračí doupě
+starożytną dżunglę	Prastarou džungli
 ruiny atlantydy	ruiny atlantidy
 ruin atlantydy	ruin atlantidy
+łatwe małpy	lehké opice
+dung małp	dung opic
+lochu małp	dungu opic
+średnie małpy	střední opice
+trudne małpy	těžké opice
+loch pająków	dung pavouků
+lochu pająków	dungu pavouků
 wieza demonow	démonská věž
 jak najbardziej	rozhodně
 pewnie ze	jasně že
@@ -2708,22 +2726,30 @@ wojownik body	válečník body
 woj body	válík body
 wojo body	váleč body
 body woj	body válík
+wojownik ciało	válečník tělo
 wojownik na body	válečník na body
 warrior body	warrior body
 wojownik mental	válečník mental
 woj mental	válík mental
 wojo mental	váleč mental
 mental woj	mental válík
+wojownik umysł	válečník mysl
 wojownik na mentalu	válečník na mental
 ninja sztylet	ninja dýka
 ninja sztylety	ninja dýky
 ninja dagger	ninja dagger
 ninja skryto	ninja skrytý
 ninja na sztyletach	ninja na dýky
+ninja łuk	ninja luk
+ninja łucznik	ninja lukostřelec
+ninja z łukiem	ninja s lukem
 ninja archer	ninja archer
+łuk ninja	luk ninja
 sura wp	sura zm
+sura broń	sura zbraň
 surka wp	sura zbraňová
 wp sura	zm sura
+sura magiczna broń	sura magická zbraň
 sura na wp	sura na zm
 sura bm	sura čm
 sura czarna magia	sura černá magie
@@ -2743,6 +2769,7 @@ szamanka heal	šamanka heal
 szaman od leczenia	šaman od léčení
 heal szaman	heal šaman
 szaman lecz	šaman léčitel
+Cześć $NICK	Čau $NICK
 Siema $NICK	Čau $NICK
 Hej $NICK	Ahoj $NICK
 Elo $NICK	Zdar $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	mám $LVL level a jsem $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	jsem $CLS na $LVL lvl
+mogę iść z tobą	můžu jít s tebou
+mogę iść na $NA	můžu jít na $NA
+chętnie pójdę	rád půjdu
+ja się piszę	jdu do toho
+piszę się na $NA	jdu do toho na $NA
+mogę się dołączyć	můžu se přidat
+weź mnie	vezmi mě
+wbiję z tobą	půjdu s tebou
+też chciałem iść na $NA	taky jsem chtěl jít na $NA
+szukasz jeszcze kogoś? ja mogę	hledáš ještě někoho? já můžu
+pomogę ci na $NA	pomůžu ti na $NA
+akurat nic nie robię, mogę iść	zrovna nic nedělám, můžu jít
+mam czas, mogę iść	mám čas, můžu jít
+jestem chętny	jsem k dispozici
+idę z tobą jak chcesz	půjdu s tebou, jestli chceš
+mogę wbić na $NA	můžu se připojit na $NA
+chętnie wpadnę na $NA	rád se stavím na $NA
+mogę przyjść?	můžu přijít?
+to jak, przyjść pod wejście?	tak co, mám přijít ke vchodu?
 co ty na to?	co ty na to?
+lecieć pod wejście?	mám letět ke vchodu?
+weźmiesz mnie?	vezmeš mě?
+mam przyjść?	mám přijít?
+przyjść pod wejście do $GEN?	mám přijít ke vchodu do $GEN?
+mogę wpaść?	můžu se stavit?
 $G, na jaki dung idziesz? $S	$G, na jaký dung jdeš? $S
+a gdzie dokładnie? mogę iść, $S	a kde přesně? můžu jít, $S
+$G, mogę iść, tylko na jaki dung?	$G, můžu jít, ale na jaký dung?
+na co idziesz? $S, mogę się dołączyć	na co jdeš? $S, můžu se přidat
 jaki dung? jak co to $S	jaký dung? kdyžtak $S
+$S, ja chętnie, tylko powiedz gdzie	$S, já rád, jen řekni kam
 $G, a jaki dung? $S	$G, a jaký dung? $S
+gdzie idziesz? mogę z tobą, $S	kam jdeš? můžu s tebou, $S
 na jaki loch? $S, mam czas	na jaký dungeon? $S, mám čas
+$NA? spoko, mogę iść. przyjść?	$NA? v pohodě, můžu jít. mám přijít?
+ok, $NA mi pasuje. przyjść pod wejście?	ok, $NA mi vyhovuje. mám přijít ke vchodu?
+dobra, na $NA mogę. lecieć?	dobrý, na $NA můžu. mám letět?
+$NA? jasne, wbić?	$NA? jasně, mám vlítnout?
+git, $NA to dobry pomysł. mam przyjść?	fajn, $NA je dobrej nápad. mám přijít?
+spoko, na $NA pójdę. dawać?	v pohodě, na $NA půjdu. jdeme?
+na $NA mam za mały lvl, sorki	na $NA mám moc nízkej lvl, sorry
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA? moc vysoko pro mě, mám teprve $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ehh na $NA jsem ještě moc slabej, sorry
+tam mnie zabiją xd mam $LVL, sorki	tam mě zabijou xd mám $LVL, sorry
+na $NA to ja już za wysoki lvl xd sorki	na $NA už mám moc vysokej lvl xd sorry
 $NA to dla mnie za nisko, mam $LVL	$NA je pro mě moc nízko, mám $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	tam už pro mě nic není, mám $LVL, sorry
+tam nie dam rady dotrzeć, sorki	tam se nedostanu, sorry
+tam nie wbiję, sorki	tam nevlítnu, sorry
+tam nie mogę iść, sorki	tam nemůžu jít, sorry
 ale na jaki dung?	ale na jaký dung?
 spoko, tylko gdzie? na jaki dung?	v pohodě, jen kam? na jaký dung?
 ok, ale gdzie idziemy?	ok, ale kam jdeme?
 dobra, a jaki loch?	dobře, a jaký dungeon?
 no ok, ale na co? :D	no ok, ale na co? :D
+Czekam pod wejściem, będę tutaj 5 minut	Čekám u vchodu, budu tu 5 minut
+jestem już pod wejściem do $GEN, czekam 5 min	jsem už u vchodu do $GEN, čekám 5 min
+stoję przy wejściu, daj pt jak będziesz	stojím u vchodu, dej pt, až tu budeš
+jestem na miejscu, poczekam jakieś 5 minut	jsem na místě, počkám tak 5 minut
+już jestem pod wejściem, zaproś mnie do grupy	už jsem u vchodu, pozvi mě do skupiny
+czekam przy wejściu do $GEN, mam 5 min	čekám u vchodu do $GEN, mám 5 min
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	jsem u vchodu do $GEN, pošli pozvánku do pt, čekám 5 minut
+dotarłem, czekam pod wejściem jakieś 5 minut	dorazil jsem, čekám u vchodu tak 5 minut
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	stojím u vchodu do $GEN. čekám 5 minut, pak letím dál
+na miejscu :) zaproś do pt, będę tu 5 min	na místě :) pozvi do pt, budu tu 5 min
+jestem przy wejściu, daj pt. czekam 5 minut	jsem u vchodu, dej pt. čekám 5 minut
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	už stojím u vchodu do $GEN, čekám na tebe tak 5 minut
+już idę pod wejście, poczekam tam 5 minut	už jdu ke vchodu, počkám tam 5 minut
+lecę pod wejście do $GEN, będę czekał 5 min	letím ke vchodu do $GEN, budu čekat 5 min
+idę pod wejście, zaproś do pt jak będziesz	jdu ke vchodu, pozvi do pt, až tu budeš
+zaraz będę pod wejściem, poczekam 5 minut	budu hned u vchodu, počkám 5 minut
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	běžím ke vchodu do $GEN, budu tam čekat tak 5 min
+przecież już czekam pod wejściem :)	vždyť už čekám u vchodu :)
+już tu stoję, zaproś do pt	už tu stojím, pozvi do pt
+jestem pod wejściem do $GEN, czekam na ciebie	jsem u vchodu do $GEN, čekám na tebe
 czekam czekam, daj pt	čekám čekám, dej pt
+no jestem już, zaproś mnie	no jsem tu, pozvi mě
+kurde, nie dam rady teraz przyjść, sorki	sakra, teď nemůžu přijít, sorry
+sorki, coś mi wypadło, nie przyjdę	sorry, něco mi vypadlo, nepřijdu
+ehh nie mogę się teraz ruszyć, sorry	ehh teď se nemůžu hnout, sorry
 jednak nie dam rady, sorki :(	nakonec to nedám, sorry :(
+nie wyjdzie, sorki, może innym razem	nevyjde to, sorry, třeba příště
+sorki, już jestem zajęty, nie dam rady	sorry, už mám něco jinýho, nestihnu to
+eh, już gdzieś indziej lecę, sorki	eh, už letím jinam, sorry
+za późno, już robię coś innego, sorki	pozdě, už dělám něco jinýho, sorry
+sorry, już nieaktualne, zajęłem się czymś innym	sorry, už neplatí, začal jsem dělat něco jinýho
 ok, spoko	ok, v pohodě
 jasne, powodzenia	jasně, hodně štěstí
 dobra, to nara	dobře, tak čus
+ok, miłego dunga	ok, hezkej dung
 luz, gl	v klidu, gl
+rozumiem, może następnym razem	chápu, třeba příště
 spoko, powodzenia :)	v pohodě, hodně štěstí :)
 ok, gl	ok, gl
 dobra, to innym razem	dobře, tak jindy
 ok to nara	ok tak čus
 spoko, udanego dropu	v pohodě, ať padá drop
+jasne, baw się dobrze	jasně, užij si to
 okej, powodzenia na $NA	okej, hodně štěstí v $NA
+ok, to lecę dalej	ok, tak letím dál
+dobra, wracam expić	dobrý, jdu zpátky expit
 spoko, to spadam	v pohodě, tak mizím
 ok, nara :)	ok, čus :)
 jasne, to wracam do swoich spraw	jasně, tak se vracím ke svým věcem
+szkoda, no to lecę	škoda, tak letím
 dobra, jakby co pisz	dobře, kdyby něco piš
+nie doczekałem się, lecę dalej	nedočkal jsem se, letím dál
+czekałem 5 minut, nikt nie przyszedł, wracam expić	čekal jsem 5 minut, nikdo nepřišel, jdu zpátky expit
+dobra, nie ma cię, to spadam	dobrý, nejsi tu, tak mizím
+ehh nie doczekałem się, nara	ehh nedočkal jsem se, čau
+5 minut minęło, lecę dalej, jakby co pisz	5 minut uběhlo, letím dál, kdyžtak napiš
+nie przyszedłeś, więc wracam na exp	nepřišel jsi, tak jdu zpátky na exp
+no nic, nie doczekałem się. powodzenia	nic, nedočkal jsem se. hodně štěstí
+muszę lecieć, czekałem dość długo	musím letět, čekal jsem dost dlouho
 nikogo nie ma, wracam do swoich spraw	nikdo tu není, vracím se ke svým věcem
+czekałem pod wejściem do $GEN, ale nic. lecę	čekal jsem u vchodu do $GEN, ale nic. letím
+dzięki za pt, prowadź	dík za pt, veď
 ok jestem w pt, idziemy	ok jsem v pt, jdeme
+dzięki, to lecimy	dík, tak letíme
 git, idziemy	paráda, jdeme
+jestem, prowadź	jsem tu, veď
 ok, wchodzimy?	ok, jdeme dovnitř?
+sorki, musiałem odejść, coś mi wypadło	sorry, musel jsem odejít, něco mi vypadlo
+sorry, muszę lecieć, pilna sprawa	sorry, musím letět, naléhavá věc
+wybacz, musiałem się zwinąć, może innym razem	promiň, musel jsem se sbalit, třeba příště
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	hledám pt na $NA $MIN-$MAX lvl, kdo chce?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	sháním partu na $NA, kdo se přidá? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	pt na $NA, hledám ještě $NEED, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	kdo na $NA? sháním party $MIN-$MAX, pište
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED na $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	jdu na $NA, ještě chybí lidi, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	děláme $NA? sháním partu, vchod za 2 min
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - skládám pt, kdo má $MIN-$MAX ať píše
 szukam ludzi na $NA, jestem $CLS $LVL	hledám lidi na $NA, jsem $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	jdeme na $NA, kdo jde? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	parta na $NA, sraz u vchodu do $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	někdo na $NA? $MIN-$MAX, hned vlítneme
+zbieram skład na $NA, wolnych miejsc: $NEED	sháním sestavu na $NA, volných míst: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	pt na $NA $MIN-$MAX, volám zájemce
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF pt na $NA, lvl $MIN-$MAX, sraz u vchodu
 szukam jeszcze $NEED do pt na $NA, kto wbija?	hledám ještě $NEED do pt na $NA, kdo jde?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA kdo? $MIN-$MAX lvl, skládám
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	jdu na $NA s partou, ještě jsou místa ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	potřebuju šamana na $NA, ostatní taky vítáni ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	skládám pt na $NA, hledám šamana a dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - chybí šaman a $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	já jdu, $LVL $CLS
 jestem, $CLS $LVL	jsem tu, $CLS $LVL
+mogę iść	můžu jít
 zapisz mnie	zapiš mě
+lecę pod wejście	letím ke vchodu
 ja, $LVL lvl	já, $LVL lvl
+dawaj, idę	dej, jdu
 ja ja	já já
+piszę się	jdu do toho
 ja na $NA	já na $NA
+jestem chętny, $CLS	jsem k dispozici, $CLS
 ja, $CLS	já, $CLS
+idę z wami	jdu s váma
+biorę się, $LVL	beru se, $LVL
 ja, czekajcie	já, počkejte
 o, ja wbijam	jo, jdu
+ja mogę, $LVL $CLS	já můžu, $LVL $CLS
+ja, już lecę	já, už letím
+mamy skład, wchodzimy na $NA	máme sestavu, vlítáme na $NA
 komplet, idziemy	komplet, jdeme
+wbijamy, dzięki za zgłoszenia	jdeme na to, dík za přihlášky
+pt pełne, wchodzimy	pt plný, jdeme
+ok, skład jest, wchodzimy do $GEN	ok, sestava je, vcházíme do $GEN
 zamykam zapisy, idziemy na $NA	uzavírám zápis, jdeme na $NA
+dzięki, mamy ekipę na $NA	dík, máme partu na $NA
 jest ekipa, lecimy	parta je, letíme
+wchodzimy, kto nie zdążył ten następnym razem	vcházíme, kdo to nestihl, příště
+nikt nie przyszedł, rozwiązuję pt	nikdo nepřišel, rozpouštím pt
+nie zebrało się, może później	nesešlo se to, třeba později
+za mało ludzi na $NA, odpuszczam	málo lidí na $NA, nechávám to
+rozwiązuję ekipę, sorki	rozpouštím partu, sorry
+nic z tego, nie ma chętnych na $NA	nic z toho, nejsou zájemci na $NA
+dobra, nie ma składu, innym razem	dobrý, není sestava, příště
+$NA odpada, za mało osób	$NA padá, málo lidí
+sorki ludzie, nie uzbierałem pt	sorry lidi, nesehnal jsem pt
+nie ma kompletu, rozwiązuje	není to kompletní, rozpouštím
+zrobiliśmy $NA w $TIME min, dzięki ekipa	dali jsme $NA za $TIME min, dík parto
+gg, zaliczyliśmy $NA	gg, dali jsme $NA
 gg wp, $NA za nami ($TIME min)	gg wp, $NA za námi ($TIME min)
+dzięki za $NA, dobra ekipa	dík za $NA, dobrá parta
+koniec, $NA przeszliśmy, dzięki wszystkim	konec, $NA jsme dali, dík všem
 gg, $TIME minut na $NA	gg, $TIME minut na $NA
+przeszliśmy $NA, dzięki pt	dali jsme $NA, dík pt
 gg ez, $NA w $TIME min	gg ez, $NA za $TIME min
+dobra robota, $NA przeszliśmy	dobrá práce, $NA jsme dali
+nie daliśmy rady na $NA, następnym razem	nedali jsme $NA, příště
+wywaliło nas z $GEN, słabo	vyhodilo nás z $GEN, slabý
+$NA nie przeszliśmy, trzeba podexpić	$NA jsme nedali, musíme víc expit
+eh, nie dało rady na $NA dzisiaj	eh, dneska to na $NA nešlo
+nie wyszło na $NA, sorki ekipa	nevyšlo to na $NA, sorry parto
+padliśmy na $NA, następnym razem lepiej	padli jsme na $NA, příště líp
 stone dagger	kamenná dýka
 backup weapon	záložní zbraň
 backup armor	záložní zbroj
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Ostrovy na tomto
 nie trwa	neběží
 {1} przyjmuje zaproszenie do gildii {2}.	{1} přijímá pozvánku do cechu {2}.
 handlarzu zbrojami	prodavače zbrojí
+handlarzu zbroją	u obchodníka se zbrojí
 sklepie ze zbrojami	obchodu se zbrojí
+handlarce różności	u obchodnice s různým zbožím
+sklepie z różnościami	v obchodě s různým zbožím
+handlarzu bronią	u obchodníka se zbraněmi
+sklepie z bronią	v obchodě se zbraněmi
 starszej pani	starší paní
 starej kobiecie	staré ženy
+babci od resetów	u babičky na resety
 przy tobie	u tebe
 obok ciebie	vedle tebe
+koło ciebie	vedle tebe
 tam gdzie stoisz	tam, kde stojíš
 w M1 przy $NPC	v M1 u $NPC
 przy $NPC w M1	u $NPC v M1
@@ -2915,27 +3091,74 @@ na CH{1}	na CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	přidáš mě do cechu?
 przyjmiesz mnie do gildii?	přijmeš mě do cechu?
+weźmiesz mnie do gildii?	vezmeš mě do gildy?
 dodasz mnie?	přidáš mě?
 przyjmiesz mnie?	přijmeš mě?
+jest jeszcze miejsce? chętnie dołączę	je ještě místo? rád se přidám
+mogę do ciebie do gildii?	můžu k tobě do gildy?
+szukasz jeszcze? chętnie wbiję do gildii	ještě hledáš? rád vlítnu do gildy
 dodasz do gildii?	přidáš do cechu?
+mogę dołączyć?	můžu se přidat?
 przyjmiecie mnie do gildii?	přijmete mě do cechu?
+chętnie dołączę do gildii, dodasz?	rád se přidám do gildy, přidáš mě?
+jak co to ja się piszę, dodasz?	kdyžtak se hlásím, přidáš mě?
 nie mam gildii	nemám cech
 szukam gildii	hledám cech
 jestem bez gildii	jsem bez cechu
 akurat nie mam gildii	zrovna nemám cech
+szukam jakiejś gildii	hledám nějakou gildu
 moja gildia jest martwa	můj cech je mrtvý
 w mojej gildii nikogo nie ma	v mém cechu nikdo není
 moja gildia nie gra	můj cech nehraje
+mam słabą gildię, chcę zmienić	mám slabou gildu, chci změnit
 u mnie w gildii pusto	v mém cechu je prázdno
+przecież nie masz gildii xd	vždyť ty nemáš gildu xd
+a ty masz w ogóle gildię? :D	máš ty vůbec gildu? :D
+najpierw załóż gildię xd	nejdřív si založ gildu xd
+do jakiej gildii, przecież nie masz :D	do jaký gildy, vždyť nemáš :D
 ale ty nie masz gildii xd	ale ty nemáš cech xd
+czekam $WHERE, będę tam 5 minut	čekám $WHERE, budu tam 5 minut
+jestem już $WHERE, zaproś mnie jak będziesz	jsem už $WHERE, pozvi mě, až tu budeš
+stoję $WHERE, czekam 5 min	stojím $WHERE, čekám 5 min
+czekam na ciebie $WHERE, mam jakieś 5 minut	čekám na tebe $WHERE, mám tak 5 minut
 jestem $WHERE, daj zaproszenie do gildii	jsem $WHERE, dej pozvánku do cechu
+będę $WHERE przez 5 minut, wpadnij i zaproś	budu $WHERE 5 minut, přijď a pozvi mě
+czekam $WHERE. 5 minut, potem muszę lecieć	čekám $WHERE. 5 minut, pak musím letět
+już idę, poczekam $WHERE 5 minut	už jdu, počkám $WHERE 5 minut
+już biegnę, będę czekał $WHERE	už běžím, budu čekat $WHERE
+zaraz będę $WHERE, zaproś mnie tam	hned tam budu $WHERE, pozvi mě tam
+lecę, czekam $WHERE 5 min	letím, čekám $WHERE 5 min
 czekam $WHERE	čekám $WHERE
+stoję $WHERE :)	stojím $WHERE :)
+jestem $WHERE, zaproś mnie	jsem $WHERE, pozvi mě
+przecież już czekam $WHERE :)	vždyť už čekám $WHERE :)
+już tu stoję, $WHERE	už tu stojím, $WHERE
 czekam czekam, $WHERE	čekám čekám, $WHERE
 jestem $WHERE, daj zaproszenie	jsem $WHERE, dej pozvánku
+jasne, powodzenia z rekrutacją	jasně, hodně štěstí s náborem
 dobra, nara	dobře, čus
+luz, może innym razem	v pohodě, třeba příště
 ok, szkoda	ok, škoda
 spoko, powodzenia	v pohodě, hodně štěstí
 rozumiem, nara	chápu, čus
+dzięki za zaproszenie!	dík za pozvánku!
+dzięki, jestem :)	dík, jsem tu :)
+super, dzięki!	super, dík!
+dzięki za gildię	dík za gildu
+jestem w gildii, dzięki :)	jsem v gildě, dík :)
+dzięx, to do zobaczenia	dzík, tak zatím
+dzięki! jakby co pisz	dík! kdyžtak napiš
+czekałem 5 minut $WHERE, ale muszę już iść	čekal jsem 5 minut $WHERE, ale už musím jít
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	nedočkal jsem se pozvánky, letím dál, už nemám čas
+czekałem, ale nikt nie przyszedł. muszę już lecieć	čekal jsem, ale nikdo nepřišel. už musím letět
+dobra, czekałem, ale już nie mam czasu. nara	dobrý, čekal jsem, ale už nemám čas. čau
+sorki, czekałem $WHERE, ale muszę już iść	sorry, čekal jsem $WHERE, ale už musím jít
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	nic, čekal jsem 5 minut. musím letět, kdyžtak napiš
+czekałem i czekałem, ale muszę już iść. może innym razem	čekal jsem a čekal, ale už musím jít. třeba příště
+nie mam już czasu czekać, lecę. jakby co pisz	už nemám čas čekat, letím. kdyžtak napiš
+sorki, ktoś mnie już wziął do gildii	sorry, někdo mě už vzal do gildy
+sorry, już mam gildię, nieaktualne	sorry, už mám gildu, neplatí
+już jestem w innej gildii, sorki	už jsem v jiný gildě, sorry
 {1}Czekam na zaproszenie do gildii od {2}	{1}Čekám na pozvánku do cechu od {2}
 {1}Waiting for {2}'s guild invitation	{1}Čekám na pozvánku do cechu od {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Cech] Žádný bot cechu k tobě nešel.

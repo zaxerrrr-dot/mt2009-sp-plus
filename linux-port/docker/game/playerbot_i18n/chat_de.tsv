@@ -2661,11 +2661,29 @@ ready timeout	Zeitüberschreitung Bereitschaft
 accept refused	Annahme verweigert
 {1}Czekam na {2} pod wejsciem	{1}Warte auf {2} am Eingang
 {1}Waiting for {2} at the entrance	{1}Warte auf {2} am Eingang
+bibliotekę wiedzy	Bibliothek des Wissens
+wieżę demonów	Dämonenturm
+wieży demonów	Dämonenturm
+wzgórze wukonga	Wukongs Hügel
+wzgórza wukonga	Wukongs Hügel
+czyściec ognia	Feuerfegefeuer
+czyśćca ognia	Feuerfegefeuer
 ruiny skorpiona	skorpionruinen
 ruin skorpiona	skorpionruinen
+katakumby diabła	Teufelskatakomben
+lodową krainę	Eisland
 lodowej krainy	eisland
+leża smoka	Drachenhöhle
+starożytną dżunglę	Uralter Dschungel
 ruiny atlantydy	atlantis-ruinen
 ruin atlantydy	atlantis-ruinen
+łatwe małpy	leichte Affen
+dung małp	Affendungeon
+lochu małp	Affendungeon
+średnie małpy	mittlere Affen
+trudne małpy	schwere Affen
+loch pająków	Spinnendungeon
+lochu pająków	Spinnendungeon
 wieza demonow	dämonenturm
 jak najbardziej	auf jeden fall
 pewnie ze	na klar
@@ -2708,22 +2726,30 @@ wojownik body	krieger body
 woj body	kriegi body
 wojo body	krieger körper
 body woj	body krieger
+wojownik ciało	Krieger Körper
 wojownik na body	krieger auf body
 warrior body	warrior body
 wojownik mental	krieger mental
 woj mental	kriegi mental
 wojo mental	krieger mentaler
 mental woj	mental krieger
+wojownik umysł	Krieger Mental
 wojownik na mentalu	krieger auf mental
 ninja sztylet	ninja dolch
 ninja sztylety	ninja dolche
 ninja dagger	ninja dagger
 ninja skryto	ninja assassine
 ninja na sztyletach	ninja auf dolch
+ninja łuk	Ninja Bogen
+ninja łucznik	Ninja Bogenschütze
+ninja z łukiem	Ninja mit Bogen
 ninja archer	ninja archer
+łuk ninja	Bogen Ninja
 sura wp	sura wm
+sura broń	Sura Waffe
 surka wp	sura waffenmagie
 wp sura	wm sura
+sura magiczna broń	Sura magische Waffe
 sura na wp	sura auf wm
 sura bm	sura dm
 sura czarna magia	sura schwarze magie
@@ -2743,6 +2769,7 @@ szamanka heal	schamanin heal
 szaman od leczenia	schami auf heilung
 heal szaman	heal schami
 szaman lecz	schami heil
+Cześć $NICK	jo $NICK
 Siema $NICK	Moin $NICK
 Hej $NICK	Hey $NICK
 Elo $NICK	Jo $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	bin level $LVL und $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	bin $CLS auf $LVL lvl
+mogę iść z tobą	ich kann mit dir gehen
+mogę iść na $NA	ich kann zu $NA mitkommen
+chętnie pójdę	komm gern mit
+ja się piszę	bin dabei
+piszę się na $NA	ich bin dabei bei $NA
+mogę się dołączyć	kann ich mit rein
+weź mnie	nimm mich mit
+wbiję z tobą	ich komm mit rein
+też chciałem iść na $NA	wollte auch zu $NA
+szukasz jeszcze kogoś? ja mogę	suchst du noch jemanden? ich kann
+pomogę ci na $NA	ich helf dir bei $NA
+akurat nic nie robię, mogę iść	hab grad nix vor, kann mitkommen
+mam czas, mogę iść	hab Zeit, kann mit
+jestem chętny	bin dabei, hab Lust
+idę z tobą jak chcesz	ich geh mit dir, wenn du willst
+mogę wbić na $NA	ich kann bei $NA reinschauen
+chętnie wpadnę na $NA	komm gern zu $NA vorbei
+mogę przyjść?	kann ich kommen?
+to jak, przyjść pod wejście?	und, soll ich zum Eingang kommen?
 co ty na to?	was sagst du dazu?
+lecieć pod wejście?	zum Eingang fliegen?
+weźmiesz mnie?	nimmst du mich mit?
+mam przyjść?	soll ich kommen?
+przyjść pod wejście do $GEN?	zum Eingang von $GEN kommen?
+mogę wpaść?	kann ich vorbeikommen?
 $G, na jaki dung idziesz? $S	$G, welchen dungeon machst du? $S
+a gdzie dokładnie? mogę iść, $S	wo genau? ich kann mit, $S
+$G, mogę iść, tylko na jaki dung?	$G, ich kann mit, nur welcher Dung?
+na co idziesz? $S, mogę się dołączyć	wohin gehst du? $S, ich kann mit rein
 jaki dung? jak co to $S	welcher dungeon? falls was, $S
+$S, ja chętnie, tylko powiedz gdzie	$S, ich bin dabei, sag nur wohin
 $G, a jaki dung? $S	$G, welcher dungeon? $S
+gdzie idziesz? mogę z tobą, $S	wohin gehst du? ich kann mit dir, $S
 na jaki loch? $S, mam czas	welcher dungeon? $S, hab zeit
+$NA? spoko, mogę iść. przyjść?	$NA? jo, kann ich. soll ich kommen?
+ok, $NA mi pasuje. przyjść pod wejście?	ok, $NA passt mir. zum Eingang kommen?
+dobra, na $NA mogę. lecieć?	gut, $NA geht klar. fliegen?
+$NA? jasne, wbić?	$NA? klar, rein?
+git, $NA to dobry pomysł. mam przyjść?	nice, $NA ist ne gute Idee. soll ich kommen?
+spoko, na $NA pójdę. dawać?	jo, $NA geh ich mit. los?
+na $NA mam za mały lvl, sorki	für $NA hab ich zu wenig lvl, sry
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA? zu hoch für mich, bin erst $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ehh für $NA bin ich noch zu schwach, sry
+tam mnie zabiją xd mam $LVL, sorki	da machen die mich platt xd ich hab $LVL, sry
+na $NA to ja już za wysoki lvl xd sorki	für $NA bin ich schon zu hoch im lvl xd sry
 $NA to dla mnie za nisko, mam $LVL	$NA ist zu niedrig für mich, bin $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	da gibts nix mehr für mich, hab $LVL, sry
+tam nie dam rady dotrzeć, sorki	da komm ich nicht hin, sry
+tam nie wbiję, sorki	da komm ich nicht rein, sry
+tam nie mogę iść, sorki	da kann ich nicht hin, sry
 ale na jaki dung?	aber welcher dungeon?
 spoko, tylko gdzie? na jaki dung?	passt, nur wohin? welcher dungeon?
 ok, ale gdzie idziemy?	ok, aber wo gehen wir hin?
 dobra, a jaki loch?	okay, und welcher dungeon?
 no ok, ale na co? :D	na ok, aber wofür? :D
+Czekam pod wejściem, będę tutaj 5 minut	Warte am Eingang, bin 5 Minuten hier
+jestem już pod wejściem do $GEN, czekam 5 min	bin schon am Eingang von $GEN, warte 5 min
+stoję przy wejściu, daj pt jak będziesz	steh am Eingang, gib Grp wenn du da bist
+jestem na miejscu, poczekam jakieś 5 minut	bin da, warte so 5 Minuten
+już jestem pod wejściem, zaproś mnie do grupy	bin schon am Eingang, lad mich in die Grp ein
+czekam przy wejściu do $GEN, mam 5 min	warte am Eingang von $GEN, hab 5 min
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	bin am Eingang von $GEN, lad mich in die Grp ein, warte 5 Minuten
+dotarłem, czekam pod wejściem jakieś 5 minut	angekommen, warte am Eingang so 5 Minuten
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	steh am Eingang von $GEN. warte 5 Minuten, dann bin ich weg
+na miejscu :) zaproś do pt, będę tu 5 min	bin da :) lad mich in die Grp ein, bin 5 min hier
+jestem przy wejściu, daj pt. czekam 5 minut	bin am Eingang, gib Grp. warte 5 Minuten
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	steh schon am Eingang von $GEN, warte so 5 Minuten auf dich
+już idę pod wejście, poczekam tam 5 minut	bin schon unterwegs zum Eingang, warte dort 5 Minuten
+lecę pod wejście do $GEN, będę czekał 5 min	flieg zum Eingang von $GEN, warte 5 min
+idę pod wejście, zaproś do pt jak będziesz	bin unterwegs zum Eingang, lad mich in die Grp ein wenn du da bist
+zaraz będę pod wejściem, poczekam 5 minut	bin gleich am Eingang, warte 5 Minuten
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	renn zum Eingang von $GEN, warte dort so 5 min
+przecież już czekam pod wejściem :)	ich warte doch schon am Eingang :)
+już tu stoję, zaproś do pt	steh schon hier, lad mich in die Grp ein
+jestem pod wejściem do $GEN, czekam na ciebie	bin am Eingang von $GEN, warte auf dich
 czekam czekam, daj pt	warte warte, gib grp
+no jestem już, zaproś mnie	jo bin schon da, lad mich ein
+kurde, nie dam rady teraz przyjść, sorki	mist, kann grad nicht kommen, sry
+sorki, coś mi wypadło, nie przyjdę	sry, ist was dazwischengekommen, ich komm nicht
+ehh nie mogę się teraz ruszyć, sorry	ehh kann mich grad nicht wegbewegen, sorry
 jednak nie dam rady, sorki :(	schaff's doch nicht, sorry :(
+nie wyjdzie, sorki, może innym razem	klappt nicht, sry, vielleicht nächstes Mal
+sorki, już jestem zajęty, nie dam rady	sry, bin schon beschäftigt, schaff ich nicht
+eh, już gdzieś indziej lecę, sorki	eh, bin schon woanders unterwegs, sry
+za późno, już robię coś innego, sorki	zu spät, mach schon was anderes, sry
+sorry, już nieaktualne, zajęłem się czymś innym	sorry, hat sich erledigt, hab was anderes angefangen
 ok, spoko	ok, passt
 jasne, powodzenia	klar, viel glück
 dobra, to nara	okay, dann tschau
+ok, miłego dunga	ok, viel Spaß beim Dung
 luz, gl	easy, gl
+rozumiem, może następnym razem	verstehe, vielleicht nächstes Mal
 spoko, powodzenia :)	passt, viel glück :)
 ok, gl	ok, gl
 dobra, to innym razem	okay, dann ein andermal
 ok to nara	ok dann tschau
 spoko, udanego dropu	passt, guten drop
+jasne, baw się dobrze	klar, viel Spaß
 okej, powodzenia na $NA	okay, viel glück im $NA
+ok, to lecę dalej	ok, dann geh ich weiter
+dobra, wracam expić	gut, geh wieder leveln
 spoko, to spadam	passt, dann bin ich weg
 ok, nara :)	ok, tschau :)
 jasne, to wracam do swoich spraw	klar, dann mach ich mit meinem kram weiter
+szkoda, no to lecę	schade, dann bin ich weg
 dobra, jakby co pisz	okay, falls was, schreib
+nie doczekałem się, lecę dalej	hab lang genug gewartet, bin weg
+czekałem 5 minut, nikt nie przyszedł, wracam expić	hab 5 Minuten gewartet, keiner kam, geh wieder leveln
+dobra, nie ma cię, to spadam	ok, du bist nicht da, also bin ich weg
+ehh nie doczekałem się, nara	ehh hab lang genug gewartet, bis dann
+5 minut minęło, lecę dalej, jakby co pisz	5 Minuten um, ich geh weiter, schreib mir wenn was ist
+nie przyszedłeś, więc wracam na exp	du bist nicht gekommen, also geh ich wieder exp
+no nic, nie doczekałem się. powodzenia	na gut, hab lang genug gewartet. viel Glück
+muszę lecieć, czekałem dość długo	muss los, hab lang genug gewartet
 nikogo nie ma, wracam do swoich spraw	keiner da, mach mit meinem kram weiter
+czekałem pod wejściem do $GEN, ale nic. lecę	hab am Eingang von $GEN gewartet, aber nix. bin weg
+dzięki za pt, prowadź	danke für die Grp, führ uns an
 ok jestem w pt, idziemy	ok bin in der grp, los geht's
+dzięki, to lecimy	danke, dann los
 git, idziemy	nice, los geht's
+jestem, prowadź	bin da, führ an
 ok, wchodzimy?	ok, gehen wir rein?
+sorki, musiałem odejść, coś mi wypadło	sry, musste weg, ist was dazwischengekommen
+sorry, muszę lecieć, pilna sprawa	sorry, muss los, dringende Sache
+wybacz, musiałem się zwinąć, może innym razem	sorry, musste mich abseilen, vielleicht nächstes Mal
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	suche Grp für $NA lvl $MIN-$MAX, wer hat Lust?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	sammle ein Team für $NA, wer ist dabei? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	grp für $NA, suche noch $NEED, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	wer will zu $NA? sammle Grp $MIN-$MAX, schreibt mir
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED für $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	ich geh zu $NA, es fehlen noch Leute, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	machen wir $NA? sammle ein Team, Eingang in 2 min
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - suche grp, wer $MIN-$MAX ist, schreibt
 szukam ludzi na $NA, jestem $CLS $LVL	suche leute für $NA, bin $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	gehen in $NA, wer kommt? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	Team für $NA, Treffpunkt am Eingang von $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	hat wer Lust auf $NA? $MIN-$MAX, gehen gleich rein
+zbieram skład na $NA, wolnych miejsc: $NEED	sammle Leute für $NA, freie Plätze: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	Grp für $NA $MIN-$MAX, ruf alle die Lust haben
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF Grp für $NA, lvl $MIN-$MAX, Treffpunkt am Eingang
 szukam jeszcze $NEED do pt na $NA, kto wbija?	suche noch $NEED für die grp in $NA, wer kommt?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA wer? $MIN-$MAX lvl, sammle
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	geh mit Team zu $NA, noch Plätze frei ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	brauche nen Schamanen für $NA, der Rest ist auch willkommen ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	sammle grp für $NA, suche schami und dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - fehlt schami und $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	ich geh, $LVL $CLS
 jestem, $CLS $LVL	hier, $CLS $LVL
+mogę iść	ich kann mit
 zapisz mnie	schreib mich auf
+lecę pod wejście	flieg zum Eingang
 ja, $LVL lvl	ich, $LVL lvl
+dawaj, idę	los, ich bin dabei
 ja ja	ich ich
+piszę się	bin dabei
 ja na $NA	ich für $NA
+jestem chętny, $CLS	hab Lust, $CLS
 ja, $CLS	ich, $CLS
+idę z wami	ich geh mit euch
+biorę się, $LVL	ich bin dabei, $LVL
 ja, czekajcie	ich, wartet
 o, ja wbijam	oh, ich komm
+ja mogę, $LVL $CLS	ich kann, $LVL $CLS
+ja, już lecę	ich, flieg schon hin
+mamy skład, wchodzimy na $NA	wir haben ein Team, gehen rein zu $NA
 komplet, idziemy	voll, los geht's
+wbijamy, dzięki za zgłoszenia	wir gehen rein, danke fürs Melden
+pt pełne, wchodzimy	Grp voll, wir gehen rein
+ok, skład jest, wchodzimy do $GEN	ok, Team steht, wir gehen rein zu $GEN
 zamykam zapisy, idziemy na $NA	schließ die anmeldung, ab in $NA
+dzięki, mamy ekipę na $NA	danke, wir haben ein Team für $NA
 jest ekipa, lecimy	truppe steht, los
+wchodzimy, kto nie zdążył ten następnym razem	wir gehen rein, wer zu spät ist, nächstes Mal
+nikt nie przyszedł, rozwiązuję pt	keiner kam, löse die Grp auf
+nie zebrało się, może później	hat nicht geklappt, vielleicht später
+za mało ludzi na $NA, odpuszczam	zu wenig Leute für $NA, lass ich
+rozwiązuję ekipę, sorki	löse das Team auf, sry
+nic z tego, nie ma chętnych na $NA	nix da, keiner will zu $NA
+dobra, nie ma składu, innym razem	ok, kein Team, ein andermal
+$NA odpada, za mało osób	$NA fällt aus, zu wenig Leute
+sorki ludzie, nie uzbierałem pt	sry Leute, hab keine Grp zusammenbekommen
+nie ma kompletu, rozwiązuje	nicht vollständig, löse auf
+zrobiliśmy $NA w $TIME min, dzięki ekipa	haben $NA in $TIME min gemacht, danke Team
+gg, zaliczyliśmy $NA	gg, haben $NA geschafft
 gg wp, $NA za nami ($TIME min)	gg wp, $NA geschafft ($TIME min)
+dzięki za $NA, dobra ekipa	danke für $NA, gutes Team
+koniec, $NA przeszliśmy, dzięki wszystkim	das wars, $NA geschafft, danke an alle
 gg, $TIME minut na $NA	gg, $TIME minuten für $NA
+przeszliśmy $NA, dzięki pt	$NA geschafft, danke Grp
 gg ez, $NA w $TIME min	gg ez, $NA in $TIME min
+dobra robota, $NA przeszliśmy	gut gemacht, $NA geschafft
+nie daliśmy rady na $NA, następnym razem	haben $NA nicht geschafft, nächstes Mal
+wywaliło nas z $GEN, słabo	wurden aus $GEN rausgeworfen, schwach
+$NA nie przeszliśmy, trzeba podexpić	$NA nicht geschafft, müssen mehr leveln
+eh, nie dało rady na $NA dzisiaj	eh, $NA ging heute nicht
+nie wyszło na $NA, sorki ekipa	hat bei $NA nicht geklappt, sry Team
+padliśmy na $NA, następnym razem lepiej	sind bei $NA gestorben, nächstes Mal besser
 stone dagger	Steindolch
 backup weapon	Ersatzwaffe
 backup armor	Ersatzrüstung
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Inseln auf diese
 nie trwa	läuft nicht
 {1} przyjmuje zaproszenie do gildii {2}.	{1} nimmt die Einladung in die Gilde {2} an.
 handlarzu zbrojami	dem Rüstungshändler
+handlarzu zbroją	dem Rüstungshändler
 sklepie ze zbrojami	dem Rüstungsladen
+handlarce różności	der Händlerin für Allerlei
+sklepie z różnościami	dem Gemischtwarenladen
+handlarzu bronią	dem Waffenhändler
+sklepie z bronią	dem Waffenladen
 starszej pani	der älteren Dame
 starej kobiecie	der alten Frau
+babci od resetów	der Oma für Resets
 przy tobie	bei dir
 obok ciebie	neben dir
+koło ciebie	neben dir
 tam gdzie stoisz	da wo du stehst
 w M1 przy $NPC	in M1 bei $NPC
 przy $NPC w M1	bei $NPC in M1
@@ -2915,27 +3091,74 @@ na CH{1}	auf CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	nimmst du mich in die gilde?
 przyjmiesz mnie do gildii?	nimmst du mich in die gilde auf?
+weźmiesz mnie do gildii?	nimmst du mich in die Gilde?
 dodasz mnie?	nimmst du mich?
 przyjmiesz mnie?	nimmst du mich auf?
+jest jeszcze miejsce? chętnie dołączę	ist noch Platz? komm gern dazu
+mogę do ciebie do gildii?	kann ich in deine Gilde?
+szukasz jeszcze? chętnie wbiję do gildii	suchst du noch? komm gern in die Gilde
 dodasz do gildii?	in die gilde aufnehmen?
+mogę dołączyć?	kann ich beitreten?
 przyjmiecie mnie do gildii?	nehmt ihr mich in die gilde auf?
+chętnie dołączę do gildii, dodasz?	ich tret gern der Gilde bei, nimmst du mich auf?
+jak co to ja się piszę, dodasz?	wenn was frei ist, bin ich dabei, nimmst du mich auf?
 nie mam gildii	hab keine gilde
 szukam gildii	suche gilde
 jestem bez gildii	bin gildenlos
 akurat nie mam gildii	hab grad keine gilde
+szukam jakiejś gildii	suche irgendeine Gilde
 moja gildia jest martwa	meine gilde ist tot
 w mojej gildii nikogo nie ma	in meiner gilde ist keiner
 moja gildia nie gra	meine gilde spielt nicht
+mam słabą gildię, chcę zmienić	hab ne schwache Gilde, will wechseln
 u mnie w gildii pusto	in meiner gilde ist's leer
+przecież nie masz gildii xd	du hast doch gar keine Gilde xd
+a ty masz w ogóle gildię? :D	hast du überhaupt ne Gilde? :D
+najpierw załóż gildię xd	gründ erstmal ne Gilde xd
+do jakiej gildii, przecież nie masz :D	welche Gilde, du hast doch keine :D
 ale ty nie masz gildii xd	aber du hast doch keine gilde xd
+czekam $WHERE, będę tam 5 minut	warte $WHERE, bin 5 Minuten da
+jestem już $WHERE, zaproś mnie jak będziesz	bin schon $WHERE, lad mich ein wenn du da bist
+stoję $WHERE, czekam 5 min	steh $WHERE, warte 5 min
+czekam na ciebie $WHERE, mam jakieś 5 minut	warte $WHERE auf dich, hab so 5 Minuten
 jestem $WHERE, daj zaproszenie do gildii	bin $WHERE, schick gildeneinladung
+będę $WHERE przez 5 minut, wpadnij i zaproś	bin 5 Minuten $WHERE, komm vorbei und lad mich ein
+czekam $WHERE. 5 minut, potem muszę lecieć	warte $WHERE. 5 Minuten, dann muss ich los
+już idę, poczekam $WHERE 5 minut	bin unterwegs, warte $WHERE 5 Minuten
+już biegnę, będę czekał $WHERE	renn schon, warte $WHERE
+zaraz będę $WHERE, zaproś mnie tam	bin gleich $WHERE, lad mich dort ein
+lecę, czekam $WHERE 5 min	flieg hin, warte $WHERE 5 min
 czekam $WHERE	warte $WHERE
+stoję $WHERE :)	steh $WHERE :)
+jestem $WHERE, zaproś mnie	bin $WHERE, lad mich ein
+przecież już czekam $WHERE :)	ich warte doch schon $WHERE :)
+już tu stoję, $WHERE	steh schon hier, $WHERE
 czekam czekam, $WHERE	warte warte, $WHERE
 jestem $WHERE, daj zaproszenie	bin $WHERE, schick einladung
+jasne, powodzenia z rekrutacją	klar, viel Glück bei der Suche
 dobra, nara	okay, tschau
+luz, może innym razem	kein Ding, vielleicht nächstes Mal
 ok, szkoda	ok, schade
 spoko, powodzenia	passt, viel glück
 rozumiem, nara	versteh ich, tschau
+dzięki za zaproszenie!	danke für die Einladung!
+dzięki, jestem :)	danke, bin da :)
+super, dzięki!	super, danke!
+dzięki za gildię	danke für die Gilde
+jestem w gildii, dzięki :)	bin in der Gilde, danke :)
+dzięx, to do zobaczenia	danke, dann bis später
+dzięki! jakby co pisz	danke! schreib mir wenn was ist
+czekałem 5 minut $WHERE, ale muszę już iść	hab 5 Minuten $WHERE gewartet, muss aber jetzt los
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	keine Einladung bekommen, geh weiter, hab keine Zeit mehr
+czekałem, ale nikt nie przyszedł. muszę już lecieć	hab gewartet, aber keiner kam. muss jetzt los
+dobra, czekałem, ale już nie mam czasu. nara	ok, hab gewartet, aber hab keine Zeit mehr. bis dann
+sorki, czekałem $WHERE, ale muszę już iść	sry, hab $WHERE gewartet, muss aber jetzt los
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	na gut, hab 5 Minuten gewartet. muss los, schreib mir wenn was ist
+czekałem i czekałem, ale muszę już iść. może innym razem	hab ewig gewartet, muss aber jetzt los. vielleicht nächstes Mal
+nie mam już czasu czekać, lecę. jakby co pisz	hab keine Zeit mehr zu warten, bin weg. schreib mir wenn was ist
+sorki, ktoś mnie już wziął do gildii	sry, hat mich schon wer in ne Gilde genommen
+sorry, już mam gildię, nieaktualne	sorry, hab schon ne Gilde, hat sich erledigt
+już jestem w innej gildii, sorki	bin schon in ner anderen Gilde, sry
 {1}Czekam na zaproszenie do gildii od {2}	{1}Warte auf die Gildeneinladung von {2}
 {1}Waiting for {2}'s guild invitation	{1}Warte auf die Gildeneinladung von {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Gilde] Kein Gilden-Bot war zu dir unterwegs.

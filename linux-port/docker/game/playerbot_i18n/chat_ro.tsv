@@ -2661,11 +2661,29 @@ ready timeout	timp de pregătire depășit
 accept refused	acceptare refuzată
 {1}Czekam na {2} pod wejsciem	{1}Îl aștept pe {2} la intrare
 {1}Waiting for {2} at the entrance	{1}Îl aștept pe {2} la intrare
+bibliotekę wiedzy	Biblioteca Cunoașterii
+wieżę demonów	Turnul Demonilor
+wieży demonów	Turnului Demonilor
+wzgórze wukonga	Dealul lui Wukong
+wzgórza wukonga	Dealului lui Wukong
+czyściec ognia	Purgatoriul de Foc
+czyśćca ognia	Purgatoriului de Foc
 ruiny skorpiona	ruinele scorpionului
 ruin skorpiona	ruinele scorpionului
+katakumby diabła	Catacombele Diavolului
+lodową krainę	Tărâmul de Gheață
 lodowej krainy	ținutul de gheață
+leża smoka	Bârlogul Dragonului
+starożytną dżunglę	Jungla Antică
 ruiny atlantydy	ruinele atlantidei
 ruin atlantydy	ruinele atlantidei
+łatwe małpy	Maimuțe ușor
+dung małp	dung maimuțe
+lochu małp	dungeonului cu maimuțe
+średnie małpy	Maimuțe mediu
+trudne małpy	Maimuțe greu
+loch pająków	Dungeonul cu păianjeni
+lochu pająków	Dungeonului cu păianjeni
 wieza demonow	turnul demonilor
 jak najbardziej	absolut
 pewnie ze	sigur că
@@ -2708,22 +2726,30 @@ wojownik body	războinic body
 woj body	războ body
 wojo body	răzb body
 body woj	body războinic
+wojownik ciało	războinic body
 wojownik na body	războinic pe body
 warrior body	warrior body
 wojownik mental	războinic mental
 woj mental	războ mental
 wojo mental	răzb mental
 mental woj	mental războinic
+wojownik umysł	războinic mental
 wojownik na mentalu	războinic pe mental
 ninja sztylet	ninja pumnal
 ninja sztylety	ninja pumnale
 ninja dagger	ninja dagger
 ninja skryto	ninja ascuns
 ninja na sztyletach	ninja pe pumnale
+ninja łuk	ninja arc
+ninja łucznik	ninja arcaș
+ninja z łukiem	ninja cu arc
 ninja archer	ninja arcaș
+łuk ninja	arc ninja
 sura wp	sura wp
+sura broń	sura arme
 surka wp	surică wp
 wp sura	wp sura
+sura magiczna broń	sura arme magice
 sura na wp	sura pe wp
 sura bm	sura bm
 sura czarna magia	sura magie neagră
@@ -2743,6 +2769,7 @@ szamanka heal	șamancă heal
 szaman od leczenia	șaman de vindecare
 heal szaman	heal șaman
 szaman lecz	șaman vindec
+Cześć $NICK	Salut $NICK
 Siema $NICK	Salut $NICK
 Hej $NICK	Hei $NICK
 Elo $NICK	Servus $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	am nivelul $LVL și sunt $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	sunt $CLS la $LVL lvl
+mogę iść z tobą	pot veni cu tine
+mogę iść na $NA	pot merge la $NA
+chętnie pójdę	vin cu drag
+ja się piszę	mă bag și eu
+piszę się na $NA	mă bag la $NA
+mogę się dołączyć	mă pot alătura
+weź mnie	ia-mă și pe mine
+wbiję z tobą	intru cu tine
+też chciałem iść na $NA	voiam și eu să merg la $NA
+szukasz jeszcze kogoś? ja mogę	mai cauți pe cineva? eu pot
+pomogę ci na $NA	te ajut la $NA
+akurat nic nie robię, mogę iść	nu fac nimic acum, pot veni
+mam czas, mogę iść	am timp, pot veni
+jestem chętny	sunt pe fază
+idę z tobą jak chcesz	vin cu tine dacă vrei
+mogę wbić na $NA	pot intra la $NA
+chętnie wpadnę na $NA	vin cu drag la $NA
+mogę przyjść?	pot veni?
+to jak, przyjść pod wejście?	deci, să vin la intrare?
 co ty na to?	ce zici?
+lecieć pod wejście?	zbor la intrare?
+weźmiesz mnie?	mă iei?
+mam przyjść?	să vin?
+przyjść pod wejście do $GEN?	să vin la intrarea în $GEN?
+mogę wpaść?	pot să dau o fugă?
 $G, na jaki dung idziesz? $S	$G, în ce dungeon mergi? $S
+a gdzie dokładnie? mogę iść, $S	și unde exact? pot veni, $S
+$G, mogę iść, tylko na jaki dung?	$G, pot veni, doar că la ce dung?
+na co idziesz? $S, mogę się dołączyć	la ce mergi? $S, mă pot alătura
 jaki dung? jak co to $S	ce dungeon? la nevoie $S
+$S, ja chętnie, tylko powiedz gdzie	$S, eu vin cu drag, zi-mi doar unde
 $G, a jaki dung? $S	$G, ce dungeon? $S
+gdzie idziesz? mogę z tobą, $S	unde mergi? pot veni cu tine, $S
 na jaki loch? $S, mam czas	în ce temniță? $S, am timp
+$NA? spoko, mogę iść. przyjść?	$NA? ok, pot veni. să vin?
+ok, $NA mi pasuje. przyjść pod wejście?	ok, $NA îmi convine. să vin la intrare?
+dobra, na $NA mogę. lecieć?	gata, la $NA pot. zbor?
+$NA? jasne, wbić?	$NA? sigur, intru?
+git, $NA to dobry pomysł. mam przyjść?	bun, $NA e o idee bună. să vin?
+spoko, na $NA pójdę. dawać?	ok, la $NA merg. dau drumul?
+na $NA mam za mały lvl, sorki	la $NA am lvl prea mic, scuze
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA? prea sus pentru mine, am abia $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ehh la $NA sunt prea slab încă, scuze
+tam mnie zabiją xd mam $LVL, sorki	acolo mă omoară xd am $LVL, scuze
+na $NA to ja już za wysoki lvl xd sorki	la $NA am lvl prea mare xd scuze
 $NA to dla mnie za nisko, mam $LVL	$NA e prea jos pentru mine, am $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	acolo nu mai e nimic pentru mine, am $LVL, scuze
+tam nie dam rady dotrzeć, sorki	nu pot ajunge acolo, scuze
+tam nie wbiję, sorki	acolo nu intru, scuze
+tam nie mogę iść, sorki	nu pot merge acolo, scuze
 ale na jaki dung?	dar în ce dungeon?
 spoko, tylko gdzie? na jaki dung?	ok, dar unde? ce dungeon?
 ok, ale gdzie idziemy?	ok, dar unde mergem?
 dobra, a jaki loch?	bine, și ce temniță?
 no ok, ale na co? :D	ok, dar pentru ce? :D
+Czekam pod wejściem, będę tutaj 5 minut	Aștept la intrare, stau aici 5 minute
+jestem już pod wejściem do $GEN, czekam 5 min	sunt deja la intrarea în $GEN, aștept 5 min
+stoję przy wejściu, daj pt jak będziesz	stau la intrare, dă-mi pt când ajungi
+jestem na miejscu, poczekam jakieś 5 minut	am ajuns, aștept vreo 5 minute
+już jestem pod wejściem, zaproś mnie do grupy	sunt deja la intrare, invită-mă în grup
+czekam przy wejściu do $GEN, mam 5 min	aștept la intrarea în $GEN, am 5 min
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	sunt la intrarea în $GEN, dă invitație în pt, aștept 5 minute
+dotarłem, czekam pod wejściem jakieś 5 minut	am ajuns, aștept la intrare vreo 5 minute
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	stau la intrarea în $GEN. aștept 5 minute, apoi plec
+na miejscu :) zaproś do pt, będę tu 5 min	am ajuns :) invită-mă în pt, stau aici 5 min
+jestem przy wejściu, daj pt. czekam 5 minut	sunt la intrare, dă pt. aștept 5 minute
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	stau deja la intrarea în $GEN, te aștept vreo 5 minute
+już idę pod wejście, poczekam tam 5 minut	deja merg la intrare, aștept acolo 5 minute
+lecę pod wejście do $GEN, będę czekał 5 min	zbor la intrarea în $GEN, aștept 5 min
+idę pod wejście, zaproś do pt jak będziesz	merg la intrare, invită-mă în pt când ajungi
+zaraz będę pod wejściem, poczekam 5 minut	ajung imediat la intrare, aștept 5 minute
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	alerg la intrarea în $GEN, aștept acolo vreo 5 min
+przecież już czekam pod wejściem :)	păi deja aștept la intrare :)
+już tu stoję, zaproś do pt	stau deja aici, invită-mă în pt
+jestem pod wejściem do $GEN, czekam na ciebie	sunt la intrarea în $GEN, te aștept
 czekam czekam, daj pt	aștept aștept, dă pt
+no jestem już, zaproś mnie	hai că sunt aici, invită-mă
+kurde, nie dam rady teraz przyjść, sorki	uf, nu pot veni acum, scuze
+sorki, coś mi wypadło, nie przyjdę	scuze, mi-a apărut ceva, nu mai vin
+ehh nie mogę się teraz ruszyć, sorry	ehh nu mă pot mișca acum, scuze
 jednak nie dam rady, sorki :(	totuși nu reușesc, scuze :(
+nie wyjdzie, sorki, może innym razem	nu merge, scuze, poate altă dată
+sorki, już jestem zajęty, nie dam rady	scuze, sunt deja ocupat, nu pot
+eh, już gdzieś indziej lecę, sorki	eh, merg deja în altă parte, scuze
+za późno, już robię coś innego, sorki	prea târziu, fac deja altceva, scuze
+sorry, już nieaktualne, zajęłem się czymś innym	scuze, nu mai e valabil, m-am apucat de altceva
 ok, spoko	ok, bine
 jasne, powodzenia	sigur, baftă
 dobra, to nara	bine, atunci pa
+ok, miłego dunga	ok, distracție plăcută la dung
 luz, gl	liniște, gl
+rozumiem, może następnym razem	înțeleg, poate data viitoare
 spoko, powodzenia :)	ok, baftă :)
 ok, gl	ok, gl
 dobra, to innym razem	bine, altă dată
 ok to nara	ok atunci pa
 spoko, udanego dropu	ok, drop bun
+jasne, baw się dobrze	sigur, distracție plăcută
 okej, powodzenia na $NA	okei, baftă în $NA
+ok, to lecę dalej	ok, atunci merg mai departe
+dobra, wracam expić	gata, mă întorc la exp
 spoko, to spadam	ok, atunci plec
 ok, nara :)	ok, pa :)
 jasne, to wracam do swoich spraw	sigur, atunci mă întorc la treburile mele
+szkoda, no to lecę	păcat, atunci plec
 dobra, jakby co pisz	bine, la nevoie scrie
+nie doczekałem się, lecę dalej	nu te-am mai așteptat, merg mai departe
+czekałem 5 minut, nikt nie przyszedł, wracam expić	am așteptat 5 minute, n-a venit nimeni, mă întorc la exp
+dobra, nie ma cię, to spadam	gata, nu mai ești, deci plec
+ehh nie doczekałem się, nara	ehh nu te-am mai așteptat, pa
+5 minut minęło, lecę dalej, jakby co pisz	au trecut 5 minute, merg mai departe, dacă ceva scrie-mi
+nie przyszedłeś, więc wracam na exp	n-ai venit, deci mă întorc la exp
+no nic, nie doczekałem się. powodzenia	ei bine, nu te-am mai așteptat. succes
+muszę lecieć, czekałem dość długo	trebuie să plec, am așteptat destul
 nikogo nie ma, wracam do swoich spraw	nu e nimeni, mă întorc la treburile mele
+czekałem pod wejściem do $GEN, ale nic. lecę	am așteptat la intrarea în $GEN, dar nimic. plec
+dzięki za pt, prowadź	mersi pentru pt, condu tu
 ok jestem w pt, idziemy	ok sunt în pt, mergem
+dzięki, to lecimy	mersi, atunci hai
 git, idziemy	super, mergem
+jestem, prowadź	am ajuns, condu tu
 ok, wchodzimy?	ok, intrăm?
+sorki, musiałem odejść, coś mi wypadło	scuze, a trebuit să plec, mi-a apărut ceva
+sorry, muszę lecieć, pilna sprawa	scuze, trebuie să plec, treabă urgentă
+wybacz, musiałem się zwinąć, może innym razem	iartă-mă, a trebuit să mă retrag, poate altă dată
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	caut pt pentru $NA $MIN-$MAX lvl, cine vrea?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	strâng echipă pentru $NA, cine vrea? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	pt pentru $NA, mai caut $NEED, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	cine merge la $NA? strâng party $MIN-$MAX, scrieți
 lf $NEED na $NA ($MIN-$MAX lvl)	caut $NEED pentru $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	merg la $NA, mai lipsesc oameni, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	facem $NA? strâng echipă, intrăm în 2 min
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - fac pt, cine are $MIN-$MAX să scrie
 szukam ludzi na $NA, jestem $CLS $LVL	caut oameni pentru $NA, sunt $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	intrăm în $NA, cine vine? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	echipă pentru $NA, adunarea la intrarea în $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	cine vrea la $NA? $MIN-$MAX, intrăm imediat
+zbieram skład na $NA, wolnych miejsc: $NEED	strâng echipa pentru $NA, locuri libere: $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	pt pentru $NA $MIN-$MAX, chem voluntari
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF pt pentru $NA, lvl $MIN-$MAX, adunarea la intrare
 szukam jeszcze $NEED do pt na $NA, kto wbija?	mai caut $NEED în pt pentru $NA, cine intră?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA cine? $MIN-$MAX lvl, strâng
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	merg la $NA cu echipa, mai sunt locuri ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	trebuie un șaman pentru $NA, restul sunt bineveniți ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	fac pt pentru $NA, caut șaman și dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - lipsește un șaman și $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	eu merg, $LVL $CLS
 jestem, $CLS $LVL	sunt, $CLS $LVL
+mogę iść	pot veni
 zapisz mnie	trece-mă și pe mine
+lecę pod wejście	zbor la intrare
 ja, $LVL lvl	eu, $LVL lvl
+dawaj, idę	hai, vin
 ja ja	eu eu
+piszę się	mă bag
 ja na $NA	eu pentru $NA
+jestem chętny, $CLS	sunt pe fază, $CLS
 ja, $CLS	eu, $CLS
+idę z wami	vin cu voi
+biorę się, $LVL	mă bag, $LVL
 ja, czekajcie	eu, așteptați
 o, ja wbijam	o, intru și eu
+ja mogę, $LVL $CLS	eu pot, $LVL $CLS
+ja, już lecę	eu, vin acum
+mamy skład, wchodzimy na $NA	avem echipa, intrăm la $NA
 komplet, idziemy	complet, mergem
+wbijamy, dzięki za zgłoszenia	intrăm, mersi pentru răspunsuri
+pt pełne, wchodzimy	pt plin, intrăm
+ok, skład jest, wchodzimy do $GEN	ok, avem echipa, intrăm în $GEN
 zamykam zapisy, idziemy na $NA	închid înscrierile, mergem în $NA
+dzięki, mamy ekipę na $NA	mersi, avem echipă pentru $NA
 jest ekipa, lecimy	echipa e gata, plecăm
+wchodzimy, kto nie zdążył ten następnym razem	intrăm, cine n-a ajuns, data viitoare
+nikt nie przyszedł, rozwiązuję pt	n-a venit nimeni, desfac pt
+nie zebrało się, może później	nu s-a strâns nimeni, poate mai târziu
+za mało ludzi na $NA, odpuszczam	prea puțini oameni pentru $NA, las-o baltă
+rozwiązuję ekipę, sorki	desfac echipa, scuze
+nic z tego, nie ma chętnych na $NA	nimic, nu sunt voluntari pentru $NA
+dobra, nie ma składu, innym razem	gata, nu avem echipă, altă dată
+$NA odpada, za mało osób	$NA se anulează, prea puțini oameni
+sorki ludzie, nie uzbierałem pt	scuze oameni, n-am strâns pt
+nie ma kompletu, rozwiązuje	nu e complet, desfac
+zrobiliśmy $NA w $TIME min, dzięki ekipa	am făcut $NA în $TIME min, mersi echipă
+gg, zaliczyliśmy $NA	gg, am terminat $NA
 gg wp, $NA za nami ($TIME min)	gg wp, $NA terminat ($TIME min)
+dzięki za $NA, dobra ekipa	mersi pentru $NA, echipă bună
+koniec, $NA przeszliśmy, dzięki wszystkim	gata, am terminat $NA, mersi tuturor
 gg, $TIME minut na $NA	gg, $TIME minute în $NA
+przeszliśmy $NA, dzięki pt	am terminat $NA, mersi pt
 gg ez, $NA w $TIME min	gg ez, $NA în $TIME min
+dobra robota, $NA przeszliśmy	bună treabă, am terminat $NA
+nie daliśmy rady na $NA, następnym razem	n-am reușit la $NA, data viitoare
+wywaliło nas z $GEN, słabo	am fost scoși din $GEN, slab
+$NA nie przeszliśmy, trzeba podexpić	$NA nu l-am terminat, trebuie mai mult exp
+eh, nie dało rady na $NA dzisiaj	eh, n-a mers la $NA azi
+nie wyszło na $NA, sorki ekipa	n-a ieșit la $NA, scuze echipă
+padliśmy na $NA, następnym razem lepiej	am murit la $NA, data viitoare mai bine
 stone dagger	pumnal de piatră
 backup weapon	armă de rezervă
 backup armor	armură de rezervă
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Insulele de pe a
 nie trwa	nu e activ
 {1} przyjmuje zaproszenie do gildii {2}.	{1} acceptă invitația în breasla {2}.
 handlarzu zbrojami	vânzătorul de armuri
+handlarzu zbroją	negustorului de armuri
 sklepie ze zbrojami	magazinul de armuri
+handlarce różności	vânzătoarei de diverse
+sklepie z różnościami	magazinului de diverse
+handlarzu bronią	negustorului de arme
+sklepie z bronią	magazinului de arme
 starszej pani	bătrâna doamnă
 starej kobiecie	bătrâna
+babci od resetów	bunicii de resetări
 przy tobie	lângă tine
 obok ciebie	alături de tine
+koło ciebie	lângă tine
 tam gdzie stoisz	acolo unde stai
 w M1 przy $NPC	în M1 lângă $NPC
 przy $NPC w M1	lângă $NPC în M1
@@ -2915,27 +3091,74 @@ na CH{1}	pe CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	mă adaugi în breaslă?
 przyjmiesz mnie do gildii?	mă primești în breaslă?
+weźmiesz mnie do gildii?	mă iei în breaslă?
 dodasz mnie?	mă adaugi?
 przyjmiesz mnie?	mă primești?
+jest jeszcze miejsce? chętnie dołączę	mai e loc? m-aș alătura cu drag
+mogę do ciebie do gildii?	pot intra în breasla ta?
+szukasz jeszcze? chętnie wbiję do gildii	mai cauți? intru cu drag în breaslă
 dodasz do gildii?	adaugi în breaslă?
+mogę dołączyć?	pot să mă alătur?
 przyjmiecie mnie do gildii?	mă primiți în breaslă?
+chętnie dołączę do gildii, dodasz?	m-aș alătura cu drag breslei, mă adaugi?
+jak co to ja się piszę, dodasz?	dacă vrei eu mă bag, mă adaugi?
 nie mam gildii	n-am breaslă
 szukam gildii	caut breaslă
 jestem bez gildii	sunt fără breaslă
 akurat nie mam gildii	tocmai n-am breaslă
+szukam jakiejś gildii	caut o breaslă
 moja gildia jest martwa	breasla mea e moartă
 w mojej gildii nikogo nie ma	în breasla mea nu e nimeni
 moja gildia nie gra	breasla mea nu joacă
+mam słabą gildię, chcę zmienić	am o breaslă slabă, vreau să schimb
 u mnie w gildii pusto	la mine în breaslă e gol
+przecież nie masz gildii xd	dar n-ai breaslă xd
+a ty masz w ogóle gildię? :D	tu ai măcar o breaslă? :D
+najpierw załóż gildię xd	mai întâi fă-ți o breaslă xd
+do jakiej gildii, przecież nie masz :D	la ce breaslă, doar n-ai :D
 ale ty nie masz gildii xd	dar tu n-ai breaslă xd
+czekam $WHERE, będę tam 5 minut	aștept $WHERE, stau acolo 5 minute
+jestem już $WHERE, zaproś mnie jak będziesz	sunt deja $WHERE, invită-mă când ajungi
+stoję $WHERE, czekam 5 min	stau $WHERE, aștept 5 min
+czekam na ciebie $WHERE, mam jakieś 5 minut	te aștept $WHERE, am vreo 5 minute
 jestem $WHERE, daj zaproszenie do gildii	sunt $WHERE, dă invitație în breaslă
+będę $WHERE przez 5 minut, wpadnij i zaproś	stau $WHERE 5 minute, treci și invită-mă
+czekam $WHERE. 5 minut, potem muszę lecieć	aștept $WHERE. 5 minute, apoi trebuie să plec
+już idę, poczekam $WHERE 5 minut	vin acum, aștept $WHERE 5 minute
+już biegnę, będę czekał $WHERE	alerg acum, aștept $WHERE
+zaraz będę $WHERE, zaproś mnie tam	ajung imediat $WHERE, invită-mă acolo
+lecę, czekam $WHERE 5 min	zbor, aștept $WHERE 5 min
 czekam $WHERE	aștept $WHERE
+stoję $WHERE :)	stau $WHERE :)
+jestem $WHERE, zaproś mnie	sunt $WHERE, invită-mă
+przecież już czekam $WHERE :)	păi deja aștept $WHERE :)
+już tu stoję, $WHERE	stau deja aici, $WHERE
 czekam czekam, $WHERE	aștept aștept, $WHERE
 jestem $WHERE, daj zaproszenie	sunt $WHERE, dă invitația
+jasne, powodzenia z rekrutacją	sigur, succes cu recrutarea
 dobra, nara	bine, pa
+luz, może innym razem	liniște, poate altă dată
 ok, szkoda	ok, păcat
 spoko, powodzenia	ok, baftă
 rozumiem, nara	înțeleg, pa
+dzięki za zaproszenie!	mersi pentru invitație!
+dzięki, jestem :)	mersi, am ajuns :)
+super, dzięki!	super, mersi!
+dzięki za gildię	mersi pentru breaslă
+jestem w gildii, dzięki :)	sunt în breaslă, mersi :)
+dzięx, to do zobaczenia	mersi, ne vedem
+dzięki! jakby co pisz	mersi! dacă ceva scrie-mi
+czekałem 5 minut $WHERE, ale muszę już iść	am așteptat 5 minute $WHERE, dar trebuie să plec
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	n-am mai așteptat invitația, merg mai departe, n-am mai mult timp
+czekałem, ale nikt nie przyszedł. muszę już lecieć	am așteptat, dar n-a venit nimeni. trebuie să plec
+dobra, czekałem, ale już nie mam czasu. nara	gata, am așteptat, dar nu mai am timp. pa
+sorki, czekałem $WHERE, ale muszę już iść	scuze, am așteptat $WHERE, dar trebuie să plec
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	ei bine, am așteptat 5 minute. trebuie să plec, dacă ceva scrie-mi
+czekałem i czekałem, ale muszę już iść. może innym razem	am tot așteptat, dar trebuie să plec. poate altă dată
+nie mam już czasu czekać, lecę. jakby co pisz	nu mai am timp de așteptat, plec. dacă ceva scrie-mi
+sorki, ktoś mnie już wziął do gildii	scuze, m-a luat deja altcineva în breaslă
+sorry, już mam gildię, nieaktualne	scuze, am deja breaslă, nu mai e valabil
+już jestem w innej gildii, sorki	sunt deja în altă breaslă, scuze
 {1}Czekam na zaproszenie do gildii od {2}	{1}Aștept invitația în breaslă de la {2}
 {1}Waiting for {2}'s guild invitation	{1}Aștept invitația în breaslă de la {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Breaslă] Niciun bot al breslei nu venea spre tine.

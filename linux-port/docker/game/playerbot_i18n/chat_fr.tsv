@@ -2661,11 +2661,29 @@ ready timeout	délai de disponibilité dépassé
 accept refused	acceptation refusée
 {1}Czekam na {2} pod wejsciem	{1}J'attends {2} à l'entrée
 {1}Waiting for {2} at the entrance	{1}J'attends {2} à l'entrée
+bibliotekę wiedzy	la Bibliothèque du Savoir
+wieżę demonów	la Tour des Démons
+wieży demonów	de la Tour des Démons
+wzgórze wukonga	la Colline de Wukong
+wzgórza wukonga	de la Colline de Wukong
+czyściec ognia	le Purgatoire de Feu
+czyśćca ognia	du Purgatoire de Feu
 ruiny skorpiona	ruines du scorpion
 ruin skorpiona	ruines du scorpion
+katakumby diabła	les Catacombes du Diable
+lodową krainę	le Pays de Glace
 lodowej krainy	terre de glace
+leża smoka	le Repaire du Dragon
+starożytną dżunglę	la Jungle Ancienne
 ruiny atlantydy	ruines d'atlantide
 ruin atlantydy	ruines d'atlantide
+łatwe małpy	les singes faciles
+dung małp	donjon des singes
+lochu małp	du donjon des singes
+średnie małpy	les singes moyens
+trudne małpy	les singes difficiles
+loch pająków	donjon des araignées
+lochu pająków	du donjon des araignées
 wieza demonow	tour des démons
 jak najbardziej	absolument
 pewnie ze	bien sûr
@@ -2708,22 +2726,30 @@ wojownik body	guerrier body
 woj body	war body
 wojo body	gue body
 body woj	body war
+wojownik ciało	guerrier corps
 wojownik na body	guerrier en body
 warrior body	warrior body
 wojownik mental	guerrier mental
 woj mental	war mental
 wojo mental	gue mental
 mental woj	mental war
+wojownik umysł	guerrier mental
 wojownik na mentalu	guerrier en mental
 ninja sztylet	ninja dague
 ninja sztylety	ninja dagues
 ninja dagger	ninja dagger
 ninja skryto	ninja furtif
 ninja na sztyletach	ninja en dague
+ninja łuk	ninja arc
+ninja łucznik	ninja archer
+ninja z łukiem	ninja à l'arc
 ninja archer	ninja archer
+łuk ninja	arc ninja
 sura wp	sura am
+sura broń	sura arme
 surka wp	sura arme magique
 wp sura	am sura
+sura magiczna broń	sura arme magique
 sura na wp	sura en am
 sura bm	sura mn
 sura czarna magia	sura magie noire
@@ -2743,6 +2769,7 @@ szamanka heal	chamane heal
 szaman od leczenia	chaman en soin
 heal szaman	heal chaman
 szaman lecz	chaman soigneur
+Cześć $NICK	Salut $NICK
 Siema $NICK	Slt $NICK
 Hej $NICK	Salut $NICK
 Elo $NICK	Cc $NICK
@@ -2758,62 +2785,204 @@ mam $LVL poziom i jestem $CLS	je suis niveau $LVL et $CLS
 $CLS $LVL	$CLS $LVL
 lvl $LVL, $CLS	lvl $LVL, $CLS
 jestem $CLS na $LVL lvl	je suis $CLS au $LVL lvl
+mogę iść z tobą	je peux venir avec toi
+mogę iść na $NA	je peux venir pour $NA
+chętnie pójdę	avec plaisir
+ja się piszę	je suis partant
+piszę się na $NA	je suis partant pour $NA
+mogę się dołączyć	je peux me joindre
+weź mnie	prends-moi
+wbiję z tobą	je viens avec toi
+też chciałem iść na $NA	je voulais aussi faire $NA
+szukasz jeszcze kogoś? ja mogę	tu cherches encore quelqu'un ? moi je peux
+pomogę ci na $NA	je t'aide pour $NA
+akurat nic nie robię, mogę iść	je fais rien là, je peux venir
+mam czas, mogę iść	j'ai le temps, je peux venir
+jestem chętny	je suis motivé
+idę z tobą jak chcesz	je viens avec toi si tu veux
+mogę wbić na $NA	je peux me joindre pour $NA
+chętnie wpadnę na $NA	avec plaisir je passe pour $NA
+mogę przyjść?	je peux venir ?
+to jak, przyjść pod wejście?	alors, je viens devant l'entrée ?
 co ty na to?	t'en dis quoi ?
+lecieć pod wejście?	je fonce à l'entrée ?
+weźmiesz mnie?	tu me prends ?
+mam przyjść?	je dois venir ?
+przyjść pod wejście do $GEN?	je viens à l'entrée de $GEN ?
+mogę wpaść?	je peux passer ?
 $G, na jaki dung idziesz? $S	$G, tu vas sur quel donjon ? $S
+a gdzie dokładnie? mogę iść, $S	et c'est où exactement ? je peux venir, $S
+$G, mogę iść, tylko na jaki dung?	$G, je peux venir, mais quel donjon ?
+na co idziesz? $S, mogę się dołączyć	tu fais quoi ? $S, je peux me joindre
 jaki dung? jak co to $S	quel donjon ? au cas où $S
+$S, ja chętnie, tylko powiedz gdzie	$S, moi je veux bien, dis-moi juste où
 $G, a jaki dung? $S	$G, quel donjon ? $S
+gdzie idziesz? mogę z tobą, $S	tu vas où ? je peux venir avec toi, $S
 na jaki loch? $S, mam czas	quel donjon ? $S, j'ai le temps
+$NA? spoko, mogę iść. przyjść?	$NA ? ok, je peux venir. je viens ?
+ok, $NA mi pasuje. przyjść pod wejście?	ok, $NA me va. je viens à l'entrée ?
+dobra, na $NA mogę. lecieć?	ok, pour $NA je peux. j'y vais ?
+$NA? jasne, wbić?	$NA ? carrément, je rentre ?
+git, $NA to dobry pomysł. mam przyjść?	nickel, $NA c'est une bonne idée. je viens ?
+spoko, na $NA pójdę. dawać?	cool, je viens pour $NA. on y va ?
+na $NA mam za mały lvl, sorki	j'ai un lvl trop bas pour $NA, désolé
 $NA? za wysoko dla mnie, mam dopiero $LVL	$NA ? trop haut pour moi, je suis que $LVL
+ehh na $NA jeszcze za słaby jestem, sorki	ehh je suis encore trop faible pour $NA, désolé
+tam mnie zabiją xd mam $LVL, sorki	là-bas je vais me faire tuer xd j'ai $LVL, désolé
+na $NA to ja już za wysoki lvl xd sorki	pour $NA j'ai déjà un lvl trop haut xd désolé
 $NA to dla mnie za nisko, mam $LVL	$NA c'est trop bas pour moi, je suis $LVL
+tam nic już dla mnie nie ma, mam $LVL, sorki	là-bas y a plus rien pour moi, j'ai $LVL, désolé
+tam nie dam rady dotrzeć, sorki	j'arrive pas à y aller, désolé
+tam nie wbiję, sorki	j'y rentre pas, désolé
+tam nie mogę iść, sorki	je peux pas y aller, désolé
 ale na jaki dung?	mais quel donjon ?
 spoko, tylko gdzie? na jaki dung?	ok, mais où ? quel donjon ?
 ok, ale gdzie idziemy?	ok, mais on va où ?
 dobra, a jaki loch?	ok, et quel donjon ?
 no ok, ale na co? :D	bon ok, mais pour quoi ? :D
+Czekam pod wejściem, będę tutaj 5 minut	J'attends devant l'entrée, je serai là 5 minutes
+jestem już pod wejściem do $GEN, czekam 5 min	je suis déjà devant l'entrée de $GEN, j'attends 5 min
+stoję przy wejściu, daj pt jak będziesz	je suis à l'entrée, invite-moi en groupe quand tu veux
+jestem na miejscu, poczekam jakieś 5 minut	je suis arrivé, j'attends environ 5 minutes
+już jestem pod wejściem, zaproś mnie do grupy	je suis déjà devant l'entrée, invite-moi dans le groupe
+czekam przy wejściu do $GEN, mam 5 min	j'attends à l'entrée de $GEN, j'ai 5 min
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	je suis devant l'entrée de $GEN, invite-moi en groupe, j'attends 5 minutes
+dotarłem, czekam pod wejściem jakieś 5 minut	je suis arrivé, j'attends devant l'entrée environ 5 minutes
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	je suis devant l'entrée de $GEN. j'attends 5 minutes, après je me barre
+na miejscu :) zaproś do pt, będę tu 5 min	sur place :) invite-moi en groupe, je serai là 5 min
+jestem przy wejściu, daj pt. czekam 5 minut	je suis à l'entrée, invite-moi. j'attends 5 minutes
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	je suis déjà devant l'entrée de $GEN, je t'attends 5 minutes environ
+już idę pod wejście, poczekam tam 5 minut	j'arrive devant l'entrée, j'attends 5 minutes là-bas
+lecę pod wejście do $GEN, będę czekał 5 min	je fonce à l'entrée de $GEN, j'attendrai 5 min
+idę pod wejście, zaproś do pt jak będziesz	j'arrive à l'entrée, invite-moi en groupe quand tu es là
+zaraz będę pod wejściem, poczekam 5 minut	je suis bientôt devant l'entrée, j'attends 5 minutes
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	je cours à l'entrée de $GEN, j'attendrai là-bas 5 min environ
+przecież już czekam pod wejściem :)	mais j'attends déjà devant l'entrée :)
+już tu stoję, zaproś do pt	je suis déjà là, invite-moi en groupe
+jestem pod wejściem do $GEN, czekam na ciebie	je suis devant l'entrée de $GEN, je t'attends
 czekam czekam, daj pt	j'attends j'attends, invite en grp
+no jestem już, zaproś mnie	bah je suis déjà là, invite-moi
+kurde, nie dam rady teraz przyjść, sorki	zut, je peux pas venir maintenant, désolé
+sorki, coś mi wypadło, nie przyjdę	désolé, un truc m'est tombé dessus, je viens pas
+ehh nie mogę się teraz ruszyć, sorry	ehh je peux pas bouger là, désolé
 jednak nie dam rady, sorki :(	finalement je peux pas, désolé :(
+nie wyjdzie, sorki, może innym razem	ça va pas le faire, désolé, peut-être une autre fois
+sorki, już jestem zajęty, nie dam rady	désolé, je suis déjà occupé, je peux pas
+eh, już gdzieś indziej lecę, sorki	bah, je vais déjà ailleurs, désolé
+za późno, już robię coś innego, sorki	trop tard, je fais déjà autre chose, désolé
+sorry, już nieaktualne, zajęłem się czymś innym	désolé, c'est plus d'actualité, je me suis mis à autre chose
 ok, spoko	ok, tranquille
 jasne, powodzenia	bien sûr, bonne chance
 dobra, to nara	ok, à plus
+ok, miłego dunga	ok, bon donjon
 luz, gl	tranquille, gl
+rozumiem, może następnym razem	je comprends, peut-être la prochaine fois
 spoko, powodzenia :)	ok, bonne chance :)
 ok, gl	ok, gl
 dobra, to innym razem	ok, une autre fois
 ok to nara	ok alors à plus
 spoko, udanego dropu	ok, bon drop
+jasne, baw się dobrze	ok, amuse-toi bien
 okej, powodzenia na $NA	ok, bonne chance dans $NA
+ok, to lecę dalej	ok, alors je continue
+dobra, wracam expić	bon, je retourne exp
 spoko, to spadam	ok, je file
 ok, nara :)	ok, à plus :)
 jasne, to wracam do swoich spraw	bien sûr, je retourne à mes affaires
+szkoda, no to lecę	dommage, bon ben j'y vais
 dobra, jakby co pisz	ok, au cas où écris
+nie doczekałem się, lecę dalej	j'ai pas eu de nouvelles, je continue
+czekałem 5 minut, nikt nie przyszedł, wracam expić	j'ai attendu 5 minutes, personne est venu, je retourne exp
+dobra, nie ma cię, to spadam	bon, t'es pas là, je me barre
+ehh nie doczekałem się, nara	ehh j'ai pas eu de réponse, à plus
+5 minut minęło, lecę dalej, jakby co pisz	5 minutes sont passées, je continue, écris-moi si besoin
+nie przyszedłeś, więc wracam na exp	t'es pas venu, donc je retourne exp
+no nic, nie doczekałem się. powodzenia	bon ben, pas de réponse. bonne chance
+muszę lecieć, czekałem dość długo	je dois y aller, j'ai assez attendu
 nikogo nie ma, wracam do swoich spraw	y a personne, je retourne à mes affaires
+czekałem pod wejściem do $GEN, ale nic. lecę	j'ai attendu devant l'entrée de $GEN, mais rien. j'y vais
+dzięki za pt, prowadź	merci pour le groupe, guide-nous
 ok jestem w pt, idziemy	ok je suis dans le grp, on y va
+dzięki, to lecimy	merci, alors on y va
 git, idziemy	nickel, on y va
+jestem, prowadź	je suis là, guide-nous
 ok, wchodzimy?	ok, on entre ?
+sorki, musiałem odejść, coś mi wypadło	désolé, j'ai dû partir, un truc m'est tombé dessus
+sorry, muszę lecieć, pilna sprawa	désolé, je dois y aller, urgence
+wybacz, musiałem się zwinąć, może innym razem	excuse-moi, j'ai dû filer, peut-être une autre fois
 mt2009_dgrun	-
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	cherche groupe pour $NA lvl $MIN-$MAX, qui est partant ?
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	je monte une équipe pour $NA, qui veut ? $MIN-$MAX
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	grp pour $NA, cherche encore $NEED, lvl $MIN+
+kto na $NA? zbieram party $MIN-$MAX, pisać	qui pour $NA ? je monte un groupe $MIN-$MAX, écrivez-moi
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED pour $NA ($MIN-$MAX lvl)
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	je vais à $NA, il manque encore du monde, $MIN-$MAX
+robimy $NA? zbieram ekipę, wejście za 2 min	on fait $NA ? je monte l'équipe, entrée dans 2 min
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - je monte un grp, ceux qui sont $MIN-$MAX écrivez
 szukam ludzi na $NA, jestem $CLS $LVL	cherche du monde pour $NA, je suis $CLS $LVL
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	on va dans $NA, qui vient ? lvl $MIN-$MAX
+ekipa na $NA, zbiórka pod wejściem do $GEN	équipe pour $NA, rdv devant l'entrée de $GEN
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	quelqu'un de partant pour $NA ? $MIN-$MAX, on rentre bientôt
+zbieram skład na $NA, wolnych miejsc: $NEED	je monte une compo pour $NA, places libres : $NEED
+pt na $NA $MIN-$MAX, wołam chętnych	groupe pour $NA $MIN-$MAX, j'appelle les motivés
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	LF groupe pour $NA, lvl $MIN-$MAX, rdv devant l'entrée
 szukam jeszcze $NEED do pt na $NA, kto wbija?	cherche encore $NEED pour le grp de $NA, qui vient ?
 $NA kto? $MIN-$MAX lvl, zbieram	$NA qui ? $MIN-$MAX lvl, je monte le grp
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	je fais $NA avec l'équipe, il reste des places ($MIN-$MAX)
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	il me faut un chaman pour $NA, les autres sont les bienvenus aussi ($MIN-$MAX)
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	je monte un grp pour $NA, cherche chaman et dps, $MIN-$MAX
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	$NA - il manque un chaman et $NEED dps, lvl $MIN+
+ja idę, $LVL $CLS	je viens, $LVL $CLS
 jestem, $CLS $LVL	présent, $CLS $LVL
+mogę iść	je peux venir
 zapisz mnie	inscris-moi
+lecę pod wejście	je fonce à l'entrée
 ja, $LVL lvl	moi, $LVL lvl
+dawaj, idę	go, je viens
 ja ja	moi moi
+piszę się	je suis partant
 ja na $NA	moi pour $NA
+jestem chętny, $CLS	je suis motivé, $CLS
 ja, $CLS	moi, $CLS
+idę z wami	je viens avec vous
+biorę się, $LVL	je prends, $LVL
 ja, czekajcie	moi, attendez
 o, ja wbijam	oh, je viens
+ja mogę, $LVL $CLS	moi je peux, $LVL $CLS
+ja, już lecę	moi, j'arrive
+mamy skład, wchodzimy na $NA	on a l'équipe, on rentre pour $NA
 komplet, idziemy	complet, on y va
+wbijamy, dzięki za zgłoszenia	on y va, merci pour vos réponses
+pt pełne, wchodzimy	groupe complet, on rentre
+ok, skład jest, wchodzimy do $GEN	ok, l'équipe est là, on entre dans $GEN
 zamykam zapisy, idziemy na $NA	inscriptions closes, on va dans $NA
+dzięki, mamy ekipę na $NA	merci, on a l'équipe pour $NA
 jest ekipa, lecimy	l'équipe est prête, on fonce
+wchodzimy, kto nie zdążył ten następnym razem	on entre, ceux qui sont pas là seront pris la prochaine fois
+nikt nie przyszedł, rozwiązuję pt	personne est venu, je dissous le groupe
+nie zebrało się, może później	ça s'est pas fait, peut-être plus tard
+za mało ludzi na $NA, odpuszczam	pas assez de monde pour $NA, je laisse tomber
+rozwiązuję ekipę, sorki	je dissous l'équipe, désolé
+nic z tego, nie ma chętnych na $NA	rien à faire, personne pour $NA
+dobra, nie ma składu, innym razem	bon, pas d'équipe, une autre fois
+$NA odpada, za mało osób	$NA tombe à l'eau, pas assez de monde
+sorki ludzie, nie uzbierałem pt	désolé les gars, j'ai pas réussi à monter le groupe
+nie ma kompletu, rozwiązuje	c'est pas complet, je dissous
+zrobiliśmy $NA w $TIME min, dzięki ekipa	on a fait $NA en $TIME min, merci l'équipe
+gg, zaliczyliśmy $NA	gg, on a fini $NA
 gg wp, $NA za nami ($TIME min)	gg wp, $NA terminé ($TIME min)
+dzięki za $NA, dobra ekipa	merci pour $NA, bonne équipe
+koniec, $NA przeszliśmy, dzięki wszystkim	fini, on a fait $NA, merci à tous
 gg, $TIME minut na $NA	gg, $TIME minutes pour $NA
+przeszliśmy $NA, dzięki pt	on a fait $NA, merci le groupe
 gg ez, $NA w $TIME min	gg ez, $NA en $TIME min
+dobra robota, $NA przeszliśmy	bien joué, on a fait $NA
+nie daliśmy rady na $NA, następnym razem	on a pas réussi $NA, la prochaine fois
+wywaliło nas z $GEN, słabo	on s'est fait éjecter de $GEN, nul
+$NA nie przeszliśmy, trzeba podexpić	on a pas fini $NA, faut up un peu
+eh, nie dało rady na $NA dzisiaj	eh, on a pas réussi $NA aujourd'hui
+nie wyszło na $NA, sorki ekipa	raté pour $NA, désolé l'équipe
+padliśmy na $NA, następnym razem lepiej	on est morts à $NA, la prochaine fois sera mieux
 stone dagger	dague de pierre
 backup weapon	arme de secours
 backup armor	armure de secours
@@ -2900,11 +3069,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	Îles sur ce cœ
 nie trwa	pas en cours
 {1} przyjmuje zaproszenie do gildii {2}.	{1} accepte l'invitation dans la guilde {2}.
 handlarzu zbrojami	l'armurier
+handlarzu zbroją	chez le marchand d'armures
 sklepie ze zbrojami	la boutique d'armures
+handlarce różności	chez la marchande de bric-à-brac
+sklepie z różnościami	à la boutique de bric-à-brac
+handlarzu bronią	chez le marchand d'armes
+sklepie z bronią	à la boutique d'armes
 starszej pani	la vieille dame
 starej kobiecie	la vieille femme
+babci od resetów	chez la mamie des resets
 przy tobie	près de toi
 obok ciebie	à côté de toi
+koło ciebie	près de toi
 tam gdzie stoisz	là où t'es
 w M1 przy $NPC	en M1 près de $NPC
 przy $NPC w M1	près de $NPC en M1
@@ -2915,27 +3091,74 @@ na CH{1}	sur CH{1}
 (CH{1})	(CH{1})
 dodasz mnie do gildii?	tu m'ajoutes à la guilde ?
 przyjmiesz mnie do gildii?	tu me prends dans la guilde ?
+weźmiesz mnie do gildii?	tu me prends dans la guilde ?
 dodasz mnie?	tu m'ajoutes ?
 przyjmiesz mnie?	tu me prends ?
+jest jeszcze miejsce? chętnie dołączę	il reste de la place ? je rejoins avec plaisir
+mogę do ciebie do gildii?	je peux rejoindre ta guilde ?
+szukasz jeszcze? chętnie wbiję do gildii	tu cherches encore ? je rejoins la guilde avec plaisir
 dodasz do gildii?	ajout à la guilde ?
+mogę dołączyć?	je peux rejoindre ?
 przyjmiecie mnie do gildii?	vous me prenez dans la guilde ?
+chętnie dołączę do gildii, dodasz?	je rejoins ta guilde avec plaisir, tu m'ajoutes ?
+jak co to ja się piszę, dodasz?	si besoin je suis partant, tu m'ajoutes ?
 nie mam gildii	j'ai pas de guilde
 szukam gildii	cherche guilde
 jestem bez gildii	je suis sans guilde
 akurat nie mam gildii	j'ai pas de guilde en ce moment
+szukam jakiejś gildii	je cherche une guilde
 moja gildia jest martwa	ma guilde est morte
 w mojej gildii nikogo nie ma	y a personne dans ma guilde
 moja gildia nie gra	ma guilde joue pas
+mam słabą gildię, chcę zmienić	ma guilde est nulle, je veux changer
 u mnie w gildii pusto	ma guilde est vide
+przecież nie masz gildii xd	mais t'as pas de guilde xd
+a ty masz w ogóle gildię? :D	t'as même une guilde ? :D
+najpierw załóż gildię xd	crée d'abord une guilde xd
+do jakiej gildii, przecież nie masz :D	quelle guilde, t'en as pas :D
 ale ty nie masz gildii xd	mais t'as pas de guilde xd
+czekam $WHERE, będę tam 5 minut	j'attends $WHERE, je serai là 5 minutes
+jestem już $WHERE, zaproś mnie jak będziesz	je suis déjà $WHERE, invite-moi quand tu es là
+stoję $WHERE, czekam 5 min	je suis $WHERE, j'attends 5 min
+czekam na ciebie $WHERE, mam jakieś 5 minut	je t'attends $WHERE, j'ai environ 5 minutes
 jestem $WHERE, daj zaproszenie do gildii	je suis $WHERE, envoie l'invitation de guilde
+będę $WHERE przez 5 minut, wpadnij i zaproś	je serai $WHERE pendant 5 minutes, passe et invite-moi
+czekam $WHERE. 5 minut, potem muszę lecieć	j'attends $WHERE. 5 minutes, après je dois y aller
+już idę, poczekam $WHERE 5 minut	j'arrive, j'attends $WHERE 5 minutes
+już biegnę, będę czekał $WHERE	j'arrive en courant, j'attendrai $WHERE
+zaraz będę $WHERE, zaproś mnie tam	j'arrive bientôt $WHERE, invite-moi là-bas
+lecę, czekam $WHERE 5 min	j'arrive, j'attends $WHERE 5 min
 czekam $WHERE	j'attends $WHERE
+stoję $WHERE :)	je suis $WHERE :)
+jestem $WHERE, zaproś mnie	je suis $WHERE, invite-moi
+przecież już czekam $WHERE :)	mais j'attends déjà $WHERE :)
+już tu stoję, $WHERE	je suis déjà là, $WHERE
 czekam czekam, $WHERE	j'attends j'attends, $WHERE
 jestem $WHERE, daj zaproszenie	je suis $WHERE, envoie l'invitation
+jasne, powodzenia z rekrutacją	ok, bon courage pour le recrutement
 dobra, nara	ok, à plus
+luz, może innym razem	pas de souci, peut-être une autre fois
 ok, szkoda	ok, dommage
 spoko, powodzenia	ok, bonne chance
 rozumiem, nara	je comprends, à plus
+dzięki za zaproszenie!	merci pour l'invitation !
+dzięki, jestem :)	merci, je suis là :)
+super, dzięki!	super, merci !
+dzięki za gildię	merci pour la guilde
+jestem w gildii, dzięki :)	je suis dans la guilde, merci :)
+dzięx, to do zobaczenia	merci, à plus
+dzięki! jakby co pisz	merci ! écris-moi si besoin
+czekałem 5 minut $WHERE, ale muszę już iść	j'ai attendu 5 minutes $WHERE, mais je dois y aller
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	j'ai pas reçu d'invitation, je continue, j'ai plus le temps
+czekałem, ale nikt nie przyszedł. muszę już lecieć	j'ai attendu, mais personne est venu. je dois y aller
+dobra, czekałem, ale już nie mam czasu. nara	bon, j'ai attendu, mais j'ai plus le temps. à plus
+sorki, czekałem $WHERE, ale muszę już iść	désolé, j'ai attendu $WHERE, mais je dois y aller
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	bon ben, j'ai attendu 5 minutes. je dois y aller, écris-moi si besoin
+czekałem i czekałem, ale muszę już iść. może innym razem	j'ai attendu et attendu, mais je dois y aller. peut-être une autre fois
+nie mam już czasu czekać, lecę. jakby co pisz	j'ai plus le temps d'attendre, j'y vais. écris-moi si besoin
+sorki, ktoś mnie już wziął do gildii	désolé, quelqu'un m'a déjà pris dans sa guilde
+sorry, już mam gildię, nieaktualne	désolé, j'ai déjà une guilde, c'est plus d'actualité
+już jestem w innej gildii, sorki	je suis déjà dans une autre guilde, désolé
 {1}Czekam na zaproszenie do gildii od {2}	{1}J'attends l'invitation de guilde de {2}
 {1}Waiting for {2}'s guild invitation	{1}J'attends l'invitation de guilde de {2}
 [Gildia] Zaden bot gildii nie szedl do ciebie.	[Guilde] Aucun bot de guilde ne venait vers toi.

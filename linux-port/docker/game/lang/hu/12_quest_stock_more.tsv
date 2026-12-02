@@ -1,0 +1,949 @@
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>hu (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
+ Wymagane Punkty Rangi: %d	 Szükséges rangpontok: %d
+ Wymagane Punkty Rangi: %d -> %d	 Szükséges rangpontok: %d -> %d
+%d dni i %d godzin	%d nap és %d óra
+%d dni, %d godzin i %d minut	%d nap, %d óra és %d perc
+%s[ENTER]Mam Kawał Lodu na Bingsu dla Taurean.[ENTER]Zanieś go do Octavio. 	%s[ENTER]Megvan a jégtömb Taurean Bingsujához.[ENTER]Vidd el Octaviónak. 
+* Czujesz się obserwowany. *	* Úgy érzed, figyelnek. *
+* Ktoś inny rozpoczął tę misję. Zaczekaj. *	* Valaki más már elkezdte ezt a küldetést. Várj egy kicsit. *
+** Uriel łączy składniki, tworząc amulet. **	** Uriel összekeveri a hozzávalókat, és elkészíti az amulettet. **
+- %s (pozostało %d z %d)	- %s (hátra van: %d / %d)
+- 5 szt. Materiał Rzemieślniczy (zdobędziesz od Dozorcy)	- 5 db Kézműves anyag (a Raktárostól kaphatod)
+- Czas na wykonanie zadania: 10 minut[ENTER]- Do docelowego miejsca musisz dotrzeć pieszo	- A feladat teljesítésének ideje: 10 perc[ENTER]- A célhoz gyalog kell eljutnod
+- Doświadczenie: %d%% wymaganego doś. na poziomie %d.	- Tapasztalat: a %d. szinthez szükséges EXP %d%%-a.
+- Medal Konny	- Lovas érem
+- Octavio da ci skórę, jeśli mu przyniesiesz[ENTER]żółć z niedźwiedzi. 	- Octavio bőrt ad neked, ha epét hozol neki[ENTER]a medvéktől. 
+- Przedmiot: %s	- Tárgy: %s
+- Uriel da Ci Rudę Żelaza, jeśli przyniesiesz mu[ENTER]Książkę od Dzikich Psów. 	- Uriel vasércet ad neked, ha elhozod neki[ENTER]a könyvet a vad kutyáktól. 
+- Yonah da ci węgiel, jeśli przyniesiesz mu glinę.[ENTER]Musisz zapolować za to na Czerwone Dziki. 	- Yonah szenet ad neked, ha agyagot hozol neki.[ENTER]Ehhez vörös vaddisznókra kell vadásznod. 
+... porażka? Nie, wie wierzę. Nie poddawaj się[ENTER]tak szybko. Spróbuj ponownie, a tym razem na[ENTER]pewno sobie z nim poradzisz! 	... kudarc? Nem, nem hiszem. Ne add fel[ENTER]ilyen gyorsan. Próbáld újra, és most[ENTER]biztosan legyőzöd! 
+1 poziom - Zwykły Koń 	1. szint - Közönséges ló 
+11 poziom - Koń Bojowy	11. szint - Harci ló
+21 poziom - Koń Militarny	21. szint - Katonai ló
+@Kupie/Sprzedam FMS	@Veszek/Eladok FMS
+A niech to, coś poszło nie tak.[ENTER]Wybacz, poziom kilofu został zredukowany, a punkty wyzerowane. Przepraszam... 	Jaj, ezt elrontottuk.[ENTER]Bocsáss meg, a csákány szintje csökkent, a pontjai pedig nullázódtak. Sajnálom... 
+A teraz znikaj stąd! Muszę oczyścić Futra. 	Most pedig tűnj el innen! Meg kell tisztítanom a szőrméket. 
+A więc chcesz Kulę Polimorfii? Aby wykonać kulę,[ENTER]potrzebuję 150 000 Yang oraz %s szt.[ENTER]następujących materiałów: 	Szóval egy Polimorf gömböt szeretnél? A gömb[ENTER]elkészítéséhez 150 000 Yang és %s db[ENTER]a következő anyagból kell: 
+A więc, nie byli w stanie osiągnąć celu w Smoczej[ENTER]Dolinie. Hm... Pustynia Yongbi? Zazwyczaj trudno[ENTER]spotkać tam jakichś ludzi, a wiele obszarów w[ENTER]tamtej okolicy nie zostało jeszcze przebadanych.[ENTER]Jednak to bardzo skomplikowane. Gdzie dokładnie[ENTER]jest obszar, o którym oni mówią? Zgaduję, że[ENTER]chodzi o Loch Małp Jungsun Dong. To głęboka[ENTER]jaskinia, w której na pewno można zgromadzić[ENTER]bardzo dużo negatywnej energii. 	Tehát nem tudták elérni a céljukat a Sárkányvölgyben.[ENTER]Hm... a Yongbi-sivatag? Ott általában alig[ENTER]találkozni emberekkel, és a környék sok része[ENTER]még fel sem van térképezve.[ENTER]De ez nagyon bonyolult. Pontosan hol van az a[ENTER]terület, amelyről beszélnek? Gyanítom, hogy[ENTER]a Jungsun Dong majomtanyáról van szó. Mély[ENTER]barlang, ahol biztosan rengeteg negatív energia[ENTER]gyűlhetett össze. 
+Aaa, świetnie! Udało ci się znaleźć dziesięć[ENTER]Odłamków Smoczego Kamienia. Poczekaj chwilkę.[ENTER]...[ENTER]Udało się! Niesamowite... w wyniku transmutacji[ENTER]powstało Cor Draconis, kryształowe smocze serce,[ENTER]które otula smoczy kamień.[ENTER]Musisz wpierw rozbić, aby się przekonać, jaki[ENTER]znajduje się w środku kamień. Natychmiast[ENTER]zostanie on dodany do ekwipunku alchemii Smoczych[ENTER]Kamieni.[ENTER]Pamiętaj, że Smocze Kamienie można uszlachetniać. 	Aha, remek! Sikerült megtalálnod tíz[ENTER]Sárkánykő-szilánkot. Várj egy kicsit.[ENTER]...[ENTER]Sikerült! Hihetetlen... az átalakítás során[ENTER]létrejött a Cor Draconis, a kristályos sárkányszív,[ENTER]amely körbeöleli a sárkánykövet.[ENTER]Először össze kell törnöd, hogy kiderüljön,[ENTER]milyen kő van benne. Azonnal bekerül a[ENTER]sárkánykő-alkímia felszerelésébe.[ENTER]Ne feledd, hogy a sárkánykövek[ENTER]csiszolhatók. 
+Aby przedłużyć czas trwania tej mikstury o %d%%, będę potrzebował %d szt. Magicznego Pyłu oraz %s Yang. Czy zgadzasz się na to?	Hogy ennek az elixírnek a hatását %d%%-kal meghosszabbítsam, %d db Varázsport és %s Yangot kérek. Belemész?
+Aby przerwać klątwę Małp, musisz zjeść Zioło z Lochu Małp.	A majomátok megtöréséhez meg kell enned a Majomtanya füvét.
+Aby trenować, udaj się do stajennego w %s (M1). 	Az edzéshez menj a lovászhoz itt: %s (M1). 
+Aby wykupić tą działkę, poziom gildii musi[ENTER]wynosić powyżej %s.[ENTER]Cena wynosi %s Yang.	A telek megvásárlásához a céh szintjének[ENTER]%s fölött kell lennie.[ENTER]Az ára %s Yang.
+Aby wytwarzać mikstury będziesz potrzebował odpowiednich składników. Listę składników poznasz kiedy przeczytasz recepturę.	Az elixírek készítéséhez megfelelő hozzávalókra lesz szükséged. A hozzávalók listáját a recept elolvasása után ismerheted meg.
+Aby łowić potrzebujesz przede wszystkim wędki. Poza wędką potrzebna będzie przynęta. Im lepsza przynęta tym cenniejsze ryby możesz wyłowić.	A horgászathoz mindenekelőtt horgászbot kell. A boton kívül csalira is szükséged lesz. Minél jobb a csali, annál értékesebb halakat foghatsz.
+Ach so Gute Arbeit Dank dir konnten wir es so weit bringen Ich habe bereits mit Yon I Walker 20380 gesprochen und überlegt was wir nun tun können Meine Männer werden weiterhin die Lage beobachten und wir werden ach anderen Methoden suchen wie wir die Verbannung vollziehen können Wenn wir eine perfekte Methoe gefunden haben den Rotdrachen zu verbannen werde ich nach dir rufen lassen Gute Arbeit 	Á, szép munka. Neked köszönhetően idáig jutottunk. Már beszéltem Yon I Walkerrel (20380), és átgondoltuk, mit tehetünk most. Az embereim továbbra is figyelik a helyzetet, és más módszereket is keresünk a száműzés végrehajtására. Ha megtaláltuk a tökéletes módszert a Vörös Sárkány száműzésére, magamhoz hívatlak. Szép munka. 
+Ach tak. Skoro nie mogą złożyć w ofierze ludzi,[ENTER]zdecydowali się użyć Wężowych Wojowników. Nie[ENTER]mogę powiedzieć, żeby podobał mi się ten nowy[ENTER]sposób myślenia. Źle to się może skończyć...[ENTER]Mimo to musimy podążać za ich śladem. Udaj się do[ENTER]Pustyni i zabij tam parę Wężowych Mieczników oraz[ENTER]Wężowych Łuczników. Kto wie, co jeszcze tam[ENTER]znajdziemy. A propos znalezienia: w tej sakiewce[ENTER]znajdziesz swoje wynagrodzenie! 	Á, értem. Ha nem áldozhatnak embereket,[ENTER]úgy döntöttek, hogy Kígyóharcosokat használnak.[ENTER]Nem mondhatom, hogy tetszik ez az új[ENTER]gondolkodásmód. Rosszul végződhet...[ENTER]Mégis követnünk kell a nyomukat. Menj a[ENTER]sivatagba, és ölj meg néhány Kígyókardforgatót és[ENTER]Kígyóíjászt. Ki tudja, mi mást találunk még ott.[ENTER]Ha már találásról beszélünk: ebben a zacskóban[ENTER]ott van a jutalmad! 
+Ach, Kapitan nie da ci nagrody? To nie moja[ENTER]sprawa. A jeśli spróbujesz mnie zdradzić, to[ENTER]możesz zapomnieć o Futrach. Nigdy nie dostaniesz[ENTER]je w swoje ręce! 	Á, a Kapitány nem ad jutalmat? Nem az én[ENTER]dolgom. És ha megpróbálsz elárulni, akkor[ENTER]felejtsd el a szőrméket. Soha nem kerülnek a[ENTER]kezedbe! 
+Ach, ten poczciwy Yonah. Martwi się o swoją[ENTER]porcelanę i podejrzewa dzieciaki z wioski. Winne[ENTER]są jednak Kamienie Metin, odkąd zatruły nasz kraj[ENTER]nie są nasze surowce takie jak dawniej. Nawet[ENTER]porcelana stała się bardziej krucha. Jednak Yonah[ENTER]nie chce o tym słyszeć... 	Ó, az a jó öreg Yonah. Aggódik a porcelánjáért,[ENTER]és a falu gyerekeit gyanúsítja. A Metinkövek[ENTER]a hibásak, mióta megmérgezték az országunkat,[ENTER]már nem olyanok a nyersanyagaink, mint régen. Még[ENTER]a porcelán is törékenyebb lett. De Yonah[ENTER]hallani sem akar erről... 
+Agent Lądowy: 	Szárazföldi ügynök: 
+Ah so wie ich es erwartet hatte Das ist höchst bemerkenswert Ich werde dieses Papier etwas näher untersuchen Ruhe dich solange aus 	Aha, ahogy vártam. Ez rendkívül figyelemre méltó. Alaposabban megvizsgálom ezt a papírt. Addig pihenj egy kicsit. 
+Ah willkommen Du hast das Reine Lumen bei dir Phantastisch 	Á, üdv. Nálad van a Tiszta Lumen. Fantasztikus. 
+Ah! Bym zapomniał, mam dla Ciebie mały prezent.	Ah! Majdnem elfelejtettem, van egy kis ajándékom számodra.
+Ah, doskonały okaz. Jeszcze tylko %s sztuk! 	Ah, kiváló példány. Már csak %s darab kell! 
+Aha... Pieczęć Wielkich Smoków. Wydaje mi się, że[ENTER]twierdza, którą odkryliśmy jest legendarną[ENTER]Twierdzą Czerwonego Smoka! Podobno uwięziony jest[ENTER]tam jeden ze smoków, którego muszą zabić Wasale[ENTER]Mroku, aby zdobyć Perły Nocy. Proszę, weź tę[ENTER]Przepustkę, ale dobrze ją schowaj. Wkrótce na[ENTER]pewno będziesz ją potrzebować... 	Aha... a Nagy Sárkányok pecsétje. Úgy tűnik,[ENTER]a felfedezett erőd a legendás Vörös Sárkány[ENTER]erődje! Állítólag ott fogva tartják az egyik[ENTER]sárkányt, akit a Sötétség Vazallusainak meg kell[ENTER]ölniük, hogy megszerezzék az Éjgyöngyöket. Tessék,[ENTER]fogd ezt a belépőt, de őrizd meg jól. Hamarosan[ENTER]biztosan szükséged lesz rá... 
+Aktywny loch: %s	Aktív kazamata: %s
+Ale jeśli wkrótce się porządnie nie wyśpię to[ENTER]niedługo zwariuje. Wygląda na to, że muszę...[ENTER]Ale pamiętaj, to co ci teraz powiem przeznaczone[ENTER]jest tylko dla ciebie. Każdej nocy odwiedzają[ENTER]mnie duchy... to nie jest jeszcze takie[ENTER]straszne... Jestem odpowiedzialny za ich śmierć. 	De ha nem alszom ki magam rendesen, hamarosan[ENTER]megőrülök. Úgy tűnik, muszáj...[ENTER]De ne feledd, amit most mondok, az csak[ENTER]neked szól. Minden éjjel meglátogatnak[ENTER]a szellemek... ez még nem is olyan[ENTER]szörnyű... Én vagyok felelős a haláluk miatt. 
+Ale pamiętaj o tym, że potrzebuję czasu na[ENTER]analizę. Kolejną Pamiątkę Po Demonie będę mógł[ENTER]zbadać dopiero jutro.	De ne feledd, időre van szükségem[ENTER]az elemzéshez. A következő Démoni Emléktárgyat csak[ENTER]holnap tudom megvizsgálni.
+Ale zapamiętaj jedno… jak ktoś zacznie pytać, nigdy się nie spotkaliśmy. A teraz… hik!… naleję sobie jeszcze trochę sake.	De jegyezd meg egyet... ha valaki kérdezősködik, soha nem találkoztunk. És most... hic!... töltök még egy kis szakét.
+Analiza Biologa (lv. 10)	Biológus elemzése (10. szint)
+Analiza Biologa (lv. 15)	Biológus elemzése (15. szint)
+Analiza Biologa (lv. 20)	Biológus elemzése (20. szint)
+Analiza Biologa (lv. 25)	Biológus elemzése (25. szint)
+Analiza Biologa (lv. 4)	Biológus elemzése (4. szint)
+Analiza Biologa (lv. 7)	Biológus elemzése (7. szint)
+Anuluj misję.	Küldetés megszakítása.
+Ariyoung stworzy dla Ciebie Nici, jednak, aby miała czas musisz jej pomóc i zanieść Ubrania dla Ah-Yu.	Ariyoung fonalat készít neked, de hogy legyen rá ideje, segítened kell neki: vidd el a ruhákat Ah-Yunak.
+Atak +51 	Támadás +51 
+Atak +60 	Támadás +60 
+Atak Szarych Wilków I 	Szürke farkasok támadása I 
+Atak Szarych Wilków II 	Szürke farkasok támadása II 
+Aura erforschen 	Aura kutatása 
+Baek-Go chcę sprawdzić Twoje umiejętności alchemiczne. Zapoznaj się z recepturą fioletowej mikstury, którą od niego otrzymałeś, następnie spróbuj wytworzyć tę miksturę otwierając okno wytwarzania u Baek-Go.	Baek-Go próbára akarja tenni az alkímiai tudásodat. Ismerkedj meg a tőle kapott lila elixír receptjével, majd próbáld meg elkészíteni az elixírt: nyisd meg a készítés ablakát Baek-Gónál.
+Baek-Go potrafi przyrządzić lekarstwo na chorobę[ENTER]Zdrajcy Balso. Potrzebuję jednak Zioło z Trudnych[ENTER]Małp. Otrzymasz je od Lorda Małp w Trudnym Lochu[ENTER]Małp. 	Baek-Go el tudja készíteni a gyógyszert Balso, az[ENTER]Áruló betegségére. De szükségem van a Nehéz[ENTER]Majmok füvére. Ezt a Majomfejedelemtől kapod meg a[ENTER]Nehéz Majomtanyán. 
+Baek-Go powiedział, że tylko ty możesz pomóc oczyścić nasze wody.	Baek-Go azt mondta, hogy csak te segíthetsz megtisztítani a vizeinket.
+Baek-Go zwrócił uwagę na magiczny wpływ Kamieni Metin na wody, który może być trudny do rozwiązania konwencjonalnymi metodami. Zasugerował rozmowę z Urielem, który powinien lepiej znać temat Kamieni Metin.	Baek-Go felhívta a figyelmet arra, hogy a Metinkövek mágikus hatással vannak a vizekre, amit hagyományos módszerekkel nehéz orvosolni. Azt javasolta, beszélj Uriellel, aki valószínűleg jobban ismeri a Metinköveket.
+Bald Brauchst du noch etwas 	Hamarosan... Kell még valami? 
+Bardzo chciałbym przeczytać tę Księgę. Czy[ENTER]mógłbyś ją dla mnie zdobyć? Jeśli to zrobisz, dam[ENTER]Ci coś w zamian, nawet jeśli musiałbym sprzedać[ENTER]swój dom. 	Nagyon szeretném elolvasni ezt a könyvet.[ENTER]Meg tudnád szerezni nekem? Ha igen, adok[ENTER]cserébe valamit, még ha a házamat is el[ENTER]kell adnom érte. 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, uskrzydli Cię.[ENTER]Ruszaj w drogę i odszukaj Baek-Go. Przyrządzi dla[ENTER]Ciebie ten napój.[ENTER]Z Twoją pomocą dowiedziałem się wielu istotnych[ENTER]rzeczy o Orkach! 	Nagyon köszönöm![ENTER]Jutalmul kapsz egy receptet. Az összetevőit[ENTER]gondosan őrzik, és csak kevesen ismerik őket. Az[ENTER]elixír, amely e recept alapján készíthető,[ENTER]szárnyakat ad neked.[ENTER]Indulj útnak, és keresd meg Baek-Gót. Ő elkészíti[ENTER]neked ezt az italt.[ENTER]A segítségeddel sok fontos dolgot megtudtam az[ENTER]orkokról! 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, wzmocni Twoją siłę ataku. Ruszaj w[ENTER]drogę i odszukaj Baek-Go. On przyrządzi dla Ciebie[ENTER]ten napój. Niech Ci szczęście sprzyja, mój[ENTER]przyjacielu. Z Twoją pomocą dowiedziałem się[ENTER]wielu istotnych rzeczy o Lodowej Ziemi! 	Nagyon köszönöm![ENTER]Jutalmul kapsz egy receptet. Az összetevőit[ENTER]gondosan őrzik, és csak kevesen ismerik[ENTER]őket. Az elixír, amely e recept[ENTER]alapján készíthető, megerősíti a támadóerődet. Indulj[ENTER]útnak, és keresd meg Baek-Gót. Ő[ENTER]elkészíti neked ezt az italt.[ENTER]Sok szerencsét, barátom. A segítségeddel sok[ENTER]fontos dolgot megtudtam a Jégföldről! 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, wzmocni Twoją siłę ataku. Ruszaj w[ENTER]drogę i odszukaj Baek-Go. On przyrządzi dla Ciebie[ENTER]ten napój. Niech Ci szczęście sprzyja, mój[ENTER]przyjacielu. Z Twoją pomocą dowiedziałem się[ENTER]wielu istotnych rzeczy o Olbrzymach z Krainy[ENTER]Gigantów! 	Nagyon köszönöm![ENTER]Jutalmul kapsz egy receptet. Az összetevőit[ENTER]gondosan őrzik, és csak kevesen ismerik[ENTER]őket. Az elixír, amely e recept[ENTER]alapján készíthető, megerősíti a támadóerődet. Indulj[ENTER]útnak, és keresd meg Baek-Gót. Ő[ENTER]elkészíti neked ezt az italt. Sok[ENTER]szerencsét, barátom. A segítségeddel sok[ENTER]fontos dolgot megtudtam az Óriások Földjének[ENTER]óriásairól! 
+Beschaffe die Magmakerne der Flammendämonen 	Szerezd meg a lángdémonok magmamagjait 
+Beschaffe jeweils fünf Magmakerne dieser Gegner Glut Flammenkönig Glut Flammenbart Glut Flammengolem Glut Flammengeneral Glut Flammenfürst Kehre damit zu Yon I Walker zurück 	Szerezz öt-öt magmamagot ezektől az ellenfelektől: Parázs Lángkirály, Parázs Lángszakáll, Parázs Lánggólem, Parázs Lángtábornok, Parázs Lángúr. Térj vissza velük Yon I Walkerhez 
+Besiege 30 Dämonen in der Rotdrachenfestung und bringe Yak Hwan ihre Dämonenkrallen als Beweis 	Győzz le 30 démont a Vörös Sárkány erődjében, és hozd el Yak Hwannak a démonkarmaikat bizonyítékul 
+Besiege jeweils 10 Glut Flammenkönige Glut Flammenbärte Glut Flammengolem Glut Flammengeneräle und Glut Flammenfürste 	Győzz le 10-10 Parázs Lángkirályt, Parázs Lángszakállt, Parázs Lánggólemet, Parázs Lángtábornokot és Parázs Lángurat 
+Besorge die Zutaten mit denen der Alchemist die Nimbustinktur herstellen kann 	Szerezd be a hozzávalókat, amelyekből az alkimista elkészítheti a Nimbusz-tinktúrát 
+BETA: Bonusy Biologa	BÉTA: Biológus bónuszok
+BETA: Daj Konia	BÉTA: Ló adása
+BETA: Daj Kupon SM	BÉTA: SÉ-kupon adása
+BETA: Daj trochę Yang	BÉTA: Egy kis Yang adása
+BETA: Odbierz EQ	BÉTA: Felszerelés átvétele
+BETA: Otwórz sklep	BÉTA: Bolt megnyitása
+BETA: Reset profesji	BÉTA: Szakma visszaállítása
+BETA: Ustaw poziom postaci	BÉTA: Karakterszint beállítása
+BETA: Ustaw reputacje	BÉTA: Hírnév beállítása
+BETA: Ustaw skille na G1	BÉTA: Képességek beállítása G1-re
+BETA: Ustaw skille na P	BÉTA: Képességek beállítása P-re
+BETA: Zmiana rat doświadczenia	BÉTA: Tapasztalati arány módosítása
+Białe Tygrysy, majestatyczne, lecz niezwykle niebezpieczne stworzenia, sieją postrach w okolicznych terenach. Ich nagłe ataki sprawiają, że region staje się coraz mniej bezpieczny. Musisz wyruszyć na polowanie i wyeliminować te drapieżniki, aby zabezpieczyć teren i przywrócić spokój wśród lokalnych mieszkańców.	A Fehér Tigrisek, e fenséges, mégis rendkívül veszélyes lények rettegésben tartják a környéket. Váratlan támadásaiktól a vidék egyre kevésbé biztonságos. Vadászni kell indulnod, és ki kell iktatnod ezeket a ragadozókat, hogy biztonságossá tedd a területet, és visszaadd a helyiek nyugalmát.
+Bingsu? Oczywiście że wiem, co to jest. Każdy[ENTER]dobry kucharz wie, jak przyrządzić Bingsu! Na[ENTER]początek potrzebny jest drobno kruszony lód.[ENTER]Do tego dochodzi cukier, cienko pocięte ciastko[ENTER]ryżowe oraz świeże owoce dla ozdoby. 	Bingsu? Hát persze hogy tudom, mi az. Minden[ENTER]jó szakács tudja, hogyan kell Bingsut készíteni![ENTER]Először apróra tört jég kell hozzá.[ENTER]Aztán cukor, vékonyra szeletelt rizssütemény[ENTER]és friss gyümölcs a díszítéshez. 
+Biolog Chaegirab dał Ci:	Chaegirab biológus ezt adta neked:
+Biolog Chaegirab, uczeń Uriela, zbiera informacje[ENTER]o Krainie Gigantów.[ENTER]Do swoich badań potrzebuje 30 Certyfikatów Tugyi.[ENTER]W jednym momencie może przebadać tylko jeden[ENTER]certyfikat.[ENTER]Możesz je zdobyć z ogrów. 	Chaegirab biológus, Uriel tanítványa, információkat[ENTER]gyűjt az Óriások Földjéről.[ENTER]A kutatásaihoz 30 Tugyi-tanúsítványra van szüksége.[ENTER]Egyszerre csak egy tanúsítványt tud[ENTER]megvizsgálni.[ENTER]Ogréktól szerezheted meg őket. 
+Biolog potrzebuje jeszcze %s do analizy poprzedniego przedmiotu.	A biológusnak még %s kell az előző tárgy elemzéséhez.
+Brak odpowiednich materiałów.	Nincsenek megfelelő anyagok.
+Brawo! Zerwałeś piękny kwiat!	Bravó! Letéptél egy gyönyörű virágot!
+Bringe Yon I Walker fünf Stücke aus der Flügelhaut Martyaxwars 	Hozz Yon I Walkernek öt darabot Martyaxwar szárnybőréből 
+Bringe Yon I Walker fünf Stücke aus der Flügelhaut Martyaxwars in guter Qualität 	Hozz Yon I Walkernek öt darabot Martyaxwar jó minőségű szárnybőréből 
+Bronie 70/75 lvl	Fegyverek 70/75. szint
+Będę czekał na ciebie w Diabelskich Katakumbach![ENTER]Jeśli pójdziesz za mną, mój gniew zmiażdży cię[ENTER]niczym robaka! 	Várni foglak az Ördögi Katakombákban![ENTER]Ha követsz, a haragom úgy zúz össze,[ENTER]mint egy férget! 
+Błagam... nie, proszę, nie zostawiaj mnie tutaj!	Könyörgöm... ne, kérlek, ne hagyj itt!
+Certyfikaty z Krainy Gigantów 	Tanúsítványok az Óriások Földjéről 
+Chcesz dołączyć? Oczywiście możesz też po prostu popatrzeć 	Csatlakoznál? Persze, nézelődhetsz is csak 
+Chcesz jeszcze jedno Cor Draconis?[ENTER]Cóż, nie jestem już młodzikiem a fuzja tak[ENTER]skomplikowanego przedmiotu wymaga wielkiego[ENTER]wysiłku.[ENTER]Ale dla ciebie mogę się nieco poświęcić.[ENTER]Pamiętaj jednak, że więcej niż dziesięć sztuk[ENTER]dziennie nie wchodzi w rachubę! 	Még egy Cor Draconist szeretnél?[ENTER]Hát, már nem vagyok fiatal, és egy ilyen bonyolult[ENTER]tárgy egyesítése nagy erőfeszítést[ENTER]igényel.[ENTER]De érted hajlandó vagyok egy kicsit megerőltetni magam.[ENTER]Csak ne feledd, hogy naponta tíz darabnál[ENTER]többről szó sem lehet! 
+Chcesz kupić tą ziemię? 	Meg akarod venni ezt a földet? 
+Chcą zemsty! Co trzeba zrobić? Jeśli wyruszę, aby[ENTER]pomścić, to wioska nie będzie miała przywódcy i[ENTER]zostanie spustoszona. Ale jeśli nie pójdę to[ENTER]wkrótce zwariuję. 	Bosszút akarnak! Mit tegyek? Ha elindulok[ENTER]bosszút állni, a falu vezető nélkül marad, és[ENTER]elpusztul. De ha nem megyek, hamarosan[ENTER]megőrülök. 
+Chcę opuścić to miejsce! 	El akarok menni innen! 
+Chcę powrócić do Świątyni Smoka! 	Vissza akarok térni a Sárkánytemplomba! 
+Chcę ulepszyć Nóż.	Fejleszteni szeretném a Tőrt.
+Choć twoja droga była pełna wyzwań, jesteś teraz na granicy prawdziwej potęgi. A ja... mogę ci w tym pomóc. Widzisz, za drobną przysługę mogę zaoferować ci coś wyjątkowego – zbroję wykutą z Czarnej Stali. Pancerz, który uczyni cię niemal niepokonanym.	Bár az utad tele volt kihívásokkal, most az igazi hatalom küszöbén állsz. Én pedig... segíthetek neked ebben. Látod, egy apró szívességért cserébe valami különlegeset ajánlhatok: Fekete Acélból kovácsolt páncélt. Olyan páncélt, amely majdnem legyőzhetetlenné tesz.
+Ciepło przepływa przez twoje ciało 	Melegség járja át a tested 
+Cień Ogrów	Ogrék árnyéka
+Cień Śnieżnych Kłów	Hóagyar árnyéka
+Cisza Strzał 	Nyilak csendje 
+Co nie jest możliwe w MT2009 PLUS 	Mi nem lehetséges a MT2009 PLUS-ban 
+Co trzeba zrobić, aby się pozbyć tych duchów? 	Mit kell tenni, hogy megszabaduljunk ezektől a szellemektől? 
+Co tu robisz?	Mit keresel itt?
+Co, chcesz mnie przekupić tymi marnymi Futrami? W[ENTER]ten sposób mój dług... wydaje mi się, że drogi[ENTER]nie będą nigdy bezpieczne. 	Mi az, ezekkel a hitvány szőrmékkel akarsz megvesztegetni?[ENTER]Így az adósságom... úgy tűnik, az utak[ENTER]sosem lesznek biztonságosak. 
+Co?! Chcesz udać się na 6. poziom Wieży?[ENTER]Wyprawa na wyższe poziomy wymaga naprawdę dobrego[ENTER]przygotowania.[ENTER]Jeżeli osiągnąłeś 75. poziom mogę przenieść Cię[ENTER]na wyższe piętro. 	Micsoda?! A Torony 6. szintjére akarsz menni?[ENTER]A magasabb szintekre való expedíció igazán jó[ENTER]felkészülést igényel.[ENTER]Ha elérted a 75. szintet, feljuttathatlak[ENTER]a magasabb emeletre. 
+Co?! Spadaj do siebie, nie sprzedajemy ziemii wrogim królestwom.	Mi?! Takarodj haza, ellenséges királyságoknak nem adunk el földet.
+Czarna Stal jest potężna, lecz jej przerobienie wymaga precyzji i odpowiednich materiałów. Teraz, gdy mi pomogłeś, w zamian możesz wrócić do mnie, kiedy tylko będziesz gotów, a ja pomogę ci wytworzyć zbroję. Ale pamiętaj – każdy wybór, każda decyzja ma swoje konsekwencje.	A Fekete Acél erős, de a feldolgozása pontosságot és megfelelő anyagokat igényel. Most, hogy segítettél nekem, cserébe bármikor visszatérhetsz hozzám, amikor készen állsz, és segítek elkészíteni a páncélt. De ne feledd: minden választásnak, minden döntésnek megvannak a következményei.
+Czas nam ucieka. Próbowaliśmy zastosować sekretną[ENTER]magię nawet w Lochu Pająków, bezskutecznie. Czego[ENTER]nam jeszcze brakuje? Niektórzy z naszych mistyków[ENTER]uważają, że sekretna magia wymaga wyższych ofiar.[ENTER]Jeśli to prawda, to musi być rzeczywiście potężna. 	Fogy az időnk. Titkos mágiát próbáltunk bevetni[ENTER]még a Pókkazamatában is, de sikertelenül. Mi[ENTER]hiányzik még? Néhány misztikusunk úgy véli,[ENTER]hogy a titkos mágia nagyobb áldozatokat követel.[ENTER]Ha ez igaz, akkor valóban hatalmasnak kell lennie. 
+Czas to tylko iluzja, młody wędrowcze, a jednak jego zębate koła mielą bezwzględnie nasze losy. Odmawiasz mi teraz, ale pamiętaj, że niektóre chwile, raz stracone, nigdy nie powrócą. A z moimi słowami znikają też szanse, które mogły zmienić twoje przeznaczenie.	Az idő csak illúzió, ifjú vándor, mégis fogaskerekei kíméletlenül őrlik a sorsunkat. Most elutasítasz, de ne feledd, hogy egyes pillanatok, ha egyszer elvesznek, soha nem térnek vissza. És a szavaimmal együtt eltűnnek azok az esélyek is, amelyek megváltoztathatták volna a sorsodat.
+Czas wrócić do Min-Sun i przekonać się, czy to, co mi obiecała, naprawdę przyniesie mi siłę...	Ideje visszatérni Min-Sunhoz, és megtudni, hogy amit megígért, valóban erőt ad-e nekem...
+Czat Handlowy	Kereskedelmi csevegő
+Czat handlowy jako jedyny jest czatem globalnym dla wszystkich królestw. Domyślny Czat Wołaj, widoczny jest tylko dla Twojego królestwa.	A kereskedelmi csevegő az egyetlen, amely az összes királyság számára globális. Az alapértelmezett Kiáltás csevegő csak a saját királyságod számára látható.
+Czerwone Driady przejęły kontrolę nad Czerwonym Lasem, siejąc strach i zniszczenie wśród wszystkich, którzy zbliżą się do ich terytorium. Ich gniew jest nieokiełznany, a ich liczba stale rośnie. Aby powstrzymać ich złośliwość i oczyścić las, musisz zniszczyć te poteżne stworzenia.	A Vörös Driádok átvették az uralmat a Vörös Erdő felett, félelmet és pusztítást hintve mindenkire, aki a területükre merészkedik. Haragjuk megfékezhetetlen, számuk pedig folyamatosan nő. Hogy megállítsd a rosszindulatukat és megtisztítsd az erdőt, el kell pusztítanod ezeket a hatalmas lényeket.
+Czerwone Złe Drzewa rozrosły się w Czerwonym Lesie, przekształcając go w miejsce pełne mroku i zagrożeń. Ich złośliwa natura sprawia, że las staje się coraz bardziej niebezpieczny. Aby powstrzymać tę klątwę, musisz wyruszyć do lasu i zniszczyć 70 z tych złośliwych drzew, przywracając spokój i równowagę w tej przeklętej krainie.	A Vörös Gonosz Fák elszaporodtak a Vörös Erdőben, és sötétséggel és veszélyekkel teli hellyé változtatták. Rosszindulatú természetük miatt az erdő egyre veszélyesebb. Hogy megállítsd ezt az átkot, el kell indulnod az erdőbe, és el kell pusztítanod 70 ilyen gonosz fát, visszaállítva a békét és az egyensúlyt ebben az elátkozott földben.
+Czerwony Wódz 	Vörös Vezér 
+Czerwony Wódz nosi specjalną pelerynę, symbol[ENTER]siły i zwycięstwa. Odbierz mu tę pelerynę, aby[ENTER]osłabić morale Czerwonych! 	A Vörös Vezér különleges palástot visel, az erő és[ENTER]a győzelem jelképét. Vedd el tőle ezt a palástot,[ENTER]hogy megtörd a Vörösök morálját! 
+Czerwony Wódz poległ. 	A Vörös Vezér elesett. 
+Czerwony Wódz? Nie będzie to prosta sprawa... 	A Vörös Vezér? Ez nem lesz egyszerű dolog... 
+Cześć małpo!	Szia, majom!
+Cześć! Nawet dla mnie jest dość trudno stworzyć zwoj teleportacyjny. Mogę ci dać tylko jeden dziennie, więc wróć jutro 	Szia! Még nekem is elég nehéz teleportálótekercset készíteni. Naponta csak egyet adhatok, úgyhogy gyere vissza holnap 
+Czy chcesz aktywować benefity subskrypcji premium? Jeżeli masz aktywne inne efekty VIP, bonus nie połączy się, a zostanie zastąpiony przez benefity subskrypcji. Czy chcesz kontynuować?	Aktiválni szeretnéd a prémium előfizetés előnyeit? Ha más VIP hatásaid aktívak, a bónusz nem adódik hozzájuk, hanem az előfizetés előnyei váltják fel. Folytatod?
+Czy chcesz EQ? Możesz to zrobić tylko raz na postać. Na który poziom postaci chcesz otrzymać EQ?	Szeretnél felszerelést? Ezt karakterenként csak egyszer teheted meg. Melyik karakterszintre szeretnél felszerelést kapni?
+Czy chcesz mi dać %s szt. tego materiału? 	Adsz nekem %s db ebből az anyagból? 
+Czy chcesz wyłączyć raty doświadczenia na swojej postaci?	Ki szeretnéd kapcsolni a tapasztalati arányt a karakteredén?
+Czy chcesz włączyć raty doświadczenia na swojej postaci?	Be szeretnéd kapcsolni a tapasztalati arányt a karakteredén?
+Czy chcesz zakończyć Ślub? 	Fel szeretnéd bontani a házasságot? 
+Czy chcesz zmienić raty doświadczenia?	Szeretnéd módosítani a tapasztalati arányt?
+Czy chcesz zresetować profesję? Wszystkie umiejętności zostaną zresetowane, a Ty będziesz mógł wybrać profesję od nowa (tak jak reset u Staruszki).	Vissza szeretnéd állítani a szakmádat? Minden képességed visszaáll, és újra választhatsz szakmát (ugyanúgy, mint az Öregasszonynál).
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na G1? Muszą być one na poziomie od M1 do M10, abym zmienił ich poziom.	Szeretnéd, hogy az összes kasztképességedet G1-re állítsam? M1 és M10 szint között kell lenniük, hogy módosíthassam a szintjüket.
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na P? Muszą być one na poziomie od M1 do G10, abym zmienił ich poziom.	Szeretnéd, hogy az összes kasztképességedet P-re állítsam? M1 és G10 szint között kell lenniük, hogy módosíthassam a szintjüket.
+Czy moje zadanie jest dla Ciebie za trudne? Nie[ENTER]wierzę! Przyjdź ponownie, jak zmienisz zdanie. 	Túl nehéz neked a feladatom? Nem[ENTER]hiszem! Gyere vissza, ha meggondolod magad. 
+Czy możesz zanieść tę Książkę do mojego ojca? Ja[ENTER]muszę zostać na stanowisku. Proszę zrób dla mnie[ENTER]tę przysługę.[ENTER]Jeżeli to zrobisz, wynagrodzę Cię. 	El tudnád vinni ezt a könyvet az apámnak? Nekem[ENTER]a posztomon kell maradnom. Kérlek, tedd meg[ENTER]nekem ezt a szívességet.[ENTER]Ha megteszed, megjutalmazlak. 
+Czy na pewno chcesz przerwać obecną misję? Koszt przerwania to %s Yang.	Biztosan megszakítod a jelenlegi küldetést? A megszakítás költsége %s Yang.
+Czy nadać Ci bonusy z badań biologa?	Megkapod a biológus kutatásainak bónuszait?
+Czy nadać ci Yang?	Adjak neked Yangot?
+Czy przybywasz po składniki czy narzędzia potrzebne do tworzenia mikstur? Powiedz tylko, czego potrzebujesz, a z pewnością ci pomogę.	A hozzávalókért vagy az elixírkészítéshez szükséges eszközökért jöttél? Csak mondd meg, mire van szükséged, és biztosan segítek.
+Czy Twój partner jest w ogóle zainteresowany tym co się ma zaraz wydarzyć? Ślub to decyzja na całe życie!	A társadat egyáltalán érdekli, ami mindjárt történni fog? A házasság egy életre szóló döntés!
+Czy ustawić poziom Twojego rumaka?	Beállítsam a paripád szintjét?
+Czy zebrałbyś dla mnie kilka próbek? Wystarczy mi po 5 futer z Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. 	Gyűjtenél nekem néhány mintát? Nekem 5 szőrme az Elátkozott Farkastól, 5 bőr az Elátkozott Medvétől és 5 bőr az Elátkozott Tigristől elég. 
+Daj Jaskiniowy Grzyb	Barlangi gomba adása
+Daj mi zwoj teleportacyjny 	Adj nekem teleportálótekercset 
+Danke Hier sind die Fundamentsteine Und bringe ihm diesen Korb mit Leckereien als Entschuldigung 	Köszönöm. Tessék az alapkövek. És vidd el neki ezt a kosárnyi finomságot bocsánatkérésül. 
+Danke Ich wünsche dir das Beste 	Köszönöm. Minden jót kívánok neked. 
+Das Element des Rotdrachen ist das Feuer und Feuer bekämpft man am Besten mit Feuer Jeder Flammendämon trägt einen Magmakern in sich Beschaffe mir jeweils fünf Kerne der folgenden Monster Glut Flammenkönig Glut Flammenbart Glut Flammengolem Glut Flammengeneral und Glut Flammenfürst 	A Vörös Sárkány eleme a tűz, a tüzet pedig tűzzel lehet a legjobban legyőzni. Minden lángdémon magmamagot hordoz magában. Szerezz nekem öt-öt magot a következő szörnyekből: Parázs Lángkirály, Parázs Lángszakáll, Parázs Lánggólem, Parázs Lángtábornok és Parázs Lángúr. 
+Dasz sobie radę.	Meg fogod oldani.
+Decydując się na naukę zawodu, otrzymujesz 4 punkty umiejętności. Możesz je wykorzystać, aby poprawić wybrane przez siebie umiejętności. 	Ha úgy döntesz, hogy megtanulsz egy szakmát, 4 képességpontot kapsz. Ezeket az általad választott képességek fejlesztésére fordíthatod. 
+Deine Aufgabe wird es nun sein in die Festung einzufallen so viele Dämonen wie möglich unschädlich zu machen und herauszufinden ob darin tatsächlich der legendäre Rotdrache gefangen ist 	A te feladatod most az, hogy betörj az erődbe, annyi démont tegyél ártalmatlanná, amennyit csak tudsz, és derítsd ki, hogy valóban ott van-e fogva a legendás Vörös Sárkány. 
+Der Späher ist schon eine Weile tot In seiner Tasche findest du einen Brief Überbringe ihn Yak Hwan 	A felderítő már egy ideje halott. A zsebében találsz egy levelet. Vidd el Yak Hwannak. 
+Die Verbannung ist fehlgeschlagen Wie konnte das passieren 	A száműzés kudarcot vallott. Hogyan történhetett ez? 
+Dies ist der Ort den Yak Hwan auf der Karte markiert hat Schaue dich um und kehre dann zu Yak Hwan zurück 	Ez az a hely, amelyet Yak Hwan megjelölt a térképen. Nézz körül, majd térj vissza Yak Hwanhoz. 
+Dlaczego jest on tak ważny?	Miért olyan fontos?
+Dlatego potrzebujemy Ciebie! Udaj się do Góry[ENTER]Sohan. Tam musisz pozabijać Zarażonych Łuczników[ENTER]i pozbierać ich Groty Strzał. Groty te są[ENTER]zatrute. Pomoże na to niezmiernie podczas[ENTER]zrażenia z wrogiem. Potrzebne nam 2000 sztuk. Co[ENTER]Ty na to? 	Ezért van szükségünk rád! Menj a Sohan-hegyre.[ENTER]Ott meg kell ölnöd a Fertőzött Íjászokat,[ENTER]és össze kell gyűjtened a nyílhegyeiket. Ezek a[ENTER]nyílhegyek mérgezettek. Rengeteget segít majd[ENTER]az ellenséggel való összecsapásnál. 2000 darab kell[ENTER]belőlük. Mit szólsz hozzá? 
+Dlatego też musisz zwrócić się do Yang-Shin. Jest[ENTER]członkiem bractwa łowieckiego. Może on ci pomoże[ENTER]uporać się z Tygrysami. 	Ezért Yang-Shinhez kell fordulnod. A vadásztestvériség[ENTER]tagja. Talán ő segít majd megbirkózni a[ENTER]Tigrisekkel. 
+Dobra robota! Oto wyjście z labiryntu. Zejdź[ENTER]teraz do poziomu 5. 	Szép munka! Itt a kijárat a labirintusból. Menj[ENTER]le most az 5. szintre. 
+Dobrze idziemy!	Jól haladunk!
+Dobrze, twoja decyzja. 	Rendben, a te döntésed. 
+Dolina Cyklopów	Küklopszok völgye
+Dolina Seungryong jest od lat miejscem mrocznych wydarzeń i nieustannego zagrożenia. Królewska Gwardia, otrzymała rozkaz od samego Cesarza, aby nieustannie patrolować te tereny i trzymać potwory w ryzach. Jeżeli chcesz, możesz wesprzeć nasze działania. Potwory w Dolinie stają się coraz bardziej agresywne, a nasze szeregi maleją.	A Seungryong-völgy évek óta a sötét események és az állandó veszély helye. A Királyi Gárda magától a Császártól kapott parancsot, hogy folyamatosan járőrözzön ezeken a területeken, és fékentartsa a szörnyeket. Ha szeretnéd, támogathatod a munkánkat. A völgy szörnyei egyre agresszívabbak, a soraink pedig fogynak.
+Doskonale cię widzieć, wędrowcze. Twoja droga przez labirynt była oznaką prawdziwej determinacji i siły. Teraz nadszedł czas, abyśmy powrócili do świata, który znamy. Czekają nas ważne rozmowy, a twoje osiągnięcia zasługują na odpowiednią nagrodę. Śledź mnie, a otworzę portal, który nas stamtąd wyprowadzi.	Kiváló látni téged, vándor. A labirintuson át vezető utad az igazi elszántság és erő jele volt. Most itt az ideje, hogy visszatérjünk az általunk ismert világba. Fontos beszélgetések várnak ránk, és a teljesítményed megérdemli a megfelelő jutalmat. Kövess, és megnyitok egy kaput, amely kivezet innen.
+Doskonale rozumiesz ten przepis.	Tökéletesen érted ezt a receptet.
+Doskonale! Nie wiesz, jak bardzo jestem ci wdzięczny za twoją pomoc. Zdobywanie tego kamienia nie było łatwe, a ty wykazałeś się odwagą i determinacją. Chciałbym zaoferować ci coś specjalnego w podziękowaniu za twoje wysiłki — Maskę Sabaha.	Kiváló! Nem is tudod, mennyire hálás vagyok a segítségedért. Nem volt könnyű megszerezni ezt a követ, és te bátorságról és elszántságról tettél tanúbizonyságot. Szeretnék valami különlegeset adni hálából a fáradozásaidért - Sabah maszkját.
+Doskonale! Twoja odwaga i zręczność będą kluczowe. Dziękuję za pomoc w tej krytycznej sytuacji.	Kiváló! A bátorságod és az ügyességed kulcsfontosságú lesz. Köszönöm a segítséget ebben a kritikus helyzetben.
+Doskonale, to, co udało ci się zdobyć, jest niezwykle cenne. Teraz możemy przystąpić do stworzenia Oczyszczającego Amuletu Wód.	Kiváló, amit sikerült megszerezned, rendkívül értékes. Most hozzáfoghatunk a Víztisztító Amulett elkészítéséhez.
+Doskonale. Mój brat czeka w %s, aby osobiście podziękować ci za pomoc i wręczyć twoją nagrodę. Wróć do niego, gdy tylko będziesz mógł.	Kiváló. A testvérem itt vár: %s, hogy személyesen megköszönje a segítségedet, és átadja a jutalmadat. Menj vissza hozzá, amint tudsz.
+Doskonała robota! Widzę, że masz talent do zielarstwa. Kwiat Brzoskwini jest niezwykle cenny i może być używany w wielu eliksirach.	Kiváló munka! Látom, van tehetséged a gyógynövényekhez. A Barackvirág rendkívül értékes, és sok elixírben felhasználható.
+Dostaniesz Ozdoby Diament od Handlarki w zamian za zdobycie dla niej 10 szt. Wątroby Tygrysa oraz sztukę Zioła Leczniczego. Oba przedmioty zdobędziesz z białych lub zwykłych Tygrysów.	Gyémánt díszeket kapsz a Kereskedőnőtől azért, ha szerzel neki 10 db Tigrismájat és egy darab Gyógyfüvet. Mindkét tárgyat fehér vagy közönséges tigrisektől szerezheted meg.
+Dostarcz Urielowi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. Futra i skóry możesz pozyskać z dowolnej odmiany przeklętego zwierzęcia. 	Vigyél Uriélnek 5 szőrmét az Elátkozott Farkastól, 5 bőrt az Elátkozott Medvétől és 5 bőrt az Elátkozott Tigristől. A szőrmét és a bőröket az elátkozott állatok bármelyik fajtájától megszerezheted. 
+Dostarcz Urielowi zebrane futra przeklętych zwierząt. 	Vidd el Urielnek az összegyűjtött elátkozott állatok szőrméit. 
+Dostawa w cieniu	Szállítmány az árnyékban
+Dotarłeś do Bramy Wyboru na 3. piętrze. Wiele[ENTER]kamieni Metin będzie drażnić Twoje oczy i uszy.[ENTER]Znajdź właściwy kamień Metin i zniszcz go w ciągu[ENTER]15 minut! To jedyny sposób aby przejść dalej. 	Elérted a Választás Kapuját a 3. emeleten. Sok[ENTER]Metinkő fogja zavarni a szemed és a füled. Keresd[ENTER]meg a megfelelő Metinkövet, és pusztítsd el 15 percen[ENTER]belül! Ez az egyetlen módja, hogy tovább juss. 
+Dotarłeś do zamkniętej Bramy na 4. piętrze![ENTER]Znajduje się tu wiele potworów, które strzegą[ENTER]tajemniczych kamieni - będziesz ich potrzebował.[ENTER]Bez nich nie dostaniesz się na 5. poziom Wieży.[ENTER]Zdobądź Kamienie od potworów i użyj ich, aby[ENTER]odblokować Starożytne Pieczęcie. Na wykonanie[ENTER]tego zadania masz tylko 20 minut - spiesz się! 	Elérted a zárt Kaput a 4.[ENTER]emeleten! Itt sok szörny őrzi a titokzatos[ENTER]köveket - szükséged lesz rájuk. Nélkülük nem jutsz[ENTER]fel a Torony 5. szintjére. Szerezd meg[ENTER]a köveket a szörnyektől, és használd[ENTER]őket az Ősi Pecsétek feloldására. Erre a[ENTER]feladatra csak 20 perced van - siess! 
+Doyyumhwaji jest obszarem lawowym, który jest[ENTER]zasiedlony przez nieznane bestie. Musimy zbadać[ENTER]ten teren. Czy możesz nam w tym pomóc? 	A Doyyumhwaji egy lávás terület, amelyet[ENTER]ismeretlen fenevadak népesítenek be. Fel kell[ENTER]derítenünk ezt a vidéket. Segítenél nekünk ebben? 
+Doyyumhwaji to duży i gorący obszar, który jest[ENTER]pełen dzikich zwierząt. Spotykają się tam[ENTER]wojownicy z Chunjo, Jinno i Shinsoo. Czekają tam[ENTER]na nich przerażające i potężne potwory. Ludzie[ENTER]Wojny są jednymi z tych, którzy kontrolują[ENTER]Doyyumhwaji.[ENTER]Chcesz się z nimi zmierzyć? Jeśli zabijesz 20 z[ENTER]nich, otrzymasz następującą nagrodę: 	A Doyyumhwaji egy nagy és forró[ENTER]terület, amely tele van vadállatokkal. Chunjo,[ENTER]Jinno és Shinsoo harcosai találkoznak ott. Ijesztő[ENTER]és erős szörnyek várnak rájuk. A[ENTER]Háború Emberei azok közé tartoznak, akik[ENTER]uralják a[ENTER]Doyyumhwajit. Szembeszállsz velük? Ha megölsz közülük[ENTER]20-at, a következő jutalmat kapod: 
+Dringe erneut in die Rotdrachenfestung ein und besiege jeweils 50 Glut Flammenkönige Glut Flammenbärte Glut Flammengolem Glut Flammengeneräle und Glut Flammenfürste 	Hatolj be újra a Vörös Sárkány erődjébe, és győzz le 50-50 Parázs Lángkirályt, Parázs Lángszakállt, Parázs Lánggólemet, Parázs Lángtábornokot és Parázs Lángurat 
+Drugi przedmiot jest równie trudny do zdobycia – Korzeń Czerwonego Lasu. Będziesz musiał dotrzeć do samego serca tego przeklętego miejsca, głęboko w Czerwonym Lesie. Tam, gdzie mrok stapia się z naturą, rośnie korzeń, który czerpie moc z pradawnej krwi przelanej na tej ziemi.	A második tárgyat ugyanilyen nehéz megszerezni - a Vörös Erdő gyökerét. El kell jutnod ennek az elátkozott helynek a szívébe, mélyen a Vörös Erdőbe. Ott, ahol a sötétség egybeolvad a természettel, egy gyökér nő, amely ennek a földnek az ősi, kiontott vérből meríti az erejét.
+Du benötigst eine Gruppe und einen Passierschein 	Csapatra és belépőre van szükséged 
+Du bist noch hier Es eilt sehr Bringe das Reine Lumen zu Yak Hwan 	Még mindig itt vagy? Nagyon sürgős! Vidd el a Tiszta Lument Yak Hwannak. 
+Du hast noch nicht genügend Dämonen besiegt Erledige insgesamt 30 Stück und bringe mir ihre Dämonenkrallen als Beweis 	Még nem győztél le elég démont. Ölj meg összesen 30 darabot, és hozd el nekem a démonkarmaikat bizonyítékul. 
+Du kannst diesen Dungeon nicht alleine betreten Bilde eine Gruppe um passieren zu dürfen Du erhältst keinen weiteren Passierschein 	Egyedül nem léphetsz be ebbe a kazamatába. Alakíts csapatot, hogy átjuthass. Több belépőt nem kapsz. 
+Dzisiaj pokłóciłem się z Harang. Mógłbym ją[ENTER]normalnie...[ENTER]Twierdzi, że istnieje bardzo smaczna potrawa,[ENTER]przyrządzana z drobno kruszonego Lodu. Nazywa[ENTER]się Bingsu. 	Ma összevesztem Harannal. Képes lennék őt[ENTER]simán...[ENTER]Azt állítja, hogy létezik egy nagyon finom étel,[ENTER]amelyet apróra tört jégből készítenek. Úgy[ENTER]hívják, hogy Bingsu. 
+Dzięki temu zwojowi możesz cofnąć wszystkie[ENTER]dotychczasowe rozwinięcia statusu. Dotyczy to[ENTER]wszystkich twoich parametrów: WIT, INT, SIŁ oraz[ENTER]ZRĘ zostaną zresetowane do minimalnej wartości.[ENTER]Uzyskane w ten sposób punkty możesz[ENTER]porozdawać na nowo.[ENTER][ENTER]Czy chcesz użyć zwoju? 	Ezzel a tekerccsel visszavonhatod az összes[ENTER]eddigi státuszfejlesztést. Ez az összes[ENTER]paraméteredre vonatkozik: az ÉSZ, INT, ERŐ és[ENTER]ÜGY visszaáll a minimális értékre.[ENTER]Az így kapott pontokat újra[ENTER]elosztogathatod.[ENTER][ENTER]Szeretnéd használni a tekercset? 
+Dziękuje ze zechciałeś poświęcić dla mnie swój[ENTER]czas! Teraz zbieram informacje o Krainie Gigantów. To[ENTER]bardzo trudne zadanie i oczywiście potrzebuję[ENTER]informacji z pierwszej reki. Czy zechciał byś[ENTER]pojechać dla mnie do Krainy Gigantów? Wiesz, że nie[ENTER]zapomnę o nagrodzie. 	Köszönöm, hogy időt szántál rám! Most az Óriások[ENTER]Földjéről gyűjtök információkat. Ez nagyon nehéz[ENTER]feladat, és természetesen első kézből származó[ENTER]információkra van szükségem. Elmennél nekem az[ENTER]Óriások Földjére? Tudod, hogy a jutalomról sem[ENTER]feledkezem meg. 
+Dziękujemy za udział w testach. Bardzo prosimy zgłaszać przez support po zalogowaniu na stronę.	Köszönjük, hogy részt vettél a tesztelésben. Kérjük, jelentsd a hibákat a támogatáson keresztül, miután bejelentkeztél az oldalra.
+Dziękuję Ci bardzo. Nareszcie mogę pogrzebać swą[ENTER]wierną, lecz już bardzo zużytą starą wędkę.[ENTER]Łowienie ryb to dla mnie nie tylko zarobek, ale[ENTER]również największa przyjemność dnia! 	Nagyon köszönöm. Végre eláshatom a hűséges, de[ENTER]már nagyon elhasznált régi horgászbotomat.[ENTER]A halászat nekem nemcsak megélhetés, hanem[ENTER]a nap legnagyobb öröme is! 
+Dziękuję Ci, chodź razem ze mną, ale powoli, nie dam rady się spieszyć...	Köszönöm, gyere velem, de lassan, nem tudok sietni...
+Dziękuję ci, to na pewno wymagało od ciebie sporo[ENTER]wysiłku.[ENTER]Wszystko poszło zgodnie z planem. Moje kości[ENTER]jeszcze nie zerdzewiały. Weź to: 	Köszönöm, ez biztosan sok erőfeszítésedbe[ENTER]került.[ENTER]Minden a terv szerint ment. A csontjaim[ENTER]még nem rozsdásodtak be. Fogd ezt: 
+Dziękuję, że przyniosłeś mi ten list. W końcu wiem, co się[ENTER]naprawdę wydarzyło. 	Köszönöm, hogy elhoztad nekem ezt a levelet. Végre tudom, mi[ENTER]történt valójában. 
+Dämonenkralle des Stück Dämonenkralle des Stück 	Démonkarom darab, Démonkarom darab 
+Efetku nie można cofnąć, przedłużyć można tylko raz!	A hatást nem lehet visszavonni, csak egyszer lehet meghosszabbítani!
+Ein Brief den mir mein Späher hinterlassen hat Ich bin erschüttert Lass uns gemeinsam seine letzten Worte lesen 	Egy levél, amit a felderítőm hagyott nekem. Megrendültem. Olvassuk el együtt az utolsó szavait. 
+Eine geheimnisvolle Aura die aus dem Inneren einer Festung strömt Interessant Schaue dich zunächst einmal in der näheren Umgebung dort um Ich habe da einen Verdacht worum es sich bei dieser Aura handeln könnte Hier nimm dieses Papier und wickel es um deine Waffe Wenn sich mein Verdacht bestätigt sollte sich das Papier schwarz färben sobald du damit Dämonen tötest die unter dem Einfluss der dunklen Aura stehen 	Egy titokzatos aura árad az erőd belsejéből. Érdekes. Először nézz körül a közvetlen környéken. Van egy gyanúm, hogy mi lehet ez az aura. Tessék, fogd ezt a papírt, és tekerd a fegyvered köré. Ha a gyanúm beigazolódik, a papír feketére színeződik, amint megölsz vele sötét aura hatása alatt álló démonokat. 
+Ekscytujące przygody w MT2009 PLUS to dopiero[ENTER]początek. Na rozpoczęcie dostaniesz kilka[ENTER]podstawowych informacji i różnych zadań od[ENTER]Strażnika Miejskiego. Proszę, udaj się do niego,[ENTER]już na Ciebie czeka.[ENTER][ENTER]Jeśli będziesz chciał zapolować, znajdziesz kilka[ENTER]dzikich zwierząt na zewnątrz wioski, które są[ENTER]oznaczone na czerwono na Mini-Mapie. Na początek[ENTER]powinieneś polować na najłatwiejsze zwierzęta,[ENTER]np. Dzikie Psy.[ENTER]Powodzenia! 	A MT2009 PLUS izgalmas kalandjai[ENTER]még csak most kezdődnek. Induláskor[ENTER]kapsz néhány alapvető információt és különféle[ENTER]feladatokat a Városőrtől. Kérlek, menj[ENTER]el hozzá, már[ENTER][ENTER]vár rád. Ha vadászni szeretnél, a[ENTER]falun kívül találsz néhány vadállatot,[ENTER]amelyek vörössel vannak jelölve a Minitérképen.[ENTER]Kezdetben a legkönnyebb állatokra vadássz, például[ENTER]Vadkutyákra. Sok[ENTER]szerencsét! 
+Eliminacja Sekty w Dolinie I 	Szekta kiirtása a völgyben I 
+Eliminacja Sekty w Dolinie II 	Szekta kiirtása a völgyben II 
+Eliminacja Sekty w Dolinie III 	Szekta kiirtása a völgyben III 
+Entzünde die Bannkreise und schicke den Rotdrachen in die Verbannung 	Gyújtsd meg a száműzőköröket, és száműzd a Vörös Sárkányt 
+Entzünde mithilfe der Bannbeutel die magischen Kreissymbole und schicke den Rotdrachen in die Verbannung 	A száműzőzacskók segítségével gyújtsd meg a mágikus körjeleket, és száműzd a Vörös Sárkányt 
+Erledige 30 Dämonen und bringe mir als Beweis dafür ihre Dämonenkrallen 	Győzz le 30 démont, és hozd el nekem bizonyítékul a démonkarmaikat 
+Erledige 30 Dämonen und bringe Yak Hwan als Beweis ihre Dämonenkrallen 	Győzz le 30 démont, és hozd el Yak Hwannak bizonyítékul a démonkarmaikat 
+Erledige 300 Feuerland Dämonen in der Nähe der Festung und dem Fundort der Sonnenkräuter 	Győzz le 300 Tűzföld-démont az erőd és a napfűtelep környékén 
+Esencja Natury - Można ją zdobyć z niedźwiedzi, ale największa szansa na zdobycie jest u półbożka natury Bera.	A Természet esszenciája - Medvéktől szerezhető, de a legnagyobb eséllyel Ber, a természet félistene hullajtja.
+Esencja Wody - Można ją znaleźć w oazie na pustyni.	A Víz esszenciája - A sivatagi oázisban található.
+Esencję Natury - mogę ją zdobyć z niedźwiedzi, jednak najlepiej będzie upolować półbożka natury Bera.	A Természet esszenciáját - medvéktől megszerezhetem, de a legjobb, ha levadászom Bert, a természet félistenét.
+Esencję Wody - podobno znajdę ją w oazie na pustyni.	A Víz esszenciáját - állítólag a sivatagi oázisban megtalálom.
+Festung erkunden 	Az erőd felderítése 
+Flammen des Fegefeuers 	A Purgatórium lángjai 
+Folge dem Angriffstrupp in die Rotdrachenfestung und suche nach dem Kommandanten 	Kövesd a támadócsapatot a Vörös Sárkány erődjébe, és keresd meg a parancsnokot 
+Folge ihnen und treffe sie in der Rotdrachenfestung Suche nach dem Kommandanten Er wird dich in den Angriffsplan einweihen 	Kövesd őket, és találkozz velük a Vörös Sárkány erődjében. Keresd meg a parancsnokot, ő beavat a támadási tervbe 
+Futra Mu-Rang? Na pewno przydadzą mi się. Zrobię[ENTER]sobie z nich nową bieliznę. Proszę, oto woreczek[ENTER]Yang za twój trud. Spójrz, znalazłem wczoraj[ENTER]stary zwój, może ci się przyda. 	Mu-Rang szőrméi? Biztosan jól jönnek majd. Új[ENTER]alsóneműt csinálok belőlük. Tessék, itt egy zacskó Yang[ENTER]a fáradozásodért. Nézd, tegnap találtam egy[ENTER]régi tekercset, talán hasznodra lehet. 
+Futro Tygrysa 	Tigrisszőrme 
+Gdybyś zgodził się mi pomóc i udało Ci się dostarczyć przesyłkę w ciągu 10 minut, zdołam zorganizować dla Ciebie dodatkowe 45 miejsc w Twoim depozycie jako forma podziękowania. To zadanie nie jest łatwe, ale wiem, że mogę na Tobie polegać. Czy chcesz mi pomóc?	Ha beleegyezel, hogy segítesz nekem, és sikerül 10 percen belül kézbesítened a küldeményt, el tudok intézni neked további 45 helyet a raktáradban köszönetképpen. Ez a feladat nem könnyű, de tudom, hogy számíthatok rád. Segítesz nekem?
+Gedulde dich noch Stunde n und Minute n 	Légy még türelemmel még néhány óráig és percig 
+Gildia nabyła teren! 	A céh megszerezte a területet! 
+Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Az a céh, amelynek már van területe, nem[ENTER]vehet másikat. 
+Gniew Pająka I 	A Pók haragja I 
+Gniew Pająka II 	A Pók haragja II 
+Gotowe! Twój koń ma teraz juki, dzięki którym będziesz mógł zabrać ze sobą znacznie więcej podczas swoich podróży. Traktuj go dobrze i powodzenia	Kész! A lovadnak most már van málhazsákja, amelynek köszönhetően sokkal több mindent vihetsz magaddal az utazásaid során. Bánj vele jól, és sok sikert!
+Gratulacje! Udało Ci się zerwać kwiat!	Gratulálok! Sikerült leszakítanod a virágot!
+Gravur entschlüsseln 	Gravírozás megfejtése 
+Grota Wygnańców V1	Száműzöttek barlangja V1
+Grota Wygnańców V2	Száműzöttek barlangja V2
+Grupa %s próbuje zabić Niebieskiego Smoka! 	A(z) %s csoport megpróbálja megölni a Kék Sárkányt! 
+Grupa %s zabiła Niebieskiego Smoka! 	A(z) %s csoport megölte a Kék Sárkányt! 
+Gunst und Groll 	Kegy és harag 
+Gut dass du hier bist Wir wurden entdeckt und mussten die Festung früher als geplant stürmen Zuerst lief es gut doch dann gegen Razador waren wir chancenlos das ganze Bataillon ist gefallen Ich bin der letzte Kannst du Yak Hwan Bericht erstatten Danke 	Jó, hogy itt vagy. Észrevettek minket, és a tervezettnél korábban kellett megrohamoznunk az erődöt. Eleinte jól ment, de aztán Razadorral szemben esélyünk sem volt, az egész zászlóalj elesett. Én vagyok az utolsó. Be tudnál számolni Yak Hwannak? Köszönöm. 
+Gute Arbeit Die Verteidigungslinien der Flammendämonen wurde durch dich empfindlich geschwächt Warte einen Moment während ich mich mit meinen Strategen über das weitere Vorgehen berate 	Szép munka. A lángdémonok védővonalát érzékenyen meggyengítetted. Várj egy pillanatot, amíg megbeszélem a stratégáimmal a további teendőket. 
+Gute Arbeit Nun können wir der Schlange den Kopf abschlagen Diesmal werden wir Razador vernichten Nimm schon mal das Reine Lumen an dich Ich werde ein paar letzte Vorbereitungen treffen Ruhe dich so lange aus 	Szép munka. Most levághatjuk a kígyó fejét. Ezúttal elpusztítjuk Razadort. Vedd magadhoz a Tiszta Lument. Elvégzek még néhány utolsó előkészületet. Addig pihenj. 
+Gwiazdy nie pojawiły się na niebie. Jeszcze jest[ENTER]za wcześnie. Musisz poczekać jeszcze %s. 	A csillagok még nem jelentek meg az égen. Még[ENTER]túl korai. Még várnod kell %s. 
+Halo! Pobudka, skup się! nie możesz mieć otwartych innych okien.	Halló! Ébresztő, koncentrálj! Nem lehet más ablak nyitva.
+Handlarka wręczyła Ci Ozdoby Diament za pomoc.	A Kereskedőnő segítségedért cserébe átadta a Gyémánt díszeket.
+Hast du Neuigkeiten 	Vannak híreid? 
+Heh… widzę, że masz oko do interesów. Wiesz, kiedyś sam byłem w tym fachu… skrzynie, skarby, szybkie ręce – piękne czasy. Teraz wolę spokojniejsze życie… ale stare nawyki nie rdzewieją, heh.	Heh... látom, van szemed az üzlethez. Tudod, valamikor én is ebben a szakmában dolgoztam... ládák, kincsek, gyors kezek - szép idők voltak. Most már a nyugodtabb életet kedvelem... de a régi szokások nem rozsdásodnak be, heh.
+Hej - ty! Tak, ty - wyglądasz na inteligentną[ENTER]osobę... Jest konkurs, który nazywa sie Konkurs[ENTER]OX. Możesz wykazać się w nim swoją wiedzą.[ENTER]Jeżeli wygrasz, otrzymasz niezłą nagrodę. 	Hé, te! Igen, te - értelmesnek tűnsz...[ENTER]Van egy verseny, az OX-verseny.[ENTER]Megmutathatod a tudásodat. Ha nyersz,[ENTER]szép jutalmat kapsz. 
+Hej! Na co się tak gapisz?! 	Hé! Mit bámulsz?! 
+Hej! Uciekanie jak zwykły tchórz Ci nie pomoże. 	Hé! Az elfutás, mint egy közönséges gyáva, nem segít rajtad. 
+Hej, mam pytanie! Wiem, że ktoś inny jest[ENTER]odpowiedzialny za Konie, ale osoba ta ma duży[ENTER]problem... Konie są bardzo wyczerpane przez[ENTER]wojnę. Jak wszystkie zwierzęta, one również muszą[ENTER]coś jeść... 	Hé, lenne egy kérdésem! Tudom, hogy valaki más a[ENTER]felelős a lovakért, de annak az embernek nagy[ENTER]gondja van... A lovakat nagyon kimerítette a[ENTER]háború. Mint minden állatnak, nekik is[ENTER]enniük kell valamit... 
+Hej, masz chwilkę? Jak widzisz, jestem Łowcą,[ENTER]moja rodzina poluje od pokoleń. Wszyscy w mojej[ENTER]rodzinie byli łowcami, to rodzina z tradycjami.[ENTER]Ale ja popełniłem wielki błąd, który zhańbi mnie[ENTER]w oczach rodziny... 	Hé, van egy perced? Mint látod, Vadász vagyok,[ENTER]a családom nemzedékek óta vadászik. A családom[ENTER]minden tagja vadász volt, hagyományokkal bíró[ENTER]család vagyunk. De én súlyos hibát követtem el,[ENTER]amely szégyent hoz rám a családom szemében... 
+Hej, słyszałeś już? Odkryto wielką ruinę na Ziemi Ognistej. Gdybym był takim wojownikiem jak ty, odważyłbym się tam wyruszyć, jednak moje umiejętności na to nie wystarczają 	Hé, hallottad már? Hatalmas romot fedeztek fel a Tűzföldön. Ha olyan harcos lennék, mint te, megkockáztatnám az odautat, de az én képességeim nem elegendők hozzá 
+Hej, ty tam! Podejdź tutaj, chcę przeprowadzić na tobie kilka eksperymentów! 	Hé, te ott! Gyere ide, kísérleteket akarok végezni rajtad! 
+Hej, ty! Jeżeli chcesz walczyć, podejdź tu! 	Hé, te! Ha harcolni akarsz, gyere ide! 
+Hm wir tappen im Dunkeln Ich habe rein gar nichts über diese geheimnisvolle Festung herausfinden können In diesem Brief habe ich alles zusammengetragen was wir bis jetzt wissen Bitte überbringe ihn Yon I Walker Er wird wissen was zu tun ist 	Hm, tapogatózunk a sötétben. Semmit sem sikerült kiderítenem erről a titokzatos erődről. Ebben a levélben összegyűjtöttem mindent, amit eddig tudunk. Kérlek, vidd el Yon I Walkernek. Ő tudni fogja, mit kell tenni. 
+Hm, niestety ten Matowy Lód jest nadtopiony i[ENTER]bezużyteczny dla mnie. Proszę przynieś mi jakiś[ENTER]inny!	Hm, sajnos ez a Matt Jég félig megolvadt, és[ENTER]haszontalan számomra. Kérlek, hozz nekem egy[ENTER]másikat!
+Hm, papier ma dziwny kolor, a pieczęć jest jakaś[ENTER]krzywa. To chyba falsyfikat. Proszę, zdobądź dla[ENTER]mnie prawdziwe Notatki! Fałszywe są bezużyteczne.	Hm, a papír színe furcsa, a pecsét pedig valahogy[ENTER]ferde. Ez valószínűleg hamisítvány. Kérlek, szerezz[ENTER]nekem valódi Jegyzeteket! A hamisak haszontalanok.
+Hm, Tej Księgi nie da się w ogóle czytać, a do[ENTER]tego wypadają z niej strony... Przykro mi. Jest[ENTER]dla mnie bezużyteczna. Proszę, przynieś mi inną.	Hm, ezt a könyvet egyáltalán nem lehet olvasni,[ENTER]ráadásul kihullanak belőle az oldalak... Sajnálom.[ENTER]Haszontalan számomra. Kérlek, hozz nekem egy másikat.
+Hm, ten certyfikat wygląda na zwietrzały.[ENTER]Popatrz, łamie się i kruszy a tylko go dotknąłem.[ENTER]Obawiam się, że nie mogę go użyć do badań.[ENTER]Proszę, przynieś mi jakiś inny! 	Hm, ez a tanúsítvány elévültnek tűnik.[ENTER]Nézd, törik és porlad, pedig csak hozzáértem.[ENTER]Attól tartok, nem tudom felhasználni a[ENTER]kutatáshoz. Kérlek, hozz nekem egy másikat! 
+Hm, ten konar jest bardzo cienki i lekko wygięty.[ENTER]Obawiam się, że nie nada się do moich badań.[ENTER]Proszę, znajdź inny! 	Hm, ez az ág nagyon vékony és kissé görbe.[ENTER]Attól tartok, nem lesz jó a kutatásomhoz.[ENTER]Kérlek, keress egy másikat! 
+Hm, ten konar jest cienki i karłowaty. Obawiam[ENTER]się, że jest zbyt słaby dla mnie. Przynieś mi[ENTER]inny!	Hm, ez az ág vékony és satnya. Attól tartok,[ENTER]túl gyenge nekem. Hozz nekem egy[ENTER]másikat!
+Hm, widzisz tę głęboką rysę? Przykro mi, ale ta[ENTER]Pamiątka Po Demonie jest uszkodzona, z niej[ENTER]niczego się już nie dowiem. Proszę przynieś mi[ENTER]inną!	Hm, látod ezt a mély karcolást? Sajnálom, de ez a[ENTER]Démoni Emléktárgy sérült, belőle[ENTER]már semmit sem tudok meg. Kérlek, hozz nekem[ENTER]egy másikat!
+Hm. Lochy Małp nie są miejscem, którego szukamy.[ENTER]Musimy spróbować jeszcze raz! Zgodnie z tym co[ENTER]jest tutaj napisane, musimy udać się do Lochu[ENTER]Pająków. Jednak najpierw musimy zająć się[ENTER]ważniejszą sprawą: Kapitan jest zaniepokojony,[ENTER]ponieważ do wioski regularnie przybywają[ENTER]nieznajomi i zadają dziwne pytania. Udaj się do[ENTER]Kapitana i zbadaj tę sprawę. 	Hm. A majomtanyák nem azok a helyek,[ENTER]amiket keresünk. Újra kell próbálkoznunk! Az itt[ENTER]leírtak szerint a Pókkazamatába kell mennünk.[ENTER]De először egy fontosabb ügyet kell[ENTER]intéznünk: a Kapitány aggódik, mert a faluba[ENTER]rendszeresen idegenek érkeznek, és furcsa kérdéseket[ENTER]tesznek fel. Menj el a Kapitányhoz, és[ENTER]vizsgáld ki az ügyet. 
+Hm.... Ząb wygląda na popsuty...[ENTER]Prawdopodobnie nie będę mógł użyć go do moich[ENTER]badań. Proszę, przynieś mi inny!	Hm.... A fog elromlottnak tűnik...[ENTER]Valószínűleg nem tudom felhasználni a[ENTER]kutatásomhoz. Kérlek, hozz nekem egy másikat!
+Hmm, widzę, że jeszcze nie masz wszystkiego, czego potrzebuję. Pamiętaj, że potrzebujesz Medalu Konnego oraz 5 sztuk Materiału Rzemieślniczego. Wróć, gdy będziesz miał te przedmioty, a przygotuję dla ciebie juki. Twój koń zasługuje na to, by być lepiej wyposażonym!	Hmm, látom, még nincs meg mindened, amire szükségem van. Ne feledd, hogy szükséged van egy Lovas éremre és 5 darab Kézműves anyagra. Gyere vissza, ha megvannak ezek a tárgyak, és elkészítem neked a málhazsákot. A lovad megérdemli, hogy jobban fel legyen szerelve!
+Hmm... wróć później, abym mógł dać ci zwoj teleportacyjny z współrzędnymi ruin... czy wyruszysz tam i opowiesz mi o tym? Jestem bardzo ciekawy... hoho 	Hmm... gyere vissza később, hogy adhassak neked egy teleportálótekercset a rom koordinátáival... elmész oda, és mesélsz róla? Nagyon kíváncsi vagyok... hoho 
+Ich komme gut voran mir der Suspension Doch ein weiteres Mal bin ich noch auf deine Hilfe angewiesen 	Jól haladok a felfüggesztéssel. De még egyszer szükségem van a segítségedre. 
+Ich wusste du würdest es schaffen Großartig Nun werden wir alles für die Verbannung des Rotdrachen vorbereiten Ich lasse dich rufen sobald wir bereit sind 	Tudtam, hogy sikerülni fog. Nagyszerű. Most mindent előkészítünk a Vörös Sárkány száműzéséhez. Hívatlak, amint készen állunk. 
+Idź do Handlarki Różności. 	Menj a Vegyeskereskedőnőhöz. 
+Idź do Handlarki Różnościami. 	Menj a Vegyeskereskedőnőhöz. 
+Idź do Handlarza Bronią 	Menj a Fegyverkereskedőhöz 
+Idź do Uriela, ma dla Ciebie zadanie.	Menj Uriélhez, van egy feladata a számodra.
+Im lepiej rozumiesz recepturę, tym lepszą miksturę będziesz mógł wytworzyć. Zapoznaj się z przepisem i spróbuj wytworzyć Fioletową Miksturę. Wytwarzając miksturę musisz ją gdzieś przechować, dlatego będziesz potrzebować jeszcze Pustą Butelkę. Ta mała butelka będzie wystarczająca do wytworzenia tej mikstury. Trzymaj.	Minél jobban értesz a recepthez, annál jobb elixírt tudsz készíteni. Ismerkedj meg a recepttel, és próbáld meg elkészíteni a Lila Elixírt. Az elixír készítésekor valahol tárolnod kell, ezért szükséged lesz még egy Üres Üvegre. Ez a kis üveg elég lesz ennek az elixírnek az elkészítéséhez. Tessék.
+Informacja	Információ
+Informacja: Handlarka Różności sprzedaje mikstury[ENTER]regeneracyjne oraz inne przedmioty, które w[ENTER]przyszłości mogą Ci się przydać. Nie zaszkodzi[ENTER]zatem, zrobić na niej dobre wrażenie. A teraz[ENTER]idź. 	Információ: A Vegyeskereskedőnő regeneráló[ENTER]elixíreket és más tárgyakat árul, amelyek a[ENTER]jövőben jól jöhetnek neked. Nem árt tehát,[ENTER]ha jó benyomást teszel rá. Most pedig[ENTER]indulj. 
+Istnieje %d%% szansa na pomyślne ulepszenie, w przypadku niepowodzenia poziom kilofa zostanie zredukowany o 1, a punkty wyzerowane. To co, ulepszamy?	%d%% az esélye a sikeres fejlesztésnek, sikertelenség esetén a csákány szintje 1-gyel csökken, a pontjai pedig nullázódnak. Na, fejlesztünk?
+Istnieje na to sposób. Możemy stworzyć Oczyszczający Amulet Wód, który posiada magiczne właściwości oczyszczania skażonych wód i przywracania im naturalnej równowagi. Jednak do jego stworzenia potrzebujemy specjalnych składników.	Van rá mód. Készíthetünk Víztisztító Amulettet, amelynek varázserejével megtisztíthatjuk a szennyezett vizeket, és visszaállíthatjuk természetes egyensúlyukat. A elkészítéséhez azonban különleges hozzávalókra van szükségünk.
+Itemy +9	Tárgyak +9
+Itemy +9 i KD+4	Tárgyak +9 és KD+4
+Ja Eigentlich wurden die Bannkreise aktiviert und die Entflammung hat auch stattgefunden und die Verbannung hatte begonnen aber der Rotdrache war so mächtig dass dies fehlgeschlagen ist Er sagte dass er Yamachun 6091 wiederbeleben wird und er die Versiegelung entfernen wird Aber er hat auch großen Schaden durch unseren Verbannungs Versuch erlitten 	Igen. Valójában a száműzőkörök aktiválódtak, a lángra gyújtás is megtörtént, és a száműzés elkezdődött, de a Vörös Sárkány olyan hatalmas volt, hogy ez kudarcot vallott. Azt mondta, hogy feltámasztja Yamachunt (6091), és eltávolítja a pecsétet. De a száműzési kísérletünk neki is nagy kárt okozott. 
+Ja hier sind sie 	Igen, itt vannak 
+Ja postaram się zbadać tak dużo jak to możliwe z[ENTER]tej stopionej brei. Nie będę mógł przebadać[ENTER]kolejnego Matowego Lodu aż do jutra.	Igen, megpróbálok annyit kideríteni, amennyit csak[ENTER]lehet ebből az olvadt péppől. Következő Matt Jeget[ENTER]csak holnapig tudok megvizsgálni.
+Jako nagrodę otrzymasz od Biologa Chaegirab:	Jutalmul ezt kapod Chaegirab biológustól:
+Jednak będę potrzebował czasu, aby uratować[ENTER]przynajmniej parę stron, dlatego też kolejną[ENTER]Księgę będę w stanie zbadać dopiero jutro.	Időre lesz szükségem azonban, hogy legalább[ENTER]néhány oldalt megmentsek, ezért a következő[ENTER]könyvet csak holnap tudom megvizsgálni.
+Jednak będę potrzebował trochę czasu na[ENTER]zanalizowanie go i dopiero jutro mogę przebadać[ENTER]kolejny Ząb. 	Azonban kell egy kis idő, hogy elemezzem, ezért[ENTER]csak holnap tudok megvizsgálni egy következő[ENTER]fogat. 
+jest resetowany do minimalnej wartości. 	visszaáll a minimális értékre. 
+Jest to fragment Smoczego Kamienia, bardzo[ENTER]rzadkiego i cennego kryształu o niebywałej mocy.[ENTER]Mówi się, że drzemie w nim dusza smoka. Ach,[ENTER]jakie to piękne![ENTER]Czujesz, jak przepełnia cię jego moc?[ENTER]Przynieś mi łącznie dziesięć takich fragmentów, a[ENTER]zespolę je w jeden kamień. 	Ez egy Sárkánykő töredéke, egy nagyon[ENTER]ritka és értékes kristályé, páratlan erővel.[ENTER]Azt mondják, egy sárkány lelke szunnyad benne. Ó,[ENTER]milyen gyönyörű![ENTER]Érzed, ahogy áthatja az erejével?[ENTER]Hozz nekem összesen tíz ilyen töredéket, és[ENTER]egyetlen kővé olvasztom őket. 
+Jestem gotowy! 	Készen állok! 
+Jestem gotowy.	Készen állok.
+Jestem pod wrażeniem, jak daleko zaszedłeś. Widziałam wielu, którzy upadli znacznie wcześniej, ale ty masz w sobie coś wyjątkowego. Potencjał, którego nie widuje się często.	Lenyűgöz, milyen messzire jutottál. Sokakat láttam, akik jóval korábban elbuktak, de benned van valami különleges. Olyan potenciál, amelyet nem látni gyakran.
+Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Én csak Földügynök vagyok.[ENTER]Nem tudom csökkenteni az árat.[ENTER]Kérlek, hozz nekem több Yangot. 
+Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Én vagyok ennek a területnek a Kezelője, és az[ENTER]eladásáért felelek. Mielőtt a szörnyek[ENTER]elfoglalták a szárazföldet a kontinensen, nem volt[ENTER]hiány földből, és mindenki elégedett volt. Most[ENTER]a földet csak céhterületek céljára adom el.[ENTER]Csak a céhvezetőkkel üzletelek.[ENTER]Meg akarod venni ezt a területet? 
+Jesteś chroniony przed Klątwą Małp.	Védve vagy a Majmok átka ellen.
+Jesteś gotów, by poznać tajniki zielarstwa. Zielarstwo to sztuka zbierania rzadkich i cennych roślin, które mogą być używane do tworzenia eliksirów, mikstur i innych przedmiotów. Jest to umiejętność wymagająca precyzji i wiedzy, ale przynosi wiele korzyści.	Készen állsz arra, hogy megismerd a gyógynövénygyűjtés titkait. A gyógynövénygyűjtés ritka és értékes növények gyűjtésének művészete, amelyekből elixíreket, főzeteket és más tárgyakat lehet készíteni. Pontosságot és tudást igénylő képesség, de sok haszonnal jár.
+Jesteś naszym wybawcą! Jestem ci dozgonnie[ENTER]wdzięczna. Proszę, to moje Yang. Zabierz,[ENTER]wprawdzie nie jest zbyt dużo, ale w pełni[ENTER]zasłużyłeś. 	Te vagy a megmentőnk! Örökké hálás[ENTER]vagyok neked. Tessék, itt a Yangom.[ENTER]Fogd, bár nem sok, de teljes[ENTER]mértékben megérdemled. 
+Jesteś pierwszym, który domaga się dostępu do[ENTER]Świątyni Smoka. Wpuszczę cię, o ile posiadasz[ENTER]wystarczającą ilość Krętych Kluczy. Na początku[ENTER]musisz jednak ustalić tajemną liczbę. W przeciągu[ENTER]następnych 5 minut możesz ją przekazać swoim[ENTER]kompanom, którzy wtedy też udzielę dostępu.[ENTER]Pamiętaj również, że moc Kluczy wystarczy jedynie[ENTER]na 60 minut. W przeciągu tego czasu musicie[ENTER]pokonać Smoka! 	Te vagy az első, aki bebocsátást kér a[ENTER]Sárkánytemplomba. Beengedlek, ha van elég[ENTER]Csavart kulcsod. Először azonban meg kell[ENTER]határoznod a titkos számot. A következő 5 percben[ENTER]átadhatod a társaidnak, akiknek szintén[ENTER]megadom a belépést.[ENTER]Ne feledd azt sem, hogy a kulcsok ereje csak[ENTER]60 percre elég. Ez idő alatt le kell[ENTER]győznötök a Sárkányt! 
+Jesteś przemieniony.	Átváltoztál.
+Jesteś za daleko, podejdź bliżej.	Túl messze vagy, gyere közelebb.
+Jesteśmy tak blisko celu – nie rezygnuj! Przynieś[ENTER]mi Skóry Mantykory! 	Olyan közel vagyunk a célhoz - ne add fel! Hozz[ENTER]nekem Mantikór-bőröket! 
+Jeszcze troszkę 	Még egy kicsit 
+Jeśli chcesz wyposażyć swojego konia w juki, będę potrzebował od ciebie dwóch rzeczy:	Ha fel akarod szerelni a lovadat málhazsákkal, két dologra lesz szükségem tőled:
+Jeśli chcesz zabiorę cię bezpośrednio do jaskini[ENTER]Smoka. Daj mi teraz 	Ha szeretnéd, közvetlenül a Sárkány barlangjába[ENTER]viszlek. Adj most 
+Jeśli kiedykolwiek będziesz potrzebował więcej Masek Sabaha, śmiało podejdź i kup je ode mnie. Każda z nich oferuje te same moce i ochronę przed klątwą w Świątyni Hwang.	Ha valaha is több Sabah-maszkra lenne szükséged, bátran gyere, és vedd meg tőlem. Mindegyik ugyanazokat az erőket és átokvédelmet kínálja a Hwang-templomban.
+Jeśli Min-Sun naprawdę potrzebuje tej księgi, to znaczy, że coś większego się dzieje. Pamiętaj o moich słowach, kiedy wrócisz do niej. Nie wszyscy, którzy oferują pomoc, mają na myśli twoje dobro.	Ha Min-Sunnak tényleg szüksége van erre a könyvre, az azt jelenti, hogy valami nagyobb dolog van készülőben. Emlékezz a szavaimra, amikor visszamész hozzá. Nem mindenki, aki segítséget ajánl, a te javadat akarja.
+Jeśli pomożesz nam w tej sprawie, to otrzymasz[ENTER]drogocenną Księgę, która należała do[ENTER]mojego poległego towarzysza Mi-Songa. Za to[ENTER]musisz znacznie przerzedzić populację Tygrysów. 	Ha segítesz nekünk ebben az ügyben, megkapod a[ENTER]nagy értékű Könyvet, amely a elesett[ENTER]társamé, Mi-Songé volt. Cserébe jelentősen meg kell[ENTER]ritkítanod a Tigrisek számát. 
+Jeżeli chcesz rady, udaj się z tą Księgą do Uriela, jeśli ktokolwiek miałby Ci pomóc to na pewno nie będzie to Min-Sun.	Ha tanácsot kérsz, ezzel a Könyvvel menj Urielhez, ha valaki segíthet neked, az biztosan nem Min-Sun lesz.
+Jeżeli masz odpowiednio dużo szczęścia będziesz mógl zawalczyć o wyłowienie ryby. Zobaczysz wtedy okno mini-gry. Gra aktywuje się po 3 sekundach, dlatego masz chwilę na przygotowanie się. Kiedy zostanie aktywowana, Twoim zdaniem jest utrzymanie ryby w zielonym polu. Kiedy klikasz spację, rybka zostanie pchnięta do góry.	Ha elég szerencsés vagy, megküzdhetsz a hal kifogásáért. Ekkor megjelenik egy minijáték-ablak. A játék 3 másodperc után aktiválódik, így van egy kis időd felkészülni. Amikor aktiválódik, a feladatod az, hogy a halat a zöld mezőben tartsd. Amikor megnyomod a szóköz billentyűt, a halacska felfelé lökődik.
+Jeżeli nie interesuje ciebie bieganie za kwiatkami, możesz je zdobyć na rynku od innych graczy, albo zdobyć zabijając potwory. Sam zdecyduj co będzie dla Ciebie lepsze!	Ha nem érdekel a virágok hajkurászása, megveheted őket a piacon más játékosoktól, vagy megszerezheted szörnyek legyőzésével. Döntsd el magad, melyik a jobb neked!
+Jeżeli przyniesiesz odrobinę Yang i pyłu, mogę dla Ciebie to zrobić. Daj mi miksturę, której efekt chcesz przedłużyć.	Ha hozol egy kis Yangot és port, megtehetem neked. Add ide az elixírt, amelynek a hatását meg szeretnéd hosszabbítani.
+Juki Konne	Lótáska
+Juki Konne zostały poszerzone o dodatkowe miejsce.	A Lótáska további hellyel bővült.
+Juki to specjalne sakwy, które możesz zamontować na swoim koniu. Dzięki nim będziesz mógł przenosić więcej przedmiotów w trakcie swoich podróży. Bez nich twój koń nie pokaże pełni swoich możliwości!	A málhazsák különleges táska, amelyet felszerelhetsz a lovadra. Segítségével több tárgyat vihetsz magaddal az utazásaid során. Nélküle a lovad nem mutathatja meg a benne rejlő összes képességet!
+Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Már mondtam, hogy nem adhatok el területet[ENTER]akárkinek. Remélem, megérted... 
+Już nie potrzebuję tego starego, dziwacznego,[ENTER]trójkątnego przedmiotu. 	Erre a régi, furcsa, háromszögletű tárgyra[ENTER]már nincs szükségem. 
+Kamienie Metin zakłócają spokój pustyni, a ich moc przyciąga coraz groźniejsze stworzenia. Musimy je zniszczyć, aby ochronić naszą ziemię. Pokaż, że możesz stawić czoła tej sile.	A Metinkövek megzavarják a sivatag nyugalmát, erejük pedig egyre veszélyesebb lényeket vonz. El kell pusztítanunk őket, hogy megvédjük a földünket. Mutasd meg, hogy szembe tudsz szállni ezzel az erővel.
+Kamień ma wielką moc, którą muszę wykorzystać. To wszystko, co mogę powiedzieć. Proszę, zdobądź go dla mnie. Członkowie sekty są niebezpieczni i nie cofną się przed niczym, aby chronić to, co uważają za swoje. Nie rzucaj się w oczy i działaj ostrożnie.	A kőben hatalmas erő rejlik, amelyet fel kell használnom. Ennyit mondhatok. Kérlek, szerezd meg nekem. A szekta tagjai veszélyesek, és semmitől sem riadnak vissza, hogy megvédjék azt, amit a magukénak tartanak. Ne tűnj fel, és óvatosan cselekedj.
+Kamień Tygrysa	Tigriskő
+Kapelusz nie jest zrobiony ze słomy tylko z[ENTER]włókien kokosowych. A one nie przydadzą mi się nanic. 	A kalap nem szalmából, hanem kókuszrostból[ENTER]készült. Arra pedig semmi szükségem. 
+Każdy posiadacz Demonicznego Klucza może wejść do Wieży pomimo osiągnięcia standardowego limitu wejść.	Minden Démoni Kulcs birtokosa beléphet a Toronyba, még ha el is érte a szokásos belépési korlátot.
+Kehre mit dem Reinen Lumen zu Yak Hwan zurück 	Térj vissza a Tiszta Lummal Yak Hwanhoz 
+Kiedy będziesz gotowy podejdź do zbiornika wodnego w Mieście Pierwszym, mocno się zamachnij i zarzuć wędkę. Teraz czekaj i bądź cierpliwy.	Ha készen állsz, menj a vízhez az Első Városban, lendítsd meg erősen a botot, és vesd be a horgot. Most várj, és légy türelmes.
+Kiedy zdobędziesz Esencję Natury i Esencję Wody, wróć do mnie. Wspólnie stworzymy amulet, który oczyści nasze wody i przywróci życie rybom. Powodzenia!	Ha megszerezted a Természet esszenciáját és a Víz esszenciáját, gyere vissza hozzám. Együtt elkészítjük az amulettet, amely megtisztítja a vizeinket, és visszaadja az életet a halaknak. Sok szerencsét!
+Kiedy złapiesz rybę na przynęte zostanie to zakomunikowane poprzez chmurkę z ikoną ryby nad głową postaci. Kiedy chmurka zniknie musisz nacisnąć spacje.	Amikor a csalira hal harap, azt a karakter feje fölött megjelenő, halat ábrázoló felhőcske jelzi. Amikor a felhőcske eltűnik, meg kell nyomnod a szóközt.
+Klejnoty dla badań nad bronią 	Drágakövek a fegyverkutatáshoz 
+Klucz możesz kupić ode mnie. Cena klucza zmienia się codziennie o godz. 5:00.	A kulcsot tőlem megveheted. A kulcs ára minden nap 5:00-kor változik.
+Klucz zostanie zabrany przy wejściu do Wieży.	A kulcsot a Toronyba való belépéskor elveszik.
+Klątwa Czerwonego Lasu I	A Vörös Erdő átka I
+Klątwa Czerwonego Lasu II	A Vörös Erdő átka II
+Klątwa Lasu Duchów	A Szellemerdő átka
+Klątwa Wieży Demonów przenika Twoje ciało,[ENTER]sprawiając, że stajesz się bardziej podatny na obrażenia.[ENTER]Opuszczaj to miejsce albo przygotuj się na ból i cierpienie! 	A Démon-torony átka áthatja a tested,[ENTER]és sebezhetőbbé tesz a sérülésekkel szemben.[ENTER]Hagyd el ezt a helyet, vagy készülj fel a fájdalomra és a szenvedésre! 
+Kogo my tu mamy? Ja właśnie złowiłem swoją pierwszą rybę od dawna! Dzięki Tobie nasze wody znowu są czyste. Może chcesz się dołączyć i pokaże Ci jak poprawnie łowić?	Nocsak, kit látok? Én most fogtam az első halamat hosszú idő óta! Neked köszönhetően a vizeink újra tiszták. Talán csatlakoznál, és megmutatom, hogyan kell helyesen horgászni?
+Kompania Martwych I 	A Holtak Százada I 
+Kompania Martwych II 	A Holtak Százada II 
+Konnte Yon I Walker die Gravur lesen Oh ein Brief mit allen Informationen von ihm Sehr gut zeig her 	Sikerült Yon I Walkernek elolvasnia a gravírozást? Ó, egy levél tőle, minden információval. Nagyon jó, mutasd. 
+Kowal potrzebuje rudę na wykucie nowej zbroi.[ENTER]Przynieś mu 100 Rud Miedzi, 100 Kawałków Pereł i[ENTER]100 sztuk Rudy Ebonitu. Materiały możesz zdobyć[ENTER]używając Kilofa i umiejętności górnictwa na całej[ENTER]mapie. Możesz również handlować z innymi graczami[ENTER]i kupić u nich rudę. 	A Kovácsnak ércre van szüksége egy új páncél[ENTER]kovácsolásához. Vigyél neki 100 Rézércet, 100 Gyöngydarabot és[ENTER]100 darab Ébenit-ércet. Az anyagokat a Csákány[ENTER]és a bányászat képesség használatával szerezheted meg a térkép[ENTER]bármely pontján. Kereskedhetsz más játékosokkal is, és náluk[ENTER]is vehetsz ércet. 
+Koń jest już przywołany.	A ló már előhívva.
+Kraina Gigantów znajduje się pomiędzy górami, na[ENTER]skraju pustyni. Miejsce to jest zamieszkiwane[ENTER]przez Gigantów. Są oni nie tylko niesamowicie[ENTER]silni, ale również bardzo agresywni. Każdy z nich[ENTER]nosi przy sobie małe tabliczki... zastanawiam[ENTER]się, czy to właśnie one kryją sekret ich mocy. 	Az Óriások Földje a hegyek között, a sivatag[ENTER]szélén fekszik. Ezt a helyet az Óriások[ENTER]lakják. Nemcsak hihetetlenül erősek, hanem[ENTER]nagyon agresszívek is. Mindegyikük apró[ENTER]táblácskákat visel magánál... vajon[ENTER]nem azok rejtik-e az erejük titkát. 
+Kronika Rzemieślników	A Kézművesek krónikája
+Kronika? To nie jest coś, co po prostu oddaje się każdemu, kto o nią poprosi. Skąd wiesz o tej księdze?	A krónika? Nem olyasmi, amit csak úgy odaadnak mindenkinek, aki kéri. Honnan tudsz erről a könyvről?
+Królestwo możesz zmienić tylko raz na 4 dni. 	A királyságot csak 4 naponta egyszer válthatod. 
+Królewska Gwardia	Királyi Gárda
+Kto budzi Strażnika Lasu?	Ki ébreszti fel az Erdő Őrzőjét?
+Która Strzała nie występuje w MT2009 PLUS? 	Melyik Nyílvessző nincs meg a MT2009 PLUS-ban? 
+Która Tarcza nie występuje w MT2009 PLUS 	Melyik Pajzs nincs meg a MT2009 PLUS-ban 
+Która umiejętność nie występuje w MT2009 PLUS? 	Melyik képesség nincs meg a MT2009 PLUS-ban? 
+Która ze wskazanych nie jest drugą wioską w[ENTER]MT2009 PLUS? 	Melyik a megadottak közül nem a második falu a[ENTER]MT2009 PLUS-ban? 
+Która ze wskazanych nie jest pierwszą wioską w[ENTER]MT2009 PLUS? 	Melyik a megadottak közül nem az első falu a[ENTER]MT2009 PLUS-ban? 
+Które Królestwo nie istnieje w MT2009 PLUS? 	Melyik Királyság nem létezik a MT2009 PLUS-ban? 
+Który kolor Konia jest niedostępny w MT2009 PLUS 	Melyik lószín nem elérhető a MT2009 PLUS-ban 
+Który kolor włosów jest niedostępny w MT2009 PLUS 	Melyik hajszín nem elérhető a MT2009 PLUS-ban 
+Który Naszyjnik nie występuje w MT2009 PLUS 	Melyik Nyaklánc nincs meg a MT2009 PLUS-ban 
+Który Potwór nie występuje w MT2009 PLUS? 	Melyik Szörny nincs meg a MT2009 PLUS-ban? 
+Który z wymienionych to teren nie neutralny w[ENTER]MT2009 PLUS? 	A felsoroltak közül melyik nem semleges terület a[ENTER]MT2009 PLUS-ban? 
+Któryś z graczy jest zajęty, nie możesz teraz zakończyć ślubu.	Valamelyik játékos foglalt, most nem bonthatod fel a házasságot.
+Kwiatek jest za trudny do zerwania. Spróbuj znów!	A virágot túl nehéz leszakítani. Próbáld újra!
+Las Duchów Lungsam	Lungsam Szellemerdő
+Lee Chung, komendant Wojowników Cieni, dowiedział[ENTER]się czegoś więcej o Czerwonym Kwarcu Piekieł. Aby[ENTER]go wyprodukować potrzeba trzech różnych[ENTER]substancji: Ziemię Wulkaniczną Doyyumhwaji,[ENTER]Płonącą Grzywę oraz Kamień Węgielny. Poluj na[ENTER]Płomienie, Ognistych Wojowników oraz Walczące[ENTER]Tygrysy w Ognistej Ziemi, aby zdobyć substancje.[ENTER]Następnie daj do uformowania 20 szt. Czerwonego[ENTER]Kwarcu Piekieł. Zanim jednak wyruszysz do walki,[ENTER]odszukaj Lee Chung. 	Lee Chung, az Árnyékharcosok parancsnoka, többet[ENTER]megtudott a Vörös Pokol-kvarcról. Az elkészítéséhez[ENTER]három különböző anyag szükséges: Doyyumhwaji[ENTER]Vulkáni talaja, Lobogó sörény és[ENTER]Alapkő. Vadássz Lángokra, Tűzharcosokra és Harcoló[ENTER]Tigrisekre a Tűzföldön, hogy megszerezd az[ENTER]anyagokat. Aztán add át őket, hogy[ENTER]20 db Vörös Pokol-kvarcot formáljanak belőlük.[ENTER]Mielőtt azonban harcba indulsz, keresd meg[ENTER]Lee Chungot. 
+Liczba ta może się składać jedynie z cyfr. 	Ez a szám csak számjegyekből állhat. 
+Limit jest resetowany codziennie o godzinie 5:00.	A korlát minden nap 5:00-kor nullázódik.
+Limit wejść 	Belépési korlát 
+lipa	béna
+List Gończy	Körözési levél
+List Gończy:	Körözési levél:
+Loch Pająków Poz. 2	Pókkazamata 2. szint
+Magiczny Pył 	Varázspor 
+Mają 8 nóg I 	8 lábuk van I 
+Mają 8 nóg II 	8 lábuk van II 
+Mają 8 nóg II unused 	8 lábuk van II (nem használt) 
+Mają 8 nóg III 	8 lábuk van III 
+Mam 10 sztuk Kwiatu Brzoskwini, tak jak prosił mnie Baek-Go, powinienem do niego pójść.	Megvan a 10 db Barackvirág, ahogy Baek-Go kérte, el kell mennem hozzá.
+Mam cie!	Megvagy!
+Mam Futro Tygrysa. 	Megvan a Tigrisszőrme. 
+Mam Kwiaty Brzoskwini	Megvannak a Barackvirágok
+Mam obie esencje.	Megvan mindkét esszencia.
+Mam Oczyszczający Amulet Wód, muszę teraz podejść pod dowolny zbiornik wodny i użyć amuletu.	Megvan a Víztisztító Amulett, most oda kell mennem valamelyik víztesthez, és használnom kell az amulettet.
+Mam tu wszystko, co może ci być potrzebne - świeże składniki i najlepsze narzędzia, które ułatwią ci pracę.	Itt mindent megtalálsz, ami szükséged lehet - friss hozzávalókat és a legjobb szerszámokat, amelyek megkönnyítik a munkádat.
+Mam wszystkie przedmioty.	Megvan minden tárgy.
+Mam wszystkie składniki.	Megvan minden hozzávaló.
+Mapa Zin-Sa-Gui otwiera drogę na następne piętro.[ENTER]Zniszcz kamienie Metin, aby ją odnaleźć. 	A Zin-Sa-Gui térképe megnyitja az utat a következő[ENTER]emeletre. Pusztítsd el a Metinköveket, hogy megtaláld. 
+Mapa Ślubna	Esküvői térkép
+Mapę znajdziesz jeszcze u %s.	A térképet még itt találod: %s.
+Maska Sabaha?	Sabah maszkja?
+Masz 5 minut, aby przekazać liczbę %s! 	5 perced van átadni a(z) %s számot! 
+Masz mniej niż 5? Szkoda. Z tym nic nie mogę[ENTER]zrobić. Może następnym razem. 	Kevesebb van nálad 5-nél? Kár. Ezzel nem tudok[ENTER]mit kezdeni. Talán legközelebb. 
+Masz na myśli tę Księgę? 	Erre a könyvre gondolsz? 
+Masz przy sobie Eliksir Słońca lub Księżyca? Czy wiesz, że możesz je napełnić energią życia lub magii? Dzięki temu będą one mogły przez cały czas utrzymać Ciebie przy życiu, kiedy Ty będziesz walczyć z przeciwnikami! Przynieś trochę Czerwonych Mikstur lub Niebieskich Mikstur, aby wypełnić Eliksir ich mocą.	Van nálad Nap vagy Hold Elixír? Tudtad, hogy megtölthetők életenergiával vagy mágiával? Így végig életben tarthatnak téged, amíg te az ellenfelekkel harcolsz! Hozz néhány Vörös Elixírt vagy Kék Elixírt, hogy megtöltsd velük az erejüket.
+Masz specjalną Książkę Kucharskę? 	Van egy különleges szakácskönyved? 
+Masz wszystkie 2000 Grotów Strzał.[ENTER]Zanieś je Kapitanowi. 	Megvan mind a 2000 Nyílhegy.[ENTER]Vidd el őket a Kapitánynak. 
+Masz za mało Punktów Energii. Aby przywołać konia, potrzebujesz ich co najmniej %d. 	Túl kevés Energiapontod van. A ló előhívásához legalább %d szükséges. 
+Masz za wysoki poziom.	Túl magas a szinted.
+Materiały do Kuli Polimorfii 	Anyagok a Polimorf gömbhöz 
+Materiały Rzemieślnicze	Kézműves anyagok
+Małpa patrzy się na Ciebie i macha rękami. Może coś chce? Może jest głodna? Znajdź jej coś do jedzenia. Przynieś Jaskiniowy Grzyb.	A majom rád néz, és integet a kezeivel. Talán akar valamit? Talán éhes? Keress neki valamit enni. Hozz Barlangi gombát.
+Meine Männer haben bereits bereits zwei Bannkreise aufgestellt Deine Aufgabe ist es nun sie zu entzünden Wirf den Bannbeutel auf die Kreise und sie werden sich entflammen Das wird die Verbannung des Rotdrachen vollziehen 	Az embereim már felállítottak két száműzőkört. A te feladatod most az, hogy meggyújtsd őket. Dobd a száműzőzacskót a körökre, és lángra kapnak. Ezzel végrehajtjuk a Vörös Sárkány száműzését. 
+Mimo wszystko, zamierzam przebadać tę Notatkę.[ENTER]Może dowiem się chociaż kto ją podrobił. Nie będę[ENTER]w stanie przebadać kolejnych Notatek aż do jutra.	Mindennek ellenére megvizsgálom ezt a Jegyzetet.[ENTER]Talán legalább azt megtudom, ki hamisította. A[ENTER]következő Jegyzeteket csak holnap tudom megvizsgálni.
+Min-Sun ma swoje plany, a ci, którzy jej pomagają, często nie wiedzą, w co się pakują. Jej przysługi mogą cię wiele kosztować. Przekażę ci Kronikę, ale wiedz jedno – uważaj na nią. Ta księga jest potężna, ale wiedza, którą z niej czerpiesz, może okazać się równie niebezpieczna, jak twoi wrogowie.	Min-Sunnak megvannak a maga tervei, és akik segítenek neki, gyakran nem tudják, mibe keverednek. A szívességei sokba kerülhetnek neked. Átadom a Krónikát, de egyet jegyezz meg - légy óvatos vele. Ez a könyv hatalmas, de a tudás, amelyet belőle merítesz, ugyanolyan veszélyes lehet, mint az ellenségeid.
+Min-Sun pomoże mi stworzyć potężną zbroję z Czarnej Stali, muszę najpierw zdobyć trzy przedmioty: Kronikę Rzemieślników od Płatnerza z Wieży Demonów, Korzeń z głębi Czerwonego Lasu oraz Płomień Potępionych, który zdobędziesz od potężnych istot w Piekle – Płomiennego Egzekutora i Piekielnego Żarłacza Dusz.	Min-Sun segít majd egy hatalmas Fekete Acél páncél elkészítésében, de előbb három tárgyat kell megszereznem: a Kézművesek krónikáját a Démon-torony Páncélkovácsától, a Vörös Erdő mélyéről egy gyökeret, valamint az Elátkozottak lángját, amelyet a Pokol hatalmas lényeitől, a Lángoló Hóhértól és a Pokoli Lélekfalótól szerezhetsz meg.
+Min-Sun z Głuchej Przełęczy wysłała mnie po nią.	Min-Sun a Süket-szorosból küldött érte.
+Min-Sun, mówisz? Ty naprawdę z nią współpracujesz?	Min-Sun, mondod? Te tényleg együtt dolgozol vele?
+Misja %d zakończona. 	A(z) %d. küldetés teljesítve. 
+Misja dostarczenia skrzyni zakończyła się sukcesem! Teraz, by zakończyć swoje zadanie, musisz wrócić do M1 i spotkać się z dozorcą, który czeka na Ciebie, aby osobiście podziękować za Twoje wysiłki i oddanie. To czas, by odebrać zasłużoną nagrodę, którą dozorca przygotował specjalnie dla Ciebie jako wyraz wdzięczności.	A láda szállítása sikerrel járt! Most, hogy befejezd a feladatodat, vissza kell térned az M1-be, és találkoznod kell a raktárossal, aki arra vár, hogy személyesen megköszönje a fáradozásodat és az odaadásodat. Itt az ideje, hogy átvedd a megérdemelt jutalmat, amelyet a raktáros külön neked készített hálája jeléül.
+Misja została przyjęta. Zabij %sx %s!	A küldetést elfogadtad. Ölj meg %sx %s!
+Misja została wykonana, możesz odebrać nagrodę.	A küldetés teljesítve, átveheted a jutalmat.
+Misje możesz wykonać raz dziennie.	A küldetéseket naponta egyszer teljesítheted.
+Mit dieser Magmasuspension werden wir den Rotdrachen verbannen können Yak Hwan wird dich dann später über das genaue Prozedere aufklären Bitte beschaffe mir nun 100 Flaschen Dok Wasser Ich mache hier so lange weiter 	Ezzel a magmaszuszpenzióval száműzhetjük a Vörös Sárkányt. Yak Hwan később tájékoztat majd a pontos eljárásról. Kérlek, szerezz nekem most 100 üveg Dok vizet. Én addig itt folytatom. 
+Mogę dać ci trochę skóry.[ENTER]Ale nic na tym świecie nie jest za darmo.[ENTER]Co powiesz na wymianę? Dostaniesz ode mnie trochę[ENTER]skóry, jeśli dostarczysz mi żółć z niedźwiedzi.[ENTER]Często potrzebuję żółci do gotowania moich[ENTER]ulubionych smakołyków.[ENTER]Jeśli nie chcesz mi pomóc, no cóż, jakoś sobie[ENTER]sam poradzę. 	Adhatok neked egy kis bőrt.[ENTER]De semmi sem ingyen van ezen a világon.[ENTER]Mit szólnál egy cseréhez? Kapsz tőlem egy kis[ENTER]bőrt, ha hozol nekem epét a medvéktől.[ENTER]Gyakran szükségem van epére a kedvenc[ENTER]finomságaim főzéséhez.[ENTER]Ha nem akarsz segíteni, hát jó, majd[ENTER]valahogy megoldom magam. 
+Mogę prosić Cię o przysługę? Jak wiesz jestem[ENTER]zdrajcą, a jako zdrajca ciężko teraz wyżyć.[ENTER]Kiedyś żyłem bardzo dostatnio, ale teraz jest[ENTER]dokładnie na odwrót... Od tamtej pory zawsze[ENTER]uciekam i nie mogę odpocząć. A dodatkowo mam[ENTER]kontakt z dużą ilością chorób. 	Kérhetek tőled egy szívességet? Tudod, hogy áruló[ENTER]vagyok, és árulóként most nehéz megélni.[ENTER]Valamikor nagyon jómódú életet éltem, de most[ENTER]pontosan fordítva van... Azóta mindig[ENTER]menekülök, és nem pihenhetek. Ráadásul sok[ENTER]betegséggel kerülök kapcsolatba. 
+Mogę wynająć Ci konia, jednak koń musi odpocząć po ostatniej jeździe.. Wystarczy mu godzina odpoczynku. 	Kibérelhetek neked egy lovat, de a lónak pihennie kell az utolsó lovaglás után.. Elég neki egy óra pihenés. 
+Możesz dzisiaj wejść jeszcze %d razy (używasz klucza).	Ma még %d alkalommal léphetsz be (kulcsot használsz).
+Możesz dzisiaj wejść jeszcze %d razy.	Ma még %d alkalommal léphetsz be.
+Możesz go zdobyć z ogrów w Krainie Gigantów. 	Az Óriások Földjén az ogrékból szerezheted meg. 
+Możesz posiadać maksymalnie %d aktywne efekty z tej grupy.	Ebből a csoportból legfeljebb %d aktív hatásod lehet.
+Możesz zwiększyć szansę na pomyślne przywołanie poprzez trening swoich umiejętności. 	A sikeres előhívás esélyét növelheted a képességeid edzésével. 
+Mrok i światło są tylko stronami tej samej monety. Czy jesteś gotów stanąć twarzą w twarz z tym, co skrywa się w cieniu twojej duszy? Chciałabym cię zaprosić do miejsca, które istnieje poza granicami naszego świata. To labirynt, w którym twoja odwaga, spryt i siła zostaną poddane próbie. Czy odważysz się wkroczyć na tę ścieżkę i stawić czoła wyzwaniom, które cię tam czekają?	A sötétség és a fény ugyanannak az éremnek két oldala. Készen állsz szembenézni azzal, ami a lelked árnyékában rejtőzik? Szeretnélek meghívni egy helyre, amely világunk határain túl létezik. Ez egy labirintus, ahol a bátorságodat, ravaszságodat és erődet próbára teszik. Meg mered tenni az első lépést ezen az ösvényen, és szembenézni az ott rád váró kihívásokkal?
+Musisz mieć większy lub równy poziom od wybranego.	A kiválasztottal egyenlő vagy magasabb szintűnek kell lenned.
+Musisz odczekać %s do następnego odbioru.	%s-t kell várnod a következő átvételig.
+Musisz polować na: %s	Erre kell vadásznod: %s
+Musisz posiadać przynajmniej %d poziom, aby uczyć się tego przepisu..	Legalább %d. szinten kell lenned, hogy megtanulhasd ezt a receptet..
+Musisz stać obok zbiornika wodnego.	A víztest mellett kell állnod.
+Musisz zebrać jeszcze %s szt. następujących[ENTER]materiałów: 	Még %s db kell összegyűjtened a következő[ENTER]anyagokból: 
+Muszę zdobyć Kamień Tygrysa, który jest w posiadaniu członków sekty niedaleko wejścia do Świątyni Hwang. Jest mi on potrzebny... aby spełnić moje cele. Nie mogę zdradzić więcej na ten moment, ale uwierz mi, jest to kluczowe.	Meg kell szereznem a Tigriskövet, amely a szekta tagjainál van, nem messze a Hwang-templom bejáratától. Szükségem van rá... hogy elérjem a céljaimat. Egyelőre többet nem mondhatok, de hidd el, ez kulcsfontosságú.
+Mądry Uriel uważa, że czwarta Strona może zostać[ENTER]odnaleziona w Lochu Małp Jungsun Dong na Pustyni[ENTER]Yongbi. Są tam dwa pomniki. Prawdopodobnie[ENTER]czwarta Strona znajduje się przy jednym z nich.[ENTER]Udaj się na Pustynię Yongbi i poszukaj pomników w[ENTER]Jungsun Dong. 	A bölcs Uriel úgy gondolja, hogy a negyedik Oldal[ENTER]megtalálható a Jungsun Dong majomtanyán, a[ENTER]Yongbi-sivatagban. Két emlékmű van ott.[ENTER]Valószínűleg a negyedik Oldal valamelyik mellett[ENTER]található. Menj a Yongbi-sivatagba, és keresd az[ENTER]emlékműveket Jungsun Dongban. 
+Na %d wytworzeń %d zakończyło się pomyślnie.	%d elkészítésből %d sikerült.
+Na ciele znalezionym w Dolinie Seungryong,[ENTER]znajdował się Amulet, na którym jest[ENTER]wygrawerowane imię Mirine. Idź do Mirine i daj[ENTER]jej znaleziony Jadeitowy Naszyjnik+2 i Amulet. 	A Seungryong-völgyben talált holttesten egy[ENTER]Amulett volt, amelyre Mirine neve van[ENTER]gravírozva. Menj el Mirine-hez, és add át neki a[ENTER]talált Jáde nyakláncot+2 és az Amulettet. 
+Na dzisiaj już wystarczy. Więcej niż dziesięć Cor[ENTER]Draconis na dzień jest ponad moje siły.[ENTER]Jestem wycieńczony i muszę trochę odpocząć.[ENTER]Przyjdź ponownie jutro. 	Mára elég volt. Napi tíznél több Cor[ENTER]Draconis meghaladja az erőmet.[ENTER]Kimerültem, és pihennem kell egy kicsit.[ENTER]Gyere vissza holnap. 
+Na obecnym poziomie otrzymasz %s Yang. Możesz je odbierać co 1 dzień (wyjątek etap4).	A jelenlegi szinteden %s Yangot kapsz. Ezt 1 naponta veheted át (kivétel: 4. szakasz).
+Na pewno podexpić Cię do %d poziomu?	Biztosan felpörgessünk a(z) %d. szintig?
+Na polowanie![ENTER]Upolowanie Pół-Boga niedźwiedzia Bera to[ENTER]najlepsza możliwość zdobycia Łapy Niedźwiedzia. 	Irány a vadászat![ENTER]Ber, a medve félisten levadászása a[ENTER]legjobb lehetőség a Medvetalp megszerzésére. 
+Na przejście labiryntu masz 10 minut.	A labirintus teljesítésére 10 perced van.
+Na razie przebadam ten. Do jutra nie będę mógł[ENTER]zająć się kolejnym Konarem Zelkova.	Egyelőre ezt vizsgálom meg. Holnapig nem tudok[ENTER]foglalkozni a következő Zelkova ággal.
+Naara, pradawna Strażniczka Lasu Duchów, chroni tajemnice tego miejsca i utrzymuje klątwę przy życiu. Jej moc jest ogromna, a obecność przytłaczająca. Aby ostatecznie uwolnić las od mroku, musisz pokonać Naarę i zakończyć jej panowanie nad tą przeklętą krainą.	Naara, a Szellemerdő ősi Őrzője, védi e hely titkait, és életben tartja az átkot. Ereje hatalmas, jelenléte nyomasztó. Hogy végleg megszabadítsd az erdőt a sötétségtől, le kell győznöd Naarát, és véget kell vetned az uralmának ezen az elátkozott földön.
+Nabira, były członek sekty ezoteryków, jest teraz poszukiwany i ukrywa się przed swoimi dawnymi współtowarzyszami. Nabira wyraził swoje zaniepokojenie listem gończym i poprosił o pomoc w zdobyciu Kamienia Tygrysa. Stwierdził, że kamień ten jest niezbędny do spełnienia jego tajemniczych celów, które na razie pozostają nieujawnione. Kamień Tygrysa znajduje się w posiadaniu członków sekty ezoteryków, niedaleko wejścia do Świątyni Hwang.	Nabira, az ezoterikusok szektájának egykori tagja, most körözött, és bujkál egykori társai elől. Nabira aggodalmát fejezte ki a körözési levél miatt, és segítséget kért a Tigriskő megszerzéséhez. Azt állította, hogy ez a kő elengedhetetlen a titokzatos céljai eléréséhez, amelyeket egyelőre nem fedett fel. A Tigriskő az ezoterikus szekta tagjainál van, nem messze a Hwang-templom bejáratától.
+Nadano EQ.	Felszerelés kiadva.
+Nagroda za ukończoną misję:	Jutalom a teljesített küldetésért:
+Najtrudniejszy do zdobycia będzie Płomień Potępionych. Tego ognia nie znajdziesz na powierzchni tego świata. Musisz zejść do Piekła, gdzie spotkasz istoty o mrocznej potędze – Płomiennego Egzekutora oraz Piekielnego Żarłacza Dusz. Każdy z nich nosi w sobie fragment piekielnej mocy, uwięzionej w skamieniałym płomieniu. Zdobycie tego nie będzie łatwe, ale wiem, że jesteś w stanie to zrobić.	A legnehezebben az Elátkozottak lángját lehet megszerezni. Ezt a tüzet nem találod meg a világ felszínén. Le kell menned a Pokolba, ahol sötét hatalmú lényekkel találkozol - a Lángoló Hóhérral és a Pokoli Lélekfalóval. Mindegyikük magában hordja a pokoli erő egy töredékét, amely megkövült lángba van zárva. Nem lesz könnyű megszerezni, de tudom, hogy képes vagy rá.
+Następna zmiana za: %s.	A következő váltás: %s múlva.
+Następne ulepszenie u Kowala będzie posiadać bonus.	A Kovácsnál a következő fejlesztésnek bónusza lesz.
+Następną skrzynie możesz otworzyć za %s.	A következő ládát %s múlva nyithatod ki.
+Nasze zapasy zaczynają się kurczyć, a potrzebujemy konkretnych przedmiotów, by przetrwać w trudnych warunkach pustyni. Jeśli naprawdę chcesz nam pomóc, przynieś, czego potrzebujemy. Twoje wsparcie będzie niezapomniane.	A készleteink fogyni kezdenek, és bizonyos tárgyakra van szükségünk, hogy túléljük a sivatag kemény körülményeit. Ha tényleg segíteni akarsz, hozd el, amire szükségünk van. A támogatásodat sosem felejtjük el.
+Naszej armii brakuje strzał. Zabij Zarażonych[ENTER]Łuczników na górze Sohan i pozbieraj ich Groty[ENTER]Strzał dla Kapitana. 2000 sztuk powinno[ENTER]wystarczyć. 	A seregünknek nincs elég nyila. Ölj meg Fertőzött[ENTER]Íjászokat a Sohan-hegyen, és gyűjtsd össze a[ENTER]nyílhegyeiket a Kapitánynak. 2000 darab[ENTER]elég lesz. 
+Neutralny	Semleges
+Niczego nie można porównać do Doyyumhwaji. 	Semmi sem hasonlítható a Doyyumhwajihoz. 
+Nie dziękuję, zatrzymam je! 	Nem, köszönöm, megtartom őket! 
+Nie idź prosto do Min-Sun. Zanim się zaangażujesz, porozmawiaj z Urielem. Ta zbroja może być dla ciebie wielką mocą... albo klątwą, jeśli nie będziesz wiedział, z czym masz do czynienia.	Ne menj egyenesen Min-Sunhoz. Mielőtt belekeveredsz, beszélj Uriellel. Ez a páncél nagy erőt adhat neked... vagy átok lehet, ha nem tudod, mivel állsz szemben.
+Nie jesteś pierwszym, który domaga się przejścia.[ENTER]Podaj mi tajemną liczbę, w przeciwnym przypadku[ENTER]nie mogę cię wpuścić! 	Nem te vagy az első, aki átjutást kér.[ENTER]Mondd meg a titkos számot, különben[ENTER]nem engedhetlek be! 
+Nie jesteś sam. Przygoda, którą mam dla ciebie, wymaga odosobnienia. Powinieneś stawić czoła temu wyzwaniu sam, bez żadnej pomocy. Wróć do mnie, gdy będziesz gotów kontynuować samotnie.	Nem vagy egyedül. A kaland, amelyet számodra tartogatok, magányt igényel. Ezzel a kihívással egyedül, bármiféle segítség nélkül kell szembenenned. Gyere vissza hozzám, ha készen állsz egyedül folytatni.
+Nie mam czasu...	Nincs időm...
+Nie masz co robić?	Nincs semmi dolgod?
+Nie masz dość siły, by zerwać kwiat. Próbuj dalej!	Nincs elég erőd a virág leszakításához. Próbálkozz tovább!
+Nie masz wystarczającej ilości próbek. Przynieś mi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa 	Nincs elég mintád. Hozz nekem 5 szőrmét az Elátkozott Farkastól, 5 bőrt az Elátkozott Medvétől és 5 bőrt az Elátkozott Tigristől 
+Nie masz wystarczającej ilości próbek. Przynieś mi:[ENTER]5 futr przeklętego wilka,[ENTER]5 skur przeklętego niedźwiedzia,[ENTER]5 skur przeklętego tygrysa 	Nincs elég mintád. Hozz nekem:[ENTER]5 szőrmét az elátkozott farkastól,[ENTER]5 bőrt az elátkozott medvétől,[ENTER]5 bőrt az elátkozott tigristől 
+Nie możesz dzisiaj wejść do Wieży Demonów. Wróć jutro (reset codziennie o godz. 5:00).	Ma már nem léphetsz be a Démon-toronyba. Gyere vissza holnap (naponta 5:00-kor nullázódik).
+Nie możesz kontynuować jeżeli inne okno jest otwarte.	Nem folytathatod, ha másik ablak is nyitva van.
+Nie możesz otworzyć skrzyni konno.	Lóháton nem nyithatod ki a ládát.
+Nie możesz przedłużyć tej mikstury.	Ezt az elixírt nem hosszabbíthatod meg.
+Nie możesz rozpocząć misji będąc na koniu.	Lóháton nem kezdhetsz küldetést.
+Nie możesz rozwiązać gildii kiedy jest w trakcie wojny.	Nem oszlathatod fel a céhet háború közben.
+Nie możesz teraz tego zrobić. Odczekaj.	Ezt most nem teheted meg. Várj egy kicsit.
+Nie możesz usunąć tego przedmiotu.	Ezt a tárgyat nem törölheted.
+Nie możesz użyc przepustki kiedy benefity premium są aktywne.	Nem használhatod a belépőt, amíg a prémium előnyök aktívak.
+Nie możesz w tym momencie usunąć przedmiotu.	Ebben a pillanatban nem törölheted a tárgyat.
+Nie możesz wejść na wojne siedząc na koniu.	Lovon ülve nem léphetsz be a háborúba.
+Nie możesz zbierać roślin konno.	Lóháton nem gyűjthetsz növényeket.
+Nie możesz zmienić Królestwa, ponieważ jesteś[ENTER]członkiem grupy. 	Nem válthatsz királyságot, mert csoport[ENTER]tagja vagy. 
+Nie podexpiam do tyłu.	Visszafelé nem pörgetek.
+Nie posiadasz %s Yang. 	Nincs %s Yangod. 
+Nie posiadasz wymaganych przedmiotów.	Nincsenek meg a szükséges tárgyaid.
+Nie posiadasz wystarczającej ilości Magicznego Pyłu.	Nincs elég Varázsporod.
+Nie przewal na głupoty!	Ne herdáld el butaságokra!
+Nie spodziewałem się, że sięgną tak daleko. To oznacza tylko jedno – są mi na tropie, a to stawia nas obu w niebezpieczeństwie. Muszę działać szybko i nie mogę tego zrobić sam.	Nem számítottam rá, hogy idáig elérnek. Ez csak egyet jelent - a nyomomban vannak, és ez mindkettőnket veszélybe sodor. Gyorsan kell cselekednem, és ezt egyedül nem tehetem meg.
+Nie tak chyżo. Potrzebuję dziesięciu odłamków,[ENTER]aby połączyć je w Smoczy Kamień.[ENTER]Kontynuuj poszukiwania! 	Nem olyan gyorsan. Tíz szilánkra van szükségem,[ENTER]hogy Sárkánykővé forrasszam őket.[ENTER]Folytasd a keresést! 
+Nie udało ci się zebrać potrzebnych materiałów w[ENTER]wyznaczonym czasie. 	Nem sikerült összegyűjtened a szükséges[ENTER]anyagokat a megadott időn belül. 
+Nie udało się otworzyć skrzyni..	Nem sikerült kinyitni a ládát..
+Nie udało się zebrać rośliny.	Nem sikerült begyűjteni a növényt.
+Nie udało się zerwać kwiatka. Spróbuj ponownie!	Nem sikerült leszakítani a virágot. Próbáld újra!
+Nie udało się! Powinienem uderzać mocniej, to twardy kamień!	Nem sikerült! Erősebben kellett volna ütnöm, kemény kő ez!
+Nie wiem, zastanowie się 	Nem tudom, majd átgondolom 
+Nie znalazłem skilla, który mógłbym ustawić na G1.	Nem találtam képességet, amit G1-re állíthatnék.
+Nie znalazłem skilla, który mógłbym ustawić na P.	Nem találtam képességet, amit P-re állíthatnék.
+Nie znam cię i nie mam czasu na rozprawianie z losowymi podróżnikami. Znikaj z moich oczu, zanim nie przyciągniesz tutaj prawdziwych kłopotów.	Nem ismerlek, és nincs időm csevegni véletlen vándorokkal. Tűnj a szemem elől, mielőtt valódi bajt hozol ide.
+Nie, to będzie dla mnie zbyt męczące. 	Nem, ez túl fárasztó lenne nekem. 
+Nie, wolę nie ryzykować...	Nem, inkább nem kockáztatok...
+Nie, zostaliśmy zmyleni przez sobowtóra.[ENTER]Prawdziwa kapłanka mogła w spokoju przygotować[ENTER]wskrzeszanie zmarłych. Ale udało mi się znaleźć[ENTER]ten dokument. 	Nem, egy hasonmás megtévesztett minket.[ENTER]Az igazi papnő nyugodtan előkészíthette a[ENTER]holtak feltámasztását. De sikerült megtalálnom[ENTER]ezt a dokumentumot. 
+Niebieski Smok nadal żyje! 	A Kék Sárkány még él! 
+Niebieski Smok powrócił! 	A Kék Sárkány visszatért! 
+Niech no zerknę... 10 Wątrób Tygrysów i Zioła[ENTER]Lecznicze, wszystko się zgadza. Dziękuję Ci[ENTER]bardzo! Proszę, zasłużyłeś sobie na ten Ozdobny[ENTER]Diament. Na razie! 	Lássuk csak... 10 Tigrismáj és Gyógyfű,[ENTER]minden stimmel. Nagyon köszönöm![ENTER]Tessék, megérdemelted ezt a Díszes[ENTER]Gyémántot. Viszlát! 
+Nieczęsto widzę tu śmiałków, którzy docierają aż na to piętro. Co cię tu sprowadza?	Ritkán látok itt olyan bátrakat, akik egészen eddig az emeletig eljutnak. Mi hozott ide?
+Niepowodzenie! Kwiat nadal rośnie w ziemi.	Sikertelen! A virág még mindig a földben van.
+Niestety Loch został już zamknięty.	Sajnos a kazamata már bezárt.
+Niestety nie udało mi się ulepszyć Twojej wędki, ale na szczęście jakość też nie uległa pogorszeniu. Może następnym razem będziemy mieli więcej szczęścia.	Sajnos nem sikerült fejlesztenem a horgászbotodat, de szerencsére a minősége sem romlott. Talán legközelebb szerencsésebbek leszünk.
+Niestety, misja nie powiodła się. Skrzynia z cennymi artefaktami została przejęta przez gang Czarnego Wiatru. Twoja odwaga jest godna podziwu, lecz tym razem nie udało się zabezpieczyć przesyłki w wyznaczonym czasie.	Sajnos a küldetés kudarcot vallott. A értékes műtárgyakat tartalmazó ládát a Fekete Szél bandája megszerezte. A bátorságod csodálatra méltó, de ezúttal nem sikerült a megadott időn belül biztonságba helyezni a szállítmányt.
+Niestety, nie stać cię na moje usługi.[ENTER]Moja stawka to 150 000 Yang. 	Sajnos nem engedheted meg magadnak a szolgáltatásaimat.[ENTER]A díjam 150 000 Yang. 
+Niestety, nie zajmuję się ulepszaniem noży do zielarstwa. Słyszałem jednak, że zielarz w drugim mieście, Yu-Hwan, zna się na tym doskonale. Powinieneś go odwiedzić, na pewno Ci pomoże.	Sajnos nem foglalkozom a gyógynövénygyűjtő kések fejlesztésével. Hallottam azonban, hogy a másik városban a gyógynövényes, Yu-Hwan kiválóan ért ehhez. Látogasd meg, biztosan segít.
+Nigdy nie zaszedłem głęboko do Lochu Małp i nie[ENTER]wiem jak on wygląda. Potrzebuję twojej pomocy.[ENTER]Słyszałem od kilku osób, że jesteś bardzo[ENTER]utalentowaną osobą. Dlatego proszę właśnie Ciebie[ENTER]o tę przysługę. Nie mogę iść do rodziny bez tego[ENTER]Łuku. 	Soha nem jutottam mélyen a majomtanyára, és nem[ENTER]tudom, hogyan néz ki. Szükségem van a[ENTER]segítségedre. Többektől hallottam, hogy nagyon[ENTER]tehetséges vagy. Ezért téged kérlek meg erre a[ENTER]szívességre. Enélkül az Íj nélkül nem mehetek[ENTER]a családomhoz. 
+No cóż, Nóż jest świetnej jakości, ale dlaczego z nim do mnie przychodzisz? Nie nadaje się on do ulepszenia. Wróć kiedy więcej potrenujesz.	Hát, a Kés kiváló minőségű, de miért hozod hozzám? Nem fejleszthető. Gyere vissza, ha többet edzettél.
+Normalny Loch Małp Jungsun Dong	Normál Jungsun Dong majomtanya
+Nożyk jest gotowy do próby ulepszenia, idź do pobliskiego Zielarza!	A kés készen áll a fejlesztési kísérletre, menj a közeli Gyógynövényeshez!
+Nożyk Zielarza został ulepszony o 1 punkt (%d/%d).	A Gyógynövényes kés 1 ponttal fejlődött (%d/%d).
+NPC Testowego znajdziesz w każdym M1 w środku miasta.	A Teszt NPC-t minden M1-ben megtalálod a város közepén.
+Nun benötige ich noch ein geeignetes Gefäß für den Verbannungszauber Die Flügelhaut Martyaxwars Häuptling der Mantikore sollte uns gute Dienste leisten Beschaffe fünf Stücke 	Most már csak egy megfelelő edényre van szükségem a száműzőbűbájhoz. Martyaxwar szárnybőre, a mantikórok vezéréé, jó szolgálatot tesz majd. Szerezz öt darabot. 
+Nun habe ich alles beisammen und kann den Verbannungszauber herstellen 	Most már minden megvan, és elkészíthetem a száműzőbűbájt. 
+O ile chcesz przedłużyc efekt mikstury?	Mennyivel szeretnéd meghosszabbítani az elixír hatását?
+O ile mi wiadomo zioło te rośnie jedynie w[ENTER]Sangsun Dong. Ścinane jest zawsze dla Lorda Małp,[ENTER]który je bardzo chętnie je. Będziesz go musiał[ENTER]zabić, aby uzyskać te zioło.[ENTER]Jeśli mi je przyniesiesz, przygotuję Ci z niego[ENTER]odpowiednie lekarstwo. 	Tudomásom szerint ez a fű csak Sangsun Dongban[ENTER]nő. Mindig a Majomfejedelemnek aratják, aki[ENTER]nagyon szívesen eszi. Meg kell ölnöd, hogy[ENTER]megszerezd ezt a füvet.[ENTER]Ha elhozod nekem, készítek belőle neked[ENTER]megfelelő gyógyszert. 
+O posiadłościach wiejskich I 	A vidéki birtokokról I 
+O posiadłościach wiejskich II 	A vidéki birtokokról II 
+Obecne raty doświadczenia: %d%%	Jelenlegi tapasztalati arány: %d%%
+Obecnie aktywny jest silniejszy lub ten sam efekt.	Jelenleg erősebb vagy azonos hatás aktív.
+obecnie ma minimalną wartość. 	jelenleg a minimális értéke van. 
+Obrona +120 	Védelem +120 
+Obrona +140 	Védelem +140 
+Obrona Pustynnych Szlaków	Sivatagi ösvények védelme
+Och, udało ci się zdobyć małpie Zioło. Wspaniale![ENTER]Mam nadzieję, że dzięki niemu uda nam się pokonać[ENTER]tę tajemniczą chorobę! Zaczekaj chwilę, zaraz[ENTER]sporządzę lekarstwo... 	Ó, sikerült megszerezned a majomfüvet. Csodálatos![ENTER]Remélem, hogy segítségével legyőzhetjük[ENTER]ezt a titokzatos betegséget! Várj egy percet,[ENTER]mindjárt elkészítem a gyógyszert... 
+Oczyszczenie Doliny	A völgy megtisztítása
+Odbierz Dzikim Generałom ukochany Złoty Topór[ENTER]Deokbae. 	Vedd el a Vad Tábornokoktól a szeretett Arany Deokbae[ENTER]Csatabárdot. 
+Odblokowano 5 miejsc w sklepiku osobistym.	5 hely feloldva a személyes boltban.
+Odblokowałeś już wszystkie możliwe miejsca w sklepiku.	Már feloldottad az összes lehetséges helyet a boltban.
+Odczekaj 10 sekund po zakończeniu handlu.	Várj 10 másodpercet a kereskedés befejezése után.
+Odczekaj chwilę przed ponownym otwarciem okna.	Várj egy kicsit, mielőtt újra megnyitnád az ablakot.
+Odebrałeś już EQ.	Már átvetted a felszerelést.
+Odmawiając, wybierasz bezpieczną drogę, ale czy na pewno jest ona wolna od ryzyka? Każdy krok wstecz to opuszczenie szansy na odkrycie, co mogłoby zmienić twój los. Wyzwanie, którego unikasz, nie jest niczym innym niż odbiciem twoich własnych lęków. Czy naprawdę chcesz żyć w cieniu tego, co mogłeś przezwyciężyć?	A visszautasítással a biztonságos utat választod, de vajon biztosan kockázatmentes? Minden lépés hátra egy elszalasztott lehetőség arra, hogy megtudd, mi változtathatná meg a sorsodat. A kihívás, amelyet elkerülsz, nem más, mint a saját félelmeid tükörképe. Tényleg annak árnyékában akarsz élni, amit legyőzhettél volna?
+Odnalazłeś ostatniego z morderców! Właśnie ukazał[ENTER]mi się ostatni duch z czterech poległych[ENTER]żołnierzy i prosił, abym ci podziękował za twoją[ENTER]odwagę. 	Megtaláltad az utolsó gyilkost! Az imént megjelent[ENTER]előttem a négy elesett katona utolsó[ENTER]szelleme, és megkért, hogy köszönjem meg a[ENTER]bátorságodat. 
+Odnalazłeś Złoty Topór. Wróć do Kowala z dobrą wieścią!	Megtaláltad az Arany Csatabárdot. Térj vissza a Kovácshoz a jó hírrel!
+Odszukaj Yang-Shin i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	Keresd meg Yang-Shint, és próbáld meggyőzni, hogy[ENTER]védje meg a kereskedelmi útvonalakat a Tigrisektől. 
+Odwal się!	Tűnj el!
+Oferuje sprzedaż cennych przedmiotów małżeńskich. Pomagają małżeństwom przetrwać najtrudniejsze chwile. Niestety przez chaotyczne czasy w którym przyszło nam być, muszę dostosować ceny do realiów. Dzisiaj jest lepiej, jutro będzie gorzej... sam wiesz jak to jest. Ceny sklepu zmieniają się regularnie co 12 godzin.	Értékes házassági tárgyakat kínál eladásra. Segítenek a házasoknak átvészelni a legnehezebb pillanatokat. Sajnos a zűrzavaros időkben, amelyekben élnünk kell, az árakat a valósághoz kell igazítanom. Ma jobb, holnap rosszabb lesz... magad is tudod, hogy van ez. A bolt árai rendszeresen, 12 óránként változnak.
+Ogr Rzeźnicy, znani ze swojej brutalności, przemierzają ziemie, zostawiając za sobą zniszczenie i strach. Ich ataki są coraz bardziej zuchwałe, a liczba ofiar rośnie. Musisz stawić im czoła i położyć kres ich rzezi, aby ocalić niewinnych i przywrócić spokój w okolicy.	A Mészáros Ogrék, akik brutalitásukról híresek, bejárják a vidéket, pusztítást és rettegést hagyva maguk után. Támadásaik egyre vakmerőbbek, az áldozatok száma pedig nő. Szembe kell szállnod velük, és véget kell vetned a mészárlásuknak, hogy megments az ártatlanokat, és visszaadd a békét a környéknek.
+Ogólne	Általános
+Oh fein wie Babypuder ausgezeichnet Der alte Sturkopf kann es also doch hehe Nun kann ich die Nimbustinktur mischen Ruhe dich etwas aus Ich werde dich rufen wenn sie fertig ist 	Ó, remek, mint a babapúder, kiváló. A vén makacs szóval mégis képes rá, hehe. Most már összekeverhetem a Nimbusz-tinktúrát. Pihenj egy kicsit. Hívatlak, ha elkészült. 
+Oh ho, jesteś naprawdę odważny. Masz śmiałość wyruszyć do Ziemi Ognistej, gdzie jest duszno i gorąco. Tylko prawdziwy wojownik może to powiedzieć. No to zobaczmy.. 	Oh-hó, te tényleg bátor vagy. Van merszed elindulni a Tűzföldre, ahol fülledt és forró a levegő. Csak egy igazi harcos mondhat ilyet. Nos, lássuk... 
+Oh ja du hast schon einige gefunden Bringe noch das sollte dann reichen 	Ó igen, már találtál néhányat. Hozz még, akkor elég lesz. 
+Oh nie, tę Stronę naprawdę bardzo trudno[ENTER]rozszyfrować. Potrzebuję na to trochę więcej[ENTER]czasu. Zawartość wydaje się być bardzo[ENTER]interesująca. Może pomoże nam zrozumieć na czym[ENTER]dokładnie polega ten rytuał. Przecież nie bez[ENTER]powodu został on zakazany. 	Ó, ezt az Oldalt nagyon nehéz[ENTER]megfejteni. Ehhez egy kicsit több időre[ENTER]van szükségem. A tartalma nagyon[ENTER]érdekesnek tűnik. Talán segít megértenünk, hogy pontosan[ENTER]miről szól ez a rituálé. Nem[ENTER]ok nélkül tiltották be. 
+Ojej, moje stare, spracowane ręce zawiodły mnie.[ENTER]Nie udało mi się wykonać Kuli Polimorfii. Jako[ENTER]rekompensatę podaruję ci ten oto przedmiot: 	Jaj, az én régi, megfáradt kezem cserbenhagyott.[ENTER]Nem sikerült elkészítenem a Polimorf gömböt.[ENTER]Kárpótlásul neked adom ezt a tárgyat: 
+Opowiedz o Min-Sun	Mesélj Min-Sunról
+Opowiedz o łowieniu	Mesélj a horgászatról
+Oraz Kamień Duszy (+0 do +2). 	És Lélekkő (+0 és +2 között). 
+Osiągnąłeś 20 poziom, gratulacje! To oznacza, że możesz pisać na czacie handlowym, aby wysłać wiadomość zacznij od znaku '@':	Elérted a 20. szintet, gratulálok! Ez azt jelenti, hogy írhatsz a kereskedelmi csevegőben. Üzenet küldéséhez kezdd '@' jellel:
+Ostatnia Straż 	Utolsó Őrség 
+Ostatnio przeżywamy istny kryzys. Odkąd spadły Kamienie Metin, nasze wody stały się kwaśne. Ryby mają ogromne trudności z rozmnażaniem się, a ich populacja drastycznie spadła. Potrzebuję twojej pomocy w stworzeniu przedmiotu, który pomoże poprawić jakość wód. Niestety, nie mam odpowiedniej wiedzy, aby to zrobić samodzielnie.	Mostanában valóságos válságot élünk. Mióta lehullottak a Metinkövek, a vizeink savassá váltak. A halak nagy nehézségek árán szaporodnak, a számuk drasztikusan lecsökkent. A segítségedre van szükségem egy olyan tárgy elkészítéséhez, amely javítja a vizek minőségét. Sajnos nincs meg hozzá a megfelelő tudásom, hogy egyedül megcsináljam.
+Oszalałeś?![ENTER]Ta księga jest mi potrzebna. Nie masz pojęcia co robisz. Skoro już masz Kronikę, to teraz idź po resztę przedmiotów, których cię prosiłam.	Megőrültél?![ENTER]Erre a könyvre szükségem van. Fogalmad sincs, mit csinálsz. Ha már megvan a Krónika, most menj a többi tárgyért, amelyeket kértem tőled.
+Oto 2000 Grotów Strzał! 	Itt van 2000 Nyílhegy! 
+Oto on – Oczyszczający Amulet Wód. Jego magiczne właściwości pozwolą oczyścić skażone wody i przywrócić naturalną równowagę. Teraz musisz podejść do najbliższego zbiornika wodnego i użyć amuletu. Gdy to zrobisz, wody zaczną się oczyszczać, a życie w nich powróci do normy.	Íme, a Víztisztító Amulett. Varázserejével megtisztíthatja a szennyezett vizeket, és visszaállíthatja a természetes egyensúlyt. Most menj el a legközelebbi víztesthez, és használd az amulettet. Ha ezt megteszed, a vizek tisztulni kezdenek, és az élet visszatér a normális kerékvágásba.
+Oto receptura na Fioletową Miksturę.	Íme a Lila Elixír receptje.
+Oto wymagane przedmioty.	Itt vannak a szükséges tárgyak.
+Otrzymano nową misję do listy zadań - %s.	Új küldetés került a feladatlistádra - %s.
+Otrzymasz %dx %s.	Kapsz %dx %s.
+Otrzymasz %s Pkt. Doświadczenia	Kapsz %s EXP-pontot
+Otrzymasz %s Pkt. Rangi	Kapsz %s rangpontot
+Otrzymasz %s Yang.	Kapsz %s Yangot.
+Otrzymasz %s.	Kapsz: %s.
+Otrzymasz go od złowrogich przywódców Yonghan i[ENTER]Huashin. 	A gonosz Yonghan és Huashin vezérektől kapod[ENTER]meg. 
+Otrzymałeś %dx %s.	Kaptál %dx %s.
+Otrzymałeś %s 	Kaptál: %s 
+Otrzymałeś %s Pkt. Doświadczenia	Kaptál %s EXP-pontot
+Otrzymałeś %s Pkt. Rangi	Kaptál %s rangpontot
+Otrzymałeś 3.750.000 Punktów Doświadczenia 	Kaptál 3.750.000 EXP-pontot 
+Otrzymałeś Księgę Umiejętności. 	Kaptál egy Készségkönyvet. 
+Otrzymujesz %d reputacji (%s).	Kapsz %d hírnevet (%s).
+Otrzymujesz 250 punktów doświadczenia.[ENTER]Otrzymujesz 1 000 Yang. 	Kapsz 250 EXP-pontot.[ENTER]Kapsz 1 000 Yangot. 
+Otrzymujesz Amulet Mirine i Jadeitowy Naszyjnik+2. Zanieś oba przedmioty do Mirine.	Megkapod Mirine Amulettjét és a Jáde nyakláncot+2. Vidd el mindkét tárgyat Mirine-nek.
+Otwórz list z misją, aby poznać rezultat treningu.	Nyisd ki a küldetéslevelet, hogy megtudd az edzés eredményét.
+Pamiątka po Bracie Mirine. 	Mirine bátyjának emléktárgya. 
+Pamiętaj, że cena klucza zmienia się codziennie o godz. 5:00.	Ne feledd, hogy a kulcs ára minden nap 5:00-kor változik.
+Peleryna! Wiedziałem, że ci się uda. Teraz[ENTER]powiesimy ją na widoku gdzieś w pobliżu ich[ENTER]obozu.[ENTER]Taka akcja powinna ich nieźle zdezorientować.[ENTER]Moi ludzie już tym się zajmą, a ty możesz nieco[ENTER]odpocząć. 	A palást! Tudtam, hogy sikerülni fog. Most[ENTER]kitesszük valahol jól láthatóan a táboruk[ENTER]közelében.[ENTER]Egy ilyen akció alaposan összezavarja őket.[ENTER]Az embereim már intézik, te pedig pihenhetsz[ENTER]egy kicsit. 
+Perfekt Die Flügelhaut ist sehr widerstandsfähig Aus ihr kann ich nun Lederbeutel für den Verbannungszauber herstellen Yak Hwan wird dich später noch genauer instruieren Aber nun mache ich mich erstmal an die Arbeit 	Tökéletes. A szárnybőr nagyon ellenálló. Belőle most már készíthetek bőrzsákokat a száműzőbűbájhoz. Yak Hwan később pontosabban eligazít majd. De most először neki látok a munkának. 
+Pismo na pożółkłym pergaminie, w połowie już[ENTER]wyblakłe, nie można do końca odczytać. Wygląda na[ENTER]to, że zostało napisane przez starego człowieka[ENTER]lub bardzo słabego, bo litery są bardzo[ENTER]niewyraźne, napisane trzęsącą się ręką "...[ENTER]Lodowe Stworzenia. Nawet ja waleczny Sura nie[ENTER]byłem w stanie ich doszczętnie wytępić. Kilka z[ENTER]nich wędruje jeszcze po świecie. Do tej pory[ENTER]kryjówka była moim pewnym schronieniem, lecz[ENTER]wkrótce... w tym miejscu wyblakły litery. 	Az elsárgult pergamenre írt írás félig már[ENTER]elhalványult, nem lehet teljesen elolvasni. Úgy[ENTER]tűnik, egy öreg vagy nagyon gyenge ember írta,[ENTER]mert a betűk nagyon elmosódottak, remegő kézzel[ENTER]írták: "...[ENTER]Jégteremtmények. Még én, a bátor Sura sem[ENTER]tudtam őket teljesen kiirtani. Néhányan[ENTER]még ma is bolyonganak a világban. Idáig a[ENTER]rejtekhely biztos menedékem volt, de hamarosan...[ENTER]ezen a ponton elhalványultak a betűk. 
+Pkt. Doś.	EXP-pont
+Plaga Kamieni Metin ma negatywny wpływ także na lokalne wody. Przez drastyczny spadek populacji ryb, wiosce brakuje jedzenia. Muszę udać się do Baek-Go, on może wiedzieć jak rozwiązać ten problem.	A Metinkövek csapása a helyi vizekre is káros hatással van. A halállomány drasztikus csökkenése miatt a faluban kevés az élelem. El kell mennem Baek-Gohoz, ő talán tudja, hogyan oldhatjuk meg ezt a problémát.
+Po namyśle, jednak przyglądnę się mu uważniej i[ENTER]przeprowadzę na nim kilka eksperymentów. Kolejny[ENTER]konar czerwonego Drzewa Duchów zbadam dopiero[ENTER]jutro.	Jobban meggondolva mégis alaposabban megnézem, és[ENTER]végzek rajta néhány kísérletet. A vörös[ENTER]Szellemfa következő ágát csak holnap vizsgálom[ENTER]meg.
+Po użyciu nie będziesz mógł ulepszyć innego przedmiotu niż wskazany w Gwarancji Rzemiosła. Efekt działa tylko na jednorazowe ulepszenie. Czy chcesz kontynuować?	Használat után nem fejleszthetsz mást, csak amit a Mesterségi garancia megjelöl. A hatás csak egyetlen fejlesztésre érvényes. Folytatod?
+Podejmujesz następujące wyzwanie: zapoluj na %s 	Elvállalod a következő kihívást: vadássz erre: %s 
+Podexpić Cię?	Felpörgessünk?
+Pogadaj z Baek-Go.	Beszélj Baek-Góval.
+Pokonaj Czerwonego Wodza i odbierz mu jego[ENTER]pelerynę. 	Győzd le a Vörös Vezért, és vedd el tőle a[ENTER]palástját. 
+Pokonaj demoniczne straże, aby otrzymać Upiorny[ENTER]Totem, który otworzy ci wrota do 6. poziomu. 	Győzd le a démoni őröket, hogy megkapd a Grimaszoló[ENTER]totemet, amely megnyitja előtted a 6. szint kapuit. 
+Pokonajcie Niebieskiego Smoka 	Győzzétek le a Kék Sárkányt 
+Polowanie %s	Vadászat: %s
+Polowanie, zabij %s 	Vadászat, ölj meg: %s 
+Poluj na %s!	Vadássz erre: %s!
+Poluj tak długo, aż zdobędziesz %s Futer! 	Vadássz addig, amíg meg nem szerzel %s szőrmét! 
+Pomocy... potrzebuje pilnie pomocy, jestem ranny, czy możesz zaprowadzić mnie do najbliższego obozu? Tam... to jest niedaleko, błagam Ciebie, jeżeli mi nie pomożesz zginę tutaj w męczarniach...	Segítség... sürgősen segítségre van szükségem, megsebesültem, el tudsz vezetni a legközelebbi táborba? Ott... nincs messze, könyörgöm, ha nem segítesz, kínok között halok meg itt...
+Pomogę ci przetopić te rudy w Przetopiony Kruszec – kluczowy składnik do tworzenia najpotężniejszych mikstur. Alchemia to sztuka łączenia żywiołów i energii, a bez tego kruszcu wiele receptur byłoby niemożliwych do wykonania.	Segítek neked ezeket az érceket Olvasztott Ércfémmé olvasztani - ez a legerősebb elixírek elkészítésének kulcsfontosságú hozzávalója. Az alkímia az elemek és energiák egyesítésének művészete, és e fém nélkül sok recept megvalósíthatatlan lenne.
+Pomyślne szkolenie receptury.	A recept betanulása sikerült.
+Pomyślne wytworzenie przedmiotu.	A tárgy elkészítése sikerült.
+Pomyślnie nadano bonus i ukończono misję biologa.	A bónusz átadása és a biológus küldetésének teljesítése sikerült.
+Pomyślnie nadano Yang.	A Yang átadása sikerült.
+Pomyślnie naładowano eliksir.	Az elixír feltöltése sikerült.
+Pomyślnie ustawiono poziom skilli na G1.	A képességek szintjét sikeresen G1-re állítottad.
+Pomyślnie ustawiono poziom skilli na P.	A képességek szintjét sikeresen P-re állítottad.
+Pomyślnie ustawiono poziom.	A szint beállítása sikerült.
+Pomyślnie ustawiono raty doświadczenia.	A tapasztalati arány beállítása sikerült.
+Pomyślnie usunięto %dx %s.	Sikeresen eltávolítva: %dx %s.
+Pomyślnie usunięto %s.	Sikeresen eltávolítva: %s.
+Posiadasz aktywną misję z Księgi Misji, musisz ją ukończyć lub przerwać.	Van egy aktív küldetésed a Missziókönyvből, be kell fejezned vagy meg kell szakítanod.
+Posiadasz niewykorzystany bonus do ulepszania u Kowala.	Van egy fel nem használt fejlesztési bónuszod a Kovácsnál.
+Posidasz wszystkie potrzebne składniki do stworzenia amuletu, udaj się do Uriela.	Megvan minden hozzávaló az amulett elkészítéséhez, menj el Urielhez.
+Post für Yak Hwan 	Levél Yak Hwannak 
+Postanawiasz zostawić świecącą gwiazdę w wodzie. Może wrócisz tu później.	Úgy döntesz, hogy a ragyogó csillagot a vízben hagyod. Talán később visszatérsz ide.
+Postaram się wykonać kilka prostych badań z tym[ENTER]certyfikatem. Do jutra nie będę mógł przebadać[ENTER]kolejnego Certyfikatu Tugyji.	Megpróbálok néhány egyszerű vizsgálatot végezni[ENTER]ezzel a tanúsítvánnyal. Holnapig nem tudok[ENTER]megvizsgálni egy következő Tugyi-tanúsítványt.
+Poszukiwany jest Nabira, niegdyś jeden z nas, widziany ostatnio w Dolinie Seungryong. Ukrywa się prawdopodobnie na południowym zachodzie doliny. Jest poszukiwany za zdradę i kradzież tajemnic. Zachowaj ostrożność, może być niebezpieczny.	Körözik Nabirát, aki valaha közülünk való volt, és akit utoljára a Seungryong-völgyben láttak. Valószínűleg a völgy délnyugati részén bujkál. Árulásért és titkok ellopásáért körözik. Légy óvatos, veszélyes lehet.
+Posłuchaj, wiem, że jesteś tu w poszukiwaniu potęgi, ale Min-Sun… ona nie jest tym, kim się wydaje. To, co robi, ma zawsze ukryty cel. Ludzie, którzy z nią współpracowali, często kończyli znacznie gorzej, niż zaczynali.	Figyelj, tudom, hogy hatalmat keresve jöttél ide, de Min-Sun... ő nem az, akinek látszik. Amit tesz, annak mindig rejtett célja van. Akik vele együttműködtek, gyakran sokkal rosszabbul jártak, mint ahogy kezdték.
+Potrzebujemy dwóch kluczowych esencji:	Két kulcsfontosságú esszenciára van szükségünk:
+Potrzebujesz %d poziom, aby otworzyć tę skrzynię.	%d. szint szükséges a láda kinyitásához.
+Potrzebujesz %d poziom, aby przyjąć tę misję.	%d. szint szükséges a küldetés elfogadásához.
+Potrzebujesz %d poziom, aby zebrać tę roślinę.	%d. szint szükséges a növény begyűjtéséhez.
+Potrzebujesz %d poziom.	%d. szint szükséges.
+Potrzebujesz 100 %s oraz Kamienia Duszy (+0, +1 lub +2), aby mogę wyprodukować %s 	100 %s és Lélekkő (+0, +1 vagy +2) kell hozzá, hogy el tudjam készíteni ezt: %s 
+Potrzebujesz jeszcze %s x Wątroby Tygrysa. (%s) 	Még %s x Tigrismáj kell. (%s) 
+Potrzebujesz jeszcze %s x Zioła Lecznicze. (%s) 	Még %s x Gyógyfű kell. (%s) 
+Potrzebujesz jeszcze %s x Łapy Niedźwiedzi.[ENTER]Poluj na Pół-Boga niedźwiedzia Bera,[ENTER]aby je zdobyć.	Még %s x Medvetalp kell.[ENTER]Vadássz Berre, a medve félistenre,[ENTER]hogy megszerezd őket.
+Potrzebujesz Krwistego Kamienia aby Strażnik[ENTER]Zakonu Cię przepuścił? W takim razie zdobądź[ENTER]siedem Skamieniałych Łez i cztery kawałki[ENTER]Obsydianu na Ognistej Ziemi Doyyumhwaji. 	Vérkőre van szükséged, hogy a Rend Őrzője[ENTER]átengedjen? Akkor szerezz hét Fosszilizálódott[ENTER]Könnyet és négy darab Obszidiánt a Doyyumhwaji[ENTER]Tűzföldjén. 
+Potrzebujesz Materiałów Rzemieślniczych? Dobrze trafiłeś. Przechowuję w tym magazynie mnóstwo przedmiotów i zawsze znajdzie się miejsce na więcej. Jeśli masz ulepszacze, mogę je wymienić – uczciwy handel, żadnych haczyków. Co powiesz? Tylko się pospiesz, mam tu trochę rzeczy na głowie.	Kézműves anyagokra van szükséged? Jó helyre jöttél. Ebben a raktárban rengeteg tárgyat tárolok, és mindig akad hely még többnek. Ha vannak fejlesztőid, kicserélhetem őket - tisztességes üzlet, semmi csel. Mit szólsz? Csak siess, van itt egy csomó dolgom.
+Potrzebujesz Nożyk Zielarza.	Szükséged van egy Gyógynövényes késre.
+Potrzebujesz odpowiednich narzędzi. Pierwszym z nich jest Nożyk Zielarza. Możesz go kupić ode mnie za drobną kwotę. Gdy będziesz go miał, będziesz mógł zbierać pierwsze rośliny.	Megfelelő szerszámokra van szükséged. Az első a Gyógynövényes kés. Megveheted tőlem csekély összegért. Ha megvan, elkezdhetsz gyűjteni az első növényeket.
+Potrzebujesz wytrychu, aby otworzyć skrzynię.	Egy zárfeszegetőre van szükséged a láda kinyitásához.
+Potrzebuję 100 Rudy Złota, 100 Rudy Srebra i 100[ENTER]Rudy Ebonitu. Możesz myśleć, że to dużo, ale podczas[ENTER]wydobywania dostajesz dużo materiału na raz.[ENTER]Dlatego powinieneś je znaleźć bez problemu. Jeśli[ENTER]okaże się to dla Ciebie za trudne, zawsze możesz[ENTER]spróbować je od kogoś kupić. Tak czy inaczej,[ENTER]powodzenia! 	Szükségem van 100 Aranyércre, 100 Ezüstércre és 100[ENTER]Ébenit-ércre. Azt hiheted, hogy ez sok, de a[ENTER]bányászat során egyszerre sok anyagot kapsz.[ENTER]Ezért gond nélkül megtalálod őket. Ha[ENTER]túl nehéznek bizonyul, mindig megpróbálhatod[ENTER]megvenni valakitől. Mindenesetre sok[ENTER]szerencsét! 
+Potrzebuję jeszcze %s x Lśniące Futra Tygrysa 	Még %s x Fényes tigris bunda kell 
+Potrzebuję specjalnego Pustynnego Piasku na[ENTER]glinę, 50 szt. Rudy Kryształu, oraz Krew Małpy.[ENTER]Jeśli zmiesza się te składniki i doda się je do Gliny,[ENTER]stanie się ona podczas wypalania bardzo twarda.[ENTER]Glazura nabiera wtedy typowy seledynowy odcień[ENTER]przypominający Jadeit. Kolor ten jest bardzo[ENTER]popularny wśród klientów i muszę jak najprędzej[ENTER]sprzedać więcej! 	Különleges Sivatagi homokra van szükségem az[ENTER]agyaghoz, 50 db Kristály ércre és Majomvérre.[ENTER]Ha ezeket az összetevőket összekeverem, és hozzáadom[ENTER]az Agyaghoz, égetés közben nagyon kemény lesz.[ENTER]A máz ekkor felveszi a jádére emlékeztető,[ENTER]jellegzetes celadonzöld árnyalatot. Ez a szín[ENTER]nagyon népszerű a vevők körében, és minél[ENTER]előbb többet kell eladnom belőle! 
+Powiększ magazyn.	Raktár bővítése.
+Powiększono magazyn o dodatkowe 45 miejsc.	A raktár további 45 hellyel bővült.
+Powrót do Lochu	Vissza a kazamatába
+Powróć do Nabiry z Kamieniem Tygrysa. Oczekuje on na Ciebie w swojej kryjówce w Dolinie Seungryong.	Térj vissza Nabirához a Tigriskővel. A Seungryong-völgyben, a rejtekhelyén vár rád.
+Poza tym żołnierze nie mogą polować na Tygrysy i[ENTER]tylko myśliwi z łowieckiego bractwa posiadają[ENTER]takie prawo. A naruszenie tego prawa nie[ENTER]sprzyjałoby w utrzymaniu pokoju w wiosce. 	Ráadásul a katonák nem vadászhatnak Tigrisekre,[ENTER]ez a jog csak a vadásztestvériség vadászait[ENTER]illeti meg. E jog megsértése pedig nem[ENTER]segítené a falu békéjének fenntartását. 
+Poziom jeździectwa jest za niski.	A lovaglás szintje túl alacsony.
+Poziom konia został ustawiony.	A ló szintje be lett állítva.
+Pozostało %d.	Hátra van: %d.
+Pozostało do zabicia: %s	Még ennyit kell megölni: %s
+Pozostało Jin-Hee %d	Hátralévő Jin-Hee: %d
+Pracując dniem i nocą, nauczyłem się, jak wykorzystać Magiczny Pył do wzmocnienia mikstur, które mogą Ci pomóc w najtrudniejszych bitwach.	Éjjel-nappal dolgozva megtanultam, hogyan használhatom a Varázsport az elixírek megerősítésére, amelyek segíthetnek a legnehezebb csatákban.
+Prawdziwy Kamień Metin został zniszczony. Możesz[ENTER]teraz przejść do 4. poziomu. 	Az igazi Metinkő elpusztult. Most már[ENTER]továbbléphetsz a 4. szintre. 
+Probleme im Feuerland 	Gondok a Tűzföldön 
+Proszę udaj się do Handlarki Różności i dowiedz[ENTER]się co się dzieje. 	Kérlek, menj el a Vegyeskereskedőnőhöz, és derítsd ki,[ENTER]mi történik. 
+Proszę, wróć do mnie gdy znajdziesz kolejny[ENTER]Certyfikat Tugyisa. 	Kérlek, gyere vissza hozzám, ha találsz egy újabb[ENTER]Tugyis-tanúsítványt. 
+Proszę, wróć do mnie gdy znajdziesz kolejny[ENTER]czerwony konar Drzewa Duchów. 	Kérlek, gyere vissza hozzám, ha találsz egy újabb[ENTER]vörös Szellemfa-ágat. 
+Proszę, zdobądź 30 certyfikatów z ogrów w[ENTER]Krainie Gigantów. Przynoś mi za każdym razem po[ENTER]jednym, abym mógł go indywidualnie zbadać. Proszę[ENTER]Cie, żebyś pamiętał, że ja mogę użyć tylko[ENTER]nieuszkodzony certyfikat. 	Kérlek, szerezz 30 tanúsítványt az ogrékból az[ENTER]Óriások Földjén. Mindig csak egyet hozz[ENTER]nekem, hogy külön-külön megvizsgálhassam.[ENTER]Kérlek, ne feledd, hogy csak sértetlen[ENTER]tanúsítványt tudok felhasználni. 
+Przedmiot otrzymasz po zabiciu 	A tárgyat megkapod, ha megölöd: 
+Przedmiot.	Tárgy.
+Przedłużenie efektu mikstur	Az elixírek hatásának meghosszabbítása
+Przeklęte Bestie	Elátkozott fenevadak
+Przeklęte Niedźwiedzie Grizzly, pod wpływem złowrogiej magii, stały się dzikimi i nieprzewidywalnymi drapieżnikami. Ich ataki zagrażają bezpieczeństwu całej okolicy. Aby powstrzymać ich rozprzestrzeniającą się grozę, musisz wyruszyć na ich trop i wyeliminować te niebezpieczne bestie.	Az Elátkozott Grizzly Medvék a baljós mágia hatására vad és kiszámíthatatlan ragadozókká váltak. Támadásaik az egész környék biztonságát fenyegetik. Hogy megállítsd terjedő rémületüket, a nyomukba kell erednek, és ki kell iktatnod ezeket a veszélyes fenevadakat.
+Przeszedłem labirynt.	Átjutottam a labirintuson.
+Przetopiony Kruszec	Olvasztott ércfém
+Przyjazny	Barátságos
+Przyjdź do mnie, kiedy zdobędziesz potrzebne nam przedmioty!	Gyere hozzám, ha megszerezted a szükséges tárgyakat!
+Przyjęto misję %s.	Küldetés elfogadva: %s.
+Przynieś %dx %s.	Hozz %dx %s.
+Przynieś mi materiały i 150 000 Yang, a ja[ENTER]wykonam Kulę Polimorfii. Może się jednak zdarzyć,[ENTER]że moim starym, spracowanym rękom nie uda się[ENTER]wykonać kuli. 	Hozd el nekem az anyagokat és 150 000 Yangot, én[ENTER]pedig elkészítem a Polimorf gömböt. Előfordulhat[ENTER]azonban, hogy az én régi, megfáradt kezeim[ENTER]nem tudják elkészíteni a gömböt. 
+Przysługa	Szívesség
+Przysługa dla Min-Sun	Szívesség Min-Sunnak
+Przywołaj konia.	Lóelőhívás.
+Przywołanie konia nie powiodło się. 	A ló előhívása nem sikerült. 
+Punkty Życia +1000 	Életpontok +1000 
+Punkty Życia +1100 	Életpontok +1100 
+Pustkowie Faraona	A Fáraó pusztasága
+Pustynia była kiedyś spokojnym miejscem, ale ostatnio roi się tu od wrogich stworzeń. Przez te ataki nasi ludzie nie mogą spać spokojnie. Pomóż nam przegnać te bestie i przywrócić równowagę na pustyni!	A sivatag valaha nyugodt hely volt, de mostanában hemzseg az ellenséges lényektől. E támadások miatt az embereink nem tudnak nyugodtan aludni. Segíts elűzni ezeket a fenevadakat, és állítsd vissza a sivatag egyensúlyát!
+PUŁAPKA 	CSAPDA 
+Receptury	Receptek
+Relacja naocznego świadka z pierwszych dni naszej[ENTER]ery. Absolutnie bezcenna! Ach właśnie, zapłata.[ENTER]Oto twoja nagroda za znakomitą robotę! 	Szemtanú beszámolója korszakunk első napjairól.[ENTER]Egyszerűen felbecsülhetetlen! Ja igen, a fizetség.[ENTER]Íme a jutalmad a remek munkáért! 
+Restliche Verbannungsanzahl 	Hátralévő száműzések száma 
+Rosy i Mikstury	Harmatok és elixírek
+Rotdrachen Flammenschauspiel 	A Vörös Sárkány lángjátéka 
+Ruda na nową broń 	Érc egy új fegyverhez 
+Ruda na nową broń. 	Érc egy új fegyverhez. 
+Ruda na nową zbroje 	Érc egy új páncélhoz 
+Ruda na nową zbroje. 	Érc egy új páncélhoz. 
+Ruszaj! Najlepszą możliwością, aby dowiedzieć się[ENTER]czegoś o pochodzeniu Wonda-Rima, jest zabicie Orków[ENTER]Wojowników albo Elitarnych Orków Wojowników.[ENTER]Może mają przy sobie odpowiednią[ENTER]wskazówkę! 	Indulj! A legjobb módja, hogy megtudj valamit[ENTER]Wonda-Rim származásáról, ha megölöd az Ork[ENTER]Harcosokat vagy az Elit Ork Harcosokat.[ENTER]Talán náluk van valami megfelelő[ENTER]nyom! 
+Ruszaj, nie ma czasu do stracenia! Pamiętaj, że futra i skóry możesz pozyskać z dowolnej odmiany Przeklętego Wilka, Niedźwiedzia czy Tygrysa! 	Indulj, nincs vesztegetni való idő! Ne feledd, hogy a szőrmét és a bőröket az Elátkozott Farkas, Medve vagy Tigris bármelyik fajtájától megszerezheted! 
+Rüstungsfragment des Stück Waffenfragment des Stück 	Páncéltöredék darab, Fegyvertöredék darab 
+Sie verrät uns dass die Diener der Dunkelheit einen der mächtigesten Feuerdämonen entsandt haben um die Siegel der Tore zu schmelzen hinter denen die Sechs Drachen an einem verborgenen Ort gefangen gehalten werden Es wird auch ein spezieller Schmelzofen erwähnt Ich habe alles in diesem Schreiben an Yak Hwan festgehalten Bringe es bitte zu ihm 	Elárulja nekünk, hogy a Sötétség Szolgái az egyik leghatalmasabb tűzdémont küldték, hogy megolvassza azoknak a kapuknak a pecsétjeit, amelyek mögött a Hat Sárkányt egy rejtett helyen fogva tartják. Említést tesz egy különleges olvasztókemencéről is. Mindent leírtam ebben a levélben Yak Hwannak. Kérlek, vidd el neki. 
+Skoro mają korę, to na pewno znajdą jakiś sposób[ENTER]na rzucenie Klątwy Życia. W takim razie nie[ENTER]pozostaje nam nic innego, jak szykować się do[ENTER]wojny. Banshee nadal bawi się z nami w chowanego,[ENTER]ale moi ludzie depczą jej już po piętach. Poślę[ENTER]po ciebie, gdy dowiem się czegoś nowego. 	Ha van kérgük, akkor biztosan találnak módot[ENTER]az Élet Átkának kimondására. Akkor nincs más[ENTER]hátra, mint a háborúra készülni. A Banshee még[ENTER]mindig bújócskázik velünk, de az embereim már a[ENTER]sarkában vannak. Küldetek érted, ha megtudok[ENTER]valami újat. 
+Skorpion!	Skorpió!
+Skrzynia była pusta...	A láda üres volt...
+Sojusznik	Szövetséges
+Sonnenkräuter besorgen 	Napfüvek beszerzése 
+Spadaj...	Tűnj el...
+Starożytne zaklęcia mówią, że mogę to zrobić, ale potrzebuję specjalnych składników.	Az ősi varázsigék szerint meg tudom tenni, de különleges hozzávalókra van szükségem.
+Starte die Offensive 	Az offenzíva megindítása 
+Straciłeś %s Pkt. Rangi	Elvesztettél %s rangpontot
+Straciłeś kilka Punktów Rangi i zużyłeś Kamień[ENTER]Duchowy. 	Elvesztettél néhány rangpontot, és elhasználtál egy[ENTER]Lélekkövet. 
+Strefa Bakra (M2)	Bakra övezet (M2)
+Strefa Bokjung (M2)	Bokjung övezet (M2)
+Strefa Jayang (M2)	Jayang övezet (M2)
+Strefa Joan (M1)	Joan övezet (M1)
+Strefa Pyungmoo (M1)	Pyungmoo övezet (M1)
+Strefa Yongan (M1)	Yongan övezet (M1)
+SUPER 	SZUPER 
+Super, super! Gotowe! Efekt Mikstury został przedłużony.	Szuper, szuper! Kész! Az elixír hatása meghosszabbodott.
+Synowie Pustyni	A Sivatag Fiai
+Szanowany	Tisztelt
+Szarpnięcie spowodowało zerwanie się paru kwiatów, są świetnej jakości!	A rántástól néhány virág leszakadt, kiváló minőségűek!
+Szkoda, że nie masz przy sobie cennej Wątroby Wilka, wróć kiedy ją zdobędziesz!	Kár, hogy nincs nálad értékes Farkasmáj, gyere vissza, ha megszerezted!
+Szkolenie receptury zakończone niepowodzeniem.	A recept betanulása nem sikerült.
+Szukam Kroniki Rzemieślników. Powiedziano mi, że jest w twoim posiadaniu.	A Kézművesek krónikáját keresem. Azt mondták, nálad van.
+Szukasz najlepszych zasobów do tworzenia mikstur? U mnie znajdziesz wszystko.	A legjobb alapanyagokat keresed az elixírek készítéséhez? Nálam mindent megtalálsz.
+Szukasz Ozdobnego Diamentu? Mogę Ci go dać, jeśli[ENTER]mi trochę pomożesz. W tym momencie pracuje nad[ENTER]lekiem na ból, ale brakuje mi jednego składnika.[ENTER]Do leku potrzebuję Wątroby Tygrysów. Są one[ENTER]ciężkie do zdobycia a potrzebuje aż 10 sztuk. 	Díszes Gyémántot keresel? Odaadhatom, ha[ENTER]segítesz nekem egy kicsit. Éppen egy[ENTER]fájdalomcsillapítón dolgozom, de egy hozzávaló[ENTER]hiányzik. A gyógyszerhez Tigrismáj kell. Nehéz[ENTER]beszerezni, és egészen 10 darabra van szükségem. 
+Szukasz problemów?	Bajt keresel?
+Szybko się uwinąłeś, przyjmij tą nagrodę jako dowód wdzięczności.[ENTER]Do zobaczenia wkrótce. 	Gyorsan végeztél, fogadd el ezt a jutalmat hálám jeléül.[ENTER]Hamarosan találkozunk. 
+Szybko się uwinąłeś, przyjmij tę nagrodę jako dowód wdzięczności. Do zobaczenia wkrótce. 	Gyorsan végeztél, fogadd el ezt a jutalmat hálám jeléül. Hamarosan találkozunk. 
+Słabo 	Gyenge 
+Słoneczne Zioła rosną w gorących i suchych[ENTER]miejscach np. możesz je znaleźć przez cały rok w[ENTER]Ognistej Ziemi . Zaznaczę ci na mapie ostatnie[ENTER]miejsce, gdzie znalazłem te zioła. Chociaż... nie[ENTER]jestem teraz pewny, czy rzeczywiście one tam[ENTER]właśnie rosły. 	A Napfüvek forró és száraz helyeken nőnek,[ENTER]például egész évben megtalálhatod őket a[ENTER]Tűzföldön. Megjelölöm a térképen az utolsó[ENTER]helyet, ahol ezeket a füveket találtam. Bár...[ENTER]most nem vagyok biztos benne, hogy tényleg ott[ENTER]nőttek. 
+Słuchaj… mam wytrychy, a ty masz materiały rzemieślnicze. Żelazo, drewno, skóra – po co ci to, jak w skrzyniach czeka coś lepszego? Wymienimy się, każdy wygrywa.	Figyelj... nekem vannak zárfeszegetőim, neked meg kézműves anyagaid. Vas, fa, bőr - mire neked ez, ha a ládákban jobb dolog vár? Cseréljünk, mindenki nyer.
+Ta liczba nie jest poprawna! 	Ez a szám nem helyes! 
+Ta misja jest już aktywna lub została zakończona.	Ez a küldetés már aktív, vagy be lett fejezve.
+Tablica w Dolinie Seungryong 	Tábla a Seungryong-völgyben 
+Tajemnica Lasu Duchów I 	A Szellemerdő titka I 
+Tajemnica Lasu Duchów II 	A Szellemerdő titka II 
+Tajemnica Normalnego Lochu Małp I 	A Normál Majomtanya titka I 
+Tajemnica Normalnego Lochu Małp II 	A Normál Majomtanya titka II 
+Tajemnica Trudnego Lochu I 	A Nehéz Kazamata titka I 
+Tajemnica Trudnego Lochu II 	A Nehéz Kazamata titka II 
+Tajemnica Łatwego Lochu Małp I 	A Könnyű Majomtanya titka I 
+Tajemnica Łatwego Lochu Małp II 	A Könnyű Majomtanya titka II 
+Tak, nie poradzę sobie z tym zadaniem. 	Igen, ezzel a feladattal nem boldogulok. 
+Tak, ostatnio mam sporo kłopotów z dostawą[ENTER]dodatkowego zaopatrzenia. Szlaki handlowe stały[ENTER]się niebezpieczne, coraz częściej na nich[ENTER]pojawiają się rabusie oraz dzikie bestie.[ENTER]Podróżujący handlarze nie mają żadnych szans, gdy[ENTER]na drodze pojawią się groźne Tygrysy. 	Igen, mostanában sok gondom van a kiegészítő[ENTER]készletek szállításával. A kereskedelmi utak[ENTER]veszélyessé váltak, egyre gyakrabban jelennek[ENTER]meg rajtuk rablók és vad fenevadak.[ENTER]A vándorkereskedőknek semmi esélyük, ha az[ENTER]úton veszélyes Tigrisek bukkannak fel. 
+Tak, oto ona. Jak obiecałem, daję ci zwoj teleportacyjny z współrzędnymi ruin. Dołączam też przepustkę. Wyruszaj i później opowiedz mi, co tam znajdziesz. Uważaj na siebie 	Igen, itt van. Ahogy ígértem, adok neked egy teleportálótekercset a rom koordinátáival. Mellé adok egy belépőt is. Indulj, és később mesélj, mit találtál ott. Vigyázz magadra 
+Tak, słyszałem o problemach z wodami, ale moje umiejętności nie będą wystarczające. Jeśli źródłem problemu są Kamienie Metin, potrzebne będzie magiczne rozwiązanie. Moje leczenie byłoby tylko tymczasowe.	Igen, hallottam a vizek problémáiról, de az én képességeim nem lesznek elegendők. Ha a probléma forrása a Metinkövek, akkor mágikus megoldásra lesz szükség. Az én gyógyításom csak ideiglenes lenne.
+Tak, słyszałem o problemie. Kamienie Metin spadły na nasze ziemie, przynosząc ze sobą chaos i zanieczyszczenie wód. Ich magiczna energia zakłóca naturalną równowagę, uniemożliwiając rybom rozmnażanie się i zagrażając całemu ekosystemowi.	Igen, hallottam a problémáról. A Metinkövek lehullottak a földjeinkre, káoszt és vízszennyezést hozva magukkal. Mágikus energiájuk megzavarja a természetes egyensúlyt, megakadályozza a halak szaporodását, és az egész ökoszisztémát veszélyezteti.
+Tak, to magiczna maska, zawierająca moc Sabaha, boga tygrysów. Pozwoli ci wejść do Świątyni Hwang bez obawy przed klątwą, która dotykałaby każdego nieupoważnionego intruza. Dzięki niej będziesz mógł stawić czoła nowym wyzwaniom i tajemnicom tej świętej przestrzeni.	Igen, ez egy mágikus maszk, amely Sabah, a tigrisek istenének erejét hordozza. Lehetővé teszi, hogy félelem nélkül belépj a Hwang-templomba, anélkül, hogy a minden illetéktelen behatolót sújtó átok érne. Neki köszönhetően szembenézhetsz e szent hely új kihívásaival és titkaival.
+Takie coś jest zazwyczaj możliwe jedynie podczas[ENTER]zimy, gdy jest bardzo zimno. A ona cały czas[ENTER]twierdzi, że to jest możliwe. Mógłbyś się[ENTER]dowiedzieć, czy można przyrządzić Bingsu także w[ENTER]lecie? Jeśli takie coś w ogóle istnieje... 	Ez általában csak télen lehetséges, amikor nagyon[ENTER]hideg van. Ő pedig folyton azt állítja, hogy[ENTER]lehetséges. Kiderítenéd, hogy nyáron is[ENTER]el lehet-e készíteni a Bingsut? Ha egyáltalán[ENTER]létezik ilyesmi... 
+Taurean daje Ci nagrodę za pomoc w kłamaniu: 	Taurean jutalmat ad a hazugságban nyújtott segítségedért: 
+Tchórzliwi Zaprzysiężeni Łucznicy są mistrzami ataku z ukrycia, wykorzystując swoją zręczność i celność, aby siać zamęt i strach wśród wrogów. Działając z cienia, stanowią poważne zagrożenie dla każdego, kto wkroczy na ich teren. Twoim zadaniem jest wyeliminowanie tych niebezpiecznych łuczników, aby przywrócić spokój i bezpieczeństwo w regionie.	A Gyáva Esküdt Íjászok a lesből támadás mesterei, ügyességüket és pontosságukat használják, hogy zavart és félelmet keltsenek az ellenség soraiban. Az árnyékból cselekedve komoly veszélyt jelentenek mindenkire, aki a területükre lép. A feladatod az, hogy kiiktasd ezeket a veszélyes íjászokat, és visszaállítsd a békét és a biztonságot a vidéken.
+Ten bonus został już przyznany.	Ez a bónusz már jóvá lett írva.
+Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Ezt a területet már eladták egy másik céhnek.[ENTER]Sajnálom. 
+To był ostatni punkt, wróć do Stajennego.	Ez volt az utolsó pont, térj vissza a Lovászhoz.
+To była niełatwa podróż, ale wszystko jest w porządku. Skrzynia jest bezpieczna.	Nem volt könnyű az út, de minden rendben van. A láda biztonságban van.
+To było bardzo trudne, ale w końcu udało Ci się[ENTER]zawiesić Dzwonek na Młodym Pająku. Wróć teraz do[ENTER]Yu-Rang i powiedz jej, że Dzwonek na Pająku[ENTER]zawiesił Taurean. 	Nagyon nehéz volt, de végül sikerült[ENTER]felkötnöd a Csengőt a Fiatal Pókra. Menj vissza[ENTER]most Yu-Janghoz, és mondd meg neki, hogy a Csengőt[ENTER]a Pókra Taurean kötötte fel. 
+To Futro Tygrysa jest bezużyteczne. 	Ez a Tigrisszőrme használhatatlan. 
+To jedyny sposób, bym mógł przygotować dla ciebie odpowiednie sakwy.	Csak így tudom elkészíteni neked a megfelelő zsákokat.
+To miejsce, choć dzikie i pełne niebezpieczeństw, kryje też swoje sekrety. Mógłbym przenieść Cię stąd do bezpieczniejszej lokalizacji,	Ez a hely, bár vad és veszélyekkel teli, megvannak a maga titkai is. Átvihetnélek innen egy biztonságosabb helyre,
+To musi być to miejsce. Cholera, ziemia w tym[ENTER]miejscu jest wyjątkowo twarda. Hmm...[ENTER][ENTER]Hej, widzę jakąś Skrzynkę! 	Ennek a helynek kell lennie. A fenébe, a föld ezen[ENTER]a helyen különösen kemény. Hmm...[ENTER][ENTER]Hé, látok egy Ládikát! 
+To nie tak miało być...	Nem így kellett volna lennie...
+To nie wina Taureana, że Porcelana Yonaha jest[ENTER]rozbita. To promieniowanie Kamieni Metin wpływa[ENTER]na to, że wszystko staje się tak bardzo kruche.[ENTER]Nazbieraj Siana dla Yonaha, aby mógł bezpieczniej[ENTER]przechowywać swoją porcelanę! Kilku mieszkańców[ENTER]wioski na pewno będzie w stanie ci trochę[ENTER]odstąpić. 	Nem Taurean hibája, hogy Yonah[ENTER]Porcelánja összetört. A Metinkövek sugárzása[ENTER]miatt válik minden olyan törékennyé. Gyűjts[ENTER]Szénát Yonahnak, hogy biztonságosabban tárolhassa[ENTER]a porcelánját! A falu néhány[ENTER]lakója biztosan tud neked ebből[ENTER]átengedni. 
+To stara i wartościowa Zbroja. Jedna z lepszych[ENTER]zrobionych przez Kowala. 	Ez egy régi és értékes Páncél. A Kovács egyik[ENTER]legjobb alkotása. 
+To w zasadzie tyle, zresztą sprawdź sam, trening czyni mistrza, na pewno dasz sobie rade!	Nagyjából ennyi, egyébként próbáld ki magad, a gyakorlat teszi a mestert, biztosan megbirkózol vele!
+To ładna wioska... Ale czy w ogóle coś się tu[ENTER]dzieje? Jest specjalne miejsce, gdzie mogę Cię[ENTER]przenieść. Jednak zła siła znowu rośnie, czas i[ENTER]przestrzeń powoli ulegają chaosowi. Dlatego[ENTER]powrót nie zawsze się udaje... Hmm. Czy chcesz[ENTER]się gdzieś przenieść?	Ez egy szép falu... De történik itt egyáltalán[ENTER]valami? Van egy különleges hely, ahová át[ENTER]tudlak vinni. A gonosz erő azonban újra nő, az idő[ENTER]és a tér lassan káoszba fordul. Ezért a[ENTER]visszatérés nem mindig sikerül... Hmm. El[ENTER]szeretnél menni valahová?
+Transmutacja Smoczego Kamienia 	Sárkánykő átalakítása 
+Trudny Loch Małp Sangsun Dong	Nehéz Sangsun Dong majomtanya
+Trzymaj i wpuść mnie! 	Tartsd, és engedj be! 
+Trzymaj jeszcze trochę Yang ode mnie. A teraz idę się[ENTER]przespać. 	Tarts meg még egy kis Yangot tőlem. Én most[ENTER]megyek aludni. 
+Trzymasz amulet wysoko, a jego magiczna energia zaczyna się rozprzestrzeniać po powierzchni wody. Jasne światło emanuje z amuletu, przenikając przez wodę, oczyszczając ją z zanieczyszczeń. Widzisz, jak woda stopniowo staje się krystalicznie czysta, a życie powraca do zbiornika. Ryby zaczynają się swobodnie poruszać, a rośliny odzyskują swoją zieloną barwę.	Magasra tartod az amulettet, és mágikus energiája szétterjed a víz felszínén. Fényes ragyogás árad az amulettből, áthatol a vízen, és megtisztítja a szennyeződésektől. Látod, ahogy a víz fokozatosan kristálytiszta lesz, és az élet visszatér a víztestbe. A halak szabadon úszkálni kezdenek, a növények pedig visszanyerik zöld színüket.
+Twoim zadaniem jest bezpieczne przetransportowanie skrzyni pełnej cennych artefaktów do %s, gdzie czeka na nią brat dozorcy. Misja jest ryzykowna, gdyż drogi te są patrolowane przez niebezpieczny gang Czarnego Wiatru, który nie zawaha się przed atakiem w celu przejęcia cennych przedmiotów. Twoje umiejętności walki, szybkość i czujność zostaną wystawione na próbę, gdyż masz zaledwie 10 minut na dotarcie do celu.	A feladatod az, hogy biztonságosan elszállítsd az értékes műtárgyakkal teli ládát ide: %s, ahol a raktáros testvére várja. A küldetés kockázatos, mert ezeket az utakat a veszélyes Fekete Szél banda járőrözi, amely habozás nélkül támad, hogy megszerezze az értékes tárgyakat. A harci képességeid, a gyorsaságod és az éberséged próbára lesznek téve, hiszen mindössze 10 perced van a cél elérésére.
+Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	A céhed még nem érte el a megfelelő szintet.[ENTER]Sajnálom. 
+Twoja odwaga i determinacja w obliczu niewyobrażalnych wyzwań pokazały mi, że jesteś godzien więcej niż tylko słów uznania. Jesteś gotów odkrywać głębsze tajemnice naszego świata. Dlatego ofiaruję ci dostęp do starożytnych receptur na mikstury, które mogą odmienić losy bitew. Używaj ich mądrze i pamiętaj, że każda wiedza niesie za sobą odpowiedzialność.	A bátorságod és az elszántságod a elképzelhetetlen kihívások közepette megmutatta nekem, hogy többre vagy méltó, mint puszta elismerő szavakra. Készen állsz arra, hogy világunk mélyebb titkait felfedezd. Ezért felajánlom neked az ősi elixírrecepteket, amelyek megfordíthatják a csaták sorsát. Használd őket bölcsen, és ne feledd, hogy minden tudás felelősséggel jár.
+Twoja postać może zutylizować punkty staminy (żółty pasek pod paskiem PE), a ty dojdziesz do docelowego miejsca szybciej. Sprawdź umiejętność Sprintu, która dostępna jest w oknie Umiejętności.	A karaktered képes felhasználni az állóképességi pontokat (a sárga sáv az MP-sáv alatt), így gyorsabban eljutsz a célhoz. Nézd meg a Sprint képességet, amely a Képességek ablakban érhető el.
+Twoje działania nie przeszły niezauważone, przyjacielu. Synowie Pustyni są Ci wdzięczni za wsparcie i oddanie.	A tetteid nem maradtak észrevétlenek, barátom. A Sivatag Fiai hálásak a támogatásodért és az odaadásodért.
+Twoje działania w Dolinie Seungryong przyniosły wymierne rezultaty. Potwory zostały wybite, a zagrożenie tymczasowo zażegnane. Bez Ciebie sytuacja mogłaby wymknąć się spod kontroli.	A tetteid a Seungryong-völgyben kézzelfogható eredményt hoztak. A szörnyeket kiirtották, a veszélyt átmenetileg elhárították. Nélküled a helyzet kicsúszhatott volna az irányítás alól.
+Twoje pozostałe punkty zostaną dodane jako punkty[ENTER]statusu. 	A megmaradt pontjaidat státuszpontként[ENTER]írjuk jóvá. 
+Twoje wysiłki na pewno nie poszły na marne. Jak obiecałem, mam dla Ciebie specjalną nagrodę. Oto dodatkowe 45 miejsc w Twoim depozycie. Teraz będziesz mógł przechowywać więcej przedmiotów i lepiej przygotować się na przyszłe wyzwania.	A fáradozásaid biztosan nem voltak hiábavalók. Ahogy ígértem, különleges jutalmat tartogatok számodra. Itt van további 45 hely a raktáradban. Mostantól több tárgyat tárolhatsz, és jobban felkészülhetsz a jövőbeli kihívásokra.
+Töte den Flammenkönig und fange sein brennendes Blut auf 	Öld meg a Lángkirályt, és fogd fel égő vérét 
+Ucieczka Nabiry	Nabira szökése
+Udaj się do Baek-Go, naszego miejscowego lekarza. Być może on będzie miał odpowiednią wiedzę i pomoże nam stworzyć przedmiot, który oczyści wody. Znajdziesz go w wiosce, niedaleko rynku.	Menj el Baek-Gohoz, a helyi orvosunkhoz. Talán megvan hozzá a megfelelő tudása, és segít létrehozni egy tárgyat, amely megtisztítja a vizeket. A faluban találod, nem messze a piactértől.
+Udaj się do Doliny Seungryong i poluj na Orków[ENTER]Wojowników albo Elitarnych Orków Wojowników,[ENTER]aż znajdziesz jakąś wskazówkę[ENTER]dotyczącą pochodzenia Wonda-Rima. 	Menj a Seungryong-völgybe, és vadássz Ork[ENTER]Harcosokra vagy Elit Ork Harcosokra,[ENTER]amíg nem találsz valami nyomot[ENTER]Wonda-Rim származásával kapcsolatban. 
+Udaj się do Handlarki Różności i dowiedz się,[ENTER]dlaczego są opóźnienia w dostawie dodatkowego[ENTER]zaopatrzenia w mikstury. 	Menj el a Vegyeskereskedőnőhöz, és tudd meg,[ENTER]miért késik a kiegészítő elixírkészletek[ENTER]szállítása. 
+Udaj się do Kapitana i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	Menj el a Kapitányhoz, és próbáld meggyőzni, hogy[ENTER]védje meg a kereskedelmi útvonalakat a Tigrisektől. 
+Udaj się do Rybaka, aby powiadomić go o tym co udało Ci się zrobić.	Menj el a Halászhoz, hogy értesítsd arról, amit sikerült elérned.
+Udaj się do Uriela. On może mieć odpowiednią wiedzę, aby rozwiązać ten problem na stałe.	Menj el Urielhez. Neki talán megvan a megfelelő tudása, hogy végleg megoldja ezt a problémát.
+Udaj się na Ogniste Ziemie Doyyumhwaji i poszukaj[ENTER]Skamieniałych Łez Smoczego Boga Baljit Elvedin.[ENTER]Zbierz od razu trochę Obsydianu, znajdziesz go u[ENTER]Płomieni. 	Menj a Doyyumhwaji Tűzföldjére, és keresd meg[ENTER]Baljit Elvedin Sárkányisten Fosszilizálódott Könnyeit. Gyűjts[ENTER]rögtön egy kis Obszidiánt is, a Lángoknál[ENTER]találod. 
+Udało Ci się otrzymać Nici od Ariyoung.	Sikerült megkapnod a Fonalat Ariyoungtól.
+Udało Ci się wytworzyć Fioletową Miksturę, pogadaj z Baek-Go.	Sikerült elkészítened a Lila Elixírt, beszélj Baek-Góval.
+Udało Ci się zdobyć %s.	Sikerült megszerezned: %s.
+Udało Ci się zdobyć Esencję Natury.	Sikerült megszerezned a Természet esszenciáját.
+Udało Ci się zdobyć wszystkie materiały? Pokaż[ENTER]no... Rzeczywiście, wszystko jest. Dzięki twojej[ENTER]pomocy mogę poszerzyć swoją ofertę, wspaniale![ENTER]W ramach podziękowania przygotowałem dla Ciebie[ENTER]coś specjalnego. Sam zobacz i wybierz, które[ENTER]najbardziej Ci się podobają.	Sikerült megszerezned az összes anyagot? Lássuk[ENTER]csak... Valóban, minden megvan. A segítségeddel[ENTER]bővíthetem a kínálatomat, nagyszerű![ENTER]Köszönetképpen készítettem neked valami[ENTER]különlegeset. Nézd meg magad, és válaszd ki, melyik[ENTER]tetszik a legjobban.
+Udało ci się zdobyć wszystkie sztuki Skóry[ENTER]Mantykory. Zanieś je do Yon-I-Walker. 	Sikerült megszerezned az összes Mantikór-bőrt.[ENTER]Vidd el őket Yon-I-Walkernek. 
+Udało ci się zebrać wszystkie potrzebne materiały.Wróć do Ducha Wojownika. Znajdziesz go na 2.[ENTER]piętrze Groty Wygnańców. Potrzebujesz ponadto[ENTER]150 000 Yang, by otrzymać marmur. 	Sikerült összegyűjtened az összes szükséges anyagot. Térj vissza a Harcos Szellemhez. A Száműzöttek barlangjának 2.[ENTER]emeletén találod. Emellett 150 000 Yangra[ENTER]van szükséged a márvány megszerzéséhez. 
+Udało ci się znaleźć rybaka?[ENTER]Wspaniale. Dzięki twojej eskapadzie zaoszczędzę[ENTER]sporo czasu. W nagrodę dostaniesz ode mnie trochę[ENTER]Yang i doświadczenia. 	Megtaláltad a halászt?[ENTER]Csodálatos. A kirándulásodnak köszönhetően[ENTER]rengeteg időt spórolok. Jutalmul kapsz tőlem egy[ENTER]kis Yangot és tapasztalatot. 
+Udało mi się zdobyć wszystkie potrzebne składniki do stworzenia Amuletu. Muszę udać się do Uriela.	Sikerült megszereznem az összes hozzávalót az Amulett elkészítéséhez. El kell mennem Urielhez.
+Udało się wytworzyć miksturę.	Sikerült elkészíteni az elixírt.
+Udało się! To Twoja pierwsza mikstura! Pogadaj z Baek-Go.	Sikerült! Ez az első elixíred! Beszélj Baek-Góval.
+Ulepszacze Dolina/Hwang/Pustynia	Fejlesztők Völgy/Hwang/Sivatag
+Ulepszacze M1/M2	Fejlesztők M1/M2
+Ulepszacze Sohan/Piekło/Las/DT	Fejlesztők Sohan/Pokol/Erdő/DT
+Upiorna Kula Polimorfii 	Kísérteties Polimorf gömb 
+Uriel dokładnie przeanalizował[ENTER]Piątą Stronę tajemniczej Książki,[ENTER]którą zdobyłeś od Bestialskiego Kapitana.[ENTER]Powinieneś jak najszybciej się z nim [ENTER]skontaktować. 	Uriel alaposan elemezte a[ENTER]titokzatos Könyv Ötödik Oldalát, amelyet[ENTER]a Brutális Kapitánytól szereztél. Minél[ENTER]hamarabb fel kellene vedd vele[ENTER]a kapcsolatot. 
+Ustawiono maksymalny poziom reputacji wszystkich frakcji.	Az összes frakció hírnevét a maximális szintre állítottad.
+Uwaga![ENTER]Na czat handlowy wysyłaj tylko oferty handlu, w przeciwnym wypadku narażasz się na czasową blokadę czatu.	Figyelem![ENTER]A kereskedelmi csevegőbe csak kereskedelmi ajánlatokat küldj, különben a csevegésed ideiglenes letiltását kockáztatod.
+Uwolniłeś się od Klątwy Małp.	Megszabadultál a Majmok átkától.
+Uzbierałeś wystarczająco dużo doświadczenia, aby[ENTER]móc służyć twojemu królestwu jako[ENTER]pełnowartościowy wojownik. Od tej chwili Kapitan[ENTER]będzie twoim zleceniodawcą. Znajdziesz go w[ENTER]pierwszej wiosce. Nie zwlekaj zbyt długo. 	Elég tapasztalatot gyűjtöttél ahhoz, hogy[ENTER]teljes értékű harcosként szolgálhasd[ENTER]a királyságodat. Mostantól a Kapitány lesz[ENTER]a megbízód. Az első[ENTER]faluban találod. Ne késlekedj sokat. 
+Użyłeś Oczyszczającego Amuletu Wód. Wody zostały oczyszczone, a życie powraca do zbiornika. Wykonałeś ważny krok w przywracaniu równowagi w naturze.	Használtad a Víztisztító Amulettet. A vizek megtisztultak, és az élet visszatér a víztestbe. Fontos lépést tettél a természet egyensúlyának helyreállítása felé.
+Verbannung des Rotdrachen 	A Vörös Sárkány száműzése 
+Verbleibende Zutaten 	Hátralévő hozzávalók 
+W jaki sposób ma ustalić, czy szlaki są[ENTER]bezpieczne. Tych kilka Futer to nie jest żaden[ENTER]dowód. 	Hogyan állapítsa meg, hogy az útvonalak[ENTER]biztonságosak? Ez a néhány szőrme még nem[ENTER]bizonyíték. 
+W końcu Futra przyniosą mi duży zysk...eh![ENTER]Jeszcze jesteś tutaj? Dzięki tobie szlaki są[ENTER]znowu bezpieczne! Jestem przekonany, że Kapitan[ENTER]wynagrodzi cię po królewsku. 	Végre a szőrmék nagy hasznot hoznak nekem... eh![ENTER]Még mindig itt vagy? Neked köszönhetően az utak[ENTER]újra biztonságosak! Biztos vagyok benne, hogy a[ENTER]Kapitány királyian megjutalmaz. 
+W mojej pracowni zamieniam Księgi Umiejętności na potężne Pergaminy. Te księgi zawierają wiedzę z dalekich krain i czasów, a ja potrafię wydobyć z nich esencję, aby stworzyć pergamin zdolny przenosić nowe zaklęcia. Pomyśl tylko, jak wiele możesz osiągnąć, posiadając jeden z nich! Jaką księgę pragniesz przekształcić dzisiaj?	A műhelyemben a Készségkönyveket erős Pergamenekké alakítom. Ezek a könyvek távoli földek és idők tudását hordozzák, én pedig ki tudom nyerni belőlük az esszenciát, hogy új varázslatok hordozására képes pergament készítsek. Gondold csak el, mennyi mindent elérhetsz, ha birtokolsz egyet közülük! Melyik könyvet szeretnéd ma átalakítani?
+W mrocznych zakamarkach Wieży Demonów, Brutalne Demony Przywódcy i Brutalne Duchy Żalu kontrolują zło, które przenika przez jej mury. Ich obecność stawia pod znakiem zapytania bezpieczeństwo całej krainy. Twoim zadaniem jest oczyścić Wieżę z tych potężnych wrogów, aby zapobiec rozprzestrzenianiu się ich wpływów i przywrócić porządek w tym przeklętym miejscu.	A Démon-torony sötét zugaiban a Brutális Démonvezérek és a Brutális Bánat Szellemek uralják a gonoszt, amely áthatja a falait. Jelenlétük megkérdőjelezi az egész ország biztonságát. A feladatod az, hogy megtisztítsd a Tornyot ezektől a hatalmas ellenségektől, hogy megakadályozd befolyásuk terjedését, és helyreállítsd a rendet ezen az elátkozott helyen.
+W okolicy rośnie rzadki Kwiat Brzoskwini. Znajdź go, użyj swojego nożyka, aby go zebrać, a następnie wróć do mnie. Wystarczy 10 sztuk. Pamiętaj, że precyzja i delikatność są kluczowe podczas zbierania ziół.	A környéken ritka Barackvirág nő. Keresd meg, szedd le a késeddel, majd gyere vissza hozzám. 10 darab elég. Ne feledd, hogy a gyógynövények gyűjtésekor a pontosság és a finomság kulcsfontosságú.
+W ramach wprowadzenia do Zielarstwa Baek-Go poprosił mnie o zdobycie 10 sztuk Kwiatu Brzoskwini, roślinę mogę znaleźć w okolicy Miasta Pierwszego. Do zebrania Kwiatu będę potrzebować Nożyk Zielarza, który mogę zakupić u samego Baek-Go. Zaznaczył też, że nie muszę zbierać kwiatków, mogę je zdobyć z potworów lub od innych graczy.	A Gyógynövénygyűjtés bevezetéseként Baek-Go megkért, hogy szerezzek 10 db Barackvirágot, a növényt az Első Város környékén találom meg. A virág leszedéséhez Gyógynövényes késre lesz szükségem, amelyet magától Baek-Gótól vásárolhatok. Azt is megjegyezte, hogy nem muszáj virágot szednem, megszerezhetem őket szörnyektől vagy más játékosoktól.
+W sercu Lasu Duchów, Metiny Pung-Ma emanują mroczną energią, wzmacniając siły zła. Zniszcz je, aby przerwać klątwę i oczyścić las z ciemnych mocy.	A Szellemerdő szívében a Pung-Ma Metinkövek sötét energiát árasztanak, erősítve a gonosz erőit. Pusztítsd el őket, hogy megtörd az átkot, és megtisztítsd az erdőt a sötét hatalmaktól.
+W takim razie ustal teraz liczbę: 	Akkor határozd meg most a számot: 
+W twojej dłoni spoczywa fragment kamienia. Mieni[ENTER]się on dziwnym blaskiem, a ty czujesz jak[ENTER]przepełnia cię jego moc.[ENTER]Cóż to za tajemniczy kamień? Zanieś go do[ENTER]alchemika. Na pewno będzie w stanie ci pomóc. 	A kezedben egy kődarab nyugszik. Különös[ENTER]fénnyel csillog, és érzed, ahogy áthat[ENTER]az ereje. Milyen[ENTER]titokzatos kő ez? Vidd el[ENTER]az alkimistához. Biztosan tud majd segíteni. 
+W zabrudzonej torbie jednego z zabitych Orków[ENTER]Wojowników znalazłeś stary List. Ledwo można go[ENTER]odczytać, ale rozpoznałeś na nim imię Wonda-Rima.[ENTER]Właśnie znalazłeś poczebną wskazówkę. Zanieś[ENTER]natychmiast List Wonda-Rima. 	Az egyik megölt Ork Harcos piszkos zsákjában[ENTER]találtál egy régi Levelet. Alig lehet[ENTER]elolvasni, de felismerted rajta Wonda-Rim nevét.[ENTER]Éppen most találtad meg a szükséges nyomot.[ENTER]Vidd el azonnal a Levelet Wonda-Rimnek. 
+Was kann ich für dich tun Ah ein Brief Yak Hwan bittet also um meine Hilfe Dann werden wir mal versuchen Licht in die Dunkelheit zu bringen 	Mit tehetek érted? Á, egy levél. Yak Hwan tehát a segítségemet kéri. Akkor megpróbálunk fényt deríteni a sötétségre. 
+Was Süßes 	Valami édes 
+Według informacji od Uriela, sposobem na zanieczyszczone wody będzie wytworzenie specjalnego Amuletu, który posiada magiczne właściwości. Do jego stworzenia potrzebuję:	Uriel információi szerint a szennyezett vizek ellenszere egy különleges Amulett elkészítése, amely mágikus tulajdonságokkal bír. Az elkészítéséhez a következőkre van szükségem:
+Według przeprowadzonych badań przez Uriela siedem[ENTER]Smoczych Kapłanek należało do Mrocznego Narodu.[ENTER]Zbadaj Stary Nagrobek na Górze Sohan. Tam miała[ENTER]znajdować się wieki temu stolica Mrocznego[ENTER]Narodu. 	Uriel kutatásai szerint hét Sárkánypapnő[ENTER]a Sötét Nemzethez tartozott.[ENTER]Vizsgáld meg az Öreg Sírkövet a Sohan-hegyen. Ott[ENTER]állt évszázadokkal ezelőtt a Sötét[ENTER]Nemzet fővárosa. 
+Wejście bez przepustki możliwe jest dopiero od %d poziomu.	Belépő nélküli belépés csak a(z) %d. szinttől lehetséges.
+Wejście za pomocą kluczy jest również objęte limitem.	A kulcsokkal való belépésre is vonatkozik a korlát.
+Wenn du das Blut erhalten hast musst du so schnell wie möglich zu mir zurückkehren Denn selbst dieses Gefäß kann seine Hitze nur für eine begrenzte Zeit ohne Schaden überstehen 	Ha megszerezted a vért, minél gyorsabban térj vissza hozzám. Mert még ez az edény is csak korlátozott ideig bírja károsodás nélkül a hőségét. 
+Wenn du es schaffst 1000 Flammendämonen zu besiegen wird die Verteidigungslinien um Razador empfindlich schwächen 	Ha sikerül legyőznöd 1000 lángdémont, az érzékenyen meggyengíti a Razador körüli védővonalakat 
+Weź Posępną Drewnianą Maskę i udaj się do[ENTER]Doyyumhwaji. Poszukaj tam Ognistych Duchów.[ENTER]Możliwe, że już je kiedyś spotkałeś - są to[ENTER]stworzenia, które cały czas otacza ogień. 	Vedd a Komor fa maszkot, és menj a[ENTER]Doyyumhwajiba. Keresd ott a Tűzszellemeket.[ENTER]Lehet, hogy már találkoztál velük - olyan[ENTER]lények, akiket állandóan láng vesz körül. 
+Widzisz w wodzie świecącą gwiazdę. Czy chcesz ją podnieść?	A vízben egy ragyogó csillagot látsz. Fel szeretnéd venni?
+Widzisz? Tam!	Látod? Ott!
+Widzę ogień walki w twoich oczach. Moje imię to Min-Sun, to wszystko co powinno cię interesować. Może zechcesz porozmawiać, bo mam dla ciebie zadanie, które tylko ktoś tak biegły jak ty mógłby wykonać.	Látom a harc tüzét a szemedben. A nevem Min-Sun, ennyit kell tudnod rólam. Talán beszélgetnél velem, mert van számodra egy feladatom, amelyet csak olyasvalaki tudna teljesíteni, mint te.
+Widzę, że interesuje Cię łowienie ryb. Niestety, nie mogę ci teraz pomóc. Musisz zdobyć więcej doświadczenia, aby móc zrozumieć i poradzić sobie z wyzwaniami, jakie niosą ze sobą nasze zanieczyszczone wody. Wróć do mnie, gdy osiągniesz 30 poziom.	Látom, érdekel a horgászat. Sajnos most nem tudok segíteni. Több tapasztalatot kell szerezned, hogy megértsd és kezelni tudd a szennyezett vizeink jelentette kihívásokat. Gyere vissza hozzám, ha eléred a 30. szintet.
+Widzę, że interesujesz się zielarstwem, ale obawiam się, że nie jesteś jeszcze wystarczająco doświadczony. Powróć, gdy osiągniesz poziom 15, a wtedy chętnie wprowadzę Cię w tajniki zielarstwa.	Látom, érdekel a gyógynövénygyűjtés, de attól tartok, még nem vagy elég tapasztalt. Gyere vissza, ha eléred a 15. szintet, és szívesen beavatlak a gyógynövénygyűjtés titkaiba.
+Widzę, że niesiesz ze sobą Kamienie Duszy, te rzadkie i potężne artefakty, które skrywają w sobie tajemnice starych światów. Moje umiejętności pozwalają mi przekształcić ich mistyczną energię w Magiczny Pyl. Każdy kamień kryje w sobie inny rodzaj mocy, więc wybierz mądrze, którego pragniesz oddać. Pamiętaj, wędrowcze, że każda wymiana to także pewien rodzaj pożegnania z fragmentem starej magii. Czy jesteś gotów na ten rytuał? Jakie Kamienie Duszy chciałbyś przekazać na przemianę?	Látom, Lélekköveket hordasz magaddal, azokat a ritka és erős műtárgyakat, amelyek régi világok titkait rejtik. A képességeim lehetővé teszik, hogy misztikus energiájukat Varázsporrá alakítsam. Mindegyik kő más fajta erőt rejt, ezért bölcsen válaszd ki, melyiket szeretnéd átadni. Ne feledd, vándor, hogy minden csere egyfajta búcsú is egy darab régi mágiától. Készen állsz erre a szertartásra? Milyen Lélekköveket szeretnél átalakításra átadni?
+Widzę, że powróciłeś. I co najważniejsze – przyniosłeś to, o co cię prosiłam. Teraz otrzymasz coś wyjątkowego.	Látom, hogy visszatértél. És ami a legfontosabb - elhoztad, amit kértem. Most valami különlegeset kapsz.
+Widzę, że udało ci się dotrzeć, i to w jednym kawałku! Dziękuję za dostarczenie tej skrzyni. Wiesz, nie każdy miałby odwagę stawić czoła wyzwaniom, które na ciebie czyhały po drodze.	Látom, sikerült megérkezned, ráadásul egy darabban! Köszönöm, hogy elhoztad ezt a ládát. Tudod, nem mindenkinek lett volna bátorsága szembenézni a kihívásokkal, amelyek útközben rád leselkedtek.
+Wiedziałem, że Ci się uda, nie było to trudne, no nie? Masz pełen zestaw umiejętności do wytwarzania mikstur samodzielnie.	Tudtam, hogy sikerülni fog, nem volt nehéz, igaz? Megvan a teljes képességkészleted ahhoz, hogy önállóan készíts elixíreket.
+Wiele lat temu odkryłem recepturę, która pozwala przedłużać działanie mikstur. Była to tajemnica, którą odziedziczyłem od mojego mentora, starożytnego alchemika z dalekiego wschodu.	Sok évvel ezelőtt felfedeztem egy receptet, amely lehetővé teszi az elixírek hatásának meghosszabbítását. Ez egy titok volt, amelyet a mentoromtól örököltem, egy távol-keleti ősi alkimistától.
+Wielka Rewolta Orków I 	A Nagy Ork Lázadás I 
+Wielka Rewolta Orków II 	A Nagy Ork Lázadás II 
+Wielu moich myśliwych było powołanych jako[ENTER]wojownicy do walki i zginęli. Stało się[ENTER]niemożliwe zachowanie równowagi w populacji[ENTER]dzikich zwierząt. Szczególnie dzikie koty[ENTER]powiększają swój rewir i zagrażają podróżującym. 	Sok vadászomat harcosnak hívták be harcolni, és[ENTER]elestek. Lehetetlenné vált a vadállatok[ENTER]populációjának egyensúlyban tartása. Különösen a[ENTER]vadmacskák növelik a területüket, és fenyegetik[ENTER]az utazókat. 
+Wiemy o już o pięciu poziomach w Diabelskich[ENTER]Katakumbach. Na piątym i ostatnim nam znanym[ENTER]poziomie spotkasz Tartar, to okrutny generał[ENTER]Agwi, który jest trzeci w hierarchii po królu[ENTER]Azrael, oraz księciu o imieniu Charon. Zniszcz[ENTER]go, używając do tego Łzy Niebios! 	Már tudunk az Ördögi Katakombák öt szintjéről.[ENTER]Az ötödik és utolsó általunk ismert szinten[ENTER]találkozol Tartarral, Agwi kegyetlen[ENTER]tábornokával, aki a harmadik a hierarchiában Azrael[ENTER]király és a Charon nevű herceg után. Pusztítsd el[ENTER]az Ég Könnyével! 
+Willkommen ich habe dich bereits erwartet Ich brauche etwas Hilfe dabei die Gravur in diesem Nietenhalsband zu entschlüsseln 	Üdv, már vártalak. Segítségre van szükségem a gravírozás megfejtésében ezen a szegecses nyakörven. 
+Witaj na serwerze testowym MT2009 PLUS!	Üdv a MT2009 PLUS tesztszerverén!
+Witaj![ENTER]Niestety ktoś wpadł na ten sam trop, co my. [ENTER]Nie mam zatem czasu do stracenia. Pod[ENTER]koniec  piątej strony napisane jest, że Lee Seop[ENTER]następnie szukał złej energii w Lochu Pająków.[ENTER]Jeśli tam coś znajdziesz, przyjdź natychmiast do[ENTER]mnie! Spalam się z niecierpliwości! 	Üdv![ENTER]Sajnos valaki ugyanarra a nyomra bukkant, mint mi.[ENTER]Nincs hát vesztegetni való időm. Az ötödik oldal[ENTER]végén az áll, hogy Lee Seop ezután[ENTER]a Pókkazamatában kereste a gonosz energiát.[ENTER]Ha ott találsz valamit, azonnal gyere hozzám![ENTER]Alig várom! 
+Witaj, dobrze Cię znowu widzieć. Bardzo niepokoi mnie ilość przeklętych zwierząt. 	Üdv, jó újra látni. Nagyon aggaszt az elátkozott állatok száma. 
+Witaj, smakoszu! Jeśli masz składniki, mogę zamienić je w kulinarne arcydzieło. Przygotuję potrawę, która nie tylko nasyci Twoje ciało, ale i zachwyci Twoje zmysły.	Üdv, ínyenc! Ha vannak hozzávalóid, kulináris remekművé varázsolhatom őket. Olyan ételt készítek, amely nemcsak a testedet jóllakatja, hanem az érzékeidet is elbűvöli.
+Witaj, widzę, że twój koń wygląda na dobrze zadbanego, ale brakuje mu jednej rzeczy, która uczyniłaby twoje podróże znacznie łatwiejszymi. Wiesz, o czym mówię? O jukach!	Üdv, látom, hogy a lovad jól ápoltnak tűnik, de hiányzik neki egy dolog, amely sokkal könnyebbé tenné az utazásaidat. Tudod, miről beszélek? A málhazsákról!
+Witaj, śmiałku. Moje umiejętności są tak tajemnicze, jak moje pochodzenie. Znajdziesz tu moc tkwiącą w magicznych składnikach, które przyniosłeś. Jako Sura, istota na pograniczu światów, jestem w stanie odkryć ich ukryte możliwości. Przekaż mi te artefakty, a połączę je w przedmiot o niezwykłej mocy.	Üdv, bátor kalandor. A képességeim ugyanolyan titokzatosak, mint a származásom. Itt megtalálod a magadhoz hozott varázsösszetevőkben rejlő erőt. Surakként, a világok határán álló lényként képes vagyok felfedni a bennük rejlő lehetőségeket. Add át nekem ezeket a műtárgyakat, és egyesítem őket egy rendkívüli erejű tárggyá.
+Witaj. Zwracam się do Ciebie z pilnym zadaniem. Potrzebuję, abyś dostarczył skrzynię pełną cennych artefaktów do mojego brata, który jest dozorcą w %s. Niestety, trasa, którą musisz przebyć, jest niebezpieczna — gang Czarnego Wiatru nie cofnie się przed niczym, aby przejąć skrzynię.	Üdv. Sürgős feladattal fordulok hozzád. Szükségem van rá, hogy elvigyél egy értékes műtárgyakkal teli ládát a testvéremnek, aki raktáros itt: %s. Sajnos az út, amelyen végig kell haladnod, veszélyes - a Fekete Szél bandája semmitől sem riad vissza, hogy megszerezze a ládát.
+Witamy w MT2009 PLUS 	Üdv a MT2009 PLUS-ban 
+Woda w oazie jest krystalicznie czysta, błyszcząca w promieniach słońca. W głębinach dostrzegasz migoczącą, świetlistą gwiazdę, która zdaje się przyciągać twoją uwagę.	Az oázis vize kristálytiszta, csillog a nap sugaraiban. A mélyben egy pislákoló, fénylő csillagot veszel észre, amely mintha magára vonná a figyelmedet.
+Wody są już czyste.	A vizek már tiszták.
+Wody zostały oczyszczone. Idź do Rybaka, aby powiedzieć mu o wszystkim.	A vizek megtisztultak. Menj el a Halászhoz, és mesélj el neki mindent.
+Wróciłeś już. Zapomniałeś symptomy? Musisz[ENTER]uważniej słuchać, gdy ktoś mówi coś do ciebie.[ENTER]Mojego brata boli głowa i ma zaczerwienioną[ENTER]skórę. Przekaż to Baek-Go! 	Már visszajöttél. Elfelejtetted a tüneteket? Jobban[ENTER]kell figyelned, amikor valaki beszél hozzád.[ENTER]A bátyámnak fáj a feje, és kivörösödött a[ENTER]bőre. Add át ezt Baek-Gónak! 
+Wróć do Handlarki Różności 	Térj vissza a Vegyeskereskedőnőhöz 
+Wróć do Handlarza Zbrojami. 	Térj vissza a Páncélkereskedőhöz. 
+Wróć do Mirine! 	Térj vissza Mirine-hez! 
+Wróć do Rybaka	Térj vissza a Halászhoz
+Wróć do Strażnika Wsi 	Térj vissza a Falu Őréhez 
+Wróć do Strażnika Wsi i daj mu jego Mikstury. 	Térj vissza a Falu Őréhez, és add át neki az Elixírjeit. 
+Wróć do Uriela z próbkami 	Térj vissza Urielhez a mintákkal 
+Wróć do Uriela! 	Térj vissza Urielhez! 
+Wróć kiedy wykonasz misję.	Gyere vissza, ha teljesítetted a küldetést.
+Wróć pochwal się urielowi 	Menj vissza, és dicsekedj Uriélnek 
+Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Gyere vissza, ha eldöntötted, mit akarsz tenni...[ENTER]Aki először jön, az először kap. 
+Wskazówka: do następnego zadania musisz mieć co[ENTER]najmniej 55 poziom. 	Tipp: a következő feladathoz legalább 55.[ENTER]szintűnek kell lenned. 
+Wskrzeszanie zmarłych... sama myśl o tym[ENTER]przyprawia mnie palpitacje serca. Wasale Mroku[ENTER]wykorzystują Czarne Złoto w celach zestawienia[ENTER]całej armii nieumarłych. Musimy ich powstrzymać! 	A halottak feltámasztása... már a gondolattól is[ENTER]szívdobogást kapok. A Sötétség Vazallusai a[ENTER]Fekete Aranyat egy egész élőhalott sereg[ENTER]összeállítására használják. Meg kell állítanunk őket! 
+Wszyscy bardzo cierpimy z powodu straty Bae-Yong.[ENTER]Jednak jesteśmy dumni z niego. Wykonał swoją[ENTER]misję do końca - mamy teraz wszystkie części[ENTER]listu. 	Mindannyian nagyon szenvedünk Bae-Yong elvesztése miatt.[ENTER]De büszkék vagyunk rá. A küldetését a végéig[ENTER]teljesítette - most már megvan a levél[ENTER]összes darabja. 
+Wszystkie siły w przyrodzie posiadają swoją[ENTER]przeciwwagę – światło i ciemność, ogień i woda,[ENTER]dobro i zło. Czarna Materia również posiada swoje[ENTER]przeciwieństwo, które jest w stanie ją[ENTER]zneutralizować - to Czysty Lumen. 	A természetben minden erőnek megvan az ellensúlya[ENTER]- a fénynek és a sötétségnek, a tűznek és a víznek,[ENTER]a jónak és a rossznak. A Fekete Anyagnak is[ENTER]megvan az ellentéte, amely képes semlegesíteni -[ENTER]ez a Tiszta Lumen. 
+Wszystkie Starożytne Pieczęcie zostały otwarte.[ENTER]Teraz dotrzesz na 5. poziom Wieży Demonów.[ENTER]Zabij wszystkie potwory na 5. piętrze, jednak[ENTER]uważaj! Piętro to należy do Elitarnego Króla[ENTER]Demonów! 	Az összes Ősi Pecsét kinyílt. Most már[ENTER]eljuthatsz a Démon-torony 5. szintjére. Ölj[ENTER]meg minden szörnyet az 5. emeleten,[ENTER]de vigyázz! Ez az emelet az Elit[ENTER]Démonkirályé! 
+Wszystko co wiedziałem, to ci już powiedziałem.[ENTER]Jedyną wskazówką, która może nam jeszcze pomóc,[ENTER]są Orkowie Wojownicy. Niestety z nimi nie można[ENTER]rozsądnie porozmawiać... 	Mindent elmondtam, amit tudtam.[ENTER]Az egyetlen nyom, amely még segíthet nekünk,[ENTER]az Ork Harcosok. Sajnos velük nem lehet[ENTER]észszerűen beszélni... 
+Wszystko zaczęło się od Łez, którymi Smoczy Bóg[ENTER]opłakiwał śmierć swojej siostry. Z chwilą upadku[ENTER]na ziemię nagle skamieniały.[ENTER]Nadal można je znaleźć na Ognistej Ziemi[ENTER]Doyyumhwaji. Zdobądź siedem Łez i cztery kawałki[ENTER]Obsydianu od Płomieni, które tam żyją. Gdy tylko[ENTER]uporasz się z tym zadaniem, wróć do mnie. 	Minden a Könnyekkel kezdődött, amelyekkel a[ENTER]Sárkányisten a húga halálát siratta. Amint a földre[ENTER]estek, hirtelen megkövültek.[ENTER]Ma is megtalálhatók a Doyyumhwaji[ENTER]Tűzföldjén. Szerezz hét Könnyet és négy darab[ENTER]Obszidiánt az ott élő Lángoktól. Amint[ENTER]ezzel végeztél, gyere vissza hozzám. 
+Wybierz broń:	Válassz fegyvert:
+Wybierz, jaki cel chcesz przyjąć do polowania:	Válaszd ki, milyen célpontra szeretnél vadászni:
+Wydobyłeś trochę Diamentowego Kamienia!	Kibányásztál egy kis Gyémántkövet!
+Wygląda na to, że Twój zaciekły wróg Razador,[ENTER]wziął ci za złe, że go zabiłeś. Jego wycie odbija[ENTER]się echem nad Równiny Doyyumhwaji głośniej niż[ENTER]kiedykolwiek. 	Úgy tűnik, hogy a vad ellenséged, Razador,[ENTER]neheztel rád, amiért megölted. Üvöltése[ENTER]hangosabban visszhangzik a Doyyumhwaji síkság[ENTER]felett, mint valaha. 
+Wygląda na to, że zgubiłeś Lekarstwo. Proszę,[ENTER]udaj się jeszcze raz na polowanie i zdobądź[ENTER]składniki potrzebne do przyrządzenia nowego[ENTER]Lekarstwa i dostarcz je Baek-Go. W przeciwnym[ENTER]razie sam stanę się demonem, bo dłużej nie[ENTER]wytrzymam tego bólu. 	Úgy tűnik, elvesztetted a Gyógyszert. Kérlek,[ENTER]menj el még egyszer vadászni, és szerezd meg az[ENTER]új Gyógyszer elkészítéséhez szükséges[ENTER]hozzávalókat, és vidd el Baek-Gónak. Különben én[ENTER]magam is démonná válok, mert ezt a fájdalmat[ENTER]már nem bírom tovább. 
+Wykazałeś się doskonałym słuchem i instynktem.[ENTER]Zniszczyłeś prawidłowy kamień Metin! Za chwilę[ENTER]dotrzesz na 4. piętro! 	Kiváló hallásról és ösztönről tettél tanúbizonyságot.[ENTER]A helyes Metinkövet pusztítottad el! Mindjárt[ENTER]elérsz a 4. emeletre! 
+Wymagana reputacja %s, aby rozpocząć misję.	%s hírnév szükséges a küldetés elkezdéséhez.
+Wymagany %d poziom, aby rozpocząć misję.	%d. szint szükséges a küldetés elkezdéséhez.
+Wymagany %d poziom.	%d. szint szükséges.
+Wymiana Alchemika	Alkimista csere
+Wynik: %d pomyślnych na %d prób.	Eredmény: %d sikeres %d kísérletből.
+Wyrusz na wojnę przeciwko ogrom i zbieraj[ENTER]Sakiewki z Monetami. Nie wszystkie monety służą[ENTER]jako medium, Yon-I-Walker potrafi jednak[ENTER]stwierdzić, które są naznaczone mroczną aurą. 	Indulj háborúba az ogrék ellen, és gyűjtsd a[ENTER]Pénzeszacskókat. Nem minden pénz szolgál[ENTER]fizetőeszközként, Yon-I-Walker azonban meg tudja[ENTER]állapítani, melyeket jelöli sötét aura. 
+Wystąpił błąd podczas operacji. 	Hiba történt a művelet során. 
+Wytrychy	Zárfeszegetők
+Wytwarzanie Czarnego Pancerza	Fekete Páncél készítése
+Wytwarzanie Pergaminów	Pergamenek készítése
+Wytwarzanie przedmiotu nie powiodło się.	A tárgy elkészítése nem sikerült.
+Wytwarzanie Strzał 	Nyilak készítése 
+Wytwórz Miksturę 	Elixír készítése 
+Wyłącz	Kikapcsolás
+Wyświadczyłeś mi oraz mojej wiosce ogromną[ENTER]przysługę. Oto twoja nagroda, którą pozostawił[ENTER]dla ciebie duch. 	Hatalmas szívességet tettél nekem és a falumnak.[ENTER]Íme a jutalmad, amelyet a szellem hagyott[ENTER]neked. 
+Während meine Männer vor den Toren der Rotdrachenfestung Wache halten und alle Gegner erledigen die ins Freie stürmen wirst du hinein gehen und die Flammendämonen im Inneren bekämpfen Das Reine Lumen wird dich vor dem Einfluss der Schwarzen Materie schützen und ihre Kraft neutralisieren 	Míg az embereim a Vörös Sárkány erődjének kapui előtt őrködnek, és minden ellenfelet leterítenek, amely kirohan a szabadba, te bemész, és harcolsz a belső lángdémonokkal. A Tiszta Lumen megvéd a Fekete Anyag befolyásától, és semlegesíti az erejét. 
+Yang Bündel einlösen 	Yang-csomag beváltása 
+Yay! Wreszcie mam moją Książkę! Dziękuję Ci. Nie[ENTER]zostało dużo książek, których jeszcze nie[ENTER]przeczytałem...[ENTER]Zapiszę Ci wszystko, co wiem o tej Seledynowej[ENTER]Porcelanie. Trzymaj się wskazówek, a[ENTER]wyprodukujesz cudowną porcelanę. A teraz czas na[ENTER]czytanie nowej książki. Żegnaj. 	Hurrá! Végre megvan a Könyvem! Köszönöm. Nem[ENTER]maradt sok könyv, amit még nem[ENTER]olvastam... Leírom[ENTER]neked mindent, amit erről a Celadonzöld Porcelánról[ENTER]tudok. Tartsd magad az utasításokhoz,[ENTER]és csodálatos porcelánt készítesz. Most pedig ideje[ENTER]egy új könyvet olvasni. Viszlát. 
+Yonah może wytworzyć Seledynową Porcelanę,[ENTER]potrzebuje on jednak następujących materiałów:[ENTER]Pustynny Piasek od Pustynnych Zawadiaków na[ENTER]Pustyni Yongbi, 50x RudyKryształu z Żyły Kryształu[ENTER]i Krew Małpy z Silnych Kamiennych Małp lub Silnych[ENTER]Złotych Małp. Zdobądź wszystkie składniki i[ENTER]dostarcz je do Yonah. 	Yonah el tudja készíteni a Celadonzöld Porcelánt,[ENTER]de a következő anyagokra van szüksége:[ENTER]Sivatagi homok a Sivatagi Gazfickóktól a[ENTER]Yongbi-sivatagban, 50x Kristály érc a Kristályerből[ENTER]és Majomvér az Erős Kőmajmoktól vagy az Erős[ENTER]Aranymajmoktól. Szerezd meg az összes hozzávalót, és[ENTER]vidd el Yonahnak. 
+Z powodów bezpieczeństwa, powinieneś je zmienić.[ENTER][ENTER]Możesz pomyśleć, że 45. miejsc to za mało.[ENTER]Kto wie, może gdy poznamy się lepiej dam Ci[ENTER]więcej miejsca. Hehe! 	Biztonsági okokból meg kellene változtatnod őket.[ENTER][ENTER]Azt gondolhatod, hogy 45 hely kevés.[ENTER]Ki tudja, talán ha jobban megismerjük egymást, adok[ENTER]neked több helyet. Hehe! 
+Za %s Yang możesz zatrudnić innego[ENTER]Alchemika. 	%s Yangért felbérelhetsz egy másik[ENTER]Alkimistát. 
+Za mną!	Utánam!
+Za zabicie Dzikich Psów otrzymasz: 	A Vad Kutyák megölésééért ezt kapod: 
+Zabezpieczyć szlaki handlowe? Tak... w zasadzie[ENTER]chętnie bym to zrobił, tylko nie posiadam[ENTER]wystarczającą ilość żołnierzy, aby ochronić[ENTER]podróżujących handlarzy z innych królestw. 	A kereskedelmi útvonalak biztosítása? Igen... tulajdonképpen[ENTER]szívesen megtenném, csak nincs elég katonám[ENTER]ahhoz, hogy megvédjem a más királyságokból érkező[ENTER]vándorkereskedőket. 
+Zabij %dx %s!	Ölj meg %dx %s!
+Zabij %dx %s.	Ölj meg %dx %s.
+Zabij 15 Ogr Rzeźników.	Ölj meg 15 Mészáros Ogrét.
+Zabij 15 Tchórz Zaprzys. Łuczników.	Ölj meg 15 Gyáva Esk. Íjászt.
+Zabij 25 Białych Tygrysów.	Ölj meg 25 Fehér Tigrist.
+Zabij 25 Przeklętych Niedźw. Grizzly	Ölj meg 25 Elátkozott Grizzly Medvét
+Zabij 30 Brutalnych Demonów Przywódców i 25 Brutalnych Duchów Żalu.	Ölj meg 30 Brutális Démonvezért és 25 Brutális Bánat Szellemet.
+Zabij 50 Czerwonych Driad.	Ölj meg 50 Vörös Driádot.
+Zabij 70 Czerwonych Złych Drzew.	Ölj meg 70 Vörös Gonosz Fát.
+Zabij Chuong Z Gangu Czarnego Wiatru. 	Öld meg Chuongot, a Fekete Szél bandájából. 
+Zabij Gu-Ryung Czarnego Wiatru podczas[ENTER]jazdy konnej. Jeżeli zejdziesz z konia,[ENTER]misja zakończy się niepowodzeniem. 	Öld meg Fekete Szél Gu-Ryungját lovaglás[ENTER]közben. Ha leszállsz a lóról,[ENTER]a küldetés kudarcot vall. 
+Zabij Gu-Ryung! 	Öld meg Gu-Ryungot! 
+Zabij Naara, Strażniczkę Lasu.	Öld meg Naarát, az Erdő Őrzőjét.
+Zabij Pustynne Lataj. Oko podczas jazdy konnej.[ENTER]Jeżeli zejdziesz z konia, misja zakończy się[ENTER]niepowodzeniem. 	Öld meg a Sivatagi Repülő Szemet lovaglás közben.[ENTER]Ha leszállsz a lóról, a küldetés[ENTER]kudarcot vall. 
+Zabij Pustynne Oko! 	Öld meg a Sivatagi Szemet! 
+Zabij wszystkie potwory na 6. piętrze! 	Ölj meg minden szörnyet a 6. emeleten! 
+Zabiłeś Eun-Jung z Klanu Zaprzysiężonych. Udaj[ENTER]się do Strażnika Wsi i poinformuj go o tym. 	Megölted Eun-Jungot az Esküdtek Klánjából. Menj[ENTER]el a Falu Őréhez, és tájékoztasd erről. 
+Zabiłeś wszystkie potwory, jako nagrodę otrzymasz[ENTER]możliwość ulepszenia jednego z Twoich przedmiotów[ENTER]u Kowala. Po prostu przeciągnij przedmiot, który[ENTER]chcesz ulepszyć na Kowala. 	Minden szörnyet megöltél, jutalmul lehetőséget[ENTER]kapsz, hogy az egyik tárgyadat fejleszd[ENTER]a Kovácsnál. Egyszerűen húzd rá a Kovácsra a[ENTER]tárgyat, amelyet fejleszteni szeretnél. 
+Zadanie: %d	Feladat: %d
+Zadanie: Znajdź Złotą Zębatkę i aktywuj za jej[ENTER]pomocą mechanizm skryty w Steli Isfet. 	Feladat: Találd meg az Arany Fogaskereket, és annak[ENTER]segítségével aktiváld az Isfet-sztélében rejtőző mechanizmust. 
+Zagrożenie Kamieni Metin	A Metinkövek fenyegetése
+Zaklęty Las	Elvarázsolt erdő
+Zalecam ci zdobycie większego doświadczenia i powrót do mnie, gdy będziesz gotów stawić czoła temu wyzwaniu. Zapewniam cię, że nagroda w postaci dodatkowych miejsc w depozycie będzie nadal dostępna dla tych, którzy udowodnią swoją wartość.[ENTER]Wróć kiedy osiągniesz 30 poziom.	Azt javaslom, szerezz több tapasztalatot, és térj vissza hozzám, ha készen állsz szembenézni ezzel a kihívással. Biztosíthatlak, hogy a raktárhelyek formájában járó jutalom továbbra is elérhető lesz azok számára, akik bizonyítják az értéküket.[ENTER]Gyere vissza, ha eléred a 30. szintet.
+Zamieniam się w słuch.	Hallgatlak.
+Zanieczyszczone Wody	Szennyezett vizek
+Zanim będziesz mógł otrzymać ten potężny pancerz, musisz zdobyć trzy wyjątkowe przedmioty. Każdy z nich nosi w sobie pradawną energię. Pierwszym jest Kronika Rzemieślników, starożytna księga, którą znajdziesz u pewnego Płatnerza. Znajduje się on w Wieży Demonów, na szóstym piętrze. To miejsce pełne niebezpieczeństw, ale w jego posiadaniu jest to, czego potrzebujesz.	Mielőtt megkaphatnád ezt az erős páncélt, három különleges tárgyat kell megszerezned. Mindegyikük ősi energiát hordoz. Az első a Kézművesek krónikája, egy ősi könyv, amelyet egy Páncélkovácsnál találsz. Ő a Démon-toronyban van, a hatodik emeleten. Ez a hely tele van veszéllyel, de nála van, amire szükséged van.
+Zanim będziesz mógł wejść do lochu, musisz pokonać kilka cyklopów. Powodzenia! 	Mielőtt beléphetnél a kazamatába, le kell győznöd néhány küklopszot. Sok szerencsét! 
+Zanurzasz rękę w wodzie i delikatnie chwytasz świecącą gwiazdę. Czujesz, jak energia przepływa przez twoje palce. Otrzymałeś Esencję Wody.	Belemártod a kezed a vízbe, és gyengéden megfogod a ragyogó csillagot. Érzed, ahogy az energia átáramlik az ujjaid között. Megkaptad a Víz esszenciáját.
+Zaprowadzę cię z powrotem do wejścia Groty. 	Visszakísérlek a Barlang bejáratához. 
+Zaraz, chwilka..	Várj csak egy percet..
+Zaraz, gdzie to było?	Várj csak, hol is volt az?
+Zasoby dla Synów	Készletek a Fiaknak
+Zawiodłeś 	Kudarcot vallottál 
+Załatwię wam te napoje! 	Elintézem nektek azokat az italokat! 
+Zbadaj Doyyumhwaji 	A Doyyumhwaji felderítése 
+Zbadaj Przeklęte Zwierzęta 	Az Elátkozott Állatok kutatása 
+Zbadaj przeklęte zwierzęta 	Kutasd az elátkozott állatokat 
+Zbierz 7 Skamieniałych Łez i 4 sztuki Obsydianu w[ENTER]Doyyumhwaji. 	Gyűjts 7 Fosszilizálódott Könnyet és 4 darab Obszidiánt a[ENTER]Doyyumhwajiban. 
+Zbierz materiały 	Anyagok összegyűjtése 
+Zdobyłeś Pamiątkę po Bracie.[ENTER]Wróć i przekaż ją Mirine! 	Megszerezted a Testvér emléktárgyát.[ENTER]Térj vissza, és add át Mirine-nek! 
+Zdobyłeś żądane Łapy Niedźwiedzia. Zanieś je do[ENTER]Yang-Shin i spłać dług Ah-Yu. 	Megszerezted a kért Medvetalpakat. Vidd el őket[ENTER]Yang-Shinnek, és fizesd vissza Ah-Yu adósságát. 
+Zdobądź Lśniące Futra Tygrysa od Przeklętych[ENTER]Białych Tygrysów. 	Szerezz Fényes tigris bundát az Elátkozott[ENTER]Fehér Tigrisektől. 
+Zebrane materiały 	Összegyűjtött anyagok 
+Zebrano wszystkie materiały 	Az összes anyag összegyűjtve 
+Zebrałeś 30 Certyfikatów Tugyisa. Dziękuję Ci.[ENTER]Teraz potrzebuję tylko Kamień Duchowy Tugyi aby[ENTER]pojąć źródło mocy olbrzymów. Czy mógłbyś to[ENTER]zrobić dla mnie? Możesz je otrzymać z Ogrów w[ENTER]Krainie Gigantów. 	Összegyűjtöttél 30 Tugyis-tanúsítványt. Köszönöm.[ENTER]Most már csak egy Tugyi Lélekkőre van szükségem,[ENTER]hogy megértsem az óriások erejének forrását.[ENTER]Megtennéd ezt nekem? Az Óriások Földjén[ENTER]az ogrékból szerezheted meg. 
+Zebrałeś wszystkie materiały dla Handlarki Różności. 	Összegyűjtöttél minden anyagot a Vegyeskereskedőnőnek. 
+Zew Mroku	A Sötétség hívása
+Zgodnie z rozkazem Cesarza, wejście do Wieży Demonów jest ograniczone, nie możesz wchodzić i wychodzić jak chcesz. Im wyższy Twój poziom doświadczenia, tym większy limit wejść. Zostaje ono zużyte jeżeli Twoja postać spróbuje ulepszyć przedmiot u Kowala, lub przejdzie dalej.	A Császár parancsa értelmében a Démon-toronyba való belépés korlátozott, nem járhatsz ki-be tetszésed szerint. Minél magasabb a tapasztalati szinted, annál nagyobb a belépési korlát. Akkor használódik el, ha a karaktered megpróbál tárgyat fejleszteni a Kovácsnál, vagy továbbhalad.
+Znajdź wyjście z labiryntu, aby dotrzeć do 5.[ENTER]poziomu! 	Találd meg a kijáratot a labirintusból, hogy elérd az 5.[ENTER]szintet! 
+Znalazłem cię.	Megtaláltalak.
+Znalazłem Pamiątkę po Twoim Bracie! 	Megtaláltam a Testvéred emléktárgyát! 
+Znalazłem ten list gończy u ezoteryków. Wygląda na to, że bardzo chcą cię znaleźć.	Ezt a körözési levelet az ezoterikusoknál találtam. Úgy tűnik, nagyon szeretnének megtalálni téged.
+Znalazłeś Kiszkę Wilka.[ENTER]Zanieś ją do Octavio. 	Megtaláltad a Farkasbelet.[ENTER]Vidd el Octaviónak. 
+Znalazłeś Ozdobiony Łuk! 	Megtaláltad a Díszes Íjat! 
+Znalazłeś Sekretną Księgę Świątyni. Wróć do Soon. 	Megtaláltad a Templom Titkos Könyvét. Térj vissza Soonhoz. 
+Znam na pamięć metody produkcji Seledynowej[ENTER]Porcelany, ale dlaczego mam Ci je wyjaśnić? Hmm,[ENTER]poczekaj. Mam pomysł! Poprosiłem jednego[ENTER]Domokrążcę z sąsiadującej wioski o książkę, którą[ENTER]potrzebuję, ale nie mam czasu sam jej odebrać.[ENTER]Proszę, przynieś mi ją, a pomogę Ci z porcelaną.[ENTER]Ruszaj! 	Fejből tudom a Celadonzöld Porcelán készítésének[ENTER]módját, de miért kellene elmagyaráznom neked? Hmm,[ENTER]várj csak. Van egy ötletem! Megkértem egy[ENTER]házalót a szomszéd faluból egy könyvre, amelyre[ENTER]szükségem van, de nincs időm magam átvenni.[ENTER]Kérlek, hozd el nekem, és segítek a porcelánnal.[ENTER]Indulj! 
+Znam starą recepturę, która pozwala przedłużyć jej działanie.	Ismerek egy régi receptet, amely lehetővé teszi a hatásának meghosszabbítását.
+Zniszcz %dx %s.	Pusztíts el %dx %s.
+Zniszcz 2 Metiny Ciemności 	Pusztíts el 2 Sötétség Metint 
+Zniszcz 2 Metiny Pung-Ma.	Pusztíts el 2 Pung-Ma Metint.
+Zniszcz 2 Metiny Walki. 	Pusztíts el 2 Harc Metint. 
+Zobaczymy jak sprawdzisz się jako alchemik, spróbuj wytworzyć pierwszą miksturę. Wypicie Fioletowej Mikstury pozwala na zwiększenie szybkości ruchu. Jej głównym składnikiem jest właśnie Kwiat Brzoskwini.	Lássuk, hogyan teljesítesz alkimistaként, próbáld elkészíteni az első elixíredet. A Lila Elixír megivása növeli a mozgási sebességet. Fő összetevője éppen a Barackvirág.
+Zostałeś wyrzucony z Lochu, możesz od niego wrócić do 5 minut od wyjścia. Jeżeli byłeś w grupie, a grupa przeszła na kolejny poziom lochu, niestety zostaniesz ponownie wyrzucony z lochu. Czy chcesz wrócić do lochu?	Kidobtak a kazamatából, a kilépéstől számított 5 percen belül visszatérhetsz. Ha csoportban voltál, és a csoport a kazamata következő szintjére lépett, sajnos újra kidobnak a kazamatából. Vissza szeretnél térni a kazamatába?
+Zostało Gu-Ryung 	Hátralévő Gu-Ryung 
+Zostało jeszcze %d minut na zabicie Niebieskiego[ENTER]Smoka! 	Még %d perced van a Kék Sárkány[ENTER]megölésére! 
+Zostało Oko 	Hátralévő Szem 
+Zresetowano profesję.	A szakma visszaállítva.
+~ Nagroda ~	~ Jutalom ~
+¸ÇöÁßŔÔ´Ď´Ů 	Építés alatt 
+Überbringe Yak Hwan den Brief von Yon I Walker 	Vidd el Yak Hwannak Yon I Walker levelét 
+Ładowanie Eliksiru	Elixír feltöltése
+Łatwy Loch Małp Hasun Dong	Könnyű Hasun Dong majomtanya
+Ślub, powiedziałeś? To bardzo ważny moment w[ENTER]życiu każdej kobiety. Każdy szczegół musi być[ENTER]dopracowany, począwszy od Sukni Ślubnej czy[ENTER]Smokingu, a skończywszy na Pierścionkach[ENTER]Zaręczynowych, które podczas ceremonii staną się[ENTER]Obrączkami Ślubnymi. Jeśli ojciec panny młodej[ENTER]wyraził pozwolenie i zapłacił odpowiednią ilość[ENTER]Yang, wtedy dopiero można zorganizować wspaniałe[ENTER]wesele. 	Esküvő, mondtad? Ez nagyon fontos pillanat[ENTER]minden nő életében. Minden részletnek[ENTER]tökéletesnek kell lennie, a Menyasszonyi ruhától[ENTER]vagy a Szmokingtól kezdve az Eljegyzési[ENTER]gyűrűkig, amelyekből a szertartás során[ENTER]Jegygyűrű lesz. Ha a menyasszony apja[ENTER]beleegyezését adta, és kifizette a megfelelő[ENTER]mennyiségű Yangot, csak akkor lehet[ENTER]megszervezni a nagyszerű lakodalmat. 
+Świetnie się składa bo oferuję takie usługi, ponieważ za czasów wojny zajmowałem się zbieraniem ziół dla rannych żołnierzy. Moje doświadczenie pozwoliło mi opanować sztukę tworzenia wyjątkowo ostrych i trwałych narzędzi. Daj mi swój nóż, a sprawię, że będzie jeszcze lepszy.	Remekül alakul, mert én éppen ilyen szolgáltatást kínálok, mivel a háború idején gyógynövényeket gyűjtöttem a sebesült katonáknak. A tapasztalatom lehetővé tette, hogy elsajátítsam a különösen éles és tartós szerszámok készítésének művészetét. Add ide a késedet, és még jobbá teszem.
+Świetnie! Teraz muszę je dokładnie zbadać. Dam Ci później znać czego się dowiedziałem i powiem Ci co dalej. 	Remek! Most alaposan meg kell vizsgálnom őket. Később tudatom veled, mit tudtam meg, és elmondom, mi lesz a következő lépés. 
+Świetnie! Teraz muszę je dokładnie zbadać.[ENTER]Dam Ci później znać czego się dowiedziałem[ENTER]i powiem Ci co dalej. 	Remek! Most alaposan meg kell vizsgálnom őket.[ENTER]Később tudatom veled, mit tudtam meg,[ENTER]és elmondom, mi lesz a következő lépés. 
+Świetnie, pomyślnie wykonałeś misję. 	Remek, sikeresen teljesítetted a küldetést. 
+Świetny wybór! Oto twoja działka.[ENTER]Niechaj Ci dobrze posłuży![ENTER]Do mnie ludzie, do mnie! Dla każdego coś dobrego! 	Remek választás! Íme a telked.[ENTER]Szolgáljon jól![ENTER]Hozzám emberek, hozzám! Mindenkinek jut valami jó! 

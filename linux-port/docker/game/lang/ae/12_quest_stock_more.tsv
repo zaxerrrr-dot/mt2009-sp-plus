@@ -1,0 +1,944 @@
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>ae (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
+ Wymagane Punkty Rangi: %d	 نقاط الرتبة المطلوبة: %d
+ Wymagane Punkty Rangi: %d -> %d	 نقاط الرتبة المطلوبة: %d -> %d
+%d dni i %d godzin	%d يوم و%d ساعة
+%d dni, %d godzin i %d minut	%d يوم و%d ساعة و%d دقيقة
+%s[ENTER]Mam Kawał Lodu na Bingsu dla Taurean.[ENTER]Zanieś go do Octavio. 	%s[ENTER]لديّ قطعة الجليد من أجل بينغسو طاوران.[ENTER]خذها إلى اكتافيو. 
+* Czujesz się obserwowany. *	* تشعر بأن أحداً يراقبك. *
+* Ktoś inny rozpoczął tę misję. Zaczekaj. *	* شخص آخر بدأ هذه المهمة. انتظر قليلاً. *
+** Uriel łączy składniki, tworząc amulet. **	** أوريل يمزج المكونات ويصنع التعويذة. **
+- %s (pozostało %d z %d)	- %s (متبقي %d من %d)
+- 5 szt. Materiał Rzemieślniczy (zdobędziesz od Dozorcy)	- 5 قطع من مواد الحرفة (تحصل عليها من الحارس)
+- Czas na wykonanie zadania: 10 minut[ENTER]- Do docelowego miejsca musisz dotrzeć pieszo	- الوقت المتاح لإنجاز المهمة: 10 دقائق[ENTER]- عليك الوصول إلى الوجهة سيراً على الأقدام
+- Doświadczenie: %d%% wymaganego doś. na poziomie %d.	- الخبرة: %d%% من الخبرة المطلوبة عند المستوى %d.
+- Medal Konny	- ميدالية الحصان
+- Octavio da ci skórę, jeśli mu przyniesiesz[ENTER]żółć z niedźwiedzi. 	- سيعطيك اكتافيو الجلد إذا أحضرت له[ENTER]مرارة الدببة. 
+- Przedmiot: %s	- الغرض: %s
+- Uriel da Ci Rudę Żelaza, jeśli przyniesiesz mu[ENTER]Książkę od Dzikich Psów. 	- سيعطيك أوريل خام الحديد إذا أحضرت له[ENTER]الكتاب من الكلاب البرية. 
+- Yang: %s Yang.	- يانغ: %s يانغ.
+- Yonah da ci węgiel, jeśli przyniesiesz mu glinę.[ENTER]Musisz zapolować za to na Czerwone Dziki. 	- سيعطيك يوناه الفحم إذا أحضرت له الطين.[ENTER]عليك من أجل ذلك اصطياد الخنازير البرية الحمراء. 
+... porażka? Nie, wie wierzę. Nie poddawaj się[ENTER]tak szybko. Spróbuj ponownie, a tym razem na[ENTER]pewno sobie z nim poradzisz! 	... فشلت؟ لا، لا أصدق ذلك. لا تستسلم[ENTER]بهذه السرعة. حاول مرة أخرى، وهذه المرة[ENTER]ستتغلب عليه بالتأكيد! 
+1 poziom - Zwykły Koń 	المستوى 1 - الحصان العادي 
+11 poziom - Koń Bojowy	المستوى 11 - حصان المعركة
+21 poziom - Koń Militarny	المستوى 21 - الحصان العسكري
+@Kupie/Sprzedam FMS	@أشتري/أبيع FMS
+A niech to, coś poszło nie tak.[ENTER]Wybacz, poziom kilofu został zredukowany, a punkty wyzerowane. Przepraszam... 	تباً، لقد حدث خطأ ما.[ENTER]المعذرة، تم تخفيض مستوى المعول وإعادة نقاطه إلى الصفر. آسف... 
+A teraz znikaj stąd! Muszę oczyścić Futra. 	والآن ابتعد من هنا! يجب أن أنظف الفراء. 
+A więc chcesz Kulę Polimorfii? Aby wykonać kulę,[ENTER]potrzebuję 150 000 Yang oraz %s szt.[ENTER]następujących materiałów: 	إذن تريد كرة التحول؟ لصنع الكرة[ENTER]أحتاج إلى 150 000 يانغ و%s قطعة[ENTER]من المواد التالية: 
+A więc, nie byli w stanie osiągnąć celu w Smoczej[ENTER]Dolinie. Hm... Pustynia Yongbi? Zazwyczaj trudno[ENTER]spotkać tam jakichś ludzi, a wiele obszarów w[ENTER]tamtej okolicy nie zostało jeszcze przebadanych.[ENTER]Jednak to bardzo skomplikowane. Gdzie dokładnie[ENTER]jest obszar, o którym oni mówią? Zgaduję, że[ENTER]chodzi o Loch Małp Jungsun Dong. To głęboka[ENTER]jaskinia, w której na pewno można zgromadzić[ENTER]bardzo dużo negatywnej energii. 	إذن لم يتمكنوا من بلوغ هدفهم في وادي التنين.[ENTER]همم... صحراء يونغبي؟ يصعب عادةً أن تلتقي[ENTER]بأحد هناك، وكثير من مناطق[ENTER]تلك الجهة لم[ENTER]تُستكشف بعد. لكن الأمر معقد جداً. أين[ENTER]تقع المنطقة التي يتحدثون عنها بالضبط؟ أظن[ENTER]أنهم يقصدون برج القردة في جونغسون دونغ.[ENTER]إنه كهف عميق يمكن أن تتجمع فيه كمية[ENTER]كبيرة جداً من الطاقة السلبية. 
+Aaa, świetnie! Udało ci się znaleźć dziesięć[ENTER]Odłamków Smoczego Kamienia. Poczekaj chwilkę.[ENTER]...[ENTER]Udało się! Niesamowite... w wyniku transmutacji[ENTER]powstało Cor Draconis, kryształowe smocze serce,[ENTER]które otula smoczy kamień.[ENTER]Musisz wpierw rozbić, aby się przekonać, jaki[ENTER]znajduje się w środku kamień. Natychmiast[ENTER]zostanie on dodany do ekwipunku alchemii Smoczych[ENTER]Kamieni.[ENTER]Pamiętaj, że Smocze Kamienie można uszlachetniać. 	آه، رائع! لقد نجحت في جمع عشر[ENTER]شظايا من حجر التنين. انتظر قليلاً.[ENTER]...[ENTER]نجح الأمر! مذهل... لقد نتج عن التحويل[ENTER]كور دراكونيس، قلب التنين البلوري[ENTER]الذي يحيط بحجر التنين.[ENTER]عليك أولاً[ENTER]أن تكسره لتعرف أي حجر[ENTER]يوجد بداخله. وسيُضاف فوراً[ENTER]إلى معدات كيمياء حجارة التنين.[ENTER]تذكّر أنه يمكن تحسين حجارة التنين. 
+Aby przedłużyć czas trwania tej mikstury o %d%%, będę potrzebował %d szt. Magicznego Pyłu oraz %s Yang. Czy zgadzasz się na to?	لتمديد مدة هذا الإكسير بنسبة %d%%، سأحتاج إلى %d قطعة من الغبار السحري و%s يانغ. هل توافق على ذلك؟
+Aby przerwać klątwę Małp, musisz zjeść Zioło z Lochu Małp.	لكسر لعنة القردة، عليك أن تأكل العشبة من برج القردة.
+Aby trenować, udaj się do stajennego w %s (M1). 	للتدريب، اذهب إلى فتى الإسطبل في %s (M1). 
+Aby wykupić tą działkę, poziom gildii musi[ENTER]wynosić powyżej %s.[ENTER]Cena wynosi %s Yang.	لشراء هذه القطعة من الأرض، يجب أن يكون مستوى[ENTER]النقابة أعلى من %s.[ENTER]السعر هو %s يانغ.
+Aby wytwarzać mikstury będziesz potrzebował odpowiednich składników. Listę składników poznasz kiedy przeczytasz recepturę.	لصنع الإكسير ستحتاج إلى المكونات المناسبة. ستعرف قائمة المكونات عندما تقرأ الوصفة.
+Aby łowić potrzebujesz przede wszystkim wędki. Poza wędką potrzebna będzie przynęta. Im lepsza przynęta tym cenniejsze ryby możesz wyłowić.	للصيد تحتاج أولاً وقبل كل شيء إلى صنارة. وبالإضافة إلى الصنارة ستحتاج إلى طُعم. كلما كان الطُعم أفضل، كانت الأسماك التي تصطادها أثمن.
+Ach so Gute Arbeit Dank dir konnten wir es so weit bringen Ich habe bereits mit Yon I Walker 20380 gesprochen und überlegt was wir nun tun können Meine Männer werden weiterhin die Lage beobachten und wir werden ach anderen Methoden suchen wie wir die Verbannung vollziehen können Wenn wir eine perfekte Methoe gefunden haben den Rotdrachen zu verbannen werde ich nach dir rufen lassen Gute Arbeit 	آه، عمل جيد. بفضلك وصلنا إلى هذا الحد. لقد تحدثت بالفعل مع يوناي والكر (20380) وفكرنا فيما يمكننا فعله الآن. سيواصل رجالي مراقبة الوضع وسنبحث عن طرق أخرى لتنفيذ النفي. وعندما نجد الطريقة المثالية لنفي التنين الأحمر سأستدعيك. عمل جيد! 
+Ach tak. Skoro nie mogą złożyć w ofierze ludzi,[ENTER]zdecydowali się użyć Wężowych Wojowników. Nie[ENTER]mogę powiedzieć, żeby podobał mi się ten nowy[ENTER]sposób myślenia. Źle to się może skończyć...[ENTER]Mimo to musimy podążać za ich śladem. Udaj się do[ENTER]Pustyni i zabij tam parę Wężowych Mieczników oraz[ENTER]Wężowych Łuczników. Kto wie, co jeszcze tam[ENTER]znajdziemy. A propos znalezienia: w tej sakiewce[ENTER]znajdziesz swoje wynagrodzenie! 	آه، فهمت. بما أنهم لا يستطيعون تقديم البشر[ENTER]قرابين، فقد قرروا استخدام محاربي الأفاعي. لا[ENTER]أستطيع القول إنني أحب طريقة التفكير الجديدة[ENTER]هذه. قد تنتهي بشكل سيئ... ومع ذلك علينا أن[ENTER]نتتبع أثرهم. اذهب إلى الصحراء واقتل بعض[ENTER]مبارزي الأفاعي ورماة الأفاعي. من يدري ماذا[ENTER]سنجد هناك أيضاً. وبالمناسبة: في هذه[ENTER]الصرة[ENTER]ستجد مكافأتك! 
+Ach, Kapitan nie da ci nagrody? To nie moja[ENTER]sprawa. A jeśli spróbujesz mnie zdradzić, to[ENTER]możesz zapomnieć o Futrach. Nigdy nie dostaniesz[ENTER]je w swoje ręce! 	آه، القبطان لن يعطيك مكافأة؟ هذا ليس شأني.[ENTER]وإذا حاولت خيانتي فيمكنك أن تنسى[ENTER]الفراء. لن تضع يدك عليها أبداً![ENTER] 
+Ach, ten poczciwy Yonah. Martwi się o swoją[ENTER]porcelanę i podejrzewa dzieciaki z wioski. Winne[ENTER]są jednak Kamienie Metin, odkąd zatruły nasz kraj[ENTER]nie są nasze surowce takie jak dawniej. Nawet[ENTER]porcelana stała się bardziej krucha. Jednak Yonah[ENTER]nie chce o tym słyszeć... 	آه، يوناه الطيب هذا. إنه قلق على خزفه[ENTER]ويشك في أطفال القرية. لكن اللوم يقع على[ENTER]حجارة الماتين، فمنذ أن سمّمت بلادنا لم[ENTER]تعد مواردنا كما كانت. حتى الخزف أصبح[ENTER]أكثر هشاشة. لكن يوناه[ENTER]لا يريد أن يسمع بذلك... 
+Ah so wie ich es erwartet hatte Das ist höchst bemerkenswert Ich werde dieses Papier etwas näher untersuchen Ruhe dich solange aus 	آه، تماماً كما توقعت! هذا أمر جدير بالملاحظة. سأفحص هذه الورقة عن كثب. استرح قليلاً في هذه الأثناء. 
+Ah willkommen Du hast das Reine Lumen bei dir Phantastisch 	آه، مرحباً! هل معك اللومن النقي؟ رائع! 
+Ah! Bym zapomniał, mam dla Ciebie mały prezent.	آه! كدت أنسى، لديّ هدية صغيرة لك.
+Ah, doskonały okaz. Jeszcze tylko %s sztuk! 	آه، عينة مثالية. بقيت %s قطعة فقط! 
+Aha... Pieczęć Wielkich Smoków. Wydaje mi się, że[ENTER]twierdza, którą odkryliśmy jest legendarną[ENTER]Twierdzą Czerwonego Smoka! Podobno uwięziony jest[ENTER]tam jeden ze smoków, którego muszą zabić Wasale[ENTER]Mroku, aby zdobyć Perły Nocy. Proszę, weź tę[ENTER]Przepustkę, ale dobrze ją schowaj. Wkrótce na[ENTER]pewno będziesz ją potrzebować... 	آها... ختم التنانين العظيمة. يبدو لي أن[ENTER]القلعة التي اكتشفناها هي قلعة التنين الأحمر[ENTER]الأسطورية! يقال إن أحد التنانين مسجون[ENTER]هناك، وعلى أتباع الظلام قتله للحصول[ENTER]على لآلئ الليل. تفضل، خذ هذه التصريح،[ENTER]لكن احتفظ به جيداً. سوف تحتاج إليه قريباً[ENTER]بالتأكيد... 
+Aktywny loch: %s	الزنزانة النشطة: %s
+Ale jeśli wkrótce się porządnie nie wyśpię to[ENTER]niedługo zwariuje. Wygląda na to, że muszę...[ENTER]Ale pamiętaj, to co ci teraz powiem przeznaczone[ENTER]jest tylko dla ciebie. Każdej nocy odwiedzają[ENTER]mnie duchy... to nie jest jeszcze takie[ENTER]straszne... Jestem odpowiedzialny za ich śmierć. 	لكن إن لم أنم جيداً قريباً فسأُجن[ENTER]عن قريب. يبدو أنه يجب أن...[ENTER]لكن تذكّر أن ما سأقوله لك الآن[ENTER]هو لك وحدك. كل ليلة تزورني[ENTER]الأرواح... وهذا ليس مخيفاً إلى هذا[ENTER]الحد... فأنا المسؤول عن موتهم. 
+Ale pamiętaj o tym, że potrzebuję czasu na[ENTER]analizę. Kolejną Pamiątkę Po Demonie będę mógł[ENTER]zbadać dopiero jutro.	لكن تذكّر أنني أحتاج إلى وقت[ENTER]للتحليل. لن أتمكن من فحص تذكار الشيطان[ENTER]التالي إلا غداً.
+Ale zapamiętaj jedno… jak ktoś zacznie pytać, nigdy się nie spotkaliśmy. A teraz… hik!… naleję sobie jeszcze trochę sake.	لكن تذكّر أمراً واحداً... إن بدأ أحد بالسؤال، فنحن لم نلتق أبداً. والآن... هيك!... سأصب لنفسي المزيد من السكي.
+Analiza Biologa (lv. 10)	تحليل البيولوجي (مستوى 10)
+Analiza Biologa (lv. 15)	تحليل البيولوجي (مستوى 15)
+Analiza Biologa (lv. 20)	تحليل البيولوجي (مستوى 20)
+Analiza Biologa (lv. 25)	تحليل البيولوجي (مستوى 25)
+Analiza Biologa (lv. 4)	تحليل البيولوجي (مستوى 4)
+Analiza Biologa (lv. 7)	تحليل البيولوجي (مستوى 7)
+Anuluj misję.	إلغاء المهمة.
+Ariyoung stworzy dla Ciebie Nici, jednak, aby miała czas musisz jej pomóc i zanieść Ubrania dla Ah-Yu.	ستصنع أريونغ الخيوط من أجلك، لكن لكي يتوفر لها الوقت عليك أن تساعدها وتأخذ الملابس إلى اه-يو.
+Atak +51 	الهجوم +51 
+Atak +60 	الهجوم +60 
+Atak Szarych Wilków I 	هجوم الذئاب الرمادية I 
+Atak Szarych Wilków II 	هجوم الذئاب الرمادية II 
+Aura erforschen 	استكشاف الهالة 
+Baek-Go chcę sprawdzić Twoje umiejętności alchemiczne. Zapoznaj się z recepturą fioletowej mikstury, którą od niego otrzymałeś, następnie spróbuj wytworzyć tę miksturę otwierając okno wytwarzania u Baek-Go.	يريد بايك-غو اختبار مهاراتك في الكيمياء. اطلع على وصفة الإكسير البنفسجي التي تلقيتها منه، ثم حاول صنع هذا الإكسير بفتح نافذة الصناعة عند بايك-غو.
+Baek-Go potrafi przyrządzić lekarstwo na chorobę[ENTER]Zdrajcy Balso. Potrzebuję jednak Zioło z Trudnych[ENTER]Małp. Otrzymasz je od Lorda Małp w Trudnym Lochu[ENTER]Małp. 	يستطيع بايك-غو تحضير دواء لمرض الخائن[ENTER]بلسو. لكنه يحتاج إلى عشبة القردة[ENTER]الصعبة. ستحصل عليها من سيد القردة في برج[ENTER]القردة الصعب. 
+Baek-Go powiedział, że tylko ty możesz pomóc oczyścić nasze wody.	قال بايك-غو إنك وحدك القادر على المساعدة في تطهير مياهنا.
+Baek-Go zwrócił uwagę na magiczny wpływ Kamieni Metin na wody, który może być trudny do rozwiązania konwencjonalnymi metodami. Zasugerował rozmowę z Urielem, który powinien lepiej znać temat Kamieni Metin.	لفت بايك-غو الانتباه إلى التأثير السحري لحجارة الماتين على المياه، وهو أمر قد يصعب حله بالطرق التقليدية. واقترح أن تتحدث مع أوريل الذي ينبغي أن يكون أعلم بحجارة الماتين.
+Bald Brauchst du noch etwas 	قريباً؟ هل تحتاج إلى شيء آخر؟ 
+Bardzo chciałbym przeczytać tę Księgę. Czy[ENTER]mógłbyś ją dla mnie zdobyć? Jeśli to zrobisz, dam[ENTER]Ci coś w zamian, nawet jeśli musiałbym sprzedać[ENTER]swój dom. 	أود كثيراً أن أقرأ هذا الكتاب. هل[ENTER]تستطيع أن تحضره لي؟ إن فعلت، فسأعطيك[ENTER]شيئاً في المقابل، حتى لو اضطررت إلى بيع[ENTER]منزلي. 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, uskrzydli Cię.[ENTER]Ruszaj w drogę i odszukaj Baek-Go. Przyrządzi dla[ENTER]Ciebie ten napój.[ENTER]Z Twoją pomocą dowiedziałem się wielu istotnych[ENTER]rzeczy o Orkach! 	شكراً جزيلاً![ENTER]كمكافأة ستحصل على وصفة. مكوناتها محفوظة[ENTER]بعناية ولا يعرفها إلا القليلون. الإكسير[ENTER]الذي يمكن صنعه وفق هذه الوصفة[ENTER]سيمنحك أجنحة.[ENTER]انطلق وابحث عن بايك-غو. سيحضّر لك[ENTER]هذا المشروب.[ENTER]بفضل مساعدتك عرفت أموراً كثيرة[ENTER]مهمة عن الأورك! 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, wzmocni Twoją siłę ataku. Ruszaj w[ENTER]drogę i odszukaj Baek-Go. On przyrządzi dla Ciebie[ENTER]ten napój. Niech Ci szczęście sprzyja, mój[ENTER]przyjacielu. Z Twoją pomocą dowiedziałem się[ENTER]wielu istotnych rzeczy o Lodowej Ziemi! 	شكراً جزيلاً![ENTER]كمكافأة ستحصل على وصفة. مكوناتها محفوظة[ENTER]بعناية ولا يعرفها إلا القليلون. الإكسير[ENTER]الذي يمكن صنعه وفق هذه الوصفة[ENTER]سيقوّي قوة هجومك. انطلق وابحث[ENTER]عن بايك-غو. هو من سيحضّر لك[ENTER]هذا المشروب. حظاً سعيداً يا صديقي.[ENTER]بفضل مساعدتك عرفت أموراً كثيرة[ENTER]مهمة عن أرض الجليد! 
+Bardzo dziękuję![ENTER]W nagrodę otrzymasz recepturę. Składniki jej są[ENTER]skrzętnie przechowywane i tylko nieliczni je[ENTER]znają. Mikstura, którą można zrobić na podstawie[ENTER]tego przepisu, wzmocni Twoją siłę ataku. Ruszaj w[ENTER]drogę i odszukaj Baek-Go. On przyrządzi dla Ciebie[ENTER]ten napój. Niech Ci szczęście sprzyja, mój[ENTER]przyjacielu. Z Twoją pomocą dowiedziałem się[ENTER]wielu istotnych rzeczy o Olbrzymach z Krainy[ENTER]Gigantów! 	شكراً جزيلاً![ENTER]كمكافأة ستحصل على وصفة. مكوناتها محفوظة[ENTER]بعناية ولا يعرفها إلا القليلون. الإكسير[ENTER]الذي يمكن صنعه وفق هذه الوصفة[ENTER]سيقوّي قوة هجومك. انطلق وابحث[ENTER]عن بايك-غو. هو من سيحضّر لك[ENTER]هذا المشروب. حظاً سعيداً يا صديقي.[ENTER]بفضل مساعدتك عرفت أموراً كثيرة[ENTER]مهمة عن عمالقة أرض العمالقة![ENTER] 
+Beschaffe die Magmakerne der Flammendämonen 	احصل على أنوية الصهارة من شياطين اللهب 
+Beschaffe jeweils fünf Magmakerne dieser Gegner Glut Flammenkönig Glut Flammenbart Glut Flammengolem Glut Flammengeneral Glut Flammenfürst Kehre damit zu Yon I Walker zurück 	احصل على خمس أنوية صهارة من كل واحد من هؤلاء الخصوم: ملك لهب الجمر، لحية لهب الجمر، غولم لهب الجمر، جنرال لهب الجمر، سيد لهب الجمر. ثم عُد بها إلى يوناي والكر 
+Besiege 30 Dämonen in der Rotdrachenfestung und bringe Yak Hwan ihre Dämonenkrallen als Beweis 	اقضِ على 30 شيطاناً في قلعة التنين الأحمر وأحضر مخالبهم إلى ياك هووان كدليل 
+Besiege jeweils 10 Glut Flammenkönige Glut Flammenbärte Glut Flammengolem Glut Flammengeneräle und Glut Flammenfürste 	اقضِ على 10 من كل من: ملوك لهب الجمر، ولحى لهب الجمر، وغولمات لهب الجمر، وجنرالات لهب الجمر، وسادة لهب الجمر 
+Besorge die Zutaten mit denen der Alchemist die Nimbustinktur herstellen kann 	أحضر المكونات التي يستطيع الكيميائي بها صنع صبغة الهالة 
+BETA: Bonusy Biologa	تجريبي: مكافآت البيولوجي
+BETA: Daj Konia	تجريبي: أعطني حصاناً
+BETA: Daj Kupon SM	تجريبي: أعطني قسيمة SM
+BETA: Daj trochę Yang	تجريبي: أعطني بعض اليانغ
+BETA: Odbierz EQ	تجريبي: استلام العتاد
+BETA: Otwórz sklep	تجريبي: افتح المتجر
+BETA: Reset profesji	تجريبي: إعادة ضبط المهنة
+BETA: Ustaw poziom postaci	تجريبي: تحديد مستوى الشخصية
+BETA: Ustaw reputacje	تجريبي: تحديد السمعة
+BETA: Ustaw skille na G1	تجريبي: ضبط المهارات على G1
+BETA: Ustaw skille na P	تجريبي: ضبط المهارات على P
+BETA: Zmiana rat doświadczenia	تجريبي: تغيير معدلات الخبرة
+Białe Tygrysy, majestatyczne, lecz niezwykle niebezpieczne stworzenia, sieją postrach w okolicznych terenach. Ich nagłe ataki sprawiają, że region staje się coraz mniej bezpieczny. Musisz wyruszyć na polowanie i wyeliminować te drapieżniki, aby zabezpieczyć teren i przywrócić spokój wśród lokalnych mieszkańców.	النمور البيضاء، مخلوقات مهيبة لكنها شديدة الخطورة، تنشر الرعب في المناطق المجاورة. هجماتها المفاجئة تجعل المنطقة أقل أماناً يوماً بعد يوم. عليك الخروج للصيد والقضاء على هذه الوحوش المفترسة لتأمين المنطقة وإعادة الهدوء إلى السكان المحليين.
+Bingsu? Oczywiście że wiem, co to jest. Każdy[ENTER]dobry kucharz wie, jak przyrządzić Bingsu! Na[ENTER]początek potrzebny jest drobno kruszony lód.[ENTER]Do tego dochodzi cukier, cienko pocięte ciastko[ENTER]ryżowe oraz świeże owoce dla ozdoby. 	بينغسو؟ بالطبع أعرف ما هو. كل طاهٍ[ENTER]جيد يعرف كيف يحضّر البينغسو! في البداية[ENTER]نحتاج إلى جليد مفتت ناعماً.[ENTER]ويضاف إليه السكر وكعك الأرز المقطع رقيقاً[ENTER]والفاكهة الطازجة للزينة. 
+Biolog Chaegirab dał Ci:	أعطاك البيولوجي شايغراب:
+Biolog Chaegirab, uczeń Uriela, zbiera informacje[ENTER]o Krainie Gigantów.[ENTER]Do swoich badań potrzebuje 30 Certyfikatów Tugyi.[ENTER]W jednym momencie może przebadać tylko jeden[ENTER]certyfikat.[ENTER]Możesz je zdobyć z ogrów. 	البيولوجي شايغراب، تلميذ أوريل، يجمع معلومات[ENTER]عن أرض العمالقة.[ENTER]ويحتاج في أبحاثه إلى 30 شهادة من توغي.[ENTER]ولا يستطيع في المرة الواحدة فحص أكثر من[ENTER]شهادة واحدة.[ENTER]يمكنك الحصول عليها من الغيلان. 
+Biolog potrzebuje jeszcze %s do analizy poprzedniego przedmiotu.	لا يزال البيولوجي يحتاج إلى %s لتحليل الغرض السابق.
+Brak odpowiednich materiałów.	لا تملك المواد المناسبة.
+Brawo! Zerwałeś piękny kwiat!	أحسنت! لقد قطفت زهرة جميلة!
+Bringe Yon I Walker fünf Stücke aus der Flügelhaut Martyaxwars 	أحضر ليوناي والكر خمس قطع من جلد جناح مارتياكسوار 
+Bringe Yon I Walker fünf Stücke aus der Flügelhaut Martyaxwars in guter Qualität 	أحضر ليوناي والكر خمس قطع من جلد جناح مارتياكسوار بجودة جيدة 
+Bronie 70/75 lvl	أسلحة المستوى 70/75
+Będę czekał na ciebie w Diabelskich Katakumbach![ENTER]Jeśli pójdziesz za mną, mój gniew zmiażdży cię[ENTER]niczym robaka! 	سأنتظرك في سراديب الشيطان![ENTER]إن تبعتني، فسيسحقك غضبي[ENTER]كما تُسحق الحشرة! 
+Błagam... nie, proszę, nie zostawiaj mnie tutaj!	أتوسل إليك... لا، أرجوك، لا تتركني هنا!
+Certyfikaty z Krainy Gigantów 	شهادات أرض العمالقة 
+Chcesz dołączyć? Oczywiście możesz też po prostu popatrzeć 	هل تريد الانضمام؟ بالطبع يمكنك أيضاً أن تكتفي بالمشاهدة 
+Chcesz jeszcze jedno Cor Draconis?[ENTER]Cóż, nie jestem już młodzikiem a fuzja tak[ENTER]skomplikowanego przedmiotu wymaga wielkiego[ENTER]wysiłku.[ENTER]Ale dla ciebie mogę się nieco poświęcić.[ENTER]Pamiętaj jednak, że więcej niż dziesięć sztuk[ENTER]dziennie nie wchodzi w rachubę! 	هل تريد كور دراكونيس آخر؟[ENTER]حسناً، لم أعد شاباً، ودمج غرض معقد[ENTER]كهذا يتطلب جهداً كبيراً.[ENTER]لكن من أجلك أستطيع أن أضحي قليلاً.[ENTER]تذكّر مع ذلك أن أكثر من عشر قطع[ENTER]في اليوم أمر غير وارد![ENTER] 
+Chcą zemsty! Co trzeba zrobić? Jeśli wyruszę, aby[ENTER]pomścić, to wioska nie będzie miała przywódcy i[ENTER]zostanie spustoszona. Ale jeśli nie pójdę to[ENTER]wkrótce zwariuję. 	إنهم يريدون الانتقام! ما العمل؟ إن انطلقت[ENTER]للثأر فلن يكون للقرية زعيم وستخرب.[ENTER]وإن لم أذهب فسأُجن[ENTER]قريباً. 
+Chcę opuścić to miejsce! 	أريد أن أغادر هذا المكان! 
+Chcę powrócić do Świątyni Smoka! 	أريد العودة إلى معبد التنين! 
+Chcę ulepszyć Nóż.	أريد تحسين السكين.
+Choć twoja droga była pełna wyzwań, jesteś teraz na granicy prawdziwej potęgi. A ja... mogę ci w tym pomóc. Widzisz, za drobną przysługę mogę zaoferować ci coś wyjątkowego – zbroję wykutą z Czarnej Stali. Pancerz, który uczyni cię niemal niepokonanym.	رغم أن طريقك كان مليئاً بالتحديات، فأنت الآن على أعتاب القوة الحقيقية. وأنا... أستطيع مساعدتك في ذلك. أترى، مقابل خدمة صغيرة يمكنني أن أقدم لك شيئاً مميزاً - درعاً مصنوعاً من الفولاذ الأسود. درع يجعلك شبه لا يُقهر.
+Ciepło przepływa przez twoje ciało 	الدفء يسري في جسدك 
+Cień Ogrów	ظل الغيلان
+Cień Śnieżnych Kłów	ظل أنياب الثلج
+Cisza Strzał 	صمت السهام 
+Co nie jest możliwe w MT2009 PLUS 	ما الذي ليس ممكناً في MT2009 PLUS 
+Co trzeba zrobić, aby się pozbyć tych duchów? 	ما العمل للتخلص من هذه الأرواح؟ 
+Co tu robisz?	ماذا تفعل هنا؟
+Co, chcesz mnie przekupić tymi marnymi Futrami? W[ENTER]ten sposób mój dług... wydaje mi się, że drogi[ENTER]nie będą nigdy bezpieczne. 	ماذا، تريد رشوتي بهذه الفراء الهزيلة؟[ENTER]بهذه الطريقة ديني... يبدو لي أن الطرق[ENTER]لن تكون آمنة أبداً. 
+Co?! Chcesz udać się na 6. poziom Wieży?[ENTER]Wyprawa na wyższe poziomy wymaga naprawdę dobrego[ENTER]przygotowania.[ENTER]Jeżeli osiągnąłeś 75. poziom mogę przenieść Cię[ENTER]na wyższe piętro. 	ماذا؟! تريد الذهاب إلى الطابق السادس من البرج؟[ENTER]الرحلة إلى الطوابق العليا تتطلب استعداداً جيداً[ENTER]حقاً.[ENTER]إن كنت قد بلغت المستوى 75 فيمكنني نقلك[ENTER]إلى الطابق الأعلى. 
+Co?! Spadaj do siebie, nie sprzedajemy ziemii wrogim królestwom.	ماذا؟! عُد إلى مملكتك، نحن لا نبيع الأراضي للممالك المعادية.
+Czarna Stal jest potężna, lecz jej przerobienie wymaga precyzji i odpowiednich materiałów. Teraz, gdy mi pomogłeś, w zamian możesz wrócić do mnie, kiedy tylko będziesz gotów, a ja pomogę ci wytworzyć zbroję. Ale pamiętaj – każdy wybór, każda decyzja ma swoje konsekwencje.	الفولاذ الأسود قوي، لكن تشكيله يتطلب دقة ومواد مناسبة. والآن بعد أن ساعدتني، يمكنك في المقابل أن تعود إليّ متى كنت مستعداً، وسأساعدك في صنع الدرع. لكن تذكّر - لكل خيار ولكل قرار عواقبه.
+Czas nam ucieka. Próbowaliśmy zastosować sekretną[ENTER]magię nawet w Lochu Pająków, bezskutecznie. Czego[ENTER]nam jeszcze brakuje? Niektórzy z naszych mistyków[ENTER]uważają, że sekretna magia wymaga wyższych ofiar.[ENTER]Jeśli to prawda, to musi być rzeczywiście potężna. 	الوقت يداهمنا. جربنا استخدام السحر السري[ENTER]حتى في برج العناكب، دون جدوى. ما الذي[ENTER]ينقصنا بعد؟ يرى بعض غامضينا[ENTER]أن السحر السري يتطلب قرابين أعلى.[ENTER]إن كان هذا صحيحاً، فلا بد أنه قوي حقاً. 
+Czas to tylko iluzja, młody wędrowcze, a jednak jego zębate koła mielą bezwzględnie nasze losy. Odmawiasz mi teraz, ale pamiętaj, że niektóre chwile, raz stracone, nigdy nie powrócą. A z moimi słowami znikają też szanse, które mogły zmienić twoje przeznaczenie.	الزمن مجرد وهم أيها المسافر الشاب، ومع ذلك فإن تروسه تطحن أقدارنا بلا رحمة. أنت ترفض طلبي الآن، لكن تذكّر أن بعض اللحظات إذا ضاعت لن تعود أبداً. ومع كلماتي تختفي أيضاً الفرص التي كان يمكن أن تغيّر مصيرك.
+Czas wrócić do Min-Sun i przekonać się, czy to, co mi obiecała, naprawdę przyniesie mi siłę...	حان وقت العودة إلى مين-سون لأرى هل ما وعدتني به سيمنحني القوة حقاً...
+Czat Handlowy	دردشة التجارة
+Czat handlowy jako jedyny jest czatem globalnym dla wszystkich królestw. Domyślny Czat Wołaj, widoczny jest tylko dla Twojego królestwa.	دردشة التجارة هي الدردشة الوحيدة العامة لجميع الممالك. أما دردشة الصراخ الافتراضية فلا يراها سوى أبناء مملكتك.
+Czerwone Driady przejęły kontrolę nad Czerwonym Lasem, siejąc strach i zniszczenie wśród wszystkich, którzy zbliżą się do ich terytorium. Ich gniew jest nieokiełznany, a ich liczba stale rośnie. Aby powstrzymać ich złośliwość i oczyścić las, musisz zniszczyć te poteżne stworzenia.	سيطرت الدرياد الحمراء على الغابة الحمراء، ونشرت الخوف والدمار بين كل من يقترب من أراضيها. غضبها جامح وأعدادها في ازدياد مستمر. لوقف شرها وتطهير الغابة، عليك القضاء على هذه المخلوقات القوية.
+Czerwone Złe Drzewa rozrosły się w Czerwonym Lesie, przekształcając go w miejsce pełne mroku i zagrożeń. Ich złośliwa natura sprawia, że las staje się coraz bardziej niebezpieczny. Aby powstrzymać tę klątwę, musisz wyruszyć do lasu i zniszczyć 70 z tych złośliwych drzew, przywracając spokój i równowagę w tej przeklętej krainie.	نمت الأشجار الشريرة الحمراء في الغابة الحمراء وحوّلتها إلى مكان مليء بالظلام والمخاطر. طبيعتها الخبيثة تجعل الغابة أخطر يوماً بعد يوم. لوقف هذه اللعنة، عليك التوجه إلى الغابة وتدمير 70 من هذه الأشجار الخبيثة، لتعيد الهدوء والتوازن إلى هذه الأرض الملعونة.
+Czerwony Wódz 	الزعيم الأحمر 
+Czerwony Wódz nosi specjalną pelerynę, symbol[ENTER]siły i zwycięstwa. Odbierz mu tę pelerynę, aby[ENTER]osłabić morale Czerwonych! 	الزعيم الأحمر يرتدي عباءة خاصة، رمزاً[ENTER]للقوة والنصر. انتزع منه هذه العباءة[ENTER]لتضعف معنويات الحمر! 
+Czerwony Wódz poległ. 	سقط الزعيم الأحمر. 
+Czerwony Wódz? Nie będzie to prosta sprawa... 	الزعيم الأحمر؟ لن يكون الأمر سهلاً... 
+Cześć małpo!	أهلاً أيها القرد!
+Cześć! Nawet dla mnie jest dość trudno stworzyć zwoj teleportacyjny. Mogę ci dać tylko jeden dziennie, więc wróć jutro 	مرحباً! حتى بالنسبة لي من الصعب جداً صنع لفيفة نقل. لا أستطيع أن أعطيك سوى واحدة في اليوم، فعُد غداً 
+Czy chcesz aktywować benefity subskrypcji premium? Jeżeli masz aktywne inne efekty VIP, bonus nie połączy się, a zostanie zastąpiony przez benefity subskrypcji. Czy chcesz kontynuować?	هل تريد تفعيل مزايا الاشتراك المميز؟ إذا كانت لديك تأثيرات VIP أخرى نشطة، فلن يتم دمج المكافأة، بل ستُستبدل بمزايا الاشتراك. هل تريد المتابعة؟
+Czy chcesz EQ? Możesz to zrobić tylko raz na postać. Na który poziom postaci chcesz otrzymać EQ?	هل تريد العتاد؟ يمكنك فعل ذلك مرة واحدة فقط لكل شخصية. عند أي مستوى للشخصية تريد استلام العتاد؟
+Czy chcesz mi dać %s szt. tego materiału? 	هل تريد أن تعطيني %s قطعة من هذه المادة؟ 
+Czy chcesz wyłączyć raty doświadczenia na swojej postaci?	هل تريد إيقاف معدلات الخبرة على شخصيتك؟
+Czy chcesz włączyć raty doświadczenia na swojej postaci?	هل تريد تشغيل معدلات الخبرة على شخصيتك؟
+Czy chcesz zakończyć Ślub? 	هل تريد إنهاء الزواج؟ 
+Czy chcesz zmienić raty doświadczenia?	هل تريد تغيير معدلات الخبرة؟
+Czy chcesz zresetować profesję? Wszystkie umiejętności zostaną zresetowane, a Ty będziesz mógł wybrać profesję od nowa (tak jak reset u Staruszki).	هل تريد إعادة ضبط المهنة؟ ستُعاد جميع المهارات إلى الصفر وستتمكن من اختيار المهنة من جديد (مثل إعادة الضبط عند العجوز).
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na G1? Muszą być one na poziomie od M1 do M10, abym zmienił ich poziom.	هل تريد أن أضبط جميع مهارات فئتك على G1؟ يجب أن تكون بين المستوى M1 وM10 لكي أغيّر مستواها.
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na P? Muszą być one na poziomie od M1 do G10, abym zmienił ich poziom.	هل تريد أن أضبط جميع مهارات فئتك على P؟ يجب أن تكون بين المستوى M1 وG10 لكي أغيّر مستواها.
+Czy moje zadanie jest dla Ciebie za trudne? Nie[ENTER]wierzę! Przyjdź ponownie, jak zmienisz zdanie. 	هل مهمتي صعبة عليك إلى هذا الحد؟ لا أصدق! عُد إليّ عندما[ENTER]تغيّر رأيك. 
+Czy możesz zanieść tę Książkę do mojego ojca? Ja[ENTER]muszę zostać na stanowisku. Proszę zrób dla mnie[ENTER]tę przysługę.[ENTER]Jeżeli to zrobisz, wynagrodzę Cię. 	هل تستطيع أن تأخذ هذا الكتاب إلى والدي؟ أنا[ENTER]يجب أن أبقى في مكاني. أرجوك اصنع لي[ENTER]هذا المعروف.[ENTER]إن فعلت، فسأكافئك. 
+Czy na pewno chcesz przerwać obecną misję? Koszt przerwania to %s Yang.	هل أنت متأكد أنك تريد إنهاء المهمة الحالية؟ تكلفة الإنهاء هي %s يانغ.
+Czy nadać Ci bonusy z badań biologa?	هل أمنحك مكافآت أبحاث البيولوجي؟
+Czy nadać ci Yang?	هل أمنحك اليانغ؟
+Czy przybywasz po składniki czy narzędzia potrzebne do tworzenia mikstur? Powiedz tylko, czego potrzebujesz, a z pewnością ci pomogę.	هل جئت من أجل المكونات أم من أجل الأدوات اللازمة لصنع الإكسير؟ قل لي فقط ما تحتاج إليه، وسأساعدك بالتأكيد.
+Czy Twój partner jest w ogóle zainteresowany tym co się ma zaraz wydarzyć? Ślub to decyzja na całe życie!	هل شريكك مهتم أصلاً بما سيحدث الآن؟ الزواج قرار لمدى الحياة!
+Czy ustawić poziom Twojego rumaka?	هل أضبط مستوى جوادك؟
+Czy zebrałbyś dla mnie kilka próbek? Wystarczy mi po 5 futer z Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. 	هل تجمع لي بعض العينات؟ يكفيني 5 فرو من الذئب الملعون، و5 جلود من الدب الملعون، و5 جلود من النمر الملعون. 
+Daj Jaskiniowy Grzyb	أعطِ فطر الكهف
+Daj mi zwoj teleportacyjny 	أعطني لفيفة النقل 
+Danke Hier sind die Fundamentsteine Und bringe ihm diesen Korb mit Leckereien als Entschuldigung 	شكراً. هذه حجارة الأساس. وخذ إليه هذه السلة من الحلويات كاعتذار. 
+Danke Ich wünsche dir das Beste 	شكراً. أتمنى لك كل خير 
+Das Element des Rotdrachen ist das Feuer und Feuer bekämpft man am Besten mit Feuer Jeder Flammendämon trägt einen Magmakern in sich Beschaffe mir jeweils fünf Kerne der folgenden Monster Glut Flammenkönig Glut Flammenbart Glut Flammengolem Glut Flammengeneral und Glut Flammenfürst 	عنصر التنين الأحمر هو النار، وأفضل ما يُقاتَل به النار هو النار. كل شيطان لهب يحمل في داخله نواة صهارة. أحضر لي خمس أنوية من كل من الوحوش التالية: ملك لهب الجمر، لحية لهب الجمر، غولم لهب الجمر، جنرال لهب الجمر، وسيد لهب الجمر 
+Dasz sobie radę.	ستتدبر أمرك.
+Decydując się na naukę zawodu, otrzymujesz 4 punkty umiejętności. Możesz je wykorzystać, aby poprawić wybrane przez siebie umiejętności. 	عندما تقرر تعلم مهنة، تحصل على 4 نقاط مهارة. يمكنك استخدامها لتحسين المهارات التي تختارها. 
+Deine Aufgabe wird es nun sein in die Festung einzufallen so viele Dämonen wie möglich unschädlich zu machen und herauszufinden ob darin tatsächlich der legendäre Rotdrache gefangen ist 	مهمتك الآن هي اقتحام القلعة والقضاء على أكبر عدد ممكن من الشياطين ومعرفة هل التنين الأحمر الأسطوري محبوس فيها حقاً 
+Der Späher ist schon eine Weile tot In seiner Tasche findest du einen Brief Überbringe ihn Yak Hwan 	الكشّاف ميت منذ مدة. ستجد في حقيبته رسالة. سلّمها إلى ياك هووان 
+Die Verbannung ist fehlgeschlagen Wie konnte das passieren 	فشل النفي! كيف حدث هذا؟ 
+Dies ist der Ort den Yak Hwan auf der Karte markiert hat Schaue dich um und kehre dann zu Yak Hwan zurück 	هذا هو المكان الذي حدده ياك هووان على الخريطة. ألقِ نظرة حولك ثم عُد إلى ياك هووان 
+Dlaczego jest on tak ważny?	لماذا هو مهم إلى هذا الحد؟
+Dlatego potrzebujemy Ciebie! Udaj się do Góry[ENTER]Sohan. Tam musisz pozabijać Zarażonych Łuczników[ENTER]i pozbierać ich Groty Strzał. Groty te są[ENTER]zatrute. Pomoże na to niezmiernie podczas[ENTER]zrażenia z wrogiem. Potrzebne nam 2000 sztuk. Co[ENTER]Ty na to? 	لذلك نحتاج إليك! اذهب إلى جبل[ENTER]سوهان. هناك عليك أن تقتل الرماة المصابين[ENTER]وتجمع رؤوس سهامهم. هذه الرؤوس[ENTER]مسمومة. وستفيدنا كثيراً عند[ENTER]مواجهة العدو. نحتاج إلى 2000 قطعة. ما[ENTER]رأيك؟ 
+Dlatego też musisz zwrócić się do Yang-Shin. Jest[ENTER]członkiem bractwa łowieckiego. Może on ci pomoże[ENTER]uporać się z Tygrysami. 	لذلك عليك أن تلجأ إلى يانغ-شين. إنه[ENTER]عضو في أخوية الصيد. ربما يساعدك[ENTER]في التعامل مع النمور. 
+Dobra robota! Oto wyjście z labiryntu. Zejdź[ENTER]teraz do poziomu 5. 	عمل رائع! هذا هو مخرج المتاهة. انزل[ENTER]الآن إلى المستوى 5. 
+Dobrze idziemy!	نحن نسير جيداً!
+Dobrze, twoja decyzja. 	حسناً، هذا قرارك. 
+Dolina Cyklopów	وادي السيكلوبات
+Dolina Seungryong jest od lat miejscem mrocznych wydarzeń i nieustannego zagrożenia. Królewska Gwardia, otrzymała rozkaz od samego Cesarza, aby nieustannie patrolować te tereny i trzymać potwory w ryzach. Jeżeli chcesz, możesz wesprzeć nasze działania. Potwory w Dolinie stają się coraz bardziej agresywne, a nasze szeregi maleją.	وادي سيونغريونغ مكان للأحداث المظلمة والتهديد المستمر منذ سنوات. تلقى الحرس الملكي أمراً من الإمبراطور نفسه بدوريات دائمة في هذه المناطق وإبقاء الوحوش تحت السيطرة. إن أردت، يمكنك دعم جهودنا. الوحوش في الوادي تزداد عدوانية وصفوفنا تتضاءل.
+Doskonale cię widzieć, wędrowcze. Twoja droga przez labirynt była oznaką prawdziwej determinacji i siły. Teraz nadszedł czas, abyśmy powrócili do świata, który znamy. Czekają nas ważne rozmowy, a twoje osiągnięcia zasługują na odpowiednią nagrodę. Śledź mnie, a otworzę portal, który nas stamtąd wyprowadzi.	يسعدني رؤيتك أيها المسافر. كان طريقك عبر المتاهة دليلاً على العزيمة والقوة الحقيقيتين. حان الآن وقت العودة إلى العالم الذي نعرفه. تنتظرنا محادثات مهمة، وإنجازاتك تستحق مكافأة مناسبة. اتبعني وسأفتح بوابة تخرجنا من هنا.
+Doskonale rozumiesz ten przepis.	أنت تفهم هذه الوصفة تماماً.
+Doskonale! Nie wiesz, jak bardzo jestem ci wdzięczny za twoją pomoc. Zdobywanie tego kamienia nie było łatwe, a ty wykazałeś się odwagą i determinacją. Chciałbym zaoferować ci coś specjalnego w podziękowaniu za twoje wysiłki — Maskę Sabaha.	ممتاز! لا تعرف مدى امتناني لمساعدتك. لم يكن الحصول على هذا الحجر سهلاً، وقد أظهرت شجاعة وعزيمة. أود أن أقدم لك شيئاً مميزاً شكراً لجهودك - قناع صباح.
+Doskonale! Twoja odwaga i zręczność będą kluczowe. Dziękuję za pomoc w tej krytycznej sytuacji.	ممتاز! شجاعتك ومهارتك ستكونان حاسمتين. شكراً لمساعدتي في هذا الوضع الحرج.
+Doskonale, to, co udało ci się zdobyć, jest niezwykle cenne. Teraz możemy przystąpić do stworzenia Oczyszczającego Amuletu Wód.	ممتاز، ما نجحت في الحصول عليه ثمين جداً. يمكننا الآن البدء بصنع تعويذة تطهير المياه.
+Doskonale. Mój brat czeka w %s, aby osobiście podziękować ci za pomoc i wręczyć twoją nagrodę. Wróć do niego, gdy tylko będziesz mógł.	ممتاز. أخي ينتظرك في %s ليشكرك شخصياً على مساعدتك ويسلمك مكافأتك. عُد إليه حالما تستطيع.
+Doskonała robota! Widzę, że masz talent do zielarstwa. Kwiat Brzoskwini jest niezwykle cenny i może być używany w wielu eliksirach.	عمل ممتاز! أرى أن لديك موهبة في الأعشاب. زهرة الخوخ ثمينة جداً ويمكن استخدامها في كثير من الإكسيرات.
+Dostaniesz Ozdoby Diament od Handlarki w zamian za zdobycie dla niej 10 szt. Wątroby Tygrysa oraz sztukę Zioła Leczniczego. Oba przedmioty zdobędziesz z białych lub zwykłych Tygrysów.	ستحصل على زينة الألماس من التاجرة مقابل أن تحضر لها 10 قطع من كبد النمر وقطعة من العشبة الطبية. ستجد الغرضين لدى النمور البيضاء أو العادية.
+Dostarcz Urielowi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. Futra i skóry możesz pozyskać z dowolnej odmiany przeklętego zwierzęcia. 	سلّم أوريل 5 فرو من الذئب الملعون، و5 جلود من الدب الملعون، و5 جلود من النمر الملعون. يمكنك الحصول على الفراء والجلود من أي نوع من الحيوانات الملعونة. 
+Dostarcz Urielowi zebrane futra przeklętych zwierząt. 	سلّم أوريل فراء الحيوانات الملعونة التي جمعتها. 
+Dostawa w cieniu	التسليم في الظل
+Dotarłeś do Bramy Wyboru na 3. piętrze. Wiele[ENTER]kamieni Metin będzie drażnić Twoje oczy i uszy.[ENTER]Znajdź właściwy kamień Metin i zniszcz go w ciągu[ENTER]15 minut! To jedyny sposób aby przejść dalej. 	لقد وصلت إلى بوابة الاختيار في الطابق الثالث.[ENTER]العديد من حجارة الماتين ستشغل عينيك وأذنيك.[ENTER]ابحث عن حجر الماتين الصحيح ودمره خلال[ENTER]15 دقيقة! هذه هي الطريقة الوحيدة للتقدم. 
+Dotarłeś do zamkniętej Bramy na 4. piętrze![ENTER]Znajduje się tu wiele potworów, które strzegą[ENTER]tajemniczych kamieni - będziesz ich potrzebował.[ENTER]Bez nich nie dostaniesz się na 5. poziom Wieży.[ENTER]Zdobądź Kamienie od potworów i użyj ich, aby[ENTER]odblokować Starożytne Pieczęcie. Na wykonanie[ENTER]tego zadania masz tylko 20 minut - spiesz się! 	لقد وصلت إلى البوابة المغلقة في الطابق الرابع![ENTER]هنا وحوش كثيرة تحرس حجارة غامضة - ستحتاج[ENTER]إليها. بدونها لن تصل إلى المستوى الخامس من البرج.[ENTER]احصل على الحجارة من الوحوش واستخدمها[ENTER]لفك الأختام القديمة. لديك 20 دقيقة فقط[ENTER]لإنجاز هذه المهمة -[ENTER]أسرع! 
+Doyyumhwaji jest obszarem lawowym, który jest[ENTER]zasiedlony przez nieznane bestie. Musimy zbadać[ENTER]ten teren. Czy możesz nam w tym pomóc? 	دويومهواجي منطقة حمم يسكنها وحوش مجهولة.[ENTER]علينا استكشاف هذه المنطقة. هل تستطيع[ENTER]مساعدتنا في ذلك؟ 
+Doyyumhwaji to duży i gorący obszar, który jest[ENTER]pełen dzikich zwierząt. Spotykają się tam[ENTER]wojownicy z Chunjo, Jinno i Shinsoo. Czekają tam[ENTER]na nich przerażające i potężne potwory. Ludzie[ENTER]Wojny są jednymi z tych, którzy kontrolują[ENTER]Doyyumhwaji.[ENTER]Chcesz się z nimi zmierzyć? Jeśli zabijesz 20 z[ENTER]nich, otrzymasz następującą nagrodę: 	دويومهواجي منطقة كبيرة وحارة مليئة[ENTER]بالحيوانات البرية. يلتقي فيها محاربو[ENTER]تشونجو وجينو وشينسو. وتنتظرهم هناك وحوش[ENTER]مخيفة وقوية. رجال الحرب هم من بين الذين[ENTER]يسيطرون على دويومهواجي.[ENTER]هل تريد مواجهتهم؟ إن[ENTER]قتلت 20[ENTER]منهم فستحصل على المكافأة التالية: 
+Dringe erneut in die Rotdrachenfestung ein und besiege jeweils 50 Glut Flammenkönige Glut Flammenbärte Glut Flammengolem Glut Flammengeneräle und Glut Flammenfürste 	حان وقت الخطوة التالية. علينا مهاجمة شياطين النار الأعلى رتبة. ادخل قلعة التنين الأحمر مرة أخرى واقتل 50 من ملوك لهب الجمر، و50 من لحى لهب الجمر، و50 من غولمات لهب الجمر، و50 من جنرالات لهب الجمر، و50 من سادة لهب الجمر 
+Drugi przedmiot jest równie trudny do zdobycia – Korzeń Czerwonego Lasu. Będziesz musiał dotrzeć do samego serca tego przeklętego miejsca, głęboko w Czerwonym Lesie. Tam, gdzie mrok stapia się z naturą, rośnie korzeń, który czerpie moc z pradawnej krwi przelanej na tej ziemi.	الغرض الثاني لا يقل صعوبة في الحصول عليه - جذر الغابة الحمراء. عليك الوصول إلى قلب هذا المكان الملعون، في أعماق الغابة الحمراء. هناك، حيث يذوب الظلام في الطبيعة، ينمو جذر يستمد قوته من دم قديم أُريق على هذه الأرض.
+Du benötigst eine Gruppe und einen Passierschein 	تحتاج إلى مجموعة وتصريح مرور 
+Du bist noch hier Es eilt sehr Bringe das Reine Lumen zu Yak Hwan 	ما زلت هنا؟ الأمر عاجل جداً! أحضر اللومن النقي إلى ياك هووان 
+Du hast noch nicht genügend Dämonen besiegt Erledige insgesamt 30 Stück und bringe mir ihre Dämonenkrallen als Beweis 	لم تهزم عدداً كافياً من الشياطين بعد. أنجز 30 قطعة في المجموع وأحضر لي مخالبهم كدليل 
+Du kannst diesen Dungeon nicht alleine betreten Bilde eine Gruppe um passieren zu dürfen Du erhältst keinen weiteren Passierschein 	لا يمكنك دخول هذا الزنزانة وحدك. كوّن مجموعة لتتمكن من العبور. لن تحصل على تصريح مرور آخر 
+Dzisiaj pokłóciłem się z Harang. Mógłbym ją[ENTER]normalnie...[ENTER]Twierdzi, że istnieje bardzo smaczna potrawa,[ENTER]przyrządzana z drobno kruszonego Lodu. Nazywa[ENTER]się Bingsu. 	تشاجرت اليوم مع هارنغ. كنت أستطيع أن أفعل بها[ENTER]ما أشاء...[ENTER]تزعم أن هناك طبقاً لذيذاً جداً[ENTER]يُحضّر من الجليد المفتت ناعماً. اسمه[ENTER]بينغسو. 
+Dzięki temu zwojowi możesz cofnąć wszystkie[ENTER]dotychczasowe rozwinięcia statusu. Dotyczy to[ENTER]wszystkich twoich parametrów: WIT, INT, SIŁ oraz[ENTER]ZRĘ zostaną zresetowane do minimalnej wartości.[ENTER]Uzyskane w ten sposób punkty możesz[ENTER]porozdawać na nowo.[ENTER][ENTER]Czy chcesz użyć zwoju? 	بفضل هذه اللفيفة يمكنك التراجع عن جميع[ENTER]تطويرات الحالة السابقة. وينطبق هذا على[ENTER]جميع سماتك: الحيوية والذكاء والقوة[ENTER]والرشاقة ستُعاد إلى القيمة الدنيا.[ENTER]النقاط التي تحصل عليها بهذه الطريقة يمكنك[ENTER]توزيعها من جديد.[ENTER][ENTER]هل تريد استخدام اللفيفة؟ 
+Dziękuje ze zechciałeś poświęcić dla mnie swój[ENTER]czas! Teraz zbieram informacje o Krainie Gigantów. To[ENTER]bardzo trudne zadanie i oczywiście potrzebuję[ENTER]informacji z pierwszej reki. Czy zechciał byś[ENTER]pojechać dla mnie do Krainy Gigantów? Wiesz, że nie[ENTER]zapomnę o nagrodzie. 	أشكرك على تخصيص وقتك لي! أجمع الآن معلومات عن أرض[ENTER]العمالقة. إنها مهمة صعبة جداً وأحتاج بالطبع إلى[ENTER]معلومات من مصدرها. هل تذهب من أجلي إلى أرض[ENTER]العمالقة؟ تعلم أنني لن[ENTER]أنسى[ENTER]المكافأة. 
+Dziękujemy za udział w testach. Bardzo prosimy zgłaszać przez support po zalogowaniu na stronę.	نشكركم على المشاركة في الاختبارات. نرجو بشدة الإبلاغ عبر الدعم بعد تسجيل الدخول إلى الموقع.
+Dziękuję Ci bardzo. Nareszcie mogę pogrzebać swą[ENTER]wierną, lecz już bardzo zużytą starą wędkę.[ENTER]Łowienie ryb to dla mnie nie tylko zarobek, ale[ENTER]również największa przyjemność dnia! 	شكراً جزيلاً. أخيراً يمكنني أن أدفن صنارتي[ENTER]القديمة الوفية التي بلت كثيراً.[ENTER]صيد السمك بالنسبة لي ليس مجرد مصدر رزق، بل[ENTER]أعظم متعة في يومي! 
+Dziękuję Ci, chodź razem ze mną, ale powoli, nie dam rady się spieszyć...	شكراً لك، تعال معي، لكن ببطء، لا أستطيع الإسراع...
+Dziękuję ci, to na pewno wymagało od ciebie sporo[ENTER]wysiłku.[ENTER]Wszystko poszło zgodnie z planem. Moje kości[ENTER]jeszcze nie zerdzewiały. Weź to: 	شكراً لك، لا بد أن هذا تطلّب منك الكثير من[ENTER]الجهد.[ENTER]سار كل شيء وفق الخطة. عظامي لم[ENTER]تصدأ بعد. خذ هذا: 
+Dziękuję, że przyniosłeś mi ten list. W końcu wiem, co się[ENTER]naprawdę wydarzyło. 	شكراً لأنك أحضرت لي هذه الرسالة. أخيراً أعرف ما[ENTER]حدث حقاً. 
+Dämonenkralle des Stück Dämonenkralle des Stück 	مخلب الشيطان قطعة، مخلب الشيطان قطعة 
+Efetku nie można cofnąć, przedłużyć można tylko raz!	لا يمكن التراجع عن التأثير، ويمكن تمديده مرة واحدة فقط!
+Ein Brief den mir mein Späher hinterlassen hat Ich bin erschüttert Lass uns gemeinsam seine letzten Worte lesen 	رسالة تركها لي كشّافي... أنا مصدوم. لنقرأ معاً كلماته الأخيرة 
+Eine geheimnisvolle Aura die aus dem Inneren einer Festung strömt Interessant Schaue dich zunächst einmal in der näheren Umgebung dort um Ich habe da einen Verdacht worum es sich bei dieser Aura handeln könnte Hier nimm dieses Papier und wickel es um deine Waffe Wenn sich mein Verdacht bestätigt sollte sich das Papier schwarz färben sobald du damit Dämonen tötest die unter dem Einfluss der dunklen Aura stehen 	هالة غامضة تنبعث من داخل القلعة؟ مثير للاهتمام. ألقِ نظرة أولاً على المنطقة القريبة هناك. لدي شك في ماهية هذه الهالة. خذ هذه الورقة والفّها حول سلاحك. إن صحّ شكي، فستتحول الورقة إلى اللون الأسود عندما تقتل بها شياطين تقع تحت تأثير الهالة المظلمة 
+Ekscytujące przygody w MT2009 PLUS to dopiero[ENTER]początek. Na rozpoczęcie dostaniesz kilka[ENTER]podstawowych informacji i różnych zadań od[ENTER]Strażnika Miejskiego. Proszę, udaj się do niego,[ENTER]już na Ciebie czeka.[ENTER][ENTER]Jeśli będziesz chciał zapolować, znajdziesz kilka[ENTER]dzikich zwierząt na zewnątrz wioski, które są[ENTER]oznaczone na czerwono na Mini-Mapie. Na początek[ENTER]powinieneś polować na najłatwiejsze zwierzęta,[ENTER]np. Dzikie Psy.[ENTER]Powodzenia! 	المغامرات المثيرة في MT2009 PLUS ليست سوى[ENTER]البداية. للبدء ستحصل على بعض[ENTER]المعلومات الأساسية ومهام متنوعة من[ENTER]حارس المدينة. من فضلك اذهب إليه،[ENTER]فهو ينتظرك بالفعل.[ENTER][ENTER]إن أردت الصيد، ستجد بعض[ENTER]الحيوانات البرية خارج القرية، وهي[ENTER]معلّمة باللون الأحمر على الخريطة المصغرة. في البداية[ENTER]عليك اصطياد أسهل الحيوانات،[ENTER]مثل الكلاب البرية.[ENTER]حظاً سعيداً! 
+Eliminacja Sekty w Dolinie I 	القضاء على الطائفة في الوادي I 
+Eliminacja Sekty w Dolinie II 	القضاء على الطائفة في الوادي II 
+Eliminacja Sekty w Dolinie III 	القضاء على الطائفة في الوادي III 
+Entzünde die Bannkreise und schicke den Rotdrachen in die Verbannung 	أشعل دوائر النفي وأرسل التنين الأحمر إلى المنفى 
+Entzünde mithilfe der Bannbeutel die magischen Kreissymbole und schicke den Rotdrachen in die Verbannung 	أشعل الرموز السحرية الدائرية بواسطة أكياس النفي وأرسل التنين الأحمر إلى المنفى 
+Erledige 30 Dämonen und bringe mir als Beweis dafür ihre Dämonenkrallen 	اقضِ على 30 شيطاناً وأحضر لي مخالبهم كدليل على ذلك 
+Erledige 30 Dämonen und bringe Yak Hwan als Beweis ihre Dämonenkrallen 	اقضِ على 30 شيطاناً وأحضر لياك هووان مخالبهم كدليل 
+Erledige 300 Feuerland Dämonen in der Nähe der Festung und dem Fundort der Sonnenkräuter 	اقضِ على 300 شيطان من أرض النار بالقرب من القلعة ومن موقع أعشاب الشمس 
+Esencja Natury - Można ją zdobyć z niedźwiedzi, ale największa szansa na zdobycie jest u półbożka natury Bera.	جوهر الطبيعة - يمكن الحصول عليه من الدببة، لكن أكبر فرصة للحصول عليه عند نصف إله الطبيعة بير.
+Esencja Wody - Można ją znaleźć w oazie na pustyni.	جوهر الماء - يمكن العثور عليه في واحة الصحراء.
+Esencję Natury - mogę ją zdobyć z niedźwiedzi, jednak najlepiej będzie upolować półbożka natury Bera.	جوهر الطبيعة - يمكنني الحصول عليه من الدببة، لكن الأفضل أن أصطاد نصف إله الطبيعة بير.
+Esencję Wody - podobno znajdę ją w oazie na pustyni.	جوهر الماء - يقال إنني سأجده في واحة الصحراء.
+Festung erkunden 	استكشاف القلعة 
+Flammen des Fegefeuers 	لهب المطهر 
+Folge dem Angriffstrupp in die Rotdrachenfestung und suche nach dem Kommandanten 	اتبع فرقة الهجوم إلى قلعة التنين الأحمر وابحث عن القائد 
+Folge ihnen und treffe sie in der Rotdrachenfestung Suche nach dem Kommandanten Er wird dich in den Angriffsplan einweihen 	اتبعهم والتقِ بهم في قلعة التنين الأحمر. ابحث عن القائد، وسيطلعك على خطة الهجوم 
+Futra Mu-Rang? Na pewno przydadzą mi się. Zrobię[ENTER]sobie z nich nową bieliznę. Proszę, oto woreczek[ENTER]Yang za twój trud. Spójrz, znalazłem wczoraj[ENTER]stary zwój, może ci się przyda. 	فراء مو-رنج؟ ستفيدني بالتأكيد. سأصنع[ENTER]منها ملابس داخلية جديدة. تفضل، هذه صرة[ENTER]يانغ مقابل تعبك. انظر، وجدت أمس[ENTER]لفيفة قديمة، ربما تفيدك. 
+Futro Tygrysa 	فروة النمر 
+Gdybyś zgodził się mi pomóc i udało Ci się dostarczyć przesyłkę w ciągu 10 minut, zdołam zorganizować dla Ciebie dodatkowe 45 miejsc w Twoim depozycie jako forma podziękowania. To zadanie nie jest łatwe, ale wiem, że mogę na Tobie polegać. Czy chcesz mi pomóc?	إن وافقت على مساعدتي ونجحت في تسليم الطرد خلال 10 دقائق، فسأتمكن من تدبير 45 خانة إضافية في مخزنك كشكر لك. هذه المهمة ليست سهلة، لكنني أعلم أنني أستطيع الاعتماد عليك. هل تريد مساعدتي؟
+Gedulde dich noch Stunde n und Minute n 	تحلَّ بالصبر ساعة n ودقيقة n أخرى 
+Gniew Pająka I 	غضب العنكبوت I 
+Gniew Pająka II 	غضب العنكبوت II 
+Gotowe! Twój koń ma teraz juki, dzięki którym będziesz mógł zabrać ze sobą znacznie więcej podczas swoich podróży. Traktuj go dobrze i powodzenia	تم! لدى حصانك الآن حقائب سرج، وبفضلها ستتمكن من حمل أشياء أكثر بكثير في رحلاتك. عامله جيداً وحظاً سعيداً
+Gratulacje! Udało Ci się zerwać kwiat!	تهانينا! لقد نجحت في قطف الزهرة!
+Gravur entschlüsseln 	فك رموز النقش 
+Grota Wygnańców V1	كهف المنفيين V1
+Grota Wygnańców V2	كهف المنفيين V2
+Grupa %s próbuje zabić Niebieskiego Smoka! 	المجموعة %s تحاول قتل التنين الأزرق! 
+Grupa %s zabiła Niebieskiego Smoka! 	المجموعة %s قتلت التنين الأزرق! 
+Gunst und Groll 	الود والضغينة 
+Gut dass du hier bist Wir wurden entdeckt und mussten die Festung früher als geplant stürmen Zuerst lief es gut doch dann gegen Razador waren wir chancenlos das ganze Bataillon ist gefallen Ich bin der letzte Kannst du Yak Hwan Bericht erstatten Danke 	من الجيد أنك هنا. لقد اكتُشفنا واضطررنا إلى اقتحام القلعة قبل الموعد المخطط. سار كل شيء جيداً في البداية، لكن أمام رازادور لم يكن لدينا أي فرصة، فسقطت الكتيبة بأكملها. أنا الأخير. هل تستطيع أن تبلغ ياك هووان؟ شكراً 
+Gute Arbeit Die Verteidigungslinien der Flammendämonen wurde durch dich empfindlich geschwächt Warte einen Moment während ich mich mit meinen Strategen über das weitere Vorgehen berate 	عمل جيد! لقد ضعفت خطوط دفاع شياطين اللهب بشدة بفضلك. انتظر لحظة بينما أتشاور مع استراتيجييّ حول الخطوات التالية 
+Gute Arbeit Nun können wir der Schlange den Kopf abschlagen Diesmal werden wir Razador vernichten Nimm schon mal das Reine Lumen an dich Ich werde ein paar letzte Vorbereitungen treffen Ruhe dich so lange aus 	عمل جيد. الآن يمكننا قطع رأس الأفعى. هذه المرة سنقضي على رازادور. خذ اللومن النقي معك. سأقوم ببعض التحضيرات الأخيرة. استرح في هذه الأثناء 
+Gwiazdy nie pojawiły się na niebie. Jeszcze jest[ENTER]za wcześnie. Musisz poczekać jeszcze %s. 	لم تظهر النجوم في السماء بعد. لا يزال الوقت[ENTER]مبكراً. عليك الانتظار %s أخرى. 
+Halo! Pobudka, skup się! nie możesz mieć otwartych innych okien.	مرحباً! استيقظ، ركّز! لا يجوز أن تكون هناك نوافذ أخرى مفتوحة.
+Handlarka wręczyła Ci Ozdoby Diament za pomoc.	أعطتك التاجرة زينة الألماس مقابل مساعدتك.
+Hast du Neuigkeiten 	هل لديك أخبار؟ 
+Heh… widzę, że masz oko do interesów. Wiesz, kiedyś sam byłem w tym fachu… skrzynie, skarby, szybkie ręce – piękne czasy. Teraz wolę spokojniejsze życie… ale stare nawyki nie rdzewieją, heh.	هيه... أرى أن لديك نظرة في التجارة. أتعلم، كنت أنا نفسي في هذه المهنة يوماً... صناديق، كنوز، أيادٍ سريعة - أيام جميلة. الآن أفضل حياة أهدأ... لكن العادات القديمة لا تصدأ، هيه.
+Hej - ty! Tak, ty - wyglądasz na inteligentną[ENTER]osobę... Jest konkurs, który nazywa sie Konkurs[ENTER]OX. Możesz wykazać się w nim swoją wiedzą.[ENTER]Jeżeli wygrasz, otrzymasz niezłą nagrodę. 	مرحباً - أنت! نعم، أنت - تبدو شخصاً ذكياً...[ENTER]هناك مسابقة تسمى مسابقة OX. يمكنك أن[ENTER]تُظهر فيها معرفتك. إن فزت، فستحصل على[ENTER]مكافأة لا بأس بها. 
+Hej! Na co się tak gapisz?! 	مهلاً! إلى ماذا تحدّق هكذا؟! 
+Hej! Uciekanie jak zwykły tchórz Ci nie pomoże. 	مهلاً! الهرب كجبان عادي لن ينفعك. 
+Hej, mam pytanie! Wiem, że ktoś inny jest[ENTER]odpowiedzialny za Konie, ale osoba ta ma duży[ENTER]problem... Konie są bardzo wyczerpane przez[ENTER]wojnę. Jak wszystkie zwierzęta, one również muszą[ENTER]coś jeść... 	مرحباً، لدي سؤال! أعلم أن شخصاً آخر[ENTER]مسؤول عن الخيول، لكن هذا الشخص لديه[ENTER]مشكلة كبيرة... الخيول منهكة جداً بسبب[ENTER]الحرب. وككل الحيوانات، يجب أن[ENTER]تأكل شيئاً... 
+Hej, masz chwilkę? Jak widzisz, jestem Łowcą,[ENTER]moja rodzina poluje od pokoleń. Wszyscy w mojej[ENTER]rodzinie byli łowcami, to rodzina z tradycjami.[ENTER]Ale ja popełniłem wielki błąd, który zhańbi mnie[ENTER]w oczach rodziny... 	مرحباً، هل لديك لحظة؟ كما ترى أنا صياد،[ENTER]عائلتي تصطاد جيلاً بعد جيل. كل من في عائلتي[ENTER]كانوا صيادين، إنها عائلة ذات تقاليد.[ENTER]لكنني ارتكبت خطأً فادحاً سيجلب لي العار[ENTER]أمام عائلتي... 
+Hej, słyszałeś już? Odkryto wielką ruinę na Ziemi Ognistej. Gdybym był takim wojownikiem jak ty, odważyłbym się tam wyruszyć, jednak moje umiejętności na to nie wystarczają 	مرحباً، هل سمعت؟ اكتُشف خراب عظيم في أرض النار. لو كنت محارباً مثلك لجرؤت على الذهاب إلى هناك، لكن مهاراتي لا تكفي لذلك 
+Hej, ty tam! Podejdź tutaj, chcę przeprowadzić na tobie kilka eksperymentów! 	مهلاً، أنت هناك! اقترب إلى هنا، أريد إجراء بعض التجارب عليك! 
+Hej, ty! Jeżeli chcesz walczyć, podejdź tu! 	مهلاً، أنت! إن أردت القتال، فاقترب إلى هنا! 
+Hm wir tappen im Dunkeln Ich habe rein gar nichts über diese geheimnisvolle Festung herausfinden können In diesem Brief habe ich alles zusammengetragen was wir bis jetzt wissen Bitte überbringe ihn Yon I Walker Er wird wissen was zu tun ist 	همم، نحن نتخبط في الظلام. لم أستطع معرفة أي شيء عن هذه القلعة الغامضة. جمعت في هذه الرسالة كل ما نعرفه حتى الآن. من فضلك سلّمها إلى يوناي والكر. سيعرف ما يجب فعله 
+Hm, niestety ten Matowy Lód jest nadtopiony i[ENTER]bezużyteczny dla mnie. Proszę przynieś mi jakiś[ENTER]inny!	همم، للأسف هذا الجليد الباهت ذائب جزئياً[ENTER]وعديم الفائدة لي. أرجوك أحضر لي[ENTER]جليداً آخر!
+Hm, papier ma dziwny kolor, a pieczęć jest jakaś[ENTER]krzywa. To chyba falsyfikat. Proszę, zdobądź dla[ENTER]mnie prawdziwe Notatki! Fałszywe są bezużyteczne.	همم، لون الورق غريب والختم أعوج نوعاً[ENTER]ما. يبدو أنه مزوّر. أرجوك أحضر لي[ENTER]الملاحظات الحقيقية! المزورة عديمة الفائدة.
+Hm, Tej Księgi nie da się w ogóle czytać, a do[ENTER]tego wypadają z niej strony... Przykro mi. Jest[ENTER]dla mnie bezużyteczna. Proszę, przynieś mi inną.	همم، لا يمكن قراءة هذا الكتاب إطلاقاً، وصفحاته[ENTER]تتساقط منه... آسف. إنه عديم الفائدة[ENTER]بالنسبة لي. أرجوك أحضر لي كتاباً آخر.
+Hm, ten certyfikat wygląda na zwietrzały.[ENTER]Popatrz, łamie się i kruszy a tylko go dotknąłem.[ENTER]Obawiam się, że nie mogę go użyć do badań.[ENTER]Proszę, przynieś mi jakiś inny! 	همم، هذه الشهادة تبدو متآكلة.[ENTER]انظر، إنها تنكسر وتتفتت بمجرد أن لمستها.[ENTER]أخشى أنني لا أستطيع استخدامها في أبحاثي.[ENTER]أرجوك أحضر لي شهادة أخرى! 
+Hm, ten konar jest bardzo cienki i lekko wygięty.[ENTER]Obawiam się, że nie nada się do moich badań.[ENTER]Proszę, znajdź inny! 	همم، هذا الغصن رفيع جداً ومنحنٍ قليلاً.[ENTER]أخشى أنه لا يصلح لأبحاثي.[ENTER]أرجوك ابحث عن غصن آخر! 
+Hm, ten konar jest cienki i karłowaty. Obawiam[ENTER]się, że jest zbyt słaby dla mnie. Przynieś mi[ENTER]inny!	همم، هذا الغصن رفيع وضامر. أخشى[ENTER]أنه ضعيف جداً بالنسبة لي. أحضر لي[ENTER]غيره!
+Hm, widzisz tę głęboką rysę? Przykro mi, ale ta[ENTER]Pamiątka Po Demonie jest uszkodzona, z niej[ENTER]niczego się już nie dowiem. Proszę przynieś mi[ENTER]inną!	همم، هل ترى هذا الخدش العميق؟ آسف، لكن[ENTER]تذكار الشيطان هذا تالف، ولن أتعلم منه[ENTER]شيئاً. أرجوك أحضر لي[ENTER]غيره!
+Hm. Lochy Małp nie są miejscem, którego szukamy.[ENTER]Musimy spróbować jeszcze raz! Zgodnie z tym co[ENTER]jest tutaj napisane, musimy udać się do Lochu[ENTER]Pająków. Jednak najpierw musimy zająć się[ENTER]ważniejszą sprawą: Kapitan jest zaniepokojony,[ENTER]ponieważ do wioski regularnie przybywają[ENTER]nieznajomi i zadają dziwne pytania. Udaj się do[ENTER]Kapitana i zbadaj tę sprawę. 	همم. برج القردة ليس المكان الذي نبحث عنه.[ENTER]علينا أن نحاول مرة أخرى! وفق ما[ENTER]هو مكتوب هنا، علينا الذهاب إلى برج[ENTER]العناكب. لكن علينا أولاً أن ننشغل[ENTER]بأمر أهم: القبطان قلق،[ENTER]لأن غرباء يأتون إلى القرية بانتظام ويطرحون[ENTER]أسئلة غريبة. اذهب إلى[ENTER]القبطان وتحرَّ الأمر. 
+Hm.... Ząb wygląda na popsuty...[ENTER]Prawdopodobnie nie będę mógł użyć go do moich[ENTER]badań. Proszę, przynieś mi inny!	همم.... يبدو أن السن تالف...[ENTER]ربما لن أستطيع استخدامه في أبحاثي.[ENTER]أرجوك أحضر لي سناً آخر!
+Hmm, widzę, że jeszcze nie masz wszystkiego, czego potrzebuję. Pamiętaj, że potrzebujesz Medalu Konnego oraz 5 sztuk Materiału Rzemieślniczego. Wróć, gdy będziesz miał te przedmioty, a przygotuję dla ciebie juki. Twój koń zasługuje na to, by być lepiej wyposażonym!	همم، أرى أنك لا تملك بعد كل ما أحتاجه. تذكّر أنك تحتاج إلى ميدالية الحصان و5 قطع من مواد الحرفة. عُد عندما تملك هذه الأغراض وسأجهز لك حقائب السرج. حصانك يستحق أن يكون مجهزاً بشكل أفضل!
+Hmm... wróć później, abym mógł dać ci zwoj teleportacyjny z współrzędnymi ruin... czy wyruszysz tam i opowiesz mi o tym? Jestem bardzo ciekawy... hoho 	همم... عُد لاحقاً لأعطيك لفيفة نقل بإحداثيات الخرائب... هل ستذهب إلى هناك وتحكي لي عنها؟ أنا فضولي جداً... هو هو 
+Ich komme gut voran mir der Suspension Doch ein weiteres Mal bin ich noch auf deine Hilfe angewiesen 	أتقدم جيداً في المعلّق. لكنني أحتاج مرة أخرى إلى مساعدتك 
+Ich wusste du würdest es schaffen Großartig Nun werden wir alles für die Verbannung des Rotdrachen vorbereiten Ich lasse dich rufen sobald wir bereit sind 	كنت أعلم أنك ستنجح! رائع. الآن سنجهز كل شيء لنفي التنين الأحمر. سأستدعيك حالما نكون مستعدين 
+Idź do Handlarki Różności. 	اذهب إلى تاجرة الأغراض المتنوعة. 
+Idź do Handlarki Różnościami. 	اذهب إلى تاجرة الأغراض المتنوعة. 
+Idź do Handlarza Bronią 	اذهب إلى تاجر الأسلحة 
+Idź do Uriela, ma dla Ciebie zadanie.	اذهب إلى أوريل، لديه مهمة لك.
+Im lepiej rozumiesz recepturę, tym lepszą miksturę będziesz mógł wytworzyć. Zapoznaj się z przepisem i spróbuj wytworzyć Fioletową Miksturę. Wytwarzając miksturę musisz ją gdzieś przechować, dlatego będziesz potrzebować jeszcze Pustą Butelkę. Ta mała butelka będzie wystarczająca do wytworzenia tej mikstury. Trzymaj.	كلما فهمت الوصفة أفضل، صنعت إكسيراً أفضل. اطلع على الوصفة وحاول صنع الإكسير البنفسجي. عند صنع الإكسير عليك أن تحفظه في مكان ما، لذلك ستحتاج أيضاً إلى زجاجة فارغة. هذه الزجاجة الصغيرة تكفي لصنع هذا الإكسير. تفضل.
+Imha (M3)	إمها (M3)
+Informacja	معلومة
+Informacja: Handlarka Różności sprzedaje mikstury[ENTER]regeneracyjne oraz inne przedmioty, które w[ENTER]przyszłości mogą Ci się przydać. Nie zaszkodzi[ENTER]zatem, zrobić na niej dobre wrażenie. A teraz[ENTER]idź. 	معلومة: تاجرة الأغراض المتنوعة تبيع إكسيرات[ENTER]الاستشفاء وأغراضاً أخرى قد تفيدك في[ENTER]المستقبل. لذلك لا بأس أن تترك لديها[ENTER]انطباعاً جيداً. والآن[ENTER]اذهب. 
+Istnieje %d%% szansa na pomyślne ulepszenie, w przypadku niepowodzenia poziom kilofa zostanie zredukowany o 1, a punkty wyzerowane. To co, ulepszamy?	هناك فرصة %d%% للتحسين الناجح، وفي حال الفشل سينخفض مستوى المعول بمقدار 1 وستُعاد النقاط إلى الصفر. إذن، هل نحسّن؟
+Istnieje na to sposób. Możemy stworzyć Oczyszczający Amulet Wód, który posiada magiczne właściwości oczyszczania skażonych wód i przywracania im naturalnej równowagi. Jednak do jego stworzenia potrzebujemy specjalnych składników.	هناك طريقة. يمكننا صنع تعويذة تطهير المياه، التي تملك خصائص سحرية لتطهير المياه الملوثة وإعادة توازنها الطبيعي. لكننا نحتاج إلى مكونات خاصة لصنعها.
+Itemy +9	أغراض +9
+Itemy +9 i KD+4	أغراض +9 وKD+4
+Ja Eigentlich wurden die Bannkreise aktiviert und die Entflammung hat auch stattgefunden und die Verbannung hatte begonnen aber der Rotdrache war so mächtig dass dies fehlgeschlagen ist Er sagte dass er Yamachun 6091 wiederbeleben wird und er die Versiegelung entfernen wird Aber er hat auch großen Schaden durch unseren Verbannungs Versuch erlitten 	نعم، في الواقع تم تفعيل دوائر النفي وحدث الإشعال وبدأ النفي، لكن التنين الأحمر كان قوياً جداً حتى فشل ذلك. قال إنه سيُحيي يامتشون (6091) وسيزيل الختم. لكنه تكبد أيضاً ضرراً كبيراً من محاولة النفي التي قمنا بها 
+Ja hier sind sie 	نعم، ها هي 
+Ja postaram się zbadać tak dużo jak to możliwe z[ENTER]tej stopionej brei. Nie będę mógł przebadać[ENTER]kolejnego Matowego Lodu aż do jutra.	نعم سأحاول فحص أكبر قدر ممكن من[ENTER]هذا الخليط الذائب. لن أتمكن من فحص[ENTER]جليد باهت آخر حتى الغد.
+Jako nagrodę otrzymasz od Biologa Chaegirab:	كمكافأة ستحصل من البيولوجي شايغراب على:
+Jednak będę potrzebował czasu, aby uratować[ENTER]przynajmniej parę stron, dlatego też kolejną[ENTER]Księgę będę w stanie zbadać dopiero jutro.	لكنني سأحتاج إلى وقت لإنقاذ[ENTER]بضع صفحات على الأقل، لذلك لن أتمكن من فحص[ENTER]الكتاب التالي إلا غداً.
+Jednak będę potrzebował trochę czasu na[ENTER]zanalizowanie go i dopiero jutro mogę przebadać[ENTER]kolejny Ząb. 	لكنني سأحتاج إلى بعض الوقت[ENTER]لتحليله، ولن أستطيع فحص[ENTER]السن التالي إلا غداً. 
+jest resetowany do minimalnej wartości. 	تُعاد إلى القيمة الدنيا. 
+Jest to fragment Smoczego Kamienia, bardzo[ENTER]rzadkiego i cennego kryształu o niebywałej mocy.[ENTER]Mówi się, że drzemie w nim dusza smoka. Ach,[ENTER]jakie to piękne![ENTER]Czujesz, jak przepełnia cię jego moc?[ENTER]Przynieś mi łącznie dziesięć takich fragmentów, a[ENTER]zespolę je w jeden kamień. 	هذه قطعة من حجر التنين، بلورة نادرة جداً[ENTER]وثمينة ذات قوة خارقة.[ENTER]يقال إن روح تنين تغفو فيها. آه،[ENTER]ما أجملها![ENTER]هل تشعر كيف تملؤك قوتها؟[ENTER]أحضر لي عشر قطع كهذه في المجموع،[ENTER]وسأجمعها في حجر واحد. 
+Jestem gotowy! 	أنا مستعد! 
+Jestem gotowy.	أنا مستعد.
+Jestem pod wrażeniem, jak daleko zaszedłeś. Widziałam wielu, którzy upadli znacznie wcześniej, ale ty masz w sobie coś wyjątkowego. Potencjał, którego nie widuje się często.	أنا معجبة بمدى ما وصلت إليه. رأيت كثيرين سقطوا في وقت أبكر بكثير، لكن فيك شيئاً مميزاً. إمكانات لا تُرى كثيراً.
+Jesteś chroniony przed Klątwą Małp.	أنت محمي من لعنة القردة.
+Jesteś gotów, by poznać tajniki zielarstwa. Zielarstwo to sztuka zbierania rzadkich i cennych roślin, które mogą być używane do tworzenia eliksirów, mikstur i innych przedmiotów. Jest to umiejętność wymagająca precyzji i wiedzy, ale przynosi wiele korzyści.	أنت مستعد لتعلم أسرار علم الأعشاب. علم الأعشاب هو فن جمع النباتات النادرة والثمينة التي يمكن استخدامها في صنع الإكسيرات والجرعات وأغراض أخرى. إنها مهارة تتطلب الدقة والمعرفة، لكنها تجلب فوائد كثيرة.
+Jesteś naszym wybawcą! Jestem ci dozgonnie[ENTER]wdzięczna. Proszę, to moje Yang. Zabierz,[ENTER]wprawdzie nie jest zbyt dużo, ale w pełni[ENTER]zasłużyłeś. 	أنت منقذنا! أنا ممتنة لك مدى الحياة.[ENTER]تفضل، هذا يانغي. خذه،[ENTER]صحيح أنه ليس كثيراً، لكنك تستحقه[ENTER]تماماً. 
+Jesteś pierwszym, który domaga się dostępu do[ENTER]Świątyni Smoka. Wpuszczę cię, o ile posiadasz[ENTER]wystarczającą ilość Krętych Kluczy. Na początku[ENTER]musisz jednak ustalić tajemną liczbę. W przeciągu[ENTER]następnych 5 minut możesz ją przekazać swoim[ENTER]kompanom, którzy wtedy też udzielę dostępu.[ENTER]Pamiętaj również, że moc Kluczy wystarczy jedynie[ENTER]na 60 minut. W przeciągu tego czasu musicie[ENTER]pokonać Smoka! 	أنت أول من يطالب بدخول معبد التنين.[ENTER]سأسمح لك بالدخول ما دمت تملك[ENTER]عدداً كافياً من المفاتيح الملتوية. لكن عليك في[ENTER]البداية تحديد الرقم السري. خلال[ENTER]الدقائق الخمس التالية يمكنك إبلاغه لرفاقك،[ENTER]وعندها سأسمح لهم بالدخول.[ENTER]تذكّر أيضاً أن قوة المفاتيح تكفي فقط[ENTER]لمدة 60 دقيقة. وخلال هذا الوقت عليكم[ENTER]هزيمة التنين! 
+Jesteś przemieniony.	لقد تحولت.
+Jesteś za daleko, podejdź bliżej.	أنت بعيد جداً، اقترب أكثر.
+Jesteśmy tak blisko celu – nie rezygnuj! Przynieś[ENTER]mi Skóry Mantykory! 	نحن قريبون جداً من الهدف - لا تستسلم! أحضر[ENTER]لي جلود المانتيكور! 
+Jeszcze troszkę 	قليلاً بعد 
+Jeśli chcesz wyposażyć swojego konia w juki, będę potrzebował od ciebie dwóch rzeczy:	إن أردت تجهيز حصانك بحقائب السرج، فسأحتاج منك إلى شيئين:
+Jeśli chcesz zabiorę cię bezpośrednio do jaskini[ENTER]Smoka. Daj mi teraz 	إن أردت آخذك مباشرة إلى كهف[ENTER]التنين. أعطني الآن 
+Jeśli kiedykolwiek będziesz potrzebował więcej Masek Sabaha, śmiało podejdź i kup je ode mnie. Każda z nich oferuje te same moce i ochronę przed klątwą w Świątyni Hwang.	إن احتجت يوماً إلى المزيد من أقنعة صباح، فتفضل واشترها مني. كل واحد منها يمنح القدرات نفسها والحماية من اللعنة في معبد هوانغ.
+Jeśli Min-Sun naprawdę potrzebuje tej księgi, to znaczy, że coś większego się dzieje. Pamiętaj o moich słowach, kiedy wrócisz do niej. Nie wszyscy, którzy oferują pomoc, mają na myśli twoje dobro.	إن كانت مين-سون تحتاج حقاً إلى هذا الكتاب، فهذا يعني أن أمراً أكبر يحدث. تذكّر كلماتي عندما تعود إليها. ليس كل من يعرض المساعدة يقصد مصلحتك.
+Jeśli pomożesz nam w tej sprawie, to otrzymasz[ENTER]drogocenną Księgę, która należała do[ENTER]mojego poległego towarzysza Mi-Songa. Za to[ENTER]musisz znacznie przerzedzić populację Tygrysów. 	إن ساعدتنا في هذا الأمر، فستحصل على[ENTER]كتاب ثمين كان ملكاً لرفيقي[ENTER]الراحل مي-سونغ. لقاء ذلك[ENTER]عليك أن تقلّص أعداد النمور كثيراً. 
+Jeżeli chcesz rady, udaj się z tą Księgą do Uriela, jeśli ktokolwiek miałby Ci pomóc to na pewno nie będzie to Min-Sun.	إن أردت نصيحة، فاذهب بهذا الكتاب إلى أوريل. إن كان أحد سيساعدك فلن تكون بالتأكيد مين-سون.
+Jeżeli masz odpowiednio dużo szczęścia będziesz mógl zawalczyć o wyłowienie ryby. Zobaczysz wtedy okno mini-gry. Gra aktywuje się po 3 sekundach, dlatego masz chwilę na przygotowanie się. Kiedy zostanie aktywowana, Twoim zdaniem jest utrzymanie ryby w zielonym polu. Kiedy klikasz spację, rybka zostanie pchnięta do góry.	إن كنت محظوظاً بما يكفي فستتمكن من خوض معركة لاصطياد السمكة. وسترى عندها نافذة لعبة مصغرة. تبدأ اللعبة بعد 3 ثوانٍ، فلديك لحظة للاستعداد. وعندما تبدأ، تكون مهمتك إبقاء السمكة داخل المنطقة الخضراء. عندما تضغط على المسافة، تُدفع السمكة إلى الأعلى.
+Jeżeli nie interesuje ciebie bieganie za kwiatkami, możesz je zdobyć na rynku od innych graczy, albo zdobyć zabijając potwory. Sam zdecyduj co będzie dla Ciebie lepsze!	إن لم يكن الركض وراء الزهور يهمك، فيمكنك الحصول عليها من السوق من لاعبين آخرين، أو الحصول عليها بقتل الوحوش. قرر بنفسك أيهما أفضل لك!
+Jeżeli przyniesiesz odrobinę Yang i pyłu, mogę dla Ciebie to zrobić. Daj mi miksturę, której efekt chcesz przedłużyć.	إن أحضرت قليلاً من اليانغ والغبار، فيمكنني فعل ذلك لك. أعطني الإكسير الذي تريد تمديد تأثيره.
+Juki Konne	حقائب سرج الحصان
+Juki Konne zostały poszerzone o dodatkowe miejsce.	تم توسيع حقائب سرج الحصان بخانة إضافية.
+Juki to specjalne sakwy, które możesz zamontować na swoim koniu. Dzięki nim będziesz mógł przenosić więcej przedmiotów w trakcie swoich podróży. Bez nich twój koń nie pokaże pełni swoich możliwości!	حقائب السرج هي أكياس خاصة يمكنك تركيبها على حصانك. بفضلها ستتمكن من حمل أغراض أكثر خلال رحلاتك. وبدونها لن يُظهر حصانك كامل إمكانياته!
+Jungrang (M3)	جونغرانغ (M3)
+Już nie potrzebuję tego starego, dziwacznego,[ENTER]trójkątnego przedmiotu. 	لم أعد بحاجة إلى هذا الغرض القديم الغريب[ENTER]المثلث. 
+Kamienie Metin zakłócają spokój pustyni, a ich moc przyciąga coraz groźniejsze stworzenia. Musimy je zniszczyć, aby ochronić naszą ziemię. Pokaż, że możesz stawić czoła tej sile.	حجارة الماتين تُقلق هدوء الصحراء، وقوتها تجذب مخلوقات أشد خطورة. يجب أن ندمرها لنحمي أرضنا. أرنا أنك قادر على مواجهة هذه القوة.
+Kamień ma wielką moc, którą muszę wykorzystać. To wszystko, co mogę powiedzieć. Proszę, zdobądź go dla mnie. Członkowie sekty są niebezpieczni i nie cofną się przed niczym, aby chronić to, co uważają za swoje. Nie rzucaj się w oczy i działaj ostrożnie.	للحجر قوة عظيمة يجب أن أستغلها. هذا كل ما أستطيع قوله. أرجوك احصل عليه من أجلي. أعضاء الطائفة خطرون ولن يتراجعوا عن أي شيء لحماية ما يعتبرونه ملكهم. لا تلفت الأنظار وتصرف بحذر.
+Kamień Tygrysa	حجر النمر
+Kapelusz nie jest zrobiony ze słomy tylko z[ENTER]włókien kokosowych. A one nie przydadzą mi się nanic. 	القبعة ليست مصنوعة من القش بل من[ENTER]ألياف جوز الهند. ولن تنفعني في شيء. 
+Każdy posiadacz Demonicznego Klucza może wejść do Wieży pomimo osiągnięcia standardowego limitu wejść.	كل من يملك مفتاح الشيطان يستطيع دخول البرج رغم بلوغ الحد المعتاد للدخول.
+Kehre mit dem Reinen Lumen zu Yak Hwan zurück 	عُد مع اللومن النقي إلى ياك هووان 
+Kiedy będziesz gotowy podejdź do zbiornika wodnego w Mieście Pierwszym, mocno się zamachnij i zarzuć wędkę. Teraz czekaj i bądź cierpliwy.	عندما تكون مستعداً، اقترب من المسطح المائي في المدينة الأولى، ولوّح بقوة وارمِ الصنارة. والآن انتظر وتحلَّ بالصبر.
+Kiedy zdobędziesz Esencję Natury i Esencję Wody, wróć do mnie. Wspólnie stworzymy amulet, który oczyści nasze wody i przywróci życie rybom. Powodzenia!	عندما تحصل على جوهر الطبيعة وجوهر الماء، عُد إليّ. سنصنع معاً تعويذة تطهر مياهنا وتعيد الحياة إلى الأسماك. حظاً سعيداً!
+Kiedy złapiesz rybę na przynęte zostanie to zakomunikowane poprzez chmurkę z ikoną ryby nad głową postaci. Kiedy chmurka zniknie musisz nacisnąć spacje.	عندما تمسك سمكة على الطُعم سيظهر ذلك بسحابة صغيرة عليها رمز سمكة فوق رأس الشخصية. وعندما تختفي السحابة عليك أن تضغط على المسافة.
+Klejnoty dla badań nad bronią 	جواهر لأبحاث الأسلحة 
+Klucz możesz kupić ode mnie. Cena klucza zmienia się codziennie o godz. 5:00.	يمكنك شراء المفتاح مني. سعر المفتاح يتغير يومياً في الساعة 5:00.
+Klucz zostanie zabrany przy wejściu do Wieży.	سيُؤخذ المفتاح عند دخول البرج.
+Klątwa Czerwonego Lasu I	لعنة الغابة الحمراء I
+Klątwa Czerwonego Lasu II	لعنة الغابة الحمراء II
+Klątwa Lasu Duchów	لعنة غابة الأرواح
+Klątwa Wieży Demonów przenika Twoje ciało,[ENTER]sprawiając, że stajesz się bardziej podatny na obrażenia.[ENTER]Opuszczaj to miejsce albo przygotuj się na ból i cierpienie! 	لعنة برج الشياطين تتغلغل في جسدك،[ENTER]وتجعلك أكثر عرضة للضرر.[ENTER]غادر هذا المكان أو استعد للألم والمعاناة! 
+Kogo my tu mamy? Ja właśnie złowiłem swoją pierwszą rybę od dawna! Dzięki Tobie nasze wody znowu są czyste. Może chcesz się dołączyć i pokaże Ci jak poprawnie łowić?	من لدينا هنا؟ لقد اصطدت للتو أول سمكة لي منذ زمن طويل! بفضلك أصبحت مياهنا نظيفة من جديد. ربما تريد الانضمام وسأريك كيف تصطاد بشكل صحيح؟
+Kompania Martwych I 	سرية الأموات I 
+Kompania Martwych II 	سرية الأموات II 
+Konnte Yon I Walker die Gravur lesen Oh ein Brief mit allen Informationen von ihm Sehr gut zeig her 	هل استطاع يوناي والكر قراءة النقش؟ آه، رسالة فيها كل المعلومات منه؟ جيد جداً، أرني إياها 
+Kowal potrzebuje rudę na wykucie nowej zbroi.[ENTER]Przynieś mu 100 Rud Miedzi, 100 Kawałków Pereł i[ENTER]100 sztuk Rudy Ebonitu. Materiały możesz zdobyć[ENTER]używając Kilofa i umiejętności górnictwa na całej[ENTER]mapie. Możesz również handlować z innymi graczami[ENTER]i kupić u nich rudę. 	الحداد يحتاج إلى خام لصنع درع جديد.[ENTER]أحضر له 100 خام نحاس و100 قطعة لؤلؤ و[ENTER]100 قطعة خام إيبونيت. يمكنك الحصول على المواد[ENTER]باستخدام المعول ومهارة التعدين في كل أنحاء[ENTER]الخريطة. يمكنك أيضاً التبادل مع اللاعبين الآخرين[ENTER]وشراء الخام منهم. 
+Koń jest już przywołany.	الحصان مستدعى بالفعل.
+Kraina Gigantów znajduje się pomiędzy górami, na[ENTER]skraju pustyni. Miejsce to jest zamieszkiwane[ENTER]przez Gigantów. Są oni nie tylko niesamowicie[ENTER]silni, ale również bardzo agresywni. Każdy z nich[ENTER]nosi przy sobie małe tabliczki... zastanawiam[ENTER]się, czy to właśnie one kryją sekret ich mocy. 	تقع أرض العمالقة بين الجبال، على[ENTER]حافة الصحراء. يسكن هذا المكان[ENTER]العمالقة. وهم ليسوا أقوياء بشكل مذهل[ENTER]فحسب، بل شديدو العدوانية أيضاً. كل واحد منهم[ENTER]يحمل معه ألواحاً صغيرة... أتساءل[ENTER]هل هي التي تخفي سر قوتهم. 
+Kronika Rzemieślników	سجل الحرفيين
+Kronika? To nie jest coś, co po prostu oddaje się każdemu, kto o nią poprosi. Skąd wiesz o tej księdze?	السجل؟ هذا ليس شيئاً يُعطى لكل من يطلبه. كيف عرفت بهذا الكتاب؟
+Królestwo możesz zmienić tylko raz na 4 dni. 	يمكنك تغيير المملكة مرة واحدة فقط كل 4 أيام. 
+Królewska Gwardia	الحرس الملكي
+Kto budzi Strażnika Lasu?	من يوقظ حارس الغابة؟
+Która Strzała nie występuje w MT2009 PLUS? 	أي سهم لا يوجد في MT2009 PLUS؟ 
+Która Tarcza nie występuje w MT2009 PLUS 	أي درع لا يوجد في MT2009 PLUS 
+Która umiejętność nie występuje w MT2009 PLUS? 	أي مهارة لا توجد في MT2009 PLUS؟ 
+Która ze wskazanych nie jest drugą wioską w[ENTER]MT2009 PLUS? 	أي مما يلي ليس القرية الثانية في[ENTER]MT2009 PLUS؟ 
+Która ze wskazanych nie jest pierwszą wioską w[ENTER]MT2009 PLUS? 	أي مما يلي ليس القرية الأولى في[ENTER]MT2009 PLUS؟ 
+Które Królestwo nie istnieje w MT2009 PLUS? 	أي مملكة غير موجودة في MT2009 PLUS؟ 
+Który kolor Konia jest niedostępny w MT2009 PLUS 	أي لون حصان غير متاح في MT2009 PLUS 
+Który kolor włosów jest niedostępny w MT2009 PLUS 	أي لون شعر غير متاح في MT2009 PLUS 
+Który Naszyjnik nie występuje w MT2009 PLUS 	أي قلادة لا توجد في MT2009 PLUS 
+Który Potwór nie występuje w MT2009 PLUS? 	أي وحش لا يوجد في MT2009 PLUS؟ 
+Który z wymienionych to teren nie neutralny w[ENTER]MT2009 PLUS? 	أي من المذكورات منطقة غير محايدة في[ENTER]MT2009 PLUS؟ 
+Któryś z graczy jest zajęty, nie możesz teraz zakończyć ślubu.	أحد اللاعبين مشغول، لا يمكنك إنهاء الزواج الآن.
+Kuahklo Dong	كواهكلو دونغ
+Kwiatek jest za trudny do zerwania. Spróbuj znów!	الزهرة يصعب قطفها كثيراً. حاول مرة أخرى!
+Las Duchów Lungsam	غابة أرواح لونغسام
+Lee Chung, komendant Wojowników Cieni, dowiedział[ENTER]się czegoś więcej o Czerwonym Kwarcu Piekieł. Aby[ENTER]go wyprodukować potrzeba trzech różnych[ENTER]substancji: Ziemię Wulkaniczną Doyyumhwaji,[ENTER]Płonącą Grzywę oraz Kamień Węgielny. Poluj na[ENTER]Płomienie, Ognistych Wojowników oraz Walczące[ENTER]Tygrysy w Ognistej Ziemi, aby zdobyć substancje.[ENTER]Następnie daj do uformowania 20 szt. Czerwonego[ENTER]Kwarcu Piekieł. Zanim jednak wyruszysz do walki,[ENTER]odszukaj Lee Chung. 	لي شونغ، قائد محاربي الظلال،[ENTER]عرف المزيد عن كوارتز الجحيم الأحمر.[ENTER]لصنعه يلزم ثلاث مواد مختلفة:[ENTER]تراب دويومهواجي البركاني، العرف المشتعل وحجر[ENTER]الأساس. اصطد اللهب ومحاربي النار[ENTER]والنمور المقاتلة في أرض النار[ENTER]للحصول على المواد. بعد ذلك سلّم[ENTER]20 قطعة من كوارتز الجحيم[ENTER]الأحمر ليُشكّل. لكن قبل أن تخرج[ENTER]للقتال، ابحث عن لي شونغ. 
+Liczba ta może się składać jedynie z cyfr. 	يمكن أن يتكون هذا الرقم من أرقام فقط. 
+Limit jest resetowany codziennie o godzinie 5:00.	يُعاد ضبط الحد يومياً في الساعة 5:00.
+Limit wejść 	حد الدخول 
+lipa	رديء
+List Gończy	رسالة المطلوب
+List Gończy:	رسالة المطلوب:
+Loch Pająków Poz. 2	برج العناكب المستوى 2
+Magiczny Pył 	الغبار السحري 
+Mają 8 nóg I 	لديها 8 أرجل I 
+Mają 8 nóg II 	لديها 8 أرجل II 
+Mają 8 nóg II unused 	لديها 8 أرجل II unused 
+Mają 8 nóg III 	لديها 8 أرجل III 
+Mam 10 sztuk Kwiatu Brzoskwini, tak jak prosił mnie Baek-Go, powinienem do niego pójść.	لدي 10 قطع من زهرة الخوخ، كما طلب مني بايك-غو، يجب أن أذهب إليه.
+Mam cie!	أمسكت بك!
+Mam Futro Tygrysa. 	لدي فروة النمر. 
+Mam Kwiaty Brzoskwini	لدي زهور الخوخ
+Mam obie esencje.	لدي الجوهرين.
+Mam Oczyszczający Amulet Wód, muszę teraz podejść pod dowolny zbiornik wodny i użyć amuletu.	لدي تعويذة تطهير المياه، يجب أن أقترب الآن من أي مسطح مائي وأستخدم التعويذة.
+Mam tu wszystko, co może ci być potrzebne - świeże składniki i najlepsze narzędzia, które ułatwią ci pracę.	لدي هنا كل ما قد تحتاج إليه - مكونات طازجة وأفضل الأدوات التي تسهّل عملك.
+Mam wszystkie przedmioty.	لدي جميع الأغراض.
+Mam wszystkie składniki.	لدي جميع المكونات.
+Mapa Zin-Sa-Gui otwiera drogę na następne piętro.[ENTER]Zniszcz kamienie Metin, aby ją odnaleźć. 	خريطة زين-سا-غوي تفتح الطريق إلى الطابق التالي.[ENTER]دمّر حجارة الماتين لتجدها. 
+Mapa Ślubna	خريطة الزواج
+Mapę znajdziesz jeszcze u %s.	ستجد الخريطة أيضاً لدى %s.
+Maska Sabaha?	قناع صباح؟
+Masz 5 minut, aby przekazać liczbę %s! 	لديك 5 دقائق لتمرير الرقم %s! 
+Masz mniej niż 5? Szkoda. Z tym nic nie mogę[ENTER]zrobić. Może następnym razem. 	لديك أقل من 5؟ يا للأسف. لا أستطيع فعل شيء[ENTER]حيال ذلك. ربما في المرة القادمة. 
+Masz na myśli tę Księgę? 	هل تقصد هذا الكتاب؟ 
+Masz przy sobie Eliksir Słońca lub Księżyca? Czy wiesz, że możesz je napełnić energią życia lub magii? Dzięki temu będą one mogły przez cały czas utrzymać Ciebie przy życiu, kiedy Ty będziesz walczyć z przeciwnikami! Przynieś trochę Czerwonych Mikstur lub Niebieskich Mikstur, aby wypełnić Eliksir ich mocą.	هل معك إكسير الشمس أو القمر؟ هل تعلم أنه يمكنك ملؤهما بطاقة الحياة أو السحر؟ بفضل ذلك سيتمكنان من إبقائك حياً طوال الوقت بينما تقاتل خصومك! أحضر بعض الإكسيرات الحمراء أو الزرقاء لتملأ الإكسير بقوتها.
+Masz specjalną Książkę Kucharskę? 	هل لديك كتاب طبخ خاص؟ 
+Masz wszystkie 2000 Grotów Strzał.[ENTER]Zanieś je Kapitanowi. 	لديك جميع رؤوس السهام الـ2000.[ENTER]خذها إلى القبطان. 
+Masz za mało Punktów Energii. Aby przywołać konia, potrzebujesz ich co najmniej %d. 	لديك نقاط طاقة قليلة جداً. لاستدعاء الحصان تحتاج إلى %d منها على الأقل. 
+Masz za wysoki poziom.	مستواك مرتفع جداً.
+Materiały do Kuli Polimorfii 	مواد كرة التحول 
+Materiały Rzemieślnicze	مواد الحرفة
+Małpa patrzy się na Ciebie i macha rękami. Może coś chce? Może jest głodna? Znajdź jej coś do jedzenia. Przynieś Jaskiniowy Grzyb.	القرد ينظر إليك ويلوّح بيديه. ربما يريد شيئاً؟ ربما هو جائع؟ ابحث له عن شيء يأكله. أحضر فطر الكهف.
+Meine Männer haben bereits bereits zwei Bannkreise aufgestellt Deine Aufgabe ist es nun sie zu entzünden Wirf den Bannbeutel auf die Kreise und sie werden sich entflammen Das wird die Verbannung des Rotdrachen vollziehen 	رجالي نصبوا بالفعل دائرتي نفي. مهمتك الآن هي إشعالهما. ارمِ كيس النفي على الدوائر فتشتعل. وهذا سيتمّ نفي التنين الأحمر 
+Mimo wszystko, zamierzam przebadać tę Notatkę.[ENTER]Może dowiem się chociaż kto ją podrobił. Nie będę[ENTER]w stanie przebadać kolejnych Notatek aż do jutra.	رغم كل شيء، سأفحص هذه الملاحظة.[ENTER]ربما أعرف على الأقل من زوّرها. لن أتمكن[ENTER]من فحص ملاحظات أخرى حتى الغد.
+Min-Sun ma swoje plany, a ci, którzy jej pomagają, często nie wiedzą, w co się pakują. Jej przysługi mogą cię wiele kosztować. Przekażę ci Kronikę, ale wiedz jedno – uważaj na nią. Ta księga jest potężna, ale wiedza, którą z niej czerpiesz, może okazać się równie niebezpieczna, jak twoi wrogowie.	لدى مين-سون خططها، ومن يساعدونها غالباً لا يعلمون في ماذا يقعون. خدماتها قد تكلفك الكثير. سأعطيك السجل، لكن اعلم أمراً واحداً - احذر منها. هذا الكتاب قوي، لكن المعرفة التي تستمدها منه قد تكون خطرة بقدر أعدائك.
+Min-Sun pomoże mi stworzyć potężną zbroję z Czarnej Stali, muszę najpierw zdobyć trzy przedmioty: Kronikę Rzemieślników od Płatnerza z Wieży Demonów, Korzeń z głębi Czerwonego Lasu oraz Płomień Potępionych, który zdobędziesz od potężnych istot w Piekle – Płomiennego Egzekutora i Piekielnego Żarłacza Dusz.	ستساعدني مين-سون في صنع درع قوي من الفولاذ الأسود، يجب أن أحصل أولاً على ثلاثة أغراض: سجل الحرفيين من صانع الدروع في برج الشياطين، وجذر من أعماق الغابة الحمراء، ولهب الملعونين الذي ستحصل عليه من كائنات قوية في الجحيم - جلاد اللهب وملتهم أرواح الجحيم.
+Min-Sun z Głuchej Przełęczy wysłała mnie po nią.	أرسلتني مين-سون من الممر الأصم لأجلها.
+Min-Sun, mówisz? Ty naprawdę z nią współpracujesz?	مين-سون، تقول؟ هل تتعاون معها حقاً؟
+Misja %d zakończona. 	اكتملت المهمة %d. 
+Misja dostarczenia skrzyni zakończyła się sukcesem! Teraz, by zakończyć swoje zadanie, musisz wrócić do M1 i spotkać się z dozorcą, który czeka na Ciebie, aby osobiście podziękować za Twoje wysiłki i oddanie. To czas, by odebrać zasłużoną nagrodę, którą dozorca przygotował specjalnie dla Ciebie jako wyraz wdzięczności.	نجحت مهمة توصيل الصندوق! والآن، لإنهاء مهمتك، عليك العودة إلى M1 ومقابلة الحارس الذي ينتظرك ليشكرك شخصياً على جهودك وإخلاصك. حان وقت استلام المكافأة التي يستحقها، والتي أعدّها لك الحارس خصيصاً تعبيراً عن امتنانه.
+Misja została przyjęta. Zabij %sx %s!	تم قبول المهمة. اقتل %sx %s!
+Misja została wykonana, możesz odebrać nagrodę.	تمت المهمة، يمكنك استلام المكافأة.
+Misje możesz wykonać raz dziennie.	يمكنك تنفيذ المهام مرة واحدة يومياً.
+Mit dieser Magmasuspension werden wir den Rotdrachen verbannen können Yak Hwan wird dich dann später über das genaue Prozedere aufklären Bitte beschaffe mir nun 100 Flaschen Dok Wasser Ich mache hier so lange weiter 	بهذا المعلّق من الصهارة سنتمكن من نفي التنين الأحمر. وسيشرح لك ياك هووان لاحقاً الإجراء بالتفصيل. أرجوك أحضر لي الآن 100 زجاجة من ماء دوك. سأواصل العمل هنا في هذه الأثناء 
+Mogę dać ci trochę skóry.[ENTER]Ale nic na tym świecie nie jest za darmo.[ENTER]Co powiesz na wymianę? Dostaniesz ode mnie trochę[ENTER]skóry, jeśli dostarczysz mi żółć z niedźwiedzi.[ENTER]Często potrzebuję żółci do gotowania moich[ENTER]ulubionych smakołyków.[ENTER]Jeśli nie chcesz mi pomóc, no cóż, jakoś sobie[ENTER]sam poradzę. 	يمكنني أن أعطيك بعض الجلد.[ENTER]لكن لا شيء في هذا العالم مجاني.[ENTER]ما رأيك بمقايضة؟ ستحصل مني على بعض[ENTER]الجلد إذا أحضرت لي مرارة الدببة.[ENTER]كثيراً ما أحتاج إلى المرارة لطبخ[ENTER]أطباقي المفضلة.[ENTER]إن لم ترد مساعدتي، فحسناً، سأتدبر أمري[ENTER]بنفسي. 
+Mogę prosić Cię o przysługę? Jak wiesz jestem[ENTER]zdrajcą, a jako zdrajca ciężko teraz wyżyć.[ENTER]Kiedyś żyłem bardzo dostatnio, ale teraz jest[ENTER]dokładnie na odwrót... Od tamtej pory zawsze[ENTER]uciekam i nie mogę odpocząć. A dodatkowo mam[ENTER]kontakt z dużą ilością chorób. 	هل أستطيع أن أطلب منك معروفاً؟ كما تعلم أنا[ENTER]خائن، وعلى الخائن يصعب العيش الآن.[ENTER]كنت أعيش يوماً في رخاء كبير، لكن الآن[ENTER]الأمر على العكس تماماً... ومنذ ذلك الحين[ENTER]وأنا أهرب دائماً ولا أستطيع الراحة. وفوق ذلك[ENTER]أتعرض لكثير من الأمراض. 
+Mogę wynająć Ci konia, jednak koń musi odpocząć po ostatniej jeździe.. Wystarczy mu godzina odpoczynku. 	يمكنني أن أؤجر لك حصاناً، لكن الحصان يجب أن يرتاح بعد آخر ركوب.. تكفيه ساعة من الراحة. 
+Możesz dzisiaj wejść jeszcze %d razy (używasz klucza).	يمكنك الدخول اليوم %d مرة أخرى (باستخدام المفتاح).
+Możesz dzisiaj wejść jeszcze %d razy.	يمكنك الدخول اليوم %d مرة أخرى.
+Możesz go zdobyć z ogrów w Krainie Gigantów. 	يمكنك الحصول عليه من الغيلان في أرض العمالقة. 
+Możesz posiadać maksymalnie %d aktywne efekty z tej grupy.	يمكنك امتلاك %d تأثيرات نشطة كحد أقصى من هذه المجموعة.
+Możesz zwiększyć szansę na pomyślne przywołanie poprzez trening swoich umiejętności. 	يمكنك زيادة فرصة الاستدعاء الناجح بتدريب مهاراتك. 
+Mrok i światło są tylko stronami tej samej monety. Czy jesteś gotów stanąć twarzą w twarz z tym, co skrywa się w cieniu twojej duszy? Chciałabym cię zaprosić do miejsca, które istnieje poza granicami naszego świata. To labirynt, w którym twoja odwaga, spryt i siła zostaną poddane próbie. Czy odważysz się wkroczyć na tę ścieżkę i stawić czoła wyzwaniom, które cię tam czekają?	الظلام والنور وجهان لعملة واحدة. هل أنت مستعد لمواجهة ما يختبئ في ظل روحك؟ أود أن أدعوك إلى مكان يوجد خارج حدود عالمنا. إنها متاهة ستُختبر فيها شجاعتك وذكاؤك وقوتك. هل تجرؤ على دخول هذا الطريق ومواجهة التحديات التي تنتظرك هناك؟
+Musisz mieć większy lub równy poziom od wybranego.	يجب أن يكون مستواك مساوياً للمستوى المختار أو أعلى منه.
+Musisz odczekać %s do następnego odbioru.	عليك الانتظار %s حتى الاستلام التالي.
+Musisz polować na: %s	عليك اصطياد: %s
+Musisz posiadać przynajmniej %d poziom, aby uczyć się tego przepisu..	يجب أن يكون مستواك %d على الأقل لتتعلم هذه الوصفة..
+Musisz stać obok zbiornika wodnego.	يجب أن تقف بجانب مسطح مائي.
+Musisz zebrać jeszcze %s szt. następujących[ENTER]materiałów: 	عليك أن تجمع %s قطعة أخرى من المواد[ENTER]التالية: 
+Muszę zdobyć Kamień Tygrysa, który jest w posiadaniu członków sekty niedaleko wejścia do Świątyni Hwang. Jest mi on potrzebny... aby spełnić moje cele. Nie mogę zdradzić więcej na ten moment, ale uwierz mi, jest to kluczowe.	يجب أن أحصل على حجر النمر الذي يملكه أعضاء الطائفة بالقرب من مدخل معبد هوانغ. أحتاج إليه... لتحقيق أهدافي. لا أستطيع إفشاء المزيد في الوقت الحالي، لكن صدقني، إنه أمر حاسم.
+Mądry Uriel uważa, że czwarta Strona może zostać[ENTER]odnaleziona w Lochu Małp Jungsun Dong na Pustyni[ENTER]Yongbi. Są tam dwa pomniki. Prawdopodobnie[ENTER]czwarta Strona znajduje się przy jednym z nich.[ENTER]Udaj się na Pustynię Yongbi i poszukaj pomników w[ENTER]Jungsun Dong. 	يرى أوريل الحكيم أن الصفحة الرابعة يمكن[ENTER]العثور عليها في برج القردة جونغسون دونغ في صحراء[ENTER]يونغبي. هناك نصبان تذكاريان. على الأرجح[ENTER]أن الصفحة الرابعة عند أحدهما.[ENTER]اذهب إلى صحراء يونغبي وابحث عن النصب في[ENTER]جونغسون دونغ. 
+Na %d wytworzeń %d zakończyło się pomyślnie.	من أصل %d محاولة صنع نجحت %d.
+Na ciele znalezionym w Dolinie Seungryong,[ENTER]znajdował się Amulet, na którym jest[ENTER]wygrawerowane imię Mirine. Idź do Mirine i daj[ENTER]jej znaleziony Jadeitowy Naszyjnik+2 i Amulet. 	على الجثة التي وُجدت في وادي سيونغريونغ،[ENTER]كانت هناك تعويذة نُقش عليها[ENTER]اسم ميريني. اذهب إلى ميريني وأعطها[ENTER]قلادة اليشب+2 التي وجدتها والتعويذة. 
+Na dzisiaj już wystarczy. Więcej niż dziesięć Cor[ENTER]Draconis na dzień jest ponad moje siły.[ENTER]Jestem wycieńczony i muszę trochę odpocząć.[ENTER]Przyjdź ponownie jutro. 	يكفي لهذا اليوم. أكثر من عشر قطع من كور[ENTER]دراكونيس في اليوم فوق طاقتي.[ENTER]أنا منهك وأحتاج إلى بعض الراحة.[ENTER]عُد غداً. 
+Na obecnym poziomie otrzymasz %s Yang. Możesz je odbierać co 1 dzień (wyjątek etap4).	عند مستواك الحالي ستحصل على %s يانغ. يمكنك استلامها كل يوم (باستثناء المرحلة 4).
+Na pewno podexpić Cię do %d poziomu?	هل أنت متأكد أنني سأرفع مستواك إلى المستوى %d؟
+Na polowanie![ENTER]Upolowanie Pół-Boga niedźwiedzia Bera to[ENTER]najlepsza możliwość zdobycia Łapy Niedźwiedzia. 	إلى الصيد![ENTER]اصطياد نصف إله الدببة بير هو[ENTER]أفضل فرصة للحصول على مخلب الدب. 
+Na przejście labiryntu masz 10 minut.	لديك 10 دقائق لاجتياز المتاهة.
+Na razie przebadam ten. Do jutra nie będę mógł[ENTER]zająć się kolejnym Konarem Zelkova.	سأفحص هذا الآن. حتى الغد لن أتمكن من[ENTER]التعامل مع غصن زلكوفا آخر.
+Naara, pradawna Strażniczka Lasu Duchów, chroni tajemnice tego miejsca i utrzymuje klątwę przy życiu. Jej moc jest ogromna, a obecność przytłaczająca. Aby ostatecznie uwolnić las od mroku, musisz pokonać Naarę i zakończyć jej panowanie nad tą przeklętą krainą.	نارا، حارسة غابة الأرواح القديمة، تحمي أسرار هذا المكان وتُبقي اللعنة حية. قوتها هائلة وحضورها طاغٍ. لتحرير الغابة من الظلام نهائياً، عليك هزيمة نارا وإنهاء حكمها لهذه الأرض الملعونة.
+Nabira, były członek sekty ezoteryków, jest teraz poszukiwany i ukrywa się przed swoimi dawnymi współtowarzyszami. Nabira wyraził swoje zaniepokojenie listem gończym i poprosił o pomoc w zdobyciu Kamienia Tygrysa. Stwierdził, że kamień ten jest niezbędny do spełnienia jego tajemniczych celów, które na razie pozostają nieujawnione. Kamień Tygrysa znajduje się w posiadaniu członków sekty ezoteryków, niedaleko wejścia do Świątyni Hwang.	نابيرا، عضو سابق في طائفة الباطنيين، مطلوب الآن ويختبئ من رفاقه السابقين. أعرب نابيرا عن قلقه من رسالة المطلوب وطلب المساعدة في الحصول على حجر النمر. وذكر أن هذا الحجر ضروري لتحقيق أهدافه الغامضة التي لا تزال سرية حالياً. حجر النمر بحوزة أعضاء طائفة الباطنيين، بالقرب من مدخل معبد هوانغ.
+Nadano EQ.	تم منح العتاد.
+Nagroda za ukończoną misję:	مكافأة إتمام المهمة:
+Najtrudniejszy do zdobycia będzie Płomień Potępionych. Tego ognia nie znajdziesz na powierzchni tego świata. Musisz zejść do Piekła, gdzie spotkasz istoty o mrocznej potędze – Płomiennego Egzekutora oraz Piekielnego Żarłacza Dusz. Każdy z nich nosi w sobie fragment piekielnej mocy, uwięzionej w skamieniałym płomieniu. Zdobycie tego nie będzie łatwe, ale wiem, że jesteś w stanie to zrobić.	أصعب ما سيُحصَّل هو لهب الملعونين. لن تجد هذه النار على سطح هذا العالم. عليك النزول إلى الجحيم حيث ستلتقي بكائنات ذات قوة مظلمة - جلاد اللهب وملتهم أرواح الجحيم. كل منهما يحمل في داخله جزءاً من قوة الجحيم المسجونة في لهب متحجر. لن يكون الحصول عليه سهلاً، لكنني أعلم أنك قادر على ذلك.
+Następna zmiana za: %s.	التغيير التالي بعد: %s.
+Następne ulepszenie u Kowala będzie posiadać bonus.	التحسين التالي عند الحداد سيحمل مكافأة.
+Następną skrzynie możesz otworzyć za %s.	يمكنك فتح الصندوق التالي بعد %s.
+Nasze zapasy zaczynają się kurczyć, a potrzebujemy konkretnych przedmiotów, by przetrwać w trudnych warunkach pustyni. Jeśli naprawdę chcesz nam pomóc, przynieś, czego potrzebujemy. Twoje wsparcie będzie niezapomniane.	مخزوننا بدأ يتناقص، ونحتاج إلى أغراض محددة لنبقى على قيد الحياة في ظروف الصحراء القاسية. إن كنت تريد مساعدتنا حقاً، فأحضر ما نحتاج إليه. دعمك لن يُنسى.
+Naszej armii brakuje strzał. Zabij Zarażonych[ENTER]Łuczników na górze Sohan i pozbieraj ich Groty[ENTER]Strzał dla Kapitana. 2000 sztuk powinno[ENTER]wystarczyć. 	جيشنا ينقصه السهام. اقتل الرماة المصابين[ENTER]على جبل سوهان واجمع رؤوس سهامهم[ENTER]للقبطان. 2000 قطعة[ENTER]ينبغي أن تكفي. 
+Neutralny	محايد
+Niczego nie można porównać do Doyyumhwaji. 	لا شيء يُقارن بدويومهواجي. 
+Nie dziękuję, zatrzymam je! 	لا شكراً، سأحتفظ بها! 
+Nie idź prosto do Min-Sun. Zanim się zaangażujesz, porozmawiaj z Urielem. Ta zbroja może być dla ciebie wielką mocą... albo klątwą, jeśli nie będziesz wiedział, z czym masz do czynienia.	لا تذهب مباشرة إلى مين-سون. قبل أن تتورط، تحدث مع أوريل. قد يكون هذا الدرع قوة عظيمة لك... أو لعنة إن لم تعرف ما تتعامل معه.
+Nie jesteś pierwszym, który domaga się przejścia.[ENTER]Podaj mi tajemną liczbę, w przeciwnym przypadku[ENTER]nie mogę cię wpuścić! 	لست أول من يطالب بالعبور.[ENTER]أعطني الرقم السري، وإلا[ENTER]فلا أستطيع السماح لك بالدخول! 
+Nie jesteś sam. Przygoda, którą mam dla ciebie, wymaga odosobnienia. Powinieneś stawić czoła temu wyzwaniu sam, bez żadnej pomocy. Wróć do mnie, gdy będziesz gotów kontynuować samotnie.	أنت لست وحدك. المغامرة التي أعدّها لك تتطلب العزلة. عليك مواجهة هذا التحدي وحدك، دون أي مساعدة. عُد إليّ عندما تكون مستعداً للمتابعة منفرداً.
+Nie mam czasu...	ليس لدي وقت...
+Nie masz co robić?	ألا تجد ما تفعله؟
+Nie masz dość siły, by zerwać kwiat. Próbuj dalej!	لا تملك قوة كافية لقطف الزهرة. واصل المحاولة!
+Nie masz wystarczającej ilości próbek. Przynieś mi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa 	لا تملك عدداً كافياً من العينات. أحضر لي 5 فرو من الذئب الملعون، و5 جلود من الدب الملعون، و5 جلود من النمر الملعون 
+Nie masz wystarczającej ilości próbek. Przynieś mi:[ENTER]5 futr przeklętego wilka,[ENTER]5 skur przeklętego niedźwiedzia,[ENTER]5 skur przeklętego tygrysa 	لا تملك عدداً كافياً من العينات. أحضر لي:[ENTER]5 فرو من الذئب الملعون،[ENTER]5 جلود من الدب الملعون،[ENTER]5 جلود من النمر الملعون 
+Nie możesz dzisiaj wejść do Wieży Demonów. Wróć jutro (reset codziennie o godz. 5:00).	لا يمكنك دخول برج الشياطين اليوم. عُد غداً (إعادة الضبط يومياً في الساعة 5:00).
+Nie możesz kontynuować jeżeli inne okno jest otwarte.	لا يمكنك المتابعة وهناك نافذة أخرى مفتوحة.
+Nie możesz otworzyć skrzyni konno.	لا يمكنك فتح الصندوق وأنت على الحصان.
+Nie możesz przedłużyć tej mikstury.	لا يمكنك تمديد هذا الإكسير.
+Nie możesz rozpocząć misji będąc na koniu.	لا يمكنك بدء المهمة وأنت على الحصان.
+Nie możesz rozwiązać gildii kiedy jest w trakcie wojny.	لا يمكنك حل النقابة أثناء الحرب.
+Nie możesz teraz tego zrobić. Odczekaj.	لا يمكنك فعل ذلك الآن. انتظر.
+Nie możesz usunąć tego przedmiotu.	لا يمكنك حذف هذا الغرض.
+Nie możesz użyc przepustki kiedy benefity premium są aktywne.	لا يمكنك استخدام التصريح أثناء تفعيل مزايا الاشتراك المميز.
+Nie możesz w tym momencie usunąć przedmiotu.	لا يمكنك حذف الغرض في هذه اللحظة.
+Nie możesz wejść na wojne siedząc na koniu.	لا يمكنك دخول الحرب وأنت على الحصان.
+Nie możesz zbierać roślin konno.	لا يمكنك جمع النباتات وأنت على الحصان.
+Nie możesz zmienić Królestwa, ponieważ jesteś[ENTER]członkiem grupy. 	لا يمكنك تغيير المملكة لأنك[ENTER]عضو في مجموعة. 
+Nie podexpiam do tyłu.	لن أرفع مستواك إلى الخلف.
+Nie posiadasz %s Yang. 	لا تملك %s يانغ. 
+Nie posiadasz wymaganych przedmiotów.	لا تملك الأغراض المطلوبة.
+Nie posiadasz wystarczającej ilości Magicznego Pyłu.	لا تملك كمية كافية من الغبار السحري.
+Nie przewal na głupoty!	لا تضيّع وقتي في التفاهات!
+Nie spodziewałem się, że sięgną tak daleko. To oznacza tylko jedno – są mi na tropie, a to stawia nas obu w niebezpieczeństwie. Muszę działać szybko i nie mogę tego zrobić sam.	لم أتوقع أن يصلوا إلى هذا الحد. هذا يعني شيئاً واحداً - إنهم على أثري، وهذا يضعنا كلينا في خطر. يجب أن أتصرف بسرعة ولا أستطيع فعل ذلك وحدي.
+Nie tak chyżo. Potrzebuję dziesięciu odłamków,[ENTER]aby połączyć je w Smoczy Kamień.[ENTER]Kontynuuj poszukiwania! 	ليس بهذه السرعة. أحتاج إلى عشر شظايا[ENTER]لأجمعها في حجر التنين.[ENTER]واصل البحث! 
+Nie udało ci się zebrać potrzebnych materiałów w[ENTER]wyznaczonym czasie. 	لم تنجح في جمع المواد المطلوبة في[ENTER]الوقت المحدد. 
+Nie udało się otworzyć skrzyni..	فشل فتح الصندوق..
+Nie udało się zebrać rośliny.	فشل جمع النبتة.
+Nie udało się zerwać kwiatka. Spróbuj ponownie!	فشل قطف الزهرة. حاول مرة أخرى!
+Nie udało się! Powinienem uderzać mocniej, to twardy kamień!	فشلت! كان عليّ أن أضرب أقوى، إنه حجر صلب!
+Nie wiem, zastanowie się 	لا أعلم، سأفكر في الأمر 
+Nie znalazłem skilla, który mógłbym ustawić na G1.	لم أجد مهارة يمكنني ضبطها على G1.
+Nie znalazłem skilla, który mógłbym ustawić na P.	لم أجد مهارة يمكنني ضبطها على P.
+Nie znam cię i nie mam czasu na rozprawianie z losowymi podróżnikami. Znikaj z moich oczu, zanim nie przyciągniesz tutaj prawdziwych kłopotów.	لا أعرفك وليس لدي وقت للحديث مع مسافرين عشوائيين. اختفِ عن ناظري قبل أن تجلب إلى هنا متاعب حقيقية.
+Nie, to będzie dla mnie zbyt męczące. 	لا، سيكون هذا مرهقاً جداً لي. 
+Nie, wolę nie ryzykować...	لا، أفضل ألا أخاطر...
+Nie, zostaliśmy zmyleni przez sobowtóra.[ENTER]Prawdziwa kapłanka mogła w spokoju przygotować[ENTER]wskrzeszanie zmarłych. Ale udało mi się znaleźć[ENTER]ten dokument. 	لا، لقد ضللنا بشبيهٍ لها.[ENTER]الكاهنة الحقيقية استطاعت أن تحضّر بهدوء[ENTER]لإحياء الموتى. لكنني تمكنت من العثور على[ENTER]هذه الوثيقة. 
+Niebieski Smok nadal żyje! 	التنين الأزرق لا يزال حياً! 
+Niebieski Smok powrócił! 	التنين الأزرق عاد! 
+Niech no zerknę... 10 Wątrób Tygrysów i Zioła[ENTER]Lecznicze, wszystko się zgadza. Dziękuję Ci[ENTER]bardzo! Proszę, zasłużyłeś sobie na ten Ozdobny[ENTER]Diament. Na razie! 	دعني أنظر... 10 أكباد نمور والعشبة[ENTER]الطبية، كل شيء صحيح. شكراً لك[ENTER]جزيلاً! تفضل، لقد استحققت هذا الألماس[ENTER]الزخرفي. إلى اللقاء! 
+Nieczęsto widzę tu śmiałków, którzy docierają aż na to piętro. Co cię tu sprowadza?	نادراً ما أرى هنا مغامرين يصلون إلى هذا الطابق. ما الذي أتى بك؟
+Niepowodzenie! Kwiat nadal rośnie w ziemi.	فشل! الزهرة لا تزال في الأرض.
+Niestety Loch został już zamknięty.	للأسف أُغلقت الزنزانة بالفعل.
+Niestety nie udało mi się ulepszyć Twojej wędki, ale na szczęście jakość też nie uległa pogorszeniu. Może następnym razem będziemy mieli więcej szczęścia.	للأسف لم أنجح في تحسين صنارتك، لكن لحسن الحظ لم تتراجع جودتها أيضاً. ربما نكون أكثر حظاً في المرة القادمة.
+Niestety, misja nie powiodła się. Skrzynia z cennymi artefaktami została przejęta przez gang Czarnego Wiatru. Twoja odwaga jest godna podziwu, lecz tym razem nie udało się zabezpieczyć przesyłki w wyznaczonym czasie.	للأسف، فشلت المهمة. الصندوق ذو القطع الأثرية الثمينة استولت عليه عصابة الريح السوداء. شجاعتك تستحق الإعجاب، لكن هذه المرة لم تنجح في تأمين الشحنة في الوقت المحدد.
+Niestety, nie stać cię na moje usługi.[ENTER]Moja stawka to 150 000 Yang. 	للأسف، لا تستطيع تحمل تكلفة خدماتي.[ENTER]أجري هو 150 000 يانغ. 
+Niestety, nie zajmuję się ulepszaniem noży do zielarstwa. Słyszałem jednak, że zielarz w drugim mieście, Yu-Hwan, zna się na tym doskonale. Powinieneś go odwiedzić, na pewno Ci pomoże.	للأسف، لا أعمل في تحسين سكاكين الأعشاب. لكنني سمعت أن عشّاب المدينة الثانية، يو-هوان، بارع في ذلك. يجدر بك زيارته، وسيساعدك بالتأكيد.
+Nigdy nie zaszedłem głęboko do Lochu Małp i nie[ENTER]wiem jak on wygląda. Potrzebuję twojej pomocy.[ENTER]Słyszałem od kilku osób, że jesteś bardzo[ENTER]utalentowaną osobą. Dlatego proszę właśnie Ciebie[ENTER]o tę przysługę. Nie mogę iść do rodziny bez tego[ENTER]Łuku. 	لم أتعمق يوماً في برج القردة ولا[ENTER]أعرف كيف يبدو. أحتاج إلى مساعدتك.[ENTER]سمعت من عدة أشخاص أنك شخص[ENTER]موهوب جداً. لذلك أطلب منك أنت هذا[ENTER]المعروف. لا أستطيع الذهاب إلى عائلتي بدون هذا[ENTER]القوس. 
+No cóż, Nóż jest świetnej jakości, ale dlaczego z nim do mnie przychodzisz? Nie nadaje się on do ulepszenia. Wróć kiedy więcej potrenujesz.	حسناً، السكين ذو جودة ممتازة، لكن لماذا تأتي به إليّ؟ إنه لا يصلح للتحسين. عُد عندما تتدرب أكثر.
+Normalny Loch Małp Jungsun Dong	برج القردة العادي جونغسون دونغ
+Nożyk jest gotowy do próby ulepszenia, idź do pobliskiego Zielarza!	السكين جاهز لمحاولة التحسين، اذهب إلى العشّاب القريب!
+Nożyk Zielarza został ulepszony o 1 punkt (%d/%d).	تم تحسين سكين العشّاب بنقطة واحدة (%d/%d).
+NPC Testowego znajdziesz w każdym M1 w środku miasta.	ستجد شخصية الاختبار في كل M1 وسط المدينة.
+Nun benötige ich noch ein geeignetes Gefäß für den Verbannungszauber Die Flügelhaut Martyaxwars Häuptling der Mantikore sollte uns gute Dienste leisten Beschaffe fünf Stücke 	أحتاج الآن إلى وعاء مناسب لتعويذة النفي. جلد جناح مارتياكسوار، زعيم المانتيكور، ينبغي أن يخدمنا جيداً. أحضر خمس قطع 
+Nun habe ich alles beisammen und kann den Verbannungszauber herstellen 	الآن جمعت كل شيء ويمكنني تحضير تعويذة النفي 
+O ile chcesz przedłużyc efekt mikstury?	بكم تريد تمديد تأثير الإكسير؟
+O ile mi wiadomo zioło te rośnie jedynie w[ENTER]Sangsun Dong. Ścinane jest zawsze dla Lorda Małp,[ENTER]który je bardzo chętnie je. Będziesz go musiał[ENTER]zabić, aby uzyskać te zioło.[ENTER]Jeśli mi je przyniesiesz, przygotuję Ci z niego[ENTER]odpowiednie lekarstwo. 	على حد علمي، هذه العشبة تنمو فقط في[ENTER]سانغسون دونغ. تُقطع دائماً من أجل سيد القردة،[ENTER]الذي يحب أكلها كثيراً. ستضطر إلى[ENTER]قتله للحصول على هذه العشبة.[ENTER]إن أحضرتها لي، فسأحضّر لك منها[ENTER]الدواء المناسب. 
+O posiadłościach wiejskich I 	عن الضياع الريفية I 
+O posiadłościach wiejskich II 	عن الضياع الريفية II 
+Obecne raty doświadczenia: %d%%	معدلات الخبرة الحالية: %d%%
+Obecnie aktywny jest silniejszy lub ten sam efekt.	هناك تأثير أقوى أو مماثل نشط حالياً.
+obecnie ma minimalną wartość. 	قيمته حالياً هي الدنيا. 
+Obrona +120 	الدفاع +120 
+Obrona +140 	الدفاع +140 
+Obrona Pustynnych Szlaków	دفاع دروب الصحراء
+Och, udało ci się zdobyć małpie Zioło. Wspaniale![ENTER]Mam nadzieję, że dzięki niemu uda nam się pokonać[ENTER]tę tajemniczą chorobę! Zaczekaj chwilę, zaraz[ENTER]sporządzę lekarstwo... 	آه، لقد نجحت في الحصول على عشبة القرد. رائع![ENTER]آمل أن نتمكن بفضلها من هزيمة[ENTER]هذا المرض الغامض! انتظر لحظة، سأحضّر[ENTER]الدواء حالاً... 
+Oczyszczenie Doliny	تطهير الوادي
+Odbierz Dzikim Generałom ukochany Złoty Topór[ENTER]Deokbae. 	انتزع من الجنرالات الوحشيين فأسهم الذهبية[ENTER]المحبوبة ديوكباي. 
+Odblokowano 5 miejsc w sklepiku osobistym.	تم فتح 5 خانات في متجرك الشخصي.
+Odblokowałeś już wszystkie możliwe miejsca w sklepiku.	لقد فتحت بالفعل جميع الخانات الممكنة في المتجر.
+Odczekaj 10 sekund po zakończeniu handlu.	انتظر 10 ثوانٍ بعد انتهاء التبادل.
+Odczekaj chwilę przed ponownym otwarciem okna.	انتظر قليلاً قبل فتح النافذة مرة أخرى.
+Odebrałeś już EQ.	لقد استلمت العتاد بالفعل.
+Odmawiając, wybierasz bezpieczną drogę, ale czy na pewno jest ona wolna od ryzyka? Każdy krok wstecz to opuszczenie szansy na odkrycie, co mogłoby zmienić twój los. Wyzwanie, którego unikasz, nie jest niczym innym niż odbiciem twoich własnych lęków. Czy naprawdę chcesz żyć w cieniu tego, co mogłeś przezwyciężyć?	برفضك تختار الطريق الآمن، لكن هل هو حقاً خالٍ من المخاطر؟ كل خطوة إلى الوراء هي تفويت لفرصة اكتشاف ما قد يغيّر مصيرك. التحدي الذي تتجنبه ليس سوى انعكاس لمخاوفك أنت. هل تريد حقاً أن تعيش في ظل ما كان بإمكانك التغلب عليه؟
+Odnalazłeś ostatniego z morderców! Właśnie ukazał[ENTER]mi się ostatni duch z czterech poległych[ENTER]żołnierzy i prosił, abym ci podziękował za twoją[ENTER]odwagę. 	لقد وجدت آخر القتلة! ظهر لي للتو آخر[ENTER]أرواح الجنود الأربعة الذين سقطوا،[ENTER]وطلب مني أن أشكرك على[ENTER]شجاعتك. 
+Odnalazłeś Złoty Topór. Wróć do Kowala z dobrą wieścią!	لقد وجدت الفأس الذهبية. عُد إلى الحداد بالخبر السار!
+Odszukaj Yang-Shin i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	ابحث عن يانغ-شين وحاول إقناعه بأن[ENTER]يؤمّن طرق التجارة من النمور. 
+Odwal się!	ابتعد عني!
+Oferuje sprzedaż cennych przedmiotów małżeńskich. Pomagają małżeństwom przetrwać najtrudniejsze chwile. Niestety przez chaotyczne czasy w którym przyszło nam być, muszę dostosować ceny do realiów. Dzisiaj jest lepiej, jutro będzie gorzej... sam wiesz jak to jest. Ceny sklepu zmieniają się regularnie co 12 godzin.	يعرض للبيع أغراض زواج ثمينة. تساعد المتزوجين على تجاوز أصعب اللحظات. للأسف، بسبب الأوقات الفوضوية التي نعيشها، أضطر إلى تعديل الأسعار حسب الواقع. اليوم أفضل، وغداً أسوأ... أنت تعلم كيف الحال. تتغير أسعار المتجر بانتظام كل 12 ساعة.
+Ogr Rzeźnicy, znani ze swojej brutalności, przemierzają ziemie, zostawiając za sobą zniszczenie i strach. Ich ataki są coraz bardziej zuchwałe, a liczba ofiar rośnie. Musisz stawić im czoła i położyć kres ich rzezi, aby ocalić niewinnych i przywrócić spokój w okolicy.	غيلان الجزارين، المعروفون بوحشيتهم، يجوبون الأراضي تاركين خلفهم الدمار والخوف. هجماتهم تزداد جرأة وعدد الضحايا في ازدياد. عليك مواجهتهم ووضع حد لمذبحتهم لتنقذ الأبرياء وتعيد الهدوء إلى المنطقة.
+Ogólne	عام
+Oh fein wie Babypuder ausgezeichnet Der alte Sturkopf kann es also doch hehe Nun kann ich die Nimbustinktur mischen Ruhe dich etwas aus Ich werde dich rufen wenn sie fertig ist 	أوه، ناعم كمسحوق الأطفال، ممتاز! إذن هذا العنيد العجوز قادر على ذلك، هه هه. الآن أستطيع مزج صبغة الهالة. استرح قليلاً. سأستدعيك عندما تصبح جاهزة 
+Oh ho, jesteś naprawdę odważny. Masz śmiałość wyruszyć do Ziemi Ognistej, gdzie jest duszno i gorąco. Tylko prawdziwy wojownik może to powiedzieć. No to zobaczmy.. 	أوه هو، أنت شجاع حقاً. لديك الجرأة للذهاب إلى أرض النار حيث الجو خانق وحار. فقط المحارب الحقيقي يستطيع قول ذلك. حسناً لنرَ.. 
+Oh ja du hast schon einige gefunden Bringe noch das sollte dann reichen 	أوه نعم، لقد وجدت بعضها بالفعل. أحضر المزيد، وسيكون ذلك كافياً 
+Oh nie, tę Stronę naprawdę bardzo trudno[ENTER]rozszyfrować. Potrzebuję na to trochę więcej[ENTER]czasu. Zawartość wydaje się być bardzo[ENTER]interesująca. Może pomoże nam zrozumieć na czym[ENTER]dokładnie polega ten rytuał. Przecież nie bez[ENTER]powodu został on zakazany. 	أوه لا، هذه الصفحة من[ENTER]الصعب حقاً فك رموزها. أحتاج[ENTER]إلى بعض الوقت الإضافي. يبدو[ENTER]المحتوى مثيراً جداً. ربما يساعدنا[ENTER]على فهم ماهية هذا الطقس[ENTER]بالضبط. فلم يُمنع بلا سبب. 
+Ojej, moje stare, spracowane ręce zawiodły mnie.[ENTER]Nie udało mi się wykonać Kuli Polimorfii. Jako[ENTER]rekompensatę podaruję ci ten oto przedmiot: 	يا إلهي، يداي العجوزان المتعبتان خذلتاني.[ENTER]لم أنجح في صنع كرة التحول. تعويضاً[ENTER]عن ذلك سأهديك هذا الغرض: 
+Opowiedz o Min-Sun	حدثني عن مين-سون
+Opowiedz o łowieniu	حدثني عن الصيد
+Oraz Kamień Duszy (+0 do +2). 	وكذلك حجر الروح (من +0 إلى +2). 
+Osiągnąłeś 20 poziom, gratulacje! To oznacza, że możesz pisać na czacie handlowym, aby wysłać wiadomość zacznij od znaku '@':	لقد بلغت المستوى 20، تهانينا! هذا يعني أنه يمكنك الكتابة في دردشة التجارة، ولإرسال رسالة ابدأ بالعلامة '@':
+Ostatnia Straż 	الحراسة الأخيرة 
+Ostatnio przeżywamy istny kryzys. Odkąd spadły Kamienie Metin, nasze wody stały się kwaśne. Ryby mają ogromne trudności z rozmnażaniem się, a ich populacja drastycznie spadła. Potrzebuję twojej pomocy w stworzeniu przedmiotu, który pomoże poprawić jakość wód. Niestety, nie mam odpowiedniej wiedzy, aby to zrobić samodzielnie.	نمرّ مؤخراً بأزمة حقيقية. منذ سقوط حجارة الماتين أصبحت مياهنا حامضة. تواجه الأسماك صعوبة هائلة في التكاثر وانخفض عددها بشكل حاد. أحتاج إلى مساعدتك في صنع غرض يساعد على تحسين جودة المياه. للأسف، ليست لدي المعرفة المناسبة لفعل ذلك بمفردي.
+Oszalałeś?![ENTER]Ta księga jest mi potrzebna. Nie masz pojęcia co robisz. Skoro już masz Kronikę, to teraz idź po resztę przedmiotów, których cię prosiłam.	هل جننت؟![ENTER]أحتاج إلى هذا الكتاب. أنت لا تدري ما تفعل. بما أنك حصلت على السجل، فاذهب الآن لإحضار بقية الأغراض التي طلبتها منك.
+Oto 2000 Grotów Strzał! 	هذه 2000 رأس سهم! 
+Oto on – Oczyszczający Amulet Wód. Jego magiczne właściwości pozwolą oczyścić skażone wody i przywrócić naturalną równowagę. Teraz musisz podejść do najbliższego zbiornika wodnego i użyć amuletu. Gdy to zrobisz, wody zaczną się oczyszczać, a życie w nich powróci do normy.	ها هي - تعويذة تطهير المياه. خصائصها السحرية ستتيح تطهير المياه الملوثة وإعادة التوازن الطبيعي إليها. عليك الآن أن تقترب من أقرب مسطح مائي وتستخدم التعويذة. وعندما تفعل ذلك ستبدأ المياه بالتطهر وستعود الحياة فيها إلى طبيعتها.
+Oto receptura na Fioletową Miksturę.	هذه وصفة الإكسير البنفسجي.
+Oto wymagane przedmioty.	هذه هي الأغراض المطلوبة.
+Otrzymano nową misję do listy zadań - %s.	تم استلام مهمة جديدة في قائمة المهام - %s.
+Otrzymasz %dx %s.	ستحصل على %dx %s.
+Otrzymasz %s Pkt. Doświadczenia	ستحصل على %s نقطة خبرة
+Otrzymasz %s Pkt. Rangi	ستحصل على %s نقطة رتبة
+Otrzymasz %s Yang.	ستحصل على %s يانغ.
+Otrzymasz %s.	ستحصل على %s.
+Otrzymasz go od złowrogich przywódców Yonghan i[ENTER]Huashin. 	ستحصل عليه من الزعيمين الشريرين يونغهان و[ENTER]هواشين. 
+Otrzymałeś %dx %s.	حصلت على %dx %s.
+Otrzymałeś %s 	حصلت على %s 
+Otrzymałeś %s Pkt. Doświadczenia	حصلت على %s نقطة خبرة
+Otrzymałeś %s Pkt. Rangi	حصلت على %s نقطة رتبة
+Otrzymałeś 3.750.000 Punktów Doświadczenia 	حصلت على 3.750.000 نقطة خبرة 
+Otrzymałeś Księgę Umiejętności. 	حصلت على كتاب المهارات. 
+Otrzymujesz %d reputacji (%s).	تحصل على %d سمعة (%s).
+Otrzymujesz 250 punktów doświadczenia.[ENTER]Otrzymujesz 1 000 Yang. 	تحصل على 250 نقطة خبرة.[ENTER]وتحصل على 1 000 يانغ. 
+Otrzymujesz Amulet Mirine i Jadeitowy Naszyjnik+2. Zanieś oba przedmioty do Mirine.	تحصل على تعويذة ميريني وقلادة اليشب+2. خذ الغرضين إلى ميريني.
+Otwórz list z misją, aby poznać rezultat treningu.	افتح رسالة المهمة لتعرف نتيجة التدريب.
+Pamiątka po Bracie Mirine. 	تذكار من أخي ميريني. 
+Pamiętaj, że cena klucza zmienia się codziennie o godz. 5:00.	تذكّر أن سعر المفتاح يتغير يومياً في الساعة 5:00.
+Peleryna! Wiedziałem, że ci się uda. Teraz[ENTER]powiesimy ją na widoku gdzieś w pobliżu ich[ENTER]obozu.[ENTER]Taka akcja powinna ich nieźle zdezorientować.[ENTER]Moi ludzie już tym się zajmą, a ty możesz nieco[ENTER]odpocząć. 	العباءة! كنت أعلم أنك ستنجح. الآن[ENTER]سنعلقها في مكان ظاهر قرب[ENTER]معسكرهم.[ENTER]مثل هذه الحركة ستربكهم جيداً.[ENTER]رجالي سيتولون ذلك، ويمكنك أن[ENTER]ترتاح قليلاً. 
+Perfekt Die Flügelhaut ist sehr widerstandsfähig Aus ihr kann ich nun Lederbeutel für den Verbannungszauber herstellen Yak Hwan wird dich später noch genauer instruieren Aber nun mache ich mich erstmal an die Arbeit 	ممتاز! جلد الجناح شديد المقاومة. يمكنني الآن صنع أكياس جلدية لتعويذة النفي منه. سيرشدك ياك هووان لاحقاً بدقة أكبر. لكن الآن سأبدأ العمل 
+Pismo na pożółkłym pergaminie, w połowie już[ENTER]wyblakłe, nie można do końca odczytać. Wygląda na[ENTER]to, że zostało napisane przez starego człowieka[ENTER]lub bardzo słabego, bo litery są bardzo[ENTER]niewyraźne, napisane trzęsącą się ręką "...[ENTER]Lodowe Stworzenia. Nawet ja waleczny Sura nie[ENTER]byłem w stanie ich doszczętnie wytępić. Kilka z[ENTER]nich wędruje jeszcze po świecie. Do tej pory[ENTER]kryjówka była moim pewnym schronieniem, lecz[ENTER]wkrótce... w tym miejscu wyblakły litery. 	الكتابة على رق مصفرّ، باهتة إلى النصف،[ENTER]لا يمكن قراءتها بالكامل. يبدو[ENTER]أنها كُتبت بيد رجل عجوز[ENTER]أو ضعيف جداً، فالحروف غير[ENTER]واضحة، كُتبت بيد مرتجفة "...[ENTER]مخلوقات الجليد. حتى أنا، سورا الشجاع،[ENTER]لم أستطع إبادتهم تماماً. بعضهم[ENTER]لا يزال يجوب العالم. حتى الآن كان[ENTER]المخبأ ملاذي الآمن، لكن[ENTER]قريباً... هنا تلاشت الحروف. 
+Pkt. Doś.	نقاط الخبرة
+Plaga Kamieni Metin ma negatywny wpływ także na lokalne wody. Przez drastyczny spadek populacji ryb, wiosce brakuje jedzenia. Muszę udać się do Baek-Go, on może wiedzieć jak rozwiązać ten problem.	طاعون حجارة الماتين يؤثر سلباً أيضاً على المياه المحلية. بسبب الانخفاض الحاد في أعداد الأسماك، تفتقر القرية إلى الطعام. يجب أن أذهب إلى بايك-غو، فقد يعرف كيف يحل هذه المشكلة.
+Po namyśle, jednak przyglądnę się mu uważniej i[ENTER]przeprowadzę na nim kilka eksperymentów. Kolejny[ENTER]konar czerwonego Drzewa Duchów zbadam dopiero[ENTER]jutro.	بعد التفكير، سأتفحصه عن كثب وأجري عليه[ENTER]بعض التجارب. أما الغصن التالي من شجرة[ENTER]الأرواح الحمراء فلن أفحصه إلا[ENTER]غداً.
+Po użyciu nie będziesz mógł ulepszyć innego przedmiotu niż wskazany w Gwarancji Rzemiosła. Efekt działa tylko na jednorazowe ulepszenie. Czy chcesz kontynuować?	بعد الاستخدام لن تتمكن من تحسين غرض آخر غير المحدد في ضمان الحرفة. التأثير يعمل مرة واحدة فقط للتحسين. هل تريد المتابعة؟
+Podejmujesz następujące wyzwanie: zapoluj na %s 	تقبل التحدي التالي: اصطد %s 
+Podexpić Cię?	هل أرفع مستواك؟
+Pogadaj z Baek-Go.	تحدث مع بايك-غو.
+Pokonaj Czerwonego Wodza i odbierz mu jego[ENTER]pelerynę. 	اهزم الزعيم الأحمر وانتزع منه[ENTER]عباءته. 
+Pokonaj demoniczne straże, aby otrzymać Upiorny[ENTER]Totem, który otworzy ci wrota do 6. poziomu. 	اهزم الحراس الشيطانيين لتحصل على طوطم[ENTER]الأشباح الذي سيفتح لك أبواب المستوى 6. 
+Pokonajcie Niebieskiego Smoka 	اهزموا التنين الأزرق 
+Polowanie %s	الصيد %s
+Polowanie, zabij %s 	الصيد، اقتل %s 
+Poluj na %s!	اصطد %s!
+Poluj tak długo, aż zdobędziesz %s Futer! 	اصطد حتى تحصل على %s فروة! 
+Pomocy... potrzebuje pilnie pomocy, jestem ranny, czy możesz zaprowadzić mnie do najbliższego obozu? Tam... to jest niedaleko, błagam Ciebie, jeżeli mi nie pomożesz zginę tutaj w męczarniach...	النجدة... أحتاج إلى مساعدة عاجلة، أنا مصاب، هل تستطيع أن تقودني إلى أقرب معسكر؟ هناك... إنه ليس بعيداً، أتوسل إليك، إن لم تساعدني سأموت هنا في عذاب...
+Pomogę ci przetopić te rudy w Przetopiony Kruszec – kluczowy składnik do tworzenia najpotężniejszych mikstur. Alchemia to sztuka łączenia żywiołów i energii, a bez tego kruszcu wiele receptur byłoby niemożliwych do wykonania.	سأساعدك على صهر هذه الخامات إلى معدن مصهور - المكون الأساسي لصنع أقوى الإكسيرات. الكيمياء فن الجمع بين العناصر والطاقات، وبدون هذا المعدن ستكون كثير من الوصفات مستحيلة التنفيذ.
+Pomyślne szkolenie receptury.	تم تعلم الوصفة بنجاح.
+Pomyślne wytworzenie przedmiotu.	تم صنع الغرض بنجاح.
+Pomyślnie nadano bonus i ukończono misję biologa.	تم منح المكافأة وإنهاء مهمة البيولوجي بنجاح.
+Pomyślnie nadano Yang.	تم منح اليانغ بنجاح.
+Pomyślnie naładowano eliksir.	تم شحن الإكسير بنجاح.
+Pomyślnie ustawiono poziom skilli na G1.	تم ضبط مستوى المهارات على G1 بنجاح.
+Pomyślnie ustawiono poziom skilli na P.	تم ضبط مستوى المهارات على P بنجاح.
+Pomyślnie ustawiono poziom.	تم ضبط المستوى بنجاح.
+Pomyślnie ustawiono raty doświadczenia.	تم ضبط معدلات الخبرة بنجاح.
+Pomyślnie usunięto %dx %s.	تم حذف %dx %s بنجاح.
+Pomyślnie usunięto %s.	تم حذف %s بنجاح.
+Posiadasz aktywną misję z Księgi Misji, musisz ją ukończyć lub przerwać.	لديك مهمة نشطة من كتاب المهام، عليك إكمالها أو إلغاؤها.
+Posiadasz niewykorzystany bonus do ulepszania u Kowala.	لديك مكافأة تحسين غير مستخدمة عند الحداد.
+Posidasz wszystkie potrzebne składniki do stworzenia amuletu, udaj się do Uriela.	لديك جميع المكونات اللازمة لصنع التعويذة، اذهب إلى أوريل.
+Post für Yak Hwan 	بريد إلى ياك هووان 
+Postanawiasz zostawić świecącą gwiazdę w wodzie. Może wrócisz tu później.	قررت أن تترك النجمة المتوهجة في الماء. ربما ستعود إلى هنا لاحقاً.
+Postaram się wykonać kilka prostych badań z tym[ENTER]certyfikatem. Do jutra nie będę mógł przebadać[ENTER]kolejnego Certyfikatu Tugyji.	سأحاول إجراء بعض الأبحاث البسيطة على هذه[ENTER]الشهادة. حتى الغد لن أتمكن من فحص[ENTER]شهادة توغي أخرى.
+Poszukiwany jest Nabira, niegdyś jeden z nas, widziany ostatnio w Dolinie Seungryong. Ukrywa się prawdopodobnie na południowym zachodzie doliny. Jest poszukiwany za zdradę i kradzież tajemnic. Zachowaj ostrożność, może być niebezpieczny.	المطلوب هو نابيرا، كان يوماً أحدنا، شوهد مؤخراً في وادي سيونغريونغ. يختبئ على الأرجح في جنوب غرب الوادي. مطلوب بتهمة الخيانة وسرقة الأسرار. كن حذراً، فقد يكون خطيراً.
+Posłuchaj, wiem, że jesteś tu w poszukiwaniu potęgi, ale Min-Sun… ona nie jest tym, kim się wydaje. To, co robi, ma zawsze ukryty cel. Ludzie, którzy z nią współpracowali, często kończyli znacznie gorzej, niż zaczynali.	اسمع، أعلم أنك هنا بحثاً عن القوة، لكن مين-سون... ليست كما تبدو. ما تفعله له دائماً هدف خفي. الذين تعاونوا معها غالباً انتهوا إلى حال أسوأ بكثير مما بدأوا.
+Potrzebujemy dwóch kluczowych esencji:	نحتاج إلى جوهرين أساسيين:
+Potrzebujesz %d poziom, aby otworzyć tę skrzynię.	تحتاج إلى المستوى %d لفتح هذا الصندوق.
+Potrzebujesz %d poziom, aby przyjąć tę misję.	تحتاج إلى المستوى %d لقبول هذه المهمة.
+Potrzebujesz %d poziom, aby zebrać tę roślinę.	تحتاج إلى المستوى %d لجمع هذه النبتة.
+Potrzebujesz %d poziom.	تحتاج إلى المستوى %d.
+Potrzebujesz 100 %s oraz Kamienia Duszy (+0, +1 lub +2), aby mogę wyprodukować %s 	تحتاج إلى 100 %s وحجر روح (+0 أو +1 أو +2) لكي أستطيع صنع %s 
+Potrzebujesz jeszcze %s x Wątroby Tygrysa. (%s) 	تحتاج إلى %s x أخرى من كبد النمر. (%s) 
+Potrzebujesz jeszcze %s x Zioła Lecznicze. (%s) 	تحتاج إلى %s x أخرى من العشبة الطبية. (%s) 
+Potrzebujesz jeszcze %s x Łapy Niedźwiedzi.[ENTER]Poluj na Pół-Boga niedźwiedzia Bera,[ENTER]aby je zdobyć.	تحتاج إلى %s x أخرى من مخلب الدب.[ENTER]اصطد نصف إله الدببة بير[ENTER]للحصول عليها.
+Potrzebujesz Krwistego Kamienia aby Strażnik[ENTER]Zakonu Cię przepuścił? W takim razie zdobądź[ENTER]siedem Skamieniałych Łez i cztery kawałki[ENTER]Obsydianu na Ognistej Ziemi Doyyumhwaji. 	تحتاج إلى حجر الدم ليسمح لك حارس[ENTER]الأخوية بالمرور؟ إذن اجمع[ENTER]سبع دموع متحجرة وأربع قطع من[ENTER]الأوبسيديان في أرض النار دويومهواجي. 
+Potrzebujesz Materiałów Rzemieślniczych? Dobrze trafiłeś. Przechowuję w tym magazynie mnóstwo przedmiotów i zawsze znajdzie się miejsce na więcej. Jeśli masz ulepszacze, mogę je wymienić – uczciwy handel, żadnych haczyków. Co powiesz? Tylko się pospiesz, mam tu trochę rzeczy na głowie.	تحتاج إلى مواد الحرفة؟ لقد أتيت إلى المكان الصحيح. أحتفظ في هذا المخزن بالكثير من الأغراض وهناك دائماً مكان لمزيد منها. إن كانت لديك أغراض تحسين، يمكنني استبدالها - تجارة عادلة، بلا حيل. ما رأيك؟ فقط أسرع، فلدي بعض الأمور المشغولة بها.
+Potrzebujesz Nożyk Zielarza.	تحتاج إلى سكين العشّاب.
+Potrzebujesz odpowiednich narzędzi. Pierwszym z nich jest Nożyk Zielarza. Możesz go kupić ode mnie za drobną kwotę. Gdy będziesz go miał, będziesz mógł zbierać pierwsze rośliny.	تحتاج إلى الأدوات المناسبة. أولها سكين العشّاب. يمكنك شراؤه مني بمبلغ زهيد. وعندما تحصل عليه، ستتمكن من جمع النباتات الأولى.
+Potrzebujesz wytrychu, aby otworzyć skrzynię.	تحتاج إلى أداة فتح الأقفال لفتح الصندوق.
+Potrzebuję 100 Rudy Złota, 100 Rudy Srebra i 100[ENTER]Rudy Ebonitu. Możesz myśleć, że to dużo, ale podczas[ENTER]wydobywania dostajesz dużo materiału na raz.[ENTER]Dlatego powinieneś je znaleźć bez problemu. Jeśli[ENTER]okaże się to dla Ciebie za trudne, zawsze możesz[ENTER]spróbować je od kogoś kupić. Tak czy inaczej,[ENTER]powodzenia! 	أحتاج إلى 100 خام ذهب و100 خام فضة و100[ENTER]خام إيبونيت. قد تظن أن هذا كثير، لكن عند[ENTER]التعدين تحصل على الكثير من المواد دفعة واحدة.[ENTER]لذلك يجب أن تجدها دون مشكلة. وإن[ENTER]وجدت ذلك صعباً عليك، يمكنك دائماً[ENTER]أن تحاول شراءها من أحدهم. على أي حال،[ENTER]حظاً سعيداً! 
+Potrzebuję jeszcze %s x Lśniące Futra Tygrysa 	أحتاج إلى %s x أخرى من فروة النمر اللامعة 
+Potrzebuję specjalnego Pustynnego Piasku na[ENTER]glinę, 50 szt. Rudy Kryształu, oraz Krew Małpy.[ENTER]Jeśli zmiesza się te składniki i doda się je do Gliny,[ENTER]stanie się ona podczas wypalania bardzo twarda.[ENTER]Glazura nabiera wtedy typowy seledynowy odcień[ENTER]przypominający Jadeit. Kolor ten jest bardzo[ENTER]popularny wśród klientów i muszę jak najprędzej[ENTER]sprzedać więcej! 	أحتاج إلى رمل الصحراء الخاص من أجل[ENTER]الطين، و50 قطعة من خام الكريستال، ودم القرد.[ENTER]إذا مُزجت هذه المكونات وأُضيفت إلى الطين،[ENTER]يصبح صلباً جداً عند الحرق.[ENTER]ويكتسب الطلاء حينها لوناً مخضراً[ENTER]يشبه اليشب. هذا اللون[ENTER]مطلوب جداً بين الزبائن ويجب أن[ENTER]أبيع المزيد منه بأسرع وقت! 
+Powiększ magazyn.	توسيع المخزن.
+Powiększono magazyn o dodatkowe 45 miejsc.	تم توسيع المخزن بـ45 خانة إضافية.
+Powrót do Lochu	العودة إلى الزنزانة
+Powróć do Nabiry z Kamieniem Tygrysa. Oczekuje on na Ciebie w swojej kryjówce w Dolinie Seungryong.	عُد إلى نابيرا ومعك حجر النمر. إنه ينتظرك في مخبئه في وادي سيونغريونغ.
+Poza tym żołnierze nie mogą polować na Tygrysy i[ENTER]tylko myśliwi z łowieckiego bractwa posiadają[ENTER]takie prawo. A naruszenie tego prawa nie[ENTER]sprzyjałoby w utrzymaniu pokoju w wiosce. 	بالإضافة إلى ذلك لا يستطيع الجنود اصطياد النمور،[ENTER]وأخوية الصيادين فقط تملك[ENTER]هذا الحق. وانتهاك هذا الحق لن[ENTER]يفيد في الحفاظ على السلام في القرية. 
+Poziom jeździectwa jest za niski.	مستوى الفروسية منخفض جداً.
+Poziom konia został ustawiony.	تم ضبط مستوى الحصان.
+Pozostało %d.	المتبقي %d.
+Pozostało do zabicia: %s	المتبقي للقتل: %s
+Pozostało Jin-Hee %d	المتبقي جين-هي %d
+Pracując dniem i nocą, nauczyłem się, jak wykorzystać Magiczny Pył do wzmocnienia mikstur, które mogą Ci pomóc w najtrudniejszych bitwach.	بالعمل ليلاً ونهاراً تعلمت كيف أستخدم الغبار السحري لتقوية الإكسيرات التي قد تساعدك في أصعب المعارك.
+Prawdziwy Kamień Metin został zniszczony. Możesz[ENTER]teraz przejść do 4. poziomu. 	تم تدمير حجر الماتين الحقيقي. يمكنك[ENTER]الآن الانتقال إلى المستوى 4. 
+Probleme im Feuerland 	مشاكل في أرض النار 
+Proszę udaj się do Handlarki Różności i dowiedz[ENTER]się co się dzieje. 	من فضلك اذهب إلى تاجرة الأغراض المتنوعة واعرف[ENTER]ما الذي يحدث. 
+Proszę, wróć do mnie gdy znajdziesz kolejny[ENTER]Certyfikat Tugyisa. 	من فضلك عُد إليّ عندما تجد شهادة[ENTER]توغي أخرى. 
+Proszę, wróć do mnie gdy znajdziesz kolejny[ENTER]czerwony konar Drzewa Duchów. 	من فضلك عُد إليّ عندما تجد غصناً[ENTER]أحمر آخر من شجرة الأرواح. 
+Proszę, zdobądź 30 certyfikatów z ogrów w[ENTER]Krainie Gigantów. Przynoś mi za każdym razem po[ENTER]jednym, abym mógł go indywidualnie zbadać. Proszę[ENTER]Cie, żebyś pamiętał, że ja mogę użyć tylko[ENTER]nieuszkodzony certyfikat. 	من فضلك احصل على 30 شهادة من الغيلان في[ENTER]أرض العمالقة. أحضر لي في كل مرة[ENTER]واحدة فقط لأفحصها على حدة. أرجوك[ENTER]أن تتذكر أنني أستطيع استخدام[ENTER]شهادة غير تالفة فقط. 
+Przedmiot otrzymasz po zabiciu 	ستحصل على الغرض بعد قتل 
+Przedmiot.	الغرض.
+Przedłużenie efektu mikstur	تمديد تأثير الإكسيرات
+Przeklęte Bestie	الوحوش الملعونة
+Przeklęte Niedźwiedzie Grizzly, pod wpływem złowrogiej magii, stały się dzikimi i nieprzewidywalnymi drapieżnikami. Ich ataki zagrażają bezpieczeństwu całej okolicy. Aby powstrzymać ich rozprzestrzeniającą się grozę, musisz wyruszyć na ich trop i wyeliminować te niebezpieczne bestie.	الدببة الرمادية الملعونة، تحت تأثير سحر شرير، أصبحت مفترسات وحشية لا يمكن التنبؤ بها. هجماتها تهدد أمن المنطقة كلها. لوقف رعبها المتفشي، عليك تتبع أثرها والقضاء على هذه الوحوش الخطيرة.
+Przeszedłem labirynt.	اجتزت المتاهة.
+Przetopiony Kruszec	المعدن المصهور
+Przyjazny	ودود
+Przyjdź do mnie, kiedy zdobędziesz potrzebne nam przedmioty!	تعال إليّ عندما تحصل على الأغراض التي نحتاج إليها!
+Przyjęto misję %s.	تم قبول المهمة %s.
+Przynieś %dx %s.	أحضر %dx %s.
+Przynieś mi materiały i 150 000 Yang, a ja[ENTER]wykonam Kulę Polimorfii. Może się jednak zdarzyć,[ENTER]że moim starym, spracowanym rękom nie uda się[ENTER]wykonać kuli. 	أحضر لي المواد و150 000 يانغ، وسأصنع[ENTER]كرة التحول. لكن قد يحدث[ENTER]أن تفشل يداي القديمتان المتعبتان[ENTER]في صنع الكرة. 
+Przysługa	معروف
+Przysługa dla Min-Sun	معروف لمين-سون
+Przywołaj konia.	استدعِ الحصان.
+Przywołanie konia nie powiodło się. 	فشل استدعاء الحصان. 
+Punkty Życia +1000 	نقاط الحياة +1000 
+Punkty Życia +1100 	نقاط الحياة +1100 
+Pustkowie Faraona	أرض الفرعون القاحلة
+Pustynia była kiedyś spokojnym miejscem, ale ostatnio roi się tu od wrogich stworzeń. Przez te ataki nasi ludzie nie mogą spać spokojnie. Pomóż nam przegnać te bestie i przywrócić równowagę na pustyni!	كانت الصحراء يوماً مكاناً هادئاً، لكنها مؤخراً تعج بالمخلوقات المعادية. بسبب هذه الهجمات لا يستطيع شعبنا النوم بسلام. ساعدنا في طرد هذه الوحوش وإعادة التوازن إلى الصحراء!
+PUŁAPKA 	فخ 
+Receptury	الوصفات
+Relacja naocznego świadka z pierwszych dni naszej[ENTER]ery. Absolutnie bezcenna! Ach właśnie, zapłata.[ENTER]Oto twoja nagroda za znakomitą robotę! 	شهادة شاهد عيان من الأيام الأولى لعصرنا.[ENTER]لا تقدر بثمن إطلاقاً! آه صحيح، الأجر.[ENTER]هذه مكافأتك على العمل الرائع! 
+Restliche Verbannungsanzahl 	عدد مرات النفي المتبقية 
+Rosy i Mikstury	الندى والإكسيرات
+Rotdrachen Flammenschauspiel 	عرض لهب التنين الأحمر 
+Ruda na nową broń 	خام لسلاح جديد 
+Ruda na nową broń. 	خام لسلاح جديد. 
+Ruda na nową zbroje 	خام لدرع جديد 
+Ruda na nową zbroje. 	خام لدرع جديد. 
+Ruszaj! Najlepszą możliwością, aby dowiedzieć się[ENTER]czegoś o pochodzeniu Wonda-Rima, jest zabicie Orków[ENTER]Wojowników albo Elitarnych Orków Wojowników.[ENTER]Może mają przy sobie odpowiednią[ENTER]wskazówkę! 	انطلق! أفضل فرصة لمعرفة[ENTER]شيء عن أصل وندا-ريم هي قتل محاربي[ENTER]الأورك أو محاربي الأورك النخبة.[ENTER]ربما يحملون معهم الدليل[ENTER]المناسب! 
+Ruszaj, nie ma czasu do stracenia! Pamiętaj, że futra i skóry możesz pozyskać z dowolnej odmiany Przeklętego Wilka, Niedźwiedzia czy Tygrysa! 	انطلق، لا وقت نضيعه! تذكّر أنه يمكنك الحصول على الفراء والجلود من أي نوع من الذئاب أو الدببة أو النمور الملعونة! 
+Rüstungsfragment des Stück Waffenfragment des Stück 	قطعة درع من القطعة، قطعة سلاح من القطعة 
+Sie verrät uns dass die Diener der Dunkelheit einen der mächtigesten Feuerdämonen entsandt haben um die Siegel der Tore zu schmelzen hinter denen die Sechs Drachen an einem verborgenen Ort gefangen gehalten werden Es wird auch ein spezieller Schmelzofen erwähnt Ich habe alles in diesem Schreiben an Yak Hwan festgehalten Bringe es bitte zu ihm 	تخبرنا بأن خدام الظلام أرسلوا أحد أقوى شياطين النار لإذابة أختام البوابات التي تُحبس خلفها التنانين الستة في مكان مخفي. وتُذكر أيضاً أتون خاص. دوّنت كل شيء في هذه الرسالة إلى ياك هووان. أرجوك أحضرها إليه 
+Skoro mają korę, to na pewno znajdą jakiś sposób[ENTER]na rzucenie Klątwy Życia. W takim razie nie[ENTER]pozostaje nam nic innego, jak szykować się do[ENTER]wojny. Banshee nadal bawi się z nami w chowanego,[ENTER]ale moi ludzie depczą jej już po piętach. Poślę[ENTER]po ciebie, gdy dowiem się czegoś nowego. 	بما أن لديهم اللحاء، فسيجدون بالتأكيد[ENTER]طريقة لإلقاء لعنة الحياة. إذن لا[ENTER]يتبقى لنا سوى الاستعداد للحرب. لا[ENTER]تزال بانشي تلعب معنا الغميضة،[ENTER]لكن رجالي يلاحقونها عن كثب. سأرسل[ENTER]في طلبك عندما أعرف شيئاً جديداً. 
+Skorpion!	عقرب!
+Skrzynia była pusta...	كان الصندوق فارغاً...
+Sojusznik	حليف
+Sonnenkräuter besorgen 	احصل على أعشاب الشمس 
+Spadaj...	ابتعد...
+Starożytne zaklęcia mówią, że mogę to zrobić, ale potrzebuję specjalnych składników.	التعاويذ القديمة تقول إنني أستطيع فعل ذلك، لكنني أحتاج إلى مكونات خاصة.
+Starte die Offensive 	ابدأ الهجوم 
+Straciłeś %s Pkt. Rangi	خسرت %s نقطة رتبة
+Straciłeś kilka Punktów Rangi i zużyłeś Kamień[ENTER]Duchowy. 	خسرت بعض نقاط الرتبة واستهلكت حجر[ENTER]الروح. 
+Strefa Bakra (M2)	منطقة باكرا (M2)
+Strefa Bokjung (M2)	منطقة بوكجونغ (M2)
+Strefa Jayang (M2)	منطقة جايانغ (M2)
+Strefa Joan (M1)	منطقة جوان (M1)
+Strefa Pyungmoo (M1)	منطقة بيونغمو (M1)
+Strefa Yongan (M1)	منطقة يونغان (M1)
+SUPER 	رائع 
+Super, super! Gotowe! Efekt Mikstury został przedłużony.	رائع، رائع! تم! لقد تم تمديد تأثير الإكسير.
+Synowie Pustyni	أبناء الصحراء
+Szanowany	محترم
+Szarpnięcie spowodowało zerwanie się paru kwiatów, są świetnej jakości!	أدى الشد إلى قطف بضع زهور، وهي ذات جودة ممتازة!
+Szkoda, że nie masz przy sobie cennej Wątroby Wilka, wróć kiedy ją zdobędziesz!	للأسف لا تحمل معك كبد الذئب الثمين، عُد عندما تحصل عليه!
+Szkolenie receptury zakończone niepowodzeniem.	فشل تعلم الوصفة.
+Szukam Kroniki Rzemieślników. Powiedziano mi, że jest w twoim posiadaniu.	أبحث عن سجل الحرفيين. قيل لي إنه بحوزتك.
+Szukasz najlepszych zasobów do tworzenia mikstur? U mnie znajdziesz wszystko.	تبحث عن أفضل الموارد لصنع الإكسيرات؟ ستجد عندي كل شيء.
+Szukasz Ozdobnego Diamentu? Mogę Ci go dać, jeśli[ENTER]mi trochę pomożesz. W tym momencie pracuje nad[ENTER]lekiem na ból, ale brakuje mi jednego składnika.[ENTER]Do leku potrzebuję Wątroby Tygrysów. Są one[ENTER]ciężkie do zdobycia a potrzebuje aż 10 sztuk. 	تبحث عن الألماس الزخرفي؟ يمكنني أن أعطيك إياه إن[ENTER]ساعدتني قليلاً. أعمل حالياً على[ENTER]دواء للألم، لكن ينقصني مكوّن واحد.[ENTER]أحتاج في الدواء إلى كبد النمور. يصعب[ENTER]الحصول عليه وأحتاج إلى 10 قطع كاملة. 
+Szukasz problemów?	تبحث عن المشاكل؟
+Szybko się uwinąłeś, przyjmij tą nagrodę jako dowód wdzięczności.[ENTER]Do zobaczenia wkrótce. 	لقد أنجزت بسرعة، تقبل هذه المكافأة دليلاً على الامتنان.[ENTER]أراك قريباً. 
+Szybko się uwinąłeś, przyjmij tę nagrodę jako dowód wdzięczności. Do zobaczenia wkrótce. 	لقد أنجزت بسرعة، تقبل هذه المكافأة دليلاً على الامتنان. أراك قريباً. 
+Słabo 	ضعيف 
+Słoneczne Zioła rosną w gorących i suchych[ENTER]miejscach np. możesz je znaleźć przez cały rok w[ENTER]Ognistej Ziemi . Zaznaczę ci na mapie ostatnie[ENTER]miejsce, gdzie znalazłem te zioła. Chociaż... nie[ENTER]jestem teraz pewny, czy rzeczywiście one tam[ENTER]właśnie rosły. 	تنمو أعشاب الشمس في الأماكن الحارة والجافة[ENTER]مثلاً يمكنك العثور عليها طوال العام في[ENTER]أرض النار. سأحدد لك على الخريطة آخر[ENTER]مكان وجدت فيه هذه الأعشاب. مع أنني[ENTER]لست متأكداً الآن هل كانت تنمو[ENTER]هناك فعلاً. 
+Słuchaj… mam wytrychy, a ty masz materiały rzemieślnicze. Żelazo, drewno, skóra – po co ci to, jak w skrzyniach czeka coś lepszego? Wymienimy się, każdy wygrywa.	اسمع... لدي أدوات فتح الأقفال، وأنت لديك مواد الحرفة. حديد، خشب، جلد - ما حاجتك بها وفي الصناديق ينتظر ما هو أفضل؟ سنتبادل، والكل رابح.
+Ta liczba nie jest poprawna! 	هذا الرقم غير صحيح! 
+Ta misja jest już aktywna lub została zakończona.	هذه المهمة نشطة بالفعل أو تم إنهاؤها.
+Tablica w Dolinie Seungryong 	لوحة في وادي سيونغريونغ 
+Tajemnica Lasu Duchów I 	سر غابة الأرواح I 
+Tajemnica Lasu Duchów II 	سر غابة الأرواح II 
+Tajemnica Normalnego Lochu Małp I 	سر برج القردة العادي I 
+Tajemnica Normalnego Lochu Małp II 	سر برج القردة العادي II 
+Tajemnica Trudnego Lochu I 	سر البرج الصعب I 
+Tajemnica Trudnego Lochu II 	سر البرج الصعب II 
+Tajemnica Łatwego Lochu Małp I 	سر برج القردة السهل I 
+Tajemnica Łatwego Lochu Małp II 	سر برج القردة السهل II 
+Tak, nie poradzę sobie z tym zadaniem. 	نعم، لن أستطيع التعامل مع هذه المهمة. 
+Tak, ostatnio mam sporo kłopotów z dostawą[ENTER]dodatkowego zaopatrzenia. Szlaki handlowe stały[ENTER]się niebezpieczne, coraz częściej na nich[ENTER]pojawiają się rabusie oraz dzikie bestie.[ENTER]Podróżujący handlarze nie mają żadnych szans, gdy[ENTER]na drodze pojawią się groźne Tygrysy. 	نعم، لدي مؤخراً الكثير من المشاكل في توصيل[ENTER]الإمدادات الإضافية. أصبحت طرق التجارة[ENTER]خطيرة، وتظهر عليها كثيراً[ENTER]اللصوص والوحوش البرية.[ENTER]التجار المسافرون ليس لديهم أي فرصة عندما[ENTER]تظهر في الطريق النمور الخطيرة. 
+Tak, oto ona. Jak obiecałem, daję ci zwoj teleportacyjny z współrzędnymi ruin. Dołączam też przepustkę. Wyruszaj i później opowiedz mi, co tam znajdziesz. Uważaj na siebie 	نعم، ها هي. كما وعدت، أعطيك لفيفة نقل بإحداثيات الخرائب. وأرفق معها تصريحاً. انطلق وأخبرني لاحقاً بما ستجده هناك. اعتنِ بنفسك 
+Tak, słyszałem o problemach z wodami, ale moje umiejętności nie będą wystarczające. Jeśli źródłem problemu są Kamienie Metin, potrzebne będzie magiczne rozwiązanie. Moje leczenie byłoby tylko tymczasowe.	نعم، سمعت عن مشاكل المياه، لكن مهاراتي لن تكفي. إن كان مصدر المشكلة حجارة الماتين، فسيلزم حل سحري. علاجي سيكون مؤقتاً فقط.
+Tak, słyszałem o problemie. Kamienie Metin spadły na nasze ziemie, przynosząc ze sobą chaos i zanieczyszczenie wód. Ich magiczna energia zakłóca naturalną równowagę, uniemożliwiając rybom rozmnażanie się i zagrażając całemu ekosystemowi.	نعم، سمعت عن المشكلة. سقطت حجارة الماتين على أراضينا جالبة معها الفوضى وتلوث المياه. طاقتها السحرية تُخل بالتوازن الطبيعي، فتمنع الأسماك من التكاثر وتهدد النظام البيئي كله.
+Tak, to magiczna maska, zawierająca moc Sabaha, boga tygrysów. Pozwoli ci wejść do Świątyni Hwang bez obawy przed klątwą, która dotykałaby każdego nieupoważnionego intruza. Dzięki niej będziesz mógł stawić czoła nowym wyzwaniom i tajemnicom tej świętej przestrzeni.	نعم، إنه قناع سحري يحمل قوة صباح، إله النمور. سيسمح لك بدخول معبد هوانغ دون خوف من اللعنة التي تصيب كل متسلل غير مصرح له. بفضله ستتمكن من مواجهة التحديات والأسرار الجديدة لهذا المكان المقدس.
+Takie coś jest zazwyczaj możliwe jedynie podczas[ENTER]zimy, gdy jest bardzo zimno. A ona cały czas[ENTER]twierdzi, że to jest możliwe. Mógłbyś się[ENTER]dowiedzieć, czy można przyrządzić Bingsu także w[ENTER]lecie? Jeśli takie coś w ogóle istnieje... 	هذا عادةً ممكن فقط في[ENTER]الشتاء، عندما يكون الجو بارداً جداً. وهي طوال الوقت[ENTER]تؤكد أنه ممكن. هل تستطيع[ENTER]أن تعرف هل يمكن تحضير البينغسو أيضاً في[ENTER]الصيف؟ إن كان ذلك موجوداً أصلاً... 
+Taurean daje Ci nagrodę za pomoc w kłamaniu: 	يعطيك طاوران مكافأة على مساعدتك في الكذب: 
+Tchórzliwi Zaprzysiężeni Łucznicy są mistrzami ataku z ukrycia, wykorzystując swoją zręczność i celność, aby siać zamęt i strach wśród wrogów. Działając z cienia, stanowią poważne zagrożenie dla każdego, kto wkroczy na ich teren. Twoim zadaniem jest wyeliminowanie tych niebezpiecznych łuczników, aby przywrócić spokój i bezpieczeństwo w regionie.	الرماة الجبناء المقسمون أساتذة الهجوم من الكمين، يستغلون مهارتهم ودقتهم لزرع الفوضى والخوف بين الأعداء. يشكلون من الظل تهديداً خطيراً لكل من يدخل أرضهم. مهمتك هي القضاء على هؤلاء الرماة الخطرين لإعادة الهدوء والأمان إلى المنطقة.
+Ten bonus został już przyznany.	تم منح هذه المكافأة بالفعل.
+To był ostatni punkt, wróć do Stajennego.	كانت هذه آخر نقطة، عُد إلى فتى الإسطبل.
+To była niełatwa podróż, ale wszystko jest w porządku. Skrzynia jest bezpieczna.	لم تكن رحلة سهلة، لكن كل شيء على ما يرام. الصندوق بأمان.
+To było bardzo trudne, ale w końcu udało Ci się[ENTER]zawiesić Dzwonek na Młodym Pająku. Wróć teraz do[ENTER]Yu-Rang i powiedz jej, że Dzwonek na Pająku[ENTER]zawiesił Taurean. 	كان الأمر صعباً جداً، لكنك نجحت أخيراً في[ENTER]تعليق الجرس على العنكبوت الصغير. عُد الآن إلى[ENTER]يو-رانغ وأخبرها أن طاوران[ENTER]علّق الجرس على العنكبوت. 
+To Futro Tygrysa jest bezużyteczne. 	فروة النمر هذه عديمة الفائدة. 
+To jedyny sposób, bym mógł przygotować dla ciebie odpowiednie sakwy.	هذه هي الطريقة الوحيدة لأحضّر لك الأكياس المناسبة.
+To miejsce, choć dzikie i pełne niebezpieczeństw, kryje też swoje sekrety. Mógłbym przenieść Cię stąd do bezpieczniejszej lokalizacji,	هذا المكان، رغم وحشيته وامتلائه بالمخاطر، يخفي أيضاً أسراره. يمكنني نقلك من هنا إلى موقع أكثر أماناً،
+To musi być to miejsce. Cholera, ziemia w tym[ENTER]miejscu jest wyjątkowo twarda. Hmm...[ENTER][ENTER]Hej, widzę jakąś Skrzynkę! 	لا بد أن هذا هو المكان. تباً، الأرض في هذا[ENTER]المكان صلبة بشكل استثنائي. همم...[ENTER][ENTER]مهلاً، أرى صندوقاً ما! 
+To nie tak miało być...	لم يكن يجب أن يكون الأمر هكذا...
+To nie wina Taureana, że Porcelana Yonaha jest[ENTER]rozbita. To promieniowanie Kamieni Metin wpływa[ENTER]na to, że wszystko staje się tak bardzo kruche.[ENTER]Nazbieraj Siana dla Yonaha, aby mógł bezpieczniej[ENTER]przechowywać swoją porcelanę! Kilku mieszkańców[ENTER]wioski na pewno będzie w stanie ci trochę[ENTER]odstąpić. 	ليس ذنب طاوران أن خزف يوناه[ENTER]مكسور. إن إشعاع حجارة الماتين[ENTER]هو الذي يجعل كل شيء هشاً[ENTER]إلى هذا الحد. اجمع التبن[ENTER]ليوناه ليتمكن من حفظ خزفه بأمان[ENTER]أكبر! سيتمكن بعض أهل القرية[ENTER]بالتأكيد من التنازل لك عن القليل. 
+To stara i wartościowa Zbroja. Jedna z lepszych[ENTER]zrobionych przez Kowala. 	هذا درع قديم وثمين. أحد أفضل ما صنعه[ENTER]الحداد. 
+To w zasadzie tyle, zresztą sprawdź sam, trening czyni mistrza, na pewno dasz sobie rade!	هذا كل شيء في الواقع، ثم جرّب بنفسك، التدريب يصنع الأستاذ، وستتدبر أمرك بالتأكيد!
+To ładna wioska... Ale czy w ogóle coś się tu[ENTER]dzieje? Jest specjalne miejsce, gdzie mogę Cię[ENTER]przenieść. Jednak zła siła znowu rośnie, czas i[ENTER]przestrzeń powoli ulegają chaosowi. Dlatego[ENTER]powrót nie zawsze się udaje... Hmm. Czy chcesz[ENTER]się gdzieś przenieść?	إنها قرية جميلة... لكن هل يحدث فيها أي شيء أصلاً؟[ENTER]هناك مكان خاص يمكنني نقلك إليه.[ENTER]لكن القوة الشريرة تنمو من جديد، والزمان[ENTER]والمكان يغرقان تدريجياً في الفوضى. لذلك[ENTER]العودة لا تنجح دائماً... همم. هل تريد[ENTER]الانتقال إلى مكان ما؟
+Transmutacja Smoczego Kamienia 	تحويل حجر التنين 
+Trudny Loch Małp Sangsun Dong	برج القردة الصعب سانغسون دونغ
+Trzymaj i wpuść mnie! 	أمسك وأدخلني! 
+Trzymaj jeszcze trochę Yang ode mnie. A teraz idę się[ENTER]przespać. 	احتفظ بقليل آخر من اليانغ مني. والآن سأذهب[ENTER]لأنام. 
+Trzymasz amulet wysoko, a jego magiczna energia zaczyna się rozprzestrzeniać po powierzchni wody. Jasne światło emanuje z amuletu, przenikając przez wodę, oczyszczając ją z zanieczyszczeń. Widzisz, jak woda stopniowo staje się krystalicznie czysta, a życie powraca do zbiornika. Ryby zaczynają się swobodnie poruszać, a rośliny odzyskują swoją zieloną barwę.	ترفع التعويذة عالياً، وتبدأ طاقتها السحرية بالانتشار على سطح الماء. ينبعث ضوء ساطع من التعويذة ويخترق الماء ويطهره من الشوائب. ترى الماء يصبح صافياً كالبلور تدريجياً وتعود الحياة إلى المسطح المائي. تبدأ الأسماك بالتحرك بحرية وتستعيد النباتات لونها الأخضر.
+Twoim zadaniem jest bezpieczne przetransportowanie skrzyni pełnej cennych artefaktów do %s, gdzie czeka na nią brat dozorcy. Misja jest ryzykowna, gdyż drogi te są patrolowane przez niebezpieczny gang Czarnego Wiatru, który nie zawaha się przed atakiem w celu przejęcia cennych przedmiotów. Twoje umiejętności walki, szybkość i czujność zostaną wystawione na próbę, gdyż masz zaledwie 10 minut na dotarcie do celu.	مهمتك هي نقل صندوق مليء بالقطع الأثرية الثمينة بأمان إلى %s حيث ينتظره أخو الحارس. المهمة محفوفة بالمخاطر، فهذه الطرق تدوريها عصابة الريح السوداء الخطيرة التي لن تتردد في الهجوم للاستيلاء على الأغراض الثمينة. ستُختبر مهاراتك القتالية وسرعتك ويقظتك، فلديك 10 دقائق فقط للوصول إلى الوجهة.
+Twoja odwaga i determinacja w obliczu niewyobrażalnych wyzwań pokazały mi, że jesteś godzien więcej niż tylko słów uznania. Jesteś gotów odkrywać głębsze tajemnice naszego świata. Dlatego ofiaruję ci dostęp do starożytnych receptur na mikstury, które mogą odmienić losy bitew. Używaj ich mądrze i pamiętaj, że każda wiedza niesie za sobą odpowiedzialność.	لقد أظهرت لي شجاعتك وعزيمتك في مواجهة تحديات لا تُتصور أنك تستحق أكثر من كلمات التقدير. أنت مستعد لاكتشاف أسرار أعمق في عالمنا. لذلك أمنحك الوصول إلى وصفات إكسيرات قديمة قد تغيّر مصير المعارك. استخدمها بحكمة، وتذكّر أن كل معرفة تحمل مسؤولية.
+Twoja postać może zutylizować punkty staminy (żółty pasek pod paskiem PE), a ty dojdziesz do docelowego miejsca szybciej. Sprawdź umiejętność Sprintu, która dostępna jest w oknie Umiejętności.	تستطيع شخصيتك استهلاك نقاط التحمل (الشريط الأصفر تحت شريط SP) وستصل إلى الوجهة أسرع. جرّب مهارة العدو السريع المتوفرة في نافذة المهارات.
+Twoje działania nie przeszły niezauważone, przyjacielu. Synowie Pustyni są Ci wdzięczni za wsparcie i oddanie.	أفعالك لم تمر دون أن يلاحظها أحد يا صديقي. أبناء الصحراء ممتنون لك على دعمك وإخلاصك.
+Twoje działania w Dolinie Seungryong przyniosły wymierne rezultaty. Potwory zostały wybite, a zagrożenie tymczasowo zażegnane. Bez Ciebie sytuacja mogłaby wymknąć się spod kontroli.	أفعالك في وادي سيونغريونغ حققت نتائج ملموسة. تم القضاء على الوحوش وزال الخطر مؤقتاً. بدونك كان الوضع قد يخرج عن السيطرة.
+Twoje pozostałe punkty zostaną dodane jako punkty[ENTER]statusu. 	ستُضاف نقاطك المتبقية كنقاط[ENTER]حالة. 
+Twoje wysiłki na pewno nie poszły na marne. Jak obiecałem, mam dla Ciebie specjalną nagrodę. Oto dodatkowe 45 miejsc w Twoim depozycie. Teraz będziesz mógł przechowywać więcej przedmiotów i lepiej przygotować się na przyszłe wyzwania.	جهودك لم تذهب سدى بالتأكيد. كما وعدت، لدي لك مكافأة خاصة. هذه 45 خانة إضافية في مخزنك. الآن ستتمكن من تخزين المزيد من الأغراض والاستعداد بشكل أفضل للتحديات القادمة.
+Töte den Flammenkönig und fange sein brennendes Blut auf 	اقتل ملك اللهب والتقط دمه المشتعل 
+Ucieczka Nabiry	هروب نابيرا
+Udaj się do Baek-Go, naszego miejscowego lekarza. Być może on będzie miał odpowiednią wiedzę i pomoże nam stworzyć przedmiot, który oczyści wody. Znajdziesz go w wiosce, niedaleko rynku.	اذهب إلى بايك-غو، طبيبنا المحلي. ربما لديه المعرفة المناسبة وسيساعدنا في صنع غرض يطهر المياه. ستجده في القرية، بالقرب من السوق.
+Udaj się do Doliny Seungryong i poluj na Orków[ENTER]Wojowników albo Elitarnych Orków Wojowników,[ENTER]aż znajdziesz jakąś wskazówkę[ENTER]dotyczącą pochodzenia Wonda-Rima. 	اذهب إلى وادي سيونغريونغ واصطد محاربي[ENTER]الأورك أو محاربي الأورك النخبة،[ENTER]حتى تجد دليلاً[ENTER]يخص أصل وندا-ريم. 
+Udaj się do Handlarki Różności i dowiedz się,[ENTER]dlaczego są opóźnienia w dostawie dodatkowego[ENTER]zaopatrzenia w mikstury. 	اذهب إلى تاجرة الأغراض المتنوعة واعرف[ENTER]سبب التأخير في توريد الإمدادات الإضافية[ENTER]من الإكسيرات. 
+Udaj się do Kapitana i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	اذهب إلى القبطان وحاول إقناعه بأن[ENTER]يؤمّن طرق التجارة من النمور. 
+Udaj się do Rybaka, aby powiadomić go o tym co udało Ci się zrobić.	اذهب إلى الصياد لتخبره بما نجحت في فعله.
+Udaj się do Uriela. On może mieć odpowiednią wiedzę, aby rozwiązać ten problem na stałe.	اذهب إلى أوريل. قد تكون لديه المعرفة المناسبة لحل هذه المشكلة بشكل دائم.
+Udaj się na Ogniste Ziemie Doyyumhwaji i poszukaj[ENTER]Skamieniałych Łez Smoczego Boga Baljit Elvedin.[ENTER]Zbierz od razu trochę Obsydianu, znajdziesz go u[ENTER]Płomieni. 	اذهب إلى أرض النار دويومهواجي وابحث عن[ENTER]دموع إله التنين بالجيت إلفيدين المتحجرة.[ENTER]اجمع في الحال بعض الأوبسيديان، ستجده عند[ENTER]اللهب. 
+Udało Ci się otrzymać Nici od Ariyoung.	نجحت في الحصول على الخيوط من أريونغ.
+Udało Ci się wytworzyć Fioletową Miksturę, pogadaj z Baek-Go.	نجحت في صنع الإكسير البنفسجي، تحدث مع بايك-غو.
+Udało Ci się zdobyć %s.	نجحت في الحصول على %s.
+Udało Ci się zdobyć Esencję Natury.	نجحت في الحصول على جوهر الطبيعة.
+Udało Ci się zdobyć wszystkie materiały? Pokaż[ENTER]no... Rzeczywiście, wszystko jest. Dzięki twojej[ENTER]pomocy mogę poszerzyć swoją ofertę, wspaniale![ENTER]W ramach podziękowania przygotowałem dla Ciebie[ENTER]coś specjalnego. Sam zobacz i wybierz, które[ENTER]najbardziej Ci się podobają.	نجحت في الحصول على جميع المواد؟ أرني[ENTER]إذن... فعلاً، كل شيء موجود. بفضل مساعدتك[ENTER]أستطيع توسيع عروضي، رائع![ENTER]شكراً لك أعددت لك[ENTER]شيئاً مميزاً. انظر بنفسك واختر ما[ENTER]يعجبك أكثر.
+Udało ci się zdobyć wszystkie sztuki Skóry[ENTER]Mantykory. Zanieś je do Yon-I-Walker. 	نجحت في الحصول على جميع قطع جلد[ENTER]المانتيكور. خذها إلى يوناي والكر. 
+Udało ci się zebrać wszystkie potrzebne materiały.Wróć do Ducha Wojownika. Znajdziesz go na 2.[ENTER]piętrze Groty Wygnańców. Potrzebujesz ponadto[ENTER]150 000 Yang, by otrzymać marmur. 	نجحت في جمع جميع المواد اللازمة. عُد إلى روح المحارب. ستجده في الطابق 2[ENTER]من كهف المنفيين. تحتاج بالإضافة إلى ذلك[ENTER]إلى 150 000 يانغ للحصول على الرخام. 
+Udało ci się znaleźć rybaka?[ENTER]Wspaniale. Dzięki twojej eskapadzie zaoszczędzę[ENTER]sporo czasu. W nagrodę dostaniesz ode mnie trochę[ENTER]Yang i doświadczenia. 	هل نجحت في العثور على الصياد؟[ENTER]رائع. بفضل رحلتك سأوفر[ENTER]الكثير من الوقت. كمكافأة ستحصل مني على بعض[ENTER]اليانغ والخبرة. 
+Udało mi się zdobyć wszystkie potrzebne składniki do stworzenia Amuletu. Muszę udać się do Uriela.	نجحت في الحصول على جميع المكونات اللازمة لصنع التعويذة. يجب أن أذهب إلى أوريل.
+Udało się wytworzyć miksturę.	تم صنع الإكسير بنجاح.
+Udało się! To Twoja pierwsza mikstura! Pogadaj z Baek-Go.	نجحت! هذا أول إكسير لك! تحدث مع بايك-غو.
+Ulepszacze Dolina/Hwang/Pustynia	أغراض التحسين الوادي/هوانغ/الصحراء
+Ulepszacze M1/M2	أغراض التحسين M1/M2
+Ulepszacze Sohan/Piekło/Las/DT	أغراض التحسين سوهان/الجحيم/الغابة/DT
+Upiorna Kula Polimorfii 	كرة التحول الشبحية 
+Uriel dokładnie przeanalizował[ENTER]Piątą Stronę tajemniczej Książki,[ENTER]którą zdobyłeś od Bestialskiego Kapitana.[ENTER]Powinieneś jak najszybciej się z nim [ENTER]skontaktować. 	حلل أوريل بدقة[ENTER]الصفحة الخامسة من الكتاب الغامض[ENTER]الذي حصلت عليه من القبطان الوحشي.[ENTER]يجب أن تتواصل معه[ENTER]في أسرع وقت. 
+Ustawiono maksymalny poziom reputacji wszystkich frakcji.	تم ضبط أعلى مستوى للسمعة لجميع الفصائل.
+Uuu, aaa, iii!	أوو، آآ، إيي!
+Uwaga![ENTER]Na czat handlowy wysyłaj tylko oferty handlu, w przeciwnym wypadku narażasz się na czasową blokadę czatu.	تنبيه![ENTER]أرسل في دردشة التجارة عروض التجارة فقط، وإلا فإنك تعرض نفسك لحظر مؤقت من الدردشة.
+Uwolniłeś się od Klątwy Małp.	تحررت من لعنة القردة.
+Uzbierałeś wystarczająco dużo doświadczenia, aby[ENTER]móc służyć twojemu królestwu jako[ENTER]pełnowartościowy wojownik. Od tej chwili Kapitan[ENTER]będzie twoim zleceniodawcą. Znajdziesz go w[ENTER]pierwszej wiosce. Nie zwlekaj zbyt długo. 	جمعت ما يكفي من الخبرة لتتمكن من[ENTER]خدمة مملكتك كمحارب[ENTER]كامل. من هذه اللحظة سيكون القبطان[ENTER]هو من يكلفك بالمهام. ستجده في[ENTER]القرية الأولى. لا تتأخر كثيراً. 
+Użyłeś Oczyszczającego Amuletu Wód. Wody zostały oczyszczone, a życie powraca do zbiornika. Wykonałeś ważny krok w przywracaniu równowagi w naturze.	استخدمت تعويذة تطهير المياه. تم تطهير المياه وعادت الحياة إلى المسطح المائي. لقد خطوت خطوة مهمة في إعادة التوازن إلى الطبيعة.
+Verbannung des Rotdrachen 	نفي التنين الأحمر 
+Verbleibende Zutaten 	المكونات المتبقية 
+W jaki sposób ma ustalić, czy szlaki są[ENTER]bezpieczne. Tych kilka Futer to nie jest żaden[ENTER]dowód. 	كيف سيحدد هل الطرق[ENTER]آمنة. هذه القليل من الفراء ليس[ENTER]دليلاً على شيء. 
+W końcu Futra przyniosą mi duży zysk...eh![ENTER]Jeszcze jesteś tutaj? Dzięki tobie szlaki są[ENTER]znowu bezpieczne! Jestem przekonany, że Kapitan[ENTER]wynagrodzi cię po królewsku. 	أخيراً ستجلب لي الفراء ربحاً كبيراً... آه![ENTER]ما زلت هنا؟ بفضلك الطرق[ENTER]آمنة من جديد! أنا واثق أن القبطان[ENTER]سيكافئك مكافأة ملكية. 
+W mojej pracowni zamieniam Księgi Umiejętności na potężne Pergaminy. Te księgi zawierają wiedzę z dalekich krain i czasów, a ja potrafię wydobyć z nich esencję, aby stworzyć pergamin zdolny przenosić nowe zaklęcia. Pomyśl tylko, jak wiele możesz osiągnąć, posiadając jeden z nich! Jaką księgę pragniesz przekształcić dzisiaj?	في مشغلي أحوّل كتب المهارات إلى مخطوطات قوية. تحتوي هذه الكتب على معرفة من أراضٍ وأزمنة بعيدة، وأنا أستطيع استخراج جوهرها لصنع مخطوطة قادرة على حمل تعاويذ جديدة. فكّر فقط كم يمكنك أن تحقق وأنت تملك واحدة منها! أي كتاب تريد تحويله اليوم؟
+W mrocznych zakamarkach Wieży Demonów, Brutalne Demony Przywódcy i Brutalne Duchy Żalu kontrolują zło, które przenika przez jej mury. Ich obecność stawia pod znakiem zapytania bezpieczeństwo całej krainy. Twoim zadaniem jest oczyścić Wieżę z tych potężnych wrogów, aby zapobiec rozprzestrzenianiu się ich wpływów i przywrócić porządek w tym przeklętym miejscu.	في زوايا برج الشياطين المظلمة، يتحكم الشياطين القادة الوحشيون وأرواح الحزن الوحشية بالشر المتسرب عبر جدرانه. وجودهم يضع أمن الأرض كلها موضع تساؤل. مهمتك هي تطهير البرج من هؤلاء الأعداء الأقوياء لمنع انتشار نفوذهم وإعادة النظام إلى هذا المكان الملعون.
+W okolicy rośnie rzadki Kwiat Brzoskwini. Znajdź go, użyj swojego nożyka, aby go zebrać, a następnie wróć do mnie. Wystarczy 10 sztuk. Pamiętaj, że precyzja i delikatność są kluczowe podczas zbierania ziół.	تنمو في المنطقة زهرة الخوخ النادرة. ابحث عنها، واستخدم سكينك لقطفها، ثم عُد إليّ. يكفي 10 قطع. تذكّر أن الدقة والرقة أساسيتان عند جمع الأعشاب.
+W ramach wprowadzenia do Zielarstwa Baek-Go poprosił mnie o zdobycie 10 sztuk Kwiatu Brzoskwini, roślinę mogę znaleźć w okolicy Miasta Pierwszego. Do zebrania Kwiatu będę potrzebować Nożyk Zielarza, który mogę zakupić u samego Baek-Go. Zaznaczył też, że nie muszę zbierać kwiatków, mogę je zdobyć z potworów lub od innych graczy.	كمدخل إلى علم الأعشاب طلب مني بايك-غو الحصول على 10 قطع من زهرة الخوخ، وهي نبتة أستطيع العثور عليها بالقرب من المدينة الأولى. لقطف الزهرة سأحتاج إلى سكين العشّاب، الذي أستطيع شراءه من بايك-غو نفسه. وأشار أيضاً إلى أنني لست مضطراً لقطف الزهور، يمكنني الحصول عليها من الوحوش أو من لاعبين آخرين.
+W sercu Lasu Duchów, Metiny Pung-Ma emanują mroczną energią, wzmacniając siły zła. Zniszcz je, aby przerwać klątwę i oczyścić las z ciemnych mocy.	في قلب غابة الأرواح، تنبعث من ماتين بونغ-ما طاقة مظلمة تقوّي قوى الشر. دمّرها لتكسر اللعنة وتطهر الغابة من القوى المظلمة.
+W takim razie ustal teraz liczbę: 	إذن حدد الرقم الآن: 
+W twojej dłoni spoczywa fragment kamienia. Mieni[ENTER]się on dziwnym blaskiem, a ty czujesz jak[ENTER]przepełnia cię jego moc.[ENTER]Cóż to za tajemniczy kamień? Zanieś go do[ENTER]alchemika. Na pewno będzie w stanie ci pomóc. 	في يدك قطعة من حجر. يتلألأ[ENTER]ببريق غريب، وتشعر كيف[ENTER]تملؤك قوته.[ENTER]ما هذا الحجر الغامض؟ خذه إلى[ENTER]الكيميائي. سيتمكن بالتأكيد من مساعدتك. 
+W zabrudzonej torbie jednego z zabitych Orków[ENTER]Wojowników znalazłeś stary List. Ledwo można go[ENTER]odczytać, ale rozpoznałeś na nim imię Wonda-Rima.[ENTER]Właśnie znalazłeś poczebną wskazówkę. Zanieś[ENTER]natychmiast List Wonda-Rima. 	وجدت في حقيبة متسخة لأحد محاربي الأورك[ENTER]الذين قتلتهم رسالة قديمة. بالكاد يمكن[ENTER]قراءتها، لكنك تعرفت فيها على اسم وندا-ريم.[ENTER]لقد وجدت للتو الدليل المطلوب. خذ[ENTER]الرسالة فوراً إلى وندا-ريم. 
+Waryong (M3)	واريونغ (M3)
+Was kann ich für dich tun Ah ein Brief Yak Hwan bittet also um meine Hilfe Dann werden wir mal versuchen Licht in die Dunkelheit zu bringen 	ماذا أستطيع أن أفعل لك؟ آه، رسالة. إذن ياك هووان يطلب مساعدتي. حسناً، لنحاول إدخال النور إلى الظلام 
+Was Süßes 	شيء حلو 
+Według informacji od Uriela, sposobem na zanieczyszczone wody będzie wytworzenie specjalnego Amuletu, który posiada magiczne właściwości. Do jego stworzenia potrzebuję:	وفق معلومات من أوريل، فإن الحل للمياه الملوثة هو صنع تعويذة خاصة تملك خصائص سحرية. لصنعها أحتاج إلى:
+Według przeprowadzonych badań przez Uriela siedem[ENTER]Smoczych Kapłanek należało do Mrocznego Narodu.[ENTER]Zbadaj Stary Nagrobek na Górze Sohan. Tam miała[ENTER]znajdować się wieki temu stolica Mrocznego[ENTER]Narodu. 	وفق أبحاث أجراها أوريل، فإن سبع[ENTER]كاهنات من كاهنات التنين كنّ ينتمين إلى الشعب المظلم.[ENTER]افحص الشاهد القديم على جبل سوهان. هناك كانت[ENTER]تقع منذ قرون عاصمة الشعب[ENTER]المظلم. 
+Wejście bez przepustki możliwe jest dopiero od %d poziomu.	الدخول بدون تصريح ممكن فقط من المستوى %d.
+Wejście za pomocą kluczy jest również objęte limitem.	الدخول بالمفاتيح خاضع أيضاً للحد.
+Wenn du das Blut erhalten hast musst du so schnell wie möglich zu mir zurückkehren Denn selbst dieses Gefäß kann seine Hitze nur für eine begrenzte Zeit ohne Schaden überstehen 	عندما تحصل على الدم عليك أن تعود إليّ بأسرع ما يمكن. لأنه حتى هذا الوعاء لا يستطيع تحمل حرارته دون ضرر إلا لفترة محدودة 
+Wenn du es schaffst 1000 Flammendämonen zu besiegen wird die Verteidigungslinien um Razador empfindlich schwächen 	إن نجحت في هزيمة 1000 شيطان لهب فستضعف خطوط الدفاع حول رازادور بشكل ملحوظ 
+Weź Posępną Drewnianą Maskę i udaj się do[ENTER]Doyyumhwaji. Poszukaj tam Ognistych Duchów.[ENTER]Możliwe, że już je kiedyś spotkałeś - są to[ENTER]stworzenia, które cały czas otacza ogień. 	خذ القناع الخشبي الكئيب واذهب إلى[ENTER]دويومهواجي. ابحث هناك عن أرواح النار.[ENTER]ربما التقيت بها من قبل - إنها[ENTER]مخلوقات تحيط بها النار دائماً. 
+Widzisz w wodzie świecącą gwiazdę. Czy chcesz ją podnieść?	ترى في الماء نجمة متوهجة. هل تريد التقاطها؟
+Widzisz? Tam!	هل ترى؟ هناك!
+Widzę ogień walki w twoich oczach. Moje imię to Min-Sun, to wszystko co powinno cię interesować. Może zechcesz porozmawiać, bo mam dla ciebie zadanie, które tylko ktoś tak biegły jak ty mógłby wykonać.	أرى نار القتال في عينيك. اسمي مين-سون، وهذا كل ما يجب أن يهمك. ربما تريد التحدث، فلدي مهمة لك لا يستطيع إنجازها إلا من هو بارع مثلك.
+Widzę, że interesuje Cię łowienie ryb. Niestety, nie mogę ci teraz pomóc. Musisz zdobyć więcej doświadczenia, aby móc zrozumieć i poradzić sobie z wyzwaniami, jakie niosą ze sobą nasze zanieczyszczone wody. Wróć do mnie, gdy osiągniesz 30 poziom.	أرى أنك مهتم بصيد السمك. للأسف لا أستطيع مساعدتك الآن. عليك اكتساب المزيد من الخبرة لتتمكن من فهم التحديات التي تحملها مياهنا الملوثة والتعامل معها. عُد إليّ عندما تبلغ المستوى 30.
+Widzę, że interesujesz się zielarstwem, ale obawiam się, że nie jesteś jeszcze wystarczająco doświadczony. Powróć, gdy osiągniesz poziom 15, a wtedy chętnie wprowadzę Cię w tajniki zielarstwa.	أرى أنك مهتم بعلم الأعشاب، لكنني أخشى أنك لست ذا خبرة كافية بعد. عُد عندما تبلغ المستوى 15، وعندها سأعرّفك بكل سرور على أسرار علم الأعشاب.
+Widzę, że niesiesz ze sobą Kamienie Duszy, te rzadkie i potężne artefakty, które skrywają w sobie tajemnice starych światów. Moje umiejętności pozwalają mi przekształcić ich mistyczną energię w Magiczny Pyl. Każdy kamień kryje w sobie inny rodzaj mocy, więc wybierz mądrze, którego pragniesz oddać. Pamiętaj, wędrowcze, że każda wymiana to także pewien rodzaj pożegnania z fragmentem starej magii. Czy jesteś gotów na ten rytuał? Jakie Kamienie Duszy chciałbyś przekazać na przemianę?	أرى أنك تحمل معك حجارة الروح، تلك القطع الأثرية النادرة والقوية التي تخفي أسرار العوالم القديمة. تسمح لي مهاراتي بتحويل طاقتها الغامضة إلى غبار سحري. كل حجر يخفي نوعاً مختلفاً من القوة، فاختر بحكمة أيها تريد التخلي عنه. تذكّر أيها المسافر، أن كل تبادل هو أيضاً نوع من الوداع لجزء من سحر قديم. هل أنت مستعد لهذا الطقس؟ أي حجارة روح تريد أن تسلّمها للتحويل؟
+Widzę, że powróciłeś. I co najważniejsze – przyniosłeś to, o co cię prosiłam. Teraz otrzymasz coś wyjątkowego.	أرى أنك عدت. والأهم - أحضرت ما طلبته منك. الآن ستحصل على شيء مميز.
+Widzę, że udało ci się dotrzeć, i to w jednym kawałku! Dziękuję za dostarczenie tej skrzyni. Wiesz, nie każdy miałby odwagę stawić czoła wyzwaniom, które na ciebie czyhały po drodze.	أرى أنك نجحت في الوصول، وسالماً! شكراً لتسليم هذا الصندوق. أتعلم، ليس كل أحد كان سيجرؤ على مواجهة التحديات التي كانت تتربص بك في الطريق.
+Wiedziałem, że Ci się uda, nie było to trudne, no nie? Masz pełen zestaw umiejętności do wytwarzania mikstur samodzielnie.	كنت أعلم أنك ستنجح، لم يكن الأمر صعباً، أليس كذلك؟ لديك الآن مجموعة كاملة من المهارات لصنع الإكسيرات بنفسك.
+Wiele lat temu odkryłem recepturę, która pozwala przedłużać działanie mikstur. Była to tajemnica, którą odziedziczyłem od mojego mentora, starożytnego alchemika z dalekiego wschodu.	قبل سنوات كثيرة اكتشفت وصفة تتيح إطالة مفعول الإكسيرات. كانت سراً ورثته عن معلمي، كيميائي قديم من الشرق البعيد.
+Wielka Rewolta Orków I 	ثورة الأورك الكبرى I 
+Wielka Rewolta Orków II 	ثورة الأورك الكبرى II 
+Wielu moich myśliwych było powołanych jako[ENTER]wojownicy do walki i zginęli. Stało się[ENTER]niemożliwe zachowanie równowagi w populacji[ENTER]dzikich zwierząt. Szczególnie dzikie koty[ENTER]powiększają swój rewir i zagrażają podróżującym. 	كثير من صيادي تم استدعاؤهم[ENTER]كمحاربين للقتال وماتوا. أصبح[ENTER]من المستحيل الحفاظ على التوازن في أعداد[ENTER]الحيوانات البرية. القطط البرية خصوصاً[ENTER]توسع نطاقها وتهدد المسافرين. 
+Wiemy o już o pięciu poziomach w Diabelskich[ENTER]Katakumbach. Na piątym i ostatnim nam znanym[ENTER]poziomie spotkasz Tartar, to okrutny generał[ENTER]Agwi, który jest trzeci w hierarchii po królu[ENTER]Azrael, oraz księciu o imieniu Charon. Zniszcz[ENTER]go, używając do tego Łzy Niebios! 	نعلم بالفعل عن خمسة مستويات في سراديب[ENTER]الشيطان. في المستوى الخامس والأخير الذي نعرفه[ENTER]ستلتقي بتارتار، الجنرال القاسي[ENTER]أغوي، الثالث في التسلسل بعد الملك[ENTER]عزرائيل والأمير المدعو شارون. دمّر[ENTER]هذا الجنرال مستخدماً دمعة السماء! 
+Willkommen ich habe dich bereits erwartet Ich brauche etwas Hilfe dabei die Gravur in diesem Nietenhalsband zu entschlüsseln 	أهلاً، كنت في انتظارك. أحتاج إلى بعض المساعدة في فك رموز النقش على هذا الطوق المسمّر 
+Witaj na serwerze testowym MT2009 PLUS!	مرحباً بك في الخادم التجريبي MT2009 PLUS!
+Witaj![ENTER]Niestety ktoś wpadł na ten sam trop, co my. [ENTER]Nie mam zatem czasu do stracenia. Pod[ENTER]koniec  piątej strony napisane jest, że Lee Seop[ENTER]następnie szukał złej energii w Lochu Pająków.[ENTER]Jeśli tam coś znajdziesz, przyjdź natychmiast do[ENTER]mnie! Spalam się z niecierpliwości! 	مرحباً![ENTER]للأسف وصل شخص آخر إلى الأثر نفسه الذي وصلنا إليه.[ENTER]لذلك ليس لدي وقت أضيعه. في[ENTER]نهاية الصفحة الخامسة مكتوب أن لي سوب[ENTER]بحث بعد ذلك عن الطاقة الشريرة في برج العناكب.[ENTER]إن وجدت هناك شيئاً، تعال فوراً إلي![ENTER]أكاد أحترق من نفاد الصبر! 
+Witaj, dobrze Cię znowu widzieć. Bardzo niepokoi mnie ilość przeklętych zwierząt. 	مرحباً، من الجيد رؤيتك مجدداً. أشعر بقلق شديد من عدد الحيوانات الملعونة. 
+Witaj, smakoszu! Jeśli masz składniki, mogę zamienić je w kulinarne arcydzieło. Przygotuję potrawę, która nie tylko nasyci Twoje ciało, ale i zachwyci Twoje zmysły.	مرحباً أيها الذواقة! إن كانت لديك المكونات، يمكنني تحويلها إلى تحفة طهي. سأعدّ طبقاً لا يُشبع جسدك فحسب، بل يبهج حواسك أيضاً.
+Witaj, widzę, że twój koń wygląda na dobrze zadbanego, ale brakuje mu jednej rzeczy, która uczyniłaby twoje podróże znacznie łatwiejszymi. Wiesz, o czym mówię? O jukach!	مرحباً، أرى أن حصانك يبدو معتنى به جيداً، لكن ينقصه شيء واحد يجعل رحلاتك أسهل بكثير. أتعرف عمّا أتحدث؟ حقائب السرج!
+Witaj, śmiałku. Moje umiejętności są tak tajemnicze, jak moje pochodzenie. Znajdziesz tu moc tkwiącą w magicznych składnikach, które przyniosłeś. Jako Sura, istota na pograniczu światów, jestem w stanie odkryć ich ukryte możliwości. Przekaż mi te artefakty, a połączę je w przedmiot o niezwykłej mocy.	مرحباً أيها المغامر. مهاراتي غامضة كغموض أصلي. ستجد هنا قوة كامنة في المكونات السحرية التي أحضرتها. أنا سورا، كائن على حدود العوالم، وأستطيع كشف إمكاناتها الخفية. سلّمني هذه القطع الأثرية وسأدمجها في غرض ذي قوة استثنائية.
+Witaj. Zwracam się do Ciebie z pilnym zadaniem. Potrzebuję, abyś dostarczył skrzynię pełną cennych artefaktów do mojego brata, który jest dozorcą w %s. Niestety, trasa, którą musisz przebyć, jest niebezpieczna — gang Czarnego Wiatru nie cofnie się przed niczym, aby przejąć skrzynię.	مرحباً. أتوجه إليك بمهمة عاجلة. أحتاج منك أن توصل صندوقاً مليئاً بالقطع الأثرية الثمينة إلى أخي، وهو حارس في %s. للأسف الطريق الذي عليك قطعه خطر - عصابة الريح السوداء لن تتراجع عن شيء للاستيلاء على الصندوق.
+Witamy w MT2009 PLUS 	مرحباً بك في MT2009 PLUS 
+Woda w oazie jest krystalicznie czysta, błyszcząca w promieniach słońca. W głębinach dostrzegasz migoczącą, świetlistą gwiazdę, która zdaje się przyciągać twoją uwagę.	مياه الواحة صافية كالبلور، تلمع في أشعة الشمس. وفي الأعماق ترى نجمة متلألئة مضيئة، كأنها تجذب انتباهك.
+Wody są już czyste.	المياه نظيفة بالفعل.
+Wody zostały oczyszczone. Idź do Rybaka, aby powiedzieć mu o wszystkim.	تم تطهير المياه. اذهب إلى الصياد لتخبره بكل شيء.
+Wróciłeś już. Zapomniałeś symptomy? Musisz[ENTER]uważniej słuchać, gdy ktoś mówi coś do ciebie.[ENTER]Mojego brata boli głowa i ma zaczerwienioną[ENTER]skórę. Przekaż to Baek-Go! 	لقد عدت بالفعل. هل نسيت الأعراض؟ عليك[ENTER]أن تصغي بانتباه أكبر عندما يقول لك أحد شيئاً.[ENTER]أخي يعاني من صداع وجلده محمر.[ENTER]أبلغ هذا لبايك-غو! 
+Wróć do Handlarki Różności 	عُد إلى تاجرة الأغراض المتنوعة 
+Wróć do Handlarza Zbrojami. 	عُد إلى تاجر الدروع. 
+Wróć do Mirine! 	عُد إلى ميريني! 
+Wróć do Rybaka	عُد إلى الصياد
+Wróć do Strażnika Wsi 	عُد إلى حارس القرية 
+Wróć do Strażnika Wsi i daj mu jego Mikstury. 	عُد إلى حارس القرية وأعطه إكسيراته. 
+Wróć do Uriela z próbkami 	عُد إلى أوريل بالعينات 
+Wróć do Uriela! 	عُد إلى أوريل! 
+Wróć kiedy wykonasz misję.	عُد عندما تنجز المهمة.
+Wróć pochwal się urielowi 	عُد وتباهَ أمام أوريل 
+Wskazówka: do następnego zadania musisz mieć co[ENTER]najmniej 55 poziom. 	تلميح: للمهمة التالية يجب أن يكون مستواك[ENTER]55 على الأقل. 
+Wskrzeszanie zmarłych... sama myśl o tym[ENTER]przyprawia mnie palpitacje serca. Wasale Mroku[ENTER]wykorzystują Czarne Złoto w celach zestawienia[ENTER]całej armii nieumarłych. Musimy ich powstrzymać! 	إحياء الموتى... مجرد التفكير في ذلك[ENTER]يصيبني بخفقان القلب. أتباع الظلام[ENTER]يستخدمون الذهب الأسود لتجميع[ENTER]جيش كامل من الأموات الأحياء. يجب أن نوقفهم! 
+Wszyscy bardzo cierpimy z powodu straty Bae-Yong.[ENTER]Jednak jesteśmy dumni z niego. Wykonał swoją[ENTER]misję do końca - mamy teraz wszystkie części[ENTER]listu. 	نعاني جميعاً كثيراً من فقدان باي-يونغ.[ENTER]لكننا فخورون به. لقد أنجز[ENTER]مهمته حتى النهاية - لدينا الآن جميع أجزاء[ENTER]الرسالة. 
+Wszystkie siły w przyrodzie posiadają swoją[ENTER]przeciwwagę – światło i ciemność, ogień i woda,[ENTER]dobro i zło. Czarna Materia również posiada swoje[ENTER]przeciwieństwo, które jest w stanie ją[ENTER]zneutralizować - to Czysty Lumen. 	لكل قوة في الطبيعة ما يوازنها - النور والظلام،[ENTER]النار والماء، الخير والشر.[ENTER]والمادة السوداء أيضاً لها نقيضها[ENTER]القادر على تحييدها - إنه اللومن[ENTER]النقي. 
+Wszystkie Starożytne Pieczęcie zostały otwarte.[ENTER]Teraz dotrzesz na 5. poziom Wieży Demonów.[ENTER]Zabij wszystkie potwory na 5. piętrze, jednak[ENTER]uważaj! Piętro to należy do Elitarnego Króla[ENTER]Demonów! 	تم فتح جميع الأختام القديمة.[ENTER]الآن ستصل إلى المستوى 5 من برج الشياطين.[ENTER]اقتل جميع الوحوش في الطابق الخامس، لكن[ENTER]احذر! هذا الطابق ينتمي إلى ملك[ENTER]الشياطين النخبة! 
+Wszystko co wiedziałem, to ci już powiedziałem.[ENTER]Jedyną wskazówką, która może nam jeszcze pomóc,[ENTER]są Orkowie Wojownicy. Niestety z nimi nie można[ENTER]rozsądnie porozmawiać... 	كل ما كنت أعرفه قد أخبرتك به بالفعل.[ENTER]الدليل الوحيد الذي قد يساعدنا بعد،[ENTER]هم محاربو الأورك. للأسف لا يمكن التحدث[ENTER]معهم بعقلانية... 
+Wszystko zaczęło się od Łez, którymi Smoczy Bóg[ENTER]opłakiwał śmierć swojej siostry. Z chwilą upadku[ENTER]na ziemię nagle skamieniały.[ENTER]Nadal można je znaleźć na Ognistej Ziemi[ENTER]Doyyumhwaji. Zdobądź siedem Łez i cztery kawałki[ENTER]Obsydianu od Płomieni, które tam żyją. Gdy tylko[ENTER]uporasz się z tym zadaniem, wróć do mnie. 	بدأ كل شيء بالدموع التي بكى بها إله التنين[ENTER]موت أخته. لحظة سقوطها[ENTER]على الأرض تحجّرت فجأة.[ENTER]ولا تزال موجودة في أرض النار[ENTER]دويومهواجي. اجمع سبع دموع وأربع قطع[ENTER]من الأوبسيديان من اللهب الذي يعيش هناك. حالما[ENTER]تنجز هذه المهمة، عُد إليّ. 
+Wybierz broń:	اختر السلاح:
+Wybierz, jaki cel chcesz przyjąć do polowania:	اختر الهدف الذي تريد قبوله للصيد:
+Wydobyłeś trochę Diamentowego Kamienia!	استخرجت بعض حجر الألماس!
+Wygląda na to, że Twój zaciekły wróg Razador,[ENTER]wziął ci za złe, że go zabiłeś. Jego wycie odbija[ENTER]się echem nad Równiny Doyyumhwaji głośniej niż[ENTER]kiedykolwiek. 	يبدو أن عدوك اللدود رازادور[ENTER]حمّلك ذنب قتله. عواؤه يتردد[ENTER]فوق سهول دويومهواجي أعلى من[ENTER]أي وقت مضى. 
+Wygląda na to, że zgubiłeś Lekarstwo. Proszę,[ENTER]udaj się jeszcze raz na polowanie i zdobądź[ENTER]składniki potrzebne do przyrządzenia nowego[ENTER]Lekarstwa i dostarcz je Baek-Go. W przeciwnym[ENTER]razie sam stanę się demonem, bo dłużej nie[ENTER]wytrzymam tego bólu. 	يبدو أنك أضعت الدواء. من فضلك،[ENTER]اذهب مرة أخرى للصيد واحصل على[ENTER]المكونات اللازمة لتحضير دواء جديد[ENTER]وسلّمها لبايك-غو. وإلا[ENTER]سأتحول بنفسي إلى شيطان، فلن أتحمل[ENTER]هذا الألم أكثر. 
+Wykazałeś się doskonałym słuchem i instynktem.[ENTER]Zniszczyłeś prawidłowy kamień Metin! Za chwilę[ENTER]dotrzesz na 4. piętro! 	لقد أظهرت سمعاً وحدساً ممتازين.[ENTER]دمرت حجر الماتين الصحيح! بعد لحظات[ENTER]ستصل إلى الطابق الرابع! 
+Wymagana reputacja %s, aby rozpocząć misję.	السمعة %s مطلوبة لبدء المهمة.
+Wymagany %d poziom, aby rozpocząć misję.	المستوى %d مطلوب لبدء المهمة.
+Wymagany %d poziom.	المستوى %d مطلوب.
+Wymiana Alchemika	مبادلة الكيميائي
+Wynik: %d pomyślnych na %d prób.	النتيجة: %d ناجحة من %d محاولة.
+Wyrusz na wojnę przeciwko ogrom i zbieraj[ENTER]Sakiewki z Monetami. Nie wszystkie monety służą[ENTER]jako medium, Yon-I-Walker potrafi jednak[ENTER]stwierdzić, które są naznaczone mroczną aurą. 	اخرج إلى الحرب ضد العمالقة[ENTER]واجمع أكياس العملات. ليست كل العملات[ENTER]وسيلة للتبادل، لكن يوناي والكر يستطيع[ENTER]تحديد أيها موسومة بهالة مظلمة. 
+Wytrychy	أدوات فتح الأقفال
+Wytwarzanie Czarnego Pancerza	صنع الدرع الأسود
+Wytwarzanie Pergaminów	صنع المخطوطات
+Wytwarzanie przedmiotu nie powiodło się.	فشل صنع الغرض.
+Wytwarzanie Strzał 	صنع السهام 
+Wytwórz Miksturę 	اصنع إكسيراً 
+Wyłącz	إيقاف
+Wyświadczyłeś mi oraz mojej wiosce ogromną[ENTER]przysługę. Oto twoja nagroda, którą pozostawił[ENTER]dla ciebie duch. 	لقد قدمت لي ولقريتي معروفاً عظيماً.[ENTER]هذه مكافأتك التي تركها[ENTER]لك الروح. 
+Während meine Männer vor den Toren der Rotdrachenfestung Wache halten und alle Gegner erledigen die ins Freie stürmen wirst du hinein gehen und die Flammendämonen im Inneren bekämpfen Das Reine Lumen wird dich vor dem Einfluss der Schwarzen Materie schützen und ihre Kraft neutralisieren 	بينما يقف رجالي حراساً أمام أبواب قلعة التنين الأحمر ويقضون على كل خصم يندفع إلى الخارج، ستدخل أنت وتقاتل شياطين اللهب في الداخل. اللومن النقي سيحميك من تأثير المادة السوداء ويبطل قوتها 
+Yang Bündel einlösen 	استبدال حزمة اليانغ 
+Yay! Wreszcie mam moją Książkę! Dziękuję Ci. Nie[ENTER]zostało dużo książek, których jeszcze nie[ENTER]przeczytałem...[ENTER]Zapiszę Ci wszystko, co wiem o tej Seledynowej[ENTER]Porcelanie. Trzymaj się wskazówek, a[ENTER]wyprodukujesz cudowną porcelanę. A teraz czas na[ENTER]czytanie nowej książki. Żegnaj. 	يا هلا! أخيراً حصلت على كتابي! شكراً لك. لم[ENTER]يتبقَّ كثير من الكتب التي لم[ENTER]أقرأها بعد...[ENTER]سأدوّن لك كل ما أعرفه عن هذا الخزف[ENTER]الأخضر الفاتح. التزم بالإرشادات وستصنع[ENTER]خزفاً رائعاً. والآن حان وقت[ENTER]قراءة كتاب جديد. إلى اللقاء. 
+Yonah może wytworzyć Seledynową Porcelanę,[ENTER]potrzebuje on jednak następujących materiałów:[ENTER]Pustynny Piasek od Pustynnych Zawadiaków na[ENTER]Pustyni Yongbi, 50x RudyKryształu z Żyły Kryształu[ENTER]i Krew Małpy z Silnych Kamiennych Małp lub Silnych[ENTER]Złotych Małp. Zdobądź wszystkie składniki i[ENTER]dostarcz je do Yonah. 	يستطيع يوناه صنع الخزف الأخضر الفاتح،[ENTER]لكنه يحتاج إلى المواد التالية:[ENTER]رمل الصحراء من قطاع طرق الصحراء في[ENTER]صحراء يونغبي، و50x من خام الكريستال من عرق الكريستال[ENTER]ودم القرد من القردة الحجرية القوية أو القردة[ENTER]الذهبية القوية. اجمع جميع المكونات[ENTER]وسلّمها ليوناه. 
+Z powodów bezpieczeństwa, powinieneś je zmienić.[ENTER][ENTER]Możesz pomyśleć, że 45. miejsc to za mało.[ENTER]Kto wie, może gdy poznamy się lepiej dam Ci[ENTER]więcej miejsca. Hehe! 	لأسباب أمنية، يجب أن تغيّرها.[ENTER][ENTER]قد تظن أن 45 خانة قليلة جداً.[ENTER]من يدري، ربما عندما نتعرف أكثر سأعطيك[ENTER]مساحة أكبر. هيهي! 
+Za %s Yang możesz zatrudnić innego[ENTER]Alchemika. 	مقابل %s يانغ يمكنك توظيف كيميائي[ENTER]آخر. 
+Za mną!	اتبعني!
+Za zabicie Dzikich Psów otrzymasz: 	مقابل قتل الكلاب البرية ستحصل على: 
+Zabezpieczyć szlaki handlowe? Tak... w zasadzie[ENTER]chętnie bym to zrobił, tylko nie posiadam[ENTER]wystarczającą ilość żołnierzy, aby ochronić[ENTER]podróżujących handlarzy z innych królestw. 	تأمين طرق التجارة؟ نعم... في الواقع[ENTER]يسعدني ذلك، لكنني لا أملك[ENTER]جنوداً كافين لحماية[ENTER]التجار المسافرين من الممالك الأخرى. 
+Zabij %dx %s!	اقتل %dx %s!
+Zabij %dx %s.	اقتل %dx %s.
+Zabij 15 Ogr Rzeźników.	اقتل 15 من غيلان الجزارين.
+Zabij 15 Tchórz Zaprzys. Łuczników.	اقتل 15 من الرماة الجبناء المقسمين.
+Zabij 25 Białych Tygrysów.	اقتل 25 من النمور البيضاء.
+Zabij 25 Przeklętych Niedźw. Grizzly	اقتل 25 من الدببة الرمادية الملعونة
+Zabij 30 Brutalnych Demonów Przywódców i 25 Brutalnych Duchów Żalu.	اقتل 30 من الشياطين القادة الوحشيين و25 من أرواح الحزن الوحشية.
+Zabij 50 Czerwonych Driad.	اقتل 50 من الدرياد الحمراء.
+Zabij 70 Czerwonych Złych Drzew.	اقتل 70 من الأشجار الشريرة الحمراء.
+Zabij Chuong Z Gangu Czarnego Wiatru. 	اقتل تشوونغ من عصابة الريح السوداء. 
+Zabij Gu-Ryung Czarnego Wiatru podczas[ENTER]jazdy konnej. Jeżeli zejdziesz z konia,[ENTER]misja zakończy się niepowodzeniem. 	اقتل غو-ريونغ من الريح السوداء أثناء[ENTER]ركوب الحصان. إن نزلت عن الحصان،[ENTER]فستفشل المهمة. 
+Zabij Gu-Ryung! 	اقتل غو-ريونغ! 
+Zabij Naara, Strażniczkę Lasu.	اقتل نارا، حارسة الغابة.
+Zabij Pustynne Lataj. Oko podczas jazdy konnej.[ENTER]Jeżeli zejdziesz z konia, misja zakończy się[ENTER]niepowodzeniem. 	اقتل عين الصحراء الطائرة أثناء ركوب الحصان.[ENTER]إن نزلت عن الحصان، فستفشل[ENTER]المهمة. 
+Zabij Pustynne Oko! 	اقتل عين الصحراء! 
+Zabij wszystkie potwory na 6. piętrze! 	اقتل جميع الوحوش في الطابق السادس! 
+Zabiłeś Eun-Jung z Klanu Zaprzysiężonych. Udaj[ENTER]się do Strażnika Wsi i poinformuj go o tym. 	لقد قتلت أون-جونغ من عشيرة المقسمين. اذهب[ENTER]إلى حارس القرية وأبلغه بذلك. 
+Zabiłeś wszystkie potwory, jako nagrodę otrzymasz[ENTER]możliwość ulepszenia jednego z Twoich przedmiotów[ENTER]u Kowala. Po prostu przeciągnij przedmiot, który[ENTER]chcesz ulepszyć na Kowala. 	لقد قتلت جميع الوحوش، وكمكافأة ستحصل على[ENTER]فرصة تحسين أحد أغراضك[ENTER]عند الحداد. فقط اسحب الغرض الذي[ENTER]تريد تحسينه إلى الحداد. 
+Zadanie: %d	المهمة: %d
+Zadanie: Znajdź Złotą Zębatkę i aktywuj za jej[ENTER]pomocą mechanizm skryty w Steli Isfet. 	المهمة: ابحث عن الترس الذهبي وفعّل به الآلية[ENTER]المخبأة في لوح إيسفت. 
+Zagrożenie Kamieni Metin	خطر حجارة الماتين
+Zaklęty Las	الغابة المسحورة
+Zalecam ci zdobycie większego doświadczenia i powrót do mnie, gdy będziesz gotów stawić czoła temu wyzwaniu. Zapewniam cię, że nagroda w postaci dodatkowych miejsc w depozycie będzie nadal dostępna dla tych, którzy udowodnią swoją wartość.[ENTER]Wróć kiedy osiągniesz 30 poziom.	أنصحك باكتساب المزيد من الخبرة والعودة إليّ عندما تكون مستعداً لمواجهة هذا التحدي. أؤكد لك أن مكافأة الخانات الإضافية في المخزن ستظل متاحة لمن يثبتون جدارتهم.[ENTER]عُد عندما تبلغ المستوى 30.
+Zamieniam się w słuch.	أنا أصغي.
+Zanieczyszczone Wody	المياه الملوثة
+Zanim będziesz mógł otrzymać ten potężny pancerz, musisz zdobyć trzy wyjątkowe przedmioty. Każdy z nich nosi w sobie pradawną energię. Pierwszym jest Kronika Rzemieślników, starożytna księga, którą znajdziesz u pewnego Płatnerza. Znajduje się on w Wieży Demonów, na szóstym piętrze. To miejsce pełne niebezpieczeństw, ale w jego posiadaniu jest to, czego potrzebujesz.	قبل أن تتمكن من الحصول على هذا الدرع القوي، عليك الحصول على ثلاثة أغراض استثنائية. كل منها يحمل طاقة قديمة. الأول هو سجل الحرفيين، كتاب قديم ستجده عند صانع دروع. وهو موجود في برج الشياطين، في الطابق السادس. هذا المكان مليء بالمخاطر، لكن بحوزته ما تحتاج إليه.
+Zanim będziesz mógł wejść do lochu, musisz pokonać kilka cyklopów. Powodzenia! 	قبل أن تتمكن من دخول الزنزانة، عليك هزيمة بعض العمالقة ذوي العين الواحدة. حظاً سعيداً! 
+Zanurzasz rękę w wodzie i delikatnie chwytasz świecącą gwiazdę. Czujesz, jak energia przepływa przez twoje palce. Otrzymałeś Esencję Wody.	تغمس يدك في الماء وتمسك النجمة المتوهجة برفق. تشعر بالطاقة تتدفق بين أصابعك. لقد حصلت على جوهر الماء.
+Zaprowadzę cię z powrotem do wejścia Groty. 	سأعيدك إلى مدخل الكهف. 
+Zaraz, chwilka..	لحظة، دقيقة..
+Zaraz, gdzie to było?	لحظة، أين كان ذلك؟
+Zasoby dla Synów	موارد للأبناء
+Zawiodłeś 	لقد فشلت 
+Załatwię wam te napoje! 	سأدبر لكم هذه المشروبات! 
+Zbadaj Doyyumhwaji 	استكشف دويومهواجي 
+Zbadaj Przeklęte Zwierzęta 	استكشف الحيوانات الملعونة 
+Zbadaj przeklęte zwierzęta 	استكشف الحيوانات الملعونة 
+Zbierz 7 Skamieniałych Łez i 4 sztuki Obsydianu w[ENTER]Doyyumhwaji. 	اجمع 7 دموع متحجرة و4 قطع أوبسيديان في[ENTER]دويومهواجي. 
+Zbierz materiały 	اجمع المواد 
+Zdobyłeś Pamiątkę po Bracie.[ENTER]Wróć i przekaż ją Mirine! 	لقد حصلت على تذكار من الأخ.[ENTER]عُد وسلّمه لميريني! 
+Zdobyłeś żądane Łapy Niedźwiedzia. Zanieś je do[ENTER]Yang-Shin i spłać dług Ah-Yu. 	لقد حصلت على مخالب الدب المطلوبة. خذها إلى[ENTER]يانغ-شين وسدّد دين اه-يو. 
+Zdobądź Lśniące Futra Tygrysa od Przeklętych[ENTER]Białych Tygrysów. 	احصل على فروة النمر اللامعة من النمور البيضاء[ENTER]الملعونة. 
+Zebrane materiały 	المواد المجموعة 
+Zebrano wszystkie materiały 	تم جمع جميع المواد 
+Zebrałeś 30 Certyfikatów Tugyisa. Dziękuję Ci.[ENTER]Teraz potrzebuję tylko Kamień Duchowy Tugyi aby[ENTER]pojąć źródło mocy olbrzymów. Czy mógłbyś to[ENTER]zrobić dla mnie? Możesz je otrzymać z Ogrów w[ENTER]Krainie Gigantów. 	لقد جمعت 30 شهادة من توغي. شكراً لك.[ENTER]الآن أحتاج فقط إلى حجر روح توغي لكي[ENTER]أفهم مصدر قوة العمالقة. هل تستطيع[ENTER]فعل ذلك من أجلي؟ يمكنك الحصول عليه من الغيلان في[ENTER]أرض العمالقة. 
+Zebrałeś wszystkie materiały dla Handlarki Różności. 	لقد جمعت جميع المواد لتاجرة الأغراض المتنوعة. 
+Zew Mroku	نداء الظلام
+Zgodnie z rozkazem Cesarza, wejście do Wieży Demonów jest ograniczone, nie możesz wchodzić i wychodzić jak chcesz. Im wyższy Twój poziom doświadczenia, tym większy limit wejść. Zostaje ono zużyte jeżeli Twoja postać spróbuje ulepszyć przedmiot u Kowala, lub przejdzie dalej.	بأمر الإمبراطور، الدخول إلى برج الشياطين محدود، ولا يمكنك الدخول والخروج متى شئت. كلما ارتفع مستوى خبرتك، زاد حد الدخول. ويُستهلك إذا حاولت شخصيتك تحسين غرض عند الحداد أو تقدمت إلى الأمام.
+Znajdź wyjście z labiryntu, aby dotrzeć do 5.[ENTER]poziomu! 	ابحث عن مخرج المتاهة لتصل إلى المستوى[ENTER]5! 
+Znalazłem cię.	وجدتك.
+Znalazłem Pamiątkę po Twoim Bracie! 	وجدت تذكاراً من أخيك! 
+Znalazłem ten list gończy u ezoteryków. Wygląda na to, że bardzo chcą cię znaleźć.	وجدت رسالة المطلوب هذه عند الباطنيين. يبدو أنهم يريدون العثور عليك بشدة.
+Znalazłeś Kiszkę Wilka.[ENTER]Zanieś ją do Octavio. 	لقد وجدت أمعاء الذئب.[ENTER]خذها إلى اكتافيو. 
+Znalazłeś Ozdobiony Łuk! 	لقد وجدت القوس المزخرف! 
+Znalazłeś Sekretną Księgę Świątyni. Wróć do Soon. 	لقد وجدت كتاب المعبد السري. عُد إلى سون. 
+Znam na pamięć metody produkcji Seledynowej[ENTER]Porcelany, ale dlaczego mam Ci je wyjaśnić? Hmm,[ENTER]poczekaj. Mam pomysł! Poprosiłem jednego[ENTER]Domokrążcę z sąsiadującej wioski o książkę, którą[ENTER]potrzebuję, ale nie mam czasu sam jej odebrać.[ENTER]Proszę, przynieś mi ją, a pomogę Ci z porcelaną.[ENTER]Ruszaj! 	أحفظ عن ظهر قلب طرق صنع الخزف[ENTER]الأخضر الفاتح، لكن لماذا أشرحها لك؟ همم،[ENTER]انتظر. لدي فكرة! طلبت من بائع[ENTER]متجول من القرية المجاورة كتاباً[ENTER]أحتاج إليه، لكن ليس لدي وقت لاستلامه بنفسي.[ENTER]أرجوك أحضره لي وسأساعدك في الخزف.[ENTER]انطلق! 
+Znam starą recepturę, która pozwala przedłużyć jej działanie.	أعرف وصفة قديمة تتيح إطالة تأثيره.
+Zniszcz %dx %s.	دمّر %dx %s.
+Zniszcz 2 Metiny Ciemności 	دمّر حجرين من ماتين الظلام 
+Zniszcz 2 Metiny Pung-Ma.	دمّر حجرين من ماتين بونغ-ما.
+Zniszcz 2 Metiny Walki. 	دمّر حجرين من ماتين القتال. 
+Zobaczymy jak sprawdzisz się jako alchemik, spróbuj wytworzyć pierwszą miksturę. Wypicie Fioletowej Mikstury pozwala na zwiększenie szybkości ruchu. Jej głównym składnikiem jest właśnie Kwiat Brzoskwini.	لنرَ كيف ستكون كيميائياً، حاول صنع أول إكسير. شرب الإكسير البنفسجي يزيد سرعة الحركة. ومكونه الرئيسي هو زهرة الخوخ.
+Zostałeś wyrzucony z Lochu, możesz od niego wrócić do 5 minut od wyjścia. Jeżeli byłeś w grupie, a grupa przeszła na kolejny poziom lochu, niestety zostaniesz ponownie wyrzucony z lochu. Czy chcesz wrócić do lochu?	تم طردك من الزنزانة، ويمكنك العودة إليها خلال 5 دقائق من الخروج. إذا كنت في مجموعة وانتقلت المجموعة إلى المستوى التالي من الزنزانة، فللأسف ستُطرد من الزنزانة مرة أخرى. هل تريد العودة إلى الزنزانة؟
+Zostało Gu-Ryung 	تبقى غو-ريونغ 
+Zostało jeszcze %d minut na zabicie Niebieskiego[ENTER]Smoka! 	تبقى %d دقيقة لقتل التنين[ENTER]الأزرق! 
+Zostało Oko 	تبقت العين 
+Zresetowano profesję.	تمت إعادة ضبط المهنة.
+~ Nagroda ~	~ المكافأة ~
+¸ÇöÁßŔÔ´Ď´Ů 	قيد الإنشاء 
+Überbringe Yak Hwan den Brief von Yon I Walker 	سلّم ياك هووان رسالة يوناي والكر 
+Ładowanie Eliksiru	شحن الإكسير
+Łatwy Loch Małp Hasun Dong	برج القردة السهل هاسون دونغ
+Ślub, powiedziałeś? To bardzo ważny moment w[ENTER]życiu każdej kobiety. Każdy szczegół musi być[ENTER]dopracowany, począwszy od Sukni Ślubnej czy[ENTER]Smokingu, a skończywszy na Pierścionkach[ENTER]Zaręczynowych, które podczas ceremonii staną się[ENTER]Obrączkami Ślubnymi. Jeśli ojciec panny młodej[ENTER]wyraził pozwolenie i zapłacił odpowiednią ilość[ENTER]Yang, wtedy dopiero można zorganizować wspaniałe[ENTER]wesele. 	الزواج، قلت؟ هذه لحظة مهمة[ENTER]جداً في حياة كل امرأة.[ENTER]يجب إتقان كل تفصيل، بدءاً من[ENTER]فستان الزفاف أو البدلة الرسمية،[ENTER]وانتهاءً بخواتم الخطوبة التي ستصبح[ENTER]خلال الحفل خواتم زواج. وإذا[ENTER]أعطى والد العروس موافقته ودفع المبلغ[ENTER]المناسب من اليانغ، فعندها فقط[ENTER]يمكن تنظيم حفل زفاف رائع. 
+Świetnie się składa bo oferuję takie usługi, ponieważ za czasów wojny zajmowałem się zbieraniem ziół dla rannych żołnierzy. Moje doświadczenie pozwoliło mi opanować sztukę tworzenia wyjątkowo ostrych i trwałych narzędzi. Daj mi swój nóż, a sprawię, że będzie jeszcze lepszy.	هذا يناسب تماماً، فأنا أقدم مثل هذه الخدمات، لأنني في زمن الحرب كنت أجمع الأعشاب للجنود الجرحى. خبرتي مكنتني من إتقان فن صنع أدوات حادة ومتينة بشكل استثنائي. أعطني سكينك وسأجعله أفضل.
+Świetnie! Teraz muszę je dokładnie zbadać. Dam Ci później znać czego się dowiedziałem i powiem Ci co dalej. 	رائع! الآن يجب أن أفحصها بدقة. سأخبرك لاحقاً بما عرفته وبما سنفعله بعد ذلك. 
+Świetnie! Teraz muszę je dokładnie zbadać.[ENTER]Dam Ci później znać czego się dowiedziałem[ENTER]i powiem Ci co dalej. 	رائع! الآن يجب أن أفحصها بدقة.[ENTER]سأخبرك لاحقاً بما عرفته[ENTER]وبما سنفعله بعد ذلك. 
+Świetnie, pomyślnie wykonałeś misję. 	رائع، لقد أنجزت المهمة بنجاح. 
+Świetny wybór! Oto twoja działka.[ENTER]Niechaj Ci dobrze posłuży![ENTER]Do mnie ludzie, do mnie! Dla każdego coś dobrego! 	اختيار رائع! هذه قطعة أرضك.[ENTER]أتمنى أن تخدمك جيداً![ENTER]تعالوا إليّ أيها الناس، تعالوا! لكل شخص شيء جيد! 

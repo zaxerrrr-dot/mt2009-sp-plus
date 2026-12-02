@@ -1,0 +1,618 @@
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>de (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
+ Wymagane Punkty Rangi: %d	 Erforderliche Rangpunkte: %d
+ Wymagane Punkty Rangi: %d -> %d	 Erforderliche Rangpunkte: %d -> %d
+%d dni i %d godzin	%d Tage und %d Stunden
+%d dni, %d godzin i %d minut	%d Tage, %d Stunden und %d Minuten
+* Czujesz się obserwowany. *	* Du hast das Gefühl, beobachtet zu werden. *
+* Ktoś inny rozpoczął tę misję. Zaczekaj. *	* Jemand anderes hat diese Mission begonnen. Warte bitte. *
+** Uriel łączy składniki, tworząc amulet. **	** Uriel vermischt die Zutaten und stellt das Amulett her. **
+- %s (pozostało %d z %d)	- %s (noch %d von %d)
+- 5 szt. Materiał Rzemieślniczy (zdobędziesz od Dozorcy)	- 5 Handwerksmaterialien (erhältlich beim Aufseher)
+- Czas na wykonanie zadania: 10 minut[ENTER]- Do docelowego miejsca musisz dotrzeć pieszo	- Zeit für die Aufgabe: 10 Minuten[ENTER]- Das Ziel musst du zu Fuß erreichen
+- Doświadczenie: %d%% wymaganego doś. na poziomie %d.	- Erfahrung: %d%% der benötigten EXP auf Level %d.
+- Medal Konny	- Pferdemedaille
+- Przedmiot: %s	- Gegenstand: %s
+1 poziom - Zwykły Koń 	Level 1 - Gewöhnliches Pferd 
+11 poziom - Koń Bojowy	Level 11 - Kampfpferd
+21 poziom - Koń Militarny	Level 21 - Militärpferd
+@Kupie/Sprzedam FMS	@Suche/Verkaufe FMS
+A teraz znikaj stąd! Muszę oczyścić Futra. 	Und jetzt verschwinde! Ich muss die Felle reinigen. 
+Aby przedłużyć czas trwania tej mikstury o %d%%, będę potrzebował %d szt. Magicznego Pyłu oraz %s Yang. Czy zgadzasz się na to?	Um die Wirkungsdauer dieses Tranks um %d%% zu verlängern, brauche ich %d Stück Magiestaub und %s Yang. Bist du einverstanden?
+Aby przerwać klątwę Małp, musisz zjeść Zioło z Lochu Małp.	Um den Fluch der Affen zu brechen, musst du ein Kraut aus dem Affendungeon essen.
+Aby trenować, udaj się do stajennego w %s (M1). 	Zum Trainieren gehe zum Stallburschen in %s (M1). 
+Aby wytwarzać mikstury będziesz potrzebował odpowiednich składników. Listę składników poznasz kiedy przeczytasz recepturę.	Um Tränke herzustellen, benötigst du die passenden Zutaten. Die Zutatenliste erfährst du, wenn du das Rezept liest.
+Aby łowić potrzebujesz przede wszystkim wędki. Poza wędką potrzebna będzie przynęta. Im lepsza przynęta tym cenniejsze ryby możesz wyłowić.	Zum Angeln brauchst du vor allem eine Angelrute. Außerdem benötigst du Köder. Je besser der Köder, desto wertvollere Fische kannst du fangen.
+Ach, Kapitan nie da ci nagrody? To nie moja[ENTER]sprawa. A jeśli spróbujesz mnie zdradzić, to[ENTER]możesz zapomnieć o Futrach. Nigdy nie dostaniesz[ENTER]je w swoje ręce! 	Ach, der Kapitän gibt dir keine Belohnung? Das ist[ENTER]nicht mein Problem. Und wenn du versuchst, mich zu[ENTER]verraten, kannst du die Felle vergessen. Du wirst sie[ENTER]nie in die Finger bekommen! 
+Ah! Bym zapomniał, mam dla Ciebie mały prezent.	Ah! Fast hätte ich es vergessen, ich habe ein kleines Geschenk für dich.
+Ah, doskonały okaz. Jeszcze tylko %s sztuk! 	Ah, ein perfektes Exemplar. Nur noch %s Stück! 
+Aktywny loch: %s	Aktiver Dungeon: %s
+Ale pamiętaj o tym, że potrzebuję czasu na[ENTER]analizę. Kolejną Pamiątkę Po Demonie będę mógł[ENTER]zbadać dopiero jutro.	Aber bedenke, dass ich Zeit für die Analyse[ENTER]brauche. Das nächste Dämonenandenken kann ich[ENTER]erst morgen untersuchen.
+Ale zapamiętaj jedno… jak ktoś zacznie pytać, nigdy się nie spotkaliśmy. A teraz… hik!… naleję sobie jeszcze trochę sake.	Aber merk dir eins ... Wenn jemand fragt, haben wir uns nie getroffen. Und jetzt ... hick! ... schenke ich mir noch etwas Sake ein.
+Analiza Biologa (lv. 15)	Analyse des Biologen (Lv. 15)
+Analiza Biologa (lv. 20)	Analyse des Biologen (Lv. 20)
+Analiza Biologa (lv. 25)	Analyse des Biologen (Lv. 25)
+Analiza Biologa (lv. 7)	Analyse des Biologen (Lv. 7)
+Anuluj misję.	Mission abbrechen.
+Ariyoung stworzy dla Ciebie Nici, jednak, aby miała czas musisz jej pomóc i zanieść Ubrania dla Ah-Yu.	Ariyoung stellt Garn für dich her, aber damit sie Zeit dafür hat, musst du ihr helfen und Ah-Yu die Kleider bringen.
+Atak Szarych Wilków I 	Angriff der grauen Wölfe I 
+Atak Szarych Wilków II 	Angriff der grauen Wölfe II 
+Baek-Go chcę sprawdzić Twoje umiejętności alchemiczne. Zapoznaj się z recepturą fioletowej mikstury, którą od niego otrzymałeś, następnie spróbuj wytworzyć tę miksturę otwierając okno wytwarzania u Baek-Go.	Baek-Go möchte deine Alchemiefähigkeiten prüfen. Sieh dir das Rezept für den violetten Trank an, das du von ihm bekommen hast, und versuche dann, den Trank herzustellen, indem du bei Baek-Go das Herstellungsfenster öffnest.
+Baek-Go powiedział, że tylko ty możesz pomóc oczyścić nasze wody.	Baek-Go sagte, dass nur du helfen kannst, unsere Gewässer zu reinigen.
+Baek-Go zwrócił uwagę na magiczny wpływ Kamieni Metin na wody, który może być trudny do rozwiązania konwencjonalnymi metodami. Zasugerował rozmowę z Urielem, który powinien lepiej znać temat Kamieni Metin.	Baek-Go wies auf den magischen Einfluss der Metinsteine auf die Gewässer hin, der mit herkömmlichen Mitteln schwer zu beheben sein könnte. Er schlug vor, mit Uriel zu sprechen, der sich mit den Metinsteinen besser auskennen müsste.
+BETA: Bonusy Biologa	BETA: Biologen-Boni
+BETA: Daj Konia	BETA: Pferd geben
+BETA: Daj Kupon SM	BETA: DM-Gutschein geben
+BETA: Daj trochę Yang	BETA: Etwas Yang geben
+BETA: Odbierz EQ	BETA: Ausrüstung abholen
+BETA: Otwórz sklep	BETA: Shop öffnen
+BETA: Reset profesji	BETA: Berufszweig zurücksetzen
+BETA: Ustaw poziom postaci	BETA: Charakterlevel setzen
+BETA: Ustaw reputacje	BETA: Ruf setzen
+BETA: Ustaw skille na G1	BETA: Fertigkeiten auf G1 setzen
+BETA: Ustaw skille na P	BETA: Fertigkeiten auf P setzen
+BETA: Zmiana rat doświadczenia	BETA: EXP-Raten ändern
+Białe Tygrysy, majestatyczne, lecz niezwykle niebezpieczne stworzenia, sieją postrach w okolicznych terenach. Ich nagłe ataki sprawiają, że region staje się coraz mniej bezpieczny. Musisz wyruszyć na polowanie i wyeliminować te drapieżniki, aby zabezpieczyć teren i przywrócić spokój wśród lokalnych mieszkańców.	Weiße Tiger, majestätische, aber äußerst gefährliche Geschöpfe, verbreiten Angst und Schrecken in der Umgebung. Durch ihre plötzlichen Angriffe wird die Gegend immer unsicherer. Du musst auf die Jagd gehen und diese Raubtiere ausschalten, um das Gebiet zu sichern und den Einwohnern wieder Ruhe zu schenken.
+Biolog potrzebuje jeszcze %s do analizy poprzedniego przedmiotu.	Der Biologe braucht noch %s, um den vorherigen Gegenstand zu analysieren.
+Brak odpowiednich materiałów.	Die passenden Materialien fehlen.
+Brawo! Zerwałeś piękny kwiat!	Bravo! Du hast eine schöne Blume gepflückt!
+Bronie 70/75 lvl	Waffen Lv. 70/75
+Błagam... nie, proszę, nie zostawiaj mnie tutaj!	Ich flehe dich an ... nein, bitte, lass mich hier nicht zurück!
+Chcę ulepszyć Nóż.	Ich möchte das Messer verbessern.
+Choć twoja droga była pełna wyzwań, jesteś teraz na granicy prawdziwej potęgi. A ja... mogę ci w tym pomóc. Widzisz, za drobną przysługę mogę zaoferować ci coś wyjątkowego – zbroję wykutą z Czarnej Stali. Pancerz, który uczyni cię niemal niepokonanym.	Auch wenn dein Weg voller Herausforderungen war, stehst du jetzt an der Schwelle wahrer Macht. Und ich ... kann dir dabei helfen. Siehst du, für einen kleinen Gefallen kann ich dir etwas Besonderes anbieten - eine Rüstung, geschmiedet aus Schwarzstahl. Ein Panzer, der dich beinahe unbesiegbar macht.
+Cień Ogrów	Schatten der Oger
+Cień Śnieżnych Kłów	Schatten der Schneefänge
+Cisza Strzał 	Stille der Pfeile 
+Co nie jest możliwe w MT2009 PLUS 	Was ist in MT2009 PLUS nicht möglich 
+Co tu robisz?	Was machst du hier?
+Co, chcesz mnie przekupić tymi marnymi Futrami? W[ENTER]ten sposób mój dług... wydaje mi się, że drogi[ENTER]nie będą nigdy bezpieczne. 	Was, du willst mich mit diesen mickrigen Fellen[ENTER]bestechen? Bei dem Tempo ... meine Schulden ...[ENTER]ich glaube, die Straßen werden nie sicher sein. 
+Co?! Spadaj do siebie, nie sprzedajemy ziemii wrogim królestwom.	Was?! Scher dich zurück in dein Reich, wir verkaufen kein Land an feindliche Reiche.
+Czarna Stal jest potężna, lecz jej przerobienie wymaga precyzji i odpowiednich materiałów. Teraz, gdy mi pomogłeś, w zamian możesz wrócić do mnie, kiedy tylko będziesz gotów, a ja pomogę ci wytworzyć zbroję. Ale pamiętaj – każdy wybór, każda decyzja ma swoje konsekwencje.	Schwarzstahl ist mächtig, doch seine Verarbeitung erfordert Präzision und die richtigen Materialien. Nachdem du mir geholfen hast, kannst du im Gegenzug jederzeit zu mir zurückkommen, wenn du bereit bist, und ich helfe dir, die Rüstung herzustellen. Aber vergiss nicht - jede Wahl und jede Entscheidung hat ihre Folgen.
+Czas to tylko iluzja, młody wędrowcze, a jednak jego zębate koła mielą bezwzględnie nasze losy. Odmawiasz mi teraz, ale pamiętaj, że niektóre chwile, raz stracone, nigdy nie powrócą. A z moimi słowami znikają też szanse, które mogły zmienić twoje przeznaczenie.	Zeit ist nur eine Illusion, junger Wanderer, und doch mahlen ihre Zahnräder unbarmherzig an unseren Schicksalen. Du lehnst mich jetzt ab, aber bedenke, dass manche Augenblicke, einmal verloren, nie wiederkehren. Mit meinen Worten verschwinden auch die Chancen, die dein Schicksal hätten ändern können.
+Czas wrócić do Min-Sun i przekonać się, czy to, co mi obiecała, naprawdę przyniesie mi siłę...	Es ist Zeit, zu Min-Sun zurückzukehren und zu sehen, ob das, was sie mir versprochen hat, mir wirklich Stärke bringt ...
+Czat Handlowy	Handelschat
+Czat handlowy jako jedyny jest czatem globalnym dla wszystkich królestw. Domyślny Czat Wołaj, widoczny jest tylko dla Twojego królestwa.	Der Handelschat ist als einziger ein globaler Chat für alle Reiche. Der standardmäßige Rufchat ist nur für dein eigenes Reich sichtbar.
+Czerwone Driady przejęły kontrolę nad Czerwonym Lasem, siejąc strach i zniszczenie wśród wszystkich, którzy zbliżą się do ich terytorium. Ich gniew jest nieokiełznany, a ich liczba stale rośnie. Aby powstrzymać ich złośliwość i oczyścić las, musisz zniszczyć te poteżne stworzenia.	Die Roten Dryaden haben die Kontrolle über den Roten Wald übernommen und verbreiten Angst und Zerstörung unter allen, die sich ihrem Gebiet nähern. Ihr Zorn ist ungezähmt und ihre Zahl wächst stetig. Um ihre Bosheit zu stoppen und den Wald zu säubern, musst du diese mächtigen Wesen vernichten.
+Czerwone Złe Drzewa rozrosły się w Czerwonym Lesie, przekształcając go w miejsce pełne mroku i zagrożeń. Ich złośliwa natura sprawia, że las staje się coraz bardziej niebezpieczny. Aby powstrzymać tę klątwę, musisz wyruszyć do lasu i zniszczyć 70 z tych złośliwych drzew, przywracając spokój i równowagę w tej przeklętej krainie.	Die Roten Bösen Bäume haben sich im Roten Wald ausgebreitet und ihn in einen Ort voller Finsternis und Gefahren verwandelt. Ihre bösartige Natur macht den Wald immer gefährlicher. Um diesen Fluch zu stoppen, musst du in den Wald ziehen und 70 dieser bösartigen Bäume vernichten, um Ruhe und Gleichgewicht in diesem verfluchten Land wiederherzustellen.
+Cześć małpo!	Hallo, Affe!
+Czy chcesz aktywować benefity subskrypcji premium? Jeżeli masz aktywne inne efekty VIP, bonus nie połączy się, a zostanie zastąpiony przez benefity subskrypcji. Czy chcesz kontynuować?	Möchtest du die Vorteile des Premium-Abos aktivieren? Wenn du andere aktive VIP-Effekte hast, wird der Bonus nicht kombiniert, sondern durch die Abo-Vorteile ersetzt. Möchtest du fortfahren?
+Czy chcesz EQ? Możesz to zrobić tylko raz na postać. Na który poziom postaci chcesz otrzymać EQ?	Möchtest du Ausrüstung? Das ist nur einmal pro Charakter möglich. Für welches Charakterlevel möchtest du die Ausrüstung erhalten?
+Czy chcesz wyłączyć raty doświadczenia na swojej postaci?	Möchtest du die EXP-Raten für deinen Charakter ausschalten?
+Czy chcesz włączyć raty doświadczenia na swojej postaci?	Möchtest du die EXP-Raten für deinen Charakter einschalten?
+Czy chcesz zmienić raty doświadczenia?	Möchtest du die EXP-Raten ändern?
+Czy chcesz zresetować profesję? Wszystkie umiejętności zostaną zresetowane, a Ty będziesz mógł wybrać profesję od nowa (tak jak reset u Staruszki).	Möchtest du deinen Berufszweig zurücksetzen? Alle Fertigkeiten werden zurückgesetzt und du kannst deinen Berufszweig neu wählen (genau wie der Reset bei der alten Frau).
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na G1? Muszą być one na poziomie od M1 do M10, abym zmienił ich poziom.	Soll ich alle deine Klassenfertigkeiten auf G1 setzen? Sie müssen zwischen M1 und M10 liegen, damit ich ihr Level ändern kann.
+Czy chcesz, abym ustawił wszystkie Twoje klasowe skille na P? Muszą być one na poziomie od M1 do G10, abym zmienił ich poziom.	Soll ich alle deine Klassenfertigkeiten auf P setzen? Sie müssen zwischen M1 und G10 liegen, damit ich ihr Level ändern kann.
+Czy na pewno chcesz przerwać obecną misję? Koszt przerwania to %s Yang.	Möchtest du die aktuelle Mission wirklich abbrechen? Der Abbruch kostet %s Yang.
+Czy nadać Ci bonusy z badań biologa?	Soll ich dir die Boni aus der Forschung des Biologen gewähren?
+Czy nadać ci Yang?	Soll ich dir Yang geben?
+Czy przybywasz po składniki czy narzędzia potrzebne do tworzenia mikstur? Powiedz tylko, czego potrzebujesz, a z pewnością ci pomogę.	Kommst du wegen der Zutaten oder wegen der Werkzeuge zur Trankherstellung? Sag mir einfach, was du brauchst, und ich helfe dir bestimmt.
+Czy Twój partner jest w ogóle zainteresowany tym co się ma zaraz wydarzyć? Ślub to decyzja na całe życie!	Ist dein Partner überhaupt an dem interessiert, was gleich geschehen wird? Eine Hochzeit ist eine Entscheidung fürs Leben!
+Czy ustawić poziom Twojego rumaka?	Soll ich das Level deines Rosses setzen?
+Czy zebrałbyś dla mnie kilka próbek? Wystarczy mi po 5 futer z Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. 	Würdest du ein paar Proben für mich sammeln? Es genügen mir je 5 Felle vom Verfluchten Wolf, 5 Häute vom Verfluchten Bären und 5 Häute vom Verfluchten Tiger. 
+Daj Jaskiniowy Grzyb	Höhlenpilz geben
+Dasz sobie radę.	Du schaffst das.
+Dlaczego jest on tak ważny?	Warum ist er so wichtig?
+Dlatego też musisz zwrócić się do Yang-Shin. Jest[ENTER]członkiem bractwa łowieckiego. Może on ci pomoże[ENTER]uporać się z Tygrysami. 	Deshalb musst du dich an Yang-Shin wenden. Er ist[ENTER]Mitglied der Jägerbruderschaft. Vielleicht kann er[ENTER]dir helfen, mit den Tigern fertigzuwerden. 
+Dobrze idziemy!	Wir sind auf dem richtigen Weg!
+Dolina Cyklopów	Zyklopental
+Dolina Seungryong jest od lat miejscem mrocznych wydarzeń i nieustannego zagrożenia. Królewska Gwardia, otrzymała rozkaz od samego Cesarza, aby nieustannie patrolować te tereny i trzymać potwory w ryzach. Jeżeli chcesz, możesz wesprzeć nasze działania. Potwory w Dolinie stają się coraz bardziej agresywne, a nasze szeregi maleją.	Das Tal von Seungryong ist seit Jahren ein Ort dunkler Ereignisse und ständiger Bedrohung. Die Königliche Garde hat vom Kaiser persönlich den Befehl erhalten, dieses Gebiet unablässig zu patrouillieren und die Monster in Schach zu halten. Wenn du möchtest, kannst du unsere Bemühungen unterstützen. Die Monster im Tal werden immer aggressiver und unsere Reihen lichten sich.
+Doskonale cię widzieć, wędrowcze. Twoja droga przez labirynt była oznaką prawdziwej determinacji i siły. Teraz nadszedł czas, abyśmy powrócili do świata, który znamy. Czekają nas ważne rozmowy, a twoje osiągnięcia zasługują na odpowiednią nagrodę. Śledź mnie, a otworzę portal, który nas stamtąd wyprowadzi.	Wie schön, dich zu sehen, Wanderer. Dein Weg durch das Labyrinth war ein Zeichen wahrer Entschlossenheit und Stärke. Nun ist es an der Zeit, in die Welt zurückzukehren, die wir kennen. Wichtige Gespräche erwarten uns und deine Leistungen verdienen eine angemessene Belohnung. Folge mir, ich öffne ein Portal, das uns von hier hinausführt.
+Doskonale rozumiesz ten przepis.	Du verstehst dieses Rezept ausgezeichnet.
+Doskonale! Nie wiesz, jak bardzo jestem ci wdzięczny za twoją pomoc. Zdobywanie tego kamienia nie było łatwe, a ty wykazałeś się odwagą i determinacją. Chciałbym zaoferować ci coś specjalnego w podziękowaniu za twoje wysiłki — Maskę Sabaha.	Ausgezeichnet! Du ahnst nicht, wie dankbar ich dir für deine Hilfe bin. Diesen Stein zu beschaffen war nicht leicht, und du hast Mut und Entschlossenheit bewiesen. Als Dank für deine Mühen möchte ich dir etwas Besonderes anbieten - die Sabah-Maske.
+Doskonale! Twoja odwaga i zręczność będą kluczowe. Dziękuję za pomoc w tej krytycznej sytuacji.	Ausgezeichnet! Dein Mut und deine Geschicklichkeit werden entscheidend sein. Danke für deine Hilfe in dieser kritischen Lage.
+Doskonale, to, co udało ci się zdobyć, jest niezwykle cenne. Teraz możemy przystąpić do stworzenia Oczyszczającego Amuletu Wód.	Ausgezeichnet, was du beschaffen konntest, ist äußerst wertvoll. Nun können wir mit der Herstellung des Reinigenden Wasseramuletts beginnen.
+Doskonale. Mój brat czeka w %s, aby osobiście podziękować ci za pomoc i wręczyć twoją nagrodę. Wróć do niego, gdy tylko będziesz mógł.	Ausgezeichnet. Mein Bruder wartet in %s, um dir persönlich für deine Hilfe zu danken und dir deine Belohnung zu überreichen. Kehre zu ihm zurück, sobald du kannst.
+Doskonała robota! Widzę, że masz talent do zielarstwa. Kwiat Brzoskwini jest niezwykle cenny i może być używany w wielu eliksirach.	Hervorragende Arbeit! Ich sehe, du hast Talent für Kräuterkunde. Die Pfirsichblüte ist äußerst wertvoll und kann in vielen Elixieren verwendet werden.
+Dostaniesz Ozdoby Diament od Handlarki w zamian za zdobycie dla niej 10 szt. Wątroby Tygrysa oraz sztukę Zioła Leczniczego. Oba przedmioty zdobędziesz z białych lub zwykłych Tygrysów.	Einen Diamantschmuck bekommst du von der Händlerin, wenn du ihr 10 Tigerlebern und ein Medizinisches Kraut besorgst. Beide Gegenstände erhältst du von weißen oder gewöhnlichen Tigern.
+Dostarcz Urielowi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa. Futra i skóry możesz pozyskać z dowolnej odmiany przeklętego zwierzęcia. 	Bringe Uriel 5 Felle vom Verfluchten Wolf, 5 Häute vom Verfluchten Bären und 5 Häute vom Verfluchten Tiger. Die Felle und Häute kannst du von jeder Art verfluchter Tiere erbeuten. 
+Dostarcz Urielowi zebrane futra przeklętych zwierząt. 	Bringe Uriel die gesammelten Felle der verfluchten Tiere. 
+Dostawa w cieniu	Lieferung im Schatten
+Doyyumhwaji jest obszarem lawowym, który jest[ENTER]zasiedlony przez nieznane bestie. Musimy zbadać[ENTER]ten teren. Czy możesz nam w tym pomóc? 	Doyyumhwaji ist ein Lavagebiet, das von unbekannten[ENTER]Bestien bevölkert wird. Wir müssen dieses Gebiet[ENTER]erkunden. Kannst du uns dabei helfen? 
+Drugi przedmiot jest równie trudny do zdobycia – Korzeń Czerwonego Lasu. Będziesz musiał dotrzeć do samego serca tego przeklętego miejsca, głęboko w Czerwonym Lesie. Tam, gdzie mrok stapia się z naturą, rośnie korzeń, który czerpie moc z pradawnej krwi przelanej na tej ziemi.	Der zweite Gegenstand ist ebenso schwer zu beschaffen - die Wurzel des Roten Waldes. Du musst bis ins Herz dieses verfluchten Ortes vordringen, tief im Roten Wald. Dort, wo sich die Finsternis mit der Natur vermischt, wächst eine Wurzel, die ihre Kraft aus uraltem, auf dieser Erde vergossenem Blut zieht.
+Dziękujemy za udział w testach. Bardzo prosimy zgłaszać przez support po zalogowaniu na stronę.	Vielen Dank für die Teilnahme an den Tests. Bitte meldet eure Anliegen über den Support, nachdem ihr euch auf der Webseite angemeldet habt.
+Dziękuję Ci, chodź razem ze mną, ale powoli, nie dam rady się spieszyć...	Danke dir, komm mit mir, aber langsam, ich kann nicht eilen ...
+Efetku nie można cofnąć, przedłużyć można tylko raz!	Der Effekt lässt sich nicht rückgängig machen, verlängern kann man ihn nur einmal!
+Ekscytujące przygody w MT2009 PLUS to dopiero[ENTER]początek. Na rozpoczęcie dostaniesz kilka[ENTER]podstawowych informacji i różnych zadań od[ENTER]Strażnika Miejskiego. Proszę, udaj się do niego,[ENTER]już na Ciebie czeka.[ENTER][ENTER]Jeśli będziesz chciał zapolować, znajdziesz kilka[ENTER]dzikich zwierząt na zewnątrz wioski, które są[ENTER]oznaczone na czerwono na Mini-Mapie. Na początek[ENTER]powinieneś polować na najłatwiejsze zwierzęta,[ENTER]np. Dzikie Psy.[ENTER]Powodzenia! 	Aufregende Abenteuer in MT2009 PLUS sind erst der[ENTER]Anfang. Zum Start erhältst du vom Stadtwächter[ENTER]einige grundlegende Informationen und verschiedene[ENTER]Aufgaben. Bitte gehe zu ihm, er wartet schon auf[ENTER]dich.[ENTER][ENTER]Wenn du jagen möchtest, findest du außerhalb des[ENTER]Dorfes einige wilde Tiere, die auf der Minikarte[ENTER]rot markiert sind. Zu Beginn solltest du[ENTER]die leichtesten Tiere jagen, z. B. Wilde[ENTER]Hunde.[ENTER]Viel Erfolg! 
+Eliminacja Sekty w Dolinie I 	Beseitigung der Sekte im Tal I 
+Eliminacja Sekty w Dolinie II 	Beseitigung der Sekte im Tal II 
+Eliminacja Sekty w Dolinie III 	Beseitigung der Sekte im Tal III 
+Esencja Natury - Można ją zdobyć z niedźwiedzi, ale największa szansa na zdobycie jest u półbożka natury Bera.	Essenz der Natur - Du kannst sie von Bären erbeuten, die größte Chance hast du aber beim Halbgott der Natur Bera.
+Esencja Wody - Można ją znaleźć w oazie na pustyni.	Essenz des Wassers - Du findest sie in der Oase in der Wüste.
+Esencję Natury - mogę ją zdobyć z niedźwiedzi, jednak najlepiej będzie upolować półbożka natury Bera.	Essenz der Natur - Ich kann sie von Bären erbeuten, am besten jage ich aber den Halbgott der Natur Bera.
+Esencję Wody - podobno znajdę ją w oazie na pustyni.	Essenz des Wassers - angeblich finde ich sie in der Oase in der Wüste.
+Futro Tygrysa 	Tigerfell 
+Gdybyś zgodził się mi pomóc i udało Ci się dostarczyć przesyłkę w ciągu 10 minut, zdołam zorganizować dla Ciebie dodatkowe 45 miejsc w Twoim depozycie jako forma podziękowania. To zadanie nie jest łatwe, ale wiem, że mogę na Tobie polegać. Czy chcesz mi pomóc?	Wenn du mir hilfst und es schaffst, die Lieferung innerhalb von 10 Minuten zuzustellen, kann ich als Dank zusätzliche 45 Plätze in deinem Depot besorgen. Diese Aufgabe ist nicht leicht, aber ich weiß, dass ich mich auf dich verlassen kann. Möchtest du mir helfen?
+Gniew Pająka I 	Zorn der Spinne I 
+Gniew Pająka II 	Zorn der Spinne II 
+Gotowe! Twój koń ma teraz juki, dzięki którym będziesz mógł zabrać ze sobą znacznie więcej podczas swoich podróży. Traktuj go dobrze i powodzenia	Fertig! Dein Pferd hat jetzt Satteltaschen, mit denen du auf deinen Reisen viel mehr mitnehmen kannst. Behandle es gut und viel Erfolg!
+Gratulacje! Udało Ci się zerwać kwiat!	Glückwunsch! Du hast die Blume gepflückt!
+Grota Wygnańców V1	Grotte der Verbannten V1
+Grota Wygnańców V2	Grotte der Verbannten V2
+Halo! Pobudka, skup się! nie możesz mieć otwartych innych okien.	Hallo! Wach auf und konzentriere dich! Du darfst keine anderen Fenster geöffnet haben.
+Handlarka wręczyła Ci Ozdoby Diament za pomoc.	Die Händlerin hat dir als Dank für deine Hilfe einen Diamantschmuck überreicht.
+Heh… widzę, że masz oko do interesów. Wiesz, kiedyś sam byłem w tym fachu… skrzynie, skarby, szybkie ręce – piękne czasy. Teraz wolę spokojniejsze życie… ale stare nawyki nie rdzewieją, heh.	Heh ... ich sehe, du hast ein Auge fürs Geschäft. Weißt du, früher war ich selbst in dem Gewerbe ... Truhen, Schätze, flinke Finger - schöne Zeiten. Jetzt bevorzuge ich ein ruhigeres Leben ... aber alte Gewohnheiten rosten nicht, heh.
+Hmm, widzę, że jeszcze nie masz wszystkiego, czego potrzebuję. Pamiętaj, że potrzebujesz Medalu Konnego oraz 5 sztuk Materiału Rzemieślniczego. Wróć, gdy będziesz miał te przedmioty, a przygotuję dla ciebie juki. Twój koń zasługuje na to, by być lepiej wyposażonym!	Hmm, ich sehe, dass du noch nicht alles hast, was ich brauche. Denk daran, dass du eine Pferdemedaille und 5 Stück Handwerksmaterial brauchst. Komm wieder, wenn du diese Gegenstände hast, dann fertige ich dir Satteltaschen an. Dein Pferd verdient es, besser ausgestattet zu sein!
+Idź do Uriela, ma dla Ciebie zadanie.	Gehe zu Uriel, er hat eine Aufgabe für dich.
+Im lepiej rozumiesz recepturę, tym lepszą miksturę będziesz mógł wytworzyć. Zapoznaj się z przepisem i spróbuj wytworzyć Fioletową Miksturę. Wytwarzając miksturę musisz ją gdzieś przechować, dlatego będziesz potrzebować jeszcze Pustą Butelkę. Ta mała butelka będzie wystarczająca do wytworzenia tej mikstury. Trzymaj.	Je besser du das Rezept verstehst, desto besser wird der Trank, den du herstellen kannst. Sieh dir das Rezept an und versuche, einen Violetten Trank herzustellen. Bei der Herstellung musst du den Trank irgendwo aufbewahren, daher brauchst du außerdem eine Leere Flasche. Diese kleine Flasche reicht für die Herstellung dieses Tranks aus. Hier, nimm.
+Informacja	Information
+Istnieje %d%% szansa na pomyślne ulepszenie, w przypadku niepowodzenia poziom kilofa zostanie zredukowany o 1, a punkty wyzerowane. To co, ulepszamy?	Mit einer Wahrscheinlichkeit von %d%% gelingt die Verbesserung. Bei einem Fehlschlag wird die Stufe der Spitzhacke um 1 gesenkt und die Punkte werden auf null zurückgesetzt. Also, verbessern wir sie?
+Istnieje na to sposób. Możemy stworzyć Oczyszczający Amulet Wód, który posiada magiczne właściwości oczyszczania skażonych wód i przywracania im naturalnej równowagi. Jednak do jego stworzenia potrzebujemy specjalnych składników.	Es gibt einen Weg. Wir können ein Reinigendes Wasseramulett herstellen, das die magische Kraft besitzt, verseuchte Gewässer zu reinigen und ihr natürliches Gleichgewicht wiederherzustellen. Für die Herstellung brauchen wir aber besondere Zutaten.
+Itemy +9	Gegenstände +9
+Itemy +9 i KD+4	Gegenstände +9 und Seelensteine +4
+Ja postaram się zbadać tak dużo jak to możliwe z[ENTER]tej stopionej brei. Nie będę mógł przebadać[ENTER]kolejnego Matowego Lodu aż do jutra.	Ich werde versuchen, aus diesem geschmolzenen Brei[ENTER]so viel wie möglich herauszufinden. Den nächsten[ENTER]Matten Eisblock kann ich erst morgen untersuchen.
+Jednak będę potrzebował czasu, aby uratować[ENTER]przynajmniej parę stron, dlatego też kolejną[ENTER]Księgę będę w stanie zbadać dopiero jutro.	Allerdings brauche ich Zeit, um wenigstens ein paar[ENTER]Seiten zu retten, deshalb kann ich das nächste[ENTER]Buch erst morgen untersuchen.
+Jednak będę potrzebował trochę czasu na[ENTER]zanalizowanie go i dopiero jutro mogę przebadać[ENTER]kolejny Ząb. 	Ich brauche allerdings etwas Zeit, um ihn zu[ENTER]analysieren, und kann den nächsten Zahn erst[ENTER]morgen untersuchen. 
+Jestem gotowy.	Ich bin bereit.
+Jestem pod wrażeniem, jak daleko zaszedłeś. Widziałam wielu, którzy upadli znacznie wcześniej, ale ty masz w sobie coś wyjątkowego. Potencjał, którego nie widuje się często.	Ich bin beeindruckt, wie weit du gekommen bist. Ich habe viele gesehen, die viel früher gescheitert sind, aber in dir steckt etwas Besonderes. Ein Potenzial, das man nicht oft sieht.
+Jesteś chroniony przed Klątwą Małp.	Du bist vor dem Fluch der Affen geschützt.
+Jesteś gotów, by poznać tajniki zielarstwa. Zielarstwo to sztuka zbierania rzadkich i cennych roślin, które mogą być używane do tworzenia eliksirów, mikstur i innych przedmiotów. Jest to umiejętność wymagająca precyzji i wiedzy, ale przynosi wiele korzyści.	Du bist bereit, die Geheimnisse der Kräuterkunde zu erlernen. Kräuterkunde ist die Kunst, seltene und wertvolle Pflanzen zu sammeln, aus denen Elixiere, Tränke und andere Gegenstände hergestellt werden können. Sie erfordert Präzision und Wissen, bringt aber viele Vorteile.
+Jesteś przemieniony.	Du bist verwandelt.
+Jesteś za daleko, podejdź bliżej.	Du bist zu weit weg, komm näher.
+Jeszcze troszkę 	Noch ein bisschen 
+Jeśli chcesz wyposażyć swojego konia w juki, będę potrzebował od ciebie dwóch rzeczy:	Wenn du dein Pferd mit Satteltaschen ausrüsten willst, brauche ich von dir zwei Dinge:
+Jeśli kiedykolwiek będziesz potrzebował więcej Masek Sabaha, śmiało podejdź i kup je ode mnie. Każda z nich oferuje te same moce i ochronę przed klątwą w Świątyni Hwang.	Wenn du jemals weitere Sabah-Masken brauchst, komm ruhig her und kaufe sie bei mir. Jede von ihnen bietet dieselben Kräfte und denselben Schutz vor dem Fluch im Hwang-Tempel.
+Jeśli Min-Sun naprawdę potrzebuje tej księgi, to znaczy, że coś większego się dzieje. Pamiętaj o moich słowach, kiedy wrócisz do niej. Nie wszyscy, którzy oferują pomoc, mają na myśli twoje dobro.	Wenn Min-Sun dieses Buch wirklich braucht, dann geht etwas Größeres vor sich. Denk an meine Worte, wenn du zu ihr zurückkehrst. Nicht jeder, der Hilfe anbietet, meint es gut mit dir.
+Jeśli pomożesz nam w tej sprawie, to otrzymasz[ENTER]drogocenną Księgę, która należała do[ENTER]mojego poległego towarzysza Mi-Songa. Za to[ENTER]musisz znacznie przerzedzić populację Tygrysów. 	Wenn du uns in dieser Sache hilfst, bekommst du[ENTER]ein kostbares Buch, das meinem gefallenen[ENTER]Gefährten Mi-Song gehörte. Dafür musst du die[ENTER]Tigerpopulation deutlich lichten. 
+Jeżeli chcesz rady, udaj się z tą Księgą do Uriela, jeśli ktokolwiek miałby Ci pomóc to na pewno nie będzie to Min-Sun.	Wenn du einen Rat willst, gehe mit diesem Buch zu Uriel. Wenn dir überhaupt jemand helfen kann, dann bestimmt nicht Min-Sun.
+Jeżeli masz odpowiednio dużo szczęścia będziesz mógl zawalczyć o wyłowienie ryby. Zobaczysz wtedy okno mini-gry. Gra aktywuje się po 3 sekundach, dlatego masz chwilę na przygotowanie się. Kiedy zostanie aktywowana, Twoim zdaniem jest utrzymanie ryby w zielonym polu. Kiedy klikasz spację, rybka zostanie pchnięta do góry.	Wenn du genug Glück hast, kannst du darum kämpfen, den Fisch an Land zu ziehen. Dann siehst du das Fenster eines Minispiels. Das Spiel startet nach 3 Sekunden, du hast also einen Moment, um dich vorzubereiten. Sobald es aktiv ist, besteht deine Aufgabe darin, den Fisch im grünen Bereich zu halten. Wenn du die Leertaste drückst, wird der Fisch nach oben gestoßen.
+Jeżeli nie interesuje ciebie bieganie za kwiatkami, możesz je zdobyć na rynku od innych graczy, albo zdobyć zabijając potwory. Sam zdecyduj co będzie dla Ciebie lepsze!	Wenn du keine Lust hast, Blumen hinterherzulaufen, kannst du sie auf dem Markt von anderen Spielern bekommen oder erbeuten, indem du Monster besiegst. Entscheide selbst, was für dich besser ist!
+Jeżeli przyniesiesz odrobinę Yang i pyłu, mogę dla Ciebie to zrobić. Daj mi miksturę, której efekt chcesz przedłużyć.	Wenn du etwas Yang und Staub mitbringst, kann ich das für dich tun. Gib mir den Trank, dessen Wirkung du verlängern willst.
+Juki Konne	Pferdesatteltaschen
+Juki Konne zostały poszerzone o dodatkowe miejsce.	Die Pferdesatteltaschen wurden um zusätzlichen Platz erweitert.
+Juki to specjalne sakwy, które możesz zamontować na swoim koniu. Dzięki nim będziesz mógł przenosić więcej przedmiotów w trakcie swoich podróży. Bez nich twój koń nie pokaże pełni swoich możliwości!	Satteltaschen sind spezielle Beutel, die du an deinem Pferd anbringen kannst. Damit kannst du auf deinen Reisen mehr Gegenstände transportieren. Ohne sie zeigt dein Pferd nicht sein volles Können!
+Już nie potrzebuję tego starego, dziwacznego,[ENTER]trójkątnego przedmiotu. 	Ich brauche diesen alten, merkwürdigen,[ENTER]dreieckigen Gegenstand nicht mehr. 
+Kamienie Metin zakłócają spokój pustyni, a ich moc przyciąga coraz groźniejsze stworzenia. Musimy je zniszczyć, aby ochronić naszą ziemię. Pokaż, że możesz stawić czoła tej sile.	Die Metinsteine stören die Ruhe der Wüste und ihre Macht zieht immer gefährlichere Kreaturen an. Wir müssen sie zerstören, um unser Land zu schützen. Zeige, dass du dich dieser Kraft stellen kannst.
+Kamień ma wielką moc, którą muszę wykorzystać. To wszystko, co mogę powiedzieć. Proszę, zdobądź go dla mnie. Członkowie sekty są niebezpieczni i nie cofną się przed niczym, aby chronić to, co uważają za swoje. Nie rzucaj się w oczy i działaj ostrożnie.	Der Stein besitzt große Macht, die ich nutzen muss. Mehr kann ich dazu nicht sagen. Bitte beschaffe ihn für mich. Die Mitglieder der Sekte sind gefährlich und schrecken vor nichts zurück, um das zu schützen, was sie für ihr Eigentum halten. Falle nicht auf und handle vorsichtig.
+Kamień Tygrysa	Tigerstein
+Każdy posiadacz Demonicznego Klucza może wejść do Wieży pomimo osiągnięcia standardowego limitu wejść.	Jeder Besitzer eines Dämonenschlüssels kann den Turm betreten, auch wenn das normale Zutrittslimit erreicht wurde.
+Kiedy będziesz gotowy podejdź do zbiornika wodnego w Mieście Pierwszym, mocno się zamachnij i zarzuć wędkę. Teraz czekaj i bądź cierpliwy.	Wenn du bereit bist, gehe zum Gewässer in der Ersten Stadt, hole kräftig aus und wirf die Angel aus. Nun warte und sei geduldig.
+Kiedy zdobędziesz Esencję Natury i Esencję Wody, wróć do mnie. Wspólnie stworzymy amulet, który oczyści nasze wody i przywróci życie rybom. Powodzenia!	Wenn du die Essenz der Natur und die Essenz des Wassers hast, komm zu mir zurück. Gemeinsam stellen wir ein Amulett her, das unsere Gewässer reinigt und den Fischen das Leben zurückgibt. Viel Glück!
+Kiedy złapiesz rybę na przynęte zostanie to zakomunikowane poprzez chmurkę z ikoną ryby nad głową postaci. Kiedy chmurka zniknie musisz nacisnąć spacje.	Wenn ein Fisch anbeißt, wird das durch eine Wolke mit einem Fischsymbol über dem Kopf des Charakters angezeigt. Sobald die Wolke verschwindet, musst du die Leertaste drücken.
+Klucz możesz kupić ode mnie. Cena klucza zmienia się codziennie o godz. 5:00.	Den Schlüssel kannst du bei mir kaufen. Der Preis des Schlüssels ändert sich täglich um 5:00 Uhr.
+Klucz zostanie zabrany przy wejściu do Wieży.	Der Schlüssel wird beim Betreten des Turms abgenommen.
+Klątwa Czerwonego Lasu I	Fluch des Roten Waldes I
+Klątwa Czerwonego Lasu II	Fluch des Roten Waldes II
+Klątwa Lasu Duchów	Fluch des Geisterwaldes
+Klątwa Wieży Demonów przenika Twoje ciało,[ENTER]sprawiając, że stajesz się bardziej podatny na obrażenia.[ENTER]Opuszczaj to miejsce albo przygotuj się na ból i cierpienie! 	Der Fluch des Dämonenturms dringt in deinen Körper ein[ENTER]und macht dich anfälliger für Schaden.[ENTER]Verlasse diesen Ort oder bereite dich auf Schmerz und Leid vor! 
+Kogo my tu mamy? Ja właśnie złowiłem swoją pierwszą rybę od dawna! Dzięki Tobie nasze wody znowu są czyste. Może chcesz się dołączyć i pokaże Ci jak poprawnie łowić?	Wen haben wir denn da? Ich habe gerade seit langem meinen ersten Fisch gefangen! Dank dir sind unsere Gewässer wieder sauber. Willst du dich vielleicht dazugesellen? Dann zeige ich dir, wie man richtig angelt.
+Kompania Martwych I 	Kompanie der Toten I 
+Kompania Martwych II 	Kompanie der Toten II 
+Koń jest już przywołany.	Das Pferd ist bereits gerufen.
+Kronika Rzemieślników	Chronik der Handwerker
+Kronika? To nie jest coś, co po prostu oddaje się każdemu, kto o nią poprosi. Skąd wiesz o tej księdze?	Die Chronik? Die gibt man nicht einfach jedem, der danach fragt. Woher weißt du von diesem Buch?
+Królewska Gwardia	Königliche Garde
+Kto budzi Strażnika Lasu?	Wer weckt den Wächter des Waldes?
+Która Strzała nie występuje w MT2009 PLUS? 	Welcher Pfeil kommt in MT2009 PLUS nicht vor? 
+Która Tarcza nie występuje w MT2009 PLUS 	Welcher Schild kommt in MT2009 PLUS nicht vor 
+Która umiejętność nie występuje w MT2009 PLUS? 	Welche Fertigkeit kommt in MT2009 PLUS nicht vor? 
+Która ze wskazanych nie jest drugą wioską w[ENTER]MT2009 PLUS? 	Welche der genannten ist nicht die zweite Stadt in[ENTER]MT2009 PLUS? 
+Która ze wskazanych nie jest pierwszą wioską w[ENTER]MT2009 PLUS? 	Welche der genannten ist nicht die erste Stadt in[ENTER]MT2009 PLUS? 
+Które Królestwo nie istnieje w MT2009 PLUS? 	Welches Reich gibt es in MT2009 PLUS nicht? 
+Który kolor Konia jest niedostępny w MT2009 PLUS 	Welche Pferdefarbe ist in MT2009 PLUS nicht verfügbar 
+Który kolor włosów jest niedostępny w MT2009 PLUS 	Welche Haarfarbe ist in MT2009 PLUS nicht verfügbar 
+Który Naszyjnik nie występuje w MT2009 PLUS 	Welche Halskette kommt in MT2009 PLUS nicht vor 
+Który Potwór nie występuje w MT2009 PLUS? 	Welches Monster kommt in MT2009 PLUS nicht vor? 
+Który z wymienionych to teren nie neutralny w[ENTER]MT2009 PLUS? 	Welches der genannten Gebiete ist in[ENTER]MT2009 PLUS nicht neutral? 
+Któryś z graczy jest zajęty, nie możesz teraz zakończyć ślubu.	Einer der Spieler ist beschäftigt, du kannst die Hochzeit jetzt nicht abschließen.
+Kwiatek jest za trudny do zerwania. Spróbuj znów!	Die Blume ist zu schwer zu pflücken. Versuche es erneut!
+Las Duchów Lungsam	Lungsam-Geisterwald
+Limit jest resetowany codziennie o godzinie 5:00.	Das Limit wird täglich um 5:00 Uhr zurückgesetzt.
+Limit wejść 	Zutrittslimit 
+lipa	mies
+List Gończy	Steckbrief
+List Gończy:	Steckbrief:
+Loch Pająków Poz. 2	Spinnendungeon Ebene 2
+Magiczny Pył 	Magiestaub 
+Mają 8 nóg I 	Sie haben 8 Beine I 
+Mają 8 nóg II 	Sie haben 8 Beine II 
+Mają 8 nóg II unused 	Sie haben 8 Beine II (ungenutzt) 
+Mają 8 nóg III 	Sie haben 8 Beine III 
+Mam 10 sztuk Kwiatu Brzoskwini, tak jak prosił mnie Baek-Go, powinienem do niego pójść.	Ich habe 10 Pfirsichblüten, wie Baek-Go mich gebeten hat. Ich sollte zu ihm gehen.
+Mam cie!	Hab dich!
+Mam Futro Tygrysa. 	Ich habe das Tigerfell. 
+Mam Kwiaty Brzoskwini	Ich habe die Pfirsichblüten
+Mam obie esencje.	Ich habe beide Essenzen.
+Mam Oczyszczający Amulet Wód, muszę teraz podejść pod dowolny zbiornik wodny i użyć amuletu.	Ich habe das Reinigende Wasseramulett. Jetzt muss ich zu einem beliebigen Gewässer gehen und das Amulett benutzen.
+Mam tu wszystko, co może ci być potrzebne - świeże składniki i najlepsze narzędzia, które ułatwią ci pracę.	Hier habe ich alles, was du brauchen könntest - frische Zutaten und die besten Werkzeuge, die dir die Arbeit erleichtern.
+Mam wszystkie przedmioty.	Ich habe alle Gegenstände.
+Mam wszystkie składniki.	Ich habe alle Zutaten.
+Mapa Ślubna	Hochzeitskarte
+Mapę znajdziesz jeszcze u %s.	Die Karte bekommst du auch noch bei %s.
+Maska Sabaha?	Sabah-Maske?
+Masz przy sobie Eliksir Słońca lub Księżyca? Czy wiesz, że możesz je napełnić energią życia lub magii? Dzięki temu będą one mogły przez cały czas utrzymać Ciebie przy życiu, kiedy Ty będziesz walczyć z przeciwnikami! Przynieś trochę Czerwonych Mikstur lub Niebieskich Mikstur, aby wypełnić Eliksir ich mocą.	Hast du ein Elixier der Sonne oder des Mondes bei dir? Wusstest du, dass du sie mit Lebens- oder Magieenergie füllen kannst? So halten sie dich die ganze Zeit am Leben, während du gegen Feinde kämpfst! Bringe ein paar Rote Tränke oder Blaue Tränke mit, um das Elixier mit ihrer Kraft zu füllen.
+Masz za mało Punktów Energii. Aby przywołać konia, potrzebujesz ich co najmniej %d. 	Du hast zu wenige Energiepunkte. Um das Pferd zu rufen, brauchst du mindestens %d. 
+Masz za wysoki poziom.	Dein Level ist zu hoch.
+Materiały Rzemieślnicze	Handwerksmaterialien
+Małpa patrzy się na Ciebie i macha rękami. Może coś chce? Może jest głodna? Znajdź jej coś do jedzenia. Przynieś Jaskiniowy Grzyb.	Der Affe schaut dich an und fuchtelt mit den Armen. Vielleicht will er etwas? Vielleicht hat er Hunger? Suche etwas zu essen für ihn. Bringe einen Höhlenpilz.
+Mimo wszystko, zamierzam przebadać tę Notatkę.[ENTER]Może dowiem się chociaż kto ją podrobił. Nie będę[ENTER]w stanie przebadać kolejnych Notatek aż do jutra.	Trotz allem werde ich diese Notiz untersuchen. Vielleicht[ENTER]finde ich wenigstens heraus, wer sie gefälscht hat.[ENTER]Weitere Notizen kann ich erst morgen untersuchen.
+Min-Sun ma swoje plany, a ci, którzy jej pomagają, często nie wiedzą, w co się pakują. Jej przysługi mogą cię wiele kosztować. Przekażę ci Kronikę, ale wiedz jedno – uważaj na nią. Ta księga jest potężna, ale wiedza, którą z niej czerpiesz, może okazać się równie niebezpieczna, jak twoi wrogowie.	Min-Sun hat ihre eigenen Pläne und diejenigen, die ihr helfen, wissen oft nicht, worauf sie sich einlassen. Ihre Gefallen können dich viel kosten. Ich gebe dir die Chronik, aber merke dir eins - nimm dich vor ihr in Acht. Dieses Buch ist mächtig, aber das Wissen, das du daraus schöpfst, kann ebenso gefährlich sein wie deine Feinde.
+Min-Sun pomoże mi stworzyć potężną zbroję z Czarnej Stali, muszę najpierw zdobyć trzy przedmioty: Kronikę Rzemieślników od Płatnerza z Wieży Demonów, Korzeń z głębi Czerwonego Lasu oraz Płomień Potępionych, który zdobędziesz od potężnych istot w Piekle – Płomiennego Egzekutora i Piekielnego Żarłacza Dusz.	Min-Sun hilft mir, eine mächtige Rüstung aus Schwarzstahl herzustellen. Zuerst muss ich drei Gegenstände beschaffen: die Chronik der Handwerker vom Plattner im Dämonenturm, die Wurzel aus der Tiefe des Roten Waldes und die Flamme der Verdammten, die du von mächtigen Wesen in der Hölle bekommst - dem Flammenhenker und dem Höllischen Seelenfresser.
+Min-Sun z Głuchej Przełęczy wysłała mnie po nią.	Min-Sun vom Tauben Pass hat mich deswegen zu dir geschickt.
+Min-Sun, mówisz? Ty naprawdę z nią współpracujesz?	Min-Sun, sagst du? Du arbeitest wirklich mit ihr zusammen?
+Misja %d zakończona. 	Mission %d abgeschlossen. 
+Misja dostarczenia skrzyni zakończyła się sukcesem! Teraz, by zakończyć swoje zadanie, musisz wrócić do M1 i spotkać się z dozorcą, który czeka na Ciebie, aby osobiście podziękować za Twoje wysiłki i oddanie. To czas, by odebrać zasłużoną nagrodę, którą dozorca przygotował specjalnie dla Ciebie jako wyraz wdzięczności.	Die Mission zur Lieferung der Kiste war ein Erfolg! Um deine Aufgabe nun abzuschließen, musst du nach M1 zurückkehren und den Aufseher treffen, der auf dich wartet, um dir persönlich für deine Mühe und Hingabe zu danken. Es ist Zeit, die verdiente Belohnung abzuholen, die der Aufseher extra für dich als Zeichen seiner Dankbarkeit vorbereitet hat.
+Misja została przyjęta. Zabij %sx %s!	Mission angenommen. Töte %sx %s!
+Misja została wykonana, możesz odebrać nagrodę.	Die Mission ist erledigt, du kannst deine Belohnung abholen.
+Misje możesz wykonać raz dziennie.	Die Missionen kannst du einmal täglich erfüllen.
+Możesz dzisiaj wejść jeszcze %d razy (używasz klucza).	Du kannst heute noch %d Mal eintreten (du benutzt einen Schlüssel).
+Możesz dzisiaj wejść jeszcze %d razy.	Du kannst heute noch %d Mal eintreten.
+Możesz posiadać maksymalnie %d aktywne efekty z tej grupy.	Du kannst höchstens %d aktive Effekte aus dieser Gruppe haben.
+Możesz zwiększyć szansę na pomyślne przywołanie poprzez trening swoich umiejętności. 	Du kannst die Chance auf ein erfolgreiches Rufen erhöhen, indem du deine Fertigkeiten trainierst. 
+Mrok i światło są tylko stronami tej samej monety. Czy jesteś gotów stanąć twarzą w twarz z tym, co skrywa się w cieniu twojej duszy? Chciałabym cię zaprosić do miejsca, które istnieje poza granicami naszego świata. To labirynt, w którym twoja odwaga, spryt i siła zostaną poddane próbie. Czy odważysz się wkroczyć na tę ścieżkę i stawić czoła wyzwaniom, które cię tam czekają?	Finsternis und Licht sind nur zwei Seiten derselben Medaille. Bist du bereit, dem ins Auge zu sehen, was sich im Schatten deiner Seele verbirgt? Ich möchte dich an einen Ort einladen, der jenseits der Grenzen unserer Welt existiert. Es ist ein Labyrinth, in dem dein Mut, deine Klugheit und deine Stärke auf die Probe gestellt werden. Wagst du es, diesen Pfad zu betreten und dich den Herausforderungen zu stellen, die dich dort erwarten?
+Musisz mieć większy lub równy poziom od wybranego.	Du musst mindestens das gewählte Level haben.
+Musisz odczekać %s do następnego odbioru.	Du musst %s bis zur nächsten Abholung warten.
+Musisz polować na: %s	Du musst jagen: %s
+Musisz posiadać przynajmniej %d poziom, aby uczyć się tego przepisu..	Du brauchst mindestens Level %d, um dieses Rezept zu lernen.
+Musisz stać obok zbiornika wodnego.	Du musst neben einem Gewässer stehen.
+Muszę zdobyć Kamień Tygrysa, który jest w posiadaniu członków sekty niedaleko wejścia do Świątyni Hwang. Jest mi on potrzebny... aby spełnić moje cele. Nie mogę zdradzić więcej na ten moment, ale uwierz mi, jest to kluczowe.	Ich muss den Tigerstein beschaffen, den Mitglieder der Sekte nicht weit vom Eingang zum Hwang-Tempel besitzen. Ich brauche ihn ... um meine Ziele zu erreichen. Mehr kann ich im Moment nicht verraten, aber glaube mir, er ist entscheidend.
+Na %d wytworzeń %d zakończyło się pomyślnie.	Von %d Herstellungen waren %d erfolgreich.
+Na obecnym poziomie otrzymasz %s Yang. Możesz je odbierać co 1 dzień (wyjątek etap4).	Auf deinem aktuellen Level erhältst du %s Yang. Du kannst sie alle 1 Tag abholen (Ausnahme: Etappe 4).
+Na pewno podexpić Cię do %d poziomu?	Soll ich dich wirklich auf Level %d hochleveln?
+Na przejście labiryntu masz 10 minut.	Für das Labyrinth hast du 10 Minuten.
+Na razie przebadam ten. Do jutra nie będę mógł[ENTER]zająć się kolejnym Konarem Zelkova.	Vorerst untersuche ich diesen. Bis morgen kann ich[ENTER]mich nicht um den nächsten Zelkova-Ast kümmern.
+Naara, pradawna Strażniczka Lasu Duchów, chroni tajemnice tego miejsca i utrzymuje klątwę przy życiu. Jej moc jest ogromna, a obecność przytłaczająca. Aby ostatecznie uwolnić las od mroku, musisz pokonać Naarę i zakończyć jej panowanie nad tą przeklętą krainą.	Naara, die uralte Wächterin des Geisterwaldes, hütet die Geheimnisse dieses Ortes und hält den Fluch am Leben. Ihre Macht ist gewaltig und ihre Gegenwart überwältigend. Um den Wald endgültig von der Finsternis zu befreien, musst du Naara besiegen und ihre Herrschaft über dieses verfluchte Land beenden.
+Nabira, były członek sekty ezoteryków, jest teraz poszukiwany i ukrywa się przed swoimi dawnymi współtowarzyszami. Nabira wyraził swoje zaniepokojenie listem gończym i poprosił o pomoc w zdobyciu Kamienia Tygrysa. Stwierdził, że kamień ten jest niezbędny do spełnienia jego tajemniczych celów, które na razie pozostają nieujawnione. Kamień Tygrysa znajduje się w posiadaniu członków sekty ezoteryków, niedaleko wejścia do Świątyni Hwang.	Nabira, ein ehemaliges Mitglied der Sekte der Esoteriker, wird jetzt gesucht und versteckt sich vor seinen früheren Gefährten. Nabira äußerte seine Besorgnis über den Steckbrief und bat um Hilfe bei der Beschaffung des Tigersteins. Er erklärte, dieser Stein sei unerlässlich, um seine geheimnisvollen Ziele zu erfüllen, die vorerst unbekannt bleiben. Der Tigerstein befindet sich im Besitz der Mitglieder der Esoteriker-Sekte, nicht weit vom Eingang zum Hwang-Tempel.
+Nadano EQ.	Ausrüstung vergeben.
+Nagroda za ukończoną misję:	Belohnung für die abgeschlossene Mission:
+Najtrudniejszy do zdobycia będzie Płomień Potępionych. Tego ognia nie znajdziesz na powierzchni tego świata. Musisz zejść do Piekła, gdzie spotkasz istoty o mrocznej potędze – Płomiennego Egzekutora oraz Piekielnego Żarłacza Dusz. Każdy z nich nosi w sobie fragment piekielnej mocy, uwięzionej w skamieniałym płomieniu. Zdobycie tego nie będzie łatwe, ale wiem, że jesteś w stanie to zrobić.	Am schwierigsten zu beschaffen wird die Flamme der Verdammten sein. Dieses Feuer findest du nicht an der Oberfläche dieser Welt. Du musst in die Hölle hinabsteigen, wo du Wesen von dunkler Macht triffst - den Flammenhenker und den Höllischen Seelenfresser. Jeder von ihnen trägt ein Fragment der höllischen Macht in sich, gefangen in einer versteinerten Flamme. Es wird nicht leicht sein, sie zu erlangen, aber ich weiß, dass du es schaffen kannst.
+Następna zmiana za: %s.	Nächster Wechsel in: %s.
+Następne ulepszenie u Kowala będzie posiadać bonus.	Die nächste Verbesserung beim Schmied erhält einen Bonus.
+Następną skrzynie możesz otworzyć za %s.	Die nächste Kiste kannst du in %s öffnen.
+Nasze zapasy zaczynają się kurczyć, a potrzebujemy konkretnych przedmiotów, by przetrwać w trudnych warunkach pustyni. Jeśli naprawdę chcesz nam pomóc, przynieś, czego potrzebujemy. Twoje wsparcie będzie niezapomniane.	Unsere Vorräte gehen zur Neige, und wir brauchen bestimmte Gegenstände, um unter den harten Bedingungen der Wüste zu überleben. Wenn du uns wirklich helfen willst, bringe, was wir brauchen. Deine Unterstützung wird unvergessen bleiben.
+Nazywam się Stanley. Jestem odpowiedzialny za[ENTER]ulepszanie broni. Jestem w tym dużo lepszy od[ENTER]Kowala z miasta! Jeśli spróbujesz ulepszyć u mnie[ENTER]broń, szansa na powodzenie będzie zwiększona o[ENTER]10%. Daj mi broń, którą chcesz ulepszyć. 	Mein Name ist Stanley. Ich bin für die[ENTER]Verbesserung von Waffen zuständig. Darin bin ich[ENTER]viel besser als der Schmied in der Stadt! Wenn du[ENTER]bei mir eine Waffe verbessern lässt, steigt die[ENTER]Erfolgschance um 10%. Gib mir die Waffe, die du verbessern möchtest. 
+Nazywam się Starbuck, jestem odpowiedzialny za[ENTER]ulepszanie biżuterii. Jestem w tym dużo lepszy od[ENTER]Kowala z miasta! Jeśli spróbujesz ulepszyć u mnie[ENTER]swoje akcesoria, szansa na powodzenie będzie[ENTER]zwiększona o 10%. Mogę ulepszać bransoletki,[ENTER]kolczyki i buty. Daj mi przedmiot, który chcesz[ENTER]ulepszyć. 	Mein Name ist Starbuck, ich bin für die[ENTER]Verbesserung von Schmuck zuständig. Darin bin ich[ENTER]viel besser als der Schmied in der Stadt! Wenn du[ENTER]bei mir deine Accessoires verbessern lässt, steigt[ENTER]die Erfolgschance um 10%. Ich kann Armbänder,[ENTER]Ohrringe und Schuhe verbessern. Gib mir den[ENTER]Gegenstand, den du verbessern möchtest. 
+Neutralny	Neutral
+Nie idź prosto do Min-Sun. Zanim się zaangażujesz, porozmawiaj z Urielem. Ta zbroja może być dla ciebie wielką mocą... albo klątwą, jeśli nie będziesz wiedział, z czym masz do czynienia.	Gehe nicht direkt zu Min-Sun. Bevor du dich einlässt, sprich mit Uriel. Diese Rüstung kann für dich eine große Macht sein ... oder ein Fluch, wenn du nicht weißt, womit du es zu tun hast.
+Nie jesteś sam. Przygoda, którą mam dla ciebie, wymaga odosobnienia. Powinieneś stawić czoła temu wyzwaniu sam, bez żadnej pomocy. Wróć do mnie, gdy będziesz gotów kontynuować samotnie.	Du bist nicht allein. Das Abenteuer, das ich für dich habe, erfordert Abgeschiedenheit. Du solltest dich dieser Herausforderung allein stellen, ohne jede Hilfe. Komm zu mir zurück, wenn du bereit bist, allein weiterzumachen.
+Nie mam czasu...	Ich habe keine Zeit ...
+Nie masz co robić?	Hast du nichts zu tun?
+Nie masz dość siły, by zerwać kwiat. Próbuj dalej!	Du hast nicht genug Kraft, um die Blume zu pflücken. Versuche es weiter!
+Nie masz wystarczającej ilości próbek. Przynieś mi 5 futer Przeklętego Wilka, 5 skór Przeklętego Niedźwiedzia i 5 skór Przeklętego Tygrysa 	Du hast nicht genug Proben. Bringe mir 5 Felle vom Verfluchten Wolf, 5 Häute vom Verfluchten Bären und 5 Häute vom Verfluchten Tiger. 
+Nie masz wystarczającej ilości próbek. Przynieś mi:[ENTER]5 futr przeklętego wilka,[ENTER]5 skur przeklętego niedźwiedzia,[ENTER]5 skur przeklętego tygrysa 	Du hast nicht genug Proben. Bringe mir:[ENTER]5 Felle vom Verfluchten Wolf,[ENTER]5 Häute vom Verfluchten Bären,[ENTER]5 Häute vom Verfluchten Tiger 
+Nie możesz dzisiaj wejść do Wieży Demonów. Wróć jutro (reset codziennie o godz. 5:00).	Du kannst heute den Dämonenturm nicht betreten. Komm morgen wieder (Reset täglich um 5:00 Uhr).
+Nie możesz kontynuować jeżeli inne okno jest otwarte.	Du kannst nicht fortfahren, solange ein anderes Fenster geöffnet ist.
+Nie możesz otworzyć skrzyni konno.	Du kannst die Kiste nicht vom Pferd aus öffnen.
+Nie możesz przedłużyć tej mikstury.	Du kannst diesen Trank nicht verlängern.
+Nie możesz rozpocząć misji będąc na koniu.	Du kannst die Mission nicht auf dem Pferd beginnen.
+Nie możesz rozwiązać gildii kiedy jest w trakcie wojny.	Du kannst die Gilde nicht auflösen, solange sie sich im Krieg befindet.
+Nie możesz teraz tego zrobić. Odczekaj.	Das kannst du jetzt nicht tun. Warte kurz.
+Nie możesz usunąć tego przedmiotu.	Du kannst diesen Gegenstand nicht entfernen.
+Nie możesz użyc przepustki kiedy benefity premium są aktywne.	Du kannst den Passierschein nicht benutzen, solange die Premium-Vorteile aktiv sind.
+Nie możesz w tym momencie usunąć przedmiotu.	Du kannst den Gegenstand im Moment nicht entfernen.
+Nie możesz wejść na wojne siedząc na koniu.	Du kannst nicht auf dem Pferd in den Krieg ziehen.
+Nie możesz zbierać roślin konno.	Du kannst Pflanzen nicht vom Pferd aus sammeln.
+Nie możesz zmienić Królestwa, ponieważ jesteś[ENTER]członkiem grupy. 	Du kannst das Reich nicht wechseln, da du[ENTER]Mitglied einer Gruppe bist. 
+Nie podexpiam do tyłu.	Ich levele niemanden nach unten.
+Nie posiadasz %s Yang. 	Du hast keine %s Yang. 
+Nie posiadasz wymaganych przedmiotów.	Du besitzt die erforderlichen Gegenstände nicht.
+Nie posiadasz wystarczającej ilości Magicznego Pyłu.	Du hast nicht genug Magiestaub.
+Nie przewal na głupoty!	Verprass nicht alles für Unsinn!
+Nie spodziewałem się, że sięgną tak daleko. To oznacza tylko jedno – są mi na tropie, a to stawia nas obu w niebezpieczeństwie. Muszę działać szybko i nie mogę tego zrobić sam.	Ich hätte nicht gedacht, dass sie so weit gehen. Das bedeutet nur eins - sie sind mir auf den Fersen, und das bringt uns beide in Gefahr. Ich muss schnell handeln und kann das nicht allein tun.
+Nie udało się otworzyć skrzyni..	Die Kiste konnte nicht geöffnet werden.
+Nie udało się zebrać rośliny.	Die Pflanze konnte nicht gesammelt werden.
+Nie udało się zerwać kwiatka. Spróbuj ponownie!	Die Blume konnte nicht gepflückt werden. Versuche es erneut!
+Nie udało się! Powinienem uderzać mocniej, to twardy kamień!	Misslungen! Ich hätte härter zuschlagen sollen, das ist ein harter Stein!
+Nie wiem, zastanowie się 	Ich weiß nicht, ich überlege es mir 
+Nie znalazłem skilla, który mógłbym ustawić na G1.	Ich habe keine Fertigkeit gefunden, die ich auf G1 setzen könnte.
+Nie znalazłem skilla, który mógłbym ustawić na P.	Ich habe keine Fertigkeit gefunden, die ich auf P setzen könnte.
+Nie znam cię i nie mam czasu na rozprawianie z losowymi podróżnikami. Znikaj z moich oczu, zanim nie przyciągniesz tutaj prawdziwych kłopotów.	Ich kenne dich nicht und habe keine Zeit, mit zufälligen Reisenden zu plaudern. Verschwinde aus meinen Augen, bevor du richtigen Ärger hierherlockst.
+Nie, wolę nie ryzykować...	Nein, ich gehe lieber kein Risiko ein ...
+Nieczęsto widzę tu śmiałków, którzy docierają aż na to piętro. Co cię tu sprowadza?	Selten sehe ich hier Wagemutige, die es bis in diese Etage schaffen. Was führt dich hierher?
+Niepowodzenie! Kwiat nadal rośnie w ziemi.	Fehlschlag! Die Blume wächst noch in der Erde.
+Niestety Loch został już zamknięty.	Leider wurde der Dungeon bereits geschlossen.
+Niestety, misja nie powiodła się. Skrzynia z cennymi artefaktami została przejęta przez gang Czarnego Wiatru. Twoja odwaga jest godna podziwu, lecz tym razem nie udało się zabezpieczyć przesyłki w wyznaczonym czasie.	Leider ist die Mission gescheitert. Die Kiste mit den wertvollen Artefakten wurde von der Bande des Schwarzen Windes erbeutet. Dein Mut ist bewundernswert, doch diesmal ist es nicht gelungen, die Lieferung in der vorgegebenen Zeit zu sichern.
+Niestety, nie zajmuję się ulepszaniem noży do zielarstwa. Słyszałem jednak, że zielarz w drugim mieście, Yu-Hwan, zna się na tym doskonale. Powinieneś go odwiedzić, na pewno Ci pomoże.	Leider verbessere ich keine Kräutermesser. Ich habe aber gehört, dass der Kräuterkundler in der zweiten Stadt, Yu-Hwan, sich damit hervorragend auskennt. Besuche ihn, er hilft dir bestimmt.
+No cóż, Nóż jest świetnej jakości, ale dlaczego z nim do mnie przychodzisz? Nie nadaje się on do ulepszenia. Wróć kiedy więcej potrenujesz.	Nun ja, das Messer ist von hervorragender Qualität, aber warum kommst du damit zu mir? Es lässt sich nicht verbessern. Komm wieder, wenn du mehr trainiert hast.
+Normalny Loch Małp Jungsun Dong	Normaler Affendungeon Jungsun Dong
+Nożyk jest gotowy do próby ulepszenia, idź do pobliskiego Zielarza!	Das Messer ist bereit für einen Verbesserungsversuch, gehe zum nahen Kräuterkundler!
+Nożyk Zielarza został ulepszony o 1 punkt (%d/%d).	Das Kräutermesser wurde um 1 Punkt verbessert (%d/%d).
+NPC Testowego znajdziesz w każdym M1 w środku miasta.	Den Test-NPC findest du in jeder M1 mitten in der Stadt.
+O ile chcesz przedłużyc efekt mikstury?	Um wie viel möchtest du die Wirkung des Tranks verlängern?
+O posiadłościach wiejskich I 	Über Landgüter I 
+O posiadłościach wiejskich II 	Über Landgüter II 
+Obecne raty doświadczenia: %d%%	Aktuelle EXP-Raten: %d%%
+Obecnie aktywny jest silniejszy lub ten sam efekt.	Es ist bereits ein stärkerer oder derselbe Effekt aktiv.
+Obrona Pustynnych Szlaków	Verteidigung der Wüstenpfade
+Oczyszczenie Doliny	Säuberung des Tals
+Odblokowano 5 miejsc w sklepiku osobistym.	5 Plätze im persönlichen Shop freigeschaltet.
+Odblokowałeś już wszystkie możliwe miejsca w sklepiku.	Du hast bereits alle möglichen Plätze im Shop freigeschaltet.
+Odczekaj 10 sekund po zakończeniu handlu.	Warte 10 Sekunden nach Abschluss des Handels.
+Odczekaj chwilę przed ponownym otwarciem okna.	Warte einen Moment, bevor du das Fenster erneut öffnest.
+Odebrałeś już EQ.	Du hast die Ausrüstung bereits abgeholt.
+Odmawiając, wybierasz bezpieczną drogę, ale czy na pewno jest ona wolna od ryzyka? Każdy krok wstecz to opuszczenie szansy na odkrycie, co mogłoby zmienić twój los. Wyzwanie, którego unikasz, nie jest niczym innym niż odbiciem twoich własnych lęków. Czy naprawdę chcesz żyć w cieniu tego, co mogłeś przezwyciężyć?	Wenn du ablehnst, wählst du den sicheren Weg, aber ist er wirklich frei von Risiko? Jeder Schritt zurück ist eine verpasste Gelegenheit zu entdecken, was dein Schicksal hätte ändern können. Die Herausforderung, der du ausweichst, ist nichts anderes als der Spiegel deiner eigenen Ängste. Willst du wirklich im Schatten dessen leben, was du hättest überwinden können?
+Odnalazłeś ostatniego z morderców! Właśnie ukazał[ENTER]mi się ostatni duch z czterech poległych[ENTER]żołnierzy i prosił, abym ci podziękował za twoją[ENTER]odwagę. 	Du hast den letzten der Mörder gefunden! Soeben ist[ENTER]mir der letzte Geist der vier gefallenen Soldaten[ENTER]erschienen und bat mich, dir für deinen Mut zu[ENTER]danken. 
+Odnalazłeś Złoty Topór. Wróć do Kowala z dobrą wieścią!	Du hast die Goldene Axt gefunden. Kehre mit der guten Nachricht zum Schmied zurück!
+Odszukaj Yang-Shin i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	Suche Yang-Shin auf und versuche, ihn zu überzeugen,[ENTER]die Handelswege vor den Tigern zu sichern. 
+Odwal się!	Verzieh dich!
+Oferuje sprzedaż cennych przedmiotów małżeńskich. Pomagają małżeństwom przetrwać najtrudniejsze chwile. Niestety przez chaotyczne czasy w którym przyszło nam być, muszę dostosować ceny do realiów. Dzisiaj jest lepiej, jutro będzie gorzej... sam wiesz jak to jest. Ceny sklepu zmieniają się regularnie co 12 godzin.	Ich biete wertvolle Ehegegenstände zum Verkauf an. Sie helfen Ehepaaren, die schwersten Zeiten zu überstehen. Leider muss ich wegen der chaotischen Zeiten, in denen wir leben, die Preise den Gegebenheiten anpassen. Heute ist es besser, morgen wird es schlimmer ... du weißt ja, wie das ist. Die Shop-Preise ändern sich regelmäßig alle 12 Stunden.
+Ogr Rzeźnicy, znani ze swojej brutalności, przemierzają ziemie, zostawiając za sobą zniszczenie i strach. Ich ataki są coraz bardziej zuchwałe, a liczba ofiar rośnie. Musisz stawić im czoła i położyć kres ich rzezi, aby ocalić niewinnych i przywrócić spokój w okolicy.	Die Schlächter-Oger, bekannt für ihre Brutalität, durchstreifen das Land und hinterlassen Zerstörung und Angst. Ihre Angriffe werden immer dreister und die Zahl der Opfer wächst. Du musst dich ihnen stellen und ihrem Gemetzel ein Ende setzen, um die Unschuldigen zu retten und der Gegend wieder Ruhe zu schenken.
+Ogólne	Allgemein
+Opowiedz o Min-Sun	Erzähle von Min-Sun
+Opowiedz o łowieniu	Erzähle vom Angeln
+Osiągnąłeś 20 poziom, gratulacje! To oznacza, że możesz pisać na czacie handlowym, aby wysłać wiadomość zacznij od znaku '@':	Du hast Level 20 erreicht, Glückwunsch! Das bedeutet, dass du im Handelschat schreiben kannst. Um eine Nachricht zu senden, beginne mit dem Zeichen '@':
+Ostatnia Straż 	Letzte Wache 
+Ostatnio przeżywamy istny kryzys. Odkąd spadły Kamienie Metin, nasze wody stały się kwaśne. Ryby mają ogromne trudności z rozmnażaniem się, a ich populacja drastycznie spadła. Potrzebuję twojej pomocy w stworzeniu przedmiotu, który pomoże poprawić jakość wód. Niestety, nie mam odpowiedniej wiedzy, aby to zrobić samodzielnie.	In letzter Zeit erleben wir eine regelrechte Krise. Seit die Metinsteine gefallen sind, sind unsere Gewässer sauer geworden. Die Fische haben große Schwierigkeiten, sich zu vermehren, und ihr Bestand ist drastisch gesunken. Ich brauche deine Hilfe bei der Herstellung eines Gegenstands, der die Wasserqualität verbessern soll. Leider habe ich nicht das nötige Wissen, um das allein zu tun.
+Oszalałeś?![ENTER]Ta księga jest mi potrzebna. Nie masz pojęcia co robisz. Skoro już masz Kronikę, to teraz idź po resztę przedmiotów, których cię prosiłam.	Bist du verrückt?![ENTER]Dieses Buch brauche ich. Du hast keine Ahnung, was du da tust. Da du die Chronik nun hast, besorge den Rest der Gegenstände, um die ich dich gebeten habe.
+Oto on – Oczyszczający Amulet Wód. Jego magiczne właściwości pozwolą oczyścić skażone wody i przywrócić naturalną równowagę. Teraz musisz podejść do najbliższego zbiornika wodnego i użyć amuletu. Gdy to zrobisz, wody zaczną się oczyszczać, a życie w nich powróci do normy.	Hier ist es - das Reinigende Wasseramulett. Seine magischen Eigenschaften reinigen verseuchte Gewässer und stellen das natürliche Gleichgewicht wieder her. Gehe nun zum nächsten Gewässer und benutze das Amulett. Dann beginnen sich die Gewässer zu reinigen und das Leben in ihnen kehrt zur Normalität zurück.
+Oto receptura na Fioletową Miksturę.	Hier ist das Rezept für den Violetten Trank.
+Oto wymagane przedmioty.	Hier sind die erforderlichen Gegenstände.
+Otrzymano nową misję do listy zadań - %s.	Neue Mission zur Aufgabenliste hinzugefügt - %s.
+Otrzymasz %dx %s.	Du erhältst %dx %s.
+Otrzymasz %s Pkt. Doświadczenia	Du erhältst %s EXP
+Otrzymasz %s Pkt. Rangi	Du erhältst %s Rangpunkte
+Otrzymasz %s Yang.	Du erhältst %s Yang.
+Otrzymasz %s.	Du erhältst %s.
+Otrzymałeś %dx %s.	Du hast %dx %s erhalten.
+Otrzymałeś %s 	Du hast %s erhalten 
+Otrzymałeś %s Pkt. Doświadczenia	Du hast %s EXP erhalten
+Otrzymałeś %s Pkt. Rangi	Du hast %s Rangpunkte erhalten
+Otrzymałeś 3.750.000 Punktów Doświadczenia 	Du hast 3.750.000 Erfahrungspunkte erhalten 
+Otrzymujesz %d reputacji (%s).	Du erhältst %d Ruf (%s).
+Otrzymujesz Amulet Mirine i Jadeitowy Naszyjnik+2. Zanieś oba przedmioty do Mirine.	Du erhältst das Mirine-Amulett und die Jadehalskette+2. Bringe beide Gegenstände zu Mirine.
+Otwórz list z misją, aby poznać rezultat treningu.	Öffne den Missionsbrief, um das Ergebnis des Trainings zu erfahren.
+Pamiętaj, że cena klucza zmienia się codziennie o godz. 5:00.	Denke daran, dass sich der Preis des Schlüssels täglich um 5:00 Uhr ändert.
+Pkt. Doś.	EXP
+Plaga Kamieni Metin ma negatywny wpływ także na lokalne wody. Przez drastyczny spadek populacji ryb, wiosce brakuje jedzenia. Muszę udać się do Baek-Go, on może wiedzieć jak rozwiązać ten problem.	Die Plage der Metinsteine wirkt sich auch negativ auf die örtlichen Gewässer aus. Durch den drastischen Rückgang der Fischbestände fehlt es dem Dorf an Nahrung. Ich muss zu Baek-Go gehen, er weiß vielleicht, wie sich dieses Problem lösen lässt.
+Po namyśle, jednak przyglądnę się mu uważniej i[ENTER]przeprowadzę na nim kilka eksperymentów. Kolejny[ENTER]konar czerwonego Drzewa Duchów zbadam dopiero[ENTER]jutro.	Nach reiflicher Überlegung werde ich ihn doch genauer[ENTER]ansehen und einige Experimente mit ihm durchführen.[ENTER]Den nächsten Ast des roten Geisterbaums untersuche[ENTER]ich erst morgen.
+Po użyciu nie będziesz mógł ulepszyć innego przedmiotu niż wskazany w Gwarancji Rzemiosła. Efekt działa tylko na jednorazowe ulepszenie. Czy chcesz kontynuować?	Nach der Benutzung kannst du keinen anderen Gegenstand verbessern als den, der in der Handwerksgarantie angegeben ist. Der Effekt gilt nur für eine einmalige Verbesserung. Möchtest du fortfahren?
+Podexpić Cię?	Soll ich dich hochleveln?
+Pogadaj z Baek-Go.	Sprich mit Baek-Go.
+Polowanie %s	Jagd auf %s
+Poluj na %s!	Jage %s!
+Poluj tak długo, aż zdobędziesz %s Futer! 	Jage so lange, bis du %s Felle hast! 
+Pomocy... potrzebuje pilnie pomocy, jestem ranny, czy możesz zaprowadzić mnie do najbliższego obozu? Tam... to jest niedaleko, błagam Ciebie, jeżeli mi nie pomożesz zginę tutaj w męczarniach...	Hilfe ... ich brauche dringend Hilfe, ich bin verletzt. Kannst du mich zum nächsten Lager bringen? Dort ... es ist nicht weit, ich flehe dich an, wenn du mir nicht hilfst, sterbe ich hier unter Qualen ...
+Pomogę ci przetopić te rudy w Przetopiony Kruszec – kluczowy składnik do tworzenia najpotężniejszych mikstur. Alchemia to sztuka łączenia żywiołów i energii, a bez tego kruszcu wiele receptur byłoby niemożliwych do wykonania.	Ich helfe dir, diese Erze zu Geschmolzenem Erz zu verarbeiten - einer Schlüsselzutat für die mächtigsten Tränke. Alchemie ist die Kunst, Elemente und Energien zu verbinden, und ohne dieses Erz wären viele Rezepte unmöglich herzustellen.
+Pomyślne szkolenie receptury.	Rezepttraining erfolgreich.
+Pomyślne wytworzenie przedmiotu.	Gegenstand erfolgreich hergestellt.
+Pomyślnie nadano bonus i ukończono misję biologa.	Bonus erfolgreich vergeben und die Biologen-Mission abgeschlossen.
+Pomyślnie nadano Yang.	Yang erfolgreich vergeben.
+Pomyślnie naładowano eliksir.	Elixier erfolgreich aufgeladen.
+Pomyślnie ustawiono poziom skilli na G1.	Fertigkeitslevel erfolgreich auf G1 gesetzt.
+Pomyślnie ustawiono poziom skilli na P.	Fertigkeitslevel erfolgreich auf P gesetzt.
+Pomyślnie ustawiono poziom.	Level erfolgreich gesetzt.
+Pomyślnie ustawiono raty doświadczenia.	EXP-Raten erfolgreich gesetzt.
+Pomyślnie usunięto %dx %s.	%dx %s erfolgreich entfernt.
+Pomyślnie usunięto %s.	%s erfolgreich entfernt.
+Posiadasz aktywną misję z Księgi Misji, musisz ją ukończyć lub przerwać.	Du hast eine aktive Mission aus dem Missionsbuch. Du musst sie abschließen oder abbrechen.
+Posiadasz niewykorzystany bonus do ulepszania u Kowala.	Du hast einen ungenutzten Verbesserungsbonus beim Schmied.
+Posidasz wszystkie potrzebne składniki do stworzenia amuletu, udaj się do Uriela.	Du hast alle nötigen Zutaten für die Herstellung des Amuletts, gehe zu Uriel.
+Postanawiasz zostawić świecącą gwiazdę w wodzie. Może wrócisz tu później.	Du beschließt, den leuchtenden Stern im Wasser zu lassen. Vielleicht kommst du später wieder hierher.
+Postaram się wykonać kilka prostych badań z tym[ENTER]certyfikatem. Do jutra nie będę mógł przebadać[ENTER]kolejnego Certyfikatu Tugyji.	Ich werde versuchen, mit diesem Zertifikat einige[ENTER]einfache Untersuchungen durchzuführen. Bis morgen[ENTER]kann ich kein weiteres Tugyi-Zertifikat prüfen.
+Poszukiwany jest Nabira, niegdyś jeden z nas, widziany ostatnio w Dolinie Seungryong. Ukrywa się prawdopodobnie na południowym zachodzie doliny. Jest poszukiwany za zdradę i kradzież tajemnic. Zachowaj ostrożność, może być niebezpieczny.	Gesucht wird Nabira, einst einer von uns, zuletzt im Tal von Seungryong gesehen. Er versteckt sich wahrscheinlich im Südwesten des Tals. Er wird wegen Verrats und Diebstahls von Geheimnissen gesucht. Sei vorsichtig, er könnte gefährlich sein.
+Posłuchaj, wiem, że jesteś tu w poszukiwaniu potęgi, ale Min-Sun… ona nie jest tym, kim się wydaje. To, co robi, ma zawsze ukryty cel. Ludzie, którzy z nią współpracowali, często kończyli znacznie gorzej, niż zaczynali.	Hör zu, ich weiß, dass du hier auf der Suche nach Macht bist, aber Min-Sun ... sie ist nicht das, was sie zu sein scheint. Was sie tut, hat immer einen verborgenen Zweck. Menschen, die mit ihr zusammengearbeitet haben, endeten oft viel schlimmer, als sie begonnen hatten.
+Potrzebujemy dwóch kluczowych esencji:	Wir brauchen zwei Schlüsselessenzen:
+Potrzebujesz %d poziom, aby otworzyć tę skrzynię.	Du brauchst Level %d, um diese Kiste zu öffnen.
+Potrzebujesz %d poziom, aby przyjąć tę misję.	Du brauchst Level %d, um diese Mission anzunehmen.
+Potrzebujesz %d poziom, aby zebrać tę roślinę.	Du brauchst Level %d, um diese Pflanze zu sammeln.
+Potrzebujesz %d poziom.	Du brauchst Level %d.
+Potrzebujesz jeszcze %s x Wątroby Tygrysa. (%s) 	Du brauchst noch %s x Tigerleber. (%s) 
+Potrzebujesz jeszcze %s x Zioła Lecznicze. (%s) 	Du brauchst noch %s x Medizinische Kräuter. (%s) 
+Potrzebujesz Materiałów Rzemieślniczych? Dobrze trafiłeś. Przechowuję w tym magazynie mnóstwo przedmiotów i zawsze znajdzie się miejsce na więcej. Jeśli masz ulepszacze, mogę je wymienić – uczciwy handel, żadnych haczyków. Co powiesz? Tylko się pospiesz, mam tu trochę rzeczy na głowie.	Du brauchst Handwerksmaterialien? Da bist du richtig. In diesem Lager bewahre ich jede Menge Gegenstände auf und es ist immer Platz für mehr. Wenn du Verbesserungsmaterial hast, kann ich es tauschen - ehrlicher Handel, ohne Haken. Was sagst du? Beeil dich nur, ich habe hier einiges um die Ohren.
+Potrzebujesz Nożyk Zielarza.	Du brauchst ein Kräutermesser.
+Potrzebujesz odpowiednich narzędzi. Pierwszym z nich jest Nożyk Zielarza. Możesz go kupić ode mnie za drobną kwotę. Gdy będziesz go miał, będziesz mógł zbierać pierwsze rośliny.	Du brauchst die richtigen Werkzeuge. Das erste davon ist das Kräutermesser. Du kannst es für einen kleinen Betrag bei mir kaufen. Wenn du es hast, kannst du die ersten Pflanzen sammeln.
+Potrzebujesz wytrychu, aby otworzyć skrzynię.	Du brauchst einen Dietrich, um die Kiste zu öffnen.
+Potrzebuję jeszcze %s x Lśniące Futra Tygrysa 	Ich brauche noch %s x Glänzende Tigerfelle 
+Powiększ magazyn.	Lager erweitern.
+Powiększono magazyn o dodatkowe 45 miejsc.	Das Lager wurde um zusätzliche 45 Plätze erweitert.
+Powrót do Lochu	Zurück zum Dungeon
+Powróć do Nabiry z Kamieniem Tygrysa. Oczekuje on na Ciebie w swojej kryjówce w Dolinie Seungryong.	Kehre mit dem Tigerstein zu Nabira zurück. Er erwartet dich in seinem Versteck im Tal von Seungryong.
+Poza tym żołnierze nie mogą polować na Tygrysy i[ENTER]tylko myśliwi z łowieckiego bractwa posiadają[ENTER]takie prawo. A naruszenie tego prawa nie[ENTER]sprzyjałoby w utrzymaniu pokoju w wiosce. 	Außerdem dürfen Soldaten keine Tiger jagen, dieses[ENTER]Recht haben nur die Jäger der Jägerbruderschaft.[ENTER]Ein Verstoß gegen dieses Recht würde dem Frieden[ENTER]im Dorf nicht dienen. 
+Poziom jeździectwa jest za niski.	Dein Reitlevel ist zu niedrig.
+Poziom konia został ustawiony.	Das Pferdelevel wurde gesetzt.
+Pozostało %d.	Noch %d.
+Pozostało do zabicia: %s	Noch zu besiegen: %s
+Pozostało Jin-Hee %d	Jin-Hee verbleibend: %d
+Pracując dniem i nocą, nauczyłem się, jak wykorzystać Magiczny Pył do wzmocnienia mikstur, które mogą Ci pomóc w najtrudniejszych bitwach.	Indem ich Tag und Nacht gearbeitet habe, habe ich gelernt, wie man Magiestaub nutzt, um Tränke zu verstärken, die dir in den härtesten Kämpfen helfen können.
+Proszę udaj się do Handlarki Różności i dowiedz[ENTER]się co się dzieje. 	Bitte gehe zur Gemischtwarenhändlerin und finde[ENTER]heraus, was los ist. 
+Proszę, wróć do mnie gdy znajdziesz kolejny[ENTER]czerwony konar Drzewa Duchów. 	Bitte komm zu mir zurück, wenn du den nächsten[ENTER]roten Ast des Geisterbaums findest. 
+Przedmiot otrzymasz po zabiciu 	Den Gegenstand erhältst du nach dem Töten von 
+Przedmiot.	Gegenstand.
+Przedłużenie efektu mikstur	Verlängerung der Trankwirkung
+Przeklęte Bestie	Verfluchte Bestien
+Przeklęte Niedźwiedzie Grizzly, pod wpływem złowrogiej magii, stały się dzikimi i nieprzewidywalnymi drapieżnikami. Ich ataki zagrażają bezpieczeństwu całej okolicy. Aby powstrzymać ich rozprzestrzeniającą się grozę, musisz wyruszyć na ich trop i wyeliminować te niebezpieczne bestie.	Die Verfluchten Grizzlybären sind unter dem Einfluss finsterer Magie zu wilden und unberechenbaren Raubtieren geworden. Ihre Angriffe gefährden die Sicherheit der ganzen Gegend. Um ihren sich ausbreitenden Schrecken aufzuhalten, musst du ihre Fährte aufnehmen und diese gefährlichen Bestien ausschalten.
+Przeszedłem labirynt.	Ich habe das Labyrinth durchquert.
+Przetopiony Kruszec	Geschmolzenes Erz
+Przyjazny	Freundlich
+Przyjdź do mnie, kiedy zdobędziesz potrzebne nam przedmioty!	Komm zu mir, wenn du die Gegenstände besorgt hast, die wir brauchen!
+Przyjęto misję %s.	Mission %s angenommen.
+Przynieś %dx %s.	Bringe %dx %s.
+Przysługa	Gefallen
+Przysługa dla Min-Sun	Ein Gefallen für Min-Sun
+Przywołaj konia.	Pferd rufen.
+Przywołanie konia nie powiodło się. 	Das Rufen des Pferdes ist fehlgeschlagen. 
+Pustkowie Faraona	Ödland des Pharaos
+Pustynia była kiedyś spokojnym miejscem, ale ostatnio roi się tu od wrogich stworzeń. Przez te ataki nasi ludzie nie mogą spać spokojnie. Pomóż nam przegnać te bestie i przywrócić równowagę na pustyni!	Die Wüste war einst ein friedlicher Ort, doch in letzter Zeit wimmelt es hier von feindlichen Kreaturen. Durch diese Angriffe können unsere Leute nicht in Ruhe schlafen. Hilf uns, diese Bestien zu vertreiben und das Gleichgewicht in der Wüste wiederherzustellen!
+PUŁAPKA 	FALLE 
+Receptury	Rezepte
+Rosy i Mikstury	Tau und Tränke
+Ruszaj, nie ma czasu do stracenia! Pamiętaj, że futra i skóry możesz pozyskać z dowolnej odmiany Przeklętego Wilka, Niedźwiedzia czy Tygrysa! 	Los, wir haben keine Zeit zu verlieren! Denk daran, dass du Felle und Häute von jeder Art des Verfluchten Wolfs, Bären oder Tigers erbeuten kannst! 
+Skrzynia była pusta...	Die Kiste war leer ...
+Sojusznik	Verbündeter
+Spadaj...	Verzieh dich ...
+Spójrz tylko, czy to nie Sekretna Receptura od[ENTER]Chaegirab, tego znanego biologa? Hm, zwiększy ona[ENTER]Twoją Odporność na Obrażenia o 10 punktów, a[ENTER]Twoją Szybkość Ruchu o 11 punktów. Oto Twój[ENTER]napój! 	Sieh nur, ist das nicht das Geheimrezept von[ENTER]Chaegirab, dem berühmten Biologen? Hm, es erhöht[ENTER]deine Schadensresistenz um 10 Punkte und deine[ENTER]Bewegungsgeschwindigkeit um 11 Punkte. Hier ist[ENTER]dein Trank! 
+Spójrz tylko, czy to nie Sekretna Receptura od[ENTER]Chaegirab, tego znanego biologa? Hm, zwiększy ona[ENTER]Twoją Odporność na Obrażenia o 10%. Oto Twój[ENTER]napój! 	Sieh nur, ist das nicht das Geheimrezept von[ENTER]Chaegirab, dem berühmten Biologen? Hm, es erhöht[ENTER]deine Schadensresistenz um 10%. Hier ist dein[ENTER]Trank! 
+Starożytne zaklęcia mówią, że mogę to zrobić, ale potrzebuję specjalnych składników.	Uralte Zaubersprüche besagen, dass ich das kann, aber ich brauche besondere Zutaten.
+Straciłeś %s Pkt. Rangi	Du hast %s Rangpunkte verloren
+Strefa Bakra (M2)	Bakra-Zone (M2)
+Strefa Bokjung (M2)	Bokjung-Zone (M2)
+Strefa Jayang (M2)	Jayang-Zone (M2)
+Strefa Joan (M1)	Joan-Zone (M1)
+Strefa Pyungmoo (M1)	Pyungmoo-Zone (M1)
+Strefa Yongan (M1)	Yongan-Zone (M1)
+SUPER 	TOLL 
+Super, super! Gotowe! Efekt Mikstury został przedłużony.	Super, super! Fertig! Die Wirkung des Tranks wurde verlängert.
+Synowie Pustyni	Söhne der Wüste
+Szanowany	Angesehen
+Szarpnięcie spowodowało zerwanie się paru kwiatów, są świetnej jakości!	Durch den Ruck haben sich ein paar Blumen gelöst, sie sind von ausgezeichneter Qualität!
+Szkoda, że nie masz przy sobie cennej Wątroby Wilka, wróć kiedy ją zdobędziesz!	Schade, dass du keine wertvolle Wolfsleber dabeihast. Komm wieder, wenn du eine hast!
+Szkolenie receptury zakończone niepowodzeniem.	Das Rezepttraining ist fehlgeschlagen.
+Szukam Kroniki Rzemieślników. Powiedziano mi, że jest w twoim posiadaniu.	Ich suche die Chronik der Handwerker. Man sagte mir, dass du sie besitzt.
+Szukasz najlepszych zasobów do tworzenia mikstur? U mnie znajdziesz wszystko.	Du suchst die besten Ressourcen zur Trankherstellung? Bei mir findest du alles.
+Szukasz problemów?	Suchst du Ärger?
+Szybko się uwinąłeś, przyjmij tą nagrodę jako dowód wdzięczności.[ENTER]Do zobaczenia wkrótce. 	Du warst schnell, nimm diese Belohnung als Zeichen[ENTER]meiner Dankbarkeit. Bis bald. 
+Szybko się uwinąłeś, przyjmij tę nagrodę jako dowód wdzięczności. Do zobaczenia wkrótce. 	Du warst schnell, nimm diese Belohnung als Zeichen meiner Dankbarkeit. Bis bald. 
+Słabo 	Schwach 
+Słuchaj… mam wytrychy, a ty masz materiały rzemieślnicze. Żelazo, drewno, skóra – po co ci to, jak w skrzyniach czeka coś lepszego? Wymienimy się, każdy wygrywa.	Hör zu ... ich habe Dietriche und du hast Handwerksmaterialien. Eisen, Holz, Leder - wozu brauchst du das, wenn in den Kisten etwas Besseres wartet? Lass uns tauschen, jeder gewinnt.
+Ta misja jest już aktywna lub została zakończona.	Diese Mission ist bereits aktiv oder wurde abgeschlossen.
+Tajemnica Lasu Duchów I 	Geheimnis des Geisterwaldes I 
+Tajemnica Lasu Duchów II 	Geheimnis des Geisterwaldes II 
+Tajemnica Normalnego Lochu Małp I 	Geheimnis des Normalen Affendungeons I 
+Tajemnica Normalnego Lochu Małp II 	Geheimnis des Normalen Affendungeons II 
+Tajemnica Trudnego Lochu I 	Geheimnis des Schweren Dungeons I 
+Tajemnica Trudnego Lochu II 	Geheimnis des Schweren Dungeons II 
+Tajemnica Łatwego Lochu Małp I 	Geheimnis des Leichten Affendungeons I 
+Tajemnica Łatwego Lochu Małp II 	Geheimnis des Leichten Affendungeons II 
+Tak, nie poradzę sobie z tym zadaniem. 	Ja, mit dieser Aufgabe komme ich nicht zurecht. 
+Tak, ostatnio mam sporo kłopotów z dostawą[ENTER]dodatkowego zaopatrzenia. Szlaki handlowe stały[ENTER]się niebezpieczne, coraz częściej na nich[ENTER]pojawiają się rabusie oraz dzikie bestie.[ENTER]Podróżujący handlarze nie mają żadnych szans, gdy[ENTER]na drodze pojawią się groźne Tygrysy. 	Ja, in letzter Zeit habe ich einige Probleme mit der[ENTER]Lieferung zusätzlicher Vorräte. Die Handelswege sind[ENTER]gefährlich geworden, immer häufiger tauchen dort[ENTER]Räuber und wilde Bestien auf. Reisende Händler[ENTER]haben keine Chance, wenn sich gefährliche Tiger[ENTER]auf dem Weg zeigen. 
+Tak, słyszałem o problemach z wodami, ale moje umiejętności nie będą wystarczające. Jeśli źródłem problemu są Kamienie Metin, potrzebne będzie magiczne rozwiązanie. Moje leczenie byłoby tylko tymczasowe.	Ja, ich habe von den Problemen mit den Gewässern gehört, aber meine Fähigkeiten werden nicht ausreichen. Wenn die Metinsteine die Ursache sind, braucht es eine magische Lösung. Meine Behandlung wäre nur vorübergehend.
+Tak, słyszałem o problemie. Kamienie Metin spadły na nasze ziemie, przynosząc ze sobą chaos i zanieczyszczenie wód. Ich magiczna energia zakłóca naturalną równowagę, uniemożliwiając rybom rozmnażanie się i zagrażając całemu ekosystemowi.	Ja, ich habe von dem Problem gehört. Die Metinsteine sind auf unser Land gefallen und haben Chaos und Wasserverschmutzung mit sich gebracht. Ihre magische Energie stört das natürliche Gleichgewicht, verhindert die Vermehrung der Fische und bedroht das gesamte Ökosystem.
+Tak, to magiczna maska, zawierająca moc Sabaha, boga tygrysów. Pozwoli ci wejść do Świątyni Hwang bez obawy przed klątwą, która dotykałaby każdego nieupoważnionego intruza. Dzięki niej będziesz mógł stawić czoła nowym wyzwaniom i tajemnicom tej świętej przestrzeni.	Ja, das ist eine magische Maske, die die Kraft von Sabah, dem Gott der Tiger, enthält. Sie erlaubt dir, den Hwang-Tempel ohne Furcht vor dem Fluch zu betreten, der jeden unbefugten Eindringling treffen würde. Mit ihr kannst du dich den neuen Herausforderungen und Geheimnissen dieses heiligen Ortes stellen.
+Tchórzliwi Zaprzysiężeni Łucznicy są mistrzami ataku z ukrycia, wykorzystując swoją zręczność i celność, aby siać zamęt i strach wśród wrogów. Działając z cienia, stanowią poważne zagrożenie dla każdego, kto wkroczy na ich teren. Twoim zadaniem jest wyeliminowanie tych niebezpiecznych łuczników, aby przywrócić spokój i bezpieczeństwo w regionie.	Die Feigen Eidschwur-Bogenschützen sind Meister des Hinterhalts und nutzen ihre Geschicklichkeit und Treffsicherheit, um unter den Feinden Chaos und Angst zu verbreiten. Aus dem Schatten heraus stellen sie eine ernste Gefahr für jeden dar, der ihr Gebiet betritt. Deine Aufgabe ist es, diese gefährlichen Bogenschützen auszuschalten, um Ruhe und Sicherheit in der Region wiederherzustellen.
+Ten bonus został już przyznany.	Dieser Bonus wurde bereits vergeben.
+To był ostatni punkt, wróć do Stajennego.	Das war der letzte Punkt, kehre zum Stallburschen zurück.
+To była niełatwa podróż, ale wszystko jest w porządku. Skrzynia jest bezpieczna.	Es war keine leichte Reise, aber alles ist in Ordnung. Die Kiste ist sicher.
+To Futro Tygrysa jest bezużyteczne. 	Dieses Tigerfell ist nutzlos. 
+To jedyny sposób, bym mógł przygotować dla ciebie odpowiednie sakwy.	Nur so kann ich die passenden Taschen für dich anfertigen.
+To miejsce, choć dzikie i pełne niebezpieczeństw, kryje też swoje sekrety. Mógłbym przenieść Cię stąd do bezpieczniejszej lokalizacji,	Dieser Ort ist zwar wild und voller Gefahren, birgt aber auch seine Geheimnisse. Ich könnte dich von hier an einen sicheren Ort bringen,
+To nie tak miało być...	So sollte das nicht sein ...
+To w zasadzie tyle, zresztą sprawdź sam, trening czyni mistrza, na pewno dasz sobie rade!	Das ist im Grunde alles, probiere es einfach selbst aus, Übung macht den Meister, du schaffst das bestimmt!
+To ładna wioska... Ale czy w ogóle coś się tu[ENTER]dzieje? Jest specjalne miejsce, gdzie mogę Cię[ENTER]przenieść. Jednak zła siła znowu rośnie, czas i[ENTER]przestrzeń powoli ulegają chaosowi. Dlatego[ENTER]powrót nie zawsze się udaje... Hmm. Czy chcesz[ENTER]się gdzieś przenieść?	Das ist ein hübsches Dorf ... Aber passiert hier[ENTER]überhaupt etwas? Es gibt einen besonderen Ort, an[ENTER]den ich dich bringen kann. Doch die böse Kraft[ENTER]wächst wieder, Zeit und Raum verfallen langsam ins[ENTER]Chaos. Deshalb gelingt die Rückkehr nicht immer ...[ENTER]Hmm. Möchtest du dich irgendwohin versetzen lassen?
+Trudny Loch Małp Sangsun Dong	Schwerer Affendungeon Sangsun Dong
+Trzymasz amulet wysoko, a jego magiczna energia zaczyna się rozprzestrzeniać po powierzchni wody. Jasne światło emanuje z amuletu, przenikając przez wodę, oczyszczając ją z zanieczyszczeń. Widzisz, jak woda stopniowo staje się krystalicznie czysta, a życie powraca do zbiornika. Ryby zaczynają się swobodnie poruszać, a rośliny odzyskują swoją zieloną barwę.	Du hältst das Amulett hoch und seine magische Energie breitet sich über die Wasseroberfläche aus. Helles Licht strahlt aus dem Amulett, dringt durch das Wasser und reinigt es von Verunreinigungen. Du siehst, wie das Wasser nach und nach kristallklar wird und das Leben in das Gewässer zurückkehrt. Die Fische beginnen, sich frei zu bewegen, und die Pflanzen gewinnen ihre grüne Farbe zurück.
+Twoim zadaniem jest bezpieczne przetransportowanie skrzyni pełnej cennych artefaktów do %s, gdzie czeka na nią brat dozorcy. Misja jest ryzykowna, gdyż drogi te są patrolowane przez niebezpieczny gang Czarnego Wiatru, który nie zawaha się przed atakiem w celu przejęcia cennych przedmiotów. Twoje umiejętności walki, szybkość i czujność zostaną wystawione na próbę, gdyż masz zaledwie 10 minut na dotarcie do celu.	Deine Aufgabe ist es, eine Kiste voller wertvoller Artefakte sicher nach %s zu bringen, wo der Bruder des Aufsehers auf sie wartet. Die Mission ist riskant, denn diese Wege werden von der gefährlichen Bande des Schwarzen Windes patrouilliert, die nicht davor zurückschreckt, anzugreifen, um die wertvollen Gegenstände zu erbeuten. Deine Kampfkunst, Schnelligkeit und Wachsamkeit werden auf die Probe gestellt, denn du hast nur 10 Minuten, um das Ziel zu erreichen.
+Twoja odwaga i determinacja w obliczu niewyobrażalnych wyzwań pokazały mi, że jesteś godzien więcej niż tylko słów uznania. Jesteś gotów odkrywać głębsze tajemnice naszego świata. Dlatego ofiaruję ci dostęp do starożytnych receptur na mikstury, które mogą odmienić losy bitew. Używaj ich mądrze i pamiętaj, że każda wiedza niesie za sobą odpowiedzialność.	Dein Mut und deine Entschlossenheit angesichts unvorstellbarer Herausforderungen haben mir gezeigt, dass du mehr als nur Worte der Anerkennung verdienst. Du bist bereit, tiefere Geheimnisse unserer Welt zu entdecken. Deshalb gewähre ich dir Zugang zu uralten Trankrezepten, die den Ausgang von Schlachten verändern können. Nutze sie weise und denke daran, dass jedes Wissen Verantwortung mit sich bringt.
+Twoja postać może zutylizować punkty staminy (żółty pasek pod paskiem PE), a ty dojdziesz do docelowego miejsca szybciej. Sprawdź umiejętność Sprintu, która dostępna jest w oknie Umiejętności.	Dein Charakter kann Ausdauerpunkte verbrauchen (der gelbe Balken unter dem MP-Balken), und du kommst schneller ans Ziel. Sieh dir die Fertigkeit Sprint an, die du im Fertigkeitenfenster findest.
+Twoje działania nie przeszły niezauważone, przyjacielu. Synowie Pustyni są Ci wdzięczni za wsparcie i oddanie.	Deine Taten sind nicht unbemerkt geblieben, mein Freund. Die Söhne der Wüste sind dir dankbar für deine Unterstützung und Hingabe.
+Twoje działania w Dolinie Seungryong przyniosły wymierne rezultaty. Potwory zostały wybite, a zagrożenie tymczasowo zażegnane. Bez Ciebie sytuacja mogłaby wymknąć się spod kontroli.	Dein Einsatz im Tal von Seungryong hat greifbare Ergebnisse gebracht. Die Monster wurden erschlagen und die Gefahr ist vorerst gebannt. Ohne dich hätte die Lage außer Kontrolle geraten können.
+Twoje wysiłki na pewno nie poszły na marne. Jak obiecałem, mam dla Ciebie specjalną nagrodę. Oto dodatkowe 45 miejsc w Twoim depozycie. Teraz będziesz mógł przechowywać więcej przedmiotów i lepiej przygotować się na przyszłe wyzwania.	Deine Mühen waren bestimmt nicht umsonst. Wie versprochen habe ich eine besondere Belohnung für dich. Hier sind zusätzliche 45 Plätze in deinem Depot. Jetzt kannst du mehr Gegenstände lagern und dich besser auf künftige Herausforderungen vorbereiten.
+Ucieczka Nabiry	Nabiras Flucht
+Udaj się do Baek-Go, naszego miejscowego lekarza. Być może on będzie miał odpowiednią wiedzę i pomoże nam stworzyć przedmiot, który oczyści wody. Znajdziesz go w wiosce, niedaleko rynku.	Gehe zu Baek-Go, unserem örtlichen Heiler. Vielleicht hat er das nötige Wissen und hilft uns, einen Gegenstand herzustellen, der die Gewässer reinigt. Du findest ihn im Dorf, nicht weit vom Markt.
+Udaj się do Handlarki Różności i dowiedz się,[ENTER]dlaczego są opóźnienia w dostawie dodatkowego[ENTER]zaopatrzenia w mikstury. 	Gehe zur Gemischtwarenhändlerin und finde heraus,[ENTER]warum sich die Lieferung zusätzlicher Vorräte an[ENTER]Tränken verzögert. 
+Udaj się do Kapitana i spróbuj go przekonać, aby[ENTER]zabezpieczył szlaki handlowe przed Tygrysami. 	Gehe zum Kapitän und versuche, ihn zu überzeugen,[ENTER]die Handelswege vor den Tigern zu sichern. 
+Udaj się do Rybaka, aby powiadomić go o tym co udało Ci się zrobić.	Gehe zum Fischer, um ihm zu berichten, was du erreicht hast.
+Udaj się do Uriela. On może mieć odpowiednią wiedzę, aby rozwiązać ten problem na stałe.	Gehe zu Uriel. Er hat vielleicht das nötige Wissen, um dieses Problem dauerhaft zu lösen.
+Udało Ci się otrzymać Nici od Ariyoung.	Du hast von Ariyoung Garn erhalten.
+Udało Ci się wytworzyć Fioletową Miksturę, pogadaj z Baek-Go.	Du hast einen Violetten Trank hergestellt, sprich mit Baek-Go.
+Udało Ci się zdobyć %s.	Du hast %s erhalten.
+Udało Ci się zdobyć Esencję Natury.	Du hast die Essenz der Natur erhalten.
+Udało mi się zdobyć wszystkie potrzebne składniki do stworzenia Amuletu. Muszę udać się do Uriela.	Ich habe alle nötigen Zutaten für die Herstellung des Amuletts beschafft. Ich muss zu Uriel gehen.
+Udało się wytworzyć miksturę.	Der Trank wurde hergestellt.
+Udało się! To Twoja pierwsza mikstura! Pogadaj z Baek-Go.	Geschafft! Das ist dein erster Trank! Sprich mit Baek-Go.
+Ulepszacze Dolina/Hwang/Pustynia	Verbesserungsmaterial Tal/Hwang/Wüste
+Ulepszacze M1/M2	Verbesserungsmaterial M1/M2
+Ulepszacze Sohan/Piekło/Las/DT	Verbesserungsmaterial Sohan/Hölle/Wald/DT
+Ustawiono maksymalny poziom reputacji wszystkich frakcji.	Der maximale Rufrang aller Fraktionen wurde gesetzt.
+Uwaga![ENTER]Na czat handlowy wysyłaj tylko oferty handlu, w przeciwnym wypadku narażasz się na czasową blokadę czatu.	Achtung![ENTER]Sende im Handelschat nur Handelsangebote, sonst riskierst du eine zeitweilige Chatsperre.
+Uwolniłeś się od Klątwy Małp.	Du bist vom Fluch der Affen befreit.
+Użyłeś Oczyszczającego Amuletu Wód. Wody zostały oczyszczone, a życie powraca do zbiornika. Wykonałeś ważny krok w przywracaniu równowagi w naturze.	Du hast das Reinigende Wasseramulett benutzt. Die Gewässer wurden gereinigt und das Leben kehrt in das Gewässer zurück. Du hast einen wichtigen Schritt zur Wiederherstellung des Gleichgewichts in der Natur getan.
+W jaki sposób ma ustalić, czy szlaki są[ENTER]bezpieczne. Tych kilka Futer to nie jest żaden[ENTER]dowód. 	Woher soll ich wissen, ob die Wege[ENTER]sicher sind? Ein paar Felle sind[ENTER]kein Beweis. 
+W końcu Futra przyniosą mi duży zysk...eh![ENTER]Jeszcze jesteś tutaj? Dzięki tobie szlaki są[ENTER]znowu bezpieczne! Jestem przekonany, że Kapitan[ENTER]wynagrodzi cię po królewsku. 	Endlich bringen mir die Felle einen großen Gewinn ... heh![ENTER]Du bist noch hier? Dank dir sind die Wege wieder[ENTER]sicher! Ich bin überzeugt, dass der Kapitän dich[ENTER]fürstlich belohnen wird. 
+W mojej pracowni zamieniam Księgi Umiejętności na potężne Pergaminy. Te księgi zawierają wiedzę z dalekich krain i czasów, a ja potrafię wydobyć z nich esencję, aby stworzyć pergamin zdolny przenosić nowe zaklęcia. Pomyśl tylko, jak wiele możesz osiągnąć, posiadając jeden z nich! Jaką księgę pragniesz przekształcić dzisiaj?	In meiner Werkstatt verwandle ich Fertigkeitsbücher in mächtige Pergamente. Diese Bücher enthalten Wissen aus fernen Ländern und Zeiten, und ich kann ihre Essenz herausziehen, um ein Pergament zu schaffen, das neue Zauber tragen kann. Stell dir nur vor, wie viel du erreichen kannst, wenn du eines davon besitzt! Welches Buch möchtest du heute verwandeln?
+W mrocznych zakamarkach Wieży Demonów, Brutalne Demony Przywódcy i Brutalne Duchy Żalu kontrolują zło, które przenika przez jej mury. Ich obecność stawia pod znakiem zapytania bezpieczeństwo całej krainy. Twoim zadaniem jest oczyścić Wieżę z tych potężnych wrogów, aby zapobiec rozprzestrzenianiu się ich wpływów i przywrócić porządek w tym przeklętym miejscu.	In den dunklen Winkeln des Dämonenturms beherrschen die Brutalen Anführerdämonen und die Brutalen Klagegeister das Böse, das durch seine Mauern dringt. Ihre Anwesenheit stellt die Sicherheit des ganzen Landes in Frage. Deine Aufgabe ist es, den Turm von diesen mächtigen Feinden zu säubern, um die Ausbreitung ihres Einflusses zu verhindern und an diesem verfluchten Ort wieder Ordnung herzustellen.
+W okolicy rośnie rzadki Kwiat Brzoskwini. Znajdź go, użyj swojego nożyka, aby go zebrać, a następnie wróć do mnie. Wystarczy 10 sztuk. Pamiętaj, że precyzja i delikatność są kluczowe podczas zbierania ziół.	In der Gegend wächst eine seltene Pfirsichblüte. Finde sie, sammle sie mit deinem Messer und komm dann zu mir zurück. 10 Stück genügen. Denk daran, dass Präzision und Feingefühl beim Kräutersammeln entscheidend sind.
+W ramach wprowadzenia do Zielarstwa Baek-Go poprosił mnie o zdobycie 10 sztuk Kwiatu Brzoskwini, roślinę mogę znaleźć w okolicy Miasta Pierwszego. Do zebrania Kwiatu będę potrzebować Nożyk Zielarza, który mogę zakupić u samego Baek-Go. Zaznaczył też, że nie muszę zbierać kwiatków, mogę je zdobyć z potworów lub od innych graczy.	Zur Einführung in die Kräuterkunde hat Baek-Go mich gebeten, 10 Pfirsichblüten zu beschaffen, eine Pflanze, die ich in der Umgebung der Ersten Stadt finden kann. Zum Pflücken der Blüten brauche ich ein Kräutermesser, das ich bei Baek-Go selbst kaufen kann. Er betonte auch, dass ich die Blumen nicht selbst sammeln muss, ich kann sie von Monstern oder von anderen Spielern bekommen.
+W sercu Lasu Duchów, Metiny Pung-Ma emanują mroczną energią, wzmacniając siły zła. Zniszcz je, aby przerwać klątwę i oczyścić las z ciemnych mocy.	Im Herzen des Geisterwaldes strahlen die Pung-Ma-Metins dunkle Energie aus und stärken die Mächte des Bösen. Zerstöre sie, um den Fluch zu brechen und den Wald von den finsteren Kräften zu reinigen.
+Według informacji od Uriela, sposobem na zanieczyszczone wody będzie wytworzenie specjalnego Amuletu, który posiada magiczne właściwości. Do jego stworzenia potrzebuję:	Laut Uriel besteht die Lösung für die verseuchten Gewässer darin, ein besonderes Amulett mit magischen Eigenschaften herzustellen. Dafür brauche ich:
+Wejście bez przepustki możliwe jest dopiero od %d poziomu.	Der Zutritt ohne Passierschein ist erst ab Level %d möglich.
+Wejście za pomocą kluczy jest również objęte limitem.	Auch der Zutritt mit Schlüsseln unterliegt dem Limit.
+Widzisz w wodzie świecącą gwiazdę. Czy chcesz ją podnieść?	Du siehst im Wasser einen leuchtenden Stern. Möchtest du ihn aufheben?
+Widzisz? Tam!	Siehst du? Dort!
+Widzę ogień walki w twoich oczach. Moje imię to Min-Sun, to wszystko co powinno cię interesować. Może zechcesz porozmawiać, bo mam dla ciebie zadanie, które tylko ktoś tak biegły jak ty mógłby wykonać.	Ich sehe das Feuer des Kampfes in deinen Augen. Mein Name ist Min-Sun, mehr muss dich nicht interessieren. Vielleicht möchtest du reden, denn ich habe eine Aufgabe für dich, die nur jemand so Versiertes wie du erfüllen könnte.
+Widzę, że interesuje Cię łowienie ryb. Niestety, nie mogę ci teraz pomóc. Musisz zdobyć więcej doświadczenia, aby móc zrozumieć i poradzić sobie z wyzwaniami, jakie niosą ze sobą nasze zanieczyszczone wody. Wróć do mnie, gdy osiągniesz 30 poziom.	Ich sehe, dass du dich fürs Angeln interessierst. Leider kann ich dir jetzt nicht helfen. Du musst mehr Erfahrung sammeln, um die Herausforderungen unserer verschmutzten Gewässer verstehen und meistern zu können. Komm wieder, wenn du Level 30 erreicht hast.
+Widzę, że interesujesz się zielarstwem, ale obawiam się, że nie jesteś jeszcze wystarczająco doświadczony. Powróć, gdy osiągniesz poziom 15, a wtedy chętnie wprowadzę Cię w tajniki zielarstwa.	Ich sehe, dass du dich für Kräuterkunde interessierst, aber ich fürchte, du bist noch nicht erfahren genug. Komm zurück, wenn du Level 15 erreicht hast, dann weihe ich dich gern in die Geheimnisse der Kräuterkunde ein.
+Widzę, że niesiesz ze sobą Kamienie Duszy, te rzadkie i potężne artefakty, które skrywają w sobie tajemnice starych światów. Moje umiejętności pozwalają mi przekształcić ich mistyczną energię w Magiczny Pyl. Każdy kamień kryje w sobie inny rodzaj mocy, więc wybierz mądrze, którego pragniesz oddać. Pamiętaj, wędrowcze, że każda wymiana to także pewien rodzaj pożegnania z fragmentem starej magii. Czy jesteś gotów na ten rytuał? Jakie Kamienie Duszy chciałbyś przekazać na przemianę?	Ich sehe, du trägst Seelensteine bei dir, diese seltenen und mächtigen Artefakte, die die Geheimnisse alter Welten bergen. Meine Fähigkeiten erlauben mir, ihre mystische Energie in Magiestaub zu verwandeln. Jeder Stein birgt eine andere Art von Macht, wähle also weise, welchen du hergeben willst. Denke daran, Wanderer, dass jeder Tausch auch eine Art Abschied von einem Stück alter Magie ist. Bist du bereit für dieses Ritual? Welche Seelensteine möchtest du zur Umwandlung geben?
+Widzę, że powróciłeś. I co najważniejsze – przyniosłeś to, o co cię prosiłam. Teraz otrzymasz coś wyjątkowego.	Ich sehe, du bist zurückgekehrt. Und was am wichtigsten ist - du hast gebracht, worum ich dich gebeten habe. Jetzt erhältst du etwas Besonderes.
+Widzę, że udało ci się dotrzeć, i to w jednym kawałku! Dziękuję za dostarczenie tej skrzyni. Wiesz, nie każdy miałby odwagę stawić czoła wyzwaniom, które na ciebie czyhały po drodze.	Ich sehe, du hast es geschafft, und das in einem Stück! Danke, dass du diese Kiste geliefert hast. Weißt du, nicht jeder hätte den Mut gehabt, sich den Herausforderungen zu stellen, die unterwegs auf dich gelauert haben.
+Wiedziałem, że Ci się uda, nie było to trudne, no nie? Masz pełen zestaw umiejętności do wytwarzania mikstur samodzielnie.	Ich wusste, dass du es schaffst, es war nicht schwer, oder? Du hast nun das volle Rüstzeug, um Tränke selbst herzustellen.
+Wiele lat temu odkryłem recepturę, która pozwala przedłużać działanie mikstur. Była to tajemnica, którą odziedziczyłem od mojego mentora, starożytnego alchemika z dalekiego wschodu.	Vor vielen Jahren entdeckte ich ein Rezept, mit dem sich die Wirkung von Tränken verlängern lässt. Es war ein Geheimnis, das ich von meinem Mentor geerbt habe, einem uralten Alchemisten aus dem fernen Osten.
+Wielka Rewolta Orków I 	Der Große Ork-Aufstand I 
+Wielka Rewolta Orków II 	Der Große Ork-Aufstand II 
+Wielu moich myśliwych było powołanych jako[ENTER]wojownicy do walki i zginęli. Stało się[ENTER]niemożliwe zachowanie równowagi w populacji[ENTER]dzikich zwierząt. Szczególnie dzikie koty[ENTER]powiększają swój rewir i zagrażają podróżującym. 	Viele meiner Jäger wurden als Krieger zum Kampf[ENTER]eingezogen und sind gefallen. Es ist unmöglich[ENTER]geworden, das Gleichgewicht in der Population der[ENTER]wilden Tiere zu halten. Besonders die Wildkatzen[ENTER]weiten ihr Revier aus und bedrohen Reisende. 
+Witaj na serwerze testowym MT2009 PLUS!	Willkommen auf dem Testserver von MT2009 PLUS!
+Witaj![ENTER]Niestety ktoś wpadł na ten sam trop, co my. [ENTER]Nie mam zatem czasu do stracenia. Pod[ENTER]koniec  piątej strony napisane jest, że Lee Seop[ENTER]następnie szukał złej energii w Lochu Pająków.[ENTER]Jeśli tam coś znajdziesz, przyjdź natychmiast do[ENTER]mnie! Spalam się z niecierpliwości! 	Sei gegrüßt![ENTER]Leider ist jemand auf dieselbe Spur gestoßen wie[ENTER]wir. Ich habe also keine Zeit zu verlieren. Am Ende[ENTER]der fünften Seite steht, dass Lee Seop danach im[ENTER]Spinnendungeon nach böser Energie suchte. Wenn du[ENTER]dort etwas findest, komm sofort zu mir! Ich brenne[ENTER]vor Ungeduld! 
+Witaj, dobrze Cię znowu widzieć. Bardzo niepokoi mnie ilość przeklętych zwierząt. 	Sei gegrüßt, schön, dich wieder zu sehen. Die Menge der verfluchten Tiere beunruhigt mich sehr. 
+Witaj, smakoszu! Jeśli masz składniki, mogę zamienić je w kulinarne arcydzieło. Przygotuję potrawę, która nie tylko nasyci Twoje ciało, ale i zachwyci Twoje zmysły.	Sei gegrüßt, Feinschmecker! Wenn du Zutaten hast, kann ich sie in ein kulinarisches Meisterwerk verwandeln. Ich bereite ein Gericht zu, das nicht nur deinen Körper sättigt, sondern auch deine Sinne verzaubert.
+Witaj, widzę, że twój koń wygląda na dobrze zadbanego, ale brakuje mu jednej rzeczy, która uczyniłaby twoje podróże znacznie łatwiejszymi. Wiesz, o czym mówię? O jukach!	Sei gegrüßt, ich sehe, dein Pferd wirkt gut gepflegt, aber ihm fehlt eine Sache, die deine Reisen erheblich erleichtern würde. Weißt du, wovon ich spreche? Von Satteltaschen!
+Witaj, śmiałku. Moje umiejętności są tak tajemnicze, jak moje pochodzenie. Znajdziesz tu moc tkwiącą w magicznych składnikach, które przyniosłeś. Jako Sura, istota na pograniczu światów, jestem w stanie odkryć ich ukryte możliwości. Przekaż mi te artefakty, a połączę je w przedmiot o niezwykłej mocy.	Sei gegrüßt, Wagemutiger. Meine Fähigkeiten sind so geheimnisvoll wie meine Herkunft. Hier findest du die Macht, die in den magischen Zutaten steckt, die du mitgebracht hast. Als Sura, ein Wesen an der Grenze der Welten, kann ich ihre verborgenen Möglichkeiten enthüllen. Überlasse mir diese Artefakte, und ich verbinde sie zu einem Gegenstand von außergewöhnlicher Macht.
+Witaj. Zwracam się do Ciebie z pilnym zadaniem. Potrzebuję, abyś dostarczył skrzynię pełną cennych artefaktów do mojego brata, który jest dozorcą w %s. Niestety, trasa, którą musisz przebyć, jest niebezpieczna — gang Czarnego Wiatru nie cofnie się przed niczym, aby przejąć skrzynię.	Sei gegrüßt. Ich wende mich mit einer dringenden Aufgabe an dich. Ich brauche dich, um eine Kiste voller wertvoller Artefakte zu meinem Bruder zu bringen, der Aufseher in %s ist. Leider ist die Strecke, die du zurücklegen musst, gefährlich - die Bande des Schwarzen Windes schreckt vor nichts zurück, um die Kiste zu erbeuten.
+Witamy w MT2009 PLUS 	Willkommen in MT2009 PLUS 
+Woda w oazie jest krystalicznie czysta, błyszcząca w promieniach słońca. W głębinach dostrzegasz migoczącą, świetlistą gwiazdę, która zdaje się przyciągać twoją uwagę.	Das Wasser in der Oase ist kristallklar und glitzert in den Sonnenstrahlen. In der Tiefe erkennst du einen flimmernden, leuchtenden Stern, der deine Aufmerksamkeit auf sich zu ziehen scheint.
+Wody są już czyste.	Die Gewässer sind bereits sauber.
+Wody zostały oczyszczone. Idź do Rybaka, aby powiedzieć mu o wszystkim.	Die Gewässer wurden gereinigt. Gehe zum Fischer, um ihm alles zu erzählen.
+Wróć do Handlarki Różności 	Zurück zur Gemischtwarenhändlerin 
+Wróć do Mirine! 	Kehre zu Mirine zurück! 
+Wróć do Rybaka	Zurück zum Fischer
+Wróć do Uriela z próbkami 	Kehre mit den Proben zu Uriel zurück 
+Wróć do Uriela! 	Kehre zu Uriel zurück! 
+Wróć kiedy wykonasz misję.	Komm wieder, wenn du die Mission erfüllt hast.
+Wróć pochwal się urielowi 	Gehe zurück und berichte Uriel stolz davon 
+Wybierz broń:	Wähle eine Waffe:
+Wybierz, jaki cel chcesz przyjąć do polowania:	Wähle, welches Ziel du für die Jagd annehmen möchtest:
+Wydobyłeś trochę Diamentowego Kamienia!	Du hast etwas Diamantstein abgebaut!
+Wymagana reputacja %s, aby rozpocząć misję.	Ruf %s erforderlich, um die Mission zu beginnen.
+Wymagany %d poziom, aby rozpocząć misję.	Level %d erforderlich, um die Mission zu beginnen.
+Wymagany %d poziom.	Level %d erforderlich.
+Wymiana Alchemika	Tausch des Alchemisten
+Wynik: %d pomyślnych na %d prób.	Ergebnis: %d erfolgreiche von %d Versuchen.
+Wytrychy	Dietriche
+Wytwarzanie Czarnego Pancerza	Herstellung der Schwarzen Rüstung
+Wytwarzanie Pergaminów	Herstellung von Pergamenten
+Wytwarzanie przedmiotu nie powiodło się.	Die Herstellung des Gegenstands ist fehlgeschlagen.
+Wytwarzanie Strzał 	Herstellung von Pfeilen 
+Wytwórz Miksturę 	Trank herstellen 
+Wyłącz	Ausschalten
+Wyświadczyłeś mi oraz mojej wiosce ogromną[ENTER]przysługę. Oto twoja nagroda, którą pozostawił[ENTER]dla ciebie duch. 	Du hast mir und meinem Dorf einen enormen[ENTER]Gefallen getan. Hier ist deine Belohnung, die der[ENTER]Geist für dich hinterlassen hat. 
+Za %s Yang możesz zatrudnić innego[ENTER]Alchemika. 	Für %s Yang kannst du einen anderen[ENTER]Alchemisten anheuern. 
+Za mną!	Folge mir!
+Za zabicie Dzikich Psów otrzymasz: 	Für das Töten der Wilden Hunde erhältst du: 
+Zabezpieczyć szlaki handlowe? Tak... w zasadzie[ENTER]chętnie bym to zrobił, tylko nie posiadam[ENTER]wystarczającą ilość żołnierzy, aby ochronić[ENTER]podróżujących handlarzy z innych królestw. 	Die Handelswege sichern? Ja ... im Grunde würde ich[ENTER]das gern tun, nur habe ich nicht genug Soldaten,[ENTER]um die reisenden Händler aus anderen Reichen zu[ENTER]schützen. 
+Zabij %dx %s!	Töte %dx %s!
+Zabij %dx %s.	Töte %dx %s.
+Zabij 15 Ogr Rzeźników.	Töte 15 Schlächter-Oger.
+Zabij 15 Tchórz Zaprzys. Łuczników.	Töte 15 Feige Eidschwur-Bogenschützen.
+Zabij 25 Białych Tygrysów.	Töte 25 Weiße Tiger.
+Zabij 25 Przeklętych Niedźw. Grizzly	Töte 25 Verfluchte Grizzlybären
+Zabij 30 Brutalnych Demonów Przywódców i 25 Brutalnych Duchów Żalu.	Töte 30 Brutale Anführerdämonen und 25 Brutale Klagegeister.
+Zabij 50 Czerwonych Driad.	Töte 50 Rote Dryaden.
+Zabij 70 Czerwonych Złych Drzew.	Töte 70 Rote Böse Bäume.
+Zabij Chuong Z Gangu Czarnego Wiatru. 	Töte Chuong von der Bande des Schwarzen Windes. 
+Zabij Naara, Strażniczkę Lasu.	Töte Naara, die Wächterin des Waldes.
+Zadanie: %d	Aufgabe: %d
+Zagrożenie Kamieni Metin	Bedrohung durch Metinsteine
+Zaklęty Las	Verzauberter Wald
+Zalecam ci zdobycie większego doświadczenia i powrót do mnie, gdy będziesz gotów stawić czoła temu wyzwaniu. Zapewniam cię, że nagroda w postaci dodatkowych miejsc w depozycie będzie nadal dostępna dla tych, którzy udowodnią swoją wartość.[ENTER]Wróć kiedy osiągniesz 30 poziom.	Ich rate dir, mehr Erfahrung zu sammeln und zu mir zurückzukehren, wenn du bereit bist, dich dieser Herausforderung zu stellen. Ich versichere dir, dass die Belohnung in Form zusätzlicher Depotplätze weiterhin für diejenigen bereitsteht, die ihren Wert beweisen.[ENTER]Komm wieder, wenn du Level 30 erreicht hast.
+Zamieniam się w słuch.	Ich bin ganz Ohr.
+Zanieczyszczone Wody	Verseuchte Gewässer
+Zanim będziesz mógł otrzymać ten potężny pancerz, musisz zdobyć trzy wyjątkowe przedmioty. Każdy z nich nosi w sobie pradawną energię. Pierwszym jest Kronika Rzemieślników, starożytna księga, którą znajdziesz u pewnego Płatnerza. Znajduje się on w Wieży Demonów, na szóstym piętrze. To miejsce pełne niebezpieczeństw, ale w jego posiadaniu jest to, czego potrzebujesz.	Bevor du diese mächtige Rüstung erhalten kannst, musst du drei außergewöhnliche Gegenstände beschaffen. Jeder von ihnen trägt uralte Energie in sich. Der erste ist die Chronik der Handwerker, ein altes Buch, das du bei einem gewissen Plattner findest. Er befindet sich im Dämonenturm, im sechsten Stockwerk. Dieser Ort ist voller Gefahren, aber er besitzt, was du brauchst.
+Zanurzasz rękę w wodzie i delikatnie chwytasz świecącą gwiazdę. Czujesz, jak energia przepływa przez twoje palce. Otrzymałeś Esencję Wody.	Du tauchst die Hand ins Wasser und greifst vorsichtig nach dem leuchtenden Stern. Du spürst, wie Energie durch deine Finger fließt. Du hast die Essenz des Wassers erhalten.
+Zaraz, chwilka..	Moment, einen Augenblick ...
+Zaraz, gdzie to było?	Moment, wo war das noch?
+Zasoby dla Synów	Vorräte für die Söhne
+Zawiodłeś 	Du hast versagt 
+Załatwię wam te napoje! 	Ich besorge euch diese Getränke! 
+Zbadaj Doyyumhwaji 	Doyyumhwaji erkunden 
+Zbadaj Przeklęte Zwierzęta 	Verfluchte Tiere untersuchen 
+Zbadaj przeklęte zwierzęta 	Untersuche die verfluchten Tiere 
+Zdobyłeś Pamiątkę po Bracie.[ENTER]Wróć i przekaż ją Mirine! 	Du hast das Andenken an den Bruder erhalten.[ENTER]Kehre zurück und übergib es Mirine! 
+Zdobądź Lśniące Futra Tygrysa od Przeklętych[ENTER]Białych Tygrysów. 	Beschaffe Glänzende Tigerfelle von den Verfluchten[ENTER]Weißen Tigern. 
+Zebrałeś wszystkie materiały dla Handlarki Różności. 	Du hast alle Materialien für die Gemischtwarenhändlerin gesammelt. 
+Zew Mroku	Ruf der Dunkelheit
+Zgodnie z rozkazem Cesarza, wejście do Wieży Demonów jest ograniczone, nie możesz wchodzić i wychodzić jak chcesz. Im wyższy Twój poziom doświadczenia, tym większy limit wejść. Zostaje ono zużyte jeżeli Twoja postać spróbuje ulepszyć przedmiot u Kowala, lub przejdzie dalej.	Auf Befehl des Kaisers ist der Zutritt zum Dämonenturm beschränkt, du kannst nicht nach Belieben ein- und ausgehen. Je höher dein Erfahrungslevel, desto größer das Zutrittslimit. Es wird verbraucht, wenn dein Charakter versucht, beim Schmied einen Gegenstand zu verbessern, oder weitergeht.
+Znalazłem cię.	Ich habe dich gefunden.
+Znalazłem ten list gończy u ezoteryków. Wygląda na to, że bardzo chcą cię znaleźć.	Ich habe diesen Steckbrief bei den Esoterikern gefunden. Es sieht so aus, als wollten sie dich unbedingt finden.
+Znalazłeś Kiszkę Wilka.[ENTER]Zanieś ją do Octavio. 	Du hast den Wolfsdarm gefunden.[ENTER]Bringe ihn zu Octavio. 
+Znam starą recepturę, która pozwala przedłużyć jej działanie.	Ich kenne ein altes Rezept, mit dem sich ihre Wirkung verlängern lässt.
+Zniszcz %dx %s.	Zerstöre %dx %s.
+Zniszcz 2 Metiny Ciemności 	Zerstöre 2 Metins der Finsternis 
+Zniszcz 2 Metiny Pung-Ma.	Zerstöre 2 Pung-Ma-Metins.
+Zniszcz 2 Metiny Walki. 	Zerstöre 2 Metins des Kampfes. 
+Zobaczymy jak sprawdzisz się jako alchemik, spróbuj wytworzyć pierwszą miksturę. Wypicie Fioletowej Mikstury pozwala na zwiększenie szybkości ruchu. Jej głównym składnikiem jest właśnie Kwiat Brzoskwini.	Wir werden sehen, wie du dich als Alchemist machst, versuche, deinen ersten Trank herzustellen. Das Trinken des Violetten Tranks erhöht die Bewegungsgeschwindigkeit. Seine Hauptzutat ist eben die Pfirsichblüte.
+Zostałeś wyrzucony z Lochu, możesz od niego wrócić do 5 minut od wyjścia. Jeżeli byłeś w grupie, a grupa przeszła na kolejny poziom lochu, niestety zostaniesz ponownie wyrzucony z lochu. Czy chcesz wrócić do lochu?	Du wurdest aus dem Dungeon geworfen, du kannst innerhalb von 5 Minuten nach dem Verlassen zurückkehren. Wenn du in einer Gruppe warst und die Gruppe in die nächste Ebene des Dungeons weitergezogen ist, wirst du leider erneut aus dem Dungeon geworfen. Möchtest du in den Dungeon zurückkehren?
+Zresetowano profesję.	Berufszweig zurückgesetzt.
+~ Nagroda ~	~ Belohnung ~
+Ładowanie Eliksiru	Elixier aufladen
+Łatwy Loch Małp Hasun Dong	Leichter Affendungeon Hasun Dong
+Świetnie się składa bo oferuję takie usługi, ponieważ za czasów wojny zajmowałem się zbieraniem ziół dla rannych żołnierzy. Moje doświadczenie pozwoliło mi opanować sztukę tworzenia wyjątkowo ostrych i trwałych narzędzi. Daj mi swój nóż, a sprawię, że będzie jeszcze lepszy.	Das trifft sich gut, denn ich biete solche Dienste an. Zu Kriegszeiten habe ich Kräuter für verwundete Soldaten gesammelt. Meine Erfahrung hat mir erlaubt, die Kunst zu meistern, außergewöhnlich scharfe und haltbare Werkzeuge herzustellen. Gib mir dein Messer, und ich mache es noch besser.
+Świetnie! Teraz muszę je dokładnie zbadać. Dam Ci później znać czego się dowiedziałem i powiem Ci co dalej. 	Wunderbar! Jetzt muss ich sie gründlich untersuchen. Ich gebe dir später Bescheid, was ich herausgefunden habe, und sage dir, wie es weitergeht. 
+Świetnie! Teraz muszę je dokładnie zbadać.[ENTER]Dam Ci później znać czego się dowiedziałem[ENTER]i powiem Ci co dalej. 	Wunderbar! Jetzt muss ich sie gründlich untersuchen.[ENTER]Ich gebe dir später Bescheid, was ich[ENTER]herausgefunden habe, und sage dir, wie es weitergeht. 
+Świetny wybór! Oto twoja działka.[ENTER]Niechaj Ci dobrze posłuży![ENTER]Do mnie ludzie, do mnie! Dla każdego coś dobrego! 	Eine ausgezeichnete Wahl! Hier ist dein Grundstück.[ENTER]Möge es dir gute Dienste leisten![ENTER]Herbei, Leute, herbei! Für jeden ist etwas Gutes dabei! 
