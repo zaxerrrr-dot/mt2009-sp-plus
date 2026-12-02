@@ -697,14 +697,17 @@ RUN set -eu; L=/opt/metin2/share/locale/poland; D=/opt/metin2/share/data/monster
 
 # The quest texts name this world, not Metin2009 (port/shareify.py renders this
 # step): the substitution l0st3k's translate.lua of 15 September makes, on both
-# copies of the file.
+# copies of the file. MT2009_PLUS_LANGUAGE_V1 (2.x, 2 Dec 2026): the world is
+# "MT2009 PLUS" - no game brand in a text a player reads (the OX quiz, the first
+# letter, the guard's talk, the test notice); the language dictionaries key these
+# lines with "MT2009 PLUS".
 RUN set -eu; L=/opt/metin2/share/locale/poland \
  && for f in "$L/translate.lua" "$L/quest/libs/translate/translate.lua"; do \
       [ -f "$f" ] || continue; \
-      LC_ALL=C sed -i 's/Metin2009/Metin2 SinglePlayer/g' "$f"; \
-      if LC_ALL=C grep -q 'Metin2009' "$f"; then echo "share: Metin2009 left in $f" >&2; exit 1; fi; \
+      LC_ALL=C sed -i -e 's/Metin2009/MT2009 PLUS/g' -e 's/Metin2 SinglePlayer/MT2009 PLUS/g' "$f"; \
+      if LC_ALL=C grep -q -e 'Metin2009' -e 'Metin2 SinglePlayer' "$f"; then echo "share: the old name left in $f" >&2; exit 1; fi; \
     done \
- && echo "share: Metin2 SinglePlayer in the quest texts"
+ && echo "share: MT2009 PLUS in the quest texts"
 
 # The world's difficulty (port/shareify.py renders this step): m2_difficulty.lua
 # is dofile'd after the quest libraries and puts the Biologist's wait and the
