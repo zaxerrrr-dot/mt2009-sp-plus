@@ -509,7 +509,6 @@ Katkıda bulunanlara özel teşekkürler:
 - **Vekirion** – drop wikisi, kısayol tuşları, simya geliştirme, tekrarlanabilir
   Battle Pass görevleri.
 - **blaki** – geliştirilmiş Otomatik Av sistemi.
-- **BestStudio** – Yohara'da kullanılan Battle Pass sistemi (yazarın izniyle).
 
 ---
 

@@ -504,8 +504,6 @@ Special thanks to the co-authors:
 - **Vekirion** – drop wiki, key bindings, alchemy upgrading, repeatable Battle
   Pass missions.
 - **blaki** – the improved Auto Hunt system.
-- **BestStudio** – the Battle Pass system used in Yohara (with the author's
-  consent).
 
 ---
 

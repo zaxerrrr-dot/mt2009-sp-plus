@@ -503,7 +503,6 @@ Szczególne podziękowania dla współautorów:
 - **Vekirion** – Wiki dropu, skróty klawiszowe, ulepszanie alchemii,
   powtarzalne misje Battle Pass.
 - **blaki** – ulepszony system Auto Łowów.
-- **BestStudio** – system Battle Pass użyty w Yoharze (za zgodą autora).
 
 ---
 
