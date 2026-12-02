@@ -1,141 +1,474 @@
 # MT2009_PLUS_WEB_I18N_V1 (2.x): texts the classic ItemShop prints from its database (itemshop.ishop_items names,
 # descriptions' pieces, the wheel), taken from the test world's pages (2 Dec 2026) - tools/i18n/extract.py adds them.
-+10% obrazen przez godzine.
-+10% obrony przez godzine.
-+20% HP przez godzine.
 1 dzień
+1 godz.
 1 min.
-1. FC Lodowa Ziemia (k)
-1. FC Lodowa Ziemia+ (k)
-1927 Imha (k)
-1927 Imha+ (k)
-AC Miryang (k)
-AC Miryang+ (k)
-AFC Yayang (k)
-AFC Yayang+ (k)
+10 min.
+120 dni
+15 dni
+2 dni
+20 dni
+30 dni
+7 dni
+<!-- Osobny, bogatszy popup wylacznie dla nagrody glownej (is_jackpot=1
 Anioł Uriela (biały)
 Anioł Uriela (czerw.)
 Anioł Uriela+ (biały)
 Anioł Uriela+ (czerw.)
+Astrabell (Łup)
+Azraeluś (złoty)
+B. Czapka Plażowa (k)
+B. Czapka Plażowa (m)
+B. Czapka Plażowa+ (k)
+B. Czapka Plażowa+ (m)
+B. Dwuróg Morski (m)
+B. Dwuróg Morski+ (m)
+B. Ratownik Plażowy
+B. Ratownik Plażowy+
+B. hełm z porożem+ (k)
+B. hełm z porożem+ (m)
 Bandana (biała)
-Bandana (czarna)
-Bandana (niebieska)
 Bandana (pomarańczowa)
 Bandana (żółta)
 Bandana+ (biała)
-Bandana+ (czarna)
-Bandana+ (niebieska)
 Bandana+ (pomarańczowa)
 Bandana+ (żółta)
-Borussia Chunjo (k)
-Borussia Chunjo+ (k)
+Biała Chusta
+Biała Chusta+
+Biała Maska do Nur.+ (k)
+Biała Maska do Nur.+ (m)
+Biała Zbr. Azraela+ (k)
+Biała Zbr. Azraela+ (m)
+Biały Hełm Azraela+ (k)
+Biały Hełm Azraela+ (m)
+Biały Lew
+Biały Skaf. Nurkowy+ (k)
+Biały Skaf. Nurkowy+ (m)
+Biały Turban
+Biały Turban+
+Biały hełm z porożem (k)
+Biały hełm z porożem (m)
+Biały zimowy samuraj (k)
+Biały zimowy samuraj (m)
+Bonsai (łup)
+Bonusy: Absorpcja PŻ +5%, Wartość ataku i ataku magicznego +15%.
+Bonusy: Doświadczenie +20%.
+Bonusy: Doświadczenie +30%, Odporność na lód +5%, Silny przeciwko potworom +15%.
+Bonusy: Doświadczenie +30%, Silny przeciwko Metinom +10%.
+Bonusy: Doświadczenie +30%, Silny przeciwko potworom +15%.
+Bonusy: Doświadczenie +30%, Szansa na zdobycie przedmiotu +10%.
+Bonusy: Doświadczenie +30%, Wartość ataku i ataku magicznego +15%.
+Bonusy: Doświadczenie +30%.
+Bonusy: Doświadczenie +5%.
+Bonusy: Doświadczenie +50%, Maks. PE +10%.
+Bonusy: Doświadczenie +50%, Silny przeciwko potworom +15%.
+Bonusy: Maks. PŻ +1%.
+Bonusy: Maks. PŻ +10%, Maks. PE +10%.
+Bonusy: Maks. PŻ +1500, Absorpcja PŻ +5%.
+Bonusy: Maks. PŻ +1500, Doświadczenie +15%.
+Bonusy: Maks. PŻ +1500, Doświadczenie +30%.
+Bonusy: Maks. PŻ +1500, Obrona +5%, Silny przeciwko potworom +10%.
+Bonusy: Maks. PŻ +1500, Odporność na lód +5%, Silny przeciwko potworom +15%.
+Bonusy: Maks. PŻ +1500, Odporność na ziemię +5%.
+Bonusy: Maks. PŻ +1500, Silny przeciwko Metinom +10%.
+Bonusy: Maks. PŻ +1500, Silny przeciwko Metinom +15%.
+Bonusy: Maks. PŻ +1500, Silny przeciwko Metinom +5%.
+Bonusy: Maks. PŻ +1500, Silny przeciwko Metinom +8%.
+Bonusy: Maks. PŻ +1500, Silny przeciwko potworom +10%.
+Bonusy: Maks. PŻ +1500, Silny przeciwko potworom +15%.
+Bonusy: Maks. PŻ +1500, Szansa na blok +5%.
+Bonusy: Maks. PŻ +1500, Szansa na krytyczne uderzenie +5%.
+Bonusy: Maks. PŻ +1500, Szansa na podwójny yang +5%.
+Bonusy: Maks. PŻ +1500, Szansa na przeszywające uderzenie +5%.
+Bonusy: Maks. PŻ +1500, Szansa na zdobycie przedmiotu +10%.
+Bonusy: Maks. PŻ +1500, Szybkość ruchu +20%.
+Bonusy: Maks. PŻ +1500, Wartość ataku i ataku magicznego +15%, Odporność na obrażenia umiejętności +5%.
+Bonusy: Maks. PŻ +1500, Wartość ataku i ataku magicznego +15%.
+Bonusy: Maks. PŻ +1500, Wartość ataku i ataku magicznego +5%, Odporność na obrażenia umiejętności +10%.
+Bonusy: Maks. PŻ +1500.
+Bonusy: Maks. PŻ +2000, Silny przeciwko potworom +20%.
+Bonusy: Maks. PŻ +2000, Wartość ataku i ataku magicznego +15%.
+Bonusy: Obrona +100, Doświadczenie +10%.
+Bonusy: Obrona +150, Doświadczenie +10%.
+Bonusy: Obrona +200, Doświadczenie +10%.
+Bonusy: Obrona +5%, Wartość ataku i ataku magicznego +15%.
+Bonusy: Odporność na błyskawice +10%.
+Bonusy: Odporność na ciemność +10%.
+Bonusy: Odporność na ogień +10%.
+Bonusy: Odporność na wiatr +10%.
+Bonusy: Silny przeciwko Metinom +10%, Szybkość ataku +10%.
+Bonusy: Silny przeciwko Metinom +15%, Doświadczenie +15%.
+Bonusy: Silny przeciwko orkom +15%, Maks. PŻ +1500.
+Bonusy: Silny przeciwko potworom +15%, Doświadczenie +30%.
+Bonusy: Silny przeciwko potworom +15%, Maks. PŻ +1500.
+Bonusy: Silny przeciwko potworom +15%, Szybkość ruchu +20%.
+Bonusy: Silny przeciwko potworom +5%, Absorpcja PŻ +5%.
+Bonusy: Szansa na krytyczne uderzenie +5%, Maks. PŻ +1500.
+Bonusy: Szansa na krytyczne uderzenie +5%, Obrona +10%, Maks. PŻ +1500.
+Bonusy: Szansa na krytyczne uderzenie +5%, Szansa na przeszywające uderzenie +5%.
+Bonusy: Szansa na krytyczne uderzenie +5%, Wartość ataku i ataku magicznego +15%.
+Bonusy: Szansa na przeszywające uderzenie +5%, Maks. PŻ +1500.
+Bonusy: Szansa na przeszywające uderzenie +5%, Odporność na obrażenia umiejętności +5%, Maks. PŻ +1500.
+Bonusy: Szansa na przeszywające uderzenie +5%, Silny przeciwko Metinom +10%.
+Bonusy: Szansa na przeszywające uderzenie +5%, Silny przeciwko potworom +15%.
+Bonusy: Szansa na przeszywające uderzenie +5%, Szansa na omdlenie +5%.
+Bonusy: Szansa na przeszywające uderzenie +5%, Wartość ataku i ataku magicznego +15%.
+Bonusy: Szybkość ataku +20%, Maks. PŻ +10%.
+Bonusy: Szybkość ataku +5%, Atak +15%.
+Bonusy: Szybkość ruchu +10%.
+Bonusy: Szybkość ruchu +20%, Doświadczenie +30%.
+Bonusy: Szybkość ruchu +20%, Maks. PŻ +1500.
+Bonusy: Szybkość ruchu +20%, Obrażenia umiejętności +5%.
+Bonusy: Szybkość ruchu +20%, Silny przeciwko Metinom +10%.
+Bonusy: Szybkość ruchu +20%, Silny przeciwko Metinom +5%.
+Bonusy: Szybkość ruchu +20%, Silny przeciwko Metinom +8%.
+Bonusy: Szybkość ruchu +20%, Silny przeciwko potworom +15%.
+Bonusy: Szybkość ruchu +20%, Średnie obrażenia +5%.
+Bonusy: Szybkość ruchu +25%, Maks. PŻ +1500.
+Bonusy: Szybkość ruchu +30%.
+Bonusy: Szybkość ruchu +40%, Doświadczenie +3%.
+Bonusy: Szybkość ruchu +40%, Maks. PŻ +250.
+Bonusy: Szybkość ruchu +40%, Obrona +50.
+Bonusy: Szybkość ruchu +40%, Silny przeciwko potworom +3%.
+Bonusy: Szybkość ruchu +40%, Wartość ataku +30.
+Bonusy: Szybkość ruchu +40%.
+Bonusy: Szybkość ruchu +50%, Doświadczenie +5%.
+Bonusy: Szybkość ruchu +50%, Maks. PŻ +500.
+Bonusy: Szybkość ruchu +50%, Obrona +150.
+Bonusy: Szybkość ruchu +50%, Silny przeciwko potworom +5%.
+Bonusy: Szybkość ruchu +50%, Wartość ataku +100.
+Bonusy: Szybkość ruchu +50%.
+Bonusy: Szybkość ruchu +60%.
+Bonusy: Szybkość zaklęć +20%, Silny przeciwko potworom +30%.
+Bonusy: Szybkość zaklęć +5%, Wartość ataku magicznego +15%.
+Bonusy: Wartość ataku +200.
+Bonusy: Wartość ataku +300, Doświadczenie +10%.
+Bonusy: Wartość ataku i ataku magicznego +100%, Silny przeciwko Metinom +50%.
+Bonusy: Wartość ataku i ataku magicznego +15%, Maks. PŻ +1500.
+Bonusy: Wartość ataku i ataku magicznego +15%, Odporność na lód +20%.
+Bonusy: Wartość ataku i ataku magicznego +15%, Szansa na krytyczne uderzenie +5%.
+Bonusy: Wartość ataku i ataku magicznego +15%, Szansa na podwójne doświadczenie +50%.
+Bonusy: Wartość ataku i ataku magicznego +7%.
+Bruce (łup)
+Brązowa Chusta
+Brązowa Chusta+
+Brązowa Czapka Wilka (k)
+Brązowa Czapka Wilka (m)
+Brązowa Czapka Wilka+(m)
+Brązowa Wilcza Szata (k)
+Brązowa Wilcza Szata (m)
+Brązowa Wilcza Szata+(m)
+Brązowy Turban
+Brązowy Turban+
+C. Czapka Plażowa (k)
+C. Czapka Plażowa (m)
+C. Czapka Plażowa+ (k)
+C. Czapka Plażowa+ (m)
+C. Ratownik Plażowy
+C. Ratownik Plażowy+
 CFR Smoczy Ogień 07 (k)
+CFR Smoczy Ogień 07 (m)
 CFR Smoczy Ogień 07+ (k)
-Chaotika
+CFR Smoczy Ogień 07+ (m)
+Cerber (złoty)
 Charyzm. Włosy (białe)
 Charyzm. Włosy (czar.)
 Charyzm. Włosy (czerw.)
+Charyzm. Włosy (fiol.)
 Charyzm. Włosy (purp.)
-Chusta+ (k)
+Chusta (brąz.)
+Ciepła Czapa Zimowa (k)
+Ciepła Czapa Zimowa (m)
+Ciepła Czapa Zimowa+ (k)
+Ciepła Czapa Zimowa+ (m)
+Ciepły Kaftan Zimowy (k)
+Ciepły Kaftan Zimowy (m)
+Ciepły Kaftan Zimowy+(m)
+Cz. Cylinder Królika (m)
+Cz. Cylinder Królika+(m)
+Cz. Dwuróg Morski (m)
+Cz. Dwuróg Morski+ (m)
+Cz. Królik K. Czarów (m)
+Cz. Królik K. Czarów+(m)
+Cz. Turban ze Złotem (k)
+Cz. Turban ze Złotem (m)
+Cz. Turban ze Złotem+(m)
+Cz. Wojownik P. Księżyca
+Cz. Wojownik P.Księżyca+
+Cz. hełm z porożem (k)
+Cz. hełm z porożem (m)
+Cz. hełm z porożem+ (k)
+Cz. hełm z porożem+ (m)
+Cza. Cylinder Królika(m)
+Cza. Królik K. Czarów(m)
+Cza.Cylinder Królika+(m)
+Cza.Królik K. Czarów+(m)
+Czapka Niedźwiadka (k)
+Czapka Niedźwiadka (m)
+Czapka Niedźwiadka+ (k)
+Czapka Niedźwiadka+ (m)
 Czapka z Pomp. (biała)
 Czapka z Pomp. (czerw.)
 Czapka z Pomp.+ (biała)
 Czapka z Pomp.+ (czerw.)
-Czarny Turban (k)
-Czarny Turban+ (k)
+Czar. Hełm Sm. Ryc.+ (k)
+Czar. Hełm Sm. Ryc.+ (m)
+Czar. Maska do Nur.+ (m)
+Czas: 1 dzień.
+Czas: 1 min. od pierwszego użycia.
+Czas: 120 dni.
+Czas: 15 dni.
+Czas: 2 dni.
+Czas: 20 dni od pierwszego użycia.
+Czas: 20 dni.
+Czas: 200 dni.
+Czas: 3 dni.
+Czas: 3 godz. od pierwszego użycia.
+Czas: 30 dni od pierwszego użycia.
+Czas: 30 dni.
+Czas: 3600 dni.
+Czas: 365 dni.
+Czas: 5 dni od pierwszego użycia.
+Czas: 5 dni.
+Czas: 5 godz. od pierwszego użycia.
+Czas: 5 min. od pierwszego użycia.
+Czas: 7 dni od pierwszego użycia.
+Czas: 7 dni.
+Czas: 8 godz. od pierwszego użycia.
+Czas: na stałe.
+Czepek Pokojówki
+Czepek Pokojówki+
 Czer. Czapka z Pomp.
 Czer. Czapka z Pomp.+
+Czer. Czapka Świąt. (k)
+Czer. Czapka Świąt. (m)
+Czer. Czapka Świąt.+ (k)
+Czer. Czapka Świąt.+ (m)
+Czer. Hełm Sm. Ryc.+ (k)
+Czer. Hełm Sm. Ryc.+ (m)
 Czer. Kaptur z Pom.
 Czer. Kaptur z Pom.+
-Czerep J. Pumpkina (k)
-Czerep Renifera (k)
-Czerep Renifera+ (k)
-Daeyami FC (k)
-Daeyami FC+ (k)
+Czer. Sweter Świąt. (k)
+Czer. Sweter Świąt. (m)
+Czer. Sweter Świąt.+ (k)
+Czer. Sweter Świąt.+ (m)
+Czerw. Galowy Strój (m)
+Czerw. Galowy Strój+ (m)
+Czerw. Hełm Azraela+ (k)
+Czerw. Hełm Azraela+ (m)
 Dawna Fryzura (brąz.)
-Dawna Fryzura (czerw.)
-Dawna Fryzura (fiol.)
-Dawna Fryzura (jasna)
-Deutsch
-Doyyumhwan CF (k)
-Doyyumhwan CF+ (k)
+Dumna Fryzura (brąz.)
+Długi Kucyk (biały)
+Długi Kucyk (brąz.)
+Długi Kucyk (czar.)
+Długi Kucyk (nieb.)
+Długi Kucyk (różowy)
+Długi Warkocz (król.)
+Długie Włosy (białe)
 Długie Włosy (blond)
 Długie Włosy (brąz.)
+Długie Włosy (brązowe)
 Długie Włosy (czar.)
+Długie Włosy (czarne)
 Długie Włosy (czerw.)
 Długie Włosy (fiol.)
+Długie Włosy (rubinowe)
 Długie Włosy (ziel.)
-English
-Español
-FC Bakra (k)
-FC Bakra+ (k)
-FC Bawaria Hwang (k)
-FC Bokjung (k)
-FC Gumsan (k)
-FC Gumsan+ (k)
-FC Jinno 04 (k)
-FC Jinno 04+ (k)
-FC Sangsun Dong (k)
-FC St. Seungryong (k)
-FC St. Seungryong+ (k)
-Français
-Fryzura Boksera (k)
-Fryzura Boksera BRA (k)
-Fryzura Boksera ESP (k)
-Fryzura Boksera FRA (k)
-Fryzura Boksera GER (k)
-Fryzura Boksera ITA (k)
-Fryzura Boksera POL (k)
-Fryzura Boksera ROU (k)
-Fryzura Boksera TUR (k)
-Fryzura Kobry+ (k)
+Długie włosy (fiol.)
 Fryzura Piłkarza (k)
+Fryzura Piłkarza ALG (k)
+Fryzura Piłkarza ARG (k)
+Fryzura Piłkarza AUS (k)
+Fryzura Piłkarza BEL (k)
+Fryzura Piłkarza BIH (k)
 Fryzura Piłkarza BRA (k)
+Fryzura Piłkarza CHI (k)
+Fryzura Piłkarza CIV (k)
+Fryzura Piłkarza CMR (k)
+Fryzura Piłkarza COL (k)
+Fryzura Piłkarza CRC (k)
+Fryzura Piłkarza CRO (k)
+Fryzura Piłkarza ECU (k)
+Fryzura Piłkarza EGY (k)
+Fryzura Piłkarza ENG (k)
 Fryzura Piłkarza ESP (k)
 Fryzura Piłkarza FRA (k)
 Fryzura Piłkarza GER (k)
+Fryzura Piłkarza GHA (k)
+Fryzura Piłkarza GRE (k)
+Fryzura Piłkarza HON (k)
+Fryzura Piłkarza IRN (k)
+Fryzura Piłkarza ISL (k)
 Fryzura Piłkarza ITA (k)
+Fryzura Piłkarza JPN (k)
+Fryzura Piłkarza KOR (k)
+Fryzura Piłkarza MEX (k)
+Fryzura Piłkarza NED (k)
+Fryzura Piłkarza NGA (k)
 Fryzura Piłkarza POL (k)
+Fryzura Piłkarza POR (k)
 Fryzura Piłkarza ROU (k)
+Fryzura Piłkarza RUS (k)
+Fryzura Piłkarza SRB (k)
+Fryzura Piłkarza SUI (k)
+Fryzura Piłkarza SWE (k)
+Fryzura Piłkarza TUN (k)
 Fryzura Piłkarza TUR (k)
-Fryzura Szermierza (k)
-Fryzury +
-GNK Kuahlo Dong (k)
-GNK Kuahlo Dong+ (k)
-Galawaryong (k)
-Galawaryong+ (k)
-Gniewny Płn. Wiatru
+Fryzura Piłkarza URU (k)
+Fryzura Piłkarza USA (k)
+Fryzura Piłkarza+ALG (k)
+Fryzura Piłkarza+ARG (k)
+Fryzura Piłkarza+AUS (k)
+Fryzura Piłkarza+BEL (k)
+Fryzura Piłkarza+BIH (k)
+Fryzura Piłkarza+CHI (k)
+Fryzura Piłkarza+CIV (k)
+Fryzura Piłkarza+CMR (k)
+Fryzura Piłkarza+COL (k)
+Fryzura Piłkarza+CRC (k)
+Fryzura Piłkarza+CRO (k)
+Fryzura Piłkarza+ECU (k)
+Fryzura Piłkarza+EGY (k)
+Fryzura Piłkarza+ENG (k)
+Fryzura Piłkarza+GER (k)
+Fryzura Piłkarza+GHA (k)
+Fryzura Piłkarza+GRE (k)
+Fryzura Piłkarza+HON (k)
+Fryzura Piłkarza+IRN (k)
+Fryzura Piłkarza+ISL (k)
+Fryzura Piłkarza+JPN (k)
+Fryzura Piłkarza+KOR (k)
+Fryzura Piłkarza+MEX (k)
+Fryzura Piłkarza+NED (k)
+Fryzura Piłkarza+NGA (k)
+Fryzura Piłkarza+POR (k)
+Fryzura Piłkarza+RUS (k)
+Fryzura Piłkarza+SRB (k)
+Fryzura Piłkarza+SUI (k)
+Fryzura Piłkarza+SWE (k)
+Fryzura Piłkarza+TUN (k)
+Fryzura Piłkarza+URU (k)
+Fryzura Piłkarza+USA (k)
+Fryzura Zaświatu (k)
+Fryzura Zaświatu (m)
+Fryzura Zaświatu+ (k)
+Fryzura Zaświatu+ (m)
+Fryzura Zmarłych (k)
+Fryzura Zmarłych (m)
+Fryzura Zmarłych+ (k)
+Fryzura Zmarłych+ (m)
 Gromista Góra FC (k)
+Gromista Góra FC (m)
 Gromista Góra FC+ (k)
-Hasun Dong FC (k)
-Hasun Dong FC+ (k)
+Gromista Góra FC+ (m)
+Grubiutki Kat (złoty)
+Głowa Jacka Pumpkina+(m)
+Hełm Ajolosa (k)
+Hełm Ajolosa (m)
+Hełm Ajolosa+ (k)
+Hełm Ajolosa+ (m)
+Hełm Astrajosa (k)
+Hełm Astrajosa (m)
+Hełm Astrajosa+ (k)
+Hełm Astrajosa+ (m)
+Hełm Atlantydy+ (k)
+Hełm Atlantydy+ (m)
+Hełm Avalonu (czerwony)
+Hełm Avalonu (srebrny)
+Hełm Avalonu+ (czerwony)
+Hełm Avalonu+ (srebrny)
 Hełm Azraela (k)
+Hełm Azraela (m)
 Hełm Azraela+ (k)
-Ilosc: 1 - Cena:
-Ilosc: 10 - Cena:
-Ilosc: 5 - Cena:
-Italiano
-ItemShop
-Juventus Yongbi (k)
-Juventus Yongbi+ (k)
-Kerberos
+Hełm Azraela+ (m)
+Hełm Czar. Szp. (k)
+Hełm Czar. Szp. (m)
+Hełm Czar. Szp.+ (k)
+Hełm Czar. Szp.+ (m)
+Hełm Czerw. Piasku+ (k)
+Hełm Czerw. Piasku+ (m)
+Hełm Gwardii Lod. Smoka
+Hełm Gwardii Lod. Smoka+
+Hełm Gwardii Og. Smoka
+Hełm Gwardii Og. Smoka+
+Hełm Mroku Księżyca (k)
+Hełm Mroku Księżyca (m)
+Hełm Mroku Księżyca+ (k)
+Hełm Mroku Księżyca+ (m)
+Hełm Ninja (m)
+Hełm Potępienia (k)
+Hełm Potępienia (m)
+Hełm Sam. Śniegu+ (k)
+Hełm Sam. Śniegu+ (m)
+Hełm Samuraja Cieni+ (k)
+Hełm Samuraja Cieni+ (m)
+Hełm Sreb. Szp. (k)
+Hełm Sreb. Szp. (m)
+Hełm Sreb. Szp.+ (k)
+Hełm Sreb.+ Szp. (m)
+Hełm Srebr. Gwiazdy (k)
+Hełm Srebr. Gwiazdy (m)
+Hełm Srebr. Gwiazdy+ (k)
+Hełm Srebr. Gwiazdy+ (m)
+Hełm Srebr. Piasku+ (k)
+Hełm Srebr. Piasku+ (m)
+Hełm Strażaka (k)
+Hełm Strażaka (m)
+Hełm Strażaka+(m)
+Hełm Sura (m)
+Hełm Szamana
+Hełm Wampira (czerwony)
+Hełm Wampira (szary)
+Hełm Wampira+ (czerwony)
+Hełm Wampira+ (szary)
+Hełm Wampirzycy (czer.)
+Hełm Wampirzycy (szary)
+Hełm Wampirzycy+ (czer.)
+Hełm Wampirzycy+ (szary)
+Hełm Wikinga Nocy+
+Hełm Wikinga Światła+
+Hełm Wojownika
+Hełm Wężowy (k)
+Hełm Wężowy (m)
+Hełm Wężowy+ (k)
+Hełm Wężowy+ (m)
+Inkub Płomieni+
+Kapelusz Stożkowy
+Kapelusz Stożkowy+
+Kapelusz z Piórem(nieb.)
+Kapelusz z Piórem(szar.)
+Kapelusz z Piórem+(nieb)
+Kapelusz z Piórem+(szar)
+Kapral Rozłupek
 Kliknij, aby przywołać lub odwołać peta (jeden naraz).
-Kok Samuraja (srebrny)
 Kok Samuraja (złoty)
-Kostium Faraona (czerw.)
-Kostium Faraona (turkus)
-Kostium Faraona+(czerw.)
-Kostium Faraona+(turkus)
-Kostium Renifera (k)
-Kostium Renifera+ (k)
+Kok Samuraja+ (złoty)
+Korona Zwycięskiego
+Korona Zwycięskiego+
+Kostium Bałwana
+Kostium Bałwana+
+Kostium Pokojówki
+Kostium Pokojówki+
+Kostium Zająca (biały)
+Kostium Zająca (brąz.)
 Kostium Zająca (brązowy)
+Kostium Zająca (czarny)
+Kostium Zająca (nieb.)
 Kostium Zająca (różowy)
 Kostium Zająca (szary)
 Kostium Zająca (zielony)
+Kostium Zająca+ (biały)
 Kostium Zająca+ (brąz.)
+Kostium Zająca+ (czarny)
+Kostium Zająca+ (nieb.)
+Kostium Zająca+ (różowy)
 Kostium Zająca+ (szary)
+Kostium Zająca+ (ziel.)
+Kostium Zającz. (fuksja)
+Kostium Zającz.+ (gran.)
 Kostium Zajączka (brąz.)
 Kostium Zajączka (czar.)
+Kostium Zajączka (gran.)
 Kostium Zajączka (nieb.)
 Kostium Zajączka (róż.)
 Kostium Zajączka (ziel.)
@@ -143,9 +476,6 @@ Kostium Zajączka+ (róż.)
 Kostium Zajączka+(czar.)
 Kostium Zajączka+(nieb.)
 Kostium Zajączka+(ziel.)
-Kosz. Futbol. BRA (k)
-Kosz. Futbol. GER (k)
-Kosz. Futbol. TUR (k)
 Koszul. MŚ BRA (k/bonus)
 Koszul. MŚ BRA (m/bonus)
 Koszul. MŚ CHI (k/bonus)
@@ -156,79 +486,92 @@ Koszul. MŚ HON (k/bonus)
 Koszul. MŚ HON (m/bonus)
 Koszul. MŚ NGA (k/bonus)
 Koszul. MŚ NGA (m/bonus)
-Koszulka Futbol. ESP (k)
-Koszulka Futbol. FRA (k)
-Koszulka Futbol. ITA (k)
-Koszulka Futbol. POL (k)
-Koszulka Futbol. ROU (k)
-Koszulka Futbol.+ALG (k)
-Koszulka Futbol.+ARG (k)
-Koszulka Futbol.+AUS (k)
-Koszulka Futbol.+AUT (k)
-Koszulka Futbol.+BEL (k)
-Koszulka Futbol.+BIH (k)
-Koszulka Futbol.+CIV (k)
-Koszulka Futbol.+COL (k)
-Koszulka Futbol.+CRO (k)
-Koszulka Futbol.+CZE (k)
-Koszulka Futbol.+ECU (k)
-Koszulka Futbol.+ENG (k)
-Koszulka Futbol.+ESP (k)
-Koszulka Futbol.+FIN (k)
-Koszulka Futbol.+FRA (k)
-Koszulka Futbol.+GER (k)
-Koszulka Futbol.+GHA (k)
-Koszulka Futbol.+IRN (k)
-Koszulka Futbol.+ITA (k)
-Koszulka Futbol.+JPN (k)
-Koszulka Futbol.+KOR (k)
-Koszulka Futbol.+MEX (k)
-Koszulka Futbol.+MKD (k)
-Koszulka Futbol.+NED (k)
-Koszulka Futbol.+POR (k)
-Koszulka Futbol.+RUS (k)
-Koszulka Futbol.+SCO (k)
-Koszulka Futbol.+SUI (k)
-Koszulka Futbol.+UKR (k)
-Koszulka Futbol.+URU (k)
-Koszulka Futbol.+USA (k)
-Koszulka Futbol.+WAL (k)
-Koszulka Futbolowa (k)
 Koszulka MŚ ALG (k)
+Koszulka MŚ ALG (m)
 Koszulka MŚ ARG (k)
+Koszulka MŚ ARG (m)
 Koszulka MŚ AUS (k)
+Koszulka MŚ AUS (m)
 Koszulka MŚ BEL (k)
+Koszulka MŚ BEL (m)
 Koszulka MŚ BIH (k)
+Koszulka MŚ BIH (m)
 Koszulka MŚ BRA (k)
+Koszulka MŚ BRA (m)
 Koszulka MŚ CHI (k)
+Koszulka MŚ CHI (m)
 Koszulka MŚ CIV (k)
+Koszulka MŚ CIV (m)
 Koszulka MŚ CMR (k)
+Koszulka MŚ CMR (m)
 Koszulka MŚ COL (k)
+Koszulka MŚ COL (m)
 Koszulka MŚ CRC (k)
+Koszulka MŚ CRC (m)
 Koszulka MŚ CRO (k)
+Koszulka MŚ CRO (m)
 Koszulka MŚ CZE (k)
+Koszulka MŚ CZE (m)
+Koszulka MŚ DEN (k)
+Koszulka MŚ DEN (m)
 Koszulka MŚ ECU (k)
+Koszulka MŚ ECU (m)
 Koszulka MŚ ENG (k)
+Koszulka MŚ ENG (m)
 Koszulka MŚ ESP (k)
+Koszulka MŚ ESP (m)
 Koszulka MŚ FRA (k)
+Koszulka MŚ FRA (m)
 Koszulka MŚ GER (k)
+Koszulka MŚ GER (m)
 Koszulka MŚ GHA (k)
+Koszulka MŚ GHA (m)
 Koszulka MŚ GRE (k)
+Koszulka MŚ GRE (m)
 Koszulka MŚ HON (k)
+Koszulka MŚ HON (m)
+Koszulka MŚ HUN (k)
+Koszulka MŚ HUN (m)
 Koszulka MŚ IRN (k)
+Koszulka MŚ IRN (m)
 Koszulka MŚ ITA (k)
+Koszulka MŚ ITA (m)
 Koszulka MŚ JPN (k)
+Koszulka MŚ JPN (m)
 Koszulka MŚ KOR (k)
+Koszulka MŚ KOR (m)
+Koszulka MŚ KSA (k)
+Koszulka MŚ KSA (m)
 Koszulka MŚ MEX (k)
+Koszulka MŚ MEX (m)
 Koszulka MŚ NED (k)
+Koszulka MŚ NED (m)
 Koszulka MŚ NGA (k)
+Koszulka MŚ NGA (m)
+Koszulka MŚ POL (k)
+Koszulka MŚ POL (m)
 Koszulka MŚ POR (k)
+Koszulka MŚ POR (m)
+Koszulka MŚ ROU (k)
+Koszulka MŚ ROU (m)
 Koszulka MŚ RUS (k)
+Koszulka MŚ RUS (m)
 Koszulka MŚ SUI (k)
+Koszulka MŚ SUI (m)
+Koszulka MŚ SVK (k)
+Koszulka MŚ SVK (m)
+Koszulka MŚ TUR (k)
+Koszulka MŚ TUR (m)
 Koszulka MŚ URU (k)
+Koszulka MŚ URU (m)
 Koszulka MŚ USA (k)
+Koszulka MŚ USA (m)
 Koszulka MŚ+ CMR (k)
+Koszulka MŚ+ CMR (m)
 Koszulka MŚ+ CRC (k)
+Koszulka MŚ+ CRC (m)
+Kołczan
+Krót. Przyst. (błęk.)
 Krótkie (blond)
 Krótkie (czar.)
 Krótkie (czerw.)
@@ -237,40 +580,135 @@ Krótkie Włosy (blond)
 Krótkie Włosy (brąz.)
 Krótkie Włosy (czerw.)
 Krótkie Włosy (fiol.)
+Krótkie włosy (brąz.)
+Krótkie włosy (czerw.)
+Krótkie włosy (jasne)
+Krótkie włosy (purp.)
+Książę Atlantydy+
+Książę Orientu (brąz.)+
+Książę Orientu (brązowy)
+Książę Orientu (czarny)
+Książę Orientu (czarny)+
+Księż. Bran. Wukong (k)
+Księż. Bran. Wukong (m)
+Księż. Bran. Wukong+ (k)
+Księż. Bran. Wukong+ (m)
+Księż. Szata Wukong (k)
+Księż. Szata Wukong (m)
+Księż. Szata Wukong+ (k)
+Księż. Szata Wukong+ (m)
+Księżn. Orientu (brąz)
+Księżn. Orientu (brąz.)+
+Księżn. Orientu (czar.)
+Księżn. Orientu (czar.)+
+Księży. Latarnia (nieb.)
+Księży. Latarnia (pom.)
 Księżycowa Fryzura (k)
+Księżycowa Fryzura (m)
 Księżycowa Fryzura+ (k)
-Lodowe Skrzyd. Balathora
+Księżycowa Fryzura+ (m)
+Księżycowa Wojowniczka
+Księżycowa Wojowniczka+
+Księżycowy Wojownik
+Księżycowy Wojownik+
+Kucyk (brąz.)
+Kudłate Włosy (blond)
+Kudłate Włosy (czar.)
+Kudłate Włosy (czerw.)
+Kudłate Włosy (nieb.)
+Lekki Kapelusz Plaż. (k)
+Lekki Kapelusz Plaż. (m)
+Lekki Kapelusz Plaż.+(m)
+Lekki Strój Plażowy (k)
+Lekki Strój Plażowy (m)
+Lekki Strój Plażowy+ (k)
+Lekki Strój Plażowy+ (m)
+Luźny Kapelusz Plaż. (k)
+Luźny Kapelusz Plaż. (m)
+Luźny Kapelusz Plaż.+(m)
+Luźny Strój Plażowy (k)
+Luźny Strój Plażowy (m)
+Luźny Strój Plażowy+ (k)
+Luźny Strój Plażowy+ (m)
 M. Zębaty Kostium (k)
-Magyar
+M. Zębaty Kostium (m)
+M. Zębaty Kostium+ (k)
+M. Zębaty Kostium+ (m)
+Maska Bałwana
+Maska Bałwana+
+Maska Majów
+Maska Majów+
 Material do wysokich ulepszen.
+Mała Sowa Strażniczka
+Mała Trumna Grozy
+Małe Dyniowe Straszydło
+Małe Straszydło Tiki
+Mały Anubis
+Mały Burzyciel
+Mały Catenaccio
+Mały Hati
+Mały Jiangshi
+Mały Krampus
 Mały Lod. Wiel. Zabójca
+Mały Long
+Mały Pavo
+Mały Posłaniec Miłości
+Mały Smok Miłości
+Mały Zimowy Skrzat
+Mały piernikowy Dasher
+Mały Świąteczny Ent
 Miedz. Zębaty Hełm (k)
-Mini-Whistle
-Minililith
-Minipebble
+Miedz. Zębaty Hełm (m)
+Miedz. Zębaty Hełm+ (k)
+Miedz. Zębaty Hełm+ (m)
+Mini-Dowódca Błys. (łup)
+Mini-Dowódca Lodu (łup)
+Mini-Dowódca Mroku (łup)
+Mini-Dowódca Ognia (łup)
+Mini-Dowódca Wiat. (łup)
+Mini-Dowódca Ziemi (łup)
+Mist. p. nożna (nagroda)
 Modna Fryzura (brąz.)
-Modna Fryzura (czerw.)
-Modna Fryzura (jasna)
-Modna Fryzura (nieb.)
-Musisz wybrac przedmiot.
+Modna Fryzura (złota)
+Modna fryzura (brązowa)
+Modnie Ścięte (brąz.)
+Modnie Ścięte (czar.)
+Modnie Ścięte (jasne)
+Modnie Ścięte (nieb.)
+Mr. Hełm Legionisty+ (k)
+Mr. Hełm Legionisty+ (m)
+Mro. Hełm Legionisty (k)
+Mro. Hełm Legionisty (m)
+Mroźny Chrząszcz
+Muffin (brązowy)
+Muffin (różowy)
+Mumia Potrząska
+Mundur Strażaka (k)
+Mundur Strażaka (m)
+Mundur Strażaka+(m)
+N. Turban ze Złotem (k)
+N. Turban ze Złotem (m)
+N. Turban ze Złotem+ (k)
+N. Turban ze Złotem+ (m)
+N. Wojownik P. Księżyca
+N. Wojownik P.Księżyca+
 Nakładki na broń
-Napoj.
 Następna »
-Nefrytowe City FC (k)
-Nefrytowe City FC+ (k)
 Nieb. Czapka z Pom.
 Nieb. Czapka z Pom.+
 Nieb. Kaptur z Pom.
 Nieb. Kaptur z Pom.+
+Niebieski Wzorowy Uczeń
+Niebieski Wzorowy Uczeń+
 Nielimitowane strzaly dla ninja z lukiem: zakladany w miejsce strzal, zadna strzala sie nie zuzywa. Dziala 14 dni.
-OSC Lungsam (k)
-OSC Lungsam+ (k)
-Ognista Ziemia CF (k)
+Nugget (brązowy)
+Ognisty Feniks (Łup)
+Opaska (brązowe)
 Ozdoba z Piór (czerw.)
 Ozdoba z Piór (turkus)
 Ozdoba z Piór+ (czerw.)
 Ozdoba z Piór+ (turkus)
-P. Bojowniczka (bonus)
+Ośnieżek
 P. Książę+ (biały)
 P. Książę+ (brąz.)
 P. Księżniczka (biała)
@@ -281,141 +719,290 @@ P. Księżniczka+ (biała)
 P. Księżniczka+ (brąz.)
 P. Księżniczka+ (czerw.)
 P. Księżniczka+ (nieb.)
+PB: Smoczy Hełm (k)
+PB: Smoczy Hełm (m)
+PB: Smoczy Hełm+ (k)
+PB: Smoczy Hełm+ (m)
+Pancerz Horroru (złoty)
+Pancerz Horroru+ (złoty)
 Pet z funkcją łupu (auto podnoszenie)
+Piękna Czapa Zimowa (k)
+Piękna Czapa Zimowa (m)
+Piękna Czapa Zimowa+ (k)
+Piękna Czapa Zimowa+ (m)
+Piękna Zim. Czapka+ (k)
+Piękna Zim. Czapka+ (m)
+Piękna Zim. Zbroja+ (k)
+Piękna Zim. Zbroja+ (m)
+Piękny Kaftan Zimowy (k)
+Piękny Kaftan Zimowy (m)
+Piękny Kaftan Zimowy+(m)
 Pokarm dla konia.
-Português
-Pust. Bojowniczka(czar.)
-Pust. Bojownik+ (czar.)
-Pust.Bojowniczka+(czar.)
-Pustyn. Bojownik (bonus)
-Pustynny Bojownik(czar.)
+Pośpieszny Królik (róż.)
+Przybokrót (m)
 Pustynny Książę (biały)
 Pustynny Książę (brąz.)
 Pustynny Książę (czerw.)
 Pustynny Książę (nieb.)
 Pustynny Książę+ (nieb.)
 Pustynny Książę+(czerw.)
-Pyungmoo Saint Hwang (k)
 Półdługie Włosy (brąz.)
+Płonące Rogi+ (k)
+Płonące Rogi+ (m)
 RSC Wężowe Pole (k)
+RSC Wężowe Pole (m)
 RSC Wężowe Pole+ (k)
-Real Sohan (k)
-Real Sohan+ (k)
-Română
-Rufus
-SC Doyyum (k)
-SL Jungsun Dong+ (k)
-Shinsoo United (k)
-Shinsoo United+ (k)
-Sir Chesterfield
-Smocza Dolina SC (k)
-Smocza Dolina SC+ (k)
-Sparta Jungrang (k)
+RSC Wężowe Pole+ (m)
+Robin (łup)
+Rogi Horroru (złote)
+Rogi Horroru+ (złote)
+Rogi Skrzydła Nocy+ (k)
+Rogi Skrzydła Nocy+ (m)
+Samuraj Śniegu+ (k)
+Samuraj Śniegu+ (m)
 Spinka Motyl (biała)
 Spinka Motyl (brąz.)
-Spinka Motyl (czar.)
-Spinka Motyl (nieb.)
+Spinka Motyl (błęk.)
 Spięte (blond)
 Spięte (brąz.)
 Spięte (jasne)
 Spięte (ziel.)
+Sport. Przystrz. (białe)
+Sport. Przystrz. (brąz.)
 Sr. Zębaty Hełm (k)
+Sr. Zębaty Hełm (m)
+Sr. Zębaty Hełm+ (k)
+Sr. Zębaty Hełm+ (m)
 Sr. Zębaty Kostium (k)
+Sr. Zębaty Kostium (m)
+Sr. Zębaty Kostium+ (k)
+Sr. Zębaty Kostium+ (m)
+Stara Fryzura (biała)
+Strażnik Czer. Piasku+
+Strażnik Srebr. Piasku+
 Strój Bokera GER (k)
 Strój Boksera (k)
+Strój Boksera (m)
 Strój Boksera BRA (k)
+Strój Boksera BRA (m)
 Strój Boksera ESP (k)
+Strój Boksera ESP (m)
 Strój Boksera FRA (k)
+Strój Boksera FRA (m)
 Strój Boksera GER (k)
+Strój Boksera GER (m)
 Strój Boksera ITA (k)
+Strój Boksera ITA (m)
 Strój Boksera POL (k)
+Strój Boksera POL (m)
 Strój Boksera ROU (k)
+Strój Boksera ROU (m)
 Strój Boksera TUR (k)
+Strój Boksera TUR (m)
+Strój Czarodzieja
+Strój Czarodzieja+
+Strój Dżentelmena
+Strój Dżentelmena+
+Strój J. Pumpkina+ (m)
+Strój Jacka Pumpkina (m)
+Strój Salsa
+Strój Salsa+
 Strój Szermi. BRA (k)
+Strój Szermi. BRA (m)
 Strój Szermi. GER (k)
+Strój Szermi. GER (m)
 Strój Szermi. TUR (k)
+Strój Szermi. TUR (m)
 Strój Szermierza (k)
+Strój Szermierza (m)
 Strój Szermierza ESP (k)
+Strój Szermierza ESP (m)
 Strój Szermierza FRA (k)
+Strój Szermierza FRA (m)
 Strój Szermierza ITA (k)
+Strój Szermierza ITA (m)
 Strój Szermierza POL (k)
+Strój Szermierza POL (m)
 Strój Szermierza ROU (k)
+Strój Szermierza ROU (m)
+Strój Szermierza TUR (m)
+Strój Zombie
+Strój Zombie+
 Sukienka Bożon. (biała)
 Sukienka Bożon. (czerw.)
 Sukienka Bożon.+(biała)
 Sukienka Bożon.+(czerw.)
-Sukienka J. Pumpkina (k)
 Sukienka Qipao (biała)
-Sukienka Qipao (czerw.)
-Sukienka Wielkan. (kol.)
+Sukienka Qipao+ (biała)
 Sukienka Wielkan.(błęk.)
 Sukienka Wielkan.+(błę.)
-Sukienka Wielkan.+(kol.)
-Szata Kobry+ (k)
-Szczypcio
+Sz. Hełm Legionisty+ (k)
+Sz. Hełm Legionisty+ (m)
+Szary Wzorowy Uczeń
+Szary Wzorowy Uczeń+
+Szarżujący Tygrys
+Szata Dżinna (k)
+Szata Dżinna (m)
+Szata Dżinna+ (k)
+Szata Dżinna+ (m)
+Szata Sułtana (k)
+Szata Sułtana (m)
+Szata Sułtana+ (k)
+Szata Sułtana+ (m)
+Szl. Hełm Legionisty (k)
+Szl. Hełm Legionisty (m)
+Słon. Bran. Wukong (k)
+Słon. Bran. Wukong (m)
+Słon. Brans. Wukong+ (k)
+Słon. Brans. Wukong+ (m)
+Słon. Szata Wukong (k)
+Słon. Szata Wukong (m)
+Słon. Szata Wukong+ (k)
+Słon. Szata Wukong+ (m)
+Tarczowy Łuk
 Teleport do miasta.
+Tiara Dżinna (k)
+Tiara Dżinna+ (k)
 Tiara Feniksa (biała)
-Tiara Feniksa (czerw.)
 Tiara Feniksa+ (biała)
-Tiara Feniksa+ (czerw.)
+Tiara Sułtana (k)
+Tiara Sułtana+ (k)
+Trójróg Korsarza (m)
+Trójróg Korsarza+ (m)
+Trójróg Pirata (m)
+Trójróg Pirata+ (m)
+Turban Dżinna (m)
+Turban Dżinna+ (m)
+Turban Sułtana (m)
+Turban Sułtana+ (m)
+Tygrys Bengalski (biały)
+Tygrys Bengalski (złoty)
 Tylko dla postaci męskich.
 Tylko dla postaci żeńskich.
 Tylko dla wojownika (postać męska).
-Ulepszenie bez kowala, gdziekolwiek jestes.
+Uszy Zająca (białe)
 Uszy Zająca (brąz.)
 Uszy Zająca (brązowe)
+Uszy Zająca (czar.)
+Uszy Zająca (nieb.)
 Uszy Zająca (róż.)
+Uszy Zająca (różowe)
+Uszy Zająca (szare)
 Uszy Zająca (ziel.)
+Uszy Zająca+ (białe)
 Uszy Zająca+ (brązowe)
+Uszy Zająca+ (czar.)
+Uszy Zająca+ (nieb.)
 Uszy Zająca+ (róż.)
+Uszy Zająca+ (różowe)
+Uszy Zająca+ (szare)
+Uszy Zająca+ (ziel.)
 Uszy Zajączka (brązowe)
 Uszy Zajączka (czar.)
+Uszy Zajączka (fuksja)
+Uszy Zajączka (granat.)
 Uszy Zajączka (nieb.)
 Uszy Zajączka (róż.)
 Uszy Zajączka (ziel.)
 Uszy Zajączka+ (czar.)
+Uszy Zajączka+ (fuksja)
+Uszy Zajączka+ (granat.)
 Uszy Zajączka+ (nieb.)
 Uszy Zajączka+ (ziel.)
+Wayne (łup)
 Wiecej przedmiotow z potworow.
 Wielkan. Ozdoba (błęk.)
-Wielkan. Ozdoba (kol.)
 Wielkan. Ozdoba+ (błęk.)
-Wielkan. Ozdoba+ (kol.)
+Wiking Światła+
 Wino z Kwiatu Brzoskwini x5
-Wyposazenie
-Yongan FC (k)
-Yongan FC+ (k)
+Włosy (brąz.)
+Włosy (czar.)
+Włosy (czerw.)
+Włosy (ziel.)
+Włosy Krótkie (brązowe)
+Włosy Krótkie (siwe)
+Włosy Półdługie (białe)
+Włosy Półdługie (ciemne)
+Włosy do Ramion (czarne)
+Włosy do Ramion (wodne)
 Zawinięte (białe)
 Zawinięte (brąz.)
+Zawinięte (błęk.)
 Zawinięte (czar.)
 Zawinięte (nieb.)
 Załóż w slot wierzchowca, aby go przywołać.
-Zbroja Azraela (k)
-Zbroja Azraela+ (k)
-Zbroja Samuraja (czerw.)
-Zbroja Samuraja (nieb.)
-Zbroja Samuraja+ (czer.)
-Zbroja Samuraja+ (nieb.)
-a.jackpotAgain {
+Zbr. Mroku Księżyca (k)
+Zbr. Mroku Księżyca (m)
+Zbr. Mroku Księżyca+ (k)
+Zbr. Mroku Księżyca+ (m)
+Zbroja Króla Wojowników+
+Zbroja Potępienia (k)
+Zbroja Potępienia (m)
+Zbroja Zaświatu (k)
+Zbroja Zaświatu (m)
+Zbroja Zaświatu+ (k)
+Zbroja Zaświatu+ (m)
+Zbroja Zmarłych (k)
+Zbroja Zmarłych (m)
+Zbroja Zmarłych+ (k)
+Zbroja Zmarłych+ (m)
+Zbroja Zwycięskiego
+Zbroja Zwycięskiego+
+Ziel. Czapka Świąt. (k)
+Ziel. Czapka Świąt. (m)
+Ziel. Czapka Świąt.+ (k)
+Ziel. Czapka Świąt.+ (m)
+Ziel. Sweter Świąt. (k)
+Ziel. Sweter Świąt. (m)
+Ziel. Sweter Świąt.+ (k)
+Ziel. Sweter Świąt.+ (m)
+Zielony Galowy Strój (m)
+Zielony Galowy Strój+(m)
+Złoty Kabuto (k)
+Złoty Kabuto (m)
+Złoty Kabuto+ (k)
+Złoty Kabuto+ (m)
+Złoty Oyoroi (k)
+Złoty Oyoroi (m)
+Złoty Oyoroi+ (k)
+Złoty Oyoroi+ (m)
+cum.push(cum[i - 1] + di);
 damski
+damski, 1 dzień
 do użycia 1x
-dwukolumnowej wersji tego okna, tylko #reward (jednokolumnowe). -->
-if (xhr.status
+for (var i = 0; i < data.items.length; i++) {
+for (var i = 0; i <= n; i++) { cum[i] = cum[i] * scale; }
+for (var i = 1; i <= n; i++) {
 męski
+męski, 1 dzień
 na stałe
-try {
 w wheel_prizes) - styl niestandardowy, bo szablon nie mial gotowej
-while (curFrame
-« Poprzednia
-Čeština
 Śni. Czapa Niedźwiedzia+
 Śnie. Czapa Niedźwiedzia
+Śnieżna Czapa Leoparda
+Śnieżna Czapa Leoparda+
+Śnieżna Czapa Zajęcza
+Śnieżna Czapa Zajęcza+
+Śnieżny Leonidas (Łup)
+Śr. Dług. (blond)
+Śr. Dług. (brąz.)
+Śr. Dług. (czar.)
+Śr. Dług. (fiol)
+Świąt. Beret+ (czerwony)
+Świąt. Beret+ (zielony)
 Świąt. Czapa (czarna)
 Świąt. Czapa (czerw.)
 Świąt. Czapa (ziel.)
 Świąt. Czapa+ (czarna)
 Świąt. Czapa+ (czerw.)
 Świąt. Czapa+ (ziel.)
+Świąt. Kaptur (czerwony)
+Świąt. Kaptur (zielony)
+Świąt. Kaptur+ (czer.)
+Świąt. Kaptur+ (ziel.)
+Świąt. Kostium (czarny)
+Świąt. Kostium (czerw.)
+Świąt. Kostium (ziel.)
 Świąt. Kostium+ (czarny)
 Świąt. Kostium+ (czerw.)
 Świąt. Kostium+ (ziel.)
@@ -425,4 +1012,11 @@ while (curFrame
 Świąt. Suknia+ (czarna)
 Świąt. Suknia+ (czerw.)
 Świąt. Suknia+ (ziel.)
+Świąt. Zim. Czapka+ (k)
+Świąt. Zim. Czapka+ (m)
+Świąt. Zim. Zbroja+ (k)
+Świąt. Zim. Zbroja+ (m)
+Świąteczny Beret (czer.)
+Świąteczny Beret (ziel.)
+Święty Miecz Bogów+
 – co sekundę podnosi za Ciebie przedmioty i yang leżące w pobliżu. Zbiera tylko to, co możesz podnieść sam klawiszem Z (Twoje łupy i łupy drużyny), nigdy cudzych przedmiotów.

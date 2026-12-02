@@ -159,6 +159,15 @@
 		$hit = m2i18n_lookup($core, $t);
 		if ($hit !== null)
 			return $hit;
+		// 2.x classic shop: "<item name> (<detail>)" - the item's own name ("Koszulka MS CZE (m)", names.json) and the
+		// shop's detail ("meski, 1 dzien") each in the language; the last bracket first, so a name with its own bracket
+		// stays whole.
+		if ($depth < 3 && preg_match('/^(.*\S)\s+\(([^()]+)\)$/u', $core, $m)) {
+			$head = m2i18n_translate($m[1], $t, $depth + 1);
+			$inner = m2i18n_translate($m[2], $t, $depth + 1);
+			if ($head !== $m[1] || $inner !== $m[2])
+				return $head . ' (' . $inner . ')';
+		}
 		if ($depth < 3 && preg_match('/^([^\w(„"\'«]+)(?=[\w(„"\'«])/u', $core, $m)) {
 			$rest = substr($core, strlen($m[1]));
 			$out = m2i18n_translate($rest, $t, $depth + 1);
