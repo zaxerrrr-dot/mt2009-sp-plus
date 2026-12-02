@@ -1,18 +1,18 @@
 {
  "schema": 1,
  "channel": "stable",
- "publishedAt": "2026-11-14T14:49:38Z",
- "statusMessage": "MT2009 PLUS 2.43.0: odblokowana automatyczna aktualizacja do Yohary (przycisk AKTUALIZUJ DO YOHARY, kod wspierajacego z Discorda: !kod), nowy wyglad launchera. Klient bez zmian (2.0.71).",
+ "publishedAt": "2026-12-02T17:08:57Z",
+ "statusMessage": "MT2009 PLUS 2.44.0: gra w 13 jezykach (pl en de tr ro es it fr pt cz hu gr ae) - wybor jezyka w kliencie, /lang, tlumaczenia misji, botow, paneli i ItemShopu. Nowy klient 2.0.72.",
  "server": {
-  "version": "2.43.0",
-  "url": "https://github.com/zaxerrrr-dot/mt2009-sp-plus/releases/download/v2.43.0/metin2-server-update-2.43.0.zip",
-  "sha256": "EC0C7E26DF5060AA7154DA3432F4EA6141296C57483B21FF2EB202E1D26FF199",
-  "size": 117949158
+  "version": "2.44.0",
+  "url": "https://github.com/zaxerrrr-dot/mt2009-sp-plus/releases/download/v2.44.0/metin2-server-update-2.44.0.zip",
+  "sha256": "BDA468ED87601C857937FE815B068B7D650D0DF1FDF6BDCAC9D6E333515C570C",
+  "size": 142472648
  },
  "client": {
-  "version": "2.0.71",
-  "url": "https://github.com/zaxerrrr-dot/mt2009-sp-plus/releases/download/klient-v2.0.71/metin2-client-update-2.0.71.zip",
-  "sha256": "8322D138C6FD2C1DABC50A8278857175094712377ADA393199FD75FE02BBEC40",
-  "size": 723654516
+  "version": "2.0.72",
+  "url": "https://github.com/zaxerrrr-dot/mt2009-sp-plus/releases/download/klient-v2.0.72/metin2-client-update-2.0.72.zip",
+  "sha256": "AACC07B1196A0D3CB5945FCE84D506A6B5564DFD6156231342528EA1EE91A437",
+  "size": 728228733
  }
 }
