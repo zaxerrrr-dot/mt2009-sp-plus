@@ -98,6 +98,19 @@ def decode(lit):
     return bytes(b).decode('cp1250', 'replace')
 
 
+# MT2009_PLUS_BOT_I18N_V2: the lines written in the backtick markup of playerbot_dungeon_lfg_rules.h / _runs_rules.h
+# ("zbieram ekip`e" = "zbieram ekipę", playerbot_lfg::Render) - the bots say them with the Polish letters or without;
+# the catalog key is the lettered form (matching folds the letters away anyway).
+MARKUP = {'a': 'ą', 'A': 'Ą', 'c': 'ć', 'C': 'Ć', 'e': 'ę', 'E': 'Ę', 'l': 'ł', 'L': 'Ł', 'n': 'ń', 'N': 'Ń',
+          'o': 'ó', 'O': 'Ó', 's': 'ś', 'S': 'Ś', 'x': 'ź', 'X': 'Ź', 'z': 'ż', 'Z': 'Ż'}
+
+
+def render_markup(s):
+    if '`' not in s:
+        return s
+    return re.sub(r'`(.)', lambda m: MARKUP.get(m.group(1), m.group(1)), s)
+
+
 def to_key(s):
     n = [0]
     def rep(m):
@@ -149,7 +162,7 @@ def collect(src):
             if SKIP_LINE.search(line):
                 continue
             for m in LIT.finditer(line):
-                s = decode(m.group(1))
+                s = render_markup(decode(m.group(1)))
                 if not speechlike(s):
                     continue
                 k = to_key(s).strip()

@@ -851,6 +851,29 @@ namespace
 				return true;
 			}
 		}
+		// MT2009_PLUS_BOT_I18N_V2: an item's name without its level ("Mnisia Zbr. Plyt." of the refine shouts,
+		// PlayerBotRefineBaseName) - the table names only its levels: the +0 row's name, its "+0" dropped.
+		if (folded.find('+') == std::string::npos)
+		{
+			static const char* const kLevel0[] = { "+0", " +0" };
+			for (size_t k = 0; k < 2; ++k)
+			{
+				it = s_mapPlayerBotI18nItemByName.find(folded + kLevel0[k]);
+				if (it == s_mapPlayerBotI18nItemByName.end())
+					continue;
+				std::map<DWORD, std::string>::const_iterator n = lang.itemNames.find(it->second);
+				if (n == lang.itemNames.end())
+					continue;
+				std::string base = n->second;
+				const size_t p0 = base.rfind("+0");
+				if (p0 != std::string::npos && p0 + 2 == base.size())
+					base.erase(p0);
+				while (!base.empty() && base[base.size() - 1] == ' ')
+					base.erase(base.size() - 1);
+				out = base + suffix;
+				return true;
+			}
+		}
 		// "Miecz+7" whose +7 the table names on its own row only.
 		const size_t plus = folded.rfind('+');
 		if (plus != std::string::npos && plus > 0)

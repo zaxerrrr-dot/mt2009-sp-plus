@@ -2658,11 +2658,29 @@ ready timeout	playerbot_duel.h
 accept refused	playerbot_duel.h
 {1}Czekam na {2} pod wejsciem	playerbot_dungeon_lfg.h
 {1}Waiting for {2} at the entrance	playerbot_dungeon_lfg.h
+bibliotekę wiedzy	playerbot_dungeon_lfg_rules.h
+wieżę demonów	playerbot_dungeon_lfg_rules.h
+wieży demonów	playerbot_dungeon_lfg_rules.h
+wzgórze wukonga	playerbot_dungeon_lfg_rules.h
+wzgórza wukonga	playerbot_dungeon_lfg_rules.h
+czyściec ognia	playerbot_dungeon_lfg_rules.h
+czyśćca ognia	playerbot_dungeon_lfg_rules.h
 ruiny skorpiona	playerbot_dungeon_lfg_rules.h
 ruin skorpiona	playerbot_dungeon_lfg_rules.h
+katakumby diabła	playerbot_dungeon_lfg_rules.h
+lodową krainę	playerbot_dungeon_lfg_rules.h
 lodowej krainy	playerbot_dungeon_lfg_rules.h
+leża smoka	playerbot_dungeon_lfg_rules.h
+starożytną dżunglę	playerbot_dungeon_lfg_rules.h
 ruiny atlantydy	playerbot_dungeon_lfg_rules.h
 ruin atlantydy	playerbot_dungeon_lfg_rules.h
+łatwe małpy	playerbot_dungeon_lfg_rules.h
+dung małp	playerbot_dungeon_lfg_rules.h
+lochu małp	playerbot_dungeon_lfg_rules.h
+średnie małpy	playerbot_dungeon_lfg_rules.h
+trudne małpy	playerbot_dungeon_lfg_rules.h
+loch pająków	playerbot_dungeon_lfg_rules.h
+lochu pająków	playerbot_dungeon_lfg_rules.h
 wieza demonow	playerbot_dungeon_lfg_rules.h
 jak najbardziej	playerbot_dungeon_lfg_rules.h
 pewnie ze	playerbot_dungeon_lfg_rules.h
@@ -2705,22 +2723,30 @@ wojownik body	playerbot_dungeon_lfg_rules.h
 woj body	playerbot_dungeon_lfg_rules.h
 wojo body	playerbot_dungeon_lfg_rules.h
 body woj	playerbot_dungeon_lfg_rules.h
+wojownik ciało	playerbot_dungeon_lfg_rules.h
 wojownik na body	playerbot_dungeon_lfg_rules.h
 warrior body	playerbot_dungeon_lfg_rules.h
 wojownik mental	playerbot_dungeon_lfg_rules.h
 woj mental	playerbot_dungeon_lfg_rules.h
 wojo mental	playerbot_dungeon_lfg_rules.h
 mental woj	playerbot_dungeon_lfg_rules.h
+wojownik umysł	playerbot_dungeon_lfg_rules.h
 wojownik na mentalu	playerbot_dungeon_lfg_rules.h
 ninja sztylet	playerbot_dungeon_lfg_rules.h
 ninja sztylety	playerbot_dungeon_lfg_rules.h
 ninja dagger	playerbot_dungeon_lfg_rules.h
 ninja skryto	playerbot_dungeon_lfg_rules.h
 ninja na sztyletach	playerbot_dungeon_lfg_rules.h
+ninja łuk	playerbot_dungeon_lfg_rules.h
+ninja łucznik	playerbot_dungeon_lfg_rules.h
+ninja z łukiem	playerbot_dungeon_lfg_rules.h
 ninja archer	playerbot_dungeon_lfg_rules.h
+łuk ninja	playerbot_dungeon_lfg_rules.h
 sura wp	playerbot_dungeon_lfg_rules.h
+sura broń	playerbot_dungeon_lfg_rules.h
 surka wp	playerbot_dungeon_lfg_rules.h
 wp sura	playerbot_dungeon_lfg_rules.h
+sura magiczna broń	playerbot_dungeon_lfg_rules.h
 sura na wp	playerbot_dungeon_lfg_rules.h
 sura bm	playerbot_dungeon_lfg_rules.h
 sura czarna magia	playerbot_dungeon_lfg_rules.h
@@ -2740,6 +2766,7 @@ szamanka heal	playerbot_dungeon_lfg_rules.h
 szaman od leczenia	playerbot_dungeon_lfg_rules.h
 heal szaman	playerbot_dungeon_lfg_rules.h
 szaman lecz	playerbot_dungeon_lfg_rules.h
+Cześć $NICK	playerbot_dungeon_lfg_rules.h
 Siema $NICK	playerbot_dungeon_lfg_rules.h
 Hej $NICK	playerbot_dungeon_lfg_rules.h
 Elo $NICK	playerbot_dungeon_lfg_rules.h
@@ -2755,62 +2782,204 @@ mam $LVL poziom i jestem $CLS	playerbot_dungeon_lfg_rules.h
 $CLS $LVL	playerbot_dungeon_lfg_rules.h
 lvl $LVL, $CLS	playerbot_dungeon_lfg_rules.h
 jestem $CLS na $LVL lvl	playerbot_dungeon_lfg_rules.h
+mogę iść z tobą	playerbot_dungeon_lfg_rules.h
+mogę iść na $NA	playerbot_dungeon_lfg_rules.h
+chętnie pójdę	playerbot_dungeon_lfg_rules.h
+ja się piszę	playerbot_dungeon_lfg_rules.h,playerbot_dungeon_runs_rules.h
+piszę się na $NA	playerbot_dungeon_lfg_rules.h
+mogę się dołączyć	playerbot_dungeon_lfg_rules.h
+weź mnie	playerbot_dungeon_lfg_rules.h
+wbiję z tobą	playerbot_dungeon_lfg_rules.h
+też chciałem iść na $NA	playerbot_dungeon_lfg_rules.h
+szukasz jeszcze kogoś? ja mogę	playerbot_dungeon_lfg_rules.h
+pomogę ci na $NA	playerbot_dungeon_lfg_rules.h
+akurat nic nie robię, mogę iść	playerbot_dungeon_lfg_rules.h
+mam czas, mogę iść	playerbot_dungeon_lfg_rules.h
+jestem chętny	playerbot_dungeon_lfg_rules.h
+idę z tobą jak chcesz	playerbot_dungeon_lfg_rules.h
+mogę wbić na $NA	playerbot_dungeon_lfg_rules.h
+chętnie wpadnę na $NA	playerbot_dungeon_lfg_rules.h
+mogę przyjść?	playerbot_dungeon_lfg_rules.h
+to jak, przyjść pod wejście?	playerbot_dungeon_lfg_rules.h
 co ty na to?	playerbot_dungeon_lfg_rules.h
+lecieć pod wejście?	playerbot_dungeon_lfg_rules.h
+weźmiesz mnie?	playerbot_dungeon_lfg_rules.h,playerbot_guild_lfg.h
+mam przyjść?	playerbot_dungeon_lfg_rules.h
+przyjść pod wejście do $GEN?	playerbot_dungeon_lfg_rules.h
+mogę wpaść?	playerbot_dungeon_lfg_rules.h
 $G, na jaki dung idziesz? $S	playerbot_dungeon_lfg_rules.h
+a gdzie dokładnie? mogę iść, $S	playerbot_dungeon_lfg_rules.h
+$G, mogę iść, tylko na jaki dung?	playerbot_dungeon_lfg_rules.h
+na co idziesz? $S, mogę się dołączyć	playerbot_dungeon_lfg_rules.h
 jaki dung? jak co to $S	playerbot_dungeon_lfg_rules.h
+$S, ja chętnie, tylko powiedz gdzie	playerbot_dungeon_lfg_rules.h
 $G, a jaki dung? $S	playerbot_dungeon_lfg_rules.h
+gdzie idziesz? mogę z tobą, $S	playerbot_dungeon_lfg_rules.h
 na jaki loch? $S, mam czas	playerbot_dungeon_lfg_rules.h
+$NA? spoko, mogę iść. przyjść?	playerbot_dungeon_lfg_rules.h
+ok, $NA mi pasuje. przyjść pod wejście?	playerbot_dungeon_lfg_rules.h
+dobra, na $NA mogę. lecieć?	playerbot_dungeon_lfg_rules.h
+$NA? jasne, wbić?	playerbot_dungeon_lfg_rules.h
+git, $NA to dobry pomysł. mam przyjść?	playerbot_dungeon_lfg_rules.h
+spoko, na $NA pójdę. dawać?	playerbot_dungeon_lfg_rules.h
+na $NA mam za mały lvl, sorki	playerbot_dungeon_lfg_rules.h
 $NA? za wysoko dla mnie, mam dopiero $LVL	playerbot_dungeon_lfg_rules.h
+ehh na $NA jeszcze za słaby jestem, sorki	playerbot_dungeon_lfg_rules.h
+tam mnie zabiją xd mam $LVL, sorki	playerbot_dungeon_lfg_rules.h
+na $NA to ja już za wysoki lvl xd sorki	playerbot_dungeon_lfg_rules.h
 $NA to dla mnie za nisko, mam $LVL	playerbot_dungeon_lfg_rules.h
+tam nic już dla mnie nie ma, mam $LVL, sorki	playerbot_dungeon_lfg_rules.h
+tam nie dam rady dotrzeć, sorki	playerbot_dungeon_lfg_rules.h
+tam nie wbiję, sorki	playerbot_dungeon_lfg_rules.h
+tam nie mogę iść, sorki	playerbot_dungeon_lfg_rules.h
 ale na jaki dung?	playerbot_dungeon_lfg_rules.h
 spoko, tylko gdzie? na jaki dung?	playerbot_dungeon_lfg_rules.h
 ok, ale gdzie idziemy?	playerbot_dungeon_lfg_rules.h
 dobra, a jaki loch?	playerbot_dungeon_lfg_rules.h
 no ok, ale na co? :D	playerbot_dungeon_lfg_rules.h
+Czekam pod wejściem, będę tutaj 5 minut	playerbot_dungeon_lfg_rules.h
+jestem już pod wejściem do $GEN, czekam 5 min	playerbot_dungeon_lfg_rules.h
+stoję przy wejściu, daj pt jak będziesz	playerbot_dungeon_lfg_rules.h
+jestem na miejscu, poczekam jakieś 5 minut	playerbot_dungeon_lfg_rules.h
+już jestem pod wejściem, zaproś mnie do grupy	playerbot_dungeon_lfg_rules.h
+czekam przy wejściu do $GEN, mam 5 min	playerbot_dungeon_lfg_rules.h
+jestem pod wejściem do $GEN, daj zaproszenie do pt, czekam 5 minut	playerbot_dungeon_lfg_rules.h
+dotarłem, czekam pod wejściem jakieś 5 minut	playerbot_dungeon_lfg_rules.h
+stoję pod wejściem do $GEN. 5 minut czekam, potem lecę	playerbot_dungeon_lfg_rules.h
+na miejscu :) zaproś do pt, będę tu 5 min	playerbot_dungeon_lfg_rules.h
+jestem przy wejściu, daj pt. czekam 5 minut	playerbot_dungeon_lfg_rules.h
+już stoję pod wejściem do $GEN, czekam na ciebie z 5 minut	playerbot_dungeon_lfg_rules.h
+już idę pod wejście, poczekam tam 5 minut	playerbot_dungeon_lfg_rules.h
+lecę pod wejście do $GEN, będę czekał 5 min	playerbot_dungeon_lfg_rules.h
+idę pod wejście, zaproś do pt jak będziesz	playerbot_dungeon_lfg_rules.h
+zaraz będę pod wejściem, poczekam 5 minut	playerbot_dungeon_lfg_rules.h
+biegnę pod wejście do $GEN, będę tam czekał z 5 min	playerbot_dungeon_lfg_rules.h
+przecież już czekam pod wejściem :)	playerbot_dungeon_lfg_rules.h
+już tu stoję, zaproś do pt	playerbot_dungeon_lfg_rules.h
+jestem pod wejściem do $GEN, czekam na ciebie	playerbot_dungeon_lfg_rules.h
 czekam czekam, daj pt	playerbot_dungeon_lfg_rules.h
+no jestem już, zaproś mnie	playerbot_dungeon_lfg_rules.h
+kurde, nie dam rady teraz przyjść, sorki	playerbot_dungeon_lfg_rules.h
+sorki, coś mi wypadło, nie przyjdę	playerbot_dungeon_lfg_rules.h
+ehh nie mogę się teraz ruszyć, sorry	playerbot_dungeon_lfg_rules.h
 jednak nie dam rady, sorki :(	playerbot_dungeon_lfg_rules.h
+nie wyjdzie, sorki, może innym razem	playerbot_dungeon_lfg_rules.h
+sorki, już jestem zajęty, nie dam rady	playerbot_dungeon_lfg_rules.h
+eh, już gdzieś indziej lecę, sorki	playerbot_dungeon_lfg_rules.h
+za późno, już robię coś innego, sorki	playerbot_dungeon_lfg_rules.h
+sorry, już nieaktualne, zajęłem się czymś innym	playerbot_dungeon_lfg_rules.h
 ok, spoko	playerbot_dungeon_lfg_rules.h,playerbot_guild_lfg.h
 jasne, powodzenia	playerbot_dungeon_lfg_rules.h
 dobra, to nara	playerbot_dungeon_lfg_rules.h
+ok, miłego dunga	playerbot_dungeon_lfg_rules.h
 luz, gl	playerbot_dungeon_lfg_rules.h
+rozumiem, może następnym razem	playerbot_dungeon_lfg_rules.h
 spoko, powodzenia :)	playerbot_dungeon_lfg_rules.h
 ok, gl	playerbot_dungeon_lfg_rules.h
 dobra, to innym razem	playerbot_dungeon_lfg_rules.h
 ok to nara	playerbot_dungeon_lfg_rules.h
 spoko, udanego dropu	playerbot_dungeon_lfg_rules.h
+jasne, baw się dobrze	playerbot_dungeon_lfg_rules.h
 okej, powodzenia na $NA	playerbot_dungeon_lfg_rules.h
+ok, to lecę dalej	playerbot_dungeon_lfg_rules.h
+dobra, wracam expić	playerbot_dungeon_lfg_rules.h
 spoko, to spadam	playerbot_dungeon_lfg_rules.h
 ok, nara :)	playerbot_dungeon_lfg_rules.h
 jasne, to wracam do swoich spraw	playerbot_dungeon_lfg_rules.h
+szkoda, no to lecę	playerbot_dungeon_lfg_rules.h
 dobra, jakby co pisz	playerbot_dungeon_lfg_rules.h
+nie doczekałem się, lecę dalej	playerbot_dungeon_lfg_rules.h
+czekałem 5 minut, nikt nie przyszedł, wracam expić	playerbot_dungeon_lfg_rules.h
+dobra, nie ma cię, to spadam	playerbot_dungeon_lfg_rules.h
+ehh nie doczekałem się, nara	playerbot_dungeon_lfg_rules.h
+5 minut minęło, lecę dalej, jakby co pisz	playerbot_dungeon_lfg_rules.h
+nie przyszedłeś, więc wracam na exp	playerbot_dungeon_lfg_rules.h
+no nic, nie doczekałem się. powodzenia	playerbot_dungeon_lfg_rules.h
+muszę lecieć, czekałem dość długo	playerbot_dungeon_lfg_rules.h
 nikogo nie ma, wracam do swoich spraw	playerbot_dungeon_lfg_rules.h
+czekałem pod wejściem do $GEN, ale nic. lecę	playerbot_dungeon_lfg_rules.h
+dzięki za pt, prowadź	playerbot_dungeon_lfg_rules.h
 ok jestem w pt, idziemy	playerbot_dungeon_lfg_rules.h
+dzięki, to lecimy	playerbot_dungeon_lfg_rules.h
 git, idziemy	playerbot_dungeon_lfg_rules.h
+jestem, prowadź	playerbot_dungeon_lfg_rules.h
 ok, wchodzimy?	playerbot_dungeon_lfg_rules.h
+sorki, musiałem odejść, coś mi wypadło	playerbot_dungeon_lfg_rules.h
+sorry, muszę lecieć, pilna sprawa	playerbot_dungeon_lfg_rules.h
+wybacz, musiałem się zwinąć, może innym razem	playerbot_dungeon_lfg_rules.h
 mt2009_dgrun	playerbot_dungeon_runs.h
+szukam pt na $NA $MIN-$MAX lvl, kto chętny?	playerbot_dungeon_runs_rules.h
+zbieram ekipę na $NA, kto chętny? $MIN-$MAX	playerbot_dungeon_runs_rules.h
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	playerbot_dungeon_runs_rules.h
+kto na $NA? zbieram party $MIN-$MAX, pisać	playerbot_dungeon_runs_rules.h
 lf $NEED na $NA ($MIN-$MAX lvl)	playerbot_dungeon_runs_rules.h
+idę na $NA, brakuje jeszcze ludzi, $MIN-$MAX	playerbot_dungeon_runs_rules.h
+robimy $NA? zbieram ekipę, wejście za 2 min	playerbot_dungeon_runs_rules.h
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	playerbot_dungeon_runs_rules.h
 szukam ludzi na $NA, jestem $CLS $LVL	playerbot_dungeon_runs_rules.h
 wbijamy na $NA, kto idzie? lvl $MIN-$MAX	playerbot_dungeon_runs_rules.h
+ekipa na $NA, zbiórka pod wejściem do $GEN	playerbot_dungeon_runs_rules.h
+ktoś chętny na $NA? $MIN-$MAX, zaraz wchodzimy	playerbot_dungeon_runs_rules.h
+zbieram skład na $NA, wolnych miejsc: $NEED	playerbot_dungeon_runs_rules.h
+pt na $NA $MIN-$MAX, wołam chętnych	playerbot_dungeon_runs_rules.h
+LF pt na $NA, lvl $MIN-$MAX, zbiórka pod wejściem	playerbot_dungeon_runs_rules.h
 szukam jeszcze $NEED do pt na $NA, kto wbija?	playerbot_dungeon_runs_rules.h
 $NA kto? $MIN-$MAX lvl, zbieram	playerbot_dungeon_runs_rules.h
+ide na $NA z ekipą, są jeszcze miejsca ($MIN-$MAX)	playerbot_dungeon_runs_rules.h
+potrzebny szaman na $NA, reszta też mile widziana ($MIN-$MAX)	playerbot_dungeon_runs_rules.h
 zbieram pt na $NA, szukam szamana i dps, $MIN-$MAX	playerbot_dungeon_runs_rules.h
 $NA - brakuje szamana i $NEED dps, lvl $MIN+	playerbot_dungeon_runs_rules.h
+ja idę, $LVL $CLS	playerbot_dungeon_runs_rules.h
 jestem, $CLS $LVL	playerbot_dungeon_runs_rules.h
+mogę iść	playerbot_dungeon_runs_rules.h
 zapisz mnie	playerbot_dungeon_runs_rules.h
+lecę pod wejście	playerbot_dungeon_runs_rules.h
 ja, $LVL lvl	playerbot_dungeon_runs_rules.h
+dawaj, idę	playerbot_dungeon_runs_rules.h
 ja ja	playerbot_dungeon_runs_rules.h
+piszę się	playerbot_dungeon_runs_rules.h
 ja na $NA	playerbot_dungeon_runs_rules.h
+jestem chętny, $CLS	playerbot_dungeon_runs_rules.h
 ja, $CLS	playerbot_dungeon_runs_rules.h
+idę z wami	playerbot_dungeon_runs_rules.h
+biorę się, $LVL	playerbot_dungeon_runs_rules.h
 ja, czekajcie	playerbot_dungeon_runs_rules.h
 o, ja wbijam	playerbot_dungeon_runs_rules.h
+ja mogę, $LVL $CLS	playerbot_dungeon_runs_rules.h
+ja, już lecę	playerbot_dungeon_runs_rules.h
+mamy skład, wchodzimy na $NA	playerbot_dungeon_runs_rules.h
 komplet, idziemy	playerbot_dungeon_runs_rules.h
+wbijamy, dzięki za zgłoszenia	playerbot_dungeon_runs_rules.h
+pt pełne, wchodzimy	playerbot_dungeon_runs_rules.h
+ok, skład jest, wchodzimy do $GEN	playerbot_dungeon_runs_rules.h
 zamykam zapisy, idziemy na $NA	playerbot_dungeon_runs_rules.h
+dzięki, mamy ekipę na $NA	playerbot_dungeon_runs_rules.h
 jest ekipa, lecimy	playerbot_dungeon_runs_rules.h
+wchodzimy, kto nie zdążył ten następnym razem	playerbot_dungeon_runs_rules.h
+nikt nie przyszedł, rozwiązuję pt	playerbot_dungeon_runs_rules.h
+nie zebrało się, może później	playerbot_dungeon_runs_rules.h
+za mało ludzi na $NA, odpuszczam	playerbot_dungeon_runs_rules.h
+rozwiązuję ekipę, sorki	playerbot_dungeon_runs_rules.h
+nic z tego, nie ma chętnych na $NA	playerbot_dungeon_runs_rules.h
+dobra, nie ma składu, innym razem	playerbot_dungeon_runs_rules.h
+$NA odpada, za mało osób	playerbot_dungeon_runs_rules.h
+sorki ludzie, nie uzbierałem pt	playerbot_dungeon_runs_rules.h
+nie ma kompletu, rozwiązuje	playerbot_dungeon_runs_rules.h
+zrobiliśmy $NA w $TIME min, dzięki ekipa	playerbot_dungeon_runs_rules.h
+gg, zaliczyliśmy $NA	playerbot_dungeon_runs_rules.h
 gg wp, $NA za nami ($TIME min)	playerbot_dungeon_runs_rules.h
+dzięki za $NA, dobra ekipa	playerbot_dungeon_runs_rules.h
+koniec, $NA przeszliśmy, dzięki wszystkim	playerbot_dungeon_runs_rules.h
 gg, $TIME minut na $NA	playerbot_dungeon_runs_rules.h
+przeszliśmy $NA, dzięki pt	playerbot_dungeon_runs_rules.h
 gg ez, $NA w $TIME min	playerbot_dungeon_runs_rules.h
+dobra robota, $NA przeszliśmy	playerbot_dungeon_runs_rules.h
+nie daliśmy rady na $NA, następnym razem	playerbot_dungeon_runs_rules.h
+wywaliło nas z $GEN, słabo	playerbot_dungeon_runs_rules.h
+$NA nie przeszliśmy, trzeba podexpić	playerbot_dungeon_runs_rules.h
+eh, nie dało rady na $NA dzisiaj	playerbot_dungeon_runs_rules.h
+nie wyszło na $NA, sorki ekipa	playerbot_dungeon_runs_rules.h
+padliśmy na $NA, następnym razem lepiej	playerbot_dungeon_runs_rules.h
 stone dagger	playerbot_economy.h,playerbot_explain_rules.h
 backup weapon	playerbot_economy.h,playerbot_explain_rules.h
 backup armor	playerbot_economy.h,playerbot_explain_rules.h
@@ -2897,11 +3066,18 @@ Wyspy na tym rdzeniu: {1}, event {2}, generacja {3}, wyspa {4}.	playerbot_goblin
 nie trwa	playerbot_goblin.h
 {1} przyjmuje zaproszenie do gildii {2}.	playerbot_guild.h
 handlarzu zbrojami	playerbot_guild_lfg.h
+handlarzu zbroją	playerbot_guild_lfg.h
 sklepie ze zbrojami	playerbot_guild_lfg.h
+handlarce różności	playerbot_guild_lfg.h
+sklepie z różnościami	playerbot_guild_lfg.h
+handlarzu bronią	playerbot_guild_lfg.h
+sklepie z bronią	playerbot_guild_lfg.h
 starszej pani	playerbot_guild_lfg.h
 starej kobiecie	playerbot_guild_lfg.h
+babci od resetów	playerbot_guild_lfg.h
 przy tobie	playerbot_guild_lfg.h,playerbot_sidekick.h
 obok ciebie	playerbot_guild_lfg.h
+koło ciebie	playerbot_guild_lfg.h
 tam gdzie stoisz	playerbot_guild_lfg.h
 w M1 przy $NPC	playerbot_guild_lfg.h
 przy $NPC w M1	playerbot_guild_lfg.h
@@ -2912,27 +3088,74 @@ na CH{1}	playerbot_guild_lfg.h
 (CH{1})	playerbot_guild_lfg.h
 dodasz mnie do gildii?	playerbot_guild_lfg.h
 przyjmiesz mnie do gildii?	playerbot_guild_lfg.h
+weźmiesz mnie do gildii?	playerbot_guild_lfg.h
 dodasz mnie?	playerbot_guild_lfg.h
 przyjmiesz mnie?	playerbot_guild_lfg.h
+jest jeszcze miejsce? chętnie dołączę	playerbot_guild_lfg.h
+mogę do ciebie do gildii?	playerbot_guild_lfg.h
+szukasz jeszcze? chętnie wbiję do gildii	playerbot_guild_lfg.h
 dodasz do gildii?	playerbot_guild_lfg.h
+mogę dołączyć?	playerbot_guild_lfg.h
 przyjmiecie mnie do gildii?	playerbot_guild_lfg.h
+chętnie dołączę do gildii, dodasz?	playerbot_guild_lfg.h
+jak co to ja się piszę, dodasz?	playerbot_guild_lfg.h
 nie mam gildii	playerbot_guild_lfg.h
 szukam gildii	playerbot_guild_lfg.h
 jestem bez gildii	playerbot_guild_lfg.h
 akurat nie mam gildii	playerbot_guild_lfg.h
+szukam jakiejś gildii	playerbot_guild_lfg.h
 moja gildia jest martwa	playerbot_guild_lfg.h
 w mojej gildii nikogo nie ma	playerbot_guild_lfg.h
 moja gildia nie gra	playerbot_guild_lfg.h
+mam słabą gildię, chcę zmienić	playerbot_guild_lfg.h
 u mnie w gildii pusto	playerbot_guild_lfg.h
+przecież nie masz gildii xd	playerbot_guild_lfg.h
+a ty masz w ogóle gildię? :D	playerbot_guild_lfg.h
+najpierw załóż gildię xd	playerbot_guild_lfg.h
+do jakiej gildii, przecież nie masz :D	playerbot_guild_lfg.h
 ale ty nie masz gildii xd	playerbot_guild_lfg.h
+czekam $WHERE, będę tam 5 minut	playerbot_guild_lfg.h
+jestem już $WHERE, zaproś mnie jak będziesz	playerbot_guild_lfg.h
+stoję $WHERE, czekam 5 min	playerbot_guild_lfg.h
+czekam na ciebie $WHERE, mam jakieś 5 minut	playerbot_guild_lfg.h
 jestem $WHERE, daj zaproszenie do gildii	playerbot_guild_lfg.h
+będę $WHERE przez 5 minut, wpadnij i zaproś	playerbot_guild_lfg.h
+czekam $WHERE. 5 minut, potem muszę lecieć	playerbot_guild_lfg.h
+już idę, poczekam $WHERE 5 minut	playerbot_guild_lfg.h
+już biegnę, będę czekał $WHERE	playerbot_guild_lfg.h
+zaraz będę $WHERE, zaproś mnie tam	playerbot_guild_lfg.h
+lecę, czekam $WHERE 5 min	playerbot_guild_lfg.h
 czekam $WHERE	playerbot_guild_lfg.h
+stoję $WHERE :)	playerbot_guild_lfg.h
+jestem $WHERE, zaproś mnie	playerbot_guild_lfg.h
+przecież już czekam $WHERE :)	playerbot_guild_lfg.h
+już tu stoję, $WHERE	playerbot_guild_lfg.h
 czekam czekam, $WHERE	playerbot_guild_lfg.h
 jestem $WHERE, daj zaproszenie	playerbot_guild_lfg.h
+jasne, powodzenia z rekrutacją	playerbot_guild_lfg.h
 dobra, nara	playerbot_guild_lfg.h
+luz, może innym razem	playerbot_guild_lfg.h
 ok, szkoda	playerbot_guild_lfg.h
 spoko, powodzenia	playerbot_guild_lfg.h
 rozumiem, nara	playerbot_guild_lfg.h
+dzięki za zaproszenie!	playerbot_guild_lfg.h
+dzięki, jestem :)	playerbot_guild_lfg.h
+super, dzięki!	playerbot_guild_lfg.h
+dzięki za gildię	playerbot_guild_lfg.h
+jestem w gildii, dzięki :)	playerbot_guild_lfg.h
+dzięx, to do zobaczenia	playerbot_guild_lfg.h
+dzięki! jakby co pisz	playerbot_guild_lfg.h
+czekałem 5 minut $WHERE, ale muszę już iść	playerbot_guild_lfg.h
+nie doczekałem się zaproszenia, lecę dalej, nie mam więcej czasu	playerbot_guild_lfg.h
+czekałem, ale nikt nie przyszedł. muszę już lecieć	playerbot_guild_lfg.h
+dobra, czekałem, ale już nie mam czasu. nara	playerbot_guild_lfg.h
+sorki, czekałem $WHERE, ale muszę już iść	playerbot_guild_lfg.h
+no nic, czekałem 5 minut. muszę lecieć, jakby co pisz	playerbot_guild_lfg.h
+czekałem i czekałem, ale muszę już iść. może innym razem	playerbot_guild_lfg.h
+nie mam już czasu czekać, lecę. jakby co pisz	playerbot_guild_lfg.h
+sorki, ktoś mnie już wziął do gildii	playerbot_guild_lfg.h
+sorry, już mam gildię, nieaktualne	playerbot_guild_lfg.h
+już jestem w innej gildii, sorki	playerbot_guild_lfg.h
 {1}Czekam na zaproszenie do gildii od {2}	playerbot_guild_lfg.h
 {1}Waiting for {2}'s guild invitation	playerbot_guild_lfg.h
 [Gildia] Zaden bot gildii nie szedl do ciebie.	playerbot_guild_orders.h
