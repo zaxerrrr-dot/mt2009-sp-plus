@@ -1,0 +1,16 @@
+{
+ "_meta": {
+  "source": "MT2009_PLUS_IS3_QUICKBUY_V1: the quick purchase and the thanks window (shop3 include/languages/pl.php mt-qb-*, thanks-for-purchase)"
+ },
+ "exact": {
+  "Dziękujemy za zakupy!": "Îți mulțumim pentru cumpărături!",
+  "Kup ponownie": "Cumpără din nou",
+  "Ten artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Vei găsi acest articol în depozitul tău de obiecte (depozitul ItemShop din joc).",
+  "Ten i %d inny artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Vei găsi acest articol și încă %d în depozitul tău de obiecte (depozitul ItemShop din joc).",
+  "Ten i %d inne artykuły znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Vei găsi acest articol și încă %d în depozitul tău de obiecte (depozitul ItemShop din joc).",
+  "Ten i %d innych artykułów znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Vei găsi acest articol și încă %d în depozitul tău de obiecte (depozitul ItemShop din joc).",
+  "Strona jest nieaktualna - odśwież ją i spróbuj jeszcze raz.": "Pagina nu mai este actuală - reîncarc-o și încearcă din nou.",
+  "Cena zmieniła się w międzyczasie - odśwież stronę i sprawdź nową cenę.": "Prețul s-a schimbat între timp - reîncarcă pagina și verifică noul preț.",
+  "Z tej oferty zostało już tylko %d szt. - wybierz mniejszą ilość.": "Din această ofertă au mai rămas doar %d buc. - alege o cantitate mai mică."
+ }
+}

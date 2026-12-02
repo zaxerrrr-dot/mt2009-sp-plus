@@ -1,0 +1,6 @@
+# MT2009_PLUS_CHARYZMA_V1 - the Charyzma / Inspiracja books' chat lines (playerbot_charyzma.cpp)
+# Polish<TAB>hu (by hand; UTF-8).
+Charyzma ma juz najwyzszy poziom (P).	A Karizmád már a legmagasabb szinten van (P).
+Inspiracja ma juz najwyzszy poziom (P).	Az Ihleted már a legmagasabb szinten van (P).
+Charyzma: poziom %s - lider odzyskuje dodatkowo %d%% bonusow rol.	Karizma: %s. szint - a vezető további %d%%-ot kap vissza a szerepbónuszokból.
+Inspiracja: poziom %s - bonus Twojej roli w grupie rosnie.	Ihlet: %s. szint - a csapatszereped bónusza nő.

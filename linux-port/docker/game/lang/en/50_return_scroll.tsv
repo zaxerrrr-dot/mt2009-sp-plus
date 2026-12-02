@@ -1,0 +1,4 @@
+# MT2009_PLUS_RETURN_SCROLL_CD_V1 - the return scrolls' pause (char_item.cpp, server-patches/returncd)
+# Polish<TAB>en (by hand; UTF-8).
+Zwoju powrotu mozesz uzyc ponownie za %d min %d s.	You can use a return scroll again in %d min %d s.
+Zwoju powrotu mozesz uzyc ponownie za %d s.	You can use a return scroll again in %d s.

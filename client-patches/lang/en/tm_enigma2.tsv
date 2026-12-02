@@ -1,0 +1,30 @@
+# MT2009_PLUS_ENIGMA_V1 (stage 2) - Świątynia Enigma: the Treasure Scroll's tooltip lines and the Enigma effects on the
+# affect bar (root/enigma.py). By hand.
+# Polish text	translation
+Miejsce nieznane - użyj zwoju, aby je odczytać.	Place unknown - use the scroll to read it.
+Niebieski zwój: większa szansa na Tajną Komnatę.	Blue scroll: a better chance of the Secret Chamber.
+Prawy klik na tej mapie wskazuje kierunek.	Right-click on this map shows the direction.
+Postęp Świątyni Enigma (C): %d/100 pkt	Enigma Temple progress (C): %d/100 pts
+Postęp Świątyni Enigma (B): %d/100 pkt	Enigma Temple progress (B): %d/100 pts
+Postęp Świątyni Enigma (A): %d/100 pkt	Enigma Temple progress (A): %d/100 pts
+Przy 100 pkt: Bonus Enigma (C) na 7 dni	At 100 pts: Enigma Bonus (C) for 7 days
+Przy 100 pkt: Bonus Enigma (B) na 7 dni	At 100 pts: Enigma Bonus (B) for 7 days
+Przy 100 pkt: Bonus Enigma (A) na 7 dni	At 100 pts: Enigma Bonus (A) for 7 days
+Bonus Enigma (C)	Enigma Bonus (C)
+Bonus Enigma (B)	Enigma Bonus (B)
+Bonus Enigma (A)	Enigma Bonus (A)
+Tajna Skrzynia Bonusu za ukończenie:	A Lush Bonus Box for completing:
+Katakumby Diabła (Azrael) albo Leże Smoka (Beran-Setaou)	Devil's Catacomb (Azrael) or the Dragon's Lair (Beran-Setaou)
+Erebu (Jotun Thrym) albo Świątynia Zodiaku	Erebu (Jotun Thrym) or the Zodiac Temple
+Świątynia Węży albo Głębie Północnego Wiatru (słabe)	Serpent Temple or Northwind Deeps (light)
+Góra Sohan	Mount Sohan
+Las Duchów Lungsam	Lungsam Ghost Forest
+Czerwony Las	Red Forest
+Kraina Gigantów	Land of Giants
+Przylądek Smoczego Ognia	Cape Dragon Fire
+Zbocze Gautama	Gautama Cliff
+Nefrytowa Zatoka	Nephrite Bay
+Gromiste Góry	Thunder Mountains
+Zaklęty Las	Enchanted Forest
+Opuszczona Twierdza	Abandoned Fortress
+Rozpadlina Dusz	Soul Gorge

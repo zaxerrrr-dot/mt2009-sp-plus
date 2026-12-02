@@ -1,0 +1,16 @@
+{
+ "_meta": {
+  "source": "MT2009_PLUS_IS3_QUICKBUY_V1: the quick purchase and the thanks window (shop3 include/languages/pl.php mt-qb-*, thanks-for-purchase)"
+ },
+ "exact": {
+  "Dziękujemy za zakupy!": "Alışverişiniz için teşekkürler!",
+  "Kup ponownie": "Tekrar satın al",
+  "Ten artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Bu ürünü eşya deponda bulabilirsin (oyundaki ItemShop deposu).",
+  "Ten i %d inny artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Bu ürünü ve %d diğer ürünü eşya deponda bulabilirsin (oyundaki ItemShop deposu).",
+  "Ten i %d inne artykuły znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Bu ürünü ve %d diğer ürünü eşya deponda bulabilirsin (oyundaki ItemShop deposu).",
+  "Ten i %d innych artykułów znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Bu ürünü ve %d diğer ürünü eşya deponda bulabilirsin (oyundaki ItemShop deposu).",
+  "Strona jest nieaktualna - odśwież ją i spróbuj jeszcze raz.": "Sayfa güncel değil - yenile ve tekrar dene.",
+  "Cena zmieniła się w międzyczasie - odśwież stronę i sprawdź nową cenę.": "Fiyat bu arada değişti - sayfayı yenile ve yeni fiyatı kontrol et.",
+  "Z tej oferty zostało już tylko %d szt. - wybierz mniejszą ilość.": "Bu tekliften yalnızca %d adet kaldı - daha küçük bir miktar seç."
+ }
+}

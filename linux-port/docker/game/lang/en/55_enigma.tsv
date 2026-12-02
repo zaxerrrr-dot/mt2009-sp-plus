@@ -1,0 +1,84 @@
+# MT2009_PLUS_ENIGMA_V1 - Świątynia Enigma (quest swiatynia_enigma): its quest window, chat and notice lines.
+# Polish<TAB>en (by hand; UTF-8). A line with %s is a format of a glued line.
+Świątynia Enigma	Enigma Temple
+Świątynia Enigma (%s)	Enigma Temple (%s)
+Opuść Świątynię Enigma	Leave Enigma Temple
+Zwój Skarbu: ten zwój nie wskazuje żadnego miejsca.	Treasure Scroll: this scroll points to no place.
+Zwój Skarbu: tu nie można go użyć.	Treasure Scroll: it cannot be used here.
+Zwój Skarbu: zwój wskazuje miejsce na mapie %s, współrzędne %s, %s.	Treasure Scroll: the scroll points to a place on %s, coordinates %s, %s.
+Zwój Skarbu: miejsce leży na północ, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the north, about %s m away (%s, %s).
+Zwój Skarbu: miejsce leży na południe, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the south, about %s m away (%s, %s).
+Zwój Skarbu: miejsce leży na zachód, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the west, about %s m away (%s, %s).
+Zwój Skarbu: miejsce leży na wschód, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the east, about %s m away (%s, %s).
+Zwój Skarbu: miejsce leży na północny zachód, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the north-west, about %s m away (%s, %s).
+Zwój Skarbu: miejsce leży na północny wschód, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the north-east, about %s m away (%s, %s).
+Zwój Skarbu: miejsce leży na południowy zachód, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the south-west, about %s m away (%s, %s).
+Zwój Skarbu: miejsce leży na południowy wschód, około %s m stąd (%s, %s).	Treasure Scroll: the place lies to the south-east, about %s m away (%s, %s).
+Świątynia Enigma jest dziś zamknięta. Wróć później.	The Enigma Temple is closed today. Come back later.
+Świątynia Enigma: ten zwój właśnie otwiera świątynię.	Enigma Temple: this scroll is opening the temple right now.
+Świątynia Enigma: zwoju może użyć tylko lider grupy.	Enigma Temple: only the group leader can use the scroll.
+Świątynia Enigma (A): potrzebny jest 1. Poziom Czempiona.	Enigma Temple (A): Champion Level 1 is required.
+Świątynia Enigma (%s): poziom od %s do %s.	Enigma Temple (%s): level %s to %s.
+Świątynia Enigma: poczekaj chwilę po handlu lub rozmowie.	Enigma Temple: wait a moment after trading or talking.
+Zwój otwiera przejście do Świątyni Enigma.	The scroll opens the way to the Enigma Temple.
+Możesz jeszcze otrzymać dzisiejszą nagrodę.	You can still receive today's reward.
+Nagroda dzienna jest niedostępna.	The daily reward is not available.
+Pozostały czas: %s godz. %s min.	Time remaining: %s h %s min.
+Członkowie grupy na tej mapie dostaną zapytanie	Group members on this map will be asked
+o wejście (30 s). Do 8 osób.	to enter (30 s). Up to 8 people.
+Zwój znika przy wejściu.	The scroll disappears on entry.
+Wejdź do świątyni	Enter the temple
+Nie teraz	Not now
+Świątynia Enigma (%s): wejść? Nagroda dnia: tak	Enigma Temple (%s): enter? Daily reward: yes
+Świątynia Enigma (%s): wejść? Nagroda dnia: nie	Enigma Temple (%s): enter? Daily reward: no
+Świątynia Enigma: zwoju już nie ma w ekwipunku.	Enigma Temple: the scroll is no longer in your inventory.
+Świątynia Enigma: nie wchodzi %s (inna mapa).	Enigma Temple: %s does not enter (another map).
+Świątynia Enigma: nie wchodzi %s (poziom).	Enigma Temple: %s does not enter (level).
+Świątynia Enigma: nie wchodzi %s (zajęty).	Enigma Temple: %s does not enter (busy).
+Świątynia Enigma: nie wchodzi %s (limit 8 osób).	Enigma Temple: %s does not enter (8 people at most).
+Świątynia Enigma: nie wchodzi %s (brak odpowiedzi).	Enigma Temple: %s does not enter (no answer).
+Świątynia Enigma: nie wchodzi %s (odmowa).	Enigma Temple: %s does not enter (declined).
+Świątynia Enigma nie przyjmie was teraz. Spróbuj za chwilę.	The Enigma Temple will not let you in now. Try again in a moment.
+Świątynia Enigma: to wejście już wygasło.	Enigma Temple: this entry has already expired.
+Świątynia Enigma: ta wyprawa już się skończyła albo nie jesteś jej członkiem.	Enigma Temple: this run is already over or you are not part of it.
+Świątynia Enigma (%s): walka rozpocznie się najwcześniej za %s s.	Enigma Temple (%s): the fight can start in %s s at the earliest.
+Świątynia Enigma: walka rozpocznie się najwcześniej za %s s.	Enigma Temple: the fight can start in %s s at the earliest.
+Świątynia Enigma (%s): możesz rozpocząć walkę.	Enigma Temple (%s): you can start the fight.
+Świątynia Enigma: dzisiejszą nagrodę już odebrałeś.	Enigma Temple: you have already received today's reward.
+Świątynia Enigma: dzisiejszą nagrodę już odebrałeś. Pozostały czas: %s godz. %s min.	Enigma Temple: you have already received today's reward. Time remaining: %s h %s min.
+Świątynia Enigma: walkę rozpoczyna lider grupy.	Enigma Temple: the group leader starts the fight.
+Świątynia Enigma: pokonaj wszystkie potwory w tej części świątyni.	Enigma Temple: defeat all monsters in this part of the temple.
+Świątynia Enigma: pokonaj Charona (Enigma) i jego obstawę.	Enigma Temple: defeat Charon (Enigma) and his escort.
+Świątynia Enigma: zniszcz Metin Enigma.	Enigma Temple: destroy the Enigma Metin.
+Świątynia Enigma: walka nie została rozpoczęta - świątynia was wypędza.	Enigma Temple: the fight was not started - the temple casts you out.
+Świątynia Enigma: możesz rozpocząć walkę (lider, Świątynia Enigma - start). Masz 4 minuty.	Enigma Temple: you can start the fight (leader, Enigma Temple - start). You have 4 minutes.
+Świątynia Enigma: czas minął - świątynia was wypędza.	Enigma Temple: time is up - the temple casts you out.
+Świątynia Enigma: pozostało %s min.	Enigma Temple: %s min left.
+Świątynia Enigma: lider grupy może wybrać portal do kolejnej sali.	Enigma Temple: the group leader may choose a portal to the next hall.
+Świątynia Enigma: to był prawdziwy Metin Enigma!	Enigma Temple: that was the real Enigma Metin!
+Świątynia Enigma: fałszywy kamień! Uciekajcie przed wybuchem.	Enigma Temple: a false stone! Run from the explosion.
+Świątynia Enigma: portal wybiera lider grupy.	Enigma Temple: the group leader chooses the portal.
+Świątynia Enigma: pokonuj przeciwników, aż pojawi się Generał Enigma.	Enigma Temple: keep defeating enemies until the Enigma General appears.
+Świątynia Enigma: odszukaj prawdziwy Metin Enigma. Zniszczenie fałszywego kamienia wywoła eksplozję.	Enigma Temple: find the real Enigma Metin. Destroying a false stone causes an explosion.
+Świątynia Enigma: fala %s.	Enigma Temple: wave %s.
+Świątynia Enigma: pojawił się Generał Enigma!	Enigma Temple: the Enigma General has appeared!
+Świątynia Enigma: Generał się nie pojawił. Wybierz portal, aby ponowić próbę.	Enigma Temple: the General did not appear. Choose a portal to try again.
+Świątynia Enigma: zniszcz Nagrodę Enigma, a następnie wybierz jeden z czterech portali.	Enigma Temple: destroy the Enigma Reward, then choose one of the four portals.
+Świątynia Enigma: wybierzcie jeden z czterech portali - tylko jeden prowadzi do Tajnej Komnaty.	Enigma Temple: choose one of the four portals - only one leads to the Secret Chamber.
+Świątynia Enigma: %s czeka w Magazynie ItemShopu.	Enigma Temple: %s is waiting in the ItemShop storage.
+Świątynia Enigma: Bonus Enigma (%s) jest aktywny - postęp tego stopnia nie rośnie.	Enigma Temple: Enigma Bonus (%s) is active - this tier's progress does not grow.
+Świątynia Enigma: postęp (%s) osiągnął 100 punktów - Bonus Enigma (%s) na 7 dni!	Enigma Temple: progress (%s) reached 100 points - Enigma Bonus (%s) for 7 days!
+Świątynia Enigma: postęp (%s): %s/100 punktów (ważny 24 godz.).	Enigma Temple: progress (%s): %s/100 points (valid for 24 h).
+Bonus Enigma (%s): %s czeka w Magazynie ItemShopu.	Enigma Bonus (%s): %s is waiting in the ItemShop storage.
+Świątynia Enigma: ta wyprawa już się skończyła.	Enigma Temple: this run is already over.
+Twoja grupa wciąż jest w Świątyni Enigma.	Your group is still in the Enigma Temple.
+Wróć do świątyni	Return to the temple
+Nie wracam	Do not return
+Świątynia Enigma: ten portal prowadzi na zewnątrz. Za 5 s opuszczacie świątynię.	Enigma Temple: this portal leads outside. You leave the temple in 5 s.
+Świątynia Enigma: Tajna Komnata! Masz 3 minuty na zniszczenie jak największej liczby skrzyń.	Enigma Temple: the Secret Chamber! You have 3 minutes to destroy as many chests as you can.
+Świątynia Enigma: czas Tajnej Komnaty minął.	Enigma Temple: the Secret Chamber's time is up.
+Chcesz opuścić Świątynię Enigma?	Do you want to leave the Enigma Temple?
+Twoja grupa zostaje w środku.	Your group stays inside.
+Wyjdź ze świątyni	Leave the temple
+Zostań w środku	Stay inside
+Świątynia Enigma: zbyt długo leżałeś martwy - wypadasz ze świątyni.	Enigma Temple: you lay dead too long - you are out of the temple.

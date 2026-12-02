@@ -1,0 +1,16 @@
+{
+ "_meta": {
+  "source": "MT2009_PLUS_IS3_QUICKBUY_V1: the quick purchase and the thanks window (shop3 include/languages/pl.php mt-qb-*, thanks-for-purchase)"
+ },
+ "exact": {
+  "Dziękujemy za zakupy!": "Ευχαριστούμε για τις αγορές σας!",
+  "Kup ponownie": "Αγορά ξανά",
+  "Ten artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Θα βρείτε αυτό το αντικείμενο στην αποθήκη αντικειμένων σας (αποθήκη ItemShop στο παιχνίδι).",
+  "Ten i %d inny artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Θα βρείτε αυτό και %d ακόμη αντικείμενο στην αποθήκη αντικειμένων σας (αποθήκη ItemShop στο παιχνίδι).",
+  "Ten i %d inne artykuły znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Θα βρείτε αυτό και %d ακόμη αντικείμενα στην αποθήκη αντικειμένων σας (αποθήκη ItemShop στο παιχνίδι).",
+  "Ten i %d innych artykułów znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Θα βρείτε αυτό και %d ακόμη αντικείμενα στην αποθήκη αντικειμένων σας (αποθήκη ItemShop στο παιχνίδι).",
+  "Strona jest nieaktualna - odśwież ją i spróbuj jeszcze raz.": "Η σελίδα δεν είναι ενημερωμένη - ανανεώστε την και δοκιμάστε ξανά.",
+  "Cena zmieniła się w międzyczasie - odśwież stronę i sprawdź nową cenę.": "Η τιμή άλλαξε στο μεταξύ - ανανεώστε τη σελίδα και ελέγξτε τη νέα τιμή.",
+  "Z tej oferty zostało już tylko %d szt. - wybierz mniejszą ilość.": "Από αυτή την προσφορά απομένουν μόνο %d τεμ. - επιλέξτε μικρότερη ποσότητα."
+ }
+}

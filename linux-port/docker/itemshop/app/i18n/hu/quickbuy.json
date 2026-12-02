@@ -1,0 +1,16 @@
+{
+ "_meta": {
+  "source": "MT2009_PLUS_IS3_QUICKBUY_V1: the quick purchase and the thanks window (shop3 include/languages/pl.php mt-qb-*, thanks-for-purchase)"
+ },
+ "exact": {
+  "Dziękujemy za zakupy!": "Köszönjük a vásárlást!",
+  "Kup ponownie": "Vásárlás újra",
+  "Ten artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Ezt a tárgyat a tárgyraktáradban találod (az ItemShop raktára a játékban).",
+  "Ten i %d inny artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Ezt és még %d tárgyat a tárgyraktáradban találod (az ItemShop raktára a játékban).",
+  "Ten i %d inne artykuły znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Ezt és még %d tárgyat a tárgyraktáradban találod (az ItemShop raktára a játékban).",
+  "Ten i %d innych artykułów znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Ezt és még %d tárgyat a tárgyraktáradban találod (az ItemShop raktára a játékban).",
+  "Strona jest nieaktualna - odśwież ją i spróbuj jeszcze raz.": "Az oldal elavult - frissítsd, és próbáld újra.",
+  "Cena zmieniła się w międzyczasie - odśwież stronę i sprawdź nową cenę.": "Az ár időközben megváltozott - frissítsd az oldalt, és nézd meg az új árat.",
+  "Z tej oferty zostało już tylko %d szt. - wybierz mniejszą ilość.": "Ebből az ajánlatból már csak %d db maradt - válassz kisebb mennyiséget."
+ }
+}

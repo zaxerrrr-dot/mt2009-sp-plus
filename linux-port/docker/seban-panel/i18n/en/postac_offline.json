@@ -1,0 +1,42 @@
+{
+"_comment": "MT2009_PLUS_PANEL_YOHARA_MERGE_V1: offline delivery, shop slots, speed duration (postac_offline.py, templates/partials/player_offline_actions.html)",
+"exact": {
+"🏪 Sloty sklepu offline": "🏪 Offline shop slots",
+"Sloty sklepu offline": "Offline shop slots",
+"Postać w grze dostaje zmianę od razu. Gdy jest poza grą, zmiana zapisuje się na koncie i działa od następnego logowania.": "A character in game gets the change at once. When it is out of the game, the change is written to the account and works from the next login.",
+"Odblokowane rzędy sklepu": "Unlocked shop rows",
+"Ustaw sloty sklepu": "Set shop slots",
+"🏃 Szybkość biegu": "🏃 Running speed",
+"Szybkość biegu": "Running speed",
+"Działa tylko, gdy postać jest w grze – poza grą nic się nie zmienia.": "Works only while the character is in game – out of the game nothing changes.",
+"Premia do szybkości": "Speed bonus",
+"O ile szybciej postać biega. „Normalna” zdejmuje premię. Dozwolone: 0, 30, 60 albo 100%.": "How much faster the character runs. \"Normal\" takes the bonus off. Allowed: 0, 30, 60 or 100%.",
+"Normalna (bez premii)": "Normal (no bonus)",
+"Na jak długo": "For how long",
+"Po tym czasie premia sama znika. 30 dni to praktycznie „na stałe” – do zdjęcia wybierz „Normalna”.": "After this time the bonus goes away by itself. 30 days is practically \"permanent\" – pick \"Normal\" to take it off.",
+"1 godzina": "1 hour",
+"30 dni": "30 days",
+"Ustaw szybkość": "Set speed",
+"Ekwipunek jest pełny — poproś gracza o zwolnienie miejsca. 🎒 (Jeśli serwer ma więcej stron ekwipunku, podnieś M2_INVENTORY_SLOTS w .env.)": "The inventory is full — ask the player to free up some space. 🎒 (If the server has more inventory pages, raise M2_INVENTORY_SLOTS in .env.)",
+"Powiększenie sklepu: dozwolone 0-4.": "Shop size: 0-4 allowed.",
+"Wygląda na to, że nie wpisano wartości — spróbujesz jeszcze raz? 🙂": "Looks like you forgot to enter a value — could you try again? 🙂",
+"Wystąpił nieoczekiwany problem. Spróbuj ponownie; jeśli się powtarza, powiedz osobie, która postawiła serwer. 🙏": "An unexpected problem occurred. Try again; if it keeps happening, tell the person who set up the server. 🙏",
+"Nie ma takiej postaci.": "There is no such character."
+},
+"patterns": {
+"Prawa połowa sklepu offline ma 4 zablokowane rzędy po 5 miejsc (te same, które odblokowuje przedmiot z gry). Wybierz, ile z nich ma być otwartych: od 0 (żaden) do 4 (wszystkie). Teraz: {0}/4 odblokowanych rzędów.": "The right half of the offline shop has 4 locked rows of 5 slots (the ones the in-game item unlocks). Choose how many of them are open: from 0 (none) to 4 (all). Now: {0}/4 rows unlocked.",
+"{0}/4 rzędów ({1} miejsc)": "{0}/4 rows ({1} slots)",
+"Teraz: {0}/4 odblokowanych rzędów": "Now: {0}/4 rows unlocked",
+"Podaj ilość od 1 do {0} — gra nie zmieści więcej w jednym stosie. 🙂": "Please enter a quantity between 1 and {0} — the game can't store more than that in one stack. 🙂",
+"Najwyższy poziom na tym serwerze to {0}, więc nic nie zmieniono. Podnieś M2_MAX_LEVEL w .env i zrestartuj, aby pójść wyżej — sama gra kończy się na 120.": "This server's highest level is {0}, so nothing was changed. Raise M2_MAX_LEVEL in .env and restart to go higher — the game itself stops at 120.",
+"🙂 {0} nie jest teraz w grze, a ta akcja działa tylko, gdy gracz jest online. Nic nie zmieniono — poproś o zalogowanie i spróbuj ponownie.": "🙂 {0} isn't in game right now, and this action only works while they're online. Nothing was changed — ask them to log in and try again.",
+"⏳ Pomocnik w grze nie odpowiedział, więc nie udało się dostarczyć tej akcji graczowi {0}. Nic nie zmieniono — sprawdź, czy serwer gry działa, i spróbuj za chwilę.": "⏳ The in-game helper didn't answer, so this action couldn't be delivered to {0}. Nothing was changed — check that the game server is running and try again in a moment.",
+"⛔ Nic w grze nie odpowiedziało, więc {0} nie został przeniesiony i nic nie zmieniono. Teleport i szybkość biegu działają tylko na zalogowanej postaci, na serwerze z uruchomionym pomocnikiem w grze.": "⛔ Nothing in the game answered, so {0} was not moved and nothing was changed. Teleport and running speed only work on a character who is logged in, on a server whose in-game helper is running.",
+"✅ Gotowe! Akcja została natychmiast zastosowana dla gracza {0}.": "✅ Done! The action was applied instantly for {0}.",
+"✅ Zapisano na koncie gracza {0} — pojawi się przy następnym zalogowaniu.": "✅ Written to {0}'s account — it appears the next time they log in.",
+"✅ {0} nie był teraz w grze — zapisano na koncie i będzie gotowe po zalogowaniu! 🎉": "✅ {0} wasn't in game right now — it was applied to their account and will be ready when they log in! 🎉",
+"✅ W samą porę! {0} odebrał to w grze, gdy czekaliśmy, więc zastosowano tam — nie dwa razy. 🎉": "✅ Just in time! {0} picked it up in game while we were waiting, so it was applied there — not twice. 🎉",
+"ℹ️ Pomocnik w grze przejął to, gdy czekaliśmy (stan: {0}), więc nic nie zastosowano dwa razy. Sprawdź gracza {1} i w razie potrzeby spróbuj ponownie.": "ℹ️ The in-game helper took this over while we were waiting (status: {0}), so nothing was applied twice. Please check {1} and try again if needed.",
+"Coś poszło nie tak ({0}), ale bez obaw — po prostu spróbuj ponownie.": "Something went wrong ({0}), but no worries — you can just try again."
+}
+}

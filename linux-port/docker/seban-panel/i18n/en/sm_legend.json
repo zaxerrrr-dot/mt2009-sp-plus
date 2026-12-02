@@ -1,0 +1,33 @@
+{
+"_comment": "MT2009_PLUS_BOT_LEGEND_SM_V1: Smocze Monety - nadawanie, the bots' Legends section (sm_grants.py, templates/sm_grants.html)",
+"exact": {
+"👑 Legendy botów – start i mnożnik": "👑 Bot Legends – start bonus and multiplier",
+"Legendy botów – start i mnożnik": "Bot Legends – start bonus and multiplier",
+"Dotyczy botów z rangą Chodząca Legenda i Czempion Królestwa (Czempion też jest Legendą; „Wyróżniający się” i „Specjalny” – nie). Każda Legenda dostaje jednorazowo SM na start (raz na bota – utrata i ponowne zdobycie rangi nie wypłaca drugi raz; Legendy, które już są na serwerze, dostają je przy pierwszym uruchomieniu workera). Każda okresowa wypłata z pakietów botów (dzień / tydzień / miesiąc) dla konta z Legendą jest mnożona. Działa tylko przy włączonym nadawaniu SM i włączonym Systemie Legend.": "Applies to bots ranked Walking Legend and Kingdom Champion (a Champion is a Legend too; Distinguished and Special are not). Every Legend gets a one-time start bonus in DC (once per bot – losing and regaining the rank does not pay again; Legends already on the server get it at the worker's first run). Every periodic payment of the bot packages (day / week / month) to an account with a Legend is multiplied. Works only while DC granting and the Legend System are on.",
+"Legendy teraz": "Legends now",
+"aktywne": "active",
+"wyłączone": "off",
+"System Legend wyłączony": "Legend System off",
+"Start wypłacony": "Start bonus paid",
+"Start czeka": "Start bonus due",
+"Premia dla Legend włączona": "Legend bonus on",
+"SM na start (jednorazowo, 0 = bez)": "Start DC (one-time, 0 = none)",
+"Mnożnik wypłat okresowych (1 = bez)": "Periodic payment multiplier (1 = none)",
+"Flagi zdarzeń:": "Event flags:",
+"Wypłaty startowe: tabela": "Start payments: table",
+"; okresowe z mnożnikiem:": "; multiplied periodic payments:",
+"(kolumna": "(column",
+"Nie udało się odczytać Legend.": "Could not read the Legends.",
+"Start Legendy (SM)": "Legend start (DC)",
+"Mnożnik Legendy": "Legend multiplier",
+"Mnożnik Legendy: co najmniej 1.": "Legend multiplier: at least 1."
+},
+"patterns": {
+"{0} SM razem": "{0} DC in total",
+"Okresowe ×{0} – 30 dni": "Periodic ×{0} – 30 days",
+"Domyślnie: {0} SM na start i ×{1}.": "Default: {0} DC at start and ×{1}.",
+"Legendy: włączone – start {0} SM, okresowe ×{1}.": "Legends: on – start {0} DC, periodic ×{1}.",
+"Legendy: wyłączone – start {0} SM, okresowe ×{1}.": "Legends: off – start {0} DC, periodic ×{1}.",
+"{0} · Legenda ×{1}": "{0} · Legend ×{1}"
+}
+}

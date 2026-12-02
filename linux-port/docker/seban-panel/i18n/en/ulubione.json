@@ -1,0 +1,39 @@
+{
+"_comment": "MT2009_PLUS_PANEL_FAVORITES_V1: the favourites / quick access (ulubione.py, templates/ulubione.html, static/favorites.js, the menu block and the start page)",
+"exact": {
+"Ulubione": "Favourites",
+"★ Ulubione": "★ Favourites",
+"Ulubione – szybki dostęp": "Favourites – quick access",
+"strony i opcje oznaczone gwiazdką: kolejność, nazwy, usuwanie": "pages and options marked with a star: order, names, removal",
+"Kliknij ☆ przy stronie albo opcji, a pojawi się tutaj.": "Click ☆ at a page or option and it appears here.",
+"Ustaw kolejność ›": "Set the order ›",
+"kolejność i nazwy ›": "order and names ›",
+"Dodaj tę stronę do ulubionych": "Add this page to favourites",
+"Usuń tę stronę z ulubionych": "Remove this page from favourites",
+"Dodaj do ulubionych": "Add to favourites",
+"Usuń z ulubionych": "Remove from favourites",
+"Kliknij ☆ przy kafelku poniżej, przy pozycji w menu albo przy tytule dowolnej strony – najczęściej używane funkcje będą tutaj i na górze menu.": "Click ☆ on a tile below, at a menu entry or at any page's title - the functions you use most will be here and at the top of the menu.",
+"Strony i opcje panelu, które oznaczysz gwiazdką ☆ (przy tytule strony, w menu, na kafelkach, w „Wszystkie opcje” i w wynikach wyszukiwania). Są na górze menu i na stronie Start, w kolejności ustawionej tutaj.": "The panel's pages and options you mark with a star ☆ (at a page's title, in the menu, on tiles, in \"All options\" and in search results). They are at the top of the menu and on the Start page, in the order set here.",
+"Przeciągnij za ⠿ albo użyj strzałek. Nazwa zmienia tylko to, jak pozycja wygląda w ulubionych.": "Drag by ⠿ or use the arrows. The name changes only how the entry looks in the favourites.",
+"Wyżej": "Up",
+"Niżej": "Down",
+"Na samą górę": "To the top",
+"Zmień nazwę": "Rename",
+"Zapisz kolejność": "Save the order",
+"Wyczyść listę": "Clear the list",
+"Usunąć wszystkie ulubione?": "Remove all favourites?",
+"Nie masz jeszcze ulubionych. Kliknij ☆ przy tytule dowolnej strony (u góry, obok wyszukiwarki), przy pozycji w menu, na kafelku albo przy wyniku wyszukiwania.": "You have no favourites yet. Click ☆ at any page's title (at the top, next to the search), at a menu entry, on a tile or at a search result.",
+"Nie udało się zapisać ulubionych – odśwież stronę i spróbuj jeszcze raz.": "Could not save the favourites - refresh the page and try again.",
+"Usunięto z ulubionych.": "Removed from favourites.",
+"Zmieniono nazwę.": "Renamed.",
+"Wpisz nazwę.": "Enter a name.",
+"Lista ulubionych jest pusta.": "The favourites list is empty.",
+"Nazwa": "Name",
+"Usuń": "Remove"
+},
+"patterns": {
+"Dodano do ulubionych: {0}": "Added to favourites: {0}",
+"Usunięto z ulubionych: {0}": "Removed from favourites: {0}",
+"Ulubione – szybki dostęp · {0}": "Favourites – quick access · {0}"
+}
+}

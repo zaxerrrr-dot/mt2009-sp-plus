@@ -1,0 +1,16 @@
+{
+ "_meta": {
+  "source": "MT2009_PLUS_IS3_QUICKBUY_V1: the quick purchase and the thanks window (shop3 include/languages/pl.php mt-qb-*, thanks-for-purchase)"
+ },
+ "exact": {
+  "Dziękujemy za zakupy!": "شكرًا لتسوقك!",
+  "Kup ponownie": "اشترِ مرة أخرى",
+  "Ten artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "ستجد هذا العنصر في مخزن العناصر الخاص بك (مخزن ItemShop في اللعبة).",
+  "Ten i %d inny artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "ستجد هذا العنصر و%d عنصرًا آخر في مخزن العناصر الخاص بك (مخزن ItemShop في اللعبة).",
+  "Ten i %d inne artykuły znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "ستجد هذا العنصر و%d عناصر أخرى في مخزن العناصر الخاص بك (مخزن ItemShop في اللعبة).",
+  "Ten i %d innych artykułów znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "ستجد هذا العنصر و%d عنصرًا آخر في مخزن العناصر الخاص بك (مخزن ItemShop في اللعبة).",
+  "Strona jest nieaktualna - odśwież ją i spróbuj jeszcze raz.": "الصفحة قديمة - حدّثها وحاول مرة أخرى.",
+  "Cena zmieniła się w międzyczasie - odśwież stronę i sprawdź nową cenę.": "تغيّر السعر في هذه الأثناء - حدّث الصفحة وتحقق من السعر الجديد.",
+  "Z tej oferty zostało już tylko %d szt. - wybierz mniejszą ilość.": "تبقّى %d فقط من هذا العرض - اختر كمية أقل."
+ }
+}

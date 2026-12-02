@@ -1,0 +1,16 @@
+{
+ "_meta": {
+  "source": "MT2009_PLUS_IS3_QUICKBUY_V1: the quick purchase and the thanks window (shop3 include/languages/pl.php mt-qb-*, thanks-for-purchase)"
+ },
+ "exact": {
+  "Dziękujemy za zakupy!": "¡Gracias por tu compra!",
+  "Kup ponownie": "Comprar de nuevo",
+  "Ten artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Encontrarás este artículo en tu almacén de objetos (el almacén del ItemShop en el juego).",
+  "Ten i %d inny artykuł znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Encontrarás este y %d artículo más en tu almacén de objetos (el almacén del ItemShop en el juego).",
+  "Ten i %d inne artykuły znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Encontrarás este y %d artículos más en tu almacén de objetos (el almacén del ItemShop en el juego).",
+  "Ten i %d innych artykułów znajdziesz w swoim magazynie z przedmiotami (magazyn ItemShopu w grze).": "Encontrarás este y %d artículos más en tu almacén de objetos (el almacén del ItemShop en el juego).",
+  "Strona jest nieaktualna - odśwież ją i spróbuj jeszcze raz.": "La página está desactualizada: actualízala e inténtalo de nuevo.",
+  "Cena zmieniła się w międzyczasie - odśwież stronę i sprawdź nową cenę.": "El precio ha cambiado mientras tanto: actualiza la página y comprueba el nuevo precio.",
+  "Z tej oferty zostało już tylko %d szt. - wybierz mniejszą ilość.": "Solo quedan %d unidades de esta oferta: elige una cantidad menor."
+ }
+}

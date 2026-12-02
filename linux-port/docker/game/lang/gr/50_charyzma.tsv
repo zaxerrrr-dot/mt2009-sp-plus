@@ -1,0 +1,6 @@
+# MT2009_PLUS_CHARYZMA_V1 - the Charyzma / Inspiracja books' chat lines (playerbot_charyzma.cpp)
+# Polish<TAB>gr (by hand; UTF-8).
+Charyzma ma juz najwyzszy poziom (P).	Το Χάρισμά σου έχει ήδη το ανώτατο επίπεδο (P).
+Inspiracja ma juz najwyzszy poziom (P).	Η Έμπνευσή σου έχει ήδη το ανώτατο επίπεδο (P).
+Charyzma: poziom %s - lider odzyskuje dodatkowo %d%% bonusow rol.	Χάρισμα: επίπεδο %s - ο αρχηγός παίρνει πίσω επιπλέον %d%% των μπόνους ρόλων.
+Inspiracja: poziom %s - bonus Twojej roli w grupie rosnie.	Έμπνευση: επίπεδο %s - το μπόνους του ρόλου σου στην ομάδα αυξάνεται.
