@@ -17,9 +17,9 @@ Rules:
    Do not merge or reorder lines; a sentence cut in the middle stays cut in the same place as well as the language
    allows.
 3. Game terms: item and monster names - use the official names from the glossary
-   `/opt/metin2/git/wt-y-tr-quest/tools/i18n/handoff/glossary_hu.tsv`
+   `/opt/metin2/git/wt-n-i18n/tools/i18n/handoff/glossary_hu.tsv`
    (Polish<TAB>English<TAB>Hungarian<TAB>kind; grep it by the Polish or the English name). The official phrasing of the
-   stock game in this language: `/opt/metin2/git/wt-y-tr-quest/linux-port/docker/game/lang/hu/10_quest_stock.tsv`
+   stock game in this language: `/opt/metin2/git/wt-n-i18n/linux-port/docker/game/lang/hu/10_quest_stock.tsv`
    (Polish<TAB>Hungarian) - grep it for a term (e.g. Yang, EXP, Dragon Coins, Metin Stone, Spirit Stone, Blessing Scroll,
    dungeon, Biologist, Blacksmith) to use the game's usual word in this language. Proper names (NPCs, places like
    Yohara, Seon-Hae, Chaegirab, Jaharr, Enasir, Balathor, Sung Mahi) stay as they are.
@@ -33,5 +33,5 @@ Rules:
 
 Write the output with the Write tool to the path given in your task (if you write it in several pieces, write
 separate files and join them with `cat` into the output path). Then run
-`python3 /opt/metin2/git/wt-y-tr-quest/tools/i18n/handoff/check_tr2.py <input> <output> cp1250`
+`python3 /opt/metin2/git/wt-n-i18n/tools/i18n/handoff/check_tr2.py <input> <output> cp1250`
 and fix every problem it lists until it reports 0 problems. Report only "done N lines".

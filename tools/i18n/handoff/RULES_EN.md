@@ -16,9 +16,9 @@ Rules:
    input). Do not merge or reorder lines; a sentence cut in the middle stays cut in the same place as well as English
    allows.
 3. Game terms: item and monster names - use the official English from the glossary
-   `/opt/metin2/git/wt-y-tr-quest/tools/i18n/handoff/glossary_en.tsv` (Polish<TAB>English<TAB>...;
+   `/opt/metin2/git/wt-n-i18n/tools/i18n/handoff/glossary_en.tsv` (Polish<TAB>English<TAB>...;
    grep it, e.g. `grep -i "^Kamień Duszy" glossary_en.tsv`). Official phrasing of the stock game:
-   `/opt/metin2/git/wt-y-tr-quest/linux-port/docker/game/lang/en/10_quest_stock.tsv` (Polish<TAB>English). Usual terms:
+   `/opt/metin2/git/wt-n-i18n/linux-port/docker/game/lang/en/10_quest_stock.tsv` (Polish<TAB>English). Usual terms:
    Yang = Yang, PD / Pkt. Doś. = EXP, Smocze Monety = Dragon Coins, Smocze Znaki = Dragon Marks, Kamień Metin = Metin Stone,
    Kamień Duszy = Spirit Stone, Zwój Błogosławieństwa = Blessing Scroll, Magiczny Kamień / Kamień Magii = Magic Stone,
    lochy / loch = dungeon, Poziom Czempiona = Champion Level, Sung Ma = Sung Ma, Gaya = Gaya, Szarfa = Shoulder Sash,
