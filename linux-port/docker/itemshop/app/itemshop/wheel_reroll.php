@@ -4,6 +4,9 @@
 	// 1 i 9) tak samo jak pages/wheel.php przy pelnym wejsciu na strone, ale
 	// bez przeladowania calej strony - wywolywane po zamknieciu okienka z
 	// wygrana, zeby tylko ikony na kole sie podmienily.
+	// MT2009_PLUS_WEB_I18N_V1: the answer's texts in the visitor's language (m2i18n.php)
+	require_once(__DIR__ . "/m2i18n.php");
+	ob_start('m2i18n_output');
 	session_start();
 	require("../user/config.php");
 	header('Content-Type: application/json; charset=utf-8');

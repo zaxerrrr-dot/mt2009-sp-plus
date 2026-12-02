@@ -515,6 +515,13 @@ def IsDefault(action):
 
 def DecorateLabel(label, action):
 	"""A tooltip's text with the action's current key: "Kosz (J)"."""
+	# MT2009_PLUS_TL_FIX_20261120_V1: the label in the client's language first - the whole "Label (K)" is no text of
+	# the language tables (the side bar's tooltips stayed Polish under another language).
+	try:
+		import mt2009lang
+		label = mt2009lang.Translate(label)
+	except Exception:
+		pass
 	text = GetText(action)
 	if not text:
 		return label

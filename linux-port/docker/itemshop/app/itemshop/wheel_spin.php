@@ -7,6 +7,9 @@
 	// Jedno zakrecenie: 10 SM (cash) -> losowanie wazone z itemshop.wheel_prizes
 	// (level=1) -> ta sama sciezka dostawy co zwykly zakup (player.item_award)
 	// + log do wheel_spin_log.
+	// MT2009_PLUS_WEB_I18N_V1: the answer's texts in the visitor's language (m2i18n.php)
+	require_once(__DIR__ . "/m2i18n.php");
+	ob_start('m2i18n_output');
 	session_start();
 	require("../user/config.php");
 	header('Content-Type: application/json; charset=utf-8');

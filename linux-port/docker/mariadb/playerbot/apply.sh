@@ -3936,6 +3936,18 @@ if ! db -e "REPLACE INTO player.quest (dwPID, szName, szState, lValue) VALUES (0
     fail_step "bonus mode: could not write m2_bonus_global" >&2
 fi
 
+# MT2009_PLUS_LANGUAGE_V1 (the owner, 5 November 2026: the game in other languages): language.sql - player.player.language
+# (and player_deleted's), VARCHAR(4) NULL: the language each player chose with the client's "/lang <code>", NULL = the
+# server's default (M2_DEFAULT_LANGUAGE, MT2009_PLUS_LANGUAGE_DEFAULT_V1; the first version's NOT NULL 'pl' is turned
+# into NULL once) (server-patches/language, mt2009_language.cpp). Idempotent (ADD COLUMN IF NOT EXISTS); before the cores.
+if [ -s /opt/playerbot/language.sql ]; then
+    if db < /opt/playerbot/language.sql; then
+        echo "[playerbot-migrate] languages: language.sql applied"
+    else
+        fail_step "languages: language.sql failed (MT2009_PLUS_LANGUAGE_V1)" >&2
+    fi
+fi
+
 # MT2009_PLUS_FRESH_INSTALL_FIX_V1: every row this script makes as a copy of another
 # (CREATE TEMPORARY TABLE ... AS SELECT * FROM world.<item|mob>_proto WHERE vnum = <source>, then
 # SET vnum = <copy>) has to be there now. A copy whose source did not exist yet adds nothing and

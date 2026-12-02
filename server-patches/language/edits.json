@@ -1,0 +1,92 @@
+[
+ {
+  "file": "char.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_V1 (include)",
+  "old": "#include \"char.h\"\n",
+  "new": "#include \"char.h\"\n#include \"mt2009_language.h\" // MT2009_PLUS_LANGUAGE_V1 (include): the reader's language (mt2009_language.cpp)\n"
+ },
+ {
+  "file": "char.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_V1 (chat)",
+  "old": "void CHARACTER::ChatPacket(BYTE type, const char * format, ...)\n{\n\tLPDESC d = GetDesc();\n\n\tif (!d || !format)\n\t\treturn;\n\n\tchar chatbuf[CHAT_MAX_LEN + 1];\n\tva_list args;\n\n\tva_start(args, format);\n\tint len = vsnprintf(chatbuf, sizeof(chatbuf), format, args);\n\tva_end(args);\n",
+  "new": "void CHARACTER::ChatPacket(BYTE type, const char * format, ...)\n{\n\tLPDESC d = GetDesc();\n\n\tif (!d || !format)\n\t\treturn;\n\n\tchar chatbuf[CHAT_MAX_LEN + 1];\n\tva_list args;\n\n\t// MT2009_PLUS_LANGUAGE_V1 (chat): a line in the reader's language - the Polish format's translation (the same conversions), else\n\t// the whole line looked up (a notice, a quest's syschat); never the client's commands, never players' chat.\n\tconst char* langFormat = Mt2009LanguageChatFormat(this, type, format);\n\tva_start(args, format);\n\tint len = vsnprintf(chatbuf, sizeof(chatbuf), langFormat, args);\n\tva_end(args);\n\tlen = Mt2009LanguageChatResult(this, type, langFormat != format, chatbuf, sizeof(chatbuf), len);\n"
+ },
+ {
+  "file": "input_login.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_V1 (enter)",
+  "old": "\td->SetPhase(PHASE_GAME);\n\n\tif (ch->HasPlayerData())\n",
+  "new": "\td->SetPhase(PHASE_GAME);\n\t{ void Mt2009LanguageOnEnterGame(LPCHARACTER); Mt2009LanguageOnEnterGame(ch); } // MT2009_PLUS_LANGUAGE_V1 (enter): player.language,\n\t// before the login quests run (mt2009_language.cpp)\n\n\tif (ch->HasPlayerData())\n"
+ },
+ {
+  "file": "questlua.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_V1 (lua)",
+  "old": "\t\tRegisterCommandFunctionTable();\n",
+  "new": "\t\tRegisterCommandFunctionTable();\n\t\t// MT2009_PLUS_LANGUAGE_V1 (lua): pc.get_language / set_language, mt2009_tr, mt2009_item_name, mt2009_mob_name, mt2009_languages\n\t\t// (mt2009_language.cpp, defined in namespace quest).\n\t\t{ void RegisterMt2009LanguageFunctions(); RegisterMt2009LanguageFunctions(); }\n"
+ },
+ {
+  "file": "questlua.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_V1 (lua load)",
+  "old": "\t\t// END_OF_LUA_INIT_ERROR_MESSAGE\n",
+  "new": "\t\t// MT2009_PLUS_LANGUAGE_V1 (lua load): quest/mt2009_language.lua - the quests' texts in the reader's language; not fatal\n\t\t{ void LoadMt2009LanguageLua(lua_State*); LoadMt2009LanguageLua(L); }\n\t\t// END_OF_LUA_INIT_ERROR_MESSAGE\n"
+ },
+ {
+  "file": "cmd.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_V1 (command declare)",
+  "old": "struct command_info cmd_info[] =\n{\n",
+  "new": "// MT2009_PLUS_LANGUAGE_V1 (command declare): \"/lang <code>\" - the client names its language (mt2009_language.cpp)\nvoid Mt2009LanguageCommand(LPCHARACTER ch, const char* argument);\nACMD(do_mt2009_lang)\n{\n\tMt2009LanguageCommand(ch, argument);\n}\n\nstruct command_info cmd_info[] =\n{\n"
+ },
+ {
+  "file": "cmd.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_V1 (command table)",
+  "old": "\t{ \"\\n\",\t\tNULL,\t\t\t0,\t\t\tPOS_DEAD,\tGM_IMPLEMENTOR\t}\n};",
+  "new": "\t{ \"lang\",\tdo_mt2009_lang,\t0,\tPOS_DEAD,\tGM_PLAYER\t}, // MT2009_PLUS_LANGUAGE_V1 (command table)\n\t{ \"\\n\",\t\tNULL,\t\t\t0,\t\t\tPOS_DEAD,\tGM_IMPLEMENTOR\t}\n};"
+ },
+ {
+  "file": "questpc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (include)",
+  "old": "#include \"questevent.h\"\n",
+  "new": "#include \"questevent.h\"\n#include \"mt2009_language.h\" // MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (include): the quest window in the reader's language\n"
+ },
+ {
+  "file": "questpc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (title)",
+  "old": "\t\t\tconstexpr auto TitleSize = 30+1;\n\t\t\tm_RunningQuestState->_title.reserve(TitleSize);\n\t\t\tbuf.write(m_RunningQuestState->_title.c_str(), TitleSize);\n",
+  "new": "\t\t\tconstexpr auto TitleSize = 30+1;\n\t\t\t// MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (title): the Polish title in the reader's language, cut to the field, NUL-filled\n\t\t\tchar title[TitleSize];\n\t\t\tMt2009QuestInfoText(CQuestManager::instance().GetCurrentCharacterPtr(), m_RunningQuestState->_title, title, sizeof(title));\n\t\t\tbuf.write(title, TitleSize);\n"
+ },
+ {
+  "file": "questpc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (clock)",
+  "old": "\t\t\tconstexpr auto ClockSize = 16+1;\n\t\t\tm_RunningQuestState->_clock_name.reserve(ClockSize);\n\t\t\tbuf.write(m_RunningQuestState->_clock_name.c_str(), ClockSize);\n",
+  "new": "\t\t\tconstexpr auto ClockSize = 16+1;\n\t\t\t// MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (clock): the clock's name in the reader's language\n\t\t\tchar clockName[ClockSize];\n\t\t\tMt2009QuestInfoText(CQuestManager::instance().GetCurrentCharacterPtr(), m_RunningQuestState->_clock_name, clockName, sizeof(clockName));\n\t\t\tbuf.write(clockName, ClockSize);\n"
+ },
+ {
+  "file": "questpc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (counter)",
+  "old": "\t\t\tconstexpr auto CounterSize = 16+1;\n\t\t\tm_RunningQuestState->_counter_name.reserve(CounterSize);\n\t\t\tbuf.write(m_RunningQuestState->_counter_name.c_str(), CounterSize);\n",
+  "new": "\t\t\tconstexpr auto CounterSize = 16+1;\n\t\t\t// MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (counter): the counter's name in the reader's language\n\t\t\tchar counterName[CounterSize];\n\t\t\tMt2009QuestInfoText(CQuestManager::instance().GetCurrentCharacterPtr(), m_RunningQuestState->_counter_name, counterName, sizeof(counterName));\n\t\t\tbuf.write(counterName, CounterSize);\n"
+ },
+ {
+  "file": "desc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (packet)",
+  "old": "\t\t\tc_pvData = buffer_read_peek(m_lpBufferedOutputBuffer);\n\t\t\tiSize = buffer_size(m_lpBufferedOutputBuffer);\n\t\t}\n",
+  "new": "\t\t\tc_pvData = buffer_read_peek(m_lpBufferedOutputBuffer);\n\t\t\tiSize = buffer_size(m_lpBufferedOutputBuffer);\n\t\t}\n\t\t// MT2009_PLUS_LANGUAGE_QUESTINFO_V1 (packet): a text packet's Polish words without diacritics for a client whose code page is not\n\t\t// cp1250 (mt2009_language.cpp); the packet itself for anything else.\n\t\t{ const void* Mt2009LanguagePacketOut(LPCHARACTER, const void*, int); c_pvData = Mt2009LanguagePacketOut(GetCharacter(), c_pvData, iSize); }\n"
+ },
+ {
+  "file": "questpc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V2 (note)",
+  "old": "\t\tCQuestManager::instance().GetCurrentCharacterPtr()->GetDesc()->Packet(buf.read_peek(), buf.size());\n",
+  "new": "\t\tCQuestManager::instance().GetCurrentCharacterPtr()->GetDesc()->Packet(buf.read_peek(), buf.size());\n\t\t// MT2009_PLUS_LANGUAGE_QUESTINFO_V2 (note): the client's quest list as this packet leaves it (mt2009_language.cpp)\n\t\tMt2009QuestInfoSentNote(CQuestManager::instance().GetCurrentCharacterPtr(), qi.index, m_iSendToClient, m_RunningQuestState->bStart);\n"
+ },
+ {
+  "file": "questlua_pc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V2 (note)",
+  "old": "\t\tch->GetDesc()->Packet(&bBegin, sizeof(bBegin));\n",
+  "new": "\t\tch->GetDesc()->Packet(&bBegin, sizeof(bBegin));\n\t\t// MT2009_PLUS_LANGUAGE_QUESTINFO_V2 (note): the quest left the client's window\n\t\t::Mt2009QuestInfoSentNote(ch, dwIndex, PC::QUEST_SEND_ISBEGIN, false);\n"
+ },
+ {
+  "file": "questlua_pc.cpp",
+  "marker": "MT2009_PLUS_LANGUAGE_QUESTINFO_V2 (include)",
+  "old": "#include \"target.h\" // MT2009_PLUS_CLEAR_MISSIONS_V1 (include): pc.clear_quest_letter\n",
+  "new": "#include \"target.h\" // MT2009_PLUS_CLEAR_MISSIONS_V1 (include): pc.clear_quest_letter\n#include \"mt2009_language.h\" // MT2009_PLUS_LANGUAGE_QUESTINFO_V2 (include): Mt2009QuestInfoSentNote\n"
+ }
+]

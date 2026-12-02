@@ -1249,4 +1249,41 @@ if ((Test-Path -LiteralPath $bonusyGlobalApply -PathType Leaf) -and
     }
 }
 
+# The server's language core (server-patches/language, MT2009_PLUS_LANGUAGE_V1; the owner, 5 November 2026, on 2.x
+# 2 December 2026): every player reads the language his client names ("/lang <code>", player.player.language -
+# language.sql): CHARACTER::ChatPacket in the reader's language, pc.get_language() / mt2009_tr() for
+# quest/mt2009_language.lua, the dictionaries share/locale/<locale>/lang/<code>/*.tsv.
+$languageApply = Join-Path $repo 'server-patches/language/Apply-LanguagePatch.ps1'
+if ((Test-Path -LiteralPath $languageApply -PathType Leaf) -and
+    (Test-Path -LiteralPath (Join-Path $engineGameSource 'questlua.cpp') -PathType Leaf)) {
+    $languageResult = & $languageApply -SourceDir $engineGameSource
+    if ($languageResult.Changed) {
+        $syncedFiles++
+        Write-Host ('Applied {0} language edit(s).' -f $languageResult.Applied) -ForegroundColor DarkGray
+    }
+}
+
+# The players' translation reports of 20 November 2026 (server-patches/tlumfix; MT2009_PLUS_TL_FIX_20261120_V1): an NPC's
+# name and a market stall's sign in the reader's language (CHARACTER::EncodeInsertPacket, the ikashop entity / window).
+$tlumfixApply = Join-Path $repo 'server-patches/tlumfix/Apply-TlumfixPatch.ps1'
+if ((Test-Path -LiteralPath $tlumfixApply -PathType Leaf) -and
+    (Test-Path -LiteralPath (Join-Path $engineGameSource 'ikarus_shop_manager.cpp') -PathType Leaf)) {
+    $tlumfixResult = & $tlumfixApply -SourceDir $engineGameSource
+    if ($tlumfixResult.Changed) {
+        $syncedFiles++
+        Write-Host ('Applied {0} translation edit(s).' -f $tlumfixResult.Applied) -ForegroundColor DarkGray
+    }
+}
+
+# tlumfix's link fix (server-patches/tlumfix2; MT2009_PLUS_TL_FIX2_V1): the stall-sign translator from the global namespace.
+$tlumFix2Apply = Join-Path $repo 'server-patches/tlumfix2/Apply-Tlumfix2Patch.ps1'
+if ((Test-Path -LiteralPath $tlumFix2Apply -PathType Leaf) -and
+    (Test-Path -LiteralPath (Join-Path $engineGameSource 'ikarus_shop_manager.cpp') -PathType Leaf)) {
+    $tlumFix2Result = & $tlumFix2Apply -SourceDir $engineGameSource
+    if ($tlumFix2Result.Changed) {
+        $syncedFiles++
+        Write-Host ('Applied {0} tlumfix2 edit(s).' -f $tlumFix2Result.Applied) -ForegroundColor DarkGray
+    }
+}
+
 Write-Host "MT2009 Plus engine: $syncedFiles file(s) changed."

@@ -33,6 +33,31 @@ import player
 # The client's own button (61 x 21), stretched: both ends at their size, the
 # middle column scaled to the width (ExpandedImageBox rendering rect).
 CLASSIC_BUTTON = "d:/ymir work/ui/public/middle_button_0%d.sub"
+
+# MT2009_PLUS_TL_FIX_20261120_V1: the server's lists (/gmpanel_itemlist, moblist, metinlist) carry the Polish names
+# of its protos - a client in another language shows the names of its own locale (item_names / mob_names of the
+# language pack) instead; Polish, or a name the client does not know, stays as the server sent it.
+def _LocalName(target, vnum, name):
+	try:
+		import mt2009lang
+		if mt2009lang.IsSource():
+			return name
+		v = int(vnum)
+		if v <= 0:
+			return name
+		if target in ("vnum", "stone"):
+			import item
+			item.SelectItem(v)
+			local = item.GetItemName()
+		elif target in ("moblist", "metinlist"):
+			import nonplayer
+			local = nonplayer.GetMonsterName(v)
+		else:
+			return name
+		return local or name
+	except Exception:
+		return name
+
 CLASSIC_STATES = {"n": 1, "h": 2, "d": 3}
 
 COLOR_TEXT = 0xffe6e6e6
@@ -2927,6 +2952,8 @@ class GMPanelWindow(ui.BoardWithTitleBar):
 			name = name.replace("_", " ")
 			if nameIn:
 				name = nameIn(listTarget, vnum, name)
+			else:
+				name = _LocalName(listTarget, vnum, name)	# MT2009_PLUS_TL_FIX_20261120_V1
 			entries.append((vnum, name))
 		if target.startswith("vnum") or target == "stone":
 			entries.sort(key=lambda e: e[1])

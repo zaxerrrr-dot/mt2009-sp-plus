@@ -398,3 +398,26 @@ linux-port/docker/mariadb/playerbot/playerbot_core_handover.sql
 # MT2009_PLUS_GUILD_ROTATE_V1 (server-patches/enginefixes, 2.37.2): the guild buildings' engine files (cmd_gm.cpp above).
 linux-port/docker/game/src/server/game/src/building.cpp
 linux-port/docker/game/src/server/game/src/building.h
+# MT2009_PLUS_LANGUAGE_V1 / MT2009_PLUS_LANGUAGE_DEFAULT_V1 / MT2009_PLUS_LANGUAGE_QUESTINFO_V1/V2 / MT2009_PLUS_TL_FIX_20261120_V1
+# (server-patches/language, tlumfix, tlumfix2; 2.x line 2 Dec 2026): the game in the language each player reads - the
+# engine files the patches change (char.cpp, input_login.cpp, questlua.cpp, cmd.cpp, desc.cpp, questlua_pc.cpp,
+# ikarus_shop_manager.cpp above; questpc.cpp here), the overlay pair mt2009_language.{h,cpp}, the column player.language
+# language.sql (apply.sh), the dictionaries lang/<code>/* and quest/mt2009_language.lua (game/Dockerfile; quest/* above).
+linux-port/docker/game/src/server/game/src/questpc.cpp
+linux-port/overlays/playerbot/src/game/src/mt2009_language.h
+linux-port/docker/game/src/server/game/src/mt2009_language.h
+linux-port/overlays/playerbot/src/game/src/mt2009_language.cpp
+linux-port/docker/game/src/server/game/src/mt2009_language.cpp
+linux-port/docker/mariadb/playerbot/language.sql
+linux-port/docker/game/lang/*
+# MT2009_PLUS_BOT_I18N_V1: the bots' lines in their readers' languages - playerbot_i18n.h (+ the code pages), the
+# catalogs game/playerbot_i18n/* (game/Dockerfile).
+linux-port/overlays/playerbot/src/game/src/playerbot_i18n.h
+linux-port/docker/game/src/server/game/src/playerbot_i18n.h
+linux-port/overlays/playerbot/src/game/src/playerbot_i18n_codepages.h
+linux-port/docker/game/src/server/game/src/playerbot_i18n_codepages.h
+linux-port/docker/game/playerbot_i18n/*
+# MT2009_PLUS_WEB_I18N_V1: the classic panel in other languages (seban-panel/* and itemshop/* above carry their own).
+linux-port/docker/panel/app/m2i18n.py
+linux-port/docker/panel/app/m2i18n-watch.js
+linux-port/docker/panel/app/i18n/*

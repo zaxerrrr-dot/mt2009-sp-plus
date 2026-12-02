@@ -31,6 +31,8 @@
 #    --bez-aktualizacji  zostaw wersję z pełnej paczki
 #    --force          instaluj mimo małej pamięci albo dysku
 #    --tylko-pliki    tylko kroki 1-3 (pliki gotowe w FOLDER), bez Dockera
+#    --jezyk KOD      domyślny język serwera: pl en de tr ro es it fr pt cz hu gr ae
+#                     (bez opcji instalator pyta; M2_DEFAULT_LANGUAGE w .env)
 # =============================================================================
 set -u
 
@@ -53,6 +55,7 @@ BOTS=''
 UPDATE=1
 FORCE=0
 FILES_ONLY=0
+LANGUAGE_CODE=''
 WORK=''
 WORK2=''
 cleanup() { [ -n "$WORK" ] && rm -rf "$WORK"; [ -n "$WORK2" ] && rm -rf "$WORK2"; return 0; }
@@ -72,7 +75,8 @@ while [ $# -gt 0 ]; do
         --bez-aktualizacji) UPDATE=0; shift ;;
         --force) FORCE=1; shift ;;
         --tylko-pliki) FILES_ONLY=1; shift ;;
-        -h|--help) sed -n '2,35p' "$0"; exit 0 ;;
+        --jezyk|--language) [ $# -ge 2 ] || die "--jezyk wymaga kodu (pl, en, de...)"; LANGUAGE_CODE=$2; shift 2 ;;
+        -h|--help) sed -n '2,37p' "$0"; exit 0 ;;
         *) die "nieznana opcja: $1 (pomoc: sh $0 --help)" ;;
     esac
 done
@@ -203,6 +207,7 @@ set -- install --follow
 [ -n "$ADDRESS" ] && set -- "$@" --address "$ADDRESS"
 [ -n "$BOTS" ] && set -- "$@" --bots "$BOTS"
 [ "$FORCE" = 1 ] && set -- "$@" --force
+[ -n "$LANGUAGE_CODE" ] && set -- "$@" --language "$LANGUAGE_CODE"  # MT2009_PLUS_LANGUAGE_DEFAULT_V1
 sh "$(installer)" "$@"
 rc=$?
 

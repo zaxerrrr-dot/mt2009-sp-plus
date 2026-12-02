@@ -1,0 +1,20 @@
+[
+ {
+  "file": "char.cpp",
+  "marker": "MT2009_PLUS_TL_FIX_20261120_V1 (npc name)",
+  "old": "\t\tshow_all_info:\n\t\t\tstrlcpy(addPacket.name, GetName(), sizeof(addPacket.name));\n",
+  "new": "\t\tshow_all_info:\n\t\t\tstrlcpy(addPacket.name, GetName(), sizeof(addPacket.name));\n\t\t\t// MT2009_PLUS_TL_FIX_20261120_V1 (npc name) (server-patches/tlumfix; the players' reports of 20 November 2026:\n\t\t\t// \"some NPCs still have Polish names\"): the client takes an NPC's name from this packet (a monster's from its\n\t\t\t// own mob_names) - a reader of another language gets the NPC's name of his language (lang/<code>/mob_names.tsv,\n\t\t\t// else English); a name of its own (a pet's, a mount's, a stall keeper's) stays.\n\t\t\tif (!IsPC() && ch && ch->IsPC() && m_pkMobData && !strcmp(GetName(), GetMobTable().szLocaleName))\n\t\t\t{\n\t\t\t\tif (const char* local = Mt2009MobNameIn(GetPlayerLanguage(ch), GetRaceNum()))\n\t\t\t\t\tstrlcpy(addPacket.name, local, sizeof(addPacket.name));\n\t\t\t}\n"
+ },
+ {
+  "file": "ikarus_shop_manager.cpp",
+  "marker": "MT2009_PLUS_TL_FIX_20261120_V1 (shop sign)",
+  "old": "\t\tstr_to_cstring(subpack.name, shop.GetShopName());\n\t\tstr_to_cstring(subpack.ownerName, shop.GetOwnerName());\n",
+  "new": "\t\tstr_to_cstring(subpack.name, shop.GetShopName());\n\t\t// MT2009_PLUS_TL_FIX_20261120_V1 (shop sign) (server-patches/tlumfix; \"Playerbots: shop names still in pl\"): the\n\t\t// sign over a stall in its reader's language - the bots' signs (mt2009_language.cpp, Mt2009ShopSignFor).\n\t\t{\n\t\t\tconst char* Mt2009ShopSignFor(LPCHARACTER ch, const char* sign, size_t size);\n\t\t\tconst char* local = Mt2009ShopSignFor(ch, subpack.name, sizeof(subpack.name));\n\t\t\tif (local && local != subpack.name)\n\t\t\t\tstrlcpy(subpack.name, local, sizeof(subpack.name));\n\t\t}\n\t\tstr_to_cstring(subpack.ownerName, shop.GetOwnerName());\n"
+ },
+ {
+  "file": "ikarus_shop_manager.cpp",
+  "marker": "MT2009_PLUS_TL_FIX_20261120_V1 (shop window)",
+  "old": "\t\tsubpack.shop.isPremium = shop->IsPremium();\n\t\tstr_to_cstring(subpack.shop.name, shop->GetName());\n\t\tstr_to_cstring(subpack.shop.ownerName, shop->GetOwnerName());\n\n\t\tTEMP_BUFFER buff;\n\t\tbuff.write(&pack, sizeof(pack));\n\t\tbuff.write(&subpack, sizeof(subpack));\n",
+  "new": "\t\tsubpack.shop.isPremium = shop->IsPremium();\n\t\tstr_to_cstring(subpack.shop.name, shop->GetName());\n\t\t// MT2009_PLUS_TL_FIX_20261120_V1 (shop window): the stall's window title in the guest's language, as its sign.\n\t\t{\n\t\t\tconst char* Mt2009ShopSignFor(LPCHARACTER ch, const char* sign, size_t size);\n\t\t\tconst char* local = Mt2009ShopSignFor(ch, subpack.shop.name, sizeof(subpack.shop.name));\n\t\t\tif (local && local != subpack.shop.name)\n\t\t\t\tstrlcpy(subpack.shop.name, local, sizeof(subpack.shop.name));\n\t\t}\n\t\tstr_to_cstring(subpack.shop.ownerName, shop->GetOwnerName());\n\n\t\tTEMP_BUFFER buff;\n\t\tbuff.write(&pack, sizeof(pack));\n\t\tbuff.write(&subpack, sizeof(subpack));\n"
+ }
+]

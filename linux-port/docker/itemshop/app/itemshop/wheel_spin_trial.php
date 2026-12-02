@@ -5,6 +5,9 @@
 	// przez pages/wheel.php i wheel_reroll.php), ale BEZ zadnych realnych
 	// skutkow: brak logowania, brak zmiany salda, brak wpisu do
 	// player.item_award, brak logu. Czysto pokazowe - "co bys dostal".
+	// MT2009_PLUS_WEB_I18N_V1: the answer's texts in the visitor's language (m2i18n.php)
+	require_once(__DIR__ . "/m2i18n.php");
+	ob_start('m2i18n_output');
 	session_start();
 	require("../user/config.php");
 	header('Content-Type: application/json; charset=utf-8');

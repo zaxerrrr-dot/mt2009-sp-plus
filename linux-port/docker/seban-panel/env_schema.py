@@ -44,7 +44,8 @@ import re
 # 3: M2_DB_LOG_RETENTION_DAYS, M2_LOG_KEEP_HOURS (2.36).
 # 4: M2_SEBAN_KEEP_* and M2_SEBAN_GEAR_PER_CHARACTER (2.41, MT2009_PLUS_SEBAN_SNAPSHOT_RETENTION_V1).
 # 5: M2_SEBAN_SNAPSHOT_HEAVY_HOURS (2.41, MT2009_PLUS_SEBAN_SNAPSHOT_GENTLE_V1).
-SCHEMA_VERSION = 5
+# 6: M2_DEFAULT_LANGUAGE (MT2009_PLUS_LANGUAGE_DEFAULT_V1, the server's default language).
+SCHEMA_VERSION = 6
 
 SECTIONS = [
     {"id": "boty", "label": "Boty", "icon": "🤖",
@@ -281,6 +282,19 @@ SCHEMA = [
        "swiat", "int", "3", ["game"], min=0, max=1000),
     _e("M2_DRAGON_COIN_BOSS_PERMILLE", "Smocze Monety z bossów (‰)", "Szansa w promilach na Smoczą Monetę z bossa (50 = 5%).",
        "swiat", "int", "50", ["game"], min=0, max=1000),
+    # MT2009_PLUS_LANGUAGE_DEFAULT_V1: the server's default language (mt2009_language.cpp, the panels, the ItemShop)
+    _e("M2_DEFAULT_LANGUAGE", "Domyślny język serwera",
+       "Język, w którym gra każdy gracz, dopóki sam nie wybierze innego w ustawieniach klienta (teksty serwera, questy, "
+       "ogłoszenia, odpowiedzi botów), język botów na krzyku i w handlu, język, na który przełącza się klient bez "
+       "własnego wyboru, oraz język paneli i ItemShopu dla odwiedzającego, który nie wybrał innego. "
+       "Wybór gracza zawsze ma pierwszeństwo i zostaje po zmianie tej wartości.",
+       "swiat", "enum", "pl", ["game", "panel", "itemshop"] + SEBAN,
+       options=[["pl", "polski (pl)"], ["en", "English (en)"], ["de", "Deutsch (de)"], ["tr", "Türkçe (tr)"],
+                ["ro", "Română (ro)"], ["es", "Español (es)"], ["it", "Italiano (it)"], ["fr", "Français (fr)"],
+                ["pt", "Português (pt)"], ["cz", "Čeština (cz)"], ["hu", "Magyar (hu)"], ["gr", "Ελληνικά (gr)"],
+                ["ae", "العربية (ae)"]],
+       note="Działa po restarcie serwera gry; gracze widzą go przy następnym wejściu do gry, klient bez własnego wyboru "
+            "– po ponownym uruchomieniu."),
     _e("M2_DEFAULT_GAME_LANGUAGE", "Język nazw w grze (świeża instalacja)",
        "Język nazw przedmiotów, potworów i questów dla świeżego świata. Później przełącza się go przyciskiem w panelu (ten wybór ma pierwszeństwo).",
        "swiat", "enum", "en", [], options=[["pl", "polski"], ["en", "angielski"]],

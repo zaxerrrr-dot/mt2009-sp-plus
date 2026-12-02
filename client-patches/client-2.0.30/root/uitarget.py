@@ -45,7 +45,17 @@ TARGET_BONUS_MONSTER_POINT = _GetTargetBonusPoint("POINT_ATTBONUS_MONSTER", 53)
 TARGET_BONUS_BOSS_POINT = _GetTargetBonusPoint("POINT_ATTBONUS_BOSS", -1)
 TARGET_BONUS_STONE_POINT = _GetTargetBonusPoint("POINT_ATTBONUS_STONE", -1)
 
+# MT2009_PLUS_TL_FIX_20261120_V1: the pieces in the client's language - the glued line ("Silny przeciwko: Zwierzetom 0%,
+# Potworom 28%") is no text of the language tables, so only its label was translated.
+def _Tr(text):
+	try:
+		import mt2009lang
+		return mt2009lang.Translate(text)
+	except Exception:
+		return text
+
 def _GetTargetBonusEntry(name, point):
+	name = _Tr(name)
 	if point < 0:
 		return name
 	return "%s %d%%" % (name, player.GetStatus(point))
@@ -73,7 +83,7 @@ def GetTargetBonusText(vid):
 	# The monster bonus hits every monster: named only when the player has it.
 	if TARGET_BONUS_MONSTER_POINT >= 0 and player.GetStatus(TARGET_BONUS_MONSTER_POINT) > 0:
 		entries.append(_GetTargetBonusEntry("Potworom", TARGET_BONUS_MONSTER_POINT))
-	return "Silny przeciwko: " + ", ".join(entries)
+	return _Tr("Silny przeciwko: ") + ", ".join(entries)
 
 if app.ENABLE_ELEMENTAL_TARGET:
 	ELEMENTAL_PATH = "d:/ymir work/ui/game/12zi/element/{}.sub"

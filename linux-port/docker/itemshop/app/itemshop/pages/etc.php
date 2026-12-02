@@ -31,6 +31,7 @@
 	<li><a>-</a></li>
 	<li><a href="?s=logout">Wyloguj</a></li>
 	<?php } ?>
+	<li><?php print m2i18n_switch_html(); /* MT2009_PLUS_WEB_I18N_V1 */ ?></li>
 </ul>
 <div id="sidebar1">
 	<!--<div id="search">

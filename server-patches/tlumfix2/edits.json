@@ -1,0 +1,20 @@
+[
+ {
+  "file": "ikarus_shop_manager.cpp",
+  "marker": "MT2009_PLUS_TL_FIX2_V1 (decl)",
+  "old": "#include \"stdafx.h\"\n",
+  "new": "#include \"stdafx.h\"\n// MT2009_PLUS_TL_FIX2_V1 (decl) (server-patches/tlumfix2): the stall-sign translator lives in the global namespace\n// (mt2009_language.cpp); a block-scope declaration inside namespace ikashop named ikashop::Mt2009ShopSignFor (link error).\nconst char* Mt2009ShopSignFor(LPCHARACTER ch, const char* sign, size_t size);\n"
+ },
+ {
+  "file": "ikarus_shop_manager.cpp",
+  "marker": "MT2009_PLUS_TL_FIX2_V1 (sign)",
+  "old": "\t\t\tconst char* Mt2009ShopSignFor(LPCHARACTER ch, const char* sign, size_t size);\n\t\t\tconst char* local = Mt2009ShopSignFor(ch, subpack.name, sizeof(subpack.name));",
+  "new": "\t\t\tconst char* local = ::Mt2009ShopSignFor(ch, subpack.name, sizeof(subpack.name));\t// MT2009_PLUS_TL_FIX2_V1 (sign)"
+ },
+ {
+  "file": "ikarus_shop_manager.cpp",
+  "marker": "MT2009_PLUS_TL_FIX2_V1 (window)",
+  "old": "\t\t\tconst char* Mt2009ShopSignFor(LPCHARACTER ch, const char* sign, size_t size);\n\t\t\tconst char* local = Mt2009ShopSignFor(ch, subpack.shop.name, sizeof(subpack.shop.name));",
+  "new": "\t\t\tconst char* local = ::Mt2009ShopSignFor(ch, subpack.shop.name, sizeof(subpack.shop.name));\t// MT2009_PLUS_TL_FIX2_V1 (window)"
+ }
+]

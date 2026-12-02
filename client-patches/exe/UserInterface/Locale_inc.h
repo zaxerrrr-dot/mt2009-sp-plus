@@ -225,5 +225,12 @@
 // CActorInstance::OnShootDamage) - Auto Lowy and a walk by mouse go on under the archers. Melee blows are as before.
 // Without the define the exe is as before; root's uiautohunt.py restarts a stopped walk at once either way.
 #define ENABLE_MT2009_RUN_THROUGH_ARROWS
+// MT2009_PLUS_LANG_V1 (the client's languages, client-patches/lang + tools/lang/build_lang_packs.py): the text codepage
+// follows the language of game1.cfg (LANGUAGE): CODEPAGE of the pack file locale/<language>/language.cfg, else a built-in
+// table, else 1250 - set once at start (a language change needs a restart; app.Mt2009Restart() starts the client again).
+// A language whose locale/<language>/skilldesc.txt is in no pack falls back to "pl" (it stopped the client before), and
+// LoadLocaleData reads locale/pl/skilldesc.txt when the language has none. Root: mt2009lang.py
+// (app.MT2009_LANG_CODEPAGE says this exe switches the codepage).
+#define ENABLE_MT2009_LANG_CODEPAGE
 // ------------------------------------------------------------------------------------------------------
 // Files shared by GameCore.top

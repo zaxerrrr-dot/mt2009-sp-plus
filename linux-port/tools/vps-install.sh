@@ -69,6 +69,10 @@ WARN_MEM_MB=7400
 MIN_DISK_MB=12000   # the images and the first build alone take about this
 WARN_DISK_MB=40000
 SWAP_SIZE_MB=4096
+# MT2009_PLUS_LANGUAGE_DEFAULT_V1: the server's default language (M2_DEFAULT_LANGUAGE): --language, else the
+# environment's M2_DEFAULT_LANGUAGE, else asked on a terminal, else pl.
+SRV_LANGUAGE=${M2_DEFAULT_LANGUAGE:-}
+SRV_LANGUAGES='pl en de tr ro es it fr pt cz hu gr ae'
 
 # Options (the dispatch at the bottom fills them).
 ADDRESS=''
@@ -446,6 +450,143 @@ secure_existing_env() {
     say "linux-port/docker/.env jest - hasla bazy zostaja takie, jakie sa."
 }
 
+# ---- the server's default language (MT2009_PLUS_LANGUAGE_DEFAULT_V1) -----------
+# What every player reads until he picks his own language in the client's settings, the bots' shout and trade chat,
+# and the panels' and the ItemShop's language for a visitor who has not picked one.
+normalize_language() {
+    _l=$(printf '%s' "$1" | tr 'A-Z' 'a-z' | tr -d ' \r')
+    case "$_l" in cs) _l=cz ;; el) _l=gr ;; ar) _l=ae ;; esac
+    case " $SRV_LANGUAGES " in *" $_l "*) printf '%s' "$_l" ;; *) return 1 ;; esac
+}
+
+check_language() {
+    [ -n "$SRV_LANGUAGE" ] || return 0
+    SRV_LANGUAGE=$(normalize_language "$SRV_LANGUAGE") || die "--language: jeden z kodow: $SRV_LANGUAGES"
+}
+
+# Asked only for a new .env, on a terminal, when neither --language nor M2_DEFAULT_LANGUAGE said it (the launcher
+# always passes --language; a script without a terminal gets pl).
+ask_language() {
+    [ -z "$SRV_LANGUAGE" ] || return 0
+    if [ -t 0 ] && [ -t 1 ]; then
+        say ""
+        say "Domyslny jezyk serwera / server language - gracze graja w nim, dopoki sami nie wybiora innego w ustawieniach:"
+        say "  pl polski, en English, de Deutsch, tr Turkce, ro Romana, es Espanol, it Italiano,"
+        say "  fr Francais, pt Portugues, cz Cestina, hu Magyar, gr Ellinika, ae Arabic"
+        while :; do
+            printf 'Jezyk / language [pl]: '
+            read -r _answer || _answer=''
+            [ -n "$_answer" ] || _answer=pl
+            SRV_LANGUAGE=$(normalize_language "$_answer") && break
+            say "Nie znam '$_answer' - wpisz jeden z kodow: $SRV_LANGUAGES"
+        done
+    else
+        SRV_LANGUAGE=pl
+    fi
+}
+
+# MT2009_PLUS_BOTY_PARTIAMI_V1: a new world's bots joining in batches over days. Asked only for a new .env, on a
+# terminal, when --bots-days did not say it; a script without a terminal gets 0 (all at once, as before).
+ask_bot_days() {
+    [ -z "$BOTS_DAYS" ] || return 0
+    if [ -t 0 ] && [ -t 1 ] && [ "${BOTS:-0}" -gt 0 ]; then
+        say ""
+        say "Boty moga dolaczac partiami w ciagu dni, jak gracze na nowym serwerze (kazda partia to nowe postacie od 1. poziomu)."
+        say "Docelowo: $BOTS botow. 0 = wszystkie od razu po starcie (jak dotad)."
+        while :; do
+            printf 'W ilu dniach maja dolaczyc boty (0-60) [0]: '
+            read -r _answer || _answer=''
+            [ -n "$_answer" ] || _answer=0
+            if is_number "$_answer" && [ "$_answer" -le 60 ]; then BOTS_DAYS=$_answer; break; fi
+            say "Wpisz liczbe dni od 0 do 60."
+        done
+    else
+        BOTS_DAYS=0
+    fi
+}
+
+# MT2009_PLUS_BOT_PRESETS_V1: a new world can start "alive" - part of the bots already on their stages of the game
+# (levels, gear, Champions on the Yohara maps, an end-game group). Asked only for a new .env, on a terminal.
+ask_bot_preset() {
+    [ -z "$BOT_PRESET" ] || return 0
+    if [ -t 0 ] && [ -t 1 ] && [ "${BOTS:-0}" -gt 0 ]; then
+        say ""
+        say "Preset botow - jak wyglada swiat na starcie:"
+        say "  1 swiezy   - wszystkie boty od 1. poziomu (jak dotad)"
+        say "  2 zywy     - boty od razu na etapach gry: 10-119, Zaklety Las, Szczelina, Czempioni na mapach Yohary, troche koncowki"
+        say "  3 dojrzaly - wiecej wysokich: Zaklety Las, Czempioni na wszystkich mapach Sung Ma, ~6% na Krypte Balathora / Alastora"
+        while :; do
+            printf 'Preset [1]: '
+            read -r _answer || _answer=''
+            case "$_answer" in
+                ''|1|swiezy) BOT_PRESET=swiezy; break ;;
+                2|zywy) BOT_PRESET=zywy; break ;;
+                3|dojrzaly) BOT_PRESET=dojrzaly; break ;;
+            esac
+            say "Wpisz 1, 2 albo 3."
+        done
+    else
+        BOT_PRESET=swiezy
+    fi
+}
+
+# After the first start: the game stopped, the preset applied by the panel's image (bot_presets.py apply-db - only
+# never-played bots, a transaction a bot, idempotent), the game started again. A world with people's characters or an
+# earlier preset is refused by the tool itself.
+apply_bot_preset() {
+    _preset=$(env_get PLAYERBOT_PRESET | tr -d ' ')
+    case "$_preset" in ''|swiezy) return 0 ;; esac
+    _total=$(env_get PLAYERBOT_AUTOSPAWN_COUNT | tr -d ' ')
+    is_number "$_total" && [ "$_total" -gt 0 ] || return 0
+    say "Preset botow '$_preset': zatrzymuje gre, ustawiam $_total botow na ich etapach, startuje gre."
+    ( cd "$COMPOSE_DIR" && docker compose stop game ) || { warn "nie udalo sie zatrzymac gry - preset pominiety (panel MT2009 Yohara: Presety botow)"; return 0; }
+    ( cd "$COMPOSE_DIR" && docker compose run --rm --no-deps -T seban-panel \
+        python3 bot_presets.py apply-db --preset "$_preset" --total "$_total" --new-world ) ||
+        warn "preset botow nie zostal zastosowany - przyczyna wyzej; mozna go zastosowac w panelu MT2009 Yohara (Boty -> Presety botow)"
+    ( cd "$COMPOSE_DIR" && docker compose start game ) || warn "nie udalo sie wystartowac gry po presecie - docker compose start game"
+    env_set PLAYERBOT_PRESET swiezy
+}
+
+# The split the panel's bot_waves.new_world_split proposes: a tenth at once (50 at least) as the bot count, the
+# rest a wave from .env - a batch every two hours, as big as it takes to finish in time. Changed later on the
+# MT2009 Yohara panel's page "Stopniowe dolaczanie botow".
+set_bot_waves() {
+    [ "${BOTS_DAYS:-0}" -gt 0 ] && [ "${BOTS:-0}" -gt 0 ] || return 0
+    _start=$(( (BOTS + 5) / 10 ))
+    [ "$_start" -ge 50 ] || _start=50
+    [ "$_start" -le "$BOTS" ] || _start=$BOTS
+    _add=$((BOTS - _start))
+    [ "$_add" -gt 0 ] || return 0
+    _batches=$((BOTS_DAYS * 12))
+    _batch=$(( (_add + _batches - 1) / _batches ))
+    [ "$_batch" -le 500 ] || _batch=500
+    env_set PLAYERBOT_AUTOSPAWN_COUNT "$_start"
+    env_set PLAYERBOT_WAVE_ID "vps$(date +%s)"
+    env_set PLAYERBOT_WAVE_ADD "$_add"
+    env_set PLAYERBOT_WAVE_FIRST 0
+    env_set PLAYERBOT_WAVE_BATCH "$_batch"
+    env_set PLAYERBOT_WAVE_EVERY_MIN 120
+    say "Boty partiami: $_start od razu, potem po $_batch co 2 h - docelowo $BOTS w ciagu $BOTS_DAYS dni (panel MT2009 Yohara: Stopniowe dolaczanie botow)."
+}
+
+# A new .env: the chosen language. An existing one keeps its own unless --language (or M2_DEFAULT_LANGUAGE) names
+# one, and gets pl when it has none (an .env made before the setting).
+apply_language() {
+    if [ "$ENV_KEPT" = 1 ]; then
+        if [ -n "$SRV_LANGUAGE" ]; then
+            [ "$(env_get M2_DEFAULT_LANGUAGE)" = "$SRV_LANGUAGE" ] && return 0
+            env_set M2_DEFAULT_LANGUAGE "$SRV_LANGUAGE"
+            say "Domyslny jezyk serwera: $SRV_LANGUAGE (M2_DEFAULT_LANGUAGE)."
+        elif ! env_has M2_DEFAULT_LANGUAGE; then
+            env_set M2_DEFAULT_LANGUAGE pl
+        fi
+        return 0
+    fi
+    ask_language
+    env_set M2_DEFAULT_LANGUAGE "$SRV_LANGUAGE"
+    say "Domyslny jezyk serwera: $SRV_LANGUAGE (M2_DEFAULT_LANGUAGE; zmienisz go w panelu MT2009 Yohara albo w launcherze)."
+}
+
 ENV_KEPT=0
 prepare_env() {
     if [ -f "$ENV_FILE" ]; then
@@ -454,6 +595,7 @@ prepare_env() {
     else
         write_new_env
     fi
+    apply_language
 }
 
 # What a Windows install gets from the launcher and a Linux one did not:
@@ -722,6 +864,10 @@ cmd_install() {
     check_machine
     # The swap and the refusal before Docker: a machine that is going to be
     # refused should not get Docker installed first.
+    check_language
+    # A new world's language is asked now, before Docker and the swap take their minutes (an .env that is there keeps
+    # its own).
+    [ -f "$ENV_FILE" ] || ask_language
     ensure_swap
     refuse_small_memory
     ensure_tools
@@ -927,6 +1073,10 @@ uzycie: sudo sh linux-port/tools/vps-install.sh [polecenie] [opcje]
 opcje:
   --address ADRES   publiczny adres serwera (domyslnie: odczytany IPv4)
   --bots N          liczba botow (domyslnie: wedlug pamieci 150/400/800)
+  --language KOD    domyslny jezyk serwera (M2_DEFAULT_LANGUAGE): pl en de tr ro
+                    es it fr pt cz hu gr ae; bez opcji: M2_DEFAULT_LANGUAGE ze
+                    srodowiska, pytanie w terminalu, inaczej pl; istniejacy .env
+                    zmienia tylko podana opcja
   --no-follow       nie pokazuj logu na biezaco (tak robi launcher)
   --follow          pokazuj log na biezaco nawet bez terminala
   --no-swap         nie zakladaj pliku wymiany
@@ -950,14 +1100,16 @@ esac
 P1=''; P2=''; _npos=0
 while [ "$#" -gt 0 ]; do
     case "$1" in
-        --address|--bots|--from)
+        --address|--bots|--from|--language)
             [ "$#" -ge 2 ] || die "$1: brak wartosci"
             case "$1" in
                 --address) ADDRESS=$2 ;;
                 --bots) BOTS=$2 ;;
                 --from) FROM=$2 ;;
+                --language) SRV_LANGUAGE=$2 ;;
             esac
             shift ;;
+        --language=*) SRV_LANGUAGE=${1#*=} ;;
         --address=*) ADDRESS=${1#*=} ;;
         --bots=*) BOTS=${1#*=} ;;
         --from=*) FROM=${1#*=} ;;
@@ -992,6 +1144,7 @@ case "$_cmd" in
             [ -n "$ADDRESS" ] && set -- "$@" --address "$ADDRESS"
             [ -n "$BOTS" ] && set -- "$@" --bots "$BOTS"
             [ -n "$FROM" ] && set -- "$@" --from "$FROM"
+            [ -n "$SRV_LANGUAGE" ] && set -- "$@" --language "$SRV_LANGUAGE"
             [ "$FOLLOW" = no ] && set -- "$@" --no-follow
             [ "$FOLLOW" = yes ] && set -- "$@" --follow
             [ "$NO_SWAP" = 1 ] && set -- "$@" --no-swap

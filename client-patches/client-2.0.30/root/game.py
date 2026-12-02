@@ -2567,6 +2567,10 @@ class GameWindow(ui.ScriptWindow):
 			if self.__gmCheckFrames > 300:
 				self.__gmCheckSent = True
 				net.SendChatPacket("/gmpanel_check_gm")
+				# MT2009_PLUS_LANG_V1: the player's language to the server ("/lang <code>", at every entry into the
+				# game - the server's texts, bots and quests follow it; mt2009lang.py). Only a language the user chose
+				# himself: without one the player reads the server's default (MT2009_PLUS_LANGUAGE_DEFAULT_V1).
+				__import__("mt2009lang").SendToServer()
 				# The event calendar's mini icon and its schedule (uieventcalendar.py).
 				__import__("uieventcalendar").Start()
 				# MT2009_PLUS_EVENT_MANAGER_V1: the in-game event hub and the hello
@@ -3111,6 +3115,20 @@ class GameWindow(ui.ScriptWindow):
 		import uidropwiki
 		uidropwiki.OnCommand(*args)
 
+	# MT2009_PLUS_LANGUAGE_DEFAULT_V1: "MT2009LANG <server default> <the player's own language|->" at the entry into the
+	# game. A client whose user never chose a language takes it for its own texts at the next start (mt2009lang.py);
+	# the language window says so and offers the restart.
+	def __Mt2009Language(self, default = "pl", own = "-", *rest):
+		try:
+			import mt2009lang
+			if not mt2009lang.OnServerLanguage(default, own):
+				return
+			name = mt2009lang.LanguageName(mt2009lang.ChosenLanguage())
+			chat.AppendChat(chat.CHAT_TYPE_INFO, "J\xeazyk serwera: %s - klient zmieni j\xeazyk po ponownym uruchomieniu (Server language: after a restart)." % name)
+			__import__("uilanguage").GetWindow().Open()
+		except Exception, msg:
+			dbg.TraceError("MT2009LANG: %s" % msg)
+
 	def __ServerCommand_Build(self):
 		serverCommandList={
 			"CubeReload": self.__CubeReload,  # MT2009_PLUS_DIGI_FIXES_V1 (Autor: Digi Rasta)
@@ -3375,6 +3393,7 @@ class GameWindow(ui.ScriptWindow):
 		self.serverCommander=stringCommander.Analyzer()
 		serverCommandList["DropWiki"] = self.__DropWiki # MT2009_PLUS_DROP_WIKI_V1
 		serverCommandList["BossMark"] = self.__BossMark # MT2009_PLUS_BOSS_SKULL_V1
+		serverCommandList["MT2009LANG"] = self.__Mt2009Language # MT2009_PLUS_LANGUAGE_DEFAULT_V1
 		for serverCommandItem in serverCommandList.items():
 			self.serverCommander.SAFE_RegisterCallBack(
 				serverCommandItem[0], serverCommandItem[1]
