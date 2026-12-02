@@ -58,3 +58,15 @@ Nakładka: `linux-port/overlays/playerbot/src/game/src/mt2009_language.{h,cpp}`.
 3. Obraz gry: `COPY quest/mt2009_language.lua` i `COPY lang/` (game/Dockerfile).
 
 Bez klienta z `/lang` wszyscy grają w języku domyślnym serwera (`M2_DEFAULT_LANGUAGE`, bez ustawienia `pl`).
+
+## Linia 2.x (gałąź `claude/n-i18n`, 2.12.2026)
+
+Ta sama łatka na silniku 2.x (bez systemów Yohary). Cztery kotwice inne niż na linii 3.x (`gen_edits.py` pisze już
+wersję 2.x): `input_login.cpp` – zaraz po `d->SetPhase(PHASE_GAME);` (przed questami logowania), `questlua.cpp` – po
+`RegisterCommandFunctionTable();` (na 2.x nie ma remote call), `cmd.cpp` – deklaracja przed `cmd_info[]`, wpis `lang` jako
+ostatni przed `"\n"`. Kolejność na 2.x: `language`, `tlumfix`, `tlumfix2` na końcu `tools/port/Apply-MT2009PlusEngine.ps1`;
+na drzewie testowym / VPS – `apply_language.py`, `apply_tlumfix.py`, `apply_tlumfix2.py` na `game/src` (pliki silnika
+idą w paczce aktualizacji, `launcher/server-update-files.mod.txt`). Sprawdzone `g++ -fsyntax-only` (obraz `m2-libs:check`)
+na źródłach 2.42 z test237: `mt2009_language.cpp`, `char.cpp`, `input_login.cpp`, `questlua.cpp`, `cmd.cpp`, `questpc.cpp`,
+`desc.cpp`, `questlua_pc.cpp`, `ikarus_shop_manager.cpp`, `playerbot_manager.cpp` – bez błędów; `Apply-LanguagePatch.ps1`
+(pwsh) daje te same pliki co `apply_language.py`.

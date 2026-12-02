@@ -485,90 +485,6 @@ ask_language() {
     fi
 }
 
-# MT2009_PLUS_BOTY_PARTIAMI_V1: a new world's bots joining in batches over days. Asked only for a new .env, on a
-# terminal, when --bots-days did not say it; a script without a terminal gets 0 (all at once, as before).
-ask_bot_days() {
-    [ -z "$BOTS_DAYS" ] || return 0
-    if [ -t 0 ] && [ -t 1 ] && [ "${BOTS:-0}" -gt 0 ]; then
-        say ""
-        say "Boty moga dolaczac partiami w ciagu dni, jak gracze na nowym serwerze (kazda partia to nowe postacie od 1. poziomu)."
-        say "Docelowo: $BOTS botow. 0 = wszystkie od razu po starcie (jak dotad)."
-        while :; do
-            printf 'W ilu dniach maja dolaczyc boty (0-60) [0]: '
-            read -r _answer || _answer=''
-            [ -n "$_answer" ] || _answer=0
-            if is_number "$_answer" && [ "$_answer" -le 60 ]; then BOTS_DAYS=$_answer; break; fi
-            say "Wpisz liczbe dni od 0 do 60."
-        done
-    else
-        BOTS_DAYS=0
-    fi
-}
-
-# MT2009_PLUS_BOT_PRESETS_V1: a new world can start "alive" - part of the bots already on their stages of the game
-# (levels, gear, Champions on the Yohara maps, an end-game group). Asked only for a new .env, on a terminal.
-ask_bot_preset() {
-    [ -z "$BOT_PRESET" ] || return 0
-    if [ -t 0 ] && [ -t 1 ] && [ "${BOTS:-0}" -gt 0 ]; then
-        say ""
-        say "Preset botow - jak wyglada swiat na starcie:"
-        say "  1 swiezy   - wszystkie boty od 1. poziomu (jak dotad)"
-        say "  2 zywy     - boty od razu na etapach gry: 10-119, Zaklety Las, Szczelina, Czempioni na mapach Yohary, troche koncowki"
-        say "  3 dojrzaly - wiecej wysokich: Zaklety Las, Czempioni na wszystkich mapach Sung Ma, ~6% na Krypte Balathora / Alastora"
-        while :; do
-            printf 'Preset [1]: '
-            read -r _answer || _answer=''
-            case "$_answer" in
-                ''|1|swiezy) BOT_PRESET=swiezy; break ;;
-                2|zywy) BOT_PRESET=zywy; break ;;
-                3|dojrzaly) BOT_PRESET=dojrzaly; break ;;
-            esac
-            say "Wpisz 1, 2 albo 3."
-        done
-    else
-        BOT_PRESET=swiezy
-    fi
-}
-
-# After the first start: the game stopped, the preset applied by the panel's image (bot_presets.py apply-db - only
-# never-played bots, a transaction a bot, idempotent), the game started again. A world with people's characters or an
-# earlier preset is refused by the tool itself.
-apply_bot_preset() {
-    _preset=$(env_get PLAYERBOT_PRESET | tr -d ' ')
-    case "$_preset" in ''|swiezy) return 0 ;; esac
-    _total=$(env_get PLAYERBOT_AUTOSPAWN_COUNT | tr -d ' ')
-    is_number "$_total" && [ "$_total" -gt 0 ] || return 0
-    say "Preset botow '$_preset': zatrzymuje gre, ustawiam $_total botow na ich etapach, startuje gre."
-    ( cd "$COMPOSE_DIR" && docker compose stop game ) || { warn "nie udalo sie zatrzymac gry - preset pominiety (panel MT2009 Yohara: Presety botow)"; return 0; }
-    ( cd "$COMPOSE_DIR" && docker compose run --rm --no-deps -T seban-panel \
-        python3 bot_presets.py apply-db --preset "$_preset" --total "$_total" --new-world ) ||
-        warn "preset botow nie zostal zastosowany - przyczyna wyzej; mozna go zastosowac w panelu MT2009 Yohara (Boty -> Presety botow)"
-    ( cd "$COMPOSE_DIR" && docker compose start game ) || warn "nie udalo sie wystartowac gry po presecie - docker compose start game"
-    env_set PLAYERBOT_PRESET swiezy
-}
-
-# The split the panel's bot_waves.new_world_split proposes: a tenth at once (50 at least) as the bot count, the
-# rest a wave from .env - a batch every two hours, as big as it takes to finish in time. Changed later on the
-# MT2009 Yohara panel's page "Stopniowe dolaczanie botow".
-set_bot_waves() {
-    [ "${BOTS_DAYS:-0}" -gt 0 ] && [ "${BOTS:-0}" -gt 0 ] || return 0
-    _start=$(( (BOTS + 5) / 10 ))
-    [ "$_start" -ge 50 ] || _start=50
-    [ "$_start" -le "$BOTS" ] || _start=$BOTS
-    _add=$((BOTS - _start))
-    [ "$_add" -gt 0 ] || return 0
-    _batches=$((BOTS_DAYS * 12))
-    _batch=$(( (_add + _batches - 1) / _batches ))
-    [ "$_batch" -le 500 ] || _batch=500
-    env_set PLAYERBOT_AUTOSPAWN_COUNT "$_start"
-    env_set PLAYERBOT_WAVE_ID "vps$(date +%s)"
-    env_set PLAYERBOT_WAVE_ADD "$_add"
-    env_set PLAYERBOT_WAVE_FIRST 0
-    env_set PLAYERBOT_WAVE_BATCH "$_batch"
-    env_set PLAYERBOT_WAVE_EVERY_MIN 120
-    say "Boty partiami: $_start od razu, potem po $_batch co 2 h - docelowo $BOTS w ciagu $BOTS_DAYS dni (panel MT2009 Yohara: Stopniowe dolaczanie botow)."
-}
-
 # A new .env: the chosen language. An existing one keeps its own unless --language (or M2_DEFAULT_LANGUAGE) names
 # one, and gets pl when it has none (an .env made before the setting).
 apply_language() {
@@ -584,7 +500,7 @@ apply_language() {
     fi
     ask_language
     env_set M2_DEFAULT_LANGUAGE "$SRV_LANGUAGE"
-    say "Domyslny jezyk serwera: $SRV_LANGUAGE (M2_DEFAULT_LANGUAGE; zmienisz go w panelu MT2009 Yohara albo w launcherze)."
+    say "Domyslny jezyk serwera: $SRV_LANGUAGE (M2_DEFAULT_LANGUAGE; zmienisz go w panelu zaawansowanym albo w launcherze)."
 }
 
 ENV_KEPT=0
