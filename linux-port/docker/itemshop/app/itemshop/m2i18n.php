@@ -165,7 +165,8 @@
 			if ($out !== $rest)
 				return $m[1] . $out;
 		}
-		if ($depth < 3 && preg_match('/(\s*(?:[:：…*!?.]|\.\.\.|\s[→↗›»]|\s\(\?\))+\s*)$/u', $core, $m) && strlen($m[1]) < strlen($core)) {
+		// 2.x classic shop: a closing bracket glued to the last piece ("Name (damski, 1 dzień)" -> "1 dzień)") goes too.
+		if ($depth < 3 && preg_match('/(\s*(?:[:：…*!?.)]|\.\.\.|\s[→↗›»]|\s\(\?\))+\s*)$/u', $core, $m) && strlen($m[1]) < strlen($core)) {
 			$head = substr($core, 0, strlen($core) - strlen($m[1]));
 			$out = m2i18n_translate($head, $t, $depth + 1);
 			if ($out !== $head)

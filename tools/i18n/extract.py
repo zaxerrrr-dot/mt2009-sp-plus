@@ -473,6 +473,13 @@ def app_itemshop():
             if not (polish(val) or label_like(val)) or re.search(r"\b(SELECT|FROM|WHERE|CONCAT|COALESCE)\b", val):
                 continue
             bag.add(val.replace("%%", "%"), name)
+    # what the shop prints from its database (names with colour / gender, the rows' pieces), collected from the pages
+    extra = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "itemshop_db_pl.txt")
+    if os.path.exists(extra):
+        for line in open(extra, encoding="utf-8"):
+            line = line.rstrip("\n")
+            if line and not line.startswith("#"):
+                bag.add(line, "itemshop_db_pl.txt")
     return bag
 
 
