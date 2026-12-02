@@ -176,7 +176,7 @@ quest deviltower_zone begin
             -- never private: whoever else stands there goes in with the jump.
             -- And anybody may take a tower of their own - "solo", a new
             -- instance of the first floor with only the player in it, as many
-            -- servers have it (Tieru, 27 September): no ground floor, no Metin
+            -- servers have it (27 September): no ground floor, no Metin
             -- of Toughness, no bots and nobody else. d.new_jump warps the
             -- player alone, and the quest's dungeon is the new one from that
             -- moment (GetDungeonForce), so the floor is filled here, as the

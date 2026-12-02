@@ -2,7 +2,7 @@
 -- package ships it in quest/_unused/dungeon/ - the code unchanged, the Korean
 -- comments in English. The package never compiled it and commented out its
 -- Guardian (20367) in Hwang Temple's npc.txt, so the map loaded and nobody
--- could enter ("Katakumby", Tieru, 26 September). The game image now compiles
+-- could enter ("Katakumby", 26 September). The game image now compiles
 -- this copy with ours and puts the Guardian back (port/shareify.py), gives
 -- Azrael's casket (50186) the group r40250 gives it, and adds the Reaper's
 -- token r40250's Reaper drops - the Dried Head (30319) the third floor asks

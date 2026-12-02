@@ -6,7 +6,7 @@
 # actually gets shown.
 #
 # WHERE THIS LIVES: /opt/seban-panel-custom -- outside the m2-updater managed
-# tree, so nothing here needs restore_after_tieru_update.sh. Run it once,
+# tree, so nothing here needs a restore script after an upstream update. Run it once,
 # after the new icon PNGs have been uploaded.
 #
 # BEFORE RUNNING:
