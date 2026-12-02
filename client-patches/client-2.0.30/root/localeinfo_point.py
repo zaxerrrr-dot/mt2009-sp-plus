@@ -299,6 +299,7 @@ def _LangWrap(func):
 	wrapped.__doc__ = func.__doc__
 	return wrapped
 
-GetApplyString = _LangWrap(GetApplyString)
-GetRareApplyString = _LangWrap(GetRareApplyString)
-GetDragonSoulApplyString = _LangWrap(GetDragonSoulApplyString)
+# The 2.x line has only some of these functions (no rare / dragon soul ones here): wrap what there is.
+for _name in ("GetApplyString", "GetRareApplyString", "GetDragonSoulApplyString"):
+	if _name in globals():
+		globals()[_name] = _LangWrap(globals()[_name])
