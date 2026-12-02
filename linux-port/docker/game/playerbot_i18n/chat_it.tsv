@@ -3,7 +3,7 @@
 # "-" = not text. Slots $NAME / {n} as in the Polish. Merged by tools/playerbot_i18n/staging.py import.
 #@codepage	1252
 an arrival radius below the navigation's own strands the bot short of it	un raggio di arrivo sotto quello della navigazione lascia il bot bloccato prima
-FAIL (-10% points)	FALLITO (-10% punti)
+REMOVE (REFINE FISH_ROD)	REMOVE (REFINE FISH_ROD)
 threw away	buttato via
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Tregua] Un bot è stato attaccato - tregua con i bot rotta.
 [Rozejm] Boty odpuszczaja ci na {1} minut. Rozejm skonczy sie, jesli zaatakujesz ktoregos z nich.	[Tregua] I bot ti lasciano in pace per {1} minuti. La tregua finisce se attacchi uno di loro.
@@ -20,12 +20,34 @@ Starozytna Dzungla	Giungla Antica
 {1}({2},{3})	{1}({2},{3})
 {1}{2}@({3},{4})hp{5}	{1}{2}@({3},{4})hp{5}
 mt2009_dgbot	-
+{1} AND pid IN (	{1} AND pid IN (
+CASE mission	CASE mission
+WHEN {1} THEN {2}	WHEN {1} THEN {2}
+Battle Pass: misja powtarzalna ukonczona ({1}. raz)!{2}	Battle Pass: missione ripetibile completata (volta {1})!{2}
+Nagroda trafila do ekwipunku.	La ricompensa è finita nell'inventario.
+Battle Pass: misja ukonczona!{1}	Battle Pass: missione completata!{1}
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: tutte le missioni della stagione completate - ritira la ricompensa finale!
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: la ricompensa finale di questa stagione è già stata ritirata.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: prima completa tutte le missioni della stagione.
+Battle Pass: misje wczytane ponownie ({1}).	Battle Pass: missioni ricaricate ({1}).
 an add stone	una pietra di aggiunta
 a change stone	una pietra di cambio
+msg {1} {2}	-
+attrs {1} {2}	attrs {1} {2}
+{1}:{2} {3}:{4}	{1}:{2} {3}:{4}
+{1}:{2}	{1}:{2}
+items {1} {2} {3} {4}	items {1} {2} {3} {4}
+reagent {1} id {2} vnum {3}	reagent {1} id {2} vnum {3}
+progress {1} {2}	progress {1} {2}
+done {1} {2} {3} {4} {5}	done {1} {2} {3} {4} {5}
+state {1} 0	state {1} 0
+state {1} {2}	state {1} {2}
+state {1} 1	state {1} 1
+changed {1}	changed {1}
 {1}:away	{1}:assente
-{1} stoi! Zbieramy sie na niego.	{1} è spawnato! Ci raduniamo lì.
 {1} stoi! Chodzcie {2}, zbieramy sie na niego - potrzebuje pomocy!	{1} è spawnato! Venite {2}, ci raduniamo lì - mi serve aiuto!
 {1} stoi! Zbieramy sie na niego - potrzebuje pomocy!	{1} è spawnato! Ci raduniamo lì - mi serve aiuto!
+{1} stoi! Zbieramy sie na niego.	{1} è spawnato! Ci raduniamo lì.
 Boty trzech krolestw pokonaly: {1} ({2} min).	I bot dei tre regni hanno sconfitto: {1} ({2} min).
 Boty z krolestwa {1} pokonaly: {2} ({3} min).	I bot del regno {1} hanno sconfitto: {2} ({3} min).
 Jasne, dodaje cie do znajomych!	Certo, ti aggiungo agli amici!
@@ -37,7 +59,6 @@ Mam juz pelna liste znajomych, sorki.	Ho già la lista amici piena, scusa.
 {1} odrzuca zaproszenie do znajomych.	{1} rifiuta la richiesta di amicizia.
 Dolinie Orkow	Valle degli Orchi
 Lochu Pajakow	Dungeon dei Ragni
-Lochu Pajakow 3	Dungeon dei Ragni 3
 Lesie Duchow	Foresta dei Fantasmi
 Czerwonym Lesie	Foresta Rossa
 Wiezy Demonow	Torre dei Demoni
@@ -100,6 +121,8 @@ gdzie sa metki na {1}?	dove sono i metin per {1}?
 ktos wie gdzie metiny {1} lvl?	qualcuno sa dove sono i metin {1} lvl?
 zwoj blogoslawienstwa	pergamena della benedizione
 kamien duszy	pietra dell'anima
+ile teraz stoja {1}?	quanto costano ora {1}?
+po ile {1} na straganach?	a quanto sono {1} nei negozi?
 kto jeszcze nie spi? xd	chi è ancora sveglio? xd
 nocna zmiana melduje sie	turno di notte presente
 dobranoc wszystkim, jeszcze jeden lvl i ide	buonanotte a tutti, ancora un lvl e vado
@@ -182,15 +205,6 @@ przegralem w karty, znowu xd	ho perso a carte, di nuovo xd
 halloween trwa, dynie leca z mobow	halloween in corso, le zucche cadono dai mob
 ktos juz ma maske dyni?	qualcuno ha già la maschera di zucca?
 Jack Pumpkin stoi w miescie, widzieliscie?	Jack Pumpkin è in città, l'avete visto?
-super kamienie trwaja, metiny stoja po kilka naraz	super pietre in corso, i metin spawnano a gruppi
-bije metina a obok jeszcze trzy xd	picchio un metin e accanto ce ne sono altri tre xd
-event na kamienie, kto idzie bic?	evento pietre, chi viene a picchiare?
-event rybacki trwa, ktos lowi?	evento pesca in corso, qualcuno pesca?
-ile prob wam wyszlo w puzzlach?	quanti tentativi vi ci sono voluti per il puzzle?
-z wedka nad wode, puzzle same sie nie ulozo xd	canna in mano vicino all'acqua, il puzzle non si fa da solo xd
-bylem u Uriela, bonus PD wziety	sono stato da Uriel, bonus exp preso
-potega madrosci trwa, idzcie do Uriela	potere della saggezza in corso, andate da Uriel
-z bonusem od Uriela leci szybciej xd	col bonus di Uriel va più veloce xd
 event trwa, zbieram co sie da	evento in corso, raccolgo quel che posso
 kwiaty dzis wszedzie xd	fiori dappertutto oggi xd
 kto robi event? ile macie?	chi fa l'evento? quanti ne avete?
@@ -213,9 +227,6 @@ Dzieci Kwiaty	Bambini Fiore
 event wielkanocny	evento di Pasqua
 skrzynki z mobow	forzieri dai mob
 Halloween (dynie z mobow)	Halloween (zucche dai mob)
-super kamienie	super pietre
-potega madrosci u Uriela	potere della saggezza da Uriel
-puzzle rybackie	puzzle di pesca
 a summon's walk must end inside the distance that counts as beside the person	il cammino di un'evocazione deve finire entro la distanza che conta come accanto alla persona
 the walk resumes past the stop distance, or it starts and stops on one step	il cammino riprende oltre la distanza di stop, altrimenti parte e si ferma in un passo
 [Gildia] {1} nie moze do ciebie dojsc.	[Gilda] {1} non riesce a raggiungerti.
@@ -309,6 +320,8 @@ kto ma	chi ha
 kto kupi	chi compra
 ktos kupi	qualcuno compra
 kupi ktos	compra qualcuno
+Mam {1} x{2} na straganie w {3}, {4} yang za calosc	Ho {1} x{2} nel negozio in {3}, {4} yang il tutto
+Mam {1} na straganie w {2}, {3} yang	Ho {1} nel negozio in {2}, {3} yang
 Kupie KU {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Compro LA {1} - mettilo in negozio a Joan o Bokjung, i bot comprano lì
 Kupie {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Compro {1} - mettilo in negozio a Joan o Bokjung, i bot comprano lì
 Nie luruje dla ciebie	Non luro per te
@@ -398,6 +411,9 @@ ktos ma {1}? dam {2}/szt	qualcuno ha {1}? do {2}/pz
 {1} na {2} najlepiej {3}	{1} per {2} meglio {3}
 {1}, ja na {2} expilem {3}	{1}, io al {2} ho exppato {3}
 {1} {2} lvl? {3}	{1} {2} lvl? {3}
+{1} {2} chodzi ok {3}	{1} {2} gira intorno a {3}
+{1}, {2} stoi teraz po {3}	{1}, {2} ora sta a {3}
+{1} na straganach {2} jest po {3}	{1} nei negozi {2} sta a {3}
 siema {1}	ciao {1}
 elo {1}	ehi {1}
 hej {1} :)	ciao {1} :)
@@ -413,7 +429,6 @@ the client	il client
 {1}Hired the mercenary {2} ({3} min left)	{1}Ho assunto il mercenario {2} (ancora {3} min)
 {1}Ide zaoferowac pomoc {2} ({3} yang za godzine)	{1}Vado a offrire aiuto a {2} ({3} yang all'ora)
 {1}Going to offer {2} my help ({3} yang an hour)	{1}Vado a offrire aiuto a {2} ({3} yang all'ora)
-{1}:{2}	{1}:{2}
 przychodzi gracz do kowala: +9 prosze. kowal: a mial pan kiedys +9? gracz: nie. kowal: no i nie bedzie xd	un giocatore va dal fabbro: +9 per favore. il fabbro: ha mai avuto un +9? il giocatore: no. il fabbro: e non lo avrà xd
 czemu metin nie chodzi na imprezy? bo i tak wszyscy go tam bija :D	perché il metin non va mai alle feste? perché tanto anche lì tutti lo picchiano :D
 ilu ninja trzeba, zeby wkrecic zarowke? nie wiadomo, nikt ich nigdy nie widzial :P	quanti ninja servono per cambiare una lampadina? non si sa, nessuno li ha mai visti :P
@@ -1605,7 +1620,12 @@ Ale czego cena?	Ma il prezzo di cosa?
 U mnie na straganie	Nel mio negozio
 stoi za	sta a
 U mnie	Da me
+Na targu widzialem $ITEM po $PRICE.	Al mercato ho visto $ITEM a $PRICE.
+$ITEM chodzi teraz po jakies $PRICE.	$ITEM adesso va sui $PRICE circa.
+Najtaniej widzialem $ITEM za $PRICE.	Il più economico che ho visto: $ITEM a $PRICE.
+Ceny sie jednak zmieniaja.	I prezzi comunque cambiano.
 Nie wiem, dawno nie widzialem tego na targu.	Non so, è da tanto che non lo vedo al mercato.
+Ciezko powiedziec, nikt tego ostatnio nie wystawial.	Difficile dirlo, ultimamente nessuno lo mette in vendita.
 Wlasnie ide na targ, zobacze co jest.	Sto andando al mercato, vedo cosa c'è.
 Ceny ostatnio skacza, trzeba uwazac.	I prezzi ultimamente saltano, bisogna stare attenti.
 Handel to moja dzialka. Kupuje tanio, sprzedaje drozej.	Il commercio è il mio campo. Compro a poco, vendo a di più.
@@ -2456,6 +2476,9 @@ O, dzieki! Zajrze tam.	Oh, grazie! Ci do un'occhiata.
 No, szukam metek	Già, cerco metin
 No, szukam spota na exp	Già, cerco uno spot per l'exp
 . Wiesz gdzie?	. Sai dove?
+Dzieki, czyli	Grazie, quindi
+. Dobrze wiedziec.	. Bene a sapersi.
+Pytalem ile stoi	Chiedevo quanto costa
 Zbieramy ekipe na bossa, wbijasz?	Raduniamo una squadra per il boss, entri?
 Tak, dalej sprzedaje	Sì, vendo ancora
 . Chcesz kupic?	. Vuoi comprare?
@@ -2620,9 +2643,9 @@ Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Nessun bo
 Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za {1} minut rozbijamy go razem.	Torre dei Demoni! Raduno al piano terra della torre vicino al Metin della Durezza - tra {1} minuti lo distruggiamo insieme.
 Gildia {1} ({2}) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za {3} minut. Kto stoi na parterze, wchodzi razem z nimi.	La gilda {1} ({2}) parte per la Torre dei Demoni: raduno al piano terra della torre, partenza tra {3} minuti. Chi sta al piano terra entra con loro.
 Rozbijamy Metin Twardosci!	Distruggiamo il Metin della Durezza!
-{1}{2}({3}{4},{5},c{6},hp{7})	{1}{2}({3}{4},{5},c{6},hp{7})
-{1}{2}(offline)	{1}{2}(offline)
-PLAYERBOT_EREBU: parties {1} of {2} - the free bots of 95+ (a healing Shaman each, {3} a party) are {4}/{5}/{6}	-
+farm:{1}/{2}	farm:{1}/{2}
+{1}{2}{3}	{1}{2}{3}
+{1}{2}(lv{3}):{4}%@{5}	{1}{2}(lv{3}):{4}%@{5}
 challenged side gave up	la parte sfidata si è arresa
 despawn preparation	preparazione despawn
 despawn duel	despawn duello
@@ -2643,8 +2666,6 @@ ruin skorpiona	rovine dello scorpione
 lodowej krainy	terra del ghiaccio
 ruiny atlantydy	rovine di atlantide
 ruin atlantydy	rovine di atlantide
-schronienie meley	rifugio di meley
-schronienia meley	rifugio di meley
 wieza demonow	torre dei demoni
 jak najbardziej	assolutamente
 pewnie ze	certo che
@@ -2770,8 +2791,6 @@ ok jestem w pt, idziemy	ok sono in pt, andiamo
 git, idziemy	ottimo, andiamo
 ok, wchodzimy?	ok, entriamo?
 mt2009_dgrun	-
-(no cap)	(senza limite)
-(no scaling)	(senza scalatura)
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	pt per $NA, cerco ancora $NEED, lvl $MIN+
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED per $NA ($MIN-$MAX lvl)
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - faccio pt, chi è $MIN-$MAX scriva
@@ -2795,27 +2814,16 @@ jest ekipa, lecimy	squadra pronta, via
 gg wp, $NA za nami ($TIME min)	gg wp, $NA fatto ($TIME min)
 gg, $TIME minut na $NA	gg, $TIME minuti per $NA
 gg ez, $NA w $TIME min	gg ez, $NA in $TIME min
-key2_used	-
-key8_used	-
-{1}:{2}:{3}s:st{4}	{1}:{2}:{3}s:st{4}
 stone dagger	pugnale di pietra
 backup weapon	arma di riserva
 backup armor	armatura di riserva
-talisman:{1}	talisman:{1}
-{1}{2}:none	{1}{2}:none
-{1}{2}:{3}	{1}{2}:{3}
-{1}:none	{1}:none
-mt2009_ss.e2	-
-mt2009_ss.map	-
-mt2009_ss.amap	-
-mt2009_ss.worn	-
-mt2009_ss.{1}{2}	-
 ({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})	-
 ({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})	-
 ({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})	-
 recording the bots' decisions	registrazione delle decisioni dei bot
 off, nothing recorded	disattivato, niente registrato
 level30_anvil	-
+{1}{2}:{3}	{1}{2}:{3}
 m2_bestials	-
 m3_waryong	-
 m2_sworn	-
@@ -2873,8 +2881,6 @@ goblin.rety	-
 goblin.phase	-
 goblin.req	-
 goblin.buffs	-
-msg {1} {2}	-
-goblin.earned	-
 event {1} {2}	-
 info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}	-
 slots {1}	-
@@ -3027,9 +3033,7 @@ a herb arrival inside the walk's own stopping distance strands the bot	un arrivo
 konie.nm	-
 konie.nb	-
 konie.ns	-
-playerbot.ishop3_chest	-
 item:{1}:{2}:{3}:{4}:{5}	-
-juki.reviewed	-
 {1}, wychodzic! Przyszlismy po was!	{1}, uscite! Siamo venuti per voi!
 Najazd na {1}! Bierzemy ta wioske!	Assalto a {1}! Prendiamo questo villaggio!
 Hej {1}, wasza wioska jest teraz nasza!	Ehi {1}, il vostro villaggio adesso è nostro!
@@ -3088,8 +3092,6 @@ Sorki, musze juz wracac do siebie.	Scusa, devo tornare a casa mia.
 Ekipa z {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	La squadra di {1} si presenta a {2}. Chi è il primo a cadere?
 Gildia {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	La gilda {1} si presenta a {2}. Chi è il primo a cadere?
 playerbot.l30_dropper	-
-labirynth.__status	-
-labirynth.complete	-
 Wallander4ever	Wallander4ever
 Wyrozniajacy sie	Eccellente
 Chodzaca Legenda	Leggenda Vivente
@@ -3211,6 +3213,7 @@ Mlodszy Hazardzista	Giocatore d'Azzardo Junior
 Starszy Hazardzista	Giocatore d'Azzardo Senior
 Naczelny Hazardzista	Giocatore d'Azzardo Capo
 Szalony Hazardzista	Giocatore d'Azzardo Pazzo
+from PLAYERBOT_LOCK_TIMEOUT_MIN	from PLAYERBOT_LOCK_TIMEOUT_MIN
 {1} lv{2}+{3} (ma lv{4}+{5})	{1} lv{2}+{3} (ha lv{4}+{5})
 {1} lv{2}+{3} (brak)	{1} lv{2}+{3} (manca)
 caly ekwipunek lv{1}+{2} ({3} lv{4}+{5})	tutto l'equipaggiamento lv{1}+{2} ({3} lv{4}+{5})
@@ -3228,16 +3231,10 @@ nothing to sell	niente da vendere
 offline shop visible	negozio offline visibile
 sold out	esaurito
 time is up	tempo scaduto
+the Stajenny	lo Stalliere
+the Dozorca	il Custode
 (the statement failed)	(l'istruzione è fallita)
 NOW() + INTERVAL {1} SECOND	-
-playerbot.g67_glove	-
-playerbot.g67_rolls	-
-glove67_refused	-
-playerbot.r67_id_{1}	-
-playerbot.r67_n_{1}	-
-rare67_refused	-
-bonus_67add	-
-bonus_67change	-
 do PŻ	ai PV
 odp strzaly	res. frecce
 odp sztylety	res. pugnali
@@ -3432,8 +3429,10 @@ Najpierw musze wstac.	Prima devo rialzarmi.
 Juz lowie ryby. Zawolaj mnie (Przywolaj), jesli mam wrocic wczesniej.	Sto già pescando. Chiamami (Richiama) se devo tornare prima.
 Jestem na zakupach - najpierw mnie zawolaj.	Sono a fare compere - prima chiamami.
 Na ryby potrzebuje {1} poziomu.	Per pescare mi serve il livello {1}.
+Daj mi Karte Wedkarska (w oknie mojej torby) - bez niej nie moge lowic.	Dammi la Licenza di pesca (nella finestra della mia borsa) - senza non posso pescare.
 Stad nie dojde nad wode - zabierz mnie do pierwszej wioski, tam jest lowisko.	Da qui non arrivo all'acqua - portami al primo villaggio, lì c'è un posto di pesca.
-Ide na ryby. Lowie, dopoki mnie nie zawolasz (Przywolaj).	Vado a pescare. Pesco finché non mi chiami (Richiama).
+Ide na ryby. Lowie, dopoki Karta Wedkarska nie wygasnie - zawolaj mnie (Przywolaj), jesli bede potrzebny.	Vado a pescare. Pesco finché la Licenza di pesca non scade - chiamami (Richiama) se ti servo.
+Karta Wedkarska sie skonczyla - wracam do ciebie.	La Licenza di pesca è scaduta - torno da te.
 Jestem na zakupach. Zawolaj mnie, jesli mam wrocic wczesniej.	Sono a fare compere. Chiamami se devo tornare prima.
 Czekam tutaj. Zawolaj mnie, kiedy bede potrzebny.	Aspetto qui. Chiamami quando ti servo.
 Od ciebie zostawiam {1} rzeczy:	Da te tengo {1} cose:
@@ -3515,7 +3514,6 @@ Ten stos jest juz pelny.	Questo stack è già pieno.
 Polaczone.	Uniti.
 Przeniesione.	Spostato.
 Kamieni smoka nie da sie tu przekazac.	Le pietre del drago non si possono passare qui.
-Broni Mlodych Bohaterow nie da sie przekazac.	Le armi dei Giovani Eroi non si possono passare.
 Nie ma tego w twojej torbie.	Non è nella tua borsa.
 Dolozone do stosu towarzysza: {1} z {2}.	Aggiunto allo stack del compagno: {1} su {2}.
 Dane towarzyszowi:	Dato al compagno:
@@ -3982,14 +3980,6 @@ Zuo event: fighting a boss	Evento Zuo: combatto un boss
 walks to the portal	va verso il portale
 goes for the guardian	va contro il guardiano
 hunts while the guardian is away	caccia mentre il guardiano è via
-mt2009_g0.banked	-
-mt2009_g0.given	-
-mt2009_g0.given2	-
-mt2009_g0.given2_at	-
-an element a Loch spot	un elemento uno spot di Loch
-fastBossSpawn{1}	-
-{1}{2}:{3}:{4}k	{1}{2}:{3}:{4}k
-a census slot a map	uno slot del censimento una mappa
 revive {1}	revive {1}
 {1}{2}/lv{3}/{4}%{5}	{1}{2}/lv{3}/{4}%{5}
 zbieram pt do swiatyni zodiaku ({1}), jeszcze {2} osob, idziemy na {3} pietro	faccio pt per il tempio dello zodiaco ({1}), ancora {2} persone, andiamo al piano {3}
@@ -3997,7 +3987,6 @@ zodiak {1}, {2} wolnych miejsc, kto ma animosfery?	zodiaco {1}, {2} posti liberi
 pt na zodiaka {1}, wbijac pod portal na dziedzincu	pt per lo zodiaco {1}, venite al portale nel cortile
 zrun_{1}	-
 do Lochu Pajakow 2	al Dungeon dei Ragni 2
-do Lochu Pajakow 3	al Dungeon dei Ragni 3
 do Lasu	alla Foresta dei Fantasmi
 do Doyyumhwaji	a Doyyumhwaji
 do Groty Wygnancow	alla Grotta dell'Esilio
@@ -4005,24 +3994,13 @@ do Groty Wygnancow 2	alla Grotta dell'Esilio 2
 do Swiatyni Ochao	al Tempio di Ochao
 do Doliny Cyklopow	alla Valle dei Ciclopi
 na Pustkowie Faraona	alle Terre del Faraone
-na Wezowe Pole	al Campo dei Serpenti
-do Krainy Gigantow	alla Terra dei Giganti
 do Zakletego Lasu	alla Foresta Incantata
-do Szczeliny Czasu	alla Faglia del Tempo
-na Hydre	dall'Idra
 na Przyladek Smoczej Glowy	al Capo Testa di Drago
 na Zbocze Gautama	al Pendio dell'Alba
 do Nefrytowej Zatoki	alla Baia della Sabbia Nera
 w Gromiste Gory	sui Monti del Tuono
-do Opuszczonej Twierdzy	alla Fortezza Abbandonata
-do Dongan	a Dongan
-do Seoganland	a Seoganland
-do Namgan	a Namgan
-na Przelecz Yilad	al Passo di Yilad
-do Wawozu Polnocnego Wiatru	alla Gola del Vento del Nord
-do Rozpadliny Dusz	alla Faglia delle Anime
-do Schronienia Polnocnego Wiatru	al Rifugio del Vento del Nord
-do Zejscia Polnocnego Wiatru	alla Discesa del Vento del Nord
+na Wezowe Pole	al Campo dei Serpenti
+do Krainy Gigantow	alla Terra dei Giganti
 $X na CH$N	$X su CH$N
 $A albo $B	$A o $B
 $A lub $B	$A o $B

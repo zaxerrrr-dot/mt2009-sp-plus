@@ -16,11 +16,13 @@
 %s drogocenne Gaya.	%s Gaya preciosos.
 %s Efekt Zestawu. Wymagany jest	%s Efeito de Conjunto. É necessário
 %s juz idzie do ciebie.	%s já vai ter contigo.
+%s kk Yang	%s mi Yang
 %s odłamków II tej samej części, Projekt	%s fragmentos II da mesma peça, Design
 %s razy.	%s vezes.
 %s szykuje potężny atak w linii - uciekaj w bok!	%s prepara um poderoso ataque em linha - foge para o lado!
 %s tys. Yang	%s mil Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s na janela = elmo Dragontino, sem eles - elmo do Dragão.
+%s wyszkolił(a) Czarnego Rumaka!	%s treinou um Corcel Negro!
 %s znalazł odpowiedni klucz!	%s encontrou a chave certa!
 %s, %s albo %s)	%s, %s ou %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	%s.º andar conquistado em %s! As escadas levam ao andar seguinte.
@@ -55,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Biblioteca do Saber: Restam %s min.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Biblioteca do Saber: desta vez sem cofre (divisão do saque: %s por %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Biblioteca do Saber: Os alvos da fase desaparecidos reaparecem (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Bilhete para Atlântida gasto. A expedição de hoje %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Bônus do cavalo: +%s%% Forte contra Monstros, +%s%% contra Chefes, +%s%% contra Metins.
 Bron 65 > 80: 2x %s,	Arma 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Arma 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Arma 87 > Kyanite: 3x %s,
@@ -84,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Elmo Dragontino (defesa): 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Elmo do Dragão (ataque): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	e %s Yang polirei %s Gaya preciosos.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	És demasiado fraco. Volta quando alcançares o nível %s.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: são necessários %sx Medalha de Equitação e %sx Materiais de Artesanato.
+Juki: potrzebny %s poziom konia.	Juki: é necessário o nível %s do cavalo.
 Kamienie smoka: %s / %s	Pedras do dragão: %s / %s
 Kamień Duszy %s	Pedra da Alma %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Catacumbas do Diabo: Sais da masmorra dentro de %s segundos.
@@ -123,6 +128,7 @@ Nagroda: %s PD.	Recompensa: %s PE.
 Najpierw ukończ %s. piętro w tym sezonie.	Primeiro conclui o %s.º andar nesta temporada.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	No máximo %s entradas por dia (hoje: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	No máximo %s expedições por dia (hoje: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: você recebe Baús de Nemere: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: Selo quebrado. Restam: %s
 Nemere: Pozostało %s min.	Nemere: Restam %s min.
 Nemere: Szel pokonany (%s/4).	Nemere: Szel derrotado (%s/4).
@@ -163,6 +169,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	D
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Derrotem 60 macacos, e depois usem o Selo da Colina (%s/%s).
 Pokonane potwory: %s/100	Monstros derrotados: %s/100
 Pokonane: %s / %s	Derrotados: %s / %s
+Pokonane: %s / 20	Derrotados: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Arqueiros Setaou derrotados: %s/50
 Pokonani: %s / 50	Derrotados: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	O Porto do Novo Continente está disponível a partir do nível %s. O barco leva-te de volta ao Cabo.
 Portowy Sklep Gaya - kupiono: %s.	Loja de Gaya do Porto - comprado: %s.
@@ -181,6 +189,7 @@ Pozostały czas: %s min.	Tempo restante: %s min.
 Przy Strazniku zostaja: %s	Ficam com o Guarda: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Poeira da Serpente: +1 minuto. Restam %s min.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	O Planalto da Ilusão aceita guerreiros a partir do nível %s.
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razador: você recebe Baús de Razador: %s.
 Razador: Pozostało %s min.	Razador: Restam %s min.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Estela apagada. Restam: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: Os alvos da fase desaparecidos reaparecem (%s).
@@ -324,6 +333,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Metins destruídos: %s / %s.
 Zniszczone: %s / 5	Destruídos: %s / 5
 Złota Księga Konia: %s/100	Livro do Cavalo Dourado: %s/100
+Łucznicy Setaou: %s/50	Arqueiros Setaou: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	O Frio Mortal de Alastor congela o chão (%s/12) - evitem os círculos brancos!
 Świetnie! Oto twoja pasza: %s sztuk.	Ótimo! Aqui está a tua forragem: %s unidades.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Templo das Serpentes: o combate começou! Tempo: %s min. Memorizem os elementos dos primeiros quatro grupos.

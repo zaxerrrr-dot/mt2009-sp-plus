@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - the lines our quests glue together, as formats (tools/i18n/data/quest_templates_pl.tsv)
-# Polish<TAB>en (by hand; UTF-8). tools/i18n/extract_server_texts.py --check en lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>en (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   %sx Materiały Rzemieślnicze 	  %sx Crafting Materials 
   %sx Medal Konny	  %sx Riding Medal
 %s (Czyściec Ognia)	%s (Purgatory Fire)
@@ -23,10 +22,12 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s is preparing a mighty attack in a line - dodge to the side!
 %s tys. Yang	%s thousand Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s in the window = Dragon helmet, without them - Dragons' helmet.
+%s wyszkolił(a) Czarnego Rumaka!	%s has trained a Black Charger!
 %s znalazł odpowiedni klucz!	%s found the right key!
 %s, %s albo %s)	%s, %s or %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	Floor %s conquered in %s! The stairs lead to the next floor.
 (stojących obok). Teraz: %s.	(standing nearby). Now: %s.
+(stojących obok, z najemnikami). Teraz: %s.	(standing nearby, incl. mercenaries). Now: %s.
 1. %s - poziom %s	1. %s - level %s
 1. miejsce: %s x 10	1st place: %s x 10
 1. miejsce: 10x %s	1st place: 10x %s
@@ -50,6 +51,7 @@ Biblioteka Wiedzy: %s zdobywa Pieczęć Biblioteki. Użyj jej, aby przyzwać nas
 Biblioteka Wiedzy: Baronówna wyczuwa %s śmiałków - ma %s%% więcej życia.	Library of Knowledge: the Baroness senses %s daredevils - she has %s%% more life.
 Biblioteka Wiedzy: Otrzymujesz: Skrzynia Biblioteki x%s (podział łupu: %s na %s).	Library of Knowledge: You receive: Library Chest x%s (loot split: %s among %s).
 Biblioteka Wiedzy: Pieczęć %s/%s złamana. Nadchodzi następna fala!	Library of Knowledge: Seal %s/%s broken. The next wave is coming!
+Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za %s sekund.	Library of Knowledge: The seal is in your inventory - without it the next wave comes by itself in %s seconds.
 Biblioteka Wiedzy: Pokonane pająki: %s / %s	Library of Knowledge: Spiders defeated: %s / %s
 Biblioteka Wiedzy: Pozostałe królowe: %s	Library of Knowledge: Queens remaining: %s
 Biblioteka Wiedzy: Pozostałe Metiny: %s	Library of Knowledge: Metins remaining: %s
@@ -57,6 +59,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Library of Knowledge: %s min left.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Library of Knowledge: no chest this time (loot split: %s among %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Library of Knowledge: The missing stage targets appear again (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Atlantis Ticket used. Today's expedition %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Horse bonus: +%s%% Strong vs. Monsters, +%s%% vs. Bosses, +%s%% vs. Metin Stones.
 Bron 65 > 80: 2x %s,	Weapon 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Weapon 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Weapon 87 > Cyanite: 3x %s,
@@ -64,6 +67,7 @@ Cena: %s Yang za bilet.	Price: %s Yang per ticket.
 Do Erebu wchodzi najwyżej %s osób.	At most %s people may enter Erebu.
 Do Erebu wejdzie tylko grupa co najmniej %s osób.	Only a group of at least %s people may enter Erebu.
 Do Głębi wchodzi drużyna od %s do %s osób	A group of %s to %s people enters the Depths
+Dopalacz: %s	Booster: %s
 dopiero od poziomu %s.	only from level %s.
 Doświadczenie: %s	Experience: %s
 Drużyna od %s do %s osób, poziom %s+,	A group of %s to %s people, level %s+,
@@ -86,6 +90,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Dragon Helmet (defence): 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Dragons' Helmet (attack): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	and %s Yang I'll polish %s precious Gaya.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	You are too weak. Come back when you reach level %s.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: you need %sx Horse Medal and %sx Crafting Materials.
+Juki: potrzebny %s poziom konia.	Juki: horse level %s required.
 Kamienie smoka: %s / %s	Dragon stones: %s / %s
 Kamień Duszy %s	Spirit Stone %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Devil's Catacomb: You will leave the dungeon in %s seconds.
@@ -125,6 +131,7 @@ Nagroda: %s PD.	Reward: %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	First complete floor %s this season.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	At most %s entries per day (today: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	At most %s expeditions per day (today: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: you receive Nemere's Chests: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: Seal broken. Remaining: %s
 Nemere: Pozostało %s min.	Nemere: %s min left.
 Nemere: Szel pokonany (%s/4).	Nemere: Szel defeated (%s/4).
@@ -133,6 +140,7 @@ Nie masz przy sobie %s Yang.	You do not have %s Yang on you.
 Nie udało się wydać broni (kod %s). Zgłoś to administratorowi serwera.	The weapon could not be handed out (code %s). Report it to the server administrator.
 Od poziomu %s i 1. Poziomu Czempiona.	From level %s and Champion Level 1.
 Od poziomu %s, grupa od %s osób, 30 minut;	From level %s, a group of %s people or more, 30 minutes;
+Od poziomu %s, sam albo w grupie. Po ukończeniu lub	From level %s, solo or in a group. After finishing or
 Od poziomu %s, tylko w grupie. Każdy musi	From level %s, group only. Everyone must
 Od poziomu %s, tylko w grupie. Po ukończeniu lub	From level %s, group only. After completing or
 Od poziomu %s. Sam albo z drużyną.	From level %s. Alone or with a group.
@@ -165,6 +173,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	D
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Defeat 60 monkeys, then use the Hill Seal (%s/%s).
 Pokonane potwory: %s/100	Monsters defeated: %s/100
 Pokonane: %s / %s	Defeated: %s / %s
+Pokonane: %s / 20	Defeated: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Setaou Archers defeated: %s/50
 Pokonani: %s / 50	Defeated: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	The Port of the New Continent is available from level %s. The boat takes you back to the Cape.
 Portowy Sklep Gaya - kupiono: %s.	Gaya Port Shop - bought: %s.
@@ -175,6 +185,12 @@ poziom %s	level %s
 Poziom konia: %s -> %s	Horse level: %s -> %s
 poziomu %s.	level %s.
 Pozostalo podrozy: %s	Journeys remaining: %s
+Pozostała Skażona Skóra : %s	Corrupted Hide remaining : %s
+Pozostałe Potwory : %s	Monsters remaining : %s
+Pozostałe skażone kamienie duchowe : %s	Corrupted Soul Stones remaining : %s
+Pozostałe Skażone Kwiaty : %s	Corrupted Flowers remaining : %s
+Pozostałe Skażone Rdzenie : %s	Corrupted Cores remaining : %s
+Pozostałe Skażone Rogi : %s	Corrupted Horns remaining : %s
 Pozostałe stele: %s	Steles remaining: %s
 Pozostałe teleporty: %s z %s.	Teleports remaining: %s of %s.
 Pozostało: %s	Remaining: %s
@@ -183,9 +199,11 @@ Pozostały czas: %s min.	Time remaining: %s min.
 Przy Strazniku zostaja: %s	Staying with the Guardian: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Serpent Dust: +1 minute. %s min left.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	The Plateau of Illusion admits warriors from level %s.
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razador: you receive Razador's Chests: %s.
 Razador: Pozostało %s min.	Razador: %s min left.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Stele extinguished. Remaining: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: The missing stage targets appear again (%s).
+Riposta: %s	Riposte: %s
 Rosy En-Tai (PB): %s / %s.	En-Tai Dew (RX): %s / %s.
 Rosy En-Tai (SZC): %s / %s.	En-Tai Dew (TR): %s / %s.
 Ruiny Atlantydy (%s/6): %s	Ruins of Atlantis (%s/6): %s
@@ -306,6 +324,7 @@ Za słabi, by wejść (poziom %s+):	Too weak to enter (level %s+):
 Za słabi, by wejść na pokład (poziom %s+):	Too weak to go aboard (level %s+):
 Zabij %s Wojowników En-Tai (PB) i wróć do mnie.	Kill %s En-Tai Warriors (RX) and come back to me.
 Zabij %s Wojowników En-Tai (SZC) i wróć do mnie.	Kill %s En-Tai Warriors (TR) and come back to me.
+Zadanie wykonane. Wróć do %s.	Quest complete. Return to %s.
 Zaginione Metiny pojawiają się ponownie (%s).	The missing Metins appear again (%s).
 Zaklęty Las (PB): zostało %s min. Po czasie grupa wróci na Płaskowyż Iluzji.	Enchanted Forest (RX): %s min left. When the time is up, the group returns to the Plateau of Illusion.
 Zaklęty Las (SZC): zostało %s min. Po czasie grupa wróci na Płaskowyż Iluzji.	Enchanted Forest (TR): %s min left. When the time is up, the group returns to the Plateau of Illusion.
@@ -326,21 +345,9 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Metins destroyed: %s / %s.
 Zniszczone: %s / 5	Destroyed: %s / 5
 Złota Księga Konia: %s/100	Golden Horse Book: %s/100
+Łucznicy Setaou: %s/50	Setaou Archers: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Alastor's Deadly Chill binds the ground (%s/12) - avoid the white circles!
 Świetnie! Oto twoja pasza: %s sztuk.	Great! Here is your fodder: %s pieces.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Serpent Temple: the fight has begun! Time: %s min. Remember the elements of the first four groups.
 Świątynia Węży: zostało %s min.	Serpent Temple: %s min left.
 żywioł %s	element %s
-Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za %s sekund.	Library of Knowledge: The seal is in your inventory - without it the next wave comes by itself in %s seconds.
-# MT2009_PLUS_TL_FIX_20261120_V1 - translations for the players' reports of 20 November 2026 (Discord "Translation issues")
-Zadanie wykonane. Wróć do %s.	Quest complete. Return to %s.
-Pozostałe Potwory : %s	Monsters remaining : %s
-Pozostałe Skażone Kwiaty : %s	Corrupted Flowers remaining : %s
-Pozostałe Skażone Rdzenie : %s	Corrupted Cores remaining : %s
-Pozostałe Skażone Rogi : %s	Corrupted Horns remaining : %s
-Pozostała Skażona Skóra : %s	Corrupted Hide remaining : %s
-Pozostałe skażone kamienie duchowe : %s	Corrupted Soul Stones remaining : %s
-Dopalacz: %s	Booster: %s
-Riposta: %s	Riposte: %s
-Od poziomu %s, sam albo w grupie. Po ukończeniu lub	From level %s, solo or in a group. After finishing or
-(stojących obok, z najemnikami). Teraz: %s.	(standing nearby, incl. mercenaries). Now: %s.

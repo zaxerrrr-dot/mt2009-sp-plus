@@ -242,7 +242,7 @@ Admirał Angmur pragnie ci podziękować. Udaj się[ENTER]do niego. 	Admiral Ang
 Admirał Angmur prosi cię o pomoc. Dowiedz się,[ENTER]czego on chce. 	Admiral Angmur bittet dich um Hilfe. Finde[ENTER]heraus, was er möchte.
 Admirał Angmur prosi cię o pomoc. Idź do niego. 	Admiral Angmur bittet um deine Hilfe. Gehe zu ihm.
 Admirał Angmur znów potrzebuje twojej pomocy. Idź[ENTER]do niego. 	Admiral Angmur braucht noch einmal deine Hilfe.[ENTER]Gehe zu ihm.
-Agent Lądowy: 	GrundstÃ¼cksverwalter:
+Agent Lądowy: 	Grundstücksverwalter:
 Agwi nie można tak po prostu zgładzić jak[ENTER]zwykłych demonów. My, Wojownicy Mroku,[ENTER]wypróbowaliśmy już wszystkiego, ale bez[ENTER]powodzenia. 	Anders als gewöhnliche Dämonen kann man die Agwi[ENTER]nicht so einfach töten. Wir Schattenkrieger haben[ENTER]bereits alles Erdenkliche versucht - doch stets[ENTER]ohne Erfolg.
 Ah so wie ich es erwartet hatte Das ist höchst bemerkenswert Ich werde dieses Papier etwas näher untersuchen Ruhe dich solange aus 	Ah, so wie ich es erwartet hatte! Das ist höchst[ENTER]bemerkenswert. Ich werde dieses Papier etwas näher[ENTER]untersuchen. Ruhe dich solange aus. 
 Ah willkommen Du hast das Reine Lumen bei dir Phantastisch 	Ah, willkommen! Du hast das Reine Lumen bei dir?[ENTER]Phantastisch! 
@@ -1481,8 +1481,8 @@ Giganci są bardzo potężnymi przeciwnikami.[ENTER]Ale nie mamy innego wyjścia
 Gigantyczne Niedźwiedzie 	Riesendunkelbären
 Gildia 	Gilde
 Gildia %s mam dobra szansę wygrania z gildią %s[ENTER]%d pkt.[ENTER]Na która gildię chcesz postawić? 	Gilde %s hat gute Chancen über Gilde %s mit %d[ENTER]Punkt(en) zu gewinnen.[ENTER]Auf welche Gilde möchtest du setzen?
-Gildia nabyła teren! 	Die Gilde hat das GrundstÃ¼ck erworben!
-Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Eine Gilde, die bereits Land besitzt, kann kein[ENTER]weiteres GrundstÃ¼ck kaufen.
+Gildia nabyła teren! 	Die Gilde hat das Grundstück erworben!
+Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Eine Gilde, die bereits Land besitzt, kann kein[ENTER]weiteres Grundstück kaufen.
 Gilotynowe Ostrze 	Enthauptungsklinge
 Giń!	Stirb!
 Giń! 	Stirb!
@@ -1943,13 +1943,13 @@ Jestem taki głodny... walcz ze mną! 	Mein Bauch wird diesen Kampf entscheiden!
 Jestem taki silny! Potrafię udźwignąć wielki ciężar! 	Schau, wie stark ich bin: Ich kann diese riesige Keule schwingen!
 Jestem taki zajęty! 	Ich bin ziemlich beschäftigt!
 Jestem Thorr Sarch! Czego ode mnie chcesz?[ENTER]Nie umarłem, wrócę do żywych. Będą mnie wspierać[ENTER]legiony wojowników![ENTER][ENTER]Zakończyłeś Wojnę Królestw.[ENTER]Wszyscy uczestnicy zostaną przeniesieni do miasta. 	Ich bin Thorr Sarch! Was wollt ihr schon gegen[ENTER]mich ausrichten? Ich bin nicht tot, sondern werde[ENTER]auferstehen. Heerscharen meiner Krieger werden[ENTER]mir folgen![ENTER]Ihr habt die Reichsschlacht beendet. Alle werden[ENTER]zum Dorf transportiert.
-Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Ich bin nur der GrundstÃ¼cksverwalter und kann den[ENTER]Preis daher nicht senken. Du benÃ¶tigst mehr Yang.
+Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Ich bin nur der Grundstücksverwalter und kann den[ENTER]Preis daher nicht senken. Du benötigst mehr Yang.
 Jestem w dużej jaskini gdzie żyją małpy, ale[ENTER]nawet tu ilość złej energii jest[ENTER]niewystarczająca. Czas ucieka... Nie ma[ENTER]specjalnych metod. Każdy jest wstrząśnięty z[ENTER]powodu strachu. Nie chcę myśleć co się może stać[ENTER]gdy zawiodę. Czy uda nam się znaleźć miejsce[ENTER]zanim nadciągnie kawaleria Lee Seop? 	Ich bin nun in der tiefen Höhle, wo die Affen[ENTER]wohnen. Alle meine Begleiter zittern vor Angst,[ENTER]aber auch hier reicht die angesammelte böse[ENTER]Energie nicht aus.[ENTER]Die Zeit vergeht viel zu schnell und Lee Seops[ENTER]Armee kommt immer näher. Ob wir es noch[ENTER]rechtzeitig schaffen?
 Jestem Wonda-Rim, bratanek Chaegiraba. Mój wujek[ENTER]jest bardzo sławnym biologiem! Znasz go? Zajmuje[ENTER]się sporządzaniem mikstur z przeróżnych ziół.[ENTER]Odkrył, że jeśli zmiesza się 100 Wód Bo z Morwą,[ENTER]to można otrzymać bardzo silną ochronę przed[ENTER]magią. Z tego co wiem, Huahn-So jest w stanie[ENTER]przygotować taką miksturę. Wystarczy, że dasz mu[ENTER]odpowiednie składniki. 	Ich bin Wonda-Rim, der Neffe von Chaegirab. Mein[ENTER]Onkel ist eine Berühmtheit! Kennst du ihn? Er[ENTER]experimentiert viel mit Tränken und Kräutern.[ENTER]Dabei hat er herausgefunden, dass man einen sehr[ENTER]mächtigen Schutz gegen magische Energie erhält,[ENTER]wenn man 100 Bo-Wasser mit einer Maulbeere[ENTER]mischt. Soweit ich weiß, kann Huahn-So solche[ENTER]Tränke herstellen, wenn du ihm die Zutaten[ENTER]bringst.
 Jestem Yaholo, Strażnik Ołtarza Mocy.[ENTER]Budynek ten umożliwia posiadanie większej ilości[ENTER]członków w gildii.[ENTER]Wraz ze wzrostem potęgi gildii, możesz[ENTER]rozbudowywać Ołtarz Mocy i w ten sposób przyjąć[ENTER]więcej członków do gildii. 	Ich bin Yaholo, der Wächter des Altars der Kraft.[ENTER]Dieses Bauwerk ermöglicht es deiner Gilde, mehr[ENTER]Mitglieder aufzunehmen. Wenn deine Gilde stärker[ENTER]wird, kannst du einen größeren Altar bauen und[ENTER]somit weitere Mitglieder aufnehmen.
 Jestem zajęta tutaj w sklepie i nie mogę sama jej[ENTER]zdobyć. Jeśli przyniesiesz mi Butelkę,[ENTER]odpowiednio Cię wynagrodzę. 	Ich bin hier im Laden beschäftigt und kann sie[ENTER]mir nicht selber holen. Wenn du mir diese Flasche[ENTER]bringst, werde ich dich belohnen.
 Jestem zajęty. 	Ich bin beschäftigt.
-Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Ich bin GrundstÃ¼cksverwalter und zustÃ¤ndig fÃ¼r[ENTER]den Verkauf von LandflÃ¤chen. Bevor die Monster[ENTER]das Land in der Mitte des Kontinents besetzten,[ENTER]hatten wir nicht unter Landknappheit zu leiden[ENTER]und es ging allen gut. Jetzt verkaufe ich das[ENTER]Land nur noch an die Gildenleiter, die es als[ENTER]Gildenland nutzen.[ENTER]Willst du dieses GrundstÃ¼ck kaufen?
+Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Ich bin Grundstücksverwalter und zuständig für[ENTER]den Verkauf von Landflächen. Bevor die Monster[ENTER]das Land in der Mitte des Kontinents besetzten,[ENTER]hatten wir nicht unter Landknappheit zu leiden[ENTER]und es ging allen gut. Jetzt verkaufe ich das[ENTER]Land nur noch an die Gildenleiter, die es als[ENTER]Gildenland nutzen.[ENTER]Willst du dieses Grundstück kaufen?
 Jesteś bardzo dzielny. Życzę ci powodzenia w[ENTER]głębi tego przerażającego miejsca... 	Du bist sehr tapfer. Ich wünsche dir viel Erfolg[ENTER]in den Tiefen dieses grauenvollen Ortes...
 Jesteś bardzo odważny.[ENTER]Myślę, że możesz pokonać ten Gang. 	Wie mutig du bist! Ich glaube, du kannst die[ENTER]Schwarzwindbande besiegen!
 Jesteś dokuczliwy![ENTER]Co powiesz na służenie Królestwu? Tam gdzieś jest[ENTER]Tajemna Sekta wyznająca mroczną religię. Złap 100[ENTER]członków tej sekty i przynieś ich tu. Masz 30[ENTER]minut. 	Du schon wieder![ENTER]Wie wäre es, dem Reich erneut zu dienen? Es gibt[ENTER]irgendwo eine esoterische Sekte eines düsteren[ENTER]Glaubens. Töte 100 Mitglieder dieser esoterischen[ENTER]Sekte und bring sie her. Du hast 30 Minuten Zeit.
@@ -5197,7 +5197,7 @@ Ten przeklęty niedźwiedź zniszczył moją Wędkę! 	Dieser verdammte Bär hat
 Ten Skrypt Karapaks jest niestety uszkodzony i[ENTER]nie mogę go użyć. Przynieś mi inny. 	Dieses Carapax-Skript wurde leider beschädigt und[ENTER]ich kann es nicht verwenden. Bringe mir ein[ENTER]anderes.
 Ten szalony Dozorca zawsze przysyła mi dzieci![ENTER]Jesteś zbyt młody, wróć kiedy podrośniesz. 	Dieser verrückte Lagerverwalter schickt mir[ENTER]dauernd Milchbubis! Du bist noch nicht reif. Komm[ENTER]wieder, wenn du erwachsen bist.
 Ten tam jest fajnie tłuściutki. Jest mój! 	Der da ist schön fett. Der gehört mir!
-Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Dieses GrundstÃ¼ck wurde bereits an eine andere[ENTER]Gilde verkauft. Tut mir leid.
+Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Dieses Grundstück wurde bereits an eine andere[ENTER]Gilde verkauft. Tut mir leid.
 Ten topór służy mi od ponad 20 lat. 	Diese Axt leistet mir seit 20 Jahren treue Dienste.
 Ten zwiędnięty Kwiat nie jest zbyt dekoracyjny.[ENTER]Tyle prac na nic! 	Diese verwelkte Blume ist nicht dekorativ.[ENTER]So viel Arbeit für nichts!
 Ten... pierścień... to moja Obrączka! Teraz mój[ENTER]mąż może spoczywać w pokoju... Schowam tą[ENTER]Obrączkę razem z listem ode mnie. Od teraz będę[ENTER]żyła samotnie. Odzyskałam chociaż Obrączkę. To[ENTER]miłe uczucie. Jestem Ci bardzo wdzięczna. 	Dieser Ring... ist... mein Ehering! Vielen Dank![ENTER]Jetzt kann mein Ehemann in Frieden ruhen.[ENTER]Ich werde diesen Ring zusammen mit einem Brief[ENTER]von mir vergraben![ENTER]Von jetzt an werde ich allein leben.[ENTER]Zumindest habe ich seinen Ehering wieder![ENTER]Das ist ein wunderbares Gefühl. Ich danke dir,[ENTER]ich danke dir so sehr.
@@ -6080,7 +6080,7 @@ Wróć na 1. Poziom 	Zurück in die 1. Ebene
 Wróć później. 	Komm später wieder.
 Wróć szybko do Handlarki Różności. 	Schnell zurück zur Gemischtwarenhändlerin.
 Wróć z %s x Olejek Piżmowy. 	Komme mit %s x Moschusöl!
-Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Komm wieder, wenn du es dir anders Ã¼berlegt hast.[ENTER]Und bedenke: Wer zuerst kommt, mahlt zuerst.
+Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Komm wieder, wenn du es dir anders überlegt hast.[ENTER]Und bedenke: Wer zuerst kommt, mahlt zuerst.
 Wschodnia plaża 	Östlicher Strand
 Wskazana postać nie posiada wymaganego[ENTER]doświadczenia do zarządzania Gildią.[ENTER](minimum 40 poziom) 	Der ausgewählte Charakter besitzt nicht genügend[ENTER]Erfahrung, um eine Gilde anzuführen.[ENTER](mindestens Level 40)
 Wskazówka 	Der Hinweis

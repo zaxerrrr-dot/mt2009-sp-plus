@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - pieces our quests glue to values (tools/i18n/data/quest_fragments_pl.tsv) - replaced inside a line
-# Polish<TAB>es (by hand; UTF-8). tools/i18n/extract_server_texts.py --check es lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>es (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (Czyściec Ognia)	 (Purgatorio de Fuego)
  (dzisiejsze wejścia)	 (entradas de hoy)
  (Kamień Driad)	 (Piedra de las Dríades)
@@ -30,6 +29,7 @@
  Kamyków i 	 Piedras Centelleantes y 
  Kamyków, 	 Piedras Centelleantes, 
  Kamyków, Kamienia Duszy (+0 do +3)	 Piedras Centelleantes, una Piedra Espiritual (+0 a +3)
+ kk Yang	 mill. Yang
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 tiene la Llave de Atlantis. ¡Entregádsela a la Columna de Concha correcta!
  Metiny Drzewnych Stworzeń (PB).	 Metin de las Criaturas Arbóreas (IM).
  Metinów Drzewnych Stworzeń (SZC).	 Metin de las Criaturas Arbóreas (ET).
@@ -46,6 +46,7 @@
  PD.	 EXP.
  potworów głębin.	 monstruos de las profundidades.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 se alza de nuevo - ¡Beran-Setaou vuelve a ser invulnerable!
+ poziom konia.	 de nivel de caballo.
  Ros En-Tai (PB).	 Rocíos En-Tai (IM).
  Ros En-Tai (SZC).	 Rocíos En-Tai (ET).
  s wracacie do Upiornego Strażnika po nagrodę.	 s volvéis con el Guardián Fantasmal a por la recompensa.
@@ -77,6 +78,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 Guerreros En-Tai (IM) y vuelve conmigo.
  Wojowników En-Tai (SZC) i wróć do mnie.	 Guerreros En-Tai (ET) y vuelve conmigo.
  wypraw dziennie (dziś: 	 expediciones al día (hoy: 
+ wyszkolił(a) Czarnego Rumaka!	 ha entrenado un Corcel Negro!
  Yang - nie masz tyle przy sobie.	 Yang - no llevas tanto encima.
  Yang - za mało przy sobie:	 Yang - no llevas suficiente encima:
  Yang oraz	 Yang y
@@ -96,7 +98,10 @@
  śmiałków - ma 	 valientes - tiene 
 ! Pokonaj ich, by zdobyć piętro.	! Derrótalos para conquistar el piso.
 ! Schody prowadzą na następne piętro.	! Las escaleras llevan al siguiente piso.
+% p. Bossom, +	% contra jefes, +
+% p. Metinom.	% contra Metins.
 % PŻ). Antidotum SungMa ją zdejmuje.	% PV). El Antídoto Sung Ma la elimina.
+% Silny p. Potworom, +	% fuerte contra monstruos, +
 % więcej życia.	% más de vida.
 %. Kontynuować?	%. ¿Continuar?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. También puedes arrastrar las Piedras Centelleantes sobre mí.
@@ -115,6 +120,7 @@
 . Bez czekania między wyprawami.	. Sin espera entre expediciones.
 . Broń zniknie za 15 dni (także założona).	. El arma desaparece a los 15 días (también equipada).
 . Doświadczenie z tamtych	. La experiencia de aquellos
+. Limit 	. Límite 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	.º piso no se pudo guardar ahora - la recibirás la próxima vez que completes este piso.
 . piętro ukończone w 	.º piso completado en 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	.º piso de esta temporada te espera en el Almacén de la Item Shop.
@@ -156,6 +162,7 @@ Biblioteka Wiedzy: Pozostało 	Biblioteca del Saber: Quedan
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Biblioteca del Saber: esta vez sin cofre (reparto del botín: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Biblioteca del Saber: Los objetivos perdidos de la etapa reaparecen (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Billete a Atlantis usado. La expedición de hoy 
+Bonus konia: +	Bonus del caballo: +
 Bron 65 > 80: 2x 	Arma 65 > 80: 2x 
 Bron 80 > 87: 3x 	Arma 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Arma 87 > Cianita: 3x 
@@ -185,6 +192,8 @@ Hełm Dragona (obrona): 5x 	Casco de Dragón (defensa): 5x
 Hełm Smoków (atak): 5x 	Casco de los Dragones (ataque): 5x 
 ich: 	de ellos: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Eres demasiado débil. Vuelve cuando alcances el nivel 
+Juki: potrzeba 	Juki: hacen falta 
+Juki: potrzebny 	Juki: hace falta el nivel de caballo 
 Kamienie smoka: 	Piedras de dragón: 
 Kamień Duszy 	Piedra Espiritual 
 Katakumby Diabła: Wyjdziesz z lochu za 	Catacumba del Diablo: Saldrás de la mazmorra en 
@@ -217,6 +226,7 @@ Mój wynik: 	Mi resultado:
 Nadciąga grupa żywiołu 	Se acerca un grupo de elemento 
 Najpierw ukończ 	Primero completa el 
 Najwyżej 	Como máximo 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: recibes Baúles de Nemere: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Sello roto. Quedan: 
 Nemere: Pozostało 	Nemere: Quedan 
 Nemere: Szel pokonany (	Nemere: Szel derrotado (
@@ -241,6 +251,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Derrotad
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Derrotad a 60 monos y luego usad el Sello de la Colina (
 Pokonane potwory: 	Monstruos derrotados: 
 Pokonane: 	Derrotados: 
+Pokonani Łucznicy Setaou: 	Arqueros de Setaou derrotados: 
 Pokonani: 	Derrotados: 
 Port Nowego Kontynentu jest dostępny od poziomu 	El Puerto del Nuevo Continente está disponible desde el nivel 
 Portowy Sklep Gaya - kupiono: 	Mercado Gaya del Puerto - comprado: 
@@ -255,6 +266,8 @@ Pozostało: 	Quedan:
 Przy Strazniku zostaja: 	Se quedan con el Guardián: 
 Pył Wężowy: +1 minuta. Zostało 	Polvo de serpiente: +1 minuto. Quedan 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	La Meseta de la Ilusión acoge a guerreros desde el nivel 
+Razador: 	Arrador: 
+Razador: otrzymujesz Skrzynie Razadora: 	Arrador: recibes Baúles de Arrador: 
 Razador: Pozostało 	Razador: Quedan 
 Razador: Stela zgaszona. Pozostało: 	Razador: Estela apagada. Quedan: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Los objetivos perdidos de la etapa reaparecen (
@@ -341,7 +354,9 @@ Wzgórze Wukonga: Pozostało: 	Colina de Wukong: Quedan:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Colina de Wukong: esta vez sin cofre (reparto del botín: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Colina de Wukong: Los objetivos perdidos de la etapa reaparecen (
 x Materiały Rzemieślnicze 	x Materiales de Artesanía 
+x Materiały Rzemieślnicze.	x Materiales de Artesanía.
 x Medal Konny	x Medalla de Caballo
+x Medal Konny i 	x Medalla de caballo y 
 Z tej zbroi zrobie: 	Con esta armadura haré: 
 Z łusek i rogów Balathora zrobię 	Con escamas y cuernos de Balathor haré 
 Za 	Por 
@@ -368,6 +383,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Metin destruidos: 
 Zniszczone: 	Destruidos: 
 Złota Księga Konia: 	Manual de hípica dorado: 
+Łucznicy Setaou: 	Arqueros de Setaou: 
 Śmiertelny Chłód Alastora skuwa ziemię (	El Frío Mortal de Alastor congela el suelo (
 Świetnie! Oto twoja pasza: 	¡Genial! Aquí tienes tu forraje: 
 Świątynia Węży: walka się zaczęła! Czas: 	Templo de la Serpiente: ¡la lucha ha empezado! Tiempo: 

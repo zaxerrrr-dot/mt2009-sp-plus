@@ -22,6 +22,7 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s ετοιμάζει ισχυρή επίθεση σε ευθεία - απέφυγε στο πλάι!
 %s tys. Yang	%s χιλ. Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s στο παράθυρο = Κράνος Dragon, χωρίς αυτά - Κράνος των Δράκων.
+%s wyszkolił(a) Czarnego Rumaka!	Ο/Η %s εκπαίδευσε ένα Μαύρο Άτι!
 %s znalazł odpowiedni klucz!	%s βρήκε το σωστό κλειδί!
 %s, %s albo %s)	%s, %s ή %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	%s. όροφος καταλήφθηκε σε %s! Οι σκάλες οδηγούν στον επόμενο όροφο.
@@ -56,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Βιβλιοθήκη της Γνώσης: 
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Βιβλιοθήκη της Γνώσης: αυτή τη φορά χωρίς σεντούκι (μοιρασιά λείας: %s σε %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Βιβλιοθήκη της Γνώσης: Οι χαμένοι στόχοι του σταδίου εμφανίζονται ξανά (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Το Εισιτήριο της Ατλαντίδας χρησιμοποιήθηκε. Η σημερινή εκστρατεία %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Μπόνους αλόγου: +%s%% Δυνατό ενάντια σε Τέρατα, +%s%% ενάντια σε Αρχηγούς, +%s%% ενάντια σε Metin.
 Bron 65 > 80: 2x %s,	Όπλο 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Όπλο 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Όπλο 87 > Κυανίτης: 3x %s,
@@ -85,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Κράνος Dragon (άμυνα): 5x %s, 5
 Hełm Smoków (atak): 5x %s, 5x %s,	Κράνος των Δράκων (επίθεση): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	και %s Yang θα γυαλίσω %s πολύτιμα Gaya.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	Είσαι πολύ αδύναμος. Γύρνα όταν φτάσεις στο επίπεδο %s.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: χρειάζεσαι %sx Μετάλλιο Αλόγου και %sx Υλικά Χειροτεχνίας.
+Juki: potrzebny %s poziom konia.	Juki: χρειάζεται επίπεδο αλόγου %s.
 Kamienie smoka: %s / %s	Πέτρες δράκου: %s / %s
 Kamień Duszy %s	Πέτρα Ψυχής %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Κατακόμβες του Διαβόλου: Θα βγεις από τη δοκιμασία σε %s δευτερόλεπτα.
@@ -124,6 +128,7 @@ Nagroda: %s PD.	Ανταμοιβή: %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	Πρώτα ολοκλήρωσε τον %s. όροφο αυτής της σεζόν.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	Το πολύ %s είσοδοι την ημέρα (σήμερα: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	Το πολύ %s εκστρατείες την ημέρα (σήμερα: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: λαμβάνεις Σεντούκια Nemere: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: Η σφραγίδα έσπασε. Απομένουν: %s
 Nemere: Pozostało %s min.	Nemere: Απομένουν %s λεπ.
 Nemere: Szel pokonany (%s/4).	Nemere: Ο Szel νικήθηκε (%s/4).
@@ -164,6 +169,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	�
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Νικήστε 60 πιθήκους, και μετά χρησιμοποιήστε τη Σφραγίδα του Λόφου (%s/%s).
 Pokonane potwory: %s/100	Τέρατα που νικήθηκαν: %s/100
 Pokonane: %s / %s	Νικημένα: %s / %s
+Pokonane: %s / 20	Νικημένα: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Νικημένοι Τοξότες Setaou: %s/50
 Pokonani: %s / 50	Νικημένοι: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	Το Λιμάνι της Νέας Ηπείρου είναι διαθέσιμο από το επίπεδο %s. Η βάρκα σε πηγαίνει πίσω στο Ακρωτήρι.
 Portowy Sklep Gaya - kupiono: %s.	Κατάστημα Gaya του Λιμανιού - αγοράστηκε: %s.
@@ -182,6 +189,8 @@ Pozostały czas: %s min.	Υπόλοιπος χρόνος: %s λεπ.
 Przy Strazniku zostaja: %s	Μένουν στον Φύλακα: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Σκόνη Φιδιού: +1 λεπτό. Απομένουν %s λεπ.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	Το Οροπέδιο της Ψευδαίσθησης δέχεται πολεμιστές από το επίπεδο %s.
+Razador: %s	Ραζαδόρ: %s
+Razador: otrzymujesz Skrzynie Razadora: %s.	Ραζαδόρ: λαμβάνεις Σεντούκια Ραζαδόρ: %s.
 Razador: Pozostało %s min.	Razador: Απομένουν %s λεπ.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Η Στήλη έσβησε. Απομένουν: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: Οι χαμένοι στόχοι του σταδίου εμφανίζονται ξανά (%s).
@@ -325,6 +334,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Καταστραμμένα Metin: %s / %s.
 Zniszczone: %s / 5	Καταστράφηκαν: %s / 5
 Złota Księga Konia: %s/100	Χρυσό Βιβλίο Αλόγου: %s/100
+Łucznicy Setaou: %s/50	Τοξότες Setaou: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Το Θανατηφόρο Ψύχος του Alastor παγώνει το έδαφος (%s/12) - αποφύγετε τους λευκούς κύκλους!
 Świetnie! Oto twoja pasza: %s sztuk.	Υπέροχα! Να η τροφή σου: %s τεμάχια.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Ναός των Φιδιών: η μάχη ξεκίνησε! Χρόνος: %s λεπ. Θυμηθείτε τα στοιχεία των πρώτων τεσσάρων ομάδων.

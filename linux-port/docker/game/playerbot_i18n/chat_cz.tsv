@@ -3,7 +3,7 @@
 # "-" = not text. Slots $NAME / {n} as in the Polish. Merged by tools/playerbot_i18n/staging.py import.
 #@codepage	1250
 an arrival radius below the navigation's own strands the bot short of it	poloměr příchodu menší než u navigace nechá bota zaseknout před cílem
-FAIL (-10% points)	NEÚSPĚCH (-10 % bodů)
+REMOVE (REFINE FISH_ROD)	REMOVE (REFINE FISH_ROD)
 threw away	zahozeno
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Příměří] Bot byl napaden - příměří s boty je zrušeno.
 [Rozejm] Boty odpuszczaja ci na {1} minut. Rozejm skonczy sie, jesli zaatakujesz ktoregos z nich.	[Příměří] Boti tě nechají na pokoji {1} minut. Příměří skončí, pokud na některého z nich zaútočíš.
@@ -20,12 +20,34 @@ Starozytna Dzungla	Prastará džungle
 {1}({2},{3})	{1}({2},{3})
 {1}{2}@({3},{4})hp{5}	{1}{2}@({3},{4})hp{5}
 mt2009_dgbot	-
+{1} AND pid IN (	{1} AND pid IN (
+CASE mission	CASE mission
+WHEN {1} THEN {2}	WHEN {1} THEN {2}
+Battle Pass: misja powtarzalna ukonczona ({1}. raz)!{2}	Battle Pass: opakovatelná mise dokončena ({1}. krát)!{2}
+Nagroda trafila do ekwipunku.	Odměna přistála v inventáři.
+Battle Pass: misja ukonczona!{1}	Battle Pass: mise dokončena!{1}
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: všechny mise sezóny dokončeny - vyzvedni si závěrečnou odměnu!
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: závěrečná odměna této sezóny už byla vyzvednuta.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: nejdřív dokonči všechny mise sezóny.
+Battle Pass: misje wczytane ponownie ({1}).	Battle Pass: mise znovu načteny ({1}).
 an add stone	kámen přidání
 a change stone	kámen změny
+msg {1} {2}	-
+attrs {1} {2}	attrs {1} {2}
+{1}:{2} {3}:{4}	{1}:{2} {3}:{4}
+{1}:{2}	{1}:{2}
+items {1} {2} {3} {4}	items {1} {2} {3} {4}
+reagent {1} id {2} vnum {3}	reagent {1} id {2} vnum {3}
+progress {1} {2}	progress {1} {2}
+done {1} {2} {3} {4} {5}	done {1} {2} {3} {4} {5}
+state {1} 0	state {1} 0
+state {1} {2}	state {1} {2}
+state {1} 1	state {1} 1
+changed {1}	changed {1}
 {1}:away	{1}:pryč
-{1} stoi! Zbieramy sie na niego.	{1} stojí! Srocujeme se u něj.
 {1} stoi! Chodzcie {2}, zbieramy sie na niego - potrzebuje pomocy!	{1} stojí! Pojďte {2}, srocujeme se u něj - potřebuju pomoc!
 {1} stoi! Zbieramy sie na niego - potrzebuje pomocy!	{1} stojí! Srocujeme se u něj - potřebuju pomoc!
+{1} stoi! Zbieramy sie na niego.	{1} stojí! Srocujeme se u něj.
 Boty trzech krolestw pokonaly: {1} ({2} min).	Boti tří království porazili: {1} ({2} min).
 Boty z krolestwa {1} pokonaly: {2} ({3} min).	Boti z království {1} porazili: {2} ({3} min).
 Jasne, dodaje cie do znajomych!	Jasně, přidávám si tě do přátel!
@@ -37,7 +59,6 @@ Mam juz pelna liste znajomych, sorki.	Seznam přátel už mám plný, sorry.
 {1} odrzuca zaproszenie do znajomych.	{1} odmítá žádost o přátelství.
 Dolinie Orkow	Údolí orků
 Lochu Pajakow	Pavoučí dungeon
-Lochu Pajakow 3	Pavoučí dungeon 3
 Lesie Duchow	Les duchů
 Czerwonym Lesie	Rudý les
 Wiezy Demonow	Démonská věž
@@ -100,6 +121,8 @@ gdzie sa metki na {1}?	kde jsou metiny na {1}?
 ktos wie gdzie metiny {1} lvl?	ví někdo kde jsou metiny {1} lvl?
 zwoj blogoslawienstwa	svitek požehnání
 kamien duszy	kámen duše
+ile teraz stoja {1}?	kolik teď stojí {1}?
+po ile {1} na straganach?	za kolik jsou {1} na stáncích?
 kto jeszcze nie spi? xd	kdo ještě nespí? xd
 nocna zmiana melduje sie	noční směna hlásí příchod
 dobranoc wszystkim, jeszcze jeden lvl i ide	dobrou noc všem, ještě jeden lvl a jdu
@@ -182,15 +205,6 @@ przegralem w karty, znowu xd	prohrál jsem v kartách, zase xd
 halloween trwa, dynie leca z mobow	halloween běží, dýně padají z mobů
 ktos juz ma maske dyni?	má už někdo dýňovou masku?
 Jack Pumpkin stoi w miescie, widzieliscie?	Jack Pumpkin stojí ve městě, viděli jste?
-super kamienie trwaja, metiny stoja po kilka naraz	super kameny běží, metiny stojí po několika
-bije metina a obok jeszcze trzy xd	mlátím metina a vedle další tři xd
-event na kamienie, kto idzie bic?	kamenový event, kdo jde mlátit?
-event rybacki trwa, ktos lowi?	rybářský event běží, chytá někdo?
-ile prob wam wyszlo w puzzlach?	kolik pokusů vám vyšlo v puzzlu?
-z wedka nad wode, puzzle same sie nie ulozo xd	s prutem k vodě, puzzle se samo nesloží xd
-bylem u Uriela, bonus PD wziety	byl jsem u Uriela, bonus expu vzatý
-potega madrosci trwa, idzcie do Uriela	síla moudrosti běží, jděte k Urielovi
-z bonusem od Uriela leci szybciej xd	s bonusem od Uriela to jde rychleji xd
 event trwa, zbieram co sie da	event běží, sbírám co se dá
 kwiaty dzis wszedzie xd	dneska všude květiny xd
 kto robi event? ile macie?	kdo dělá event? kolik máte?
@@ -213,9 +227,6 @@ Dzieci Kwiaty	Květinové děti
 event wielkanocny	velikonoční event
 skrzynki z mobow	truhly z mobů
 Halloween (dynie z mobow)	Halloween (dýně z mobů)
-super kamienie	super kameny
-potega madrosci u Uriela	síla moudrosti u Uriela
-puzzle rybackie	rybářské puzzle
 a summon's walk must end inside the distance that counts as beside the person	cesta vyvolání musí skončit ve vzdálenosti, která se počítá jako vedle osoby
 the walk resumes past the stop distance, or it starts and stops on one step	cesta pokračuje za zastavovací vzdáleností, jinak začne a skončí jedním krokem
 [Gildia] {1} nie moze do ciebie dojsc.	[Cech] {1} se k tobě nemůže dostat.
@@ -309,6 +320,8 @@ kto ma	kdo má
 kto kupi	kdo koupí
 ktos kupi	koupí někdo
 kupi ktos	někdo koupí
+Mam {1} x{2} na straganie w {3}, {4} yang za calosc	Mám {1} x{2} ve stánku - {3}, {4} yangů za všechno
+Mam {1} na straganie w {2}, {3} yang	Mám {1} ve stánku - {2}, {3} yangů
 Kupie KU {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Koupím KD {1} - dej to do obchodu v Joanu nebo Bokjungu, boti tam nakupují
 Kupie {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Koupím {1} - dej to do obchodu v Joanu nebo Bokjungu, boti tam nakupují
 Nie luruje dla ciebie	Neluruju pro tebe
@@ -398,6 +411,9 @@ ktos ma {1}? dam {2}/szt	má někdo {1}? dám {2}/ks
 {1} na {2} najlepiej {3}	{1} na {2} nejlíp {3}
 {1}, ja na {2} expilem {3}	{1}, já na {2} levloval {3}
 {1} {2} lvl? {3}	{1} {2} lvl? {3}
+{1} {2} chodzi ok {3}	{1} {2} jde zhruba za {3}
+{1}, {2} stoi teraz po {3}	{1}, {2} teď stojí po {3}
+{1} na straganach {2} jest po {3}	{1} je na stáncích {2} po {3}
 siema {1}	čau {1}
 elo {1}	zdar {1}
 hej {1} :)	ahoj {1} :)
@@ -413,7 +429,6 @@ the client	klient
 {1}Hired the mercenary {2} ({3} min left)	{1}Najal jsem žoldáka {2} (ještě {3} min)
 {1}Ide zaoferowac pomoc {2} ({3} yang za godzine)	{1}Jdu nabídnout pomoc {2} ({3} yangů za hodinu)
 {1}Going to offer {2} my help ({3} yang an hour)	{1}Jdu nabídnout pomoc {2} ({3} yangů za hodinu)
-{1}:{2}	{1}:{2}
 przychodzi gracz do kowala: +9 prosze. kowal: a mial pan kiedys +9? gracz: nie. kowal: no i nie bedzie xd	přijde hráč ke kováři: +9 prosím. kovář: měl jste někdy +9? hráč: ne. kovář: no a mít nebudete xd
 czemu metin nie chodzi na imprezy? bo i tak wszyscy go tam bija :D	proč metin nechodí na párty? protože ho tam stejně všichni mlátí :D
 ilu ninja trzeba, zeby wkrecic zarowke? nie wiadomo, nikt ich nigdy nie widzial :P	kolik ninjů je potřeba na výměnu žárovky? nikdo neví, nikdo je nikdy neviděl :P
@@ -1605,7 +1620,12 @@ Ale czego cena?	A cena čeho?
 U mnie na straganie	U mě v obchodě
 stoi za	stojí za
 U mnie	U mě
+Na targu widzialem $ITEM po $PRICE.	Na tržišti jsem viděl $ITEM za $PRICE.
+$ITEM chodzi teraz po jakies $PRICE.	$ITEM teď jde asi za $PRICE.
+Najtaniej widzialem $ITEM za $PRICE.	Nejlevnější $ITEM jsem viděl za $PRICE.
+Ceny sie jednak zmieniaja.	Ceny se ale mění.
 Nie wiem, dawno nie widzialem tego na targu.	Nevím, dlouho jsem to na trhu neviděl.
+Ciezko powiedziec, nikt tego ostatnio nie wystawial.	Těžko říct, nikdo to poslední dobou nevystavoval.
 Wlasnie ide na targ, zobacze co jest.	Zrovna jdu na trh, podívám se, co tam je.
 Ceny ostatnio skacza, trzeba uwazac.	Ceny poslední dobou skáčou, pozor.
 Handel to moja dzialka. Kupuje tanio, sprzedaje drozej.	Obchod je můj obor. Kupuju levně, prodávám dráž.
@@ -2456,6 +2476,9 @@ O, dzieki! Zajrze tam.	Jé, díky! Mrknu tam.
 No, szukam metek	No, hledám metiny
 No, szukam spota na exp	No, hledám spot na exp
 . Wiesz gdzie?	. Víš kde?
+Dzieki, czyli	Díky, takže
+. Dobrze wiedziec.	. Dobré vědět.
+Pytalem ile stoi	Ptal jsem se, kolik stojí
 Zbieramy ekipe na bossa, wbijasz?	Skládáme partu na bosse, jdeš?
 Tak, dalej sprzedaje	Jo, pořád prodávám
 . Chcesz kupic?	. Chceš koupit?
@@ -2620,9 +2643,9 @@ Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Žádný 
 Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za {1} minut rozbijamy go razem.	Démonská věž! Sraz v přízemí věže u Metinu tvrdosti - za {1} minut ho rozbijeme spolu.
 Gildia {1} ({2}) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za {3} minut. Kto stoi na parterze, wchodzi razem z nimi.	Cech {1} ({2}) vyráží do Démonské věže: sraz v přízemí věže, start za {3} minut. Kdo stojí v přízemí, jde s nimi dovnitř.
 Rozbijamy Metin Twardosci!	Rozbíjíme Metin tvrdosti!
-{1}{2}({3}{4},{5},c{6},hp{7})	{1}{2}({3}{4},{5},c{6},hp{7})
-{1}{2}(offline)	{1}{2}(offline)
-PLAYERBOT_EREBU: parties {1} of {2} - the free bots of 95+ (a healing Shaman each, {3} a party) are {4}/{5}/{6}	-
+farm:{1}/{2}	farm:{1}/{2}
+{1}{2}{3}	{1}{2}{3}
+{1}{2}(lv{3}):{4}%@{5}	{1}{2}(lv{3}):{4}%@{5}
 challenged side gave up	vyzvaná strana se vzdala
 despawn preparation	příprava despawnu
 despawn duel	despawn duelu
@@ -2643,8 +2666,6 @@ ruin skorpiona	štířích ruin
 lodowej krainy	ledové země
 ruiny atlantydy	ruiny atlantidy
 ruin atlantydy	ruin atlantidy
-schronienie meley	meleyino doupě
-schronienia meley	meleyina doupěte
 wieza demonow	démonská věž
 jak najbardziej	rozhodně
 pewnie ze	jasně že
@@ -2770,8 +2791,6 @@ ok jestem w pt, idziemy	ok jsem v pt, jdeme
 git, idziemy	paráda, jdeme
 ok, wchodzimy?	ok, jdeme dovnitř?
 mt2009_dgrun	-
-(no cap)	(bez limitu)
-(no scaling)	(bez škálování)
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	pt na $NA, hledám ještě $NEED, lvl $MIN+
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED na $NA ($MIN-$MAX lvl)
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - skládám pt, kdo má $MIN-$MAX ať píše
@@ -2795,27 +2814,16 @@ jest ekipa, lecimy	parta je, letíme
 gg wp, $NA za nami ($TIME min)	gg wp, $NA za námi ($TIME min)
 gg, $TIME minut na $NA	gg, $TIME minut na $NA
 gg ez, $NA w $TIME min	gg ez, $NA za $TIME min
-key2_used	-
-key8_used	-
-{1}:{2}:{3}s:st{4}	{1}:{2}:{3}s:st{4}
 stone dagger	kamenná dýka
 backup weapon	záložní zbraň
 backup armor	záložní zbroj
-talisman:{1}	talisman:{1}
-{1}{2}:none	{1}{2}:none
-{1}{2}:{3}	{1}{2}:{3}
-{1}:none	{1}:none
-mt2009_ss.e2	-
-mt2009_ss.map	-
-mt2009_ss.amap	-
-mt2009_ss.worn	-
-mt2009_ss.{1}{2}	-
 ({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})	-
 ({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})	-
 ({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})	-
 recording the bots' decisions	zaznamenávání rozhodnutí botů
 off, nothing recorded	vypnuto, nic se nezaznamenává
 level30_anvil	-
+{1}{2}:{3}	{1}{2}:{3}
 m2_bestials	-
 m3_waryong	-
 m2_sworn	-
@@ -2873,8 +2881,6 @@ goblin.rety	-
 goblin.phase	-
 goblin.req	-
 goblin.buffs	-
-msg {1} {2}	-
-goblin.earned	-
 event {1} {2}	-
 info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}	-
 slots {1}	-
@@ -3027,9 +3033,7 @@ a herb arrival inside the walk's own stopping distance strands the bot	příchod
 konie.nm	-
 konie.nb	-
 konie.ns	-
-playerbot.ishop3_chest	-
 item:{1}:{2}:{3}:{4}:{5}	-
-juki.reviewed	-
 {1}, wychodzic! Przyszlismy po was!	{1}, ven! Přišli jsme si pro vás!
 Najazd na {1}! Bierzemy ta wioske!	Nájezd na {1}! Bereme tuhle vesnici!
 Hej {1}, wasza wioska jest teraz nasza!	Hej {1}, vaše vesnice je teď naše!
@@ -3088,8 +3092,6 @@ Sorki, musze juz wracac do siebie.	Sorry, už se musím vrátit domů.
 Ekipa z {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	Parta z {1} se hlásí v {2}. Kdo první na odstřel?
 Gildia {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	Cech {1} se hlásí v {2}. Kdo první na odstřel?
 playerbot.l30_dropper	-
-labirynth.__status	-
-labirynth.complete	-
 Wallander4ever	Wallander4ever
 Wyrozniajacy sie	Vynikající
 Chodzaca Legenda	Chodící legenda
@@ -3211,6 +3213,7 @@ Mlodszy Hazardzista	Mladší hazardér
 Starszy Hazardzista	Starší hazardér
 Naczelny Hazardzista	Vrchní hazardér
 Szalony Hazardzista	Šílený hazardér
+from PLAYERBOT_LOCK_TIMEOUT_MIN	from PLAYERBOT_LOCK_TIMEOUT_MIN
 {1} lv{2}+{3} (ma lv{4}+{5})	{1} lv{2}+{3} (má lv{4}+{5})
 {1} lv{2}+{3} (brak)	{1} lv{2}+{3} (chybí)
 caly ekwipunek lv{1}+{2} ({3} lv{4}+{5})	celá výbava lv{1}+{2} ({3} lv{4}+{5})
@@ -3228,16 +3231,10 @@ nothing to sell	není co prodat
 offline shop visible	offline obchod viditelný
 sold out	vyprodáno
 time is up	čas vypršel
+the Stajenny	Pacholek
+the Dozorca	Správce skladiště
 (the statement failed)	(příkaz selhal)
 NOW() + INTERVAL {1} SECOND	-
-playerbot.g67_glove	-
-playerbot.g67_rolls	-
-glove67_refused	-
-playerbot.r67_id_{1}	-
-playerbot.r67_n_{1}	-
-rare67_refused	-
-bonus_67add	-
-bonus_67change	-
 do PŻ	na HP
 odp strzaly	odol. šípy
 odp sztylety	odol. dýky
@@ -3432,8 +3429,10 @@ Najpierw musze wstac.	Nejdřív musím vstát.
 Juz lowie ryby. Zawolaj mnie (Przywolaj), jesli mam wrocic wczesniej.	Už chytám ryby. Zavolej mě (Přivolat), jestli se mám vrátit dřív.
 Jestem na zakupach - najpierw mnie zawolaj.	Jsem na nákupu - nejdřív mě zavolej.
 Na ryby potrzebuje {1} poziomu.	Na ryby potřebuju {1}. level.
+Daj mi Karte Wedkarska (w oknie mojej torby) - bez niej nie moge lowic.	Dej mi Rybářskou kartu (do okna mé tašky) - bez ní nemůžu rybařit.
 Stad nie dojde nad wode - zabierz mnie do pierwszej wioski, tam jest lowisko.	Odsud k vodě nedojdu - vezmi mě do první vesnice, tam je rybník.
-Ide na ryby. Lowie, dopoki mnie nie zawolasz (Przywolaj).	Jdu na ryby. Chytám, dokud mě nezavoláš (Přivolat).
+Ide na ryby. Lowie, dopoki Karta Wedkarska nie wygasnie - zawolaj mnie (Przywolaj), jesli bede potrzebny.	Jdu na ryby. Budu chytat, dokud Rybářská karta nevyprší - zavolej mě (Přivolat), kdybych byl potřeba.
+Karta Wedkarska sie skonczyla - wracam do ciebie.	Rybářská karta došla - vracím se k tobě.
 Jestem na zakupach. Zawolaj mnie, jesli mam wrocic wczesniej.	Jsem na nákupu. Zavolej mě, jestli se mám vrátit dřív.
 Czekam tutaj. Zawolaj mnie, kiedy bede potrzebny.	Čekám tady. Zavolej mě, až budu potřeba.
 Od ciebie zostawiam {1} rzeczy:	Od tebe si nechávám {1} věcí:
@@ -3515,7 +3514,6 @@ Ten stos jest juz pelny.	Tenhle stack už je plný.
 Polaczone.	Spojeno.
 Przeniesione.	Přesunuto.
 Kamieni smoka nie da sie tu przekazac.	Dračí kameny se tu předat nedají.
-Broni Mlodych Bohaterow nie da sie przekazac.	Zbraně Mladých hrdinů se předat nedají.
 Nie ma tego w twojej torbie.	To není v tvé tašce.
 Dolozone do stosu towarzysza: {1} z {2}.	Přidáno ke stacku společníka: {1} z {2}.
 Dane towarzyszowi:	Dáno společníkovi:
@@ -3982,14 +3980,6 @@ Zuo event: fighting a boss	Event Zuo: bojuju s bossem
 walks to the portal	jde k portálu
 goes for the guardian	jde na strážce
 hunts while the guardian is away	loví, dokud je strážce pryč
-mt2009_g0.banked	-
-mt2009_g0.given	-
-mt2009_g0.given2	-
-mt2009_g0.given2_at	-
-an element a Loch spot	element spot v Lochu
-fastBossSpawn{1}	-
-{1}{2}:{3}:{4}k	{1}{2}:{3}:{4}k
-a census slot a map	sčítací slot mapa
 revive {1}	revive {1}
 {1}{2}/lv{3}/{4}%{5}	{1}{2}/lv{3}/{4}%{5}
 zbieram pt do swiatyni zodiaku ({1}), jeszcze {2} osob, idziemy na {3} pietro	skládám pt do chrámu zvěrokruhu ({1}), ještě {2} lidí, jdeme na {3}. patro
@@ -3997,7 +3987,6 @@ zodiak {1}, {2} wolnych miejsc, kto ma animosfery?	zvěrokruh {1}, {2} volných 
 pt na zodiaka {1}, wbijac pod portal na dziedzincu	pt na zvěrokruh {1}, přijďte k portálu na nádvoří
 zrun_{1}	-
 do Lochu Pajakow 2	do Pavoučího dungeonu 2
-do Lochu Pajakow 3	do Pavoučího dungeonu 3
 do Lasu	do Lesa duchů
 do Doyyumhwaji	do Doyyumhwaji
 do Groty Wygnancow	do Jeskyně vyhnanců
@@ -4005,24 +3994,13 @@ do Groty Wygnancow 2	do Jeskyně vyhnanců 2
 do Swiatyni Ochao	do Chrámu Ochao
 do Doliny Cyklopow	do Údolí kyklopů
 na Pustkowie Faraona	do Faraonovy pustiny
-na Wezowe Pole	na Hadí pole
-do Krainy Gigantow	do Země obrů
 do Zakletego Lasu	do Začarovaného lesa
-do Szczeliny Czasu	do Trhliny času
-na Hydre	na Hydru
 na Przyladek Smoczej Glowy	na Mys Dračí hlavy
 na Zbocze Gautama	na Svah úsvitu
 do Nefrytowej Zatoki	do Zátoky černého písku
 w Gromiste Gory	do Hromových hor
-do Opuszczonej Twierdzy	do Opuštěné pevnosti
-do Dongan	do Dongan
-do Seoganland	do Seoganland
-do Namgan	do Namgan
-na Przelecz Yilad	do Průsmyku Yilad
-do Wawozu Polnocnego Wiatru	do Soutěsky severního větru
-do Rozpadliny Dusz	do Trhliny duší
-do Schronienia Polnocnego Wiatru	do Úkrytu severního větru
-do Zejscia Polnocnego Wiatru	na Sestup severního větru
+na Wezowe Pole	na Hadí pole
+do Krainy Gigantow	do Země obrů
 $X na CH$N	$X na CH$N
 $A albo $B	$A nebo $B
 $A lub $B	$A nebo $B

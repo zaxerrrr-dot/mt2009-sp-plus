@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - the lines our quests glue together, as formats (tools/i18n/data/quest_templates_pl.tsv)
-# Polish<TAB>de (by hand; UTF-8). tools/i18n/extract_server_texts.py --check de lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>de (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   %sx Materiały Rzemieślnicze 	  %sx Handwerksmaterialien 
   %sx Medal Konny	  %sx Reitmedaille
 %s (Czyściec Ognia)	%s (Fegefeuer)
@@ -23,10 +22,12 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s bereitet einen mächtigen Angriff in einer Linie vor - weich zur Seite aus!
 %s tys. Yang	%s Tsd. Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s im Fenster = Dragon-Helm, ohne sie - Drachenhelm.
+%s wyszkolił(a) Czarnego Rumaka!	%s hat das Schwarze Ross ausgebildet!
 %s znalazł odpowiedni klucz!	%s hat den richtigen Schlüssel gefunden!
 %s, %s albo %s)	%s, %s oder %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	Etage %s erobert in %s! Die Treppe führt in die nächste Etage.
 (stojących obok). Teraz: %s.	(daneben stehend). Jetzt: %s.
+(stojących obok, z najemnikami). Teraz: %s.	(in der Nähe, inkl. Söldner). Jetzt: %s.
 1. %s - poziom %s	1. %s - Stufe %s
 1. miejsce: %s x 10	1. Platz: %s x 10
 1. miejsce: 10x %s	1. Platz: 10x %s
@@ -50,6 +51,7 @@ Biblioteka Wiedzy: %s zdobywa Pieczęć Biblioteki. Użyj jej, aby przyzwać nas
 Biblioteka Wiedzy: Baronówna wyczuwa %s śmiałków - ma %s%% więcej życia.	Bibliothek des Wissens: Die Baronin spürt %s Wagemutige - sie hat %s%% mehr Leben.
 Biblioteka Wiedzy: Otrzymujesz: Skrzynia Biblioteki x%s (podział łupu: %s na %s).	Bibliothek des Wissens: Du erhältst: Bibliothekstruhe x%s (Beuteteilung: %s auf %s).
 Biblioteka Wiedzy: Pieczęć %s/%s złamana. Nadchodzi następna fala!	Bibliothek des Wissens: Siegel %s/%s gebrochen. Die nächste Welle kommt!
+Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za %s sekund.	Bibliothek des Wissens: Das Siegel ist in deinem Inventar - ohne es kommt die nächste Welle von selbst in %s Sekunden.
 Biblioteka Wiedzy: Pokonane pająki: %s / %s	Bibliothek des Wissens: Besiegte Spinnen: %s / %s
 Biblioteka Wiedzy: Pozostałe królowe: %s	Bibliothek des Wissens: Verbleibende Königinnen: %s
 Biblioteka Wiedzy: Pozostałe Metiny: %s	Bibliothek des Wissens: Verbleibende Metins: %s
@@ -57,6 +59,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Bibliothek des Wissens: Noch %s Min.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Bibliothek des Wissens: diesmal ohne Truhe (Beuteteilung: %s auf %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Bibliothek des Wissens: Die vermissten Ziele der Etappe erscheinen wieder (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Ticket nach Atlantis verbraucht. Heutige Expedition %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Pferdebonus: +%s%% Stark gg. Monster, +%s%% gg. Bosse, +%s%% gg. Metinsteine.
 Bron 65 > 80: 2x %s,	Waffe 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Waffe 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Waffe 87 > Cyanit: 3x %s,
@@ -64,6 +67,7 @@ Cena: %s Yang za bilet.	Preis: %s Yang pro Ticket.
 Do Erebu wchodzi najwyżej %s osób.	Nach Erebu dürfen höchstens %s Personen.
 Do Erebu wejdzie tylko grupa co najmniej %s osób.	Nach Erebu kommt nur eine Gruppe von mindestens %s Personen.
 Do Głębi wchodzi drużyna od %s do %s osób	In die Tiefen geht eine Gruppe von %s bis %s Personen
+Dopalacz: %s	Boost: %s
 dopiero od poziomu %s.	erst ab Level %s.
 Doświadczenie: %s	Erfahrung: %s
 Drużyna od %s do %s osób, poziom %s+,	Gruppe von %s bis %s Personen, Level %s+,
@@ -86,6 +90,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Dragon-Helm (Verteidigung): 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Drachenhelm (Angriff): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	und %s Yang schleife ich %s kostbare Gaya.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	Du bist zu schwach. Komm wieder, wenn du Level %s erreichst.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: Du brauchst %sx Pferdemedaille und %sx Handwerksmaterialien.
+Juki: potrzebny %s poziom konia.	Juki: Pferdestufe %s erforderlich.
 Kamienie smoka: %s / %s	Drachensteine: %s / %s
 Kamień Duszy %s	Seelenstein %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Teufelskatakombe: Du verlässt den Dungeon in %s Sekunden.
@@ -125,6 +131,7 @@ Nagroda: %s PD.	Belohnung: %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	Schließe zuerst Etage %s in dieser Saison ab.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	Höchstens %s Eintritte täglich (heute: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	Höchstens %s Expeditionen täglich (heute: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: Du erhältst Truhen des Nemere: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: Siegel gebrochen. Übrig: %s
 Nemere: Pozostało %s min.	Nemere: Noch %s Min.
 Nemere: Szel pokonany (%s/4).	Nemere: Szel besiegt (%s/4).
@@ -133,6 +140,7 @@ Nie masz przy sobie %s Yang.	Du hast keine %s Yang dabei.
 Nie udało się wydać broni (kod %s). Zgłoś to administratorowi serwera.	Die Waffe konnte nicht ausgegeben werden (Code %s). Melde das dem Serveradministrator.
 Od poziomu %s i 1. Poziomu Czempiona.	Ab Level %s und Champion-Level 1.
 Od poziomu %s, grupa od %s osób, 30 minut;	Ab Level %s, Gruppe ab %s Personen, 30 Minuten;
+Od poziomu %s, sam albo w grupie. Po ukończeniu lub	Ab Level %s, allein oder in der Gruppe. Nach Abschluss oder
 Od poziomu %s, tylko w grupie. Każdy musi	Ab Level %s, nur in der Gruppe. Jeder muss
 Od poziomu %s, tylko w grupie. Po ukończeniu lub	Ab Level %s, nur in der Gruppe. Nach Abschluss oder
 Od poziomu %s. Sam albo z drużyną.	Ab Level %s. Allein oder mit der Gruppe.
@@ -165,6 +173,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	B
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Besiegt 60 Affen, dann benutzt das Siegel des Hügels (%s/%s).
 Pokonane potwory: %s/100	Besiegte Monster: %s/100
 Pokonane: %s / %s	Besiegt: %s / %s
+Pokonane: %s / 20	Besiegt: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Besiegte Setaou-Bogenschützen: %s/50
 Pokonani: %s / 50	Besiegt: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	Der Hafen des Neuen Kontinents ist ab Level %s verfügbar. Das Boot bringt dich zurück zum Kap.
 Portowy Sklep Gaya - kupiono: %s.	Gaya-Hafenladen - gekauft: %s.
@@ -175,6 +185,12 @@ poziom %s	Stufe %s
 Poziom konia: %s -> %s	Pferdelevel: %s -> %s
 poziomu %s.	Level %s.
 Pozostalo podrozy: %s	Verbleibende Reisen: %s
+Pozostała Skażona Skóra : %s	Verbleibende verdorbene Haut : %s
+Pozostałe Potwory : %s	Verbleibende Monster : %s
+Pozostałe skażone kamienie duchowe : %s	Verbleibende verdorbene Seelensteine : %s
+Pozostałe Skażone Kwiaty : %s	Verbleibende verdorbene Blumen : %s
+Pozostałe Skażone Rdzenie : %s	Verbleibende verdorbene Kerne : %s
+Pozostałe Skażone Rogi : %s	Verbleibende verdorbene Hörner : %s
 Pozostałe stele: %s	Verbleibende Stelen: %s
 Pozostałe teleporty: %s z %s.	Verbleibende Teleports: %s von %s.
 Pozostało: %s	Übrig: %s
@@ -183,9 +199,11 @@ Pozostały czas: %s min.	Verbleibende Zeit: %s Min.
 Przy Strazniku zostaja: %s	Beim Wächter bleiben: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Schlangenstaub: +1 Minute. Noch %s Min.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	Das Plateau der Illusionen nimmt Krieger ab Level %s auf.
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razador: Du erhältst Truhen des Razador: %s.
 Razador: Pozostało %s min.	Razador: Noch %s Min.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Stele erloschen. Übrig: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: Die vermissten Ziele der Etappe erscheinen wieder (%s).
+Riposta: %s	Riposte: %s
 Rosy En-Tai (PB): %s / %s.	Tau der En-Tai (EW): %s / %s.
 Rosy En-Tai (SZC): %s / %s.	Tau der En-Tai (ZR): %s / %s.
 Ruiny Atlantydy (%s/6): %s	Ruinen von Atlantis (%s/6): %s
@@ -306,6 +324,7 @@ Za słabi, by wejść (poziom %s+):	Zu schwach zum Eintreten (Level %s+):
 Za słabi, by wejść na pokład (poziom %s+):	Zu schwach, um an Bord zu gehen (Level %s+):
 Zabij %s Wojowników En-Tai (PB) i wróć do mnie.	Töte %s En-Tai-Krieger (EW) und komm zu mir zurück.
 Zabij %s Wojowników En-Tai (SZC) i wróć do mnie.	Töte %s En-Tai-Krieger (ZR) und komm zu mir zurück.
+Zadanie wykonane. Wróć do %s.	Quest abgeschlossen. Kehre zu %s zurück.
 Zaginione Metiny pojawiają się ponownie (%s).	Die vermissten Metins erscheinen wieder (%s).
 Zaklęty Las (PB): zostało %s min. Po czasie grupa wróci na Płaskowyż Iluzji.	Verzauberter Wald (EW): noch %s Min. Danach kehrt die Gruppe zum Plateau der Illusionen zurück.
 Zaklęty Las (SZC): zostało %s min. Po czasie grupa wróci na Płaskowyż Iluzji.	Verzauberter Wald (ZR): noch %s Min. Danach kehrt die Gruppe zum Plateau der Illusionen zurück.
@@ -326,21 +345,9 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Zerstörte Metins: %s / %s.
 Zniszczone: %s / 5	Zerstört: %s / 5
 Złota Księga Konia: %s/100	Goldenes Pferdebuch: %s/100
+Łucznicy Setaou: %s/50	Setaou-Bogenschützen: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Alastors Tödliche Kälte fesselt den Boden (%s/12) - meidet die weißen Kreise!
 Świetnie! Oto twoja pasza: %s sztuk.	Prima! Hier ist dein Futter: %s Stück.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Schlangentempel: Der Kampf hat begonnen! Zeit: %s Min. Merkt euch die Elemente der ersten vier Gruppen.
 Świątynia Węży: zostało %s min.	Schlangentempel: noch %s Min.
 żywioł %s	Element %s
-# MT2009_PLUS_TL_FIX_20261120_V1 - translations for the players' reports of 20 November 2026 (Discord "Translation issues")
-Zadanie wykonane. Wróć do %s.	Quest abgeschlossen. Kehre zu %s zurück.
-Pozostałe Potwory : %s	Verbleibende Monster : %s
-Pozostałe Skażone Kwiaty : %s	Verbleibende verdorbene Blumen : %s
-Pozostałe Skażone Rdzenie : %s	Verbleibende verdorbene Kerne : %s
-Pozostałe Skażone Rogi : %s	Verbleibende verdorbene Hörner : %s
-Pozostała Skażona Skóra : %s	Verbleibende verdorbene Haut : %s
-Pozostałe skażone kamienie duchowe : %s	Verbleibende verdorbene Seelensteine : %s
-Dopalacz: %s	Boost: %s
-Riposta: %s	Riposte: %s
-Od poziomu %s, sam albo w grupie. Po ukończeniu lub	Ab Level %s, allein oder in der Gruppe. Nach Abschluss oder
-(stojących obok, z najemnikami). Teraz: %s.	(in der Nähe, inkl. Söldner). Jetzt: %s.
-Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za %s sekund.	Bibliothek des Wissens: Das Siegel ist in deinem Inventar - ohne es kommt die nächste Welle von selbst in %s Sekunden.

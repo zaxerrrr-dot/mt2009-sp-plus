@@ -3,7 +3,7 @@
 # "-" = not text. Slots $NAME / {n} as in the Polish. Merged by tools/playerbot_i18n/staging.py import.
 #@codepage	1250
 an arrival radius below the navigation's own strands the bot short of it	az érkezési sugár a navigáció sajátja alatt a botot a cél előtt leállítja
-FAIL (-10% points)	SIKERTELEN (-10% pont)
+REMOVE (REFINE FISH_ROD)	REMOVE (REFINE FISH_ROD)
 threw away	eldobta
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Fegyverszünet] Megtámadtak egy botot - a botokkal kötött fegyverszünet megszűnt.
 [Rozejm] Boty odpuszczaja ci na {1} minut. Rozejm skonczy sie, jesli zaatakujesz ktoregos z nich.	[Fegyverszünet] A botok {1} percig békén hagynak. A fegyverszünet véget ér, ha megtámadsz valamelyiküket.
@@ -19,12 +19,34 @@ Ruiny Skorpiona	Skorpió-romok
 Starozytna Dzungla	Ősi dzsungel
 {1}({2},{3})	{1}({2},{3})
 {1}{2}@({3},{4})hp{5}	{1}{2}@({3},{4})hp{5}
+{1} AND pid IN (	{1} AND pid IN (
+CASE mission	CASE mission
+WHEN {1} THEN {2}	WHEN {1} THEN {2}
+Battle Pass: misja powtarzalna ukonczona ({1}. raz)!{2}	Battle Pass: ismételhető küldetés teljesítve ({1}. alkalom)!{2}
+Nagroda trafila do ekwipunku.	A jutalom a készletedbe került.
+Battle Pass: misja ukonczona!{1}	Battle Pass: küldetés teljesítve!{1}
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: a szezon összes küldetése teljesítve - vedd át a végső jutalmat!
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: a szezon végső jutalmát már átvetted.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: előbb teljesítsd a szezon összes küldetését.
+Battle Pass: misje wczytane ponownie ({1}).	Battle Pass: küldetések újratöltve ({1}).
 an add stone	egy add kő
 a change stone	egy change kő
+msg {1} {2}	msg {1} {2}
+attrs {1} {2}	attrs {1} {2}
+{1}:{2} {3}:{4}	{1}:{2} {3}:{4}
+{1}:{2}	{1}:{2}
+items {1} {2} {3} {4}	items {1} {2} {3} {4}
+reagent {1} id {2} vnum {3}	reagent {1} id {2} vnum {3}
+progress {1} {2}	progress {1} {2}
+done {1} {2} {3} {4} {5}	done {1} {2} {3} {4} {5}
+state {1} 0	state {1} 0
+state {1} {2}	state {1} {2}
+state {1} 1	state {1} 1
+changed {1}	changed {1}
 {1}:away	{1}:away
-{1} stoi! Zbieramy sie na niego.	{1} megjelent! Gyülekezzünk rá.
 {1} stoi! Chodzcie {2}, zbieramy sie na niego - potrzebuje pomocy!	{1} megjelent! Gyertek {2}, gyülekezzünk rá - kell a segítség!
 {1} stoi! Zbieramy sie na niego - potrzebuje pomocy!	{1} megjelent! Gyülekezzünk rá - kell a segítség!
+{1} stoi! Zbieramy sie na niego.	{1} megjelent! Gyülekezzünk rá.
 Boty trzech krolestw pokonaly: {1} ({2} min).	A három királyság botjai legyőzték: {1} ({2} perc).
 Boty z krolestwa {1} pokonaly: {2} ({3} min).	A(z) {1} királyság botjai legyőzték: {2} ({3} perc).
 Jasne, dodaje cie do znajomych!	Naná, felveszlek ismerősnek!
@@ -36,7 +58,6 @@ Mam juz pelna liste znajomych, sorki.	Tele van az ismerőslistám, bocs.
 {1} odrzuca zaproszenie do znajomych.	{1} elutasítja az ismerősnek jelölést.
 Dolinie Orkow	az Ork-völgyben
 Lochu Pajakow	a Pókbarlangban
-Lochu Pajakow 3	a Pókbarlang 3-ban
 Lesie Duchow	a Szellemerdőben
 Czerwonym Lesie	a Vörös erdőben
 Wiezy Demonow	a Démontoronyban
@@ -99,6 +120,8 @@ gdzie sa metki na {1}?	hol vannak a metinek {1} lvl-hez?
 ktos wie gdzie metiny {1} lvl?	tudja valaki hol vannak a {1} lvl-es metinek?
 zwoj blogoslawienstwa	áldás tekercs
 kamien duszy	lélekkő
+ile teraz stoja {1}?	most mennyi a {1}?
+po ile {1} na straganach?	mennyiért árulják a {1} a bódékban?
 kto jeszcze nie spi? xd	ki nem alszik még? xd
 nocna zmiana melduje sie	az éjszakai műszak jelentkezik
 dobranoc wszystkim, jeszcze jeden lvl i ide	jó éjt mindenkinek, még egy lvl és megyek
@@ -181,15 +204,6 @@ przegralem w karty, znowu xd	megint elvesztettem a kártyán xd
 halloween trwa, dynie leca z mobow	halloween van, tökök hullanak a mobokból
 ktos juz ma maske dyni?	van már valakinek tökmaszkja?
 Jack Pumpkin stoi w miescie, widzieliscie?	Jack Pumpkin a városban áll, láttátok?
-super kamienie trwaja, metiny stoja po kilka naraz	a szuperkövek event megy, több metin áll egyszerre
-bije metina a obok jeszcze trzy xd	ütöm a metint, mellette még három xd
-event na kamienie, kto idzie bic?	kő event, ki megy ütni?
-event rybacki trwa, ktos lowi?	halászat event megy, horgászik valaki?
-ile prob wam wyszlo w puzzlach?	hány próbálkozás kellett nektek a puzzle-ökhöz?
-z wedka nad wode, puzzle same sie nie ulozo xd	horgot a vízbe, a puzzle-ök nem rakják ki magukat xd
-bylem u Uriela, bonus PD wziety	voltam Urielnél, megvan az exp bónusz
-potega madrosci trwa, idzcie do Uriela	a bölcsesség ereje megy, menjetek Urielhez
-z bonusem od Uriela leci szybciej xd	Uriel bónuszával gyorsabban megy xd
 event trwa, zbieram co sie da	event megy, gyűjtök amit csak lehet
 kwiaty dzis wszedzie xd	ma mindenhol virágok xd
 kto robi event? ile macie?	ki csinálja az eventet? nektek mennyi van?
@@ -212,9 +226,6 @@ Dzieci Kwiaty	Virággyerekek
 event wielkanocny	húsvéti event
 skrzynki z mobow	ládák mobokból
 Halloween (dynie z mobow)	Halloween (tökök mobokból)
-super kamienie	szuperkövek
-potega madrosci u Uriela	Uriel bölcsesség ereje
-puzzle rybackie	horgász puzzle-ök
 a summon's walk must end inside the distance that counts as beside the person	egy idézett lény útjának az után kell véget érnie, hogy az már a személy mellett számít
 the walk resumes past the stop distance, or it starts and stops on one step	a séta a megállási távolság után folytatódik, vagy egy lépésen indul és áll meg
 [Gildia] {1} nie moze do ciebie dojsc.	[Céh] {1} nem tud eljutni hozzád.
@@ -307,6 +318,8 @@ kto ma	kinek van
 kto kupi	ki vesz
 ktos kupi	vesz valaki
 kupi ktos	vesz valaki
+Mam {1} x{2} na straganie w {3}, {4} yang za calosc	Van {1} x{2} a bódémban itt: {3}, {4} yang az egész
+Mam {1} na straganie w {2}, {3} yang	Van {1} a bódémban itt: {2}, {3} yang
 Kupie KU {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Veszek Képességkönyvet: {1} - tedd ki boltba Joanban vagy Bokjungban, a botok ott vesznek
 Kupie {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Veszek: {1} - tedd ki boltba Joanban vagy Bokjungban, a botok ott vesznek
 Nie luruje dla ciebie	Nem lurozok neked
@@ -396,6 +409,9 @@ ktos ma {1}? dam {2}/szt	valakinek van {1}? adok {2}/db
 {1} na {2} najlepiej {3}	{1} ide: {2} a legjobb: {3}
 {1}, ja na {2} expilem {3}	{1}, én {2} exp-eltem itt: {3}
 {1} {2} lvl? {3}	{1} {2} lvl? {3}
+{1} {2} chodzi ok {3}	{1} {2} kb. {3} körül megy
+{1}, {2} stoi teraz po {3}	{1}, {2} most {3}-ért van
+{1} na straganach {2} jest po {3}	{1} a bódékban itt: {2} {3}-ért van
 siema {1}	szia {1}
 elo {1}	yo {1}
 hej {1} :)	szia {1} :)
@@ -411,7 +427,6 @@ the client	az ügyfél
 {1}Hired the mercenary {2} ({3} min left)	{1}Felbéreltem a zsoldost: {2} (még {3} perc)
 {1}Ide zaoferowac pomoc {2} ({3} yang za godzine)	{1}Megyek segítséget ajánlani neki: {2} ({3} yang óránként)
 {1}Going to offer {2} my help ({3} yang an hour)	{1}Megyek segítséget ajánlani neki: {2} ({3} yang óránként)
-{1}:{2}	{1}:{2}
 przychodzi gracz do kowala: +9 prosze. kowal: a mial pan kiedys +9? gracz: nie. kowal: no i nie bedzie xd	bemegy a játékos a kovácshoz: +9-et kérek. kovács: volt már valaha +9-ed? játékos: nem. kovács: hát nem is lesz xd
 czemu metin nie chodzi na imprezy? bo i tak wszyscy go tam bija :D	miért nem jár a metin bulikba? mert ott úgyis mindenki ütné :D
 ilu ninja trzeba, zeby wkrecic zarowke? nie wiadomo, nikt ich nigdy nie widzial :P	hány ninja kell egy villanykörte kicseréléséhez? nem tudni, még senki sem látta őket :P
@@ -1603,7 +1618,12 @@ Ale czego cena?	De minek az ára?
 U mnie na straganie	A boltomban
 stoi za	áll
 U mnie	Nálam
+Na targu widzialem $ITEM po $PRICE.	A piacon láttam $ITEM-et $PRICE-ért.
+$ITEM chodzi teraz po jakies $PRICE.	$ITEM most úgy $PRICE körül megy.
+Najtaniej widzialem $ITEM za $PRICE.	A legolcsóbban $ITEM-et láttam $PRICE-ért.
+Ceny sie jednak zmieniaja.	Az árak azért változnak.
 Nie wiem, dawno nie widzialem tego na targu.	Nem tudom, rég nem láttam a piacon.
+Ciezko powiedziec, nikt tego ostatnio nie wystawial.	Nehéz megmondani, mostanában senki nem árulta.
 Wlasnie ide na targ, zobacze co jest.	Épp megyek a piacra, megnézem, mi van.
 Ceny ostatnio skacza, trzeba uwazac.	Az árak mostanában ugrálnak, vigyázni kell.
 Handel to moja dzialka. Kupuje tanio, sprzedaje drozej.	A kereskedés az én területem. Olcsón veszek, drágábban adok.
@@ -2454,6 +2474,9 @@ O, dzieki! Zajrze tam.	Ó, kösz! Benézek oda.
 No, szukam metek	Hát, metineket keresek:
 No, szukam spota na exp	Hát, grindhelyet keresek
 . Wiesz gdzie?	. Tudod hol?
+Dzieki, czyli	Kösz, szóval
+. Dobrze wiedziec.	. Jó tudni.
+Pytalem ile stoi	Azt kérdeztem, mennyi a
 Zbieramy ekipe na bossa, wbijasz?	Csapatot gyűjtünk a bosshoz, jössz?
 Tak, dalej sprzedaje	Igen, még mindig eladom:
 . Chcesz kupic?	. Venni akarod?
@@ -2618,9 +2641,9 @@ Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Egyik bot
 Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za {1} minut rozbijamy go razem.	Démontorony! Gyülekező a torony földszintjén a Keménység Metinnél - {1} perc múlva együtt széttörjük.
 Gildia {1} ({2}) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za {3} minut. Kto stoi na parterze, wchodzi razem z nimi.	A(z) {1} ({2}) klán a Démontoronyba indul: gyülekező a torony földszintjén, indulás {3} perc múlva. Aki a földszinten áll, velük megy.
 Rozbijamy Metin Twardosci!	Széttörjük a Keménység Metint!
-{1}{2}({3}{4},{5},c{6},hp{7})	{1}{2}({3}{4},{5},c{6},hp{7})
-{1}{2}(offline)	{1}{2}(offline)
-PLAYERBOT_EREBU: parties {1} of {2} - the free bots of 95+ (a healing Shaman each, {3} a party) are {4}/{5}/{6}	PLAYERBOT_EREBU: partyk {1}/{2} - a 95+ szabad botok (partynként egy gyógyító Sámán, {3}) {4}/{5}/{6}
+farm:{1}/{2}	farm:{1}/{2}
+{1}{2}{3}	{1}{2}{3}
+{1}{2}(lv{3}):{4}%@{5}	{1}{2}(lv{3}):{4}%@{5}
 challenged side gave up	a kihívott fél feladta
 despawn preparation	despawn előkészítés
 despawn duel	despawn párbaj
@@ -2641,8 +2664,6 @@ ruin skorpiona	skorpióromok
 lodowej krainy	jégország
 ruiny atlantydy	atlantisz romjai
 ruin atlantydy	atlantisz romjai
-schronienie meley	Meley búvóhelye
-schronienia meley	Meley búvóhelye
 wieza demonow	démontorony
 jak najbardziej	mindenképp
 pewnie ze	persze hogy
@@ -2767,8 +2788,6 @@ nikogo nie ma, wracam do swoich spraw	nincs itt senki, megyek a dolgomra
 ok jestem w pt, idziemy	ok partyban vagyok, mehetünk
 git, idziemy	jó, megyünk
 ok, wchodzimy?	ok, bemegyünk?
-(no cap)	(no cap)
-(no scaling)	(no scaling)
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	party $NA, még $NEED kell, lvl $MIN+
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED $NA ($MIN-$MAX lvl)
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - gyűjtök partyt, akinek $MIN-$MAX van, írjon
@@ -2792,20 +2811,15 @@ jest ekipa, lecimy	megvan a csapat, indulunk
 gg wp, $NA za nami ($TIME min)	gg wp, $NA kész ($TIME perc)
 gg, $TIME minut na $NA	gg, $TIME perc $NA
 gg ez, $NA w $TIME min	gg ez, $NA $TIME perc alatt
-{1}:{2}:{3}s:st{4}	{1}:{2}:{3}s:st{4}
 stone dagger	kő tőr
 backup weapon	tartalék fegyver
 backup armor	tartalék páncél
-talisman:{1}	talizmán:{1}
-{1}{2}:none	{1}{2}:semmi
-{1}{2}:{3}	{1}{2}:{3}
-{1}:none	{1}:semmi
-mt2009_ss.{1}{2}	mt2009_ss.{1}{2}
 ({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})	({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})
 ({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})	({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})
 ({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})	({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})
 recording the bots' decisions	a botok döntéseinek rögzítése
 off, nothing recorded	ki, semmi sincs rögzítve
+{1}{2}:{3}	{1}{2}:{3}
 draws the stone weapon	előveszi a kő fegyvert
 takes the bow back	visszaveszi az íjat
 slot {1} zamiast {2}	{1}. slot {2} helyett
@@ -2844,7 +2858,6 @@ Moj klucz nie pasuje. Szukajmy dalej!	A kulcsom nem illik. Keressünk tovább!
 Dziekuje! W koncu znalezlismy skrzynie.	Köszönöm! Végre megtaláltuk a ládát.
 To nie ta skrzynia. Szukajmy dalej!	Ez nem az a láda. Keressünk tovább!
 Chodzmy dalej!	Menjünk tovább!
-msg {1} {2}	msg {1} {2}
 event {1} {2}	event {1} {2}
 info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}	info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}
 slots {1}	slots {1}
@@ -3163,6 +3176,7 @@ Mlodszy Hazardzista	Kezdő Szerencsejátékos
 Starszy Hazardzista	Haladó Szerencsejátékos
 Naczelny Hazardzista	Főszerencsejátékos
 Szalony Hazardzista	Őrült Szerencsejátékos
+from PLAYERBOT_LOCK_TIMEOUT_MIN	from PLAYERBOT_LOCK_TIMEOUT_MIN
 {1} lv{2}+{3} (ma lv{4}+{5})	{1} lv{2}+{3} (van lv{4}+{5})
 {1} lv{2}+{3} (brak)	{1} lv{2}+{3} (nincs)
 caly ekwipunek lv{1}+{2} ({3} lv{4}+{5})	az egész felszerelés lv{1}+{2} ({3} lv{4}+{5})
@@ -3180,10 +3194,10 @@ nothing to sell	nothing to sell
 offline shop visible	offline shop visible
 sold out	sold out
 time is up	time is up
+the Stajenny	a Lovászinas
+the Dozorca	a Felügyelő
 (the statement failed)	(a lekérdezés sikertelen)
 NOW() + INTERVAL {1} SECOND	NOW() + INTERVAL {1} SECOND
-playerbot.r67_id_{1}	playerbot.r67_id_{1}
-playerbot.r67_n_{1}	playerbot.r67_n_{1}
 do PŻ	+ÉP
 odp strzaly	nyíl ell.
 odp sztylety	tőr ell.
@@ -3364,8 +3378,10 @@ Najpierw musze wstac.	Előbb fel kell állnom.
 Juz lowie ryby. Zawolaj mnie (Przywolaj), jesli mam wrocic wczesniej.	Már horgászom. Hívj (Idézés), ha előbb vissza kell jönnöm.
 Jestem na zakupach - najpierw mnie zawolaj.	Vásárolni vagyok - előbb hívj.
 Na ryby potrzebuje {1} poziomu.	A horgászathoz {1}. szint kell.
+Daj mi Karte Wedkarska (w oknie mojej torby) - bez niej nie moge lowic.	Adj egy Horgászkártyát (a táskám ablakában) - nélküle nem tudok horgászni.
 Stad nie dojde nad wode - zabierz mnie do pierwszej wioski, tam jest lowisko.	Innen nem jutok vízhez - vigyél az első faluba, ott van a horgászhely.
-Ide na ryby. Lowie, dopoki mnie nie zawolasz (Przywolaj).	Megyek horgászni. Horgászok, amíg nem hívsz (Idézés).
+Ide na ryby. Lowie, dopoki Karta Wedkarska nie wygasnie - zawolaj mnie (Przywolaj), jesli bede potrzebny.	Megyek horgászni. Addig horgászom, amíg a Horgászkártya le nem jár - hívj (Idézés), ha kellek.
+Karta Wedkarska sie skonczyla - wracam do ciebie.	A Horgászkártya lejárt - visszamegyek hozzád.
 Jestem na zakupach. Zawolaj mnie, jesli mam wrocic wczesniej.	Vásárolni vagyok. Hívj, ha előbb vissza kell jönnöm.
 Czekam tutaj. Zawolaj mnie, kiedy bede potrzebny.	Itt várok. Hívj, ha kellek.
 Od ciebie zostawiam {1} rzeczy:	Tőled ennyi cuccot tartok meg: {1}:
@@ -3447,7 +3463,6 @@ Ten stos jest juz pelny.	Ez a köteg már tele van.
 Polaczone.	Összevonva.
 Przeniesione.	Áthelyezve.
 Kamieni smoka nie da sie tu przekazac.	Sárkánykövet itt nem lehet átadni.
-Broni Mlodych Bohaterow nie da sie przekazac.	A Fiatal Hősök fegyvereit nem lehet átadni.
 Nie ma tego w twojej torbie.	Ez nincs a táskádban.
 Dolozone do stosu towarzysza: {1} z {2}.	Hozzáadva a társ kötegéhez: {1}/{2}.
 Dane towarzyszowi:	A társnak adva:
@@ -3906,10 +3921,6 @@ Zuo event: fighting a boss	Zuo event: bosszal harcolok
 walks to the portal	a portálhoz sétál
 goes for the guardian	az őrzőért megy
 hunts while the guardian is away	vadászik, amíg az őrző távol van
-an element a Loch spot	egy elem egy börtönhely
-fastBossSpawn{1}	fastBossSpawn{1}
-{1}{2}:{3}:{4}k	{1}{2}:{3}:{4}k
-a census slot a map	egy összeírási hely egy pálya
 revive {1}	revive {1}
 {1}{2}/lv{3}/{4}%{5}	{1}{2}/lv{3}/{4}%{5}
 zbieram pt do swiatyni zodiaku ({1}), jeszcze {2} osob, idziemy na {3} pietro	partyt gyűjtök a zodiákus templomhoz ({1}), még {2} fő kell, megyünk a(z) {3}. emeletre
@@ -3917,7 +3928,6 @@ zodiak {1}, {2} wolnych miejsc, kto ma animosfery?	zodiákus {1}, {2} szabad hel
 pt na zodiaka {1}, wbijac pod portal na dziedzincu	party a zodiákusra {1}, gyertek a portálhoz az udvarra
 zrun_{1}	zrun_{1}
 do Lochu Pajakow 2	a Pókbarlang 2-be
-do Lochu Pajakow 3	a Pókbarlang 3-ba
 do Lasu	a Szellemerdőbe
 do Doyyumhwaji	Doyyumhwajiba
 do Groty Wygnancow	a Száműzöttek Barlangjába
@@ -3925,24 +3935,13 @@ do Groty Wygnancow 2	a Száműzöttek Barlangja 2-be
 do Swiatyni Ochao	Ochao Templomába
 do Doliny Cyklopow	a Küklopszok Völgyébe
 na Pustkowie Faraona	a Fáraó Pusztájára
-na Wezowe Pole	a Kígyómezőre
-do Krainy Gigantow	az Óriások Földjére
 do Zakletego Lasu	az Elvarázsolt Erdőbe
-do Szczeliny Czasu	az Idő Hasadékába
-na Hydre	a Hidrához
 na Przyladek Smoczej Glowy	a Sárkányfej-fokra
 na Zbocze Gautama	a Hajnalpára Lejtőre
 do Nefrytowej Zatoki	a Feketehomok-öbölbe
 w Gromiste Gory	a Mennydörgő Hegyekbe
-do Opuszczonej Twierdzy	az Elhagyott Erődbe
-do Dongan	Donganba
-do Seoganland	Seoganlandbe
-do Namgan	Namganba
-na Przelecz Yilad	a Yilad-hágóhoz
-do Wawozu Polnocnego Wiatru	az Északi Szél Szurdokába
-do Rozpadliny Dusz	a Lelkek Hasadékába
-do Schronienia Polnocnego Wiatru	az Északi Szél Menedékébe
-do Zejscia Polnocnego Wiatru	az Északi Szél Lejtőjére
+na Wezowe Pole	a Kígyómezőre
+do Krainy Gigantow	az Óriások Földjére
 $X na CH$N	$X CH$N
 $A albo $B	$A vagy $B
 $A lub $B	$A vagy $B

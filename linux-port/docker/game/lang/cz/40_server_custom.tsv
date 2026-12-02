@@ -4,6 +4,7 @@
   %u %s - na stałe	  %u %s - trvale
  (bot, także odpoczynek)	 (bot, také odpočinek)
  i premie do dropu	 a bonusy k dropu
+ Nagroda trafila do ekwipunku.	 Odměna přistála v inventáři.
 %s (offline): zapis do player.quest się nie udał.	%s (offline): zápis do player.quest se nepodařil.
 %s idzie do kogos, kto go zawolal, i nie przyjmie teraz pojedynku.	%s jde za někým, kdo ho zavolal, a teď nepřijme souboj.
 %s idzie z rajdem i nie przyjmie teraz pojedynku.	%s jde na nájezd a teď nepřijme souboj.
@@ -21,6 +22,7 @@
 %s posiada teraz żywioł: %s!	%s má nyní element: %s!
 %s przyjmuje zaproszenie do gildii %s.	%s přijímá pozvánku do cechu %s.
 %s Sung Ma ma juz najwyzsza wartosc (%d).	%s Sung Ma už má nejvyšší hodnotu (%d).
+%s wzywa swoich sluzacych!	%s volá své služebníky!
 %s: %d/3 części - efekt zestawu aktywny	%s: %d/3 dílů - efekt sady aktivní
 %s: %s nie ma dziennego limitu (odpoczynek jest tylko botom w grze).	%s: %s nemá denní limit (odpočinek mají jen boti ve hře).
 %s: %s, koniec za %ld min, nagrody jeszcze %ld min, wartosc %d, flaga %s = %d	%s: %s, konec za %ld min, odměny ještě %ld min, hodnota %d, příznak %s = %d
@@ -31,6 +33,7 @@
 %s: tytułów %u, założony %u	%s: titulů %u, založeno %u
 /dungeon_reset <nick> [loch|all] (/resetdungi) - zeruje dzisiejszy limit wypraw postaci.	/dungeon_reset <nick> [loch|all] (/resetdungi) - vynuluje dnešní limit výprav postavy.
 /dw create | start | info | wave <1-4> | end   (Obrona Statku, map %ld; ships here: %u)	/dw create | start | info | wave <1-4> | end   (Obrana lodi, map %ld; ships here: %u)
+[224]Mission complete. As soon as the group leader hits the button, you will be teleported directly to level %u.	[224]Mise splněna. Jakmile velitel skupiny stiskne tlačítko, budete přeneseni přímo do patra %u.
 [Buffi] Buffi dostępna od %d poziomu.	[Buffi] Buffi dostupná od úrovně %d.
 [Buffi] To miejsce Buffi przyjmuje tylko: %s.	[Buffi] Toto místo Buffi přijímá jen: %s.
 [Buffi] Tę umiejętność trenuje Księga Umiejętności: %s (szaman).	[Buffi] Tuto schopnost trénuje Kniha schopností: %s (šaman).
@@ -38,10 +41,12 @@
 [Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta.	[Cech] Boti sbírají jen materiály na stavbu: Kmen, Uhelný kámen, Překližku.
 [Gildia] Brak miejsca w ekwipunku.	[Cech] Není místo ve výbavě.
 [Gildia] Budynek nie miesci sie na terenie gildii. Przesun go blizej srodka terenu.	[Cech] Budova se nevejde na pozemek cechu. Posuň ji blíž ke středu pozemku.
+[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Cech] Zkušenosti lze cechu věnovat jen do úrovně 119 včetně (od úrovně 120 ne).
 [Gildia] Ilosc: od 1 do %d sztuk.	[Cech] Množství: od 1 do %d kusů.
 [Gildia] Jedna misja na przedmioty juz trwa - anuluj ja, zeby zlecic nowa.	[Cech] Jedna mise na předměty už probíhá - zruš ji, abys zadal novou.
 [Gildia] Jedna zrzutka juz trwa - poczekaj, az sie skonczy, albo ja anuluj.	[Cech] Jedna sbírka už probíhá - počkej, až skončí, nebo ji zruš.
 [Gildia] Misja anulowana - przedmioty z banku wracaja do botow, ktore je przyniosly.	[Cech] Mise zrušena - předměty z banky se vracejí botům, kteří je přinesli.
+[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Cech] Na Úrovni Šampiona nelze věnovat zkušenosti cechu.
 [Gildia] Nie ma trwajacej misji na przedmioty.	[Cech] Neprobíhá žádná mise na předměty.
 [Gildia] Nie ma trwajacej zrzutki.	[Cech] Neprobíhá žádná sbírka.
 [Gildia] Nie ma wyprawy do odwolania (w wiezy nie da sie juz jej odwolac).	[Cech] Není výprava ke zrušení (ve věži ji už nelze zrušit).
@@ -59,6 +64,7 @@
 [Gildia] Ze skarbca gildii zaplacono %lld Yang, z Twojego ekwipunku %lld Yang.	[Cech] Z pokladny cechu zaplaceno %lld Yangů, z tvé výbavy %lld Yangů.
 [Gildia] Zrzutka zakonczona. Wplacone yang zostaje w skarbcu gildii.	[Cech] Sbírka skončila. Vložené yangy zůstávají v pokladně cechu.
 [Gildia] Zrzutka: od %s do %s yang.	[Cech] Sbírka: od %s do %s yangů.
+[Pet] %s	[Mazlíček] %s
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Příměří] Zaútočilo se na bota - příměří s boty bylo porušeno.
 [Towarzysz] %s	[Společník] %s
 [Wojna] Arena tej wojny jeszcze sie przygotowuje - sprobuj za kilka sekund.	[Válka] Aréna této války se ještě připravuje - zkus to za pár sekund.
@@ -85,11 +91,28 @@
 [Zlap Krola] Tego mozna uzyc tylko w czasie eventu.	[Chyť krále] Tohle lze použít jen během eventu.
 [Zlap Krola] Zrob miejsce w ekwipunku, zeby odebrac nagrode.	[Chyť krále] Udělej místo ve výbavě, abys převzal odměnu.
 Auto-obnizka: od 1 do %d%% co 1-%d godzin.	Auto-sleva: od 1 do %d%% každých 1-%d hodin.
+Azrael (BŚ)	Azrael (SB)
+Bagjanamu (BŚ)	Bagjanamu (SB)
 Balathor pokonany! Zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor poražen! Zanechal po sobě svůj poklad - vyzvedněte si odměnu. Opuštění krypty za %s.
 balathor skip: nie ma etapu do pominiecia (tylko w Krypcie, w trakcie rajdu)	balathor skip: není etapa k přeskočení (jen v Kryptě, během nájezdu)
 Balathor uciekł, ale zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor utekl, ale zanechal po sobě svůj poklad - vyzvedněte si odměnu. Opuštění krypty za %s.
 Balathor zwyciężył - wyprawa nieudana, bez nagrody. Opuszczenie krypty za %s.	Balathor zvítězil - výprava se nezdařila, bez odměny. Opuštění krypty za %s.
+Battle Pass: dane wczytane ponownie.	Battle Pass: data znovu načtena.
+Battle Pass: misja powtarzalna ukonczona (%u. raz)!%s	Battle Pass: opakovatelná mise dokončena (%u. krát)!%s
+Battle Pass: misja ukonczona!%s	Battle Pass: mise dokončena!%s
+Battle Pass: misje wczytane ponownie (%u).	Battle Pass: mise znovu načteny (%u).
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: závěrečná odměna této sezóny už byla vyzvednuta.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: nejdřív dokonči všechny mise sezóny.
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: všechny mise sezóny dokončeny - vyzvedni si závěrečnou odměnu!
+Before you open the Cor Draconis, you have to complete the Dragon Stone quest and activate the Dragon Stone Alchemy.	Než otevřeš Cor Draconis, musíš dokončit úkol Dračí kámen a aktivovat alchymii Dračího kamene.
+Bonus level: Destroy a Metin stone.	Bonusové patro: Znič kámen Metin.
+Bonus level: Destroy Metin stones.	Bonusové patro: Znič kameny Metin.
+Bonus level: You have 5 minutes to trade with the merchant and stock up on supplies.	Bonusové patro: Máš 5 minut na obchodování s obchodníkem a doplnění zásob.
 Bonus zestawu kostiumow (%s): %ld czesci.	Bonus sady kostýmů (%s): %ld částí.
+Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Boss světa %s terorizuje: %s (kanál %d)! Porazte ho do %d min - odměny za žebříček poškození.
+Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Boss světa %s utekl! Počítadlo poškození bylo vynulováno - nikdo nedostane odměnu.
+Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Boss světa %s stále terorizuje: %s (kanál %d) - má %d%% života, uteče za %d min.
+Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Boss světa %s byl poražen! Odměny (%d postav v žebříčku) čekají v okně Bosse světa - vyzvedněte si je dřív, než se objeví další boss.
 Boss Swiata jest chwilowo niedostepny.	Boss světa je dočasně nedostupný.
 Boss Swiata: %d. miejsce, poziom lupu %s (%lld obrazen, +%d pkt rangi). Odbierz nagrode w oknie Bossa Swiata, zanim pojawi sie kolejny boss.	Boss světa: %d. místo, úroveň kořisti %s (%lld poškození, +%d bodů hodnosti). Vyzvedni odměnu v okně Bosse světa, než se objeví další boss.
 Boss Swiata: brak miejsca w ekwipunku (potrzeba %d wolnych pol) - zwolnij miejsce i kliknij ponownie.	Boss světa: není místo ve výbavě (potřeba %d volných polí) - uvolni místo a klikni znovu.
@@ -113,11 +136,27 @@ champion: nieznana komenda lub zle argumenty (%s) - nic nie zmieniono	champion: 
 Czas minął - Balathor zwyciężył. Opuszczenie krypty za %s.	Čas vypršel - Balathor zvítězil. Opuštění krypty za %s.
 Czas przejecia bota minal - postac wraca do bota.	Čas převzetí bota vypršel - postava se vrací k botovi.
 Dawny system petów zastąpił System Zwierząt Domowych - okno zwierzaka otwiera klawisz U.	Dřívější systém petů nahradil Systém domácích zvířat - okno mazlíčka otevřeš klávesou U.
+Defeat all monsters without dying.	Poraz všechny příšery, aniž bys zemřel.
+Defeat all monsters.	Poraz všechny příšery.
+Defeat all Zodiac bosses.	Poraz všechny bossy Zvěrokruhu.
+Defeat monsters.	Poraz příšery.
+Defeat the Zodiac boss without dying.	Poraz bosse Zvěrokruhu, aniž bys zemřel.
+Defeat the Zodiac boss.	Poraz bosse Zvěrokruhu.
+Destroy a Metin stone. If you are successful, you'll receive a bonus buff.	Znič kámen Metin. Pokud uspěješ, získáš bonusový buff.
+Destroy all Metin stones.	Znič všechny kameny Metin.
+Destroy Metin stones.	Znič kameny Metin.
 Do ewolucji tej szaty potrzeba: %s x%d.	K evoluci tohoto kostýmu je potřeba: %s x%d.
 Do rekawic pasuja tylko Kamienie Demonow.	Do rukavic se hodí jen Démonické kameny.
+Dolina Seungryong (północno-zachodnia część)	Údolí Seungryong (severozápadní část)
+Dolina Seungryong (wschodnia część)	Údolí Seungryong (východní část)
+Dolina Seungryong (środkowa część)	Údolí Seungryong (střední část)
 Dom Aukcyjny jest dostepny tylko w M1.	Aukční dům je dostupný jen na M1.
 Dom Aukcyjny jest wylaczony na tym swiecie.	Aukční dům je na tomto světě vypnutý.
 Doskonale! Kamien Mocy Demonow dal podwojna wartosc.	Skvělé! Mocný Démonický kámen dal dvojnásobnou hodnotu.
+Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (jihovýchodní část)
+Doyyumhwan (północna część)	Doyyumhwan (severní část)
+Doyyumhwan (północno-wschodnia część)	Doyyumhwan (severovýchodní část)
+Doyyumhwan (zachodnia część)	Doyyumhwan (západní část)
 Drop wiki: %u przedmiotów, %u potworów.	Drop wiki: %u předmětů, %u monster.
 Dzieci Kwiaty: event i czas na wymiane juz sie skonczyly.	Děti květin: event i čas na výměnu už skončily.
 Dzieci Kwiaty: nagroda jest chwilowo niedostepna - zglos to administracji.	Děti květin: odměna je dočasně nedostupná - nahlas to administraci.
@@ -126,6 +165,7 @@ Dzieci Kwiaty: zdobywasz Nasiona Kwiatow (masz %d).	Děti květin: získáváš 
 dziś nie było wypraw	dnes nebyly žádné výpravy
 Efekt zestawu nadany: %s.	Efekt sady udělen: %s.
 Ekwipunek jest pelny - kupiona czesc stosu lezy pod Twoimi stopami.	Výbava je plná - zakoupená část balíčku leží pod tvýma nohama.
+Eliksir zostal wyczerpany i zniknal.	Elixír se vyčerpal a zmizel.
 Eliminados! Vuestro tiempo en la mazmorra concluye si nadie revive en el plazo de un minuto.	Vyřazeni! Váš čas v dungeonu skončí, pokud do minuty nikdo neoživí.
 Enasir będzie przy tobie przez 3 minuty. Zniknie, jeśli się oddalisz albo zmienisz mapę.	Enasir bude s tebou 3 minuty. Zmizí, pokud se vzdálíš nebo změníš mapu.
 Enasir odszedł.	Enasir odešel.
@@ -134,7 +174,15 @@ Enasir: %s - pozostały czas %s.	Enasir: %s - zbývající čas %s.
 Enasir: Magazyn %s, Sklep %s, przywołany: %s, tu wolno: %s.	Enasir: Sklad %s, Krám %s, přivolán: %s, zde povoleno: %s.
 Enasir: usługi zabrane.	Enasir: služby odebrány.
 Event Dzieci Kwiaty sie skonczyl - tego kwiatu nie mozna juz uzyc.	Event Děti květin skončil - tuto květinu už nelze použít.
+Event Platkow Sniegu	Událost Sněhové vločky
+Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Událost Sněhové vločky - Svatý Mikuláš v hlavních městech dává Kouzlo Sněhové vločky (od úr. 60)
+Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	Událost Sněhové vločky skončila - hůlku už nelze použít.
+Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Událost Sněhové vločky: získáváš 1 Sněhulákovu větvičku (máš %d).
+Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Událost Sněhové vločky: získáváš 1 Sněhovou kouli (máš %d).
+Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Událost Sněhové vločky: Získáváš Kouzlo Sněhové vločky.
+Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Událost Sněhové vločky: získáváš část Zimního kouzla (%s) - %d/4.
 Event Rybacki - Puzzle nie trwa teraz - pudełka otworzysz podczas następnego eventu.	Rybářský event - Puzzle teď neprobíhá - krabice otevřeš během příštího eventu.
+Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Událost skončila: Událost Sněhové vločky. Svatý Mikuláš zůstává ještě 7 dní - vyměň u něj hůlky za Bambi a Kometu.
 Ewolucja jest możliwa dopiero na poziomie %d ze 100%% doświadczenia.	Evoluce je možná až na úrovni %d při 100%% zkušeností.
 Ewolucja udana: %s, poziom %d.	Evoluce úspěšná: %s, úroveň %d.
 Gaya jest teraz walutą: %d Gaya trafiło na twój licznik Gaya (obok Yang w ekwipunku).	Gaya je nyní měna: %d Gaya přibylo na tvé počítadlo Gaya (vedle Yangů ve výbavě).
@@ -146,10 +194,16 @@ GM zresetował Twój limit dziennych dungeonów.	GM resetoval tvůj limit denní
 Gracz %s nie ma tytułu %s.	Hráč %s nemá titul %s.
 Gracza %s nie ma na tym kanale (albo to bot).	Hráč %s není na tomto kanále (nebo je to bot).
 Gratulacje - %d. poziom!	Gratulujeme - %d. úroveň!
+Góra Sohan (południowo-wschodnia część)	Hora Sohan (jihovýchodní část)
+Góra Sohan (południowo-zachodnia część)	Hora Sohan (jihozápadní část)
+Góra Sohan (północna część)	Hora Sohan (severní část)
+Góra Sohan (środkowa część)	Hora Sohan (střední část)
+Item price edited successfully.	Cena předmětu byla úspěšně upravena.
 Jedno z Jaj Smoka przywołuje lodowe zimno! Skupcie na nim ataki, by je powstrzymać.	Jedno z Dračích vajec přivolává ledový chlad! Zaměřte na něj útoky, abyste ho zastavili.
 Kamien Demonow osadzony.	Démonický kámen osazen.
 Kamien Demonow pasuje tylko do rekawic.	Démonický kámen se hodí jen do rukavic.
 Kamien Demonow pekl przy osadzaniu.	Démonický kámen praskl při osazování.
+Kamien Metin	Kámen Metin
 Kamienie Smierci strzega siodmego pietra. Rozbijcie wszystkie cztery!	Kameny smrti střeží sedmé patro. Rozbijte všechny čtyři!
 Kamień Rytualny działa tylko na przedmioty powyżej 80. poziomu.	Rituální kámen funguje jen na předměty nad 80. úrovní.
 karty: konto %u, poziom %d, cele %u/%u/%u, zabite %d, potwory %d, zestawy zalozone %d	karty: účet %u, úroveň %d, cíle %u/%u/%u, zabito %d, monstra %d, sady nasazeny %d
@@ -160,6 +214,7 @@ Kod zrealizowany: %s.	Kód uplatněn: %s.
 Kolo Fortuny (stare): otrzymujesz %ux %s.	Kolo štěstí (staré): získáváš %ux %s.
 Kolo Fortuny: %s	Kolo štěstí: %s
 Kolo Fortuny: brak miejsca - %u nagrod czeka. Zrob miejsce i otworz kolo ponownie.	Kolo štěstí: není místo - čeká %u odměn. Udělej místo a otevři kolo znovu.
+Kolo Fortuny: nagrody wczytane ponownie (%u).	Kolo štěstěny: odměny znovu načteny (%u).
 Kolo Fortuny: zrob miejsce w ekwipunku - nagroda czeka.	Kolo štěstí: udělej místo ve výbavě - odměna čeká.
 Kolo Losu: %s	Kolo osudu: %s
 Kolo Losu: dane wczytane ponownie (%u kol, %u przedmiotow), aktywne kolo %d.	Kolo osudu: data znovu načtena (%u kol, %u předmětů), aktivní kolo %d.
@@ -174,6 +229,7 @@ Krwawisz! (%d sek.)	Krvácíš! (%d s)
 Krypty Balathora nie można otworzyć na tym rdzeniu.	Balathorovu kryptu nelze otevřít na tomto jádru.
 Ksiege Precyzji przeczytasz od 1. Poziomu Czempiona.	Knihu Přesnosti přečteš od 1. úrovně Šampiona.
 Księgi się zmieniły - ułóż je od nowa.	Knihy se změnily - seřaď je znovu.
+List of the available colors:	Seznam dostupných barev:
 Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeony: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (jen odpočinek bota); bez dungeonu nebo all - všechny.
 Lokalizator NPC jest włączony dla każdej postaci - ten przedmiot nie jest już potrzebny.	Lokátor NPC je zapnutý pro každou postavu - tento předmět už není potřeba.
 Male Blogoslawienstwo nie zadzialalo - 6. i 7. bonus bez zmian.	Malé požehnání nezabralo - 6. a 7. bonus beze změny.
@@ -182,12 +238,15 @@ Masz już odblokowane wszystkie 4 strony ekwipunku.	Už máš odemčené všechn
 Masz już ten tytuł.	Tento titul už máš.
 Masz nowy punkt statystyk Sung Ma (wolne: %d).	Máš nový bod statistik Sung Ma (volné: %d).
 Masz przy sobie wiecej Yang, niz pozwala limit (100 mld). Nie mozesz handlowac.	Máš u sebe více Yangů, než dovoluje limit (100 mld.). Nemůžeš obchodovat.
+Masz za malo miejsca w ekwipunku.	Nemáš dostatek místa v inventáři.
+Masz za malo sniezek lub galazek balwana.	Nemáš dostatek Sněhových koulí nebo Sněhulákových větviček.
 Masz za mało Gaya (potrzeba %d).	Máš málo Gaya (potřeba %d).
 Masz za mało materiału (potrzeba %d).	Máš málo materiálu (potřeba %d).
 Masz za mało Yang (potrzeba %d).	Máš málo Yangů (potřeba %d).
 Masz za mało Yang.	Máš málo Yangů.
 Miejsca Arezzo są wyłączone na tym serwerze - wracasz do miasta.	Místa Arezzo jsou na tomto serveru vypnutá - vracíš se do města.
 Misja "Pokonaj Bossa Swiata" wykonana - premia +%d%% wartosci ataku na %d h czeka w oknie Bossa Swiata.	Mise "Poraz Bosse světa" splněna - bonus +%d%% hodnoty útoku na %d h čeká v okně Bosse světa.
+Missing data. Please, contact an administrator.	Chybí data. Obrať se na správce.
 Możesz nosić tylko jeden Kamień Żywiołów naraz (Ochrony albo Mocy). Najpierw zdejmij ten, który nosisz.	Můžeš nosit jen jeden Kámen elementů najednou (Obrany nebo Síly). Nejdřív sundej ten, který nosíš.
 Możesz łowić ryby od 30 poziomu.	Rybařit můžeš od úrovně 30.
 Musisz stać spokojnie, aby zmienić stronę ekwipunku.	Musíš stát klidně, abys změnil stranu výbavy.
@@ -214,6 +273,8 @@ Nie ma postaci %s.	Postava %s neexistuje.
 Nie ma takiego tytułu (/tytul lista).	Takový titul neexistuje (/tytul lista).
 Nie masz w ekwipunku broni, zbroi ani hełmu od 75. poziomu ulepszonych co najmniej do +7 (bez efektu zestawu tego kowala). Połóż przedmiot w oknie razem z odłamkami i Projektem Zestawu.	Nemáš ve výbavě zbraň, zbroj ani helmu od 75. úrovně vylepšené alespoň na +7 (bez efektu sady tohoto kováře). Polož předmět do okna spolu se střepy a Designem sady.
 Nie masz wolnych punktow Sung Ma.	Nemáš volné body Sung Ma.
+Nie mozesz juz tego wymienic w tym evencie.	Tohle už v této události nemůžeš vyměnit.
+Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Událost je u konce. Toto již nemůžeš dělat.
 Nie mozesz przywolac kamienia Metin w lochu.	V dungeonu nemůžeš přivolat kámen Metin.
 Nie mozesz przywolac zyly w lochu.	V dungeonu nemůžeš přivolat žílu.
 Nie mozesz sprzedac - przekroczylbys limit 100 mld Yang przy sobie.	Nelze prodat - překročil bys limit 100 mld. Yangů u sebe.
@@ -238,9 +299,14 @@ Od 1 do %d wymian naraz.	Od 1 do %d výměn najednou.
 Od stopnia G1 do P riposte i dopalacz rozwija Kamien Duchowy+.	Od stupně G1 do P rozvíjí ripostu a posilovač Duchovní kámen+.
 Odblokowano stronę ekwipunku %s (stron: %d/4). Przełączasz je zakładkami w oknie ekwipunku albo umiejętnością "Zmiana strony ekwipunku" (umiejętności pomocnicze).	Odemčena strana výbavy %s (stran: %d/4). Přepínáš je záložkami v okně výbavy nebo schopností "Změna strany výbavy" (pomocné schopnosti).
 Ogniste Strzały załadowane do Hwachy: %u.	Ohnivé šípy nabité do Hwachy: %u.
+Ogr Maximus (BŚ)	Zlobr Maximus (SB)
+Only GM have access to this command	Tento příkaz je přístupný jen pro GM.
 Osiagnieto limit zakupu tego przedmiotu.	Bylo dosaženo limitu nákupu tohoto předmětu.
 Otrzymujesz %d Gaya.	Získáváš %d Gaya.
 Otrzymujesz kartę Okey (%d/%d).	Získáváš kartu Okey (%d/%d).
+Otrzymujesz Sniezna Czarodziejska Rozdzke.	Získáváš Hůlku Sněhové vločky.
+Otrzymujesz Sniezna Komete.	Získáváš Sněhovou vločku Kometu.
+Otrzymujesz Snieznego Bambi.	Získáváš Sněhovou vločku Bambi.
 Otrzymujesz zestaw kart Okey (masz %d).	Získáváš sadu karet Okey (máš %d).
 Otworzyłeś Skarb Balathora - nagroda trafiła do twojego ekwipunku.	Otevřel jsi Poklad Balathora - odměna přišla do tvé výbavy.
 Parametry można przenieść tylko z bransolety, naszyjnika, kolczyków albo tarczy.	Parametry lze přenést jen z náramku, náhrdelníku, náušnic nebo štítu.
@@ -255,12 +321,14 @@ Podaj gracza.	Zadej hráče.
 Podejdź do Seon-Hae.	Přijď k Seon-Hae.
 Pojawiło się Ogniste Jajo Smoka.	Objevilo se Ohnivé dračí vejce.
 Pokonajcie wszystkie pobliskie potwory.	Poražte všechna okolní monstra.
+Polifem (BŚ)	Polyfém (SB)
 Polimorfia działa tylko na wierzchowcach.	Polymorfie funguje jen na koních.
 Polimorfia wierzchowca zakończona.	Polymorfie koně skončila.
 Porazka! Efekt %s sie nie wlaczyl - kwiat zwiedl.	Neúspěch! Efekt %s se nezapnul - květ uvadl.
 Porazka! Nie udalo sie podniesc efektu %s do poziomu %d - kwiat zwiedl.	Neúspěch! Nepodařilo se zvýšit efekt %s na úroveň %d - květ uvadl.
 Porazka! Nie udalo sie zamienic efektu na %s - kwiat zwiedl, poprzedni efekt zostaje.	Neúspěch! Nepodařilo se změnit efekt na %s - květ uvadl, předchozí efekt zůstává.
 Potrzeba %lld ksiąg (w oknie: %lld).	Potřeba %lld knih (v okně: %lld).
+Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Potřebuješ 15 Hůlek Sněhové vločky.
 Potężny Koń Wojskowy je tylko Czer. Żeń-szeń (premium).	Mocný válečný kůň jí jen Červený ženšen (premium).
 Poziom Czempiona: %d.	Úroveň Šampiona: %d.
 Połóż w oknie broń, zbroję albo hełm od 75. poziomu, ulepszony co najmniej do +7.	Polož do okna zbraň, zbroj nebo helmu od 75. úrovně, vylepšené alespoň na +7.
@@ -278,6 +346,11 @@ Przy następnym ataku potrzeba będzie więcej obrażeń.	Při dalším útoku b
 Przycisk przywołania Enasira wymaga nowej wersji klienta - zaktualizuj grę.	Tlačítko přivolání Enasira vyžaduje novou verzi klienta - aktualizuj hru.
 Przywolana zyla zniknie po 15 minutach.	Přivolaná žíla zmizí po 15 minutách.
 Przywolany kamien Metin zniknie po 15 minutach, jesli go nie zniszczysz.	Přivolaný kámen Metin zmizí po 15 minutách, pokud ho nezničíš.
+Pustynia Yongbi (południowa część)	Poušť Yongbi (jižní část)
+Pustynia Yongbi (południowo-wschodnia część)	Poušť Yongbi (jihovýchodní část)
+Pustynia Yongbi (północna część)	Poušť Yongbi (severní část)
+Pustynia Yongbi (zachodnia część)	Poušť Yongbi (západní část)
+Pustynia Yongbi (środkowa część)	Poušť Yongbi (střední část)
 Pytanie wygasło - spróbuj zdjąć przedmiot jeszcze raz.	Otázka vypršela - zkus předmět sundat znovu.
 Ranking: sezon %u konczy sie teraz (podsumowanie za ok. 2 minuty).	Žebříček: sezóna %u právě končí (shrnutí asi za 2 minuty).
 Ranking: sezon %u, %s, posiadaczy tytulow: %u.	Žebříček: sezóna %u, %s, držitelů titulů: %u.
@@ -289,24 +362,32 @@ Relikt debug: okienko %s, %s (%u), flagi %ld, czas %ld / %ld s, działa: %s, tik
 Relikt debug: PŻ %d / %d, PE %d / %d, wierzchowiec: %s	Relikt debug: HP %d / %d, EP %d / %d, kůň: %s
 Relikt Duszy: nowy bonus - %s (%d).	Relikvie duše: nový bonus - %s (%d).
 Riposty i dopalacza od stopnia M1 nie mozna cofnac.	Ripostu a posilovač od stupně M1 nelze vrátit.
+Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	Hůlku nelze použít v bludišti ani na mapě události.
 Rozwój udany. Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Rozvoj úspěšný. Nyní je možná evoluce kostýmu (Kostým s aurou: evoluce).
 Rozwój udany: poziom %d.	Rozvoj úspěšný: úroveň %d.
 Ryba się zerwała z haczyka.	Ryba se utrhla z háčku.
 Seon-Hae nie ma ksiąg dla Twojej drogi.	Seon-Hae nemá knihy pro tvou cestu.
 Seon-Hae: %s, czas %d min, trzymany przedmiot %d, wynik %d, szansa %d%%. /seonhae gm now	Seon-Hae: %s, čas %d min, držený předmět %d, výsledek %d, šance %d%%. /seonhae gm now
 Seon-Hae: czas ustawiony na zero.	Seon-Hae: čas nastaven na nulu.
+Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Sezóna Bosse světa %u skončila! Odměny za žebříček (%d) čekají v okně Bosse světa. Začíná sezóna %u.
 Silniejszy efekt tego rodzaju już działa.	Silnější efekt tohoto druhu už působí.
 Sklep jest zamkniety - otworz go ponownie zamiast przedluzac.	Krám je zavřený - otevři ho znovu místo prodlužování.
 Sklep ma juz maksymalny czas (%d dni).	Krám už má maximální čas (%d dní).
 Sklep przedluzony o %u h (zostalo ok. %u h %u min).	Krám prodloužen o %u h (zbývá asi %u h %u min).
 Skupcie się na Zamrożonym Jaju Smoka, zanim zniknie (%d s).	Zaměřte se na Zmrzlé dračí vejce, než zmizí (%d s).
+Sm. Strażnik Idall (BŚ)	Dračí strážce Idall (SB)
 Sortowac mozna raz na 3 sekundy.	Třídit lze jednou za 3 sekundy.
+Sprobuj ponownie za %d min.	Prosím, zkus to znovu za %d minut.
 Statystyki Sung Ma ma tylko Czempion.	Statistiky Sung Ma má jen Šampion.
+Stopien 2.	Stupeň 2.
+Stopien 3.	Stupeň 3.
+Stopien 4.	Stupeň 4.
 Strona ekwipunku %s jest jeszcze zablokowana - odblokowuje ją kolejny przedmiot "Strona ekwipunku II".	Strana výbavy %s je ještě zamčená - odemkne ji další předmět "Strana výbavy II".
 Strona ekwipunku: %s.	Strana výbavy: %s.
 Stronę ekwipunku można zmieniać raz na 5 sekund.	Stranu výbavy lze měnit jednou za 5 sekund.
 Sukces! Efekt %s jest aktywny (poziom 1).	Úspěch! Efekt %s je aktivní (úroveň 1).
 Sukces! Efekt %s wzrosl do poziomu %d.	Úspěch! Efekt %s vzrostl na úroveň %d.
+Summon your horse to get access to horse inventory.	Přivolej svého koně, abys měl přístup do koňského inventáře.
 Switchbot zatrzymany. Brak przedmiotu Zaczaruj kostium.	Switchbot zastaven. Chybí předmět Zaklít kostým.
 Switchbot zatrzymany. Brak Zaczarowan Przedmiotu.	Switchbot zastaven. Chybí Zaklínání předmětu.
 Switchbot: nie udalo sie zmienic bonusow tego kostiumu.	Switchbot: nepodařilo se změnit bonusy tohoto kostýmu.
@@ -332,6 +413,7 @@ Ten certyfikat nie nadaje żadnego tytułu.	Tento certifikát neuděluje žádn�
 Ten dopalacz nie jest dla twojej klasy i drogi umiejetnosci.	Tento posilovač není pro tvou třídu a cestu schopností.
 Ten efekt już działa i potrwa dłużej niż nowy.	Tento efekt už působí a potrvá déle než nový.
 Ten element nie pasuje w tym miejscu.	Tento prvek sem nepasuje.
+Ten eliksir byl pusty i zniknal.	Tento elixír byl prázdný a zmizel.
 Ten gracz nie zmiesci tylu Yang (limit 100 mld przy sobie).	Tento hráč nepojme tolik Yangů (limit 100 mld. u sebe).
 Ten loch jest dla poziomów %d - %d.	Tento dungeon je pro úrovně %d - %d.
 Ten Metin moze zranic tylko Szaman.	Tento Metin může zranit jen Šaman.
@@ -346,6 +428,16 @@ Ten przedmiot nie pasuje do tej kategorii dodatkowego ekwipunku.	Tento předmět
 Ten przedmiot nie zwiększa szansy wytwarzania.	Tento předmět nezvyšuje šanci na výrobu.
 Ten wygląd nie pasuje do tego przedmiotu.	Tento vzhled nepasuje na tento předmět.
 Ten zwój sprzedaję tylko członkom gildii co najmniej na %d. poziomie.	Tento svitek prodávám jen členům cechu alespoň na %d. úrovni.
+The effect is already active.	Efekt je již aktivní.
+The mission was unsuccessful.	Mise se nezdařila.
+The person you are trying to revive is not human.	Osoba, kterou se snažíš oživit, není člověk.
+The war is already over.	Válka už skončila.
+There is no one to resuscitate.	Není nikdo, koho by šlo oživit.
+There isn't enough space in your inventory.	V inventáři není dost místa.
+This action can only be done in the Zodiac Temple.	Tuto akci lze provést jen v Chrámu Zvěrokruhu.
+This item cannot be advanced this way.	Tento předmět nelze takto povýšit.
+This item cannot be improved.	Tento předmět nelze vylepšit.
+Time's up.	Čas vypršel.
 To nie jest bilet do tej przemiany.	Toto není vstupenka k této proměně.
 To ziemia Sung Ma: bez Poziomu Czempiona nie zranisz tutejszych potworow.	To je země Sung Ma: bez Úrovně Šampiona zdejší monstra nezraníš.
 Transmutacja usunięta - przedmiot ma znowu swój wygląd.	Transmutace odstraněna - předmět má opět svůj vzhled.
@@ -361,6 +453,8 @@ Twój Poziom Czempiona jest za niski, aby założyć ten przedmiot (wymagany: %l
 Tytuły wymagają nowej wersji klienta - zaktualizuj grę.	Tituly vyžadují novou verzi klienta - aktualizuj hru.
 Tę księgę może przeczytać tylko lider gildii.	Tuto knihu může přečíst jen vůdce cechu.
 Udało się odeprzeć lodowe zimno.	Podařilo se odrazit ledový chlad.
+Unfortunately you don't have enough space in your inventory.	Bohužel nemáš v inventáři dost místa.
+Usage: cz_complete_reward <color>	Použití: cz_complete_reward <barva>
 Użycie: /kod MT2009-PLUS-XXXX	Použití: /kod MT2009-PLUS-XXXX
 W ekwipunku nie ma przedmiotów do dodatkowego ekwipunku.	Ve výbavě nejsou předměty pro dodatečnou výbavu.
 W jednym handlu mozna dac najwyzej 10 mld Yang.	V jednom obchodu lze dát nejvýše 10 mld. Yangů.
@@ -368,14 +462,33 @@ W Piekielnej Wiezy Sunga Mahi dzialaja tylko mikstury wiezowe (W) od Handlarki.	
 W tych rekawicach nie ma wolnego miejsca na kamien.	V těchto rukavicích není volné místo na kámen.
 W tym stosie nie ma juz tylu sztuk.	V tomto stohu už není tolik kusů.
 Wartosc sklepu i Twoje Yang przekroczylyby limit 100 mld Yang.	Hodnota krámu a tvé Yangy by překročily limit 100 mld. Yangů.
+Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Požadavky na proměnu (bludiště, mapa události, chybná úroveň příšery, žádné příšery v okolí) nebyly splněny.
+Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Válka cechů: %s (%s) proti %s (%s)! Bojiště: aréna válek, %d minut.
+Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Válka cechů: %s proti cechu botů %s! Bojiště: aréna válek, 30 minut.
+Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Válka cechů: %s jako první zabíjí %d nepřátel a vítězí nad %s (%d:%d)!
+Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Válka cechů: %s vítězí nad %s (%d:%d) - denní odměnu už má, dostává zkušenosti cechu.
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Válka cechů: %s vítězí nad %s (%d:%d) a dostává %d Truhel měsíčního jasu!
 Wygląd tego przedmiotu nie pasuje do Twojej klasy.	Vzhled tohoto předmětu nepasuje na tvou třídu.
 Wygląd tego przedmiotu nie pasuje do Twojej płci.	Vzhled tohoto předmětu nepasuje na tvé pohlaví.
+Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Směna není možná: 5 hůlek během 24 hodin. Zkus to později.
 Wyprawa przerwana - Ukryty Balathor uciekł, ale zostawił swój skarb. Opuszczenie krypty za %s.	Výprava přerušena - Skrytý Balathor utekl, ale zanechal svůj poklad. Opuštění krypty za %s.
 Wyprawa przerwana. Opuszczenie krypty za %s.	Výprava přerušena. Opuštění krypty za %s.
 Wyspa Skarbow: %s (flaga %s).	Ostrov pokladů: %s (příznak %s).
+Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Ostrovy na tomto jádru: %u, událost %s, generace %d, ostrov %s.
+Wziac udzial moga tylko postaci od %d poziomu.	Účastnit se mohou jen postavy od úrovně %d.
+Wziac udzial moga tylko postaci od wymaganego poziomu.	Účastnit se mohou jen postavy od požadované úrovně.
 Wędkarskie Puzzle wymagaj± nowej wersji klienta - zaktualizuj grę.	Rybářské Puzzle vyžadují novou verzi klienta - aktualizuj hru.
 Włóż bilet w okno transmutacji u Teowadena.	Vlož vstupenku do okna transmutace u Teowadena.
 Włóż oba przedmioty.	Vlož oba předměty.
+You can not resurrect someone who is alive.	Nemůžeš vzkřísit někoho, kdo žije.
+You can not use this while you have an open window.	Nemůžeš to použít, když máš otevřené okno.
+You cannot erect a building at this place.	Na tomto místě nelze postavit budovu.
+You do not have enough Yang.	Nemáš dostatek Yangů.
+You don't have enough insignia.	Nemáš dostatek insignií.
+You haven't enough animasphere.	Nemáš dostatek animasfér.
+You just missed the bonus level.	Bonusové patro ti uniklo.
+You need room for atleast 3 slot item to open the box.	K otevření krabice potřebuješ místo alespoň pro předmět o 3 slotech.
+Your guild does not have enough Yang to erect this building.	Tvůj cech nemá dost Yangů na postavení této budovy.
 Yut Nori: event %s, sezon %u (zamkniety %d), gry na tym rdzeniu %u, plansze %d, pnie %d, nagroda czeka %d	Yut Nori: event %s, sezóna %u (uzavřena %d), hry na tomto jádru %u, desky %d, kmeny %d, odměna čeká %d
 Yut Nori: event sie nie odbywa.	Yut Nori: event neprobíhá.
 Yut Nori: event wlasnie sie zaczyna, sprobuj za chwile.	Yut Nori: event právě začíná, zkus to za chvíli.
@@ -383,10 +496,12 @@ Yut Nori: pnie brzozy mozna dodac tylko w czasie eventu.	Yut Nori: březové kme
 Yut Nori: potrzebujesz %d x plansza do Yut Nori i %d yang.	Yut Nori: potřebuješ %d x desku Yut Nori a %d yangů.
 Yut Nori: zwolnij miejsce w ekwipunku, aby odebrac nagrode.	Yut Nori: uvolni místo ve výbavě, abys převzal odměnu.
 Za 10 sekund pojawi się Zamrożone Jajo Smoka - wtedy uderzcie w nie wspólnie.	Za 10 sekund se objeví Zmrzlé dračí vejce - tehdy do něj udeřte společně.
+Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Za chvíli válka cechů botů: %s (%s) proti %s (%s). Bojiště: aréna válek.
 Za mało Yang (potrzeba %lld).	Málo Yangů (potřeba %lld).
 Zabrano tytuł %s graczowi %s.	Titul %s byl odebrán hráči %s.
 Zaczarowanie żywiołu nie powiodło się! Broń pozostała bez zmian.	Zaklínání elementu se nezdařilo! Zbraň zůstala beze změny.
 Zaczarowanie żywiołu powiodło się! %s.	Zaklínání elementu se zdařilo! %s.
+Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Než začneš měnit, zavři ostatní okna (obchodování, obchod, sklad).
 Zamknij inne okna (handel, sklep, magazyn).	Zavři ostatní okna (obchod, krám, sklad).
 Zamknij inne okna (handel, sklep, magazyn, kostkę) i spróbuj jeszcze raz.	Zavři ostatní okna (obchod, krám, sklad, kostku) a zkus to znovu.
 Zamknij inne okna, aby posortowac dodatkowy ekwipunek.	Zavři ostatní okna, abys mohl setřídit dodatečnou výbavu.
@@ -401,6 +516,7 @@ Zdejmij szatę i weź ją do ekwipunku.	Sundej kostým a vezmi si ho do výbavy.
 Zestaw kostiumow niepelny - bonus zestawu zniknal.	Sada kostýmů není úplná - bonus sady zmizel.
 Zestaw kostiumow: +%ld PZ i +%ld wartosci ataku.	Sada kostýmů: +%ld ŽB a +%ld hodnoty útoku.
 Ziemia Sung Ma wymaga: Sila %d, Witalnosc %d, Odpornosc %d, Inteligencja %d - przy brakach Twoja sila slabnie o polowe.	Země Sung Ma vyžaduje: Síla %d, Vitalita %d, Odolnost %d, Inteligence %d - při nedostatku tvá síla slábne na polovinu.
+Zjawa Żółt. Tygrysa (BŚ)	Přízrak žlutého tygra (SB)
 Znasz juz inna riposte - mozna miec tylko jedna. Ta ksiega jej nie rozwija.	Už znáš jinou ripostu - lze mít jen jednu. Tato kniha ji nerozvíjí.
 Zniszczcie Masywną Lodową Ścianę, która chroni[ENTER]Zamrożone Jaja Smoka!	Zničte Masivní ledovou stěnu, která chrání[ENTER]Zmrzlá dračí vejce!
 Zniszczono: %s.	Zničeno: %s.
@@ -413,73 +529,3 @@ Zrób miejsce w ekwipunku (potrzeba %d wolnych pól).	Udělej místo ve výbavě
 Zrób miejsce w ekwipunku - przedmiot z magazynu stron ekwipunku czeka na wolne pole.	Udělej místo ve výbavě - předmět ze skladu stran výbavy čeká na volné pole.
 Zwój albo broń nie leży już w ekwipunku.	Svitek nebo zbraň už není ve výbavě.
 Łączyć stosy można raz na 3 sekundy.	Stohy lze spojovat jednou za 3 sekundy.
-[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Cech] Na Úrovni Šampiona nelze věnovat zkušenosti cechu.
-Eliksir zostal wyczerpany i zniknal.	Elixír se vyčerpal a zmizel.
-Ten eliksir byl pusty i zniknal.	Tento elixír byl prázdný a zmizel.
-# MT2009_PLUS_WORLDBOSS_TLUM_V1 (report #39): the world boss's and the bots' guild war notices, the bosses' names and the
-# areas they stand in (playerbot_worldboss.h, playerbot_guild_war.h; names as the client's lang/cz/tm.tsv)
-Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Boss světa %s terorizuje: %s (kanál %d)! Porazte ho do %d min - odměny za žebříček poškození.
-%s wzywa swoich sluzacych!	%s volá své služebníky!
-Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Boss světa %s utekl! Počítadlo poškození bylo vynulováno - nikdo nedostane odměnu.
-Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Boss světa %s byl poražen! Odměny (%d postav v žebříčku) čekají v okně Bosse světa - vyzvedněte si je dřív, než se objeví další boss.
-Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Sezóna Bosse světa %u skončila! Odměny za žebříček (%d) čekají v okně Bosse světa. Začíná sezóna %u.
-Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Boss světa %s stále terorizuje: %s (kanál %d) - má %d%% života, uteče za %d min.
-Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Válka cechů: %s jako první zabíjí %d nepřátel a vítězí nad %s (%d:%d)!
-Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Válka cechů: %s proti cechu botů %s! Bojiště: aréna válek, 30 minut.
-Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Válka cechů: %s (%s) proti %s (%s)! Bojiště: aréna válek, %d minut.
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Válka cechů: %s vítězí nad %s (%d:%d) a dostává %d Truhel měsíčního jasu!
-Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Válka cechů: %s vítězí nad %s (%d:%d) - denní odměnu už má, dostává zkušenosti cechu.
-Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Za chvíli válka cechů botů: %s (%s) proti %s (%s). Bojiště: aréna válek.
-Azrael (BŚ)	Azrael (SB)
-Bagjanamu (BŚ)	Bagjanamu (SB)
-Ogr Maximus (BŚ)	Zlobr Maximus (SB)
-Polifem (BŚ)	Polyfém (SB)
-Sm. Strażnik Idall (BŚ)	Dračí strážce Idall (SB)
-Zjawa Żółt. Tygrysa (BŚ)	Přízrak žlutého tygra (SB)
-Dolina Seungryong (środkowa część)	Údolí Seungryong (střední část)
-Dolina Seungryong (północno-zachodnia część)	Údolí Seungryong (severozápadní část)
-Dolina Seungryong (wschodnia część)	Údolí Seungryong (východní část)
-Pustynia Yongbi (środkowa część)	Poušť Yongbi (střední část)
-Pustynia Yongbi (południowo-wschodnia część)	Poušť Yongbi (jihovýchodní část)
-Pustynia Yongbi (północna część)	Poušť Yongbi (severní část)
-Pustynia Yongbi (zachodnia część)	Poušť Yongbi (západní část)
-Pustynia Yongbi (południowa część)	Poušť Yongbi (jižní část)
-Doyyumhwan (północna część)	Doyyumhwan (severní část)
-Doyyumhwan (zachodnia część)	Doyyumhwan (západní část)
-Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (jihovýchodní část)
-Doyyumhwan (północno-wschodnia część)	Doyyumhwan (severovýchodní část)
-Góra Sohan (północna część)	Hora Sohan (severní část)
-Góra Sohan (południowo-zachodnia część)	Hora Sohan (jihozápadní část)
-Góra Sohan (południowo-wschodnia część)	Hora Sohan (jihovýchodní část)
-Góra Sohan (środkowa część)	Hora Sohan (střední část)
-[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Cech] Zkušenosti lze cechu věnovat jen do úrovně 119 včetně (od úrovně 120 ne).
-Battle Pass: dane wczytane ponownie.	Battle Pass: data znovu načtena.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); cz machine translation (snowflake_event.cpp, playerbot_events.h)
-Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Událost Sněhové vločky: Získáváš Kouzlo Sněhové vločky.
-Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Událost Sněhové vločky: získáváš 1 Sněhovou kouli (máš %d).
-Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Událost Sněhové vločky: získáváš 1 Sněhulákovu větvičku (máš %d).
-Otrzymujesz Sniezna Czarodziejska Rozdzke.	Získáváš Hůlku Sněhové vločky.
-Otrzymujesz Snieznego Bambi.	Získáváš Sněhovou vločku Bambi.
-Otrzymujesz Sniezna Komete.	Získáváš Sněhovou vločku Kometu.
-Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Událost je u konce. Toto již nemůžeš dělat.
-Masz za malo sniezek lub galazek balwana.	Nemáš dostatek Sněhových koulí nebo Sněhulákových větviček.
-Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Potřebuješ 15 Hůlek Sněhové vločky.
-Nie mozesz juz tego wymienic w tym evencie.	Tohle už v této události nemůžeš vyměnit.
-Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Směna není možná: 5 hůlek během 24 hodin. Zkus to později.
-Masz za malo miejsca w ekwipunku.	Nemáš dostatek místa v inventáři.
-Wziac udzial moga tylko postaci od wymaganego poziomu.	Účastnit se mohou jen postavy od požadované úrovně.
-Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Než začneš měnit, zavři ostatní okna (obchodování, obchod, sklad).
-Sprobuj ponownie za %d min.	Prosím, zkus to znovu za %d minut.
-Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Požadavky na proměnu (bludiště, mapa události, chybná úroveň příšery, žádné příšery v okolí) nebyly splněny.
-Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	Událost Sněhové vločky skončila - hůlku už nelze použít.
-Wziac udzial moga tylko postaci od %d poziomu.	Účastnit se mohou jen postavy od úrovně %d.
-Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	Hůlku nelze použít v bludišti ani na mapě události.
-Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Událost Sněhové vločky - Svatý Mikuláš v hlavních městech dává Kouzlo Sněhové vločky (od úr. 60)
-Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Událost skončila: Událost Sněhové vločky. Svatý Mikuláš zůstává ještě 7 dní - vyměň u něj hůlky za Bambi a Kometu.
-Event Platkow Sniegu	Událost Sněhové vločky
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; cz machine translation (snowflake_event.cpp)
-Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Událost Sněhové vločky: získáváš část Zimního kouzla (%s) - %d/4.
-Stopien 2.	Stupeň 2.
-Stopien 3.	Stupeň 3.
-Stopien 4.	Stupeň 4.
-Kamien Metin	Kámen Metin

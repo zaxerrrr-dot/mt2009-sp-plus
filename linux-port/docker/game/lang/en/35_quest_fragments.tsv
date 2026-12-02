@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - pieces our quests glue to values (tools/i18n/data/quest_fragments_pl.tsv) - replaced inside a line
-# Polish<TAB>en (by hand; UTF-8). tools/i18n/extract_server_texts.py --check en lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>en (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (Czyściec Ognia)	 (Purgatory of Fire)
  (dzisiejsze wejścia)	 (today's entries)
  (Kamień Driad)	 (Stone of the Dryads)
@@ -30,6 +29,7 @@
  Kamyków i 	 Pebbles and 
  Kamyków, 	 Pebbles, 
  Kamyków, Kamienia Duszy (+0 do +3)	 Pebbles, a Spirit Stone (+0 to +3)
+ kk Yang	 million Yang
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 has the Atlantis Key. Give it to the right Shell Pillar!
  Metiny Drzewnych Stworzeń (PB).	 Tree Creature Metins (RX).
  Metinów Drzewnych Stworzeń (SZC).	 Tree Creature Metins (TR).
@@ -46,6 +46,7 @@
  PD.	 EXP.
  potworów głębin.	 monsters of the deep.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 rises again - Beran-Setaou is invulnerable again!
+ poziom konia.	 required.
  Ros En-Tai (PB).	 En-Tai Dew (RX).
  Ros En-Tai (SZC).	 En-Tai Dew (TR).
  s wracacie do Upiornego Strażnika po nagrodę.	 s you return to the Ghostly Guardian for a reward.
@@ -77,6 +78,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 En-Tai Warriors (RX) and come back to me.
  Wojowników En-Tai (SZC) i wróć do mnie.	 En-Tai Warriors (TR) and come back to me.
  wypraw dziennie (dziś: 	 expeditions per day (today: 
+ wyszkolił(a) Czarnego Rumaka!	 has trained a Black Charger!
  Yang - nie masz tyle przy sobie.	 Yang - you don't have that much on you.
  Yang - za mało przy sobie:	 Yang - not enough on you:
  Yang oraz	 Yang and
@@ -96,11 +98,15 @@
  śmiałków - ma 	 adventurers - has 
 ! Pokonaj ich, by zdobyć piętro.	! Defeat them to claim the floor.
 ! Schody prowadzą na następne piętro.	! The stairs lead to the next floor.
+% p. Bossom, +	% vs. Bosses, +
+% p. Metinom.	% vs. Metin Stones.
 % PŻ). Antidotum SungMa ją zdejmuje.	% HP). Sung Ma Antidote removes it.
+% Silny p. Potworom, +	% Strong vs. Monsters, +
 % więcej życia.	% more HP.
 %. Kontynuować?	%. Continue?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. You can also drag the Pebbles onto me.
 (stojących obok). Teraz: 	(standing nearby). Now: 
+(stojących obok, z najemnikami). Teraz: 	(standing nearby, with mercenaries). Now: 
 ) chronią statuy. Zniszczcie je.	) protect the statues. Destroy them.
 ), Beran-Setaou jest nietykalny. Zniszczcie kamienie!	), Beran-Setaou is invulnerable. Destroy the stones!
 ), etap 1: pokonaj wszystkie potwory w limicie czasu!	), stage 1: defeat all monsters within the time limit!
@@ -110,6 +116,7 @@
 , 200 Gaya i 20 000 000 Yang.	, 200 Gaya and 20 000 000 Yang.
 , etap 3: pokonaj fale potworów, aż pojawią się bossowie!	, stage 3: defeat waves of monsters until the bosses appear!
 , grupa od 	, group of 
+, sam albo w grupie. Po ukończeniu lub	, alone or in a group. After completing or
 , tylko w grupie. Każdy musi	, group only. Everyone must
 , tylko w grupie. Po ukończeniu lub	, group only. After completing or
 . Bez czekania między wyprawami.	. No waiting between expeditions.
@@ -149,6 +156,7 @@ Biblioteka Wiedzy: 	Library of Knowledge:
 Biblioteka Wiedzy: Baronówna wyczuwa 	Library of Knowledge: The Baroness senses 
 Biblioteka Wiedzy: Otrzymujesz: Skrzynia Biblioteki x	Library of Knowledge: You receive: Library Chest x
 Biblioteka Wiedzy: Pieczęć 	Library of Knowledge: Seal 
+Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za 	Library of Knowledge: the Seal is in your inventory - without it the next wave comes by itself in 
 Biblioteka Wiedzy: Pokonane pająki: 	Library of Knowledge: Spiders defeated: 
 Biblioteka Wiedzy: Pozostałe królowe: 	Library of Knowledge: Queens left: 
 Biblioteka Wiedzy: Pozostałe Metiny: 	Library of Knowledge: Metins left: 
@@ -156,6 +164,7 @@ Biblioteka Wiedzy: Pozostało 	Library of Knowledge: Remaining
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Library of Knowledge: no chest this time (loot share: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Library of Knowledge: Missing stage targets reappear (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Atlantis Ticket used. Today's expedition 
+Bonus konia: +	Horse bonus: +
 Bron 65 > 80: 2x 	Weapon 65 > 80: 2x 
 Bron 80 > 87: 3x 	Weapon 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Weapon 87 > Kyanite: 3x 
@@ -163,6 +172,7 @@ Cena: 	Price:
 Do Erebu wchodzi najwyżej 	Erebos admits at most 
 Do Erebu wejdzie tylko grupa co najmniej 	Only a group of at least this many enters Erebos: 
 Do Głębi wchodzi drużyna od 	The Deeps admit a party of 
+Dopalacz: 	Booster: 
 dopiero od poziomu 	only from level 
 Doświadczenie: 	Experience: 
 Drużyna od 	A party of 
@@ -185,6 +195,8 @@ Hełm Dragona (obrona): 5x 	Dragon Helmet (defence): 5x
 Hełm Smoków (atak): 5x 	Helmet of Dragons (attack): 5x 
 ich: 	of them: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	You're too weak. Come back when you reach level 
+Juki: potrzeba 	Juki: you need 
+Juki: potrzebny 	Juki: horse level 
 Kamienie smoka: 	Dragon stones: 
 Kamień Duszy 	Spirit Stone 
 Katakumby Diabła: Wyjdziesz z lochu za 	Devil's Catacomb: You will leave the dungeon in 
@@ -217,6 +229,7 @@ Mój wynik: 	My score:
 Nadciąga grupa żywiołu 	An elemental group approaches: 
 Najpierw ukończ 	First complete 
 Najwyżej 	At most 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: you receive Nemere's Chests: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Seal broken. Remaining: 
 Nemere: Pozostało 	Nemere: Remaining 
 Nemere: Szel pokonany (	Nemere: Szel defeated (
@@ -241,6 +254,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Defeat 4
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Defeat 60 monkeys, then use the Hill Seal (
 Pokonane potwory: 	Monsters defeated: 
 Pokonane: 	Defeated: 
+Pokonani Łucznicy Setaou: 	Setaou Archers defeated: 
 Pokonani: 	Defeated: 
 Port Nowego Kontynentu jest dostępny od poziomu 	The New Continent Port is available from level 
 Portowy Sklep Gaya - kupiono: 	Port Gaya Shop - bought: 
@@ -249,15 +263,23 @@ Potrzebujesz przedmiotu: 	You need the item:
 Potrzebuję 	I need 
 Poziom konia: 	Horse level: 
 Pozostalo podrozy: 	Journeys left: 
+Pozostała Skażona Skóra : 	Remaining Corrupted Skin : 
+Pozostałe Potwory : 	Remaining Monsters : 
+Pozostałe skażone kamienie duchowe : 	Remaining corrupted soul stones : 
+Pozostałe Skażone Kwiaty : 	Remaining Corrupted Flowers : 
+Pozostałe Skażone Rdzenie : 	Remaining Corrupted Cores : 
+Pozostałe Skażone Rogi : 	Remaining Corrupted Horns : 
 Pozostałe stele: 	Steles left: 
 Pozostałe teleporty: 	Teleports left: 
 Pozostało: 	Remaining: 
 Przy Strazniku zostaja: 	Staying with the Guardian: 
 Pył Wężowy: +1 minuta. Zostało 	Serpent Dust: +1 minute. Remaining 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	The Plateau of Illusion accepts warriors from level 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador: you receive Razador's Chests: 
 Razador: Pozostało 	Razador: Remaining 
 Razador: Stela zgaszona. Pozostało: 	Razador: Stele extinguished. Remaining: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Missing stage targets reappear (
+Riposta: 	Riposte: 
 Rosy En-Tai (PB): 	En-Tai Dew (RX): 
 Rosy En-Tai (SZC): 	En-Tai Dew (TR): 
 Ruiny Atlantydy (	Ruins of Atlantis (
@@ -341,7 +363,9 @@ Wzgórze Wukonga: Pozostało: 	Wukong Hill: Remaining:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Wukong Hill: no chest this time (loot share: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Wukong Hill: Missing stage targets reappear (
 x Materiały Rzemieślnicze 	x Crafting Materials 
+x Materiały Rzemieślnicze.	x Crafting Materials.
 x Medal Konny	x Horse Medal
+x Medal Konny i 	x Horse Medal and 
 Z tej zbroi zrobie: 	From this armour I'll make: 
 Z łusek i rogów Balathora zrobię 	From Balathor's scales and horns I will make 
 Za 	For 
@@ -351,6 +375,7 @@ Za słabi na głębiny (poziom 	Too weak for the depths (level
 Za słabi, by wejść (poziom 	Too weak to enter (level 
 Za słabi, by wejść na pokład (poziom 	Too weak to board (level 
 Zabij 	Kill 
+Zadanie wykonane. Wróć do 	Task complete. Return to 
 Zaginione Metiny pojawiają się ponownie (	The Lost Metins are reappearing (
 Zaklęty Las (PB): zostało 	Enchanted Forest (PB): remaining 
 Zaklęty Las (SZC): zostało 	Enchanted Forest (SZC): remaining 
@@ -368,21 +393,9 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Metins destroyed: 
 Zniszczone: 	Destroyed: 
 Złota Księga Konia: 	Golden Horse Book: 
+Łucznicy Setaou: 	Setaou Archers: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Alastor's Deadly Chill freezes the ground (
 Świetnie! Oto twoja pasza: 	Great! Here is your fodder: 
 Świątynia Węży: walka się zaczęła! Czas: 	Serpent Temple: the battle has begun! Time: 
 Świątynia Węży: zostało 	Serpent Temple: remaining 
 żywioł 	element 
-# MT2009_PLUS_TL_FIX_20261120_V1 - translations for the players' reports of 20 November 2026 (Discord "Translation issues")
-Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za 	Library of Knowledge: the Seal is in your inventory - without it the next wave comes by itself in 
-Zadanie wykonane. Wróć do 	Task complete. Return to 
-Pozostałe Potwory : 	Remaining Monsters : 
-Pozostałe Skażone Kwiaty : 	Remaining Corrupted Flowers : 
-Pozostałe Skażone Rdzenie : 	Remaining Corrupted Cores : 
-Pozostałe Skażone Rogi : 	Remaining Corrupted Horns : 
-Pozostała Skażona Skóra : 	Remaining Corrupted Skin : 
-Pozostałe skażone kamienie duchowe : 	Remaining corrupted soul stones : 
-Dopalacz: 	Booster: 
-Riposta: 	Riposte: 
-, sam albo w grupie. Po ukończeniu lub	, alone or in a group. After completing or
-(stojących obok, z najemnikami). Teraz: 	(standing nearby, with mercenaries). Now: 

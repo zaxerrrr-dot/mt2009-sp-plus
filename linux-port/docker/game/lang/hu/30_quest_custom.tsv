@@ -29,6 +29,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(vidd rá az egeret a tárgyra). Ha nem sikerül, az anyagok elvesznek.
 (PB) od każdego z was.	(MV) mindannyiótoktól.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(MV). Gyere vissza, ha a feladat kész.
+(poziom trudnosci swiata).	(a világ nehézségi szintje).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(jobb klikk az ereklyére), és adj hozzá bónuszokat lelkekkel.
 (SZC) od każdego z was.	(IH) mindannyiótoktól.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(IH). Gyere vissza, ha a feladat kész.
@@ -38,6 +39,9 @@
 +120 Obrony	+120 Védelem
 +140 Obrony	+140 Védelem
 +5% albo +10%. Każda maska jest inna. 	+5% vagy +10%. Minden maszk más. 
++5% p. Bossom, +5% p. Metinom.	+5% a főnökök, +5% a Metinek ellen.
++5% p. Metinom - na stałe.	+5% a Metinek ellen - tartósan.
++5% Silny p. Potworom, +5% p. Bossom,	+5% erős a szörnyek ellen, +5% a főnökök ellen,
 +51 Wartości Ataku	+51 Támadóérték
 +60 Wartości Ataku	+60 Támadóérték
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- Eufória cipő +5..+9 - ezekből készítek Óceán cipőt.
@@ -58,7 +62,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 Sötét jadit, fegyverhez pedig 5 Északszél üllő
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 Üllő, 5 fegyvertervrajz, 5 Oldószer,
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 Yang vagy tapasztalat,
+12 + 12 na Różdżkę 	12 + 12 egy pálcáért 
 120 i Championem 4, 600 pkt rankingu gildii	120 és Champion 4, 600 céhrangsor-pont
+15 Różdżek na Bambi 	15 pálca a Bambiért 
+15 Różdżek na Kometę 	15 pálca az Üstökösért 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	2 darab: +500 TP, +1% erő a szörnyek ellen; 3 darab: +1500 TP, +5% erő a szörnyek ellen
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	2 darab: +500 TP, +3% mozgási sebesség; 3 darab: +1500 TP, +7% mozgási sebesség
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	2 darab: +500 TP, +5% EXP; 3 darab: +1500 TP, +15% EXP
@@ -71,13 +78,20 @@
 300 - 399 punktow - srebrna	300 - 399 pont - ezüst
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	4. - 10. hely: 1x Arany Yut Nori díj
 400 punktow i wiecej - zlota	400 pont vagy több - arany
+5 Skarpetek 	5 Zokni 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 Acél, egy felébredés-kő és 2 500 000 Yang.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 Yang, tapasztalat vagy
+50% more drops, and you drop items when you die, as the	50%-kal több zsákmány, és halálodkor tárgyakat ejtesz, ahogy a
 550 punktów i więcej	550 pont vagy több
+6 Grzańców 	6 Forralt bor 
 6. i 7. bonus (Seon-Hae)	6. és 7. bónusz (Seon-Hae)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	a tárgy 75-ös szintje és legalább +7 fejlesztés.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 vagy 16000 pont - a fajtájától függően.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[Gildia] A céh kincstárából %d Yang, a készletedből %d Yang lett kifizetve.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Kockázat] Magas kockázat: +50% tapasztalat, +50% zsákmány. A Magas kockázatban lévők bárhol megölhetnek, a saját királyságodban is, és halálodkor tárgyakat ejtesz. A Nincs kockázat játékosok nem harcolhatnak veled, és te sem velük.
+[Risk] No Risk: the ordinary rules apply.	[Kockázat] Nincs kockázat: a szokásos szabályok érvényesek.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Kockázat] Magas kockázatban vagy: +50% tapasztalat, +50% zsákmány, és bárki megölhet. Bármelyik Őr vagy Városőr megváltoztatja.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	és megkapod a Hópehely varázslatot. Ho-ho-ho! 
 a kto polegnie, wraca do portu.	aki pedig elesik, visszatér a kikötőbe.
 a nie każdy nadaje się do badań.	és nem mindenki alkalmas a kutatásra.
 a obecne bonusy celu zostana nadpisane.	a cél jelenlegi bónuszai pedig felülíródnak.
@@ -99,6 +113,7 @@ albo trzy kolejne liczby daja punkty - seria	vagy három egymást követő szám
 albo u Statuy Wojownika (z odłamków I).	vagy a Harcos szobornál (I szilánkokból).
 Alchemia to nieobliczalna nauka i każdy kolejny	Az alkímia kiszámíthatatlan tudomány, és minden következő
 Alchemik w Dongan potrzebuje pomocy.	A dongani Alkimistának segítségre van szüksége.
+and it shows. Any Guardian or City Guard will take	és ez meg is látszik. Bármelyik Őr vagy Városőr
 Appaloosa bedzie z toba o 7 dni dluzej.	Az Appaloosa 7 nappal tovább veled marad.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	Segélycsomag! Csodálom a bátorságodat - hogyan sikerült
 Apteczka! W ostatniej chwili - dziękuję.	Segélycsomag! Az utolsó pillanatban - köszönöm.
@@ -130,10 +145,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	Balathor, a Fehér Sárkány a j�
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	A Pók-bárónő legyőzve %d:%02d alatt! A kazamata teljesítve.
 Baronówny zagnieździły się między regałami i nikt	A Bárónők a polcok között fészkeltek meg, és senki
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	festék és lemezek a kiválasztott páncélnak megfelelően, 10 000 000 Yang
+bałwan zostawia Skrzynię Płatków Śniegu.	Hóember egy Hópehely dobozt hagy hátra.
 Beran-Setaou (PB) został pokonany!	Beran-Setaou (MV) legyőzve!
 Beran-Setaou (SZC) został pokonany!	Beran-Setaou (IH) legyőzve!
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	Beran-Setaou halott. Hamarosan mindannyian visszatértek
 Beran-Setaou został pokonany!	Beran-Setaou legyőzve!
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	Beran-Setaou: Sárkány pikkelyt és Sárkány karmot kapsz.
 BETA: czas skrocony do 10s	BÉTA: az idő 10 mp-re rövidítve
 BETA: DT jest dostepne od 2 etapu.	BÉTA: a DT a 2. szakasztól elérhető.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	Atlantisz jegy nélkül nem éled túl a mélységet. Vedd meg az Atlantiszi mágusnál.
@@ -219,6 +236,7 @@ Błyskawicy	Villám
 błyskawicę, lód, wiatr, ziemię albo mrok.	villámot, jeget, szelet, földet vagy sötétséget.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	Ragyogó - 10x Közepes káosz-kő és 5 000 000 Yang,
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	Tévedni emberi dolog - válassz megfontoltan.
+cannot touch them. In exchange, 50% more experience and	nem érhetnek hozzájuk. Cserébe 50%-kal több tapasztalat és
 całą drużynę stojącą obok.	az egész mellettetek álló csapatot.
 Cel (otrzyma bonusy zrodla):	Cél (megkapja a forrás bónuszait):
 Chaegirab ciągle jeszcze zajęty jest swoimi	Chaegirab még mindig el van foglalva a
@@ -226,12 +244,15 @@ Chaegirab w Dongan potrzebuje pomocy.	Chaegirabnak Donganban segítségre van sz
 Chaos w Zaklętym Lesie	Káosz a Varázserdőben
 Chcesz opuścić Kryptę Balathora?	El akarod hagyni Balathor kriptáját?
 Chcesz teraz wymienić Kartę Maski Dyni	Most akarod becserélni a Tökfej maszk kártyát
+Chcę Czar Płatków Śniegu 	Kérem a Hópehely varázslatot 
 Chcę zabić tego smoka!	Meg akarom ölni ezt a sárkányt!
+cheat?	csalsz?
 choć jeden, żaden cios go nie zrani.	akár egyet is, semmilyen ütés nem sebzi meg.
 Cialo (Body)	Test (Body)
 ciebie ekwipunek Smoka Mroku.	neked a Komor sárkány felszerelését.
 cię wieczne potępienie.	rád örök kárhozat.
 Co mam zrobic?	Mit tegyek?
+Co mi przynosisz? 	Mit hoztál nekem? 
 co najmniej jednego towarzysza z grupy.	legalább egy társat a csoportból.
 Co się dzieje?! Morze się wzburzyło... Czyżby	Mi történik?! A tenger háborog... Talán
 Codzienna misja Świat Iluzji: Nemere pokonany.	Napi küldetés Illúziók világa: Nemere legyőzve.
@@ -239,11 +260,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	Napi küldetés Illúziók vil�
 Codzienna misja: Świat Iluzji	Napi küldetés: Illúziók világa
 Cor Draconis (zwyczajne, szlachetne), perły,	Cor Draconis (közönséges, nemes), gyöngyök,
 Cos poszlo nie tak.	Valami elromlott.
+cruellest do.	a legkegyetlenebbek is megteszik.
+Czar Płatków Śniegu. 	Hópehely varázslatot. 
 Czarna Magia	Fekete mágia
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	idő - 10-től 60 percig. A Szerpent por egy percet ad hozzá.
 Czas minął - Alastor wypędza was z Głębi.	Az idő lejárt - Alasztór kiűz titeket a Mélységből.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	Az idő lejárt! Sung Mahi kidob a toronyból.
 Czas minął. Możesz spróbować jeszcze raz.	Az idő lejárt. Megpróbálhatod újra.
+Czas minął. Wróć do Stajennego.	Lejárt az idő. Menj vissza a Lovászinashoz.
 Czas oczekiwania został skrócony.	A várakozási idő lerövidült.
 Czas odbioru nagrod juz minal.	A jutalmak átvételének ideje már lejárt.
 czeka Morkhot, władca głębin.	Morkhot, a mélységek ura vár.
@@ -280,6 +304,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	Készen álltok szembenézni N
 Czy jesteście gotowi stanąć przed Nemere (SZC),	Készen álltok szembenézni Nemerével (IH),
 Czy na pewno chcesz zregenerować wszystkie portale?	Biztosan regenerálni akarod az összes portált?
 Czy na pewno chcesz zregenerować?	Biztosan regenerálni akarod?
+Czy przyniosles ze soba odpowiednie przedmioty,	Hoztál magaddal megfelelő tárgyakat,
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	Emlékszel még a Gnoll-barlangokra
 Czy znasz legendę o Świątyni Zodiaku?	Ismered a Zodiákus templom legendáját?
 czyste egzemplarze.	tiszta példányok.
@@ -347,10 +372,13 @@ Dopalacz: Wir Miecza	Fokozó: Forgó kard
 Dopalacz: Zasadzka	Fokozó: Leshely
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	A fokozót akkor tanulod meg, ha bármelyik elhárítást P szintre fejleszted.
 dopiero początek. Teraz potrzebuję Klejnotów	csak a kezdet. Most Ékkövekre van szükségem
+Dopóki działa czar, pokonane potwory dają 	Amíg a varázslat hat, a legyőzött szörnyek 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	Amíg akár egy is áll közülük, a sárkányt nem lehet megsebezni.
 Doskonały okaz! Dziękuję.	Tökéletes példány! Köszönöm.
 dostajesz jeden taki Łup za każdą postawioną talię.	minden letett pakliért egy ilyen zsákmányt kapsz.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	kapsz 1 Dublont, és ha megtaláljuk a megfelelőt
+dostaniesz magiczną nagrodę. 	varázslatos jutalmat kapsz. 
+dostaniesz nagrodę. Wesołych Świąt! 	jutalmat kapsz. Boldog karácsonyt! 
 dostaniesz ode mnie maski! He he! 	maszkokat kapsz tőlem! Hehe! 
 Dostarcz apteczkę Zwiadowcy	Vidd el a segélycsomagot a Felderítőnek
 doszedł na szczyt i obronił statek przed Hydrą.	felért a csúcsra, és megvédte a hajót a Hidrától.
@@ -391,6 +419,8 @@ Dziekuje! Oto twoje szkatulki.	Köszönöm! Itt vannak a ládáid.
 Dziekuje, ze mnie tu odprowadziles.	Köszönöm, hogy elkísértél ide.
 Dziesieciu graczy z najwieksza suma punktow	A tíz játékos a legtöbb összpontszámmal
 Dziesięciu graczy z najwyższym łącznym wynikiem	A tíz játékos a legmagasabb összeredménnyel
+Dzisiaj już dostałeś ode mnie Grzaniec.	Ma már kaptál tőlem Forralt bort.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Ma már beváltottál 5 pálcát. Gyere vissza később. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	Az erőmmel beléphetsz az Ébredés kazamatáiba.
 Dzięki temu skróci się czas oczekiwania. Wybierz	Ezzel lerövidül a várakozási idő. Válaszd
 Dzięki tobie moje badania są ukończone.	Neked köszönhetően a kutatásaim befejeződtek.
@@ -435,6 +465,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	2.
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	2. szakasz: pusztítsd el a megfelelő Metinkövet! Egy esélyed van.
 Etap ukończony - przejdź przez portal	Szakasz teljesítve - menj át a portálon
 Event jeszcze trwa - nagrody za ranking	Az esemény még tart - ranglista jutalmak
+Event Płatków Śniegu - co to jest? 	Hópehely rendezvény - mi ez? 
+Event się skończył, ale wymiany są jeszcze	A rendezvénynek vége, de a beváltások még
+Event się skończył. 	A rendezvénynek vége. 
+Event teraz nie trwa. 	A rendezvény most nem zajlik. 
+Event właśnie trwa. Wesołych Świąt! 	A rendezvény épp most zajlik. Boldog karácsonyt! 
 eventu odbiera tu po jego końcu (przez 7 dni):	az esemény jutalmait itt lehet átvenni a vége után (7 napig):
 Ewolucja zawsze się udaje i daje +1 poziom,	Az evolúció mindig sikerül, és +1 szintet ad,
 Fabuła	Történet
@@ -445,6 +480,7 @@ Gardziel Am-heha	Am-heh szurdok
 Gaya biorę sam z twojego licznika Gaya.	A Gayat magam veszem el a Gaya számlálódból.
 Gaya biorę z twojego licznika Gaya.	A Gayat a Gaya számlálódból veszem.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	A Gayat a Gaya számlálódból veszem. Kattints egy receptre,
+gałązek dostaniesz Śnieżną Czarodziejską 	Hóember karért kapsz egy Hópehely 
 gdy się nie uda, hełm i materiały przepadają.	ha nem sikerül, a sisak és az anyagok elvesznek.
 gdy skończę.	ha végeztem.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	Ha a hajó elindul, nincs visszaút - a Hidra
@@ -492,6 +528,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	Száműzött barlan
 Grota Wygnańców 2 (zablokowane)	Száműzött barlangja 2 (zárolva)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	A Száműzött barlangja 2 csak a Száműzött barlangjából érhető el.
 Grrr, to nie jest kryształ Metin, lecz kawałek	Grrr, ez nem Metin kristály, hanem egy darab
+Grzaniec dostaną postaci od %d poziomu.	Forralt bort a %d. szinttől kapnak a karakterek.
+Grzańce daję ci sam raz na 24 godziny, a	A Forralt bort én magam adom 24 óránként,
 Głębie (silny)	Mélységek (erős)
 Głębie (słaby)	Mélységek (gyenge)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	A Mélységek most nem fogadnak titeket. Próbáld meg egy pillanat múlva.
@@ -508,8 +546,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	Hé! Tudom, hogy kővé változtat
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	Hé, te! Igen, te! Úgy nézel ki, mint aki tud
 hełm 120. poziomu dla każdej klasy. Połóż materiały	120. szintű sisak minden kasztnak. Helyezd el az anyagokat
 Hełmy na 100 poziom	100. szintű sisakok
+High Risk	Magas kockázat
+High Risk: others who chose it may kill you, anywhere,	Magas kockázat: aki ezt választotta, bárhol megölhet,
 Hmm... Nie mam maski, która pasowałaby	Hmm... Nincs olyan maszkom, ami illene
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	Hmmm, ez a páfrány sajnos sérült. Nincs
+Ho ho ho! W czasie Eventu Płatków Śniegu	Ho-ho-ho! A Hópehely rendezvény alatt
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho-ho-ho, elég Zoknit gyűjtöttél. Hmm,
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	A Hwacha még nem kész (Tűznyilak kellenek).
 Hydra pokonana! Statek może teraz dopłynąć do	A Hidra legyőzve! A hajó most már elhajózhat
 i 400 000 Yang. Szansa zależy od plusa butów:	és 400 000 Yang. Az esély a cipő plusz értékétől függ:
@@ -523,6 +565,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	és anyagok - az összes re
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	és nem biztos, hogy megfelelően működik. A tulajdonos kapcsolja be
 i Podziemnych Lodowych Golemów w Grocie.	és Alvilági jég-gólemek a barlangban.
 i Starożytna Dżungla (wiatr). Odporność	és az Ősi dzsungel (szél). Ellenállás
+i stały bonus konia: +5% Silny p. Potworom,	és tartós lóbónusz: +5% erős a szörnyek ellen,
 i te dodane. Im wyższy poziom szaty, tym większa	és a hozzáadottak. Minél magasabb a köpeny szintje, annál nagyobb
 i wrócić do Portu Nowego Kontynentu?	és visszatérni az Új Kontinens kikötőjébe?
 i Zaczarowanego Lasu (wiatr) oraz lochy:	és a Varázserdő (szél), valamint a kazamaták:
@@ -544,6 +587,7 @@ innym... Czegoś takiego na pewno jeszcze nie	másokkal... Ilyet még biztosan n
 Inteligencja %d.	Intelligencia %d.
 Inteligencja - trucizna, ogień i krwawienie	Intelligencia - méreg, tűz és vérzés
 Inteligencja Sung Ma	Sung Ma intelligencia
+it back.	visszaveszi.
 ja wyrzucasz. Trzy karty o tej samej liczbie	eldobod. Három azonos számú kártya
 Jak grac w Okey?	Hogyan kell játszani az Okeyt?
 Jak ma sie nazywac?	Mi legyen a neve?
@@ -616,6 +660,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	Ha az expedíció még t
 Jotun Thrym (PB) przybył do Erebu!	Jotun Thrym (MV) megérkezett az Erebuba!
 Jotun Thrym (SZC) przybył do Erebu!	Jotun Thrym (IH) megérkezett az Erebuba!
 Jotun Thrym przybył do Erebu!	Jotun Thrym megérkezett az Erebuba!
+Juki: odblokowano kolejny rząd.	Juki: újabb sor feloldva.
 Juz mam to blogoslawienstwo.	Ez az áldás már megvan nekem.
 ją pokonali.	legyőzték.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	Kövekből készítek egy Titokzatos talizmánt. A készítési ablakban
@@ -637,6 +682,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	A Yohara M
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	A Yohara Metinkőhöz Bajnok 1. szint kell.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	megvilágosodás-kő és 2 500 000 Yang. A kő határozza meg
 Kamień użyty na złej steli się rozpadnie.	A rossz sztélén használt kő szétesik.
+Karta Wedkarska	Horgászkártya
+Karte Wedkarska sprzedaje od 30 poziomu.	A Horgászkártyát a 30. szinttől árulja.
 karty Okey. 24 karty tworza zestaw kart.	Okey kártyák. 24 kártya alkot egy paklit.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	Ördög katakombái: 1 másodperc múlva kilépsz a kazamatából.
 Każda klasa i droga ma swój dopalacz - twój to:	Minden kasztnak és útnak megvan a saját fokozója - a tiéd:
@@ -645,6 +692,7 @@ Każde pełne 10% Siły daje też +1% do	Minden teljes 10% Erő közvetlenül is
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	Minden nap mindig két különböző[ENTER]templom nyílik meg.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	Mindenkinek %d. szintűnek, Bajnok 4-nek kell lennie, és 24 órája a céhben kell lennie. Nem felel meg:
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	Minden harcos választhat jutalmat az Arany sárkányládánál - egy percetek van rá.
+kieszenie na mikstury - im wyżej go	bájitalzsebek - minél magasabbra
 Klejnoty dla Seona-Pyeonga	Ékkövek Seon-Pyeongnak
 Klejnoty Zawiści wypadają z Podziemnych Lod.	A Rosszakarat ékkövek az Alvilági jég-lényekből esnek.
 Klejnoty Zawiści zdradziły mi wiele, ale to	A Rosszakarat ékkövek sokat elárultak nekem, de ez
@@ -762,6 +810,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	Sárkány odúja: az átjá
 Leże Smoka: przejście się otwiera...	Sárkány odúja: az átjáró megnyílik...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	sok csatában. Keresd meg az En-Tai uralkodót (IH), és
 Liczy się łączna liczba punktów ze wszystkich gier	Az összes játék összpontszáma számít
+Limit odnowi się za %d godz. %d min.	A korlát %d óra %d perc múlva újraindul.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	A kazamata most nem tud fogadni titeket. Próbáld meg egy pillanat múlva.
 Loch Pająków 1 (Kuahklo Dong)	Pók kazamata 1 (Kuahklo Dong)
 Lochy Przebudzenia	Ébredés kazamatái
@@ -800,8 +849,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	Megvan a Gyógyszer. Vidd el nek
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	Megvan a Gyógyszer. Vidd el neki: Fegyverkereskedő (Dongan).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	Megvan a Gyógyszer. Vidd el neki: Páncélkereskedő (Dongan).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	Megvan a Gyógyszer. Vidd el neki: Uriel (Dongan).
+Masz za mało miejsca w ekwipunku. 	Nincs elég hely a leltáradban. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	Túl kevés a rangpontod - a rangod nulla alá esne.
 Masz za mało Yang.	Nincs elég Yangod.
+Masz za mało śnieżek lub gałązek bałwana. 	Nincs nálad elég Hógolyó vagy Hóember kar. 
 Masz za niski poziom.	Túl alacsony a szinted.
 materialy, Yang i szanse (najedz na przedmiot).	anyagok, Yang és esélyek (vidd rá az egeret a tárgyra).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	Anyagok, Yang és esélyek - az ablakban (vidd rá az egeret a tárgyra).
@@ -868,6 +919,7 @@ mozesz wybrac od razu.	rögtön választhatsz.
 Mozesz zabrac w droge stalego towarzysza: postac,	Magaddal vihetsz egy állandó társat: egy karaktert,
 Może później	Talán később
 może się nie udać.	nem sikerülhet.
+możesz ode mnie dostać Czar Płatków Śniegu.	megkaphatod tőlem a Hópehely varázslatot.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	Beléphetsz egyedül vagy csoporttal; a csoport botjai jegy nélkül lépnek be.
 możesz znaleźć Kartę Maski Dyni. 	találhatsz Tökfej maszk kártyát. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	Csak egy elhárításod lehet. A Tanváltás tekercse
@@ -884,6 +936,7 @@ mu apteczkę.	a segélycsomagot.
 musi najpierw osiągnąć stopień G1 (księgami).	előbb el kell érnie a G1 fokozatot (könyvekkel).
 Musisz dalej szukać.	Tovább kell keresned.
 Musisz jeszcze trochę potrenować! Wróć, gdy	Még egy kicsit edzened kell! Gyere vissza, ha
+Musisz mieć %d poziom, aby otrzymać 	%d. szintűnek kell lenned, hogy megkapd a 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	Legalább 12 Animoszférát kell betöltened a[ENTER]belépéshez.
 Mój przyjaciel Chaegirab bada teraz nowy	A barátom, Chaegirab most egy új kutatással
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	Azt mondják, hogy a Vas sárkány egyetlen tüzes[ENTER]lehelettel emelte a templomot a 12 Zodiákus őrző[ENTER]tiszteletére. A bátrakra, akik visszatérnek az őrzők[ENTER]szent kamráiból, hírnév, becsület és mérhetetlen[ENTER]gazdagság vár.
@@ -903,6 +956,7 @@ Na nagrodę jest jeszcze za wcześnie.	A jutalomhoz még túl korai van.
 na niej już żadnych zarodników. Przynieś mi inną.	már nincsenek rajta spórák. Hozz nekem másikat.
 na nowym kontynencie.	az új kontinensen.
 Na pewno poddać wyprawę?	Biztosan feladod az expedíciót?
+na pewno te właściwe! Wesołych Świąt! 	biztosan a jók! Boldog karácsonyt! 
 Na pewno? Towarzysz odejdzie, a jego postac	Biztos vagy benne? A társ elmegy, és a karaktere
 Na pokład!	Fedélzetre!
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	10., 20., 30., 40., 50., 60. és 70. szinten - mindig
@@ -937,6 +991,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	Jutalom: 5 825 000 EXP és 5 Alpesi 
 Nagroda: 7 766 000 PD i 10 Wód Young.	Jutalom: 7 766 000 EXP és 10 Young-víz.
 Nagroda: 7 766 000 PD.	Jutalom: 7 766 000 EXP.
 Nagroda: 776 600 PD.	Jutalom: 776 600 EXP.
+Nagroda: Czarny Rumak (30 poziom)	Jutalom: Fekete Mén (30. szint)
 Nagroda: Książka Przebudzenia. Misję można	Jutalom: Megvilágosodás kódex. A küldetést
 Nagrody dla najlepszych	Jutalmak a legjobbaknak
 Nagrody w Łupach Królewskich	Jutalmak a Királyi zsákmányban
@@ -990,6 +1045,7 @@ Nemere: Klucz Mrozu otworzył przejście.	Nemere: A Fagy kulcsa megnyitotta az �
 Nemere: Lodowy Klucz otworzył przejście.	Nemere: A Jégkulcs megnyitotta az átjárót.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	Nemere: Az expedíció megkezdéséhez beszélj a Kőoroszlánnal.
 Nic	Semmi
+Nic, dziękuję 	Semmit, köszönöm 
 Nie atakuje pierwszy	Nem támad elsőként
 nie bedzie mi szkodzic.	nem fog ártani nekem.
 Nie będziesz żałować, że zostałem przez ciebie	Nem fogod megbánni, hogy miattad lettem
@@ -1061,6 +1117,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	veszélyes. Ha késze
 Niebieskie Pudło Zodiaku	Kék Zodiákus doboz
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	%s elmagyarázza, hogyan készíts felélesztő[ENTER]prizmát.
 Niech moje błogosławieństwo ci w tym pomoże.	Segítsen ebben az áldásom.
+niech no zobaczę. Fuj, co za zapach! Ale to	hadd nézzem csak. Pfuj, micsoda szag! De ezek
 niedopracowana. Tak to już bywa z alchemią.	kidolgozatlan. Ilyen az alkímia.
 Niedziela (WSZYSTKIE)	Vasárnap (MINDEN)
 niego wrócić?	visszatérni?
@@ -1084,11 +1141,14 @@ nieudana: od -%d do -%d punktów rangi.	sikertelen: -%d és -%d közötti rangpo
 Nikogo nie wpuszczam lekkomyślnie - tam jest	Senkit sem engedek be meggondolatlanul - ott van
 Nikt jeszcze nie zagral w tym sezonie.	Ebben a szezonban még senki sem játszott.
 Nikt jeszcze nie zagrał w tym evencie.	Ebben az eseményben még senki sem játszott.
+Ninja	Nindzsa
 niosą Książkę Przebudzenia. Udowodnij swoją siłę:	Megvilágosodás kódexet hordanak. Bizonyítsd az erődet:
 Niszczyciele En-Tai noszą Rosę En-Tai - z niej	Az En-Tai pusztítók En-Tai harmatot hordanak - abból
 Niszczycieli En-Tai.	En-Tai pusztítókat.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	vele az Isfet emlékköve (MV) rejtett szerkezetét. A fogaskereket a démonok hordják.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	vele az Isfet emlékköve (IH) rejtett szerkezetét. A fogaskereket a démonok hordják.
+No Risk	Nincs kockázat
+No Risk: the ordinary rules.	Nincs kockázat: a szokásos szabályok.
 Nowa wyprawa	Új expedíció
 Nowego Kontynentu.	az Új Kontinensé.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	Az új sisak +0, a régi bónuszai és kövei elvesznek.
@@ -1169,6 +1229,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	Látogass meg holnap, miután elp
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	A szilánk szétporlad - a Szerpent fej meg se rezzen.
 Odłamek Smoczego Kamienia?!	Sárkánykő-szilánk?!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	szilánkhoz még 10 hamu kell. Gyűjtsd össze őket
+Odłamki Energii wydobywa Alchemik	Az Energiatöredékeket az Alkimista nyeri ki
 Ogień i wiatr (mapa 2)	Tűz és szél (2. térkép)
 Ognia	Tűz
 Ognioszczyt	TüzesHegy
@@ -1183,6 +1244,7 @@ Opusc Swiatynie	Hagyd el a Templomot
 Opuszczona Twierdza	Elhagyott erőd
 Opuść Leże Smoka	Hagyd el a Sárkány odúját
 Opuść Schronienie	Hagyd el a Rejtekhelyet
+oraz zbroje w legendarny, potezniejszy ekwipunek.	és a páncélokat legendás, erősebb felszereléssé.
 Ornament i drugi Talizman +0 tego	Ékszer és egy második +0 Talizmán a
 osiągniesz co najmniej poziom 35.	legalább 35. szintet elérsz.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	Az utolsó Metin leesett - Beran-Setaou (MV) elvesztette a pajzsát!
@@ -1201,6 +1263,7 @@ Otrzymujesz kwiaty żywiołu: %d	Kapsz elemi virágot: %d
 Otrzymujesz niebieskie pudła Zodiaku: %d	Kapsz kék Zodiákus dobozt: %d
 Otrzymujesz Złotą Księgę Konia!	Megkapod az Arany ló könyvet!
 Otrzymujesz: %dx Złote Trofeum Yutnori	Kapsz: %dx Arany Yut Nori díj
+otwarte. 	nyitva. 
 Otworz okno ulepszania	Fejlesztési ablak megnyitása
 Otworz okno wytwarzania	Készítési ablak megnyitása
 Otworz skrzynie	Ládák megnyitása
@@ -1218,6 +1281,7 @@ Otwórz przejście	Átjáró megnyitása
 Otwórz przejście do Lodowej Krainy	Nyisd meg az átjárót a Jégvidékre
 Otwórz sklep	Bolt megnyitása
 ożyły - wojownicy En-Tai napadają na strażników lasu.	életre keltek - az En-Tai harcosok megtámadják az erdő őreit.
+palców. Na zdrowie! Wesołych Świąt! 	felmelegít. Egészségedre! Boldog karácsonyt! 
 Panel wypraw pokaże ci ranking każdego lochu.	Az expedíció panel megmutatja minden kazamata ranglistáját.
 Pasza dla konia	Abrak lónak
 Pasza dla konia: 30/30 - wróć do Stajennego.	Abrak lónak: 30/30 - térj vissza a Lovászinashoz.
@@ -1263,6 +1327,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	egyet-egyet. Az Alvilági jég-emb
 po jednym. Wypadają z Łuczników i Komendantów	egyet-egyet. Az Íjászokból és Parancsnokokból esnek
 po prostu mój kostium. Jestem nieco rozkojarzony,	csak a jelmezemet. Kissé szórakozott vagyok,
 po prostu przeciagnac na mnie.	csak húzd rám.
+pobliżu, z twojego przedziału poziomu. Pokonany	megfelelő szörnyet változtat Hóemberré. A legyőzött
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	Várj egy kicsit a kereskedés vagy beszélgetés után, és próbáld újra.
 Poczekaj chwilę po handlu lub rozmowie.	Várj egy kicsit a kereskedés vagy beszélgetés után.
 Poczekaj tu na niego - zabierze całą drużynę.	Várj itt rá - az egész csoportot elviszi.
@@ -1336,6 +1401,7 @@ ponownie 2 godziny po zakończeniu.	újra 2 órával a befejezés után.
 ponownie jutro.	újra holnap.
 Popioły	Hamu
 Popiół: %d / 10	Hamu: %d / 10
+Poproszę Grzaniec 	Kérek egy Forralt bort 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	Az előző tapasztalatot adó hal megszűnt hatni - egy jobb váltotta fel.
 Poprzednia strona	Előző oldal
 poprzedniej próbki. Wróć do mnie trochę później!	az előző mintáét. Gyere vissza hozzám egy kicsit később!
@@ -1362,6 +1428,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	Szükséges: alkatrész (el
 potrzebny 75. poziom	75. szint szükséges
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	Zsebórára van szüksége az Illúziók kereskedőjétől.
 Potrzebujesz %d poziomu i Championa 4.	%d. szint és Bajnok 4 szükséges.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	15 Hópehely pálcára van
 Potrzebujesz 300 PE.	300 MP kell.
 potrzebujesz przedmiotu:	szükséged van a tárgyra:
 Potrzebujesz Przepustki.	Belépési engedély szükséges.
@@ -1386,8 +1453,10 @@ Powodzenia!	Sok szerencsét!
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	Lassan elfogy az erőd, mi? Ne dolgozz olyan keményen,
 powtarzać co 24 godziny.	24 óránként megismételhető.
 Poziom	Szint
+poziom 30 - Czarny Rumak	30. szint - Fekete Mén
 Poziom Czempiona	Bajnok szint
 Poziom Czempiona: %d, doświadczenie %d / %d.	Bajnok szint: %d, tapasztalat %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	A céhed szintje: %d. Szükséges szint: %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	szint): 10 Közönséges bőr, 5 terv, 5 Vékony
 Pozniej	Később
 pozwala zapomnieć ją i wybrać nową.	lehetővé teszi, hogy elfelejtsd, és újat válassz.
@@ -1402,8 +1471,10 @@ proba zaliczona	próba teljesítve
 Projekty Zestawu i odłamki I wypadają w Królestwie	A Szett tervek és az I szilánkok a Királyságban esnek
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	Ragyogó - 20x Epikus káosz-kő és 10 000 000 Yang.
 Prosta - 10x Agat i 5 000 000 Yang,	Alap - 10x Achát és 5 000 000 Yang,
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Tessék, itt van 6 Forralt bor. Add vissza nekem,
 Proszę, oto ona. Załóż ją w oknie kostiumów -	Tessék, itt van. Vedd fel a jelmez ablakban -
 Proszę, oto twój Kryształ Energii. Pamiętaj	Tessék, itt az Energia-kristályod. Ne felejtsd
+Proszę, to dla ciebie. Wesołych Świąt! 	Tessék, ez a tiéd. Boldog karácsonyt! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	Tessék. A mélység legyen kegyes hozzád.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	az En-Tai őr portálja vezet az Ochao templomban.
 prowadzić badania. Pracuję nad czymś zupełnie	kutatást végezni. Egészen másmilyen dolgon dolgozom
@@ -1463,6 +1534,9 @@ Przynieś mi 10 fragmentów duszy światła.	Hozz nekem 10 fénylélek-szilánko
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	Hozz nekem 10 Rosszakarat Ékkövet. Egyenként hozd őket
 Przynieś mi 10 popiołów z potworów w Dongan,	Hozz nekem 10 hamut a donganai szörnyektől,
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	Hozz nekem 20 Bölcsesség Ékkövet, egyenként.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	Hozz nekem 5 Zoknit vagy 6 Forralt bort.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Hozz nekem 6 Forralt bort vagy 5 Zoknit, és
+Przynieś mi co najmniej 5 Skarpetek, a	Hozz nekem legalább 5 Zoknit, és
 przynieś mi jego szlachetne drewno.	hozd el nekem a nemes fáját.
 Przynieś mi jeszcze %d szt.	Hozz még nekem %d db-ot.
 Przynieś mi kryształy Metin - małe odłamki	Hozz nekem Metinkristályokat - kis szilánkokat
@@ -1472,12 +1546,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	Hozz Seon-Pyeongnak 20 Bölcs
 Przywolaj do mnie	Idézz ide
 Przywołaj konia, aby go nakarmić.	Idézd meg a lovadat, hogy megetesd.
 Przywołaj konia, aby go szkolić.	Idézd meg a lovadat, hogy edzd.
+Przywołaj konia, aby odebrać nagrodę.	Idézd meg a lovadat a jutalom átvételéhez.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	Az Erdő Őrségének vezetője (MV) odakísér.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	Az Erdő Őrségének vezetője (MV) elvezet titeket az Erebuba.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	Az Erdő Őrségének vezetője (IH) odakísér.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	Az Erdő Őrségének vezetője (IH) elvezet titeket az Erebuba.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	Fonal, 5 Becsület medálja (páncél) vagy 5 Acél (sisak),
 Próba Czarnego Rumaka	A Fekete mén próbája
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	A Fekete Mén próbája teljesítve! Menj vissza a Lovászinashoz.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	A Fekete Mén próbája: lejárt az idő. Próbáld újra a Lovászinasnál.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	Próba: győzz le 50 Setaou íjászt 30 percen belül (Száműzöttek barlangja).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	A Fekete mén próbája már nincs - beszélj velem a ló fejlesztéséről.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	Az áramlat oda visz, ahol a csoportod harcol.
 Punkty jednej statystyki odda Nowa Wola.	Az Új akarat egy érték pontjait adja vissza.
@@ -1490,9 +1568,11 @@ Płaskowyż Iluzji	Illúziók fennsíkja
 Płaskowyż Iluzji otwiera się przed wojownikami od	Az Illúziók fennsíkja megnyílik a harcosok előtt
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	Elemi erők fennsíkja: a TP-d folyamatosan csökken. Az Elemi erők medálja 10 percig véd.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	Elemi erők fennsíkja: használd az Elemi erők
+Płomienia znajdziesz w skrzyniach	A Lángot a ládákban találod
 Płyń do portu	Hajózz a kikötőbe
 Płyń na Przylądek	Hajózz a fokra
 Raczej nie	Inkább nem
+Ranking	Rangsor
 Ranking lochów	Kazamata ranglista
 Ranking nie jest jeszcze zamknięty.	A ranglista még nincs lezárva.
 Ranking Okey	Okey ranglista
@@ -1508,6 +1588,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	Razador: Feladat
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	Razador: Minden pecsét megtört. Térj vissza az Am-heh szoborhoz, hogy felébreszd a szurdokot.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	Razador: Az Am-heh szurdok felébred! Mindjárt Razador elé álltok.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	Razador: A feladat kész. Térj vissza az Am-heh szoborhoz a következőért.
+Razadora i Nemere.	Razador és Nemere.
 Regeneracja PE +30%	MP regeneráció +30%
 Regeneracja PE -30%	MP regeneráció -30%
 Regeneracja PŻ +30%	TP regeneráció +30%
@@ -1527,6 +1608,7 @@ Riposta: Strzelający Smok	Elhárítás: Sárkány lövés
 Riposta: Uderzenie Palcem	Elhárítás: Ujjcsapás
 Riposta: Wir Miecza	Elhárítás: Forgó kard
 Riposta: Zasadzka	Elhárítás: Leshely
+Risk mode	Kockázati mód
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	Leveket, Profi könyveket, Illúziók gyógyszerét és Aura öltözéket készítek.
 Robie soki, wody i rosy.	Leveket, vizeket és harmatokat készítek.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	Leveket, vizeket, öveket és Kovácsrúnákat készítek (két rúnából - egy csillaggal magasabb rúna).
@@ -1534,6 +1616,7 @@ Rosy En-Tai	En-Tai harmatok
 Rosy En-Tai (PB)	En-Tai harmatok (MV)
 Rosy En-Tai (SZC)	En-Tai harmatok (IH)
 Rozpocznij obronę masztu	Az árboc védelmének megkezdése
+Rozpocznij próbę 	Próba indítása 
 Rozpocznij walkę!	Kezdd el a harcot!
 Rozpocznij wyprawę na Nemere	Nemere elleni expedíció megkezdése
 Rozpocznij zadanie	Feladat megkezdése
@@ -1578,7 +1661,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	Skorpió romok
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	Az aura rúnák növelik a köpeny szintjét: Aura-jégrúna
 Ruszajmy w droge!	Induljunk útnak!
 Rycerski	Lovagi
+Różdżek. 	szükséged. 
+Różdżka zamienia w bałwany do 8 potworów w	A pálca legfeljebb 8 közeli, szintednek
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	Pálcák Metinkövekből. Érintsd meg a tököt a pálcával,
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Pálcák beváltásból 24 óra alatt: %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	pálcát - legfeljebb 5-öt 24 óra alatt. 
 rękawic Sung Ma.	Sung Ma kesztyűk.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	kesztyűk fejlesztő tárgyak nélkül... de nem látom nálad
 Sala tronowa Nemere	Nemere trónterme
@@ -1621,6 +1708,7 @@ Siły żywiołowe	Elemi erők
 Skarb Królowej Meley należy do tych, którzy	Meley királynő kincse azoké, akik
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	A kincs kinyílt! Minden a kriptában jelen lévő céhtag
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	A céh kincstárában legalább 500 000 Yangnak kell lennie.
+Skarpetki zostawiają potwory. 	a Zoknikat pedig a szörnyek dobják. 
 Sklep	Bolt
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	A Gaya piacot az Új Kontinens kikötőjében, a Harcos szobornál nyithatod meg.
 Skrytobojca (sztylety)	Orgyilkos (tőrök)
@@ -1643,11 +1731,13 @@ Spirala Czasu (20%)	Időspirál (20%)
 Spirala Czasu (30%)	Időspirál (30%)
 Spirala Czasu może skrócić czas oczekiwania.	Az Időspirál lerövidítheti a várakozási időt.
 Spróbuj ponownie później.	Próbáld újra később.
+Spróbuj za chwilę. 	Próbáld újra egy kicsit később. 
 Spytaj go o nią w pierwszej wiosce.	Kérdezd meg róla az első faluban.
 Srebrna skrzynia (300 - 399 punktow)	Ezüst láda (300 - 399 pont)
 Srebrne Trofeum Yutnori	Ezüst Yut Nori díj
 Stajenny	Lovászinas
 Stajenny - pasza dla konia	Lovászinas - abrak lónak
+Stajenny - Próba Czarnego Rumaka	Lovászinas - A Fekete Mén próbája
 Stajenny - rozwój konia	Lovászinas - ló fejlesztése
 Stajenny - szkolenie konia	Lovászinas - ló képzése
 Stajenny - umiejętności konia	Lovászinas - ló képességei
@@ -1796,12 +1886,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	Az elemi talizmán ennek az elemn
 Talizmany wypadają z bossów swojego	A talizmánok a saját főellenségeikből esnek
 Tamta wyprawa już się skończyła.	Az az expedíció már véget ért.
 Tarcza Eteru	Éterpajzs
+Tego nie wymienisz już w tym evencie. 	Ezt ebben a rendezvényben már nem válthatod be. 
 Tego przedmiotu może użyć tylko Czempion.	Ezt a tárgyat csak Bajnok használhatja.
 Tego przedmiotu teraz nie przekuje.	Ezt a tárgyat most nem kovácsolom át.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	Ez a térkép nincs a mentett pozíciók között (a kazamaták, események és speciális térképek ki vannak zárva).
 Tej umiejętności nie możesz się nauczyć.	Ezt a képességet nem tanulhatod meg.
 Tej umiejętności nie można się nauczyć.	Ezt a képességet nem lehet megtanulni.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	A teleportálás nem sikerült - a tekercs visszakerült a készletedbe.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	A teleportáláshoz tiszta Visszaszállító tekercs (ItemShop) kell a készletedben.
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	A teleportáláshoz üres Visszaszállító tekercs kell a készletedben.
 Teleportacja: %s (zużyto 1 zwój).	Teleportálás: %s (1 tekercs elhasználva).
 Teleportuj do portu	Teleportálás a kikötőbe
@@ -1812,9 +1904,14 @@ Ten list zostaje: to menu twojego towarzysza.	Ez a levél marad: ez a társad me
 Ten loch został już ukończony.	Ez a kazamata már teljesítve lett.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	Ez a gyűrű pihen - használj másikat, amelyik kész.
 Ten pierścień upuściła Hydra, konając.	Ezt a gyűrűt a Hidra ejtette el, miközben elpusztult.
+Ten pyszny napój rozgrzeje cię aż po czubki	Ez a finom ital a lábujjad hegyéig
 Ten slot już kupiono - poczekaj na nową ofertę.	Ez a hely már meg lett vásárolva - várj az új kínálatra.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	Ez a kezelés %d Yangba kerül. Kifizeted?
 Teraz nie ma nagród do odebrania.	Most nincs átvehető jutalom.
+That is a choice for grown men and women. Come back	Ez felnőtt férfiaknak és nőknek való döntés. Gyere vissza,
+The ordinary rules, then. Come back if you change	Akkor a szokásos szabályok. Gyere vissza, ha meggondolod
+Then you are free game to the others who chose it,	Akkor szabad préda vagy a többiek számára, akik ezt választották,
+Those who did not choose it cannot touch you -- and you	Akik nem választották, nem érhetnek hozzád - és te sem
 To był zły klucz. Znajdź właściwy!	Ez rossz kulcs volt. Keresd meg a megfelelőt!
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	Az En-Tai druidák állnak emögött. Vedd el tőlük a segélycsomagot.
 To dziwna kreatura jest wszystkiemu winna - Druid	Ez a különös lény minden bajnak az oka - a Druida
@@ -1879,10 +1976,13 @@ Twój bonus potrwa jeszcze: %s	A bónuszod még ennyi ideig tart: %s
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	A szellemednek még pihennie kell az utolsó edzés után.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	A lovad készen áll az előléptetési próbára. Beszélj velem a ló előléptetéséről.
 Twój koń jest już przywołany.	A lovad már meg van idézve.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	A lovad Fekete Ménné válhat - a királyság leggyorsabb lovává.
+Twój koń nie jest gotów do awansu.	A lovad még nem áll készen az előléptetésre.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	A lovadnak nincs szabad helye (a 21. szinttől egy, a 31. szinttől kettő). A Lovászinas segít elfelejteni.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	A lovad nem ismer egyetlen képességet sem. Olvass el egy lovas képességkönyvet (a ló 21. szintjétől egy, a 31.-től kettő).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	A lovad halott - az Életfű feltámasztja.
 Twój koń osiągnął najwyższy, 40 poziom.	A lovad elérte a legmagasabb, 40. szintet.
+Twój koń stał się Czarnym Rumakiem!	A lovad Fekete Ménné vált!
 Twój koń wrócił do życia. Przywołaj go ponownie.	A lovad visszatért az életbe. Idézd meg újra.
 Twój koń zapomniał tę umiejętność.	A lovad elfelejtette ezt a képességet.
 Twój koń zna już tę umiejętność.	A lovad már ismeri ezt a képességet.
@@ -1929,9 +2029,11 @@ Udało się! Weź tę duszę.	Sikerült! Vidd ezt a lelket.
 Ulepsz rękawice	Kesztyű fejlesztése
 Ulepsz wędkę za darmo	Horgászbot fejlesztése ingyen
 ulepsza je do +200: 10 Kwiatów Żywiołu,	+200-ig fejleszti őket: 10 Elemi virág,
+ulepszacze oraz wystarczajaca ilosc Yang?	fejlesztőket és elég Yangot?
 Ulepszenie przedmiotu usuwa transmutację.	A tárgy fejlesztése eltávolítja az átalakítást.
 ulepszona: SIŁA, ODP, WIT lub INT.	fejlesztve: ERŐ, ELL, VIT vagy INT.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	A ló fejlesztési ablakában fejlesztheted őket (szintenként 1000 Gaya és 20 000 000 Yang). Az elfelejtés ingyenes.
+ulepszysz u Kowala, tym więcej kieszeni.	fejleszted a Kovácsnál, annál több zseb.
 Umiejętności konia	Ló képességei
 Umiejętności konne zna dopiero koń od 21 poziomu.	Lovas képességeket csak a 21. szinttől ismerő ló tud.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	az ellenfél képességei. Csak egy elhárítást ismerhetsz -
@@ -2030,6 +2132,7 @@ Wejść do Krypty Balathora?	Belépsz Balathor kriptájába?
 wejść do środka?	belépni?
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	Csak csoporttal léphetsz be: a szobor átviszi[ENTER]az összes tagját, aki ezen a szinten van.
 wezwany! Chętnie zaoferuję ci swoje usługi.	megidézve! Szívesen felajánlom neked a szolgálataimat.
+when you have reached level 15.	ha elérted a 15. szintet.
 Wiatru	Szél
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	Szél - szél, Földi inda - föld,
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	Szél. Megnyithatom nektek az utat - gyengébbet vagy
@@ -2059,6 +2162,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	Sung Ma
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	Sung Mahi tornya: ez a mászás már véget ért.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	Sung Mahi tornya: a hátasok nem léphetnek be a toronyba.
 WIT	VIT
+Witaj! Potrafie przekuc na wyzsze poziomy bron	Üdv! Magasabb szintre tudom kovácsolni a fegyvereket
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	Üdv, vándor! A jó csizmából tudok varrni
 Witaj, wojowniku! Z dobrze ulepszonej broni	Üdv, harcos! A jól fejlesztett fegyverből
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	Üdv. Úgy látom, az első szinttel nem volt[ENTER]gondod.
@@ -2067,6 +2171,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	Üdv! Jó, hogy itt vagy.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	Üdv! Van egy ajándékom számodra, de előbb egy[ENTER]szívességet kell kérnem tőled. A Zodiákus templomban[ENTER]hirtelen megnőtt a sötét energia ereje. Szerencsére[ENTER]fel lehet szívni[ENTER]Animoszférákkal. Menj a templomba, és használj 24[ENTER]Animoszférát, hogy újra csökkentsd az energiaszintet.[ENTER]Figyelem: nem teljesítheted a küldetést, ha aktiválva[ENTER]van az őr jele.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	fegyver kinézete, páncél és jelmez - a páncél kinézete vagy
+Wlacza je wlasciciel serwera w launcherze	A szerver tulajdonosa kapcsolja be az indítóban
 Wojownicy En-Tai	En-Tai harcosok
 Wojownicy En-Tai (PB)	En-Tai harcosok (MV)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	Az En-Tai harcosok (MV) még mindig az erdőben kóborolnak. Győzd le
@@ -2103,6 +2208,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	Gyere vissza holnap, ha újr
 Wróć na 1. poziom Świątyni	Térj vissza a Templom 1. szintjére
 Wróć na Przełęcz Yilad	Térj vissza a Yilad-hágóra
 Wróć na Przylądek Smoczego Ognia	Térj vissza a Sárkánytűz-fokra
+Wróć za %d godz. %d min. 	Gyere vissza %d óra %d perc múlva. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	Gyere vissza, ha legalább 24 Animoszférád lesz.
 Wróć, gdy osiągniesz 75 poziom.	Gyere vissza, ha elérted a 75. szintet.
 Wróć, gdy osiągniesz najwyższy poziom.	Gyere vissza, ha elérted a legmagasabb szintet.
@@ -2150,6 +2256,7 @@ wyjdź z lochu.	lépj ki a kazamatából.
 Wyjdź z wieży	Kilépés a toronyból
 wyjścia nie ma.	nincs kiút.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	Kovácsolok neked Sötét Sárkány fegyvert (96. szinttől):
+wykuję dla ciebie pas. Każdy pas ma	kovácsolok neked övet. Minden övnek van
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	Kovácsolok neked sárkány páncélt vagy sisakot (96.
 Wylogowanie albo zmiana mapy w trakcie gry	Kijelentkezés vagy pályaváltás játék közben
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	Szükséges: 1. Bajnok szint és egy Titokzatos belépő.
@@ -2157,6 +2264,8 @@ Wymagany jest co najmniej 5. poziom postaci.	Legalább 5. szintű karakter szük
 Wymagany Poziom Czempiona: 1	Szükséges Bajnok szint: 1
 Wymagany poziom postaci: 75	Szükséges karakterszint: 75
 Wymiana ksiąg umiejętności	Készségkönyv csere
+Wymiana od %d poziomu. 	Beváltás a %d. szinttől. 
+Wymiana Śnieżnych Różdżek 	Hópehely pálcák beváltása 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	Cseréld a jelvényeket Aureolin és Aventurin kincsekre[ENTER]és az Asztrális kincsre a 'Doboz beváltása' alatt.[ENTER]Húzd a jelvényeket egyenesen rám, és én[ENTER]minden 10 azonos fajtájú jelvényt kicserélek egy[ENTER]vörös Zodiákus dobozra vagy Elementáris virágra (a Zodiákus[ENTER]jelvényeket kék Zodiákus dobozra is). Az[ENTER]Elementáris virágokkal fejlesztheted az elemi[ENTER]talizmánokat! 10 jelvényért egy virágot adok.
 Wynagrodzę cię za pomoc.	Megjutalmazlak a segítségedért.
 Wynik badań 	Kutatási eredmény 
@@ -2175,10 +2284,12 @@ Wyspowiatr	Szélsziget
 Wystapil blad (fishing_drop_success).	Hiba történt (fishing_drop_success).
 Wystapil blad (kod bledu: fish_no_pool_found)	Hiba történt (hibakód: fish_no_pool_found)
 Wystapil blad (kod: fishing_predict).	Hiba történt (kód: fishing_predict).
+Wytwarzanie	Készítés
 Wytwarzanie broni	Fegyverkészítés
 Wytwarzanie Butow	Csizmakészítés
 Wytwarzanie Ekwipunku	Felszerelés-készítés
 Wytwarzanie mikstur	Italkészítés
+Wytwarzanie pasów	Övkészítés
 Wytwarzanie wężowego ekwipunku	Szerpent felszerelés készítése
 Wytwarzanie zbroi i hełmów	Páncél- és sisakkészítés
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	Kiváló - 10x Epikus káosz-kő és 8 000 000 Yang,
@@ -2196,6 +2307,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	Wukong dombja: Ez a kazamata már teljesítve van.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	Wukong dombja: Üdv! 5 másodperc múlva a majmok támadnak.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	Wukong dombja: Az eltűnt Felhővédő visszatér a helyére.
+Wziąć udział mogą postaci od %d poziomu.	A %d. szinttől vehetnek részt a karakterek.
 Wzmocnij goblina	Erősítsd meg a goblint
 wzrosna o 20% (do 225 000).	20%-kal nő (225 000-ig).
 wzrosnie o 50.	50-nel nő.
@@ -2220,6 +2332,10 @@ Władcę En-Tai jeszcze raz.	az En-Tai Urat még egyszer.
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	A helyes kulcs! Hamarosan átkerültök a 3. emeletre.
 Wśród potworów czeka Ignitor. Pokonaj go.	A szörnyek között Ignitor várakozik. Győzd le.
 Wśród ziół znaleziono Złote Zioło!	A gyógynövények között Arany gyógynövényt találtak!
+You are living in High Risk.	Magas kockázatban élsz.
+You are living in No Risk.	Nincs kockázatban élsz.
+your mind.	magad.
+your own empire included, and they pay no price for it.	a saját királyságodat is beleértve, és ezért semmit sem fizetnek.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	10 Királyi - Fenséges (5 000 000 Yang).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	A 2. szintről nincs visszaút az 1. szintre.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	20 Életlevélből készítek neked Illúziók gyógyszerét -
@@ -2231,8 +2347,10 @@ z Beran-Setaou i Generała Huashin.	Beran-Setaouból és Huashin Tábornokból.
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	Négy Akarat talizmánból (ERŐ, VIT, ELL, INT)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	A készítési alkatrészekből szerpent fegyvert vagy páncélt kovácsolok (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	tigris- és sárkánycsontokból, Bölcsesség italát
+Z kruszców, pereł i Odłamków Energii	Ércekből, gyöngyökből és Energiatöredékekből
 Z kwiatow i ziol zrobie ci soki.	Virágokból és gyógynövényekből levet készítek neked.
 z potworów w Dongan.	a Dongan szörnyeitől.
+z rozebranych przedmiotów, a Kamienie	szétszedett tárgyakból, a Köveket
 Z tego miejsca nie mozna sie teleportowac.	Erről a helyről nem lehet teleportálni.
 Z tego miejsca nie można się teleportować.	Erről a helyről nem lehet teleportálni.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	Ebből a szilánkból finomítani tudom a Lélek ereklyét
@@ -2248,6 +2366,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	1 másodperc múlva 
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	1 másodperc múlva teleportálnak az Ochao templomba.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	1 másodperc múlva teleportálnak a Sohan-hegyre.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	1 másodperc múlva teleportálnak a Tűzföldre.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	15 pálcáért adok egy Hópehely Bambit vagy
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	3 perc múlva mindenki visszatér az Elvarázsolt erdőbe.
 Za chwile odesle cie z wyspy. Do zobaczenia!	Mindjárt elküldelek a szigetről. Viszlát!
 Za chwilę zaczyna się walka	Hamarosan kezdődik a harc
@@ -2278,6 +2397,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	Ezen a kapun túl alszik Sárk
 Za Świątynią Ochao rośnie Starożytna Dżungla.	Az Ochao templomon túl nő az Ősi dzsungel.
 Zabierz mnie	Vigyél magaddal
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	Fogadd el ezt jutalmul a tetteidért.[ENTER]Remélem, nagy hasznodra lesz.
+Zabij 20 potworów w otwartej komnacie.	Ölj meg 20 szörnyet a nyitott kamrában.
+Zabij 20 potworów.	Ölj meg 20 szörnyet.
 Zabij władcę En-Tai	Öld meg az En-Tai Urat
 zachowują się co najmniej dziwnie.	legalábbis furcsán viselkednek.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	Tárgy megbűvölése és erősítése, Szélcipő,
@@ -2349,6 +2470,7 @@ Zamień Kartę Maski Dyni 	Cseréld el a Töklámpás maszk kártyát
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	Zárd be a kereskedést, a boltot és a raktárat, várj egy kicsit, és próbáld újra.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	Zárd be a kereskedést, a boltot és a raktárat; várj egy kicsit.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	Zárd be a kereskedést, a boltot, a raktárat és a fejlesztő ablakokat, majd válassz újra.
+Zamknij inne okna (handel, sklep, magazyn). 	Zárd be a többi ablakot (kereskedés, bolt, raktár). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	Zűrzavar! Egy pillanatra elveszíted az uralmat a karaktered felett.
 zanieczyszczonych. Przynieś mi tylko całkowicie	szennyezett. Csak teljesen tiszta
 zaniesiesz ją moim braciom.	elviszed a testvéreimnek.
@@ -2363,6 +2485,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	Vidd el ezt A Föld Szellem�
 Zanieś Szlachetne Drewno Badaczowi Lasu.	Vidd el a Nemes fát Az Erdő Csatlósának.
 zanim któryś z nich powstanie na nowo.	mielőtt valamelyikük újra feltámad.
 Zanim ruszymy, mozesz mnie poblogoslawic.	Mielőtt elindulunk, megáldhatsz.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	A mentett pozíciók csak tiszta Visszaszállító tekerccsel (ItemShop) működnek a készletedben.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	A mentett pozíciók csak tiszta Visszaszállító tekerccsel működnek a tárhelyeden.
 Zapisane pozycje są teraz wyłączone.	A mentett pozíciók most ki vannak kapcsolva.
 Zapisano pozycję %d: %s.	%d. pozíció mentve: %s.
@@ -2390,6 +2513,7 @@ Zbroja 105 > Cyjanit: to samo co bron 87	105-ös páncél > Cianit: ugyanaz, min
 Zbroja nie lezy juz tam, gdzie byla.	A páncél már nincs ott, ahol volt.
 Zbroje 66. poziomu ulepszone na +9 przekuje	A +9-re fejlesztett 66. szintű páncélokat átkovácsolom
 Zdejmij pieczęcie Kamieniem Pieczęci we właściwej kolejności	Vedd le a pecséteket a Pecsétkővel a helyes sorrendben
+Zdobyłeś Kamień Duchowy Lasu. 	Megszerezted az Erdei szellem Lélekkövét. 
 Zdobądź 5 Ros En-Tai od Niszczycieli En-Tai.	Szerezz 5 En-Tai harmatot az En-Tai rombolóktól.
 Zdobądź Kamień Dusz Beran-Setaou: wypada	Szerezd meg Beran-Setaou lélekkövét: kiesik
 Zdobądź Klucz Mrozu z potworów i użyj go.	Szerezz Fagykulcsot a szörnyektől, és használd.
@@ -2426,11 +2550,13 @@ Znajdź i pokonaj Szela (SZC), władcę lodu i zimna - trzy z czterech to sobowt
 Znajdź odpowiedni Zagadkowy Klucz	Keresd meg a megfelelő Rejtélyes kulcsot
 Znajdź prawdziwą.	Keresd meg az igazit.
 Znak żywiołu widać przy pasku życia celu.	Az elem jele a célpont életerő-csíkja mellett látható.
+Znalazłeś Konar Zelkova. 	Találtál egy Zelkova faágat. 
 Znalazłeś Lekarstwo. Wróć do: Alchemik.	Megtaláltad a Gyógyszert. Térj vissza hozzá: Alkimista.
 Znalazłeś Lekarstwo. Wróć do: Chaegirab.	Megtaláltad a Gyógyszert. Térj vissza hozzá: Chaegirab.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Bronią.	Megtaláltad a Gyógyszert. Térj vissza hozzá: Fegyverkereskedő.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Zbrojami.	Megtaláltad a Gyógyszert. Térj vissza hozzá: Fegyverzet-kereskedő.
 Znalazłeś Lekarstwo. Wróć do: Uriel.	Megtaláltad a Gyógyszert. Térj vissza hozzá: Uriel.
+Znalazłeś Notatkę Przywódcy. 	Megtaláltad a Vezér Jegyzetét. 
 Znasz już dopalacz: %s (%s).	Már ismered a fokozót: %s (%s).
 Znasz już ripostę: %s (%s).	Már ismered az elhárítót: %s (%s).
 Znasz już tę umiejętność - wystarczy ją rozwijać.	Ezt a készséget már ismered - elég fejleszteni.
@@ -2477,6 +2603,7 @@ Zrodlo (zostanie zniszczone):	Forrás (megsemmisül):
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	a forrás és egy Öltözékbónusz-átvivő elfogyott.
 Zrób miejsce w ekwipunku i wróć.	Csinálj helyet a tárhelyeden, és gyere vissza.
 Zrób miejsce w ekwipunku.	Csinálj helyet a tárhelyeden.
+Zrób miejsce w ekwipunku. 	Csinálj helyet a leltáradban. 
 Zsiądź z wierzchowca, by wejść.	A belépéshez szállj le a hátasról.
 Zuzyjesz 1x Transfer bonusow.	Felhasználsz 1x Öltözékbónusz-átvivőt.
 Zużyto %d punktów rangi.	%d rangpont felhasználva.
@@ -2511,6 +2638,10 @@ Złóż Kryształ Energii	Állítsd össze az Energia-kristályt
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	Horgássz tovább - ha összegyűjtötted az összes pontot, ingyen fejlesztem.
 Łączna liczba punktów	Összes pont
 Łączny wynik	Összpontszám
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	Hógolyót és Hóember kart adnak. 12 Hógolyóért és 12
+Śnieżki: %d, gałązki bałwana: %d.	Hógolyók: %d, Hóember karok: %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Hópehely Bambi: %d / 3, Hópehely Üstökös: %d / 3.
+Śnieżną Kometę (każde 3 razy w evencie). 	Hópehely Üstököst (mindkettőt 3x/rendezvény). 
 Środa (Chen-Si)	Szerda (Chen-Si)
 Świat Iluzji otwiera się przed wojownikami od	Az Illúziók világa megnyílik a harcosok előtt
 Światło Gwiazd	Asztrálfény
@@ -2537,6 +2668,7 @@ Złóż Kryształ Energii	Állítsd össze az Energia-kristályt
 Świątynia Zodiaku	Zodiákus templom
 świętować Halloween! 	ünnepelj Halloweent! 
 Święty	Szent
+Święty Mikołaj:	Télapó:
 że się uda.	hogy sikerül.
 żołnierzy, a Statua Węży prowadzi głębiej.	katonák, a Szerpent szobor pedig mélyebbre vezet.
 Żywioł mają bossowie, potwory Groty	A főnököknek és a Barlang szörnyeinek van elemük
@@ -2544,72 +2676,3 @@ Złóż Kryształ Energii	Állítsd össze az Energia-kristályt
 żywiołu, a Talizman Ognia i Lodu także	elem, a Tűz és Jég talizmán pedig szintén
 Żywioły i talizmany	Elemek és talizmánok
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	Elemek, a II. szilánkok a Természeterők fennsíkján
-# MT2009_PLUS_LANGUAGE_QUESTINFO_V1: the collect quests' letters (titles) the stock texts lack
-Zdobyłeś Kamień Duchowy Lasu. 	Megszerezted az Erdei szellem Lélekkövét. 
-Znalazłeś Konar Zelkova. 	Találtál egy Zelkova faágat. 
-Znalazłeś Notatkę Przywódcy. 	Megtaláltad a Vezér Jegyzetét. 
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	A céhed szintje: %d. Szükséges szint: %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); hu machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	Hópehely rendezvény - mi ez? 
-Święty Mikołaj:	Télapó:
-Ho ho ho! W czasie Eventu Płatków Śniegu	Ho-ho-ho! A Hópehely rendezvény alatt
-możesz ode mnie dostać Czar Płatków Śniegu.	megkaphatod tőlem a Hópehely varázslatot.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	Hozz nekem 5 Zoknit vagy 6 Forralt bort.
-Grzańce daję ci sam raz na 24 godziny, a	A Forralt bort én magam adom 24 óránként,
-Skarpetki zostawiają potwory. 	a Zoknikat pedig a szörnyek dobják. 
-Dopóki działa czar, pokonane potwory dają 	Amíg a varázslat hat, a legyőzött szörnyek 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	Hógolyót és Hóember kart adnak. 12 Hógolyóért és 12
-gałązek dostaniesz Śnieżną Czarodziejską 	Hóember karért kapsz egy Hópehely 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	pálcát - legfeljebb 5-öt 24 óra alatt. 
-Różdżka zamienia w bałwany do 8 potworów w	A pálca legfeljebb 8 közeli, szintednek
-pobliżu, z twojego przedziału poziomu. Pokonany	megfelelő szörnyet változtat Hóemberré. A legyőzött
-bałwan zostawia Skrzynię Płatków Śniegu.	Hóember egy Hópehely dobozt hagy hátra.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	15 pálcáért adok egy Hópehely Bambit vagy
-Śnieżną Kometę (każde 3 razy w evencie). 	Hópehely Üstököst (mindkettőt 3x/rendezvény). 
-Wziąć udział mogą postaci od %d poziomu.	A %d. szinttől vehetnek részt a karakterek.
-Event właśnie trwa. Wesołych Świąt! 	A rendezvény épp most zajlik. Boldog karácsonyt! 
-Event się skończył, ale wymiany są jeszcze	A rendezvénynek vége, de a beváltások még
-Event teraz nie trwa. 	A rendezvény most nem zajlik. 
-Chcę Czar Płatków Śniegu 	Kérem a Hópehely varázslatot 
-Musisz mieć %d poziom, aby otrzymać 	%d. szintűnek kell lenned, hogy megkapd a 
-Czar Płatków Śniegu. 	Hópehely varázslatot. 
-Co mi przynosisz? 	Mit hoztál nekem? 
-5 Skarpetek 	5 Zokni 
-6 Grzańców 	6 Forralt bor 
-Nic, dziękuję 	Semmit, köszönöm 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho-ho-ho, elég Zoknit gyűjtöttél. Hmm,
-niech no zobaczę. Fuj, co za zapach! Ale to	hadd nézzem csak. Pfuj, micsoda szag! De ezek
-na pewno te właściwe! Wesołych Świąt! 	biztosan a jók! Boldog karácsonyt! 
-Przynieś mi co najmniej 5 Skarpetek, a	Hozz nekem legalább 5 Zoknit, és
-dostaniesz nagrodę. Wesołych Świąt! 	jutalmat kapsz. Boldog karácsonyt! 
-Ten pyszny napój rozgrzeje cię aż po czubki	Ez a finom ital a lábujjad hegyéig
-palców. Na zdrowie! Wesołych Świąt! 	felmelegít. Egészségedre! Boldog karácsonyt! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Hozz nekem 6 Forralt bort vagy 5 Zoknit, és
-dostaniesz magiczną nagrodę. 	varázslatos jutalmat kapsz. 
-Poproszę Grzaniec 	Kérek egy Forralt bort 
-Grzaniec dostaną postaci od %d poziomu.	Forralt bort a %d. szinttől kapnak a karakterek.
-Dzisiaj już dostałeś ode mnie Grzaniec.	Ma már kaptál tőlem Forralt bort.
-Wróć za %d godz. %d min. 	Gyere vissza %d óra %d perc múlva. 
-Zrób miejsce w ekwipunku. 	Csinálj helyet a leltáradban. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Tessék, itt van 6 Forralt bor. Add vissza nekem,
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	és megkapod a Hópehely varázslatot. Ho-ho-ho! 
-Wymiana Śnieżnych Różdżek 	Hópehely pálcák beváltása 
-Śnieżki: %d, gałązki bałwana: %d.	Hógolyók: %d, Hóember karok: %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Pálcák beváltásból 24 óra alatt: %d / 5.
-Limit odnowi się za %d godz. %d min.	A korlát %d óra %d perc múlva újraindul.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Hópehely Bambi: %d / 3, Hópehely Üstökös: %d / 3.
-12 + 12 na Różdżkę 	12 + 12 egy pálcáért 
-15 Różdżek na Bambi 	15 pálca a Bambiért 
-15 Różdżek na Kometę 	15 pálca az Üstökösért 
-Proszę, to dla ciebie. Wesołych Świąt! 	Tessék, ez a tiéd. Boldog karácsonyt! 
-Event się skończył. 	A rendezvénynek vége. 
-Masz za mało śnieżek lub gałązek bałwana. 	Nincs nálad elég Hógolyó vagy Hóember kar. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	15 Hópehely pálcára van
-Różdżek. 	szükséged. 
-Tego nie wymienisz już w tym evencie. 	Ezt ebben a rendezvényben már nem válthatod be. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Ma már beváltottál 5 pálcát. Gyere vissza később. 
-Masz za mało miejsca w ekwipunku. 	Nincs elég hely a leltáradban. 
-Wymiana od %d poziomu. 	Beváltás a %d. szinttől. 
-Zamknij inne okna (handel, sklep, magazyn). 	Zárd be a többi ablakot (kereskedés, bolt, raktár). 
-Spróbuj za chwilę. 	Próbáld újra egy kicsit később. 
-otwarte. 	nyitva. 

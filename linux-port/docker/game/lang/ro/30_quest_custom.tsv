@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - our quests and quest libraries (tools/i18n/data/quest_custom_pl.tsv)
-# Polish<TAB>ro (by hand; UTF-8). tools/i18n/extract_server_texts.py --check ro lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>ro (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
     2 Ładne + Dusza = Zacny (30%)	    2 Intermediare + Suflet = Fin (30%)
     3 Drobne + Dusza = Ładny (35%)	    3 Minore + Suflet = Intermediar (35%)
     5 Małych + Dusza = Drobny (45%)	    5 Mici + Suflet = Minor (45%)
@@ -30,6 +29,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(treci cu mouse-ul peste obiect). Dacă eşuează, materialele se pierd.
 (PB) od każdego z was.	(RX) de la fiecare dintre voi.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(RX). Întoarce-te când misiunea va fi îndeplinită.
+(poziom trudnosci swiata).	(nivelul de dificultate al lumii).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(click dreapta pe relicvă) şi adaugă-i bonusuri cu suflete.
 (SZC) od każdego z was.	(TR) de la fiecare dintre voi.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(TR). Întoarce-te când misiunea va fi îndeplinită.
@@ -39,6 +39,9 @@
 +120 Obrony	+120 Apărare
 +140 Obrony	+140 Apărare
 +5% albo +10%. Każda maska jest inna. 	+5% sau +10%. Fiecare mască este diferită. 
++5% p. Bossom, +5% p. Metinom.	+5% vs. Boss, +5% vs. Metin.
++5% p. Metinom - na stałe.	+5% vs. Metin - permanent.
++5% Silny p. Potworom, +5% p. Bossom,	+5% Puternic vs. Monştri, +5% vs. Boss,
 +51 Wartości Ataku	+51 Valoare Atac
 +60 Wartości Ataku	+60 Valoare Atac
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- Pantofi Euforici +5..+9 - fac din ei Papuci de Apă.
@@ -59,7 +62,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 Beril Obscur şi pentru armă 5 Nicovale Nordice
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 Nicovale, 5 planuri de armă, 5 Abrazive,
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 Yang sau experienţă,
+12 + 12 na Różdżkę 	12 + 12 pentru o Baghetă 
 120 i Championem 4, 600 pkt rankingu gildii	120 şi Campion 4, 600 pct. în clasamentul breslei
+15 Różdżek na Bambi 	15 Baghete pentru Bambi 
+15 Różdżek na Kometę 	15 Baghete pentru Comet 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	2 piese: +500 PV, +1% putere contra monştrilor; 3 piese: +1500 PV, +5% putere contra monştrilor
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	2 piese: +500 PV, +3% viteză de mişcare; 3 piese: +1500 PV, +7% viteză de mişcare
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	2 piese: +500 PV, +5% EXP; 3 piese: +1500 PV, +15% EXP
@@ -72,13 +78,20 @@
 300 - 399 punktow - srebrna	300 - 399 puncte - argint
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	Locurile 4 - 10: 1x Trofeu Yut Nori Aur
 400 punktow i wiecej - zlota	400 puncte şi mai mult - aur
+5 Skarpetek 	5 Şosete 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 Oţel, piatră de trezire şi 2 500 000 Yang.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 Yang, experienţă sau
+50% more drops, and you drop items when you die, as the	cu 50% mai multe drop-uri, dar pierzi obiecte când mori, aşa cum
 550 punktów i więcej	550 puncte şi mai mult
+6 Grzańców 	6 Vinuri Fierte 
 6. i 7. bonus (Seon-Hae)	Bonusul 6 şi 7 (Seon-Hae)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	Nivelul obiectului 75 şi îmbunătăţire minim +7.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 sau 16000 puncte - în funcţie de tipul ei.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[Breaslă] Din tezaurul breslei s-au plătit %d Yang, din inventarul tău %d Yang.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Risk] Risc Ridicat: +50% experienţă, +50% drop. Ceilalţi aflaţi în Risc Ridicat te pot ucide oriunde, inclusiv în propriul regat, iar tu pierzi obiecte când se întâmplă asta. Jucătorii Fără Risc nu se pot lupta cu tine, iar tu nu te poţi lupta cu ei.
+[Risk] No Risk: the ordinary rules apply.	[Risk] Fără Risc: se aplică regulile obişnuite.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Risk] Eşti în Risc Ridicat: +50% experienţă, +50% drop, iar oricine te poate ucide. Orice Gardian sau Paznic al Oraşului îţi va schimba starea.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	şi vei primi Vraja Fulg de Nea. Ho ho ho! 
 a kto polegnie, wraca do portu.	iar cine cade se întoarce în port.
 a nie każdy nadaje się do badań.	şi nu oricine e bun pentru cercetări.
 a obecne bonusy celu zostana nadpisane.	iar bonusurile actuale ale ţintei vor fi suprascrise.
@@ -100,6 +113,7 @@ albo trzy kolejne liczby daja punkty - seria	sau trei numere consecutive dau pun
 albo u Statuy Wojownika (z odłamków I).	sau la Statuia Războinicului (din cioburi I).
 Alchemia to nieobliczalna nauka i każdy kolejny	Alchimia e o ştiinţă imprevizibilă şi fiecare
 Alchemik w Dongan potrzebuje pomocy.	Alchimistul din Dongan are nevoie de ajutor.
+and it shows. Any Guardian or City Guard will take	şi se vede. Orice Gardian sau Paznic al Oraşului îl va lua
 Appaloosa bedzie z toba o 7 dni dluzej.	Appaloosa va fi cu tine încă 7 zile.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	Trusa de prim ajutor! Îţi admir curajul - cum ai reuşit
 Apteczka! W ostatniej chwili - dziękuję.	Trusa de prim ajutor! În ultima clipă - mulţumesc.
@@ -131,10 +145,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	Balathor, Dragonul Alb, doarme î
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	Baroneasa Păianjen învinsă în %d:%02d! Temniţa a fost terminată.
 Baronówny zagnieździły się między regałami i nikt	Baronesele şi-au făcut cuib printre rafturi şi nimeni
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	vopsea şi plăci după armura aleasă, 10 000 000 Yang
+bałwan zostawia Skrzynię Płatków Śniegu.	zăpadă învins lasă o Cutie Masivă Fulg de Nea.
 Beran-Setaou (PB) został pokonany!	Beran-Setaou (RX) a fost învins!
 Beran-Setaou (SZC) został pokonany!	Beran-Setaou (TR) a fost învins!
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	Beran-Setaou a murit. În curând vă veţi întoarce toţi
 Beran-Setaou został pokonany!	Beran-Setaou a fost învins!
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	Beran-Setaou: primeşti Solzi de Dragon şi Ghearele Dragonului.
 BETA: czas skrocony do 10s	BETA: timp scurtat la 10s
 BETA: DT jest dostepne od 2 etapu.	BETA: DT e disponibil de la etapa 2.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	Fără Bilet spre Atlantida nu supravieţuieşti în adâncuri. Cumpără-l de la Magul Atlantidei.
@@ -219,6 +235,7 @@ Błyskawicy	Fulgerului
 błyskawicę, lód, wiatr, ziemię albo mrok.	fulger, gheaţă, vânt, pământ sau întuneric.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	Strălucitoare - 10x Piatră Intermediară Haos şi 5 000 000 Yang,
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	A greşi e omeneşte - alege cu grijă.
+cannot touch them. In exchange, 50% more experience and	nu îi pot atinge. În schimb, 50% mai multă experienţă şi
 całą drużynę stojącą obok.	tot grupul care stă alături.
 Cel (otrzyma bonusy zrodla):	Ţinta (va primi bonusurile sursei):
 Chaegirab ciągle jeszcze zajęty jest swoimi	Chaegirab este încă ocupat cu ale sale
@@ -226,12 +243,15 @@ Chaegirab w Dongan potrzebuje pomocy.	Chaegirab din Dongan are nevoie de ajutor.
 Chaos w Zaklętym Lesie	Haos în Pădurea Fermecată
 Chcesz opuścić Kryptę Balathora?	Vrei să părăseşti Cripta lui Balathor?
 Chcesz teraz wymienić Kartę Maski Dyni	Vrei să schimbi acum Tichetul Jack O`Lantern
+Chcę Czar Płatków Śniegu 	Vreau Vraja Fulg de Nea 
 Chcę zabić tego smoka!	Vreau să omor acest dragon!
+cheat?	trişezi?
 choć jeden, żaden cios go nie zrani.	măcar unul, nicio lovitură nu-l va răni.
 Cialo (Body)	Corp (Body)
 ciebie ekwipunek Smoka Mroku.	ţie echipamentul Dragonului Întunericului.
 cię wieczne potępienie.	osânda veşnică asupra ta.
 Co mam zrobic?	Ce trebuie să fac?
+Co mi przynosisz? 	Ce mi-ai adus? 
 co najmniej jednego towarzysza z grupy.	cel puţin un însoţitor din grup.
 Co się dzieje?! Morze się wzburzyło... Czyżby	Ce se întâmplă?! Marea s-a agitat... Oare
 Codzienna misja Świat Iluzji: Nemere pokonany.	Misiune zilnică Lumea Iluziei: Nemere învins.
@@ -239,11 +259,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	Misiune zilnică Lumea Iluziei:
 Codzienna misja: Świat Iluzji	Misiune zilnică: Lumea Iluziei
 Cor Draconis (zwyczajne, szlachetne), perły,	Cor Draconis (obişnuite, nobile), perle,
 Cos poszlo nie tak.	Ceva n-a mers bine.
+cruellest do.	cei mai cruzi.
+Czar Płatków Śniegu. 	Vraja Fulg de Nea. 
 Czarna Magia	Magie Neagră
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	timpul - de la 10 la 60 de minute. Praful de Şarpe adaugă un minut.
 Czas minął - Alastor wypędza was z Głębi.	Timpul a expirat - Alastor vă alungă din Adâncuri.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	Timpul a expirat! Sung Mahi te aruncă afară din turn.
 Czas minął. Możesz spróbować jeszcze raz.	Timpul a expirat. Poţi încerca încă o dată.
+Czas minął. Wróć do Stajennego.	Timpul a expirat. Întoarce-te la Grăjdar.
 Czas oczekiwania został skrócony.	Timpul de aşteptare a fost scurtat.
 Czas odbioru nagrod juz minal.	Timpul de ridicare a recompenselor a expirat deja.
 czeka Morkhot, władca głębin.	aşteaptă Morkhot, stăpânul adâncurilor.
@@ -280,6 +303,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	Sunteţi gata să înfruntaţi
 Czy jesteście gotowi stanąć przed Nemere (SZC),	Sunteţi gata să înfruntaţi Nemere (TR),
 Czy na pewno chcesz zregenerować wszystkie portale?	Sigur vrei să regenerezi toate portalurile?
 Czy na pewno chcesz zregenerować?	Sigur vrei să regenerezi?
+Czy przyniosles ze soba odpowiednie przedmioty,	Ai adus la tine obiectele potrivite,
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	Îţi mai aminteşti de Peşterile Gnollilor
 Czy znasz legendę o Świątyni Zodiaku?	Cunoşti legenda Templului Zodiacului?
 czyste egzemplarze.	exemplare curate.
@@ -347,10 +371,13 @@ Dopalacz: Wir Miecza	Amplificator: Vârtejul Sabiei
 Dopalacz: Zasadzka	Amplificator: Ambuscada
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	Amplificatorul îl înveţi când ridici orice ripostă la nivelul P.
 dopiero początek. Teraz potrzebuję Klejnotów	doar începutul. Acum am nevoie de Nestematele
+Dopóki działa czar, pokonane potwory dają 	Cât timp vraja e activă, monştrii învinşi dau 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	Cât timp stă în picioare măcar unul, dragonul nu poate fi rănit.
 Doskonały okaz! Dziękuję.	Exemplar perfect! Mulţumesc.
 dostajesz jeden taki Łup za każdą postawioną talię.	primeşti o astfel de Pradă pentru fiecare pachet pus.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	primeşti 1 Dublon, iar când găsim perechea
+dostaniesz magiczną nagrodę. 	vei primi o recompensă magică. 
+dostaniesz nagrodę. Wesołych Świąt! 	vei primi o recompensă. Crăciun Fericit! 
 dostaniesz ode mnie maski! He he! 	vei primi măşti de la mine! He he! 
 Dostarcz apteczkę Zwiadowcy	Du trusa de prim ajutor Cercetaşului
 doszedł na szczyt i obronił statek przed Hydrą.	a ajuns pe vârf şi a apărat nava de Hidră.
@@ -391,6 +418,8 @@ Dziekuje! Oto twoje szkatulki.	Mulţumesc! Iată cutiuţele tale.
 Dziekuje, ze mnie tu odprowadziles.	Mulţumesc că m-ai însoţit până aici.
 Dziesieciu graczy z najwieksza suma punktow	Cei zece jucători cu cea mai mare sumă de puncte
 Dziesięciu graczy z najwyższym łącznym wynikiem	Cei zece jucători cu cel mai mare scor total
+Dzisiaj już dostałeś ode mnie Grzaniec.	Azi ai primit deja un Vin Fiert de la mine.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Azi ai schimbat deja 5 baghete. Revino mai târziu. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	Datorită puterii mele vei intra în Temniţele Trezirii.
 Dzięki temu skróci się czas oczekiwania. Wybierz	Astfel se scurtează timpul de aşteptare. Alege
 Dzięki tobie moje badania są ukończone.	Datorită ţie cercetările mele sunt gata.
@@ -435,6 +464,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	Et
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	Etapa 2: distruge piatra metin corectă! Ai o singură şansă.
 Etap ukończony - przejdź przez portal	Etapă terminată - treci prin portal
 Event jeszcze trwa - nagrody za ranking	Evenimentul încă durează - recompensele pentru clasament
+Event Płatków Śniegu - co to jest? 	Eveniment Fulg de Nea - ce este? 
+Event się skończył, ale wymiany są jeszcze	Evenimentul s-a terminat, dar schimburile sunt încă
+Event się skończył. 	Evenimentul s-a terminat. 
+Event teraz nie trwa. 	Evenimentul nu are loc acum. 
+Event właśnie trwa. Wesołych Świąt! 	Evenimentul are loc chiar acum. Crăciun Fericit! 
 eventu odbiera tu po jego końcu (przez 7 dni):	evenimentului se ridică aici după încheierea lui (timp de 7 zile):
 Ewolucja zawsze się udaje i daje +1 poziom,	Evoluţia reuşeşte mereu şi dă +1 nivel,
 Fabuła	Poveste
@@ -445,6 +479,7 @@ Gardziel Am-heha	Gâtlejul lui Am-heh
 Gaya biorę sam z twojego licznika Gaya.	Gaya iau singur din contorul tău de Gaya.
 Gaya biorę z twojego licznika Gaya.	Gaya iau din contorul tău de Gaya.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	Gaya iau din contorul tău de Gaya. Dă click pe reţetă,
+gałązek dostaniesz Śnieżną Czarodziejską 	crenguţe primeşti o Baghetă Fulg de Nea 
 gdy się nie uda, hełm i materiały przepadają.	dacă eşuează, coiful şi materialele se pierd.
 gdy skończę.	când termin.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	Când nava porneşte, nu mai e cale de întoarcere - Hidra
@@ -492,6 +527,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	Peştera Exilului 2
 Grota Wygnańców 2 (zablokowane)	Peştera Exilului 2 (blocată)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	Peştera Exilului 2 e accesibilă doar din Peştera Exilului.
 Grrr, to nie jest kryształ Metin, lecz kawałek	Grrr, acesta nu e un cristal Metin, ci o bucată
+Grzaniec dostaną postaci od %d poziomu.	Vin Fiert primesc caracterele de la nivelul %d.
+Grzańce daję ci sam raz na 24 godziny, a	Vinul Fiert ţi-l dau chiar eu o dată la 24 de ore,
 Głębie (silny)	Adâncurile (greu)
 Głębie (słaby)	Adâncurile (uşor)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	Adâncurile nu vă primesc acum. Încearcă puţin mai târziu.
@@ -508,8 +545,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	Hei! Ştiu că am fost transformat
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	Hei, tu! Da, tu! Arăţi a cineva care ştie
 hełm 120. poziomu dla każdej klasy. Połóż materiały	coif de nivel 120 pentru fiecare clasă. Pune materialele
 Hełmy na 100 poziom	Coifuri de nivel 100
+High Risk	Risc Ridicat
+High Risk: others who chose it may kill you, anywhere,	Risc Ridicat: ceilalţi care l-au ales te pot ucide, oriunde,
 Hmm... Nie mam maski, która pasowałaby	Hmm... Nu am nicio mască potrivită
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	Hmmm, feriga asta e din păcate deteriorată. Nu are
+Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho! În timpul Evenimentului Fulg de Nea
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, ai strâns destule Şosete. Hmm,
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	Hwacha nu e încă gata (e nevoie de Săgeţi de Foc).
 Hydra pokonana! Statek może teraz dopłynąć do	Hidra a fost învinsă! Nava poate acum să ajungă la
 i 400 000 Yang. Szansa zależy od plusa butów:	şi 400 000 Yang. Şansa depinde de plusul pantofilor:
@@ -523,6 +564,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	şi materialele - toate re�
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	şi poate funcţiona greşit. Îl porneşte proprietarul
 i Podziemnych Lodowych Golemów w Grocie.	şi Golemii de Gheaţă Subterani din Peşteră.
 i Starożytna Dżungla (wiatr). Odporność	şi Jungla Străveche (vânt). Rezistenţa
+i stały bonus konia: +5% Silny p. Potworom,	şi bonus permanent de cal: +5% Puternic vs. Monştri,
 i te dodane. Im wyższy poziom szaty, tym większa	şi cele adăugate. Cu cât nivelul costumului e mai mare, cu atât
 i wrócić do Portu Nowego Kontynentu?	şi să te întorci în Portul Noului Continent?
 i Zaczarowanego Lasu (wiatr) oraz lochy:	şi Pădurea Fermecată (vânt), plus temniţele:
@@ -544,6 +586,7 @@ innym... Czegoś takiego na pewno jeszcze nie	altora... Ceva de genul ăsta sigu
 Inteligencja %d.	Inteligenţă %d.
 Inteligencja - trucizna, ogień i krwawienie	Inteligenţă - otravă, foc şi sângerare
 Inteligencja Sung Ma	Inteligenţa Sung Ma
+it back.	înapoi.
 ja wyrzucasz. Trzy karty o tej samej liczbie	o arunci. Trei cărţi cu acelaşi număr
 Jak grac w Okey?	Cum se joacă Okey?
 Jak ma sie nazywac?	Cum să se numească?
@@ -616,6 +659,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	Dacă expediţia încă 
 Jotun Thrym (PB) przybył do Erebu!	Jotun Thrym (RX) a sosit în Erebu!
 Jotun Thrym (SZC) przybył do Erebu!	Jotun Thrym (TR) a sosit în Erebu!
 Jotun Thrym przybył do Erebu!	Jotun Thrym a sosit în Erebu!
+Juki: odblokowano kolejny rząd.	Juki: s-a deblocat un nou rând.
 Juz mam to blogoslawienstwo.	Am deja această binecuvântare.
 ją pokonali.	au învins-o.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	Pietre îţi creez un Talisman Misterios. În fereastra de creare
@@ -637,6 +681,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	Piatra Met
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	Piatra Metin din Yohara cere Nivelul 1 de Campion.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	piatră de trezire şi 2 500 000 Yang. Piatra decide
 Kamień użyty na złej steli się rozpadnie.	Piatra folosită pe o stelă greşită se va sfărâma.
+Karta Wedkarska	Permis de pescuit
+Karte Wedkarska sprzedaje od 30 poziomu.	Permisul de pescuit se vinde de la nivelul 30.
 karty Okey. 24 karty tworza zestaw kart.	cărţi Okey. 24 de cărţi formează un set de cărţi.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	Catacomba Diavolului: Vei ieşi din temniţă într-o secundă.
 Każda klasa i droga ma swój dopalacz - twój to:	Fiecare clasă şi cale are amplificatorul ei - al tău e:
@@ -645,6 +691,7 @@ Każde pełne 10% Siły daje też +1% do	Fiecare 10% întreg de Putere dă şi +
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	În fiecare zi se deschid mereu două temple[ENTER]diferite.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	Toţi trebuie să aibă nivelul %d, Champion 4 şi să fie în breaslă de 24 de ore. Nu îndeplinesc:
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	Fiecare războinic poate alege o recompensă la Cufărul Dragonului de Aur - aveţi un minut pentru asta.
+kieszenie na mikstury - im wyżej go	buzunare pentru poţiuni - cu cât îl
 Klejnoty dla Seona-Pyeonga	Nestemate pentru Seon-Pyeong
 Klejnoty Zawiści wypadają z Podziemnych Lod.	Bijuteriile Rea Voinţă cad de la Golemii de Gheaţă
 Klejnoty Zawiści zdradziły mi wiele, ale to	Bijuteriile Rea Voinţă mi-au dezvăluit multe, dar asta
@@ -762,6 +809,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	Bârlogul Dragonului: trece
 Leże Smoka: przejście się otwiera...	Bârlogul Dragonului: trecerea se deschide...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	numeroase lupte. Găseşte Suveranul En-Tai (TR) şi
 Liczy się łączna liczba punktów ze wszystkich gier	Contează suma punctelor din toate jocurile
+Limit odnowi się za %d godz. %d min.	Limita se resetează peste %d h %d min.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	Temniţa nu vă primeşte acum. Încearcă puţin mai târziu.
 Loch Pająków 1 (Kuahklo Dong)	Temniţa Păianjenilor 1 (Kuahklo Dong)
 Lochy Przebudzenia	Temniţele Trezirii
@@ -800,8 +848,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	Ai Medicamentul. Du-l la: Chaegi
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	Ai Medicamentul. Du-l la: Negustorul de Arme (Dongan).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	Ai Medicamentul. Du-l la: Negustorul de Armuri (Dongan).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	Ai Medicamentul. Du-l la: Uriel (Dongan).
+Masz za mało miejsca w ekwipunku. 	Nu este destul loc în inventar. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	Ai prea puţine puncte de rang - rangul ar scădea sub zero.
 Masz za mało Yang.	Ai prea puţin Yang.
+Masz za mało śnieżek lub gałązek bałwana. 	Nu ai destui Bulgări sau Crenguţe Om de Zăpadă. 
 Masz za niski poziom.	Ai nivelul prea mic.
 materialy, Yang i szanse (najedz na przedmiot).	materiale, Yang şi şanse (treci cu mouse-ul peste obiect).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	Materiale, Yang şi şanse - în fereastră (treci cu mouse-ul peste obiect).
@@ -868,6 +918,7 @@ mozesz wybrac od razu.	poţi alege imediat.
 Mozesz zabrac w droge stalego towarzysza: postac,	Poţi lua la drum un însoţitor permanent: un personaj,
 Może później	Poate mai târziu
 może się nie udać.	s-ar putea să nu reuşească.
+możesz ode mnie dostać Czar Płatków Śniegu.	poţi primi de la mine Vraja Fulg de Nea.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	Poţi intra singur sau cu grupul; boţii din grup intră fără bilet.
 możesz znaleźć Kartę Maski Dyni. 	poţi găsi un Tichet Jack O`Lantern. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	Poţi avea doar o ripostă. Pergamentul Deştept
@@ -884,6 +935,7 @@ mu apteczkę.	trusa de prim ajutor.
 musi najpierw osiągnąć stopień G1 (księgami).	trebuie mai întâi să atingă nivelul G1 (cu cărţi).
 Musisz dalej szukać.	Trebuie să cauţi mai departe.
 Musisz jeszcze trochę potrenować! Wróć, gdy	Mai trebuie să te antrenezi puţin! Revino când
+Musisz mieć %d poziom, aby otrzymać 	Trebuie să ai nivelul %d ca să primeşti 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	Trebuie să încarci cel puţin 12 Animosfere ca să[ENTER]intri.
 Mój przyjaciel Chaegirab bada teraz nowy	Prietenul meu Chaegirab studiază acum un nou
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	Se spune că Dragonul de Fier a ridicat templul[ENTER]dintr-o singură suflare de foc în onoarea celor 12[ENTER]gardieni ai Zodiacului. Pe curajoşii care se întorc[ENTER]din camerele sfinte ale gardienilor îi aşteaptă[ENTER]gloria, onoarea şi bogăţii nemăsurate.
@@ -903,6 +955,7 @@ Na nagrodę jest jeszcze za wcześnie.	E încă prea devreme pentru recompensă.
 na niej już żadnych zarodników. Przynieś mi inną.	pe ea nu mai sunt spori. Adu-mi alta.
 na nowym kontynencie.	pe noul continent.
 Na pewno poddać wyprawę?	Sigur renunţi la expediţie?
+na pewno te właściwe! Wesołych Świąt! 	sigur cele potrivite! Crăciun Fericit! 
 Na pewno? Towarzysz odejdzie, a jego postac	Sigur? Însoţitorul va pleca, iar personajul lui
 Na pokład!	La bord!
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	la nivelul 10, 20, 30, 40, 50, 60 şi 70 - mereu
@@ -937,6 +990,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	Recompensă: 5 825 000 EXP şi 5 Tra
 Nagroda: 7 766 000 PD i 10 Wód Young.	Recompensă: 7 766 000 EXP şi 10 Apă Young.
 Nagroda: 7 766 000 PD.	Recompensă: 7 766 000 EXP.
 Nagroda: 776 600 PD.	Recompensă: 776 600 EXP.
+Nagroda: Czarny Rumak (30 poziom)	Recompensă: Armăsar Negru (nivel 30)
 Nagroda: Książka Przebudzenia. Misję można	Recompensă: Volum Redux. Misiunea se poate
 Nagrody dla najlepszych	Recompense pentru cei mai buni
 Nagrody w Łupach Królewskich	Recompense în Prada Regelui
@@ -990,6 +1044,7 @@ Nemere: Klucz Mrozu otworzył przejście.	Nemere: Cheia Gerului a deschis trecer
 Nemere: Lodowy Klucz otworzył przejście.	Nemere: Cheia de Gheaţă a deschis trecerea.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	Nemere: Vorbeşte cu Leul de Piatră ca să începi expediţia.
 Nic	Nimic
+Nic, dziękuję 	Nimic, mulţumesc 
 Nie atakuje pierwszy	Nu atacă primul
 nie bedzie mi szkodzic.	nu-mi va face rău.
 Nie będziesz żałować, że zostałem przez ciebie	Nu vei regreta că am fost
@@ -1061,6 +1116,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	periculos. Dacă eşt
 Niebieskie Pudło Zodiaku	Cutie Albastră Zodiac
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	Lasă-l pe %s să-ţi explice cum se creează o prismă[ENTER]a reînvierii.
 Niech moje błogosławieństwo ci w tym pomoże.	Fie ca binecuvântarea mea să te ajute.
+niech no zobaczę. Fuj, co za zapach! Ale to	ia să văd. Pfui, ce miros! Dar acestea sunt
 niedopracowana. Tak to już bywa z alchemią.	imperfectă. Aşa se întâmplă cu alchimia.
 Niedziela (WSZYSTKIE)	Duminică (TOATE)
 niego wrócić?	să te întorci la el?
@@ -1089,6 +1145,8 @@ Niszczyciele En-Tai noszą Rosę En-Tai - z niej	Distrugătorii En-Tai poartă R
 Niszczycieli En-Tai.	Distrugătorilor En-Tai.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	ea mecanismul ascuns al Stelei din Isfet (RX). Roata o poartă demonii.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	ea mecanismul ascuns al Stelei din Isfet (TR). Roata o poartă demonii.
+No Risk	Fără Risc
+No Risk: the ordinary rules.	Fără Risc: regulile obişnuite.
 Nowa wyprawa	Expediţie nouă
 Nowego Kontynentu.	Noului Continent.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	Coiful nou e +0, bonusurile şi pietrele celui vechi se pierd.
@@ -1169,6 +1227,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	Vino la mine mâine, după ce dis
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	Ciobul se sfărâmă - Capul Şarpelui nici nu se clinteşte.
 Odłamek Smoczego Kamienia?!	Ciob Piatra Dragon?!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	ciob îmi mai trebuie 10 cenuşi. Adună-le
+Odłamki Energii wydobywa Alchemik	Cioburile de Energie le extrage Alchimistul
 Ogień i wiatr (mapa 2)	Foc şi vânt (harta 2)
 Ognia	Focului
 Ognioszczyt	VârfArs
@@ -1183,6 +1242,7 @@ Opusc Swiatynie	Părăseşte Templul
 Opuszczona Twierdza	Fortăreaţa Părăsită
 Opuść Leże Smoka	Părăseşte Bârlogul Dragonului
 Opuść Schronienie	Părăseşte Refugiul
+oraz zbroje w legendarny, potezniejszy ekwipunek.	şi armurile în echipament legendar, mai puternic.
 Ornament i drugi Talizman +0 tego	Obiect de Bijuterie şi al doilea Talisman +0 al aceluiaşi
 osiągniesz co najmniej poziom 35.	atingi cel puţin nivelul 35.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	Ultimul Metin a căzut - Beran-Setaou (RX) şi-a pierdut scutul!
@@ -1201,6 +1261,7 @@ Otrzymujesz kwiaty żywiołu: %d	Primeşti flori elementale: %d
 Otrzymujesz niebieskie pudła Zodiaku: %d	Primeşti cutii albastre Zodiac: %d
 Otrzymujesz Złotą Księgę Konia!	Primeşti Cartea Cal de Aur!
 Otrzymujesz: %dx Złote Trofeum Yutnori	Primeşti: %dx Trofeu Yut Nori Aur
+otwarte. 	deschise. 
 Otworz okno ulepszania	Deschide fereastra de îmbunătăţire
 Otworz okno wytwarzania	Deschide fereastra de fabricare
 Otworz skrzynie	Deschide cuferele
@@ -1218,6 +1279,7 @@ Otwórz przejście	Deschide trecerea
 Otwórz przejście do Lodowej Krainy	Deschide trecerea spre Ţinutul de Gheaţă
 Otwórz sklep	Deschide magazinul
 ożyły - wojownicy En-Tai napadają na strażników lasu.	au prins viaţă - războinicii En-Tai atacă gardienii pădurii.
+palców. Na zdrowie! Wesołych Świąt! 	vârful degetelor. Noroc! Crăciun Fericit! 
 Panel wypraw pokaże ci ranking każdego lochu.	Panoul expediţiilor îţi arată clasamentul fiecărei temniţe.
 Pasza dla konia	Furaj pentru cal
 Pasza dla konia: 30/30 - wróć do Stajennego.	Furaj pentru cal: 30/30 - întoarce-te la Grăjdar.
@@ -1263,6 +1325,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	câte unul. Cad de la Oamenii de G
 po jednym. Wypadają z Łuczników i Komendantów	câte unul. Cad de la Arcaşii şi Comandanţii
 po prostu mój kostium. Jestem nieco rozkojarzony,	pur şi simplu costumul meu. Sunt cam distrat,
 po prostu przeciagnac na mnie.	pur şi simplu să-l tragi pe mine.
+pobliżu, z twojego przedziału poziomu. Pokonany	monştri din apropiere, de nivelul tău. Omul de
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	Aşteaptă puţin după comerţ sau o discuţie şi încearcă din nou.
 Poczekaj chwilę po handlu lub rozmowie.	Aşteaptă puţin după comerţ sau o discuţie.
 Poczekaj tu na niego - zabierze całą drużynę.	Aşteaptă-l aici - va lua tot grupul.
@@ -1336,6 +1399,7 @@ ponownie 2 godziny po zakończeniu.	din nou la 2 ore după terminare.
 ponownie jutro.	din nou mâine.
 Popioły	Cenuşă
 Popiół: %d / 10	Cenuşă: %d / 10
+Poproszę Grzaniec 	Un Vin Fiert, te rog 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	Peştele de experienţă anterior nu mai acţionează - l-a înlocuit unul mai bun.
 Poprzednia strona	Pagina anterioară
 poprzedniej próbki. Wróć do mnie trochę później!	mostra anterioară. Întoarce-te la mine puţin mai târziu!
@@ -1362,6 +1426,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	Necesar: piesă (lucr.), 10
 potrzebny 75. poziom	e nevoie de nivelul 75
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	are nevoie de Ceas de Buzunar de la Negustor Iluzii.
 Potrzebujesz %d poziomu i Championa 4.	Ai nevoie de nivelul %d şi Campion 4.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	Ai nevoie de 15 Baghete Fulg
 Potrzebujesz 300 PE.	Ai nevoie de 300 PM.
 potrzebujesz przedmiotu:	ai nevoie de obiectul:
 Potrzebujesz Przepustki.	Ai nevoie de Permis de Trecere.
@@ -1386,8 +1451,10 @@ Powodzenia!	Mult noroc!
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	Îţi pierzi încet puterile, nu? Nu munci aşa de greu,
 powtarzać co 24 godziny.	repeta la fiecare 24 de ore.
 Poziom	Nivel
+poziom 30 - Czarny Rumak	nivel 30 - Armăsar Negru
 Poziom Czempiona	Nivel de Campion
 Poziom Czempiona: %d, doświadczenie %d / %d.	Nivel de Campion: %d, experienţă %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	Nivelul breslei tale: %d. Nivel necesar: %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	nivelul): 10 Piele Normală, 5 planuri, 5 Şnur
 Pozniej	Mai târziu
 pozwala zapomnieć ją i wybrać nową.	îţi permite s-o uiţi şi să alegi una nouă.
@@ -1402,8 +1469,10 @@ proba zaliczona	încercare reuşită
 Projekty Zestawu i odłamki I wypadają w Królestwie	Ornamentele de Set şi cioburile I cad în Tărâmul
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	Radiant - 20x Piatră Epică Haos şi 10 000 000 Yang.
 Prosta - 10x Agat i 5 000 000 Yang,	Simplu - 10x Agate şi 5 000 000 Yang,
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Poftim, 6 Vinuri Fierte. Dă-mi-le înapoi
 Proszę, oto ona. Załóż ją w oknie kostiumów -	Poftim, iat-o. Pune-o în fereastra de costume -
 Proszę, oto twój Kryształ Energii. Pamiętaj	Poftim, iată-ţi Cristalul de Energie. Ţine minte
+Proszę, to dla ciebie. Wesołych Świąt! 	Poftim, asta e pentru tine. Crăciun Fericit! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	Poftim. Fie ca adâncurile să-ţi fie îndurătoare.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	duce portalul Gardianului En-Tai din Templul Ochao.
 prowadzić badania. Pracuję nad czymś zupełnie	să-mi fac cercetările. Lucrez la ceva complet
@@ -1463,6 +1532,9 @@ Przynieś mi 10 fragmentów duszy światła.	Adu-mi 10 fragmente de Spirit Lumin
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	Adu-mi 10 Bijuterie Rea Voinţă. Adu-le
 Przynieś mi 10 popiołów z potworów w Dongan,	Adu-mi 10 cenuşi de la monştrii din Dongan,
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	Adu-mi 20 Bijuterie Înţelepciune, câte una.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	Adu-mi 5 Şosete sau 6 Vinuri Fierte.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Adu-mi 6 Vinuri Fierte sau 5 Şosete şi
+Przynieś mi co najmniej 5 Skarpetek, a	Adu-mi cel puţin 5 Şosete şi
 przynieś mi jego szlachetne drewno.	adu-mi cheresteaua lui fină.
 Przynieś mi jeszcze %d szt.	Adu-mi încă %d buc.
 Przynieś mi kryształy Metin - małe odłamki	Adu-mi cristale Metin - mici cioburi
@@ -1472,12 +1544,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	Du-i lui Seon-Pyeong 20 Bijut
 Przywolaj do mnie	Cheamă-l la mine
 Przywołaj konia, aby go nakarmić.	Cheamă calul ca să-l hrăneşti.
 Przywołaj konia, aby go szkolić.	Cheamă calul ca să-l antrenezi.
+Przywołaj konia, aby odebrać nagrodę.	Cheamă calul pentru a primi recompensa.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	Liderul Gărzii Pădurii (RX) te va duce acolo.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	Liderul Gărzii Pădurii (RX) vă va duce în Erebu.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	Liderul Gărzii Pădurii (TR) te va duce acolo.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	Liderul Gărzii Pădurii (TR) vă va duce în Erebu.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	Fin, 5 Medalia Onoarei (armură) sau 5 Oţel (coif),
 Próba Czarnego Rumaka	Proba Armăsarului Negru
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	Încercarea Armăsarului Negru a fost trecută! Întoarce-te la Grăjdar.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	Încercarea Armăsarului Negru: timpul a expirat. Încearcă din nou la Grăjdar.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	Încercare: învinge 50 de Arcaşi Setaou în 30 de minute (Peştera Exilaţilor).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	Proba Armăsarului Negru nu mai există - vorbeşte cu mine despre dezvoltarea calului.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	Curentul te va duce acolo unde luptă grupul tău.
 Punkty jednej statystyki odda Nowa Wola.	Punctele unei statistici le dă înapoi Voinţă Nouă.
@@ -1490,9 +1566,11 @@ Płaskowyż Iluzji	Platoul Iluziei
 Płaskowyż Iluzji otwiera się przed wojownikami od	Platoul Iluziei se deschide în faţa războinicilor de la
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	Platoul Forţei Primare: PV-ul tău va scădea continuu. Medalie Forţă Primară te protejează 10 minute.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	Platoul Forţei Primare: foloseşte Inel Forţă
+Płomienia znajdziesz w skrzyniach	Flăcării le vei găsi în cufere
 Płyń do portu	Navighează spre port
 Płyń na Przylądek	Navighează spre Promontoriu
 Raczej nie	Mai degrabă nu
+Ranking	Clasament
 Ranking lochów	Clasamentul temniţelor
 Ranking nie jest jeszcze zamknięty.	Clasamentul nu e încă închis.
 Ranking Okey	Clasament Okey
@@ -1508,6 +1586,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	Razador: Vorbeş
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	Razador: Toate sigiliile sunt rupte. Întoarce-te la statuia lui Am-heh ca să trezeşti defileul.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	Razador: Defileul Am-heh se trezeşte! Imediat staţi faţă în faţă cu Razador.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	Razador: Sarcină îndeplinită. Întoarce-te la statuia lui Am-heh pentru următoarea.
+Razadora i Nemere.	lui Razador şi Nemere.
 Regeneracja PE +30%	Regenerare PM +30%
 Regeneracja PE -30%	Regenerare PM -30%
 Regeneracja PŻ +30%	Regenerare PV +30%
@@ -1527,6 +1606,7 @@ Riposta: Strzelający Smok	Ripostă: Dragonul Zburător
 Riposta: Uderzenie Palcem	Ripostă: Lovitura cu Degetul
 Riposta: Wir Miecza	Ripostă: Vârtejul Sabiei
 Riposta: Zasadzka	Ripostă: Ambuscada
+Risk mode	Mod Risc
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	Fac sucuri, cărţi de Expert, Medicament Iluzii şi Costum Aura.
 Robie soki, wody i rosy.	Fac sucuri, ape şi rouă.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	Fac sucuri, ape, curele şi Rune de Forjare (din două rune - o rună cu o stea mai sus).
@@ -1534,6 +1614,7 @@ Rosy En-Tai	Rouă En-Tai
 Rosy En-Tai (PB)	Rouă En-Tai (RX)
 Rosy En-Tai (SZC)	Rouă En-Tai (TR)
 Rozpocznij obronę masztu	Începe apărarea catargului
+Rozpocznij próbę 	Începe încercarea 
 Rozpocznij walkę!	Începe lupta!
 Rozpocznij wyprawę na Nemere	Începe expediţia spre Nemere
 Rozpocznij zadanie	Începe sarcina
@@ -1578,7 +1659,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	Ruinele Scorpi
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	Runele aurei ridică nivelul costumului: Rună Aura de Gheaţă
 Ruszajmy w droge!	La drum!
 Rycerski	Cavaleresc
+Różdżek. 	de Nea. 
+Różdżka zamienia w bałwany do 8 potworów w	Bagheta transformă în oameni de zăpadă până la 8
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	Baghetele din pietrele Metin. Atinge dovleacul cu bagheta,
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Baghete din schimburi în 24 de ore: %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	- cel mult 5 în 24 de ore. 
 rękawic Sung Ma.	mănuşilor Sung Ma.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	mănuşi fără îmbunătăţiri... dar nu văd la tine
 Sala tronowa Nemere	Sala tronului lui Nemere
@@ -1621,6 +1706,7 @@ Siły żywiołowe	Forţe elementale
 Skarb Królowej Meley należy do tych, którzy	Comoara Reginei Meley le aparţine celor care
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	Comoară deschisă! Fiecare membru al breslei prezent în Criptă
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	Vistieria breslei trebuie să aibă cel puţin 500 000 Yang.
+Skarpetki zostawiają potwory. 	iar Şosetele le lasă monştrii. 
 Sklep	Magazin
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	Piaţa Gaya o deschizi la Statuia Războinicului din Portul Noului Continent.
 Skrytobojca (sztylety)	Asasin (pumnale)
@@ -1643,11 +1729,13 @@ Spirala Czasu (20%)	Spirală Timp (20%)
 Spirala Czasu (30%)	Spirală Timp (30%)
 Spirala Czasu może skrócić czas oczekiwania.	Spirală Timp poate scurta timpul de aşteptare.
 Spróbuj ponownie później.	Încearcă din nou mai târziu.
+Spróbuj za chwilę. 	Încearcă din nou peste puţin timp. 
 Spytaj go o nią w pierwszej wiosce.	Întreabă-l despre ea în primul sat.
 Srebrna skrzynia (300 - 399 punktow)	Cufăr de argint (300 - 399 de puncte)
 Srebrne Trofeum Yutnori	Trofeu Yut Nori Argint
 Stajenny	Grăjdar
 Stajenny - pasza dla konia	Grăjdar - furaj pentru cal
+Stajenny - Próba Czarnego Rumaka	Grăjdar - Încercarea Armăsarului Negru
 Stajenny - rozwój konia	Grăjdar - dezvoltarea calului
 Stajenny - szkolenie konia	Grăjdar - antrenarea calului
 Stajenny - umiejętności konia	Grăjdar - abilităţile calului
@@ -1796,12 +1884,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	Talismanul elementului dă Putere
 Talizmany wypadają z bossów swojego	Talismanele cad de la boşii elementului
 Tamta wyprawa już się skończyła.	Expediţia aceea s-a terminat deja.
 Tarcza Eteru	Scutul Eterului
+Tego nie wymienisz już w tym evencie. 	Nu mai poţi schimba asta în acest eveniment. 
 Tego przedmiotu może użyć tylko Czempion.	Doar un Campion poate folosi acest obiect.
 Tego przedmiotu teraz nie przekuje.	Acest obiect nu-l pot reforja acum.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	Această hartă nu e în poziţiile salvate (temniţele, evenimentele şi hărţile speciale sunt excluse).
 Tej umiejętności nie możesz się nauczyć.	Nu poţi învăţa această abilitate.
 Tej umiejętności nie można się nauczyć.	Această abilitate nu poate fi învăţată.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	Teleportarea a eşuat - pergamentul s-a întors în inventar.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	Teleportarea necesită în inventar un Pergament de întoarcere necompletat (ItemShop).
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	Teleportarea necesită în inventar Pergamentul Oraşului nefolosit.
 Teleportacja: %s (zużyto 1 zwój).	Teleportare: %s (s-a folosit 1 pergament).
 Teleportuj do portu	Teleportează în port
@@ -1812,9 +1902,14 @@ Ten list zostaje: to menu twojego towarzysza.	Această scrisoare rămâne: e men
 Ten loch został już ukończony.	Această temniţă a fost deja terminată.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	Acest inel se odihneşte - foloseşte altul, pregătit.
 Ten pierścień upuściła Hydra, konając.	Acest inel l-a scăpat Hidra, murind.
+Ten pyszny napój rozgrzeje cię aż po czubki	Această băutură gustoasă te va încălzi până în
 Ten slot już kupiono - poczekaj na nową ofertę.	Acest slot a fost deja cumpărat - aşteaptă o ofertă nouă.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	Acest tratament costă %d Yang. Plăteşti?
 Teraz nie ma nagród do odebrania.	Acum nu sunt recompense de ridicat.
+That is a choice for grown men and women. Come back	E o alegere pentru oameni maturi. Întoarce-te
+The ordinary rules, then. Come back if you change	Atunci, regulile obişnuite. Întoarce-te dacă îţi
+Then you are free game to the others who chose it,	Atunci eşti pradă liberă pentru ceilalţi care l-au ales,
+Those who did not choose it cannot touch you -- and you	Cei care nu l-au ales nu te pot atinge - iar tu
 To był zły klucz. Znajdź właściwy!	A fost cheia greşită. Găseşte-o pe cea corectă!
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	Druizii En-Tai sunt în spatele acestui lucru. Ia-le trusa de prim ajutor.
 To dziwna kreatura jest wszystkiemu winna - Druid	O creatură ciudată e de vină pentru toate - Druidul
@@ -1879,10 +1974,13 @@ Twój bonus potrwa jeszcze: %s	Bonusul tău mai durează: %s
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	Spiritul tău trebuie să se mai odihnească după ultimul antrenament.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	Calul tău e gata pentru proba de avansare. Vorbeşte cu mine despre avansarea calului.
 Twój koń jest już przywołany.	Calul tău e deja chemat.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	Calul tău poate deveni Armăsar Negru - cel mai rapid cal din regat.
+Twój koń nie jest gotów do awansu.	Calul tău nu este pregătit pentru promovare.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	Calul tău nu are loc liber (de la nivelul 21 unul, de la 31 două). Grăjdarul te ajută să uiţi.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	Calul tău nu cunoaşte nicio abilitate. Citeşte o carte de abilitate de călărie (de la nivelul 21 al calului una, de la 31 două).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	Calul tău e mort - îl reînvie Iarba Vieţii.
 Twój koń osiągnął najwyższy, 40 poziom.	Calul tău a atins nivelul maxim, 40.
+Twój koń stał się Czarnym Rumakiem!	Calul tău a devenit Armăsar Negru!
 Twój koń wrócił do życia. Przywołaj go ponownie.	Calul tău a revenit la viaţă. Cheamă-l din nou.
 Twój koń zapomniał tę umiejętność.	Calul tău a uitat această abilitate.
 Twój koń zna już tę umiejętność.	Calul tău cunoaşte deja această abilitate.
@@ -1929,9 +2027,11 @@ Udało się! Weź tę duszę.	A reuşit! Ia acest suflet.
 Ulepsz rękawice	Îmbunătăţeşte mănuşile
 Ulepsz wędkę za darmo	Îmbunătăţeşte undiţa gratis
 ulepsza je do +200: 10 Kwiatów Żywiołu,	o îmbunătăţeşte la +200: 10 Floare elementală,
+ulepszacze oraz wystarczajaca ilosc Yang?	îmbunătăţitorii şi suficienţi Yang?
 Ulepszenie przedmiotu usuwa transmutację.	Îmbunătăţirea obiectului înlătură transmutaţia.
 ulepszona: SIŁA, ODP, WIT lub INT.	îmbunătăţită: STR, RES, VIT sau INT.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	Le îmbunătăţeşti în fereastra de dezvoltare a calului (1000 Gaya şi 20 000 000 Yang pe nivel). Uitarea e gratuită.
+ulepszysz u Kowala, tym więcej kieszeni.	îmbunătăţeşti mai sus la Fierar, cu atât mai multe buzunare.
 Umiejętności konia	Abilităţile calului
 Umiejętności konne zna dopiero koń od 21 poziomu.	Abilităţi de călărie cunoaşte doar calul de la nivelul 21.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	abilităţi a adversarului. Poţi cunoaşte doar o ripostă -
@@ -2030,6 +2130,7 @@ Wejść do Krypty Balathora?	Intri în Cripta lui Balathor?
 wejść do środka?	să intri înăuntru?
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	Se poate intra doar în grup: statuia îi mută[ENTER]pe toţi membrii care sunt pe acest nivel.
 wezwany! Chętnie zaoferuję ci swoje usługi.	chemat! Îţi ofer cu plăcere serviciile mele.
+when you have reached level 15.	când ajungi la nivelul 15.
 Wiatru	Vântului
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	Vântului - vânt, Plantă Pământ - pământ,
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	Vântului. Vă pot deschide drumul - unul mai slab sau
@@ -2059,6 +2160,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	Turnul 
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	Turnul lui Sung Mahi: această urcare s-a terminat deja.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	Turnul lui Sung Mahi: animalele de călărie nu intră în turn.
 WIT	VIT
+Witaj! Potrafie przekuc na wyzsze poziomy bron	Salut! Pot transforma armele
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	Salut, călătorule! Din papuci buni ştiu să cos
 Witaj, wojowniku! Z dobrze ulepszonej broni	Salut, războinicule! Din arma bine îmbunătăţită
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	Salut. Din câte văd, cu primul nivel n-ai avut[ENTER]probleme.
@@ -2067,6 +2169,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	Salut! Bine că eşti aici.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	Salut! Am un cadou pentru tine, dar mai întâi trebuie să[ENTER]te rog ceva. În Templul Zodiacului[ENTER]puterea energiei întunecate a crescut brusc. Din[ENTER]fericire, poate fi absorbită cu ajutorul[ENTER]Animosferelor. Mergi la templu şi foloseşte 24[ENTER]Animosfere ca să scazi din nou nivelul energiei.[ENTER]Atenţie: nu poţi termina misiunea dacă ai[ENTER]activată Marca Gardienilor.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	aspectului armei, armură şi costum - aspectul armurii sau
+Wlacza je wlasciciel serwera w launcherze	Le activează proprietarul serverului în launcher
 Wojownicy En-Tai	Războinicii En-Tai
 Wojownicy En-Tai (PB)	Războinicii En-Tai (RX)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	Războinicii En-Tai (RX) încă bântuie prin pădure. Învinge
@@ -2103,6 +2206,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	Întoarce-te mâine, când v
 Wróć na 1. poziom Świątyni	Întoarce-te la nivelul 1 al Templului
 Wróć na Przełęcz Yilad	Întoarce-te în Trecătoarea Yilad
 Wróć na Przylądek Smoczego Ognia	Întoarce-te pe Promontoriul Focului Dragonului
+Wróć za %d godz. %d min. 	Revino peste %d h %d min. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	Întoarce-te când ai cel puţin 24 de Animosfere.
 Wróć, gdy osiągniesz 75 poziom.	Întoarce-te când atingi nivelul 75.
 Wróć, gdy osiągniesz najwyższy poziom.	Întoarce-te când atingi nivelul maxim.
@@ -2150,6 +2254,7 @@ wyjdź z lochu.	ieşi din temniţă.
 Wyjdź z wieży	Ieşi din turn
 wyjścia nie ma.	nu există ieşire.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	Îţi voi forja o armă a Dragonului Întunericului (de la nivelul 96):
+wykuję dla ciebie pas. Każdy pas ma	Voi făuri o centură pentru tine. Fiecare centură are
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	Îţi voi forja o armură sau un coif de dragon (de la nivelul 96
 Wylogowanie albo zmiana mapy w trakcie gry	Deconectarea sau schimbarea hărţii în timpul jocului
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	Necesită Nivelul 1 de Campion şi un Tichet Misterios.
@@ -2157,6 +2262,8 @@ Wymagany jest co najmniej 5. poziom postaci.	Ai nevoie de cel puţin nivelul 5.
 Wymagany Poziom Czempiona: 1	Nivel de Campion necesar: 1
 Wymagany poziom postaci: 75	Nivel necesar al personajului: 75
 Wymiana ksiąg umiejętności	Schimb de cărţi de abilităţi
+Wymiana od %d poziomu. 	Schimb de la nivelul %d. 
+Wymiana Śnieżnych Różdżek 	Schimbă Baghete Fulg de Nea 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	Schimbă insignele pe comorile Aurelion, Aventurin[ENTER]şi Comoara Stelară la 'Revendică cutia'.[ENTER]Trage insignele direct pe mine şi[ENTER]îţi voi schimba fiecare 10 insigne de un fel pe[ENTER]o cutie roşie a Zodiacului sau o floare a elementului (insignele[ENTER]Zodiacului şi pe cutia albastră a Zodiacului). Cu[ENTER]florile elementului poţi îmbunătăţi talismanele[ENTER]elementale! Pentru 10 insigne îţi dau o floare.
 Wynagrodzę cię za pomoc.	Te voi răsplăti pentru ajutor.
 Wynik badań 	Rezultatul cercetării 
@@ -2175,10 +2282,12 @@ Wyspowiatr	InsulăVânt
 Wystapil blad (fishing_drop_success).	A apărut o eroare (fishing_drop_success).
 Wystapil blad (kod bledu: fish_no_pool_found)	A apărut o eroare (cod eroare: fish_no_pool_found)
 Wystapil blad (kod: fishing_predict).	A apărut o eroare (cod: fishing_predict).
+Wytwarzanie	Confecţionare
 Wytwarzanie broni	Crearea armelor
 Wytwarzanie Butow	Crearea pantofilor
 Wytwarzanie Ekwipunku	Crearea echipamentului
 Wytwarzanie mikstur	Crearea poţiunilor
+Wytwarzanie pasów	Confecţionare centuri
 Wytwarzanie wężowego ekwipunku	Crearea echipamentului de şarpe
 Wytwarzanie zbroi i hełmów	Crearea armurilor şi coifurilor
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	Grandioasă - 10x Piatră Epică Haos şi 8 000 000 Yang,
@@ -2196,6 +2305,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	Dealul lui Wukong: Această temniţă a fost deja terminată.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	Dealul lui Wukong: Bine aţi venit. În 5 secunde maimuţele vor ataca.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	Dealul lui Wukong: Apărătorul Norilor dispărut revine la locul lui.
+Wziąć udział mogą postaci od %d poziomu.	Pot participa caracterele de la nivelul %d.
 Wzmocnij goblina	Întăreşte goblinul
 wzrosna o 20% (do 225 000).	cresc cu 20% (până la 225 000).
 wzrosnie o 50.	creşte cu 50.
@@ -2220,6 +2330,10 @@ Władcę En-Tai jeszcze raz.	pe Suveranul En-Tai încă o dată.
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	Cheia potrivită! Imediat veţi fi mutaţi la etajul 3.
 Wśród potworów czeka Ignitor. Pokonaj go.	Printre monştri aşteaptă Ignitor. Învinge-l.
 Wśród ziół znaleziono Złote Zioło!	Printre ierburi s-a găsit o Iarbă de Aur!
+You are living in High Risk.	Trăieşti în modul Risc Ridicat.
+You are living in No Risk.	Trăieşti în modul Fără Risc.
+your mind.	schimbi părerea.
+your own empire included, and they pay no price for it.	inclusiv în propriul regat, fără să plătească vreun preţ.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	din 10 Regale - Maiestuoasă (5 000 000 Yang).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	De la nivelul 2 nu mai există întoarcere la nivelul 1.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	Din 20 de Frunzele Vieţii îţi pregătesc Medicament Iluzii -
@@ -2231,8 +2345,10 @@ z Beran-Setaou i Generała Huashin.	de la Beran-Setaou şi Generalul Huashin.
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	Din patru Talismane ale Voinţei (FOR, VIT, REZ, INT)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	Din piesele de creare îţi forjez o armă sau armură de şarpe (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	din oase de tigru şi dragon, Poţiunea Înţelepciunii
+Z kruszców, pereł i Odłamków Energii	Din minereuri, perle şi Cioburi de Energie
 Z kwiatow i ziol zrobie ci soki.	Din flori şi ierburi îţi fac sucuri.
 z potworów w Dongan.	de la monştrii din Dongan.
+z rozebranych przedmiotów, a Kamienie	din obiecte dezmembrate, iar Pietrele
 Z tego miejsca nie mozna sie teleportowac.	Nu te poţi teleporta din acest loc.
 Z tego miejsca nie można się teleportować.	Nu te poţi teleporta din acest loc.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	Cu acest ciob pot rafina Spirit Relicvă
@@ -2248,6 +2364,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	Peste 1 secundă vei
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	Peste 1 secundă vei fi teleportat la Templul Ochao.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	Peste 1 secundă vei fi teleportat pe Muntele Sohan.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	Peste 1 secundă vei fi teleportat în Ţara de Foc.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	Pentru 15 baghete îţi dau un Bambi Fulg de Nea sau
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	Peste 3 minute toţi se întorc în Pădurea Fermecată.
 Za chwile odesle cie z wyspy. Do zobaczenia!	Imediat te trimit de pe insulă. La revedere!
 Za chwilę zaczyna się walka	Lupta începe imediat
@@ -2278,6 +2395,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	În spatele acestei porţi doa
 Za Świątynią Ochao rośnie Starożytna Dżungla.	Dincolo de Templul Ochao creşte Jungla Străveche.
 Zabierz mnie	Ia-mă
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	Ia asta ca recompensă pentru faptele tale. Sper[ENTER]că îţi va fi cu adevărat de folos.
+Zabij 20 potworów w otwartej komnacie.	Omoară 20 de monştri în camera deschisă.
+Zabij 20 potworów.	Omoară 20 de monştri.
 Zabij władcę En-Tai	Ucide Suveranul En-Tai
 zachowują się co najmniej dziwnie.	se poartă cel puţin ciudat.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	Vrăjire şi Întărire Obiect, Pantofii Vântului,
@@ -2349,6 +2468,7 @@ Zamień Kartę Maski Dyni 	Schimbă Cartea Măştii de Dovleac
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	Închide negoţul, magazinul şi depozitul, aşteaptă puţin şi încearcă din nou.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	Închide negoţul, magazinul şi depozitul; aşteaptă puţin.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	Închide negoţul, magazinul, depozitul şi ferestrele de îmbunătăţire, apoi alege din nou.
+Zamknij inne okna (handel, sklep, magazyn). 	Închide alte ferestre (negoţ, magazin, depozit). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	Confuzie! Pentru o clipă nu-ţi controlezi personajul.
 zanieczyszczonych. Przynieś mi tylko całkowicie	contaminate. Adu-mi doar cele complet
 zaniesiesz ją moim braciom.	o vei duce fraţilor mei.
@@ -2363,6 +2483,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	Du acest Spirit al Pământu
 Zanieś Szlachetne Drewno Badaczowi Lasu.	Du Cheresteaua Fină la Cercetătorul Pădurii.
 zanim któryś z nich powstanie na nowo.	înainte ca vreunul dintre ei să se ridice din nou.
 Zanim ruszymy, mozesz mnie poblogoslawic.	Înainte să pornim, mă poţi binecuvânta.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	Poziţiile salvate funcţionează doar cu un Pergament de întoarcere necompletat (ItemShop) în inventar.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	Poziţiile salvate funcţionează doar cu un Pergamentul Oraşului curat în inventar.
 Zapisane pozycje są teraz wyłączone.	Poziţiile salvate sunt acum dezactivate.
 Zapisano pozycję %d: %s.	Poziţia %d salvată: %s.
@@ -2390,6 +2511,7 @@ Zbroja 105 > Cyjanit: to samo co bron 87	Armură 105 > Cianit: la fel ca arma 87
 Zbroja nie lezy juz tam, gdzie byla.	Armura nu mai e acolo unde era.
 Zbroje 66. poziomu ulepszone na +9 przekuje	Armuri de nivel 66 îmbunătăţite la +9 le reforjez
 Zdejmij pieczęcie Kamieniem Pieczęci we właściwej kolejności	Scoate sigiliile cu Piatra Sigiliului în ordinea corectă
+Zdobyłeś Kamień Duchowy Lasu. 	Ai obţinut Piatra Sufletului Spiritului Pădurii. 
 Zdobądź 5 Ros En-Tai od Niszczycieli En-Tai.	Obţine 5 Roua En-Tai de la Distrugătorii En-Tai.
 Zdobądź Kamień Dusz Beran-Setaou: wypada	Obţine Piatra Spiritului lui Beran-Setaou: cade
 Zdobądź Klucz Mrozu z potworów i użyj go.	Obţine Cheia Gerului de la monştri şi foloseşte-o.
@@ -2426,11 +2548,13 @@ Znajdź i pokonaj Szela (SZC), władcę lodu i zimna - trzy z czterech to sobowt
 Znajdź odpowiedni Zagadkowy Klucz	Găseşte Cheia Misterioasă potrivită
 Znajdź prawdziwą.	Găseşte-o pe cea adevărată.
 Znak żywiołu widać przy pasku życia celu.	Semnul elementului se vede lângă bara de viaţă a ţintei.
+Znalazłeś Konar Zelkova. 	Ai găsit o Creangă Zelkova. 
 Znalazłeś Lekarstwo. Wróć do: Alchemik.	Ai găsit Medicamentul. Întoarce-te la: Alchimist.
 Znalazłeś Lekarstwo. Wróć do: Chaegirab.	Ai găsit Medicamentul. Întoarce-te la: Chaegirab.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Bronią.	Ai găsit Medicamentul. Întoarce-te la: Negustorul de Arme.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Zbrojami.	Ai găsit Medicamentul. Întoarce-te la: Negustorul de Armuri.
 Znalazłeś Lekarstwo. Wróć do: Uriel.	Ai găsit Medicamentul. Întoarce-te la: Uriel.
+Znalazłeś Notatkę Przywódcy. 	Ai găsit Însemnele liderilor. 
 Znasz już dopalacz: %s (%s).	Cunoşti deja amplificatorul: %s (%s).
 Znasz już ripostę: %s (%s).	Cunoşti deja riposta: %s (%s).
 Znasz już tę umiejętność - wystarczy ją rozwijać.	Cunoşti deja această abilitate - trebuie doar s-o dezvolţi.
@@ -2477,6 +2601,7 @@ Zrodlo (zostanie zniszczone):	Sursa (va fi distrusă):
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	sursă şi un Transfer de bonusuri au fost consumate.
 Zrób miejsce w ekwipunku i wróć.	Fă loc în inventar şi întoarce-te.
 Zrób miejsce w ekwipunku.	Fă loc în inventar.
+Zrób miejsce w ekwipunku. 	Fă loc în inventar. 
 Zsiądź z wierzchowca, by wejść.	Coboară de pe animalul de călărie ca să intri.
 Zuzyjesz 1x Transfer bonusow.	Vei consuma 1x Transfer de bonusuri.
 Zużyto %d punktów rangi.	S-au consumat %d puncte de rang.
@@ -2511,6 +2636,10 @@ Złóż Kryształ Energii	Asamblează Cristalul de Energie
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	Pescuieşte mai departe - când aduni toate punctele, o îmbunătăţesc gratis.
 Łączna liczba punktów	Total puncte
 Łączny wynik	Scor total
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	bulgări şi crenguţe. Pentru 12 bulgări şi 12
+Śnieżki: %d, gałązki bałwana: %d.	Bulgări de Zăpadă: %d, Crenguţe Om de Zăpadă: %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Bambi Fulg de Nea: %d/3, Comet Fulg de Nea: %d/3.
+Śnieżną Kometę (każde 3 razy w evencie). 	un Comet Fulg de Nea (de 3 ori pe eveniment). 
 Środa (Chen-Si)	Miercuri (Chen-Si)
 Świat Iluzji otwiera się przed wojownikami od	Lumea Iluziei se deschide războinicilor de la
 Światło Gwiazd	Lumină Astrală
@@ -2537,6 +2666,7 @@ Złóż Kryształ Energii	Asamblează Cristalul de Energie
 Świątynia Zodiaku	Templul Zodiacului
 świętować Halloween! 	să sărbătorim Halloween-ul! 
 Święty	Sfânt
+Święty Mikołaj:	Moş Crăciun:
 że się uda.	că va reuşi.
 żołnierzy, a Statua Węży prowadzi głębiej.	soldaţi, iar Statuia Şarpelui duce mai adânc.
 Żywioł mają bossowie, potwory Groty	Element au boşii şi monştrii Peşterii
@@ -2544,72 +2674,3 @@ Złóż Kryształ Energii	Asamblează Cristalul de Energie
 żywiołu, a Talizman Ognia i Lodu także	elementului, iar Talismanul Focului şi Gheţii de asemenea
 Żywioły i talizmany	Elemente şi talismane
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	Elementelor, cioburi II pe Platoul Forţei Primare
-# MT2009_PLUS_LANGUAGE_QUESTINFO_V1: the collect quests' letters (titles) the stock texts lack
-Zdobyłeś Kamień Duchowy Lasu. 	Ai obţinut Piatra Sufletului Spiritului Pădurii. 
-Znalazłeś Konar Zelkova. 	Ai găsit o Creangă Zelkova. 
-Znalazłeś Notatkę Przywódcy. 	Ai găsit Însemnele liderilor. 
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	Nivelul breslei tale: %d. Nivel necesar: %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); ro machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	Eveniment Fulg de Nea - ce este? 
-Święty Mikołaj:	Moş Crăciun:
-Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho! În timpul Evenimentului Fulg de Nea
-możesz ode mnie dostać Czar Płatków Śniegu.	poţi primi de la mine Vraja Fulg de Nea.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	Adu-mi 5 Şosete sau 6 Vinuri Fierte.
-Grzańce daję ci sam raz na 24 godziny, a	Vinul Fiert ţi-l dau chiar eu o dată la 24 de ore,
-Skarpetki zostawiają potwory. 	iar Şosetele le lasă monştrii. 
-Dopóki działa czar, pokonane potwory dają 	Cât timp vraja e activă, monştrii învinşi dau 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	bulgări şi crenguţe. Pentru 12 bulgări şi 12
-gałązek dostaniesz Śnieżną Czarodziejską 	crenguţe primeşti o Baghetă Fulg de Nea 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	- cel mult 5 în 24 de ore. 
-Różdżka zamienia w bałwany do 8 potworów w	Bagheta transformă în oameni de zăpadă până la 8
-pobliżu, z twojego przedziału poziomu. Pokonany	monştri din apropiere, de nivelul tău. Omul de
-bałwan zostawia Skrzynię Płatków Śniegu.	zăpadă învins lasă o Cutie Masivă Fulg de Nea.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	Pentru 15 baghete îţi dau un Bambi Fulg de Nea sau
-Śnieżną Kometę (każde 3 razy w evencie). 	un Comet Fulg de Nea (de 3 ori pe eveniment). 
-Wziąć udział mogą postaci od %d poziomu.	Pot participa caracterele de la nivelul %d.
-Event właśnie trwa. Wesołych Świąt! 	Evenimentul are loc chiar acum. Crăciun Fericit! 
-Event się skończył, ale wymiany są jeszcze	Evenimentul s-a terminat, dar schimburile sunt încă
-Event teraz nie trwa. 	Evenimentul nu are loc acum. 
-Chcę Czar Płatków Śniegu 	Vreau Vraja Fulg de Nea 
-Musisz mieć %d poziom, aby otrzymać 	Trebuie să ai nivelul %d ca să primeşti 
-Czar Płatków Śniegu. 	Vraja Fulg de Nea. 
-Co mi przynosisz? 	Ce mi-ai adus? 
-5 Skarpetek 	5 Şosete 
-6 Grzańców 	6 Vinuri Fierte 
-Nic, dziękuję 	Nimic, mulţumesc 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, ai strâns destule Şosete. Hmm,
-niech no zobaczę. Fuj, co za zapach! Ale to	ia să văd. Pfui, ce miros! Dar acestea sunt
-na pewno te właściwe! Wesołych Świąt! 	sigur cele potrivite! Crăciun Fericit! 
-Przynieś mi co najmniej 5 Skarpetek, a	Adu-mi cel puţin 5 Şosete şi
-dostaniesz nagrodę. Wesołych Świąt! 	vei primi o recompensă. Crăciun Fericit! 
-Ten pyszny napój rozgrzeje cię aż po czubki	Această băutură gustoasă te va încălzi până în
-palców. Na zdrowie! Wesołych Świąt! 	vârful degetelor. Noroc! Crăciun Fericit! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Adu-mi 6 Vinuri Fierte sau 5 Şosete şi
-dostaniesz magiczną nagrodę. 	vei primi o recompensă magică. 
-Poproszę Grzaniec 	Un Vin Fiert, te rog 
-Grzaniec dostaną postaci od %d poziomu.	Vin Fiert primesc caracterele de la nivelul %d.
-Dzisiaj już dostałeś ode mnie Grzaniec.	Azi ai primit deja un Vin Fiert de la mine.
-Wróć za %d godz. %d min. 	Revino peste %d h %d min. 
-Zrób miejsce w ekwipunku. 	Fă loc în inventar. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Poftim, 6 Vinuri Fierte. Dă-mi-le înapoi
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	şi vei primi Vraja Fulg de Nea. Ho ho ho! 
-Wymiana Śnieżnych Różdżek 	Schimbă Baghete Fulg de Nea 
-Śnieżki: %d, gałązki bałwana: %d.	Bulgări de Zăpadă: %d, Crenguţe Om de Zăpadă: %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Baghete din schimburi în 24 de ore: %d / 5.
-Limit odnowi się za %d godz. %d min.	Limita se resetează peste %d h %d min.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Bambi Fulg de Nea: %d/3, Comet Fulg de Nea: %d/3.
-12 + 12 na Różdżkę 	12 + 12 pentru o Baghetă 
-15 Różdżek na Bambi 	15 Baghete pentru Bambi 
-15 Różdżek na Kometę 	15 Baghete pentru Comet 
-Proszę, to dla ciebie. Wesołych Świąt! 	Poftim, asta e pentru tine. Crăciun Fericit! 
-Event się skończył. 	Evenimentul s-a terminat. 
-Masz za mało śnieżek lub gałązek bałwana. 	Nu ai destui Bulgări sau Crenguţe Om de Zăpadă. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	Ai nevoie de 15 Baghete Fulg
-Różdżek. 	de Nea. 
-Tego nie wymienisz już w tym evencie. 	Nu mai poţi schimba asta în acest eveniment. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Azi ai schimbat deja 5 baghete. Revino mai târziu. 
-Masz za mało miejsca w ekwipunku. 	Nu este destul loc în inventar. 
-Wymiana od %d poziomu. 	Schimb de la nivelul %d. 
-Zamknij inne okna (handel, sklep, magazyn). 	Închide alte ferestre (negoţ, magazin, depozit). 
-Spróbuj za chwilę. 	Încearcă din nou peste puţin timp. 
-otwarte. 	deschise. 

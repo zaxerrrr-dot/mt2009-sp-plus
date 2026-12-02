@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (حزمة 25)
 %s (obecnie %s/%s):	%s (حاليًا %s/%s):
 %s (poz. %d)	%s (المستوى %d)
 %s - %s. LPM: tak / nie%s	%s - %s. زر أيسر: نعم / لا%s
+%s - bonusy działają dalej.	%s - تستمر العلاوات في العمل.
 %s - odwołana.	%s - تم صرفها.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - المستوى %d (انقر: نافذة الحيوان الأليف)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - المستوى %d، البطل %d (انقر: نافذة الحيوان الأليف)
@@ -391,6 +392,7 @@ Aktywne Umiejętności	المهارات النشطة
 Aktywne boty	الروبوتات النشطة
 Aktywne boty: %s	الروبوتات النشطة: %s
 Aktywne boty: -	الروبوتات النشطة: -
+Aktywny pet zapomina wszystkie umiejętności (miejsca zostają otwarte).	ينسى الرفيق النشط جميع مهاراته (تبقى الخانات مفتوحة).
 Aktywowane tylko wtedy, gdy zostaniesz trafiony	تُفعَّل فقط عند إصابتك
 Aktywuje Smoczy Gniew	تفعّل غضب التنين
 Aktywuje na krótki czas „Bezszelestny chód”.	تفعّل لوقت قصير «المشي الصامت».
@@ -410,6 +412,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	تُفعَّل عندما تتعرض �
 Alastor	ألاستور
 Albo inne	أو غيرها
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	أو شغّل اللعبة عبر MT2009-Patcher.exe - سينزّلها بنفسه.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	أو في اللوحة: محرر قاعدة البيانات -> تطبيق -> تنزيل ملفات العميل الحالية (zip)،
 Alchemia	الكيمياء
 Alchemia antyczna	كيمياء عتيقة
 Alchemia jest wyłączona na tym serwerze.	الكيمياء معطّلة على هذا الخادم.
@@ -676,6 +679,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	تذكرة لدورة واحدة في عجلة الحظ (F12). يمكن شراؤها من متجر العناصر بعملات التنين.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	تتيح هذه التذكرة الوصول إلى مستوى جديد في زنزانة العناكب، وكذلك في حصن التنين الأحمر. يكفي إبرازها للحارس المناسب. هذا العنصر غير قابل للتبادل.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	تتيح هذه التذكرة الوصول إلى مستوى جديد في زنزانة العناكب.
+Bilety: %d | Koszt obrotu: %d x %s	التذاكر: %d   |   تكلفة اللفة: %d x %s
 Biolog	عالم الأحياء
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	عالم الأحياء يمنح خصائص دائمة، والخطوة المحذوفة لا يمكن استعادتها.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	لا يحتاج عالم الأحياء إلى وقت لتحليل عينة رديئة الجودة.
@@ -810,6 +814,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	لا توج�
 Brak miejsca w EQ.	لا يوجد مكان في الحقيبة.
 Brak miejsca w ekwipunku.	لا يوجد مكان في الحقيبة.
 Brak misji. Zleć zbieranie poniżej.	لا توجد مهمة. اطلب الجمع أدناه.
+Brak nagród.	لا توجد جوائز.
 Brak odpowiedzi serwera	لا توجد استجابة من الخادم
 Brak odpowiedzi serwera - otworz karte ponownie.	لا يوجد رد من الخادم - افتح التبويب من جديد.
 Brak odpowiedzi serwera, sprobuj ponownie.	لا يوجد رد من الخادم، حاول مرة أخرى.
@@ -942,6 +947,7 @@ Chegal, Goliat Cienia	Chegal، جالوت الظل
 Chodząca Legenda	الأسطورة الماشية
 Chrobry Moa (pieczęć)	ختم موا الشجاع
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	يحمي من الماء والضغط وظلام الأعماق. يُدخل شخصاً واحداً إلى أطلال أتلانتس (المستوى 75+). يُشترى من ساحر أتلانتس في وادي الأورك، وأحياناً يسقط من قادة وجنرالات كهف المنفيين.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	احمِ جسدك بدرع مظلم.|يتقوى بـ: الذكاء (++).
 Chryzantema: szansa na cios krytyczny +%d%%	الأقحوان: فرصة الضربة الحرجة +%d%%
 Chung-Hee, Opiekun Hwang	Chung-Hee، حارس Hwang
 Chung-Zin	تشونغ-زين
@@ -1017,6 +1023,9 @@ Czapka Jokera (m)	قبعة الجوكر (ذكر)
 Czapka z Pomp. (czerw.)	قبعة بكرة (أحمر)
 Czapka z Pomp.+ (biała)	قبعة بكرة+ (أبيض)
 Czapka z Pomp.+ (czerw.)	قبعة بكرة+ (أحمر)
+Czar Płatków Śniegu	سحر ندفة الثلج
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	سحر ندفة الثلج;يمكنك الحصول على كرات الثلج وأغصان الثلج من الوحوش المهزومة.;الخبرة +30%, فرصة سقوط الأشياء +5%, قوي ضد الوحوش +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	سحر ندفة الثلج;يمكنك الحصول على كرات الثلج وأغصان الثلج من الوحوش المهزومة.;الخبرة +30%, فرصة سقوط الأشياء +5%, قوي ضد الوحوش +3%;مع مستوى البطل: +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	تستدعي تعويذة هذا الختم مطيتك، النمر البنغالي المهيب (أبيض).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	تستدعي تعويذة هذا الختم مطيتك، النمر البنغالي المهيب (أحمر).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	تستدعي تعويذة هذا الختم مطيتك، النمر البنغالي المهيب (أزرق).
@@ -1042,6 +1051,7 @@ Czarownik Sch. Płn. W.	ساحر ملجأ رياح الشمال
 Czas blokady	مدة الحظر
 Czas działania: %.0f s	مدة التأثير: %.0f ث
 Czas działania: %s s	مدة التأثير: %s ث
+Czas gry	وقت اللعب
 Czas gry (min):	وقت اللعب (دقائق):
 Czas minal.	انتهى الوقت.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	انتهى الوقت - الروبوتات تسدّد المتأخرات.   الروبوتات المساهمة: %d
@@ -1192,6 +1202,8 @@ Daj mu przedmiot z torby.	أعطه بنداً من حقيبتك.
 Daj przedmiot	إعطاء بند
 Daj przedmiot (vnum / ilosc):	إعطاء بند (vnum / الكمية):
 Daj to Yu-Hwan'owi	أعطِ هذا ليو-هوان
+Daje aktywnemu petowi 5% doświadczenia potrzebnego na następny poziom.	يمنح الرفيق النشط 5% من الخبرة اللازمة للمستوى التالي.
+Daje aktywnemu petowi 800.000 punktów doświadczenia.	يمنح الرفيق النشط 800.000 نقطة خبرة.
 Daje członkom gildii obok odporność na odrzucenie i powalenie.	تمنح أعضاء النقابة القريبين مقاومة الإرجاع والإسقاط.
 Daje członkom gildii obok odporność na ogłuszenie, kajdany i zamrożenie.	تمنح أعضاء النقابة القريبين مقاومة الصعق والأغلال والتجميد.
 Daje członkom gildii obok odporność na omdlenie i spowolnienie.	تمنح أعضاء النقابة القريبين مقاومة الإغماء والإبطاء.
@@ -1229,6 +1241,7 @@ Dni	أيام
 Dni (tylko blokada tymczasowa):	الأيام (للحظر المؤقت فقط):
 Dni:	الأيام:
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	حتى 5 مكافآت معًا، لكل منها حد أدنى:
+Do EQ	للحقيبة
 Do G1: Księga Umiejętności - %s (szaman).	حتى G1: كتاب المهارة - %s (شامان).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	حتى M1: نقاط المهارة أو الكتب (دون ضمان).
 Do czego	الاستخدام في
@@ -1255,6 +1268,7 @@ Dodaj przedmioty do sklepu.	أضف عناصر إلى المتجر.
 Dodaj punkt Sung Ma	أضف نقطة سونغ ما
 Dodaj ulepszacz do wymiany.	أضف مادة تطوير للاستبدال.
 Dodaj znajomego	إضافة صديق
+Dodaje aktywnemu petowi 7 dni energii życiowej (najwyżej 84). Pet bez energii nie może zostać przywołany.	يمنح الرفيق النشط 7 أيام من طاقة الحياة (حتى 84 كحد أقصى). لا يمكن استدعاء رفيق بلا طاقة.
 Dodano ksiąg: %d.	الكتب المضافة: %d.
 Dodatkowa szansa na pomyślne wyłowienie ryby.	فرصة إضافية لصيد السمكة بنجاح.
 Dodatkowe	إضافي
@@ -1333,8 +1347,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	ينضم إل
 Dośw.	خبرة
 Doświadczenie +%(v)s%% podczas jazdy	الخبرة +%(v)s%% أثناء الركوب
 Doświadczenie +%d%%	الخبرة +%d%%
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	الخبرة +30%, فرصة سقوط الأشياء +5%, قوي ضد الوحوش +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	الخبرة +50%, قوي ضد الماتين +3%
 Doświadczenie Czempiona : %.2f%%	خبرة البطل : %.2f%%
 Doświadczenie Czempiona: %s / %s	خبرة البطل: %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	يمكنك التبرع بالخبرة للنقابة حتى المستوى 119 فقط (لا يمكن ابتداءً من المستوى 120).
 Doświadczenie łącznie	إجمالي الخبرة
 Doświadczenie: %d%%	الخبرة: %d%%
 Doświadczenie: %d%% (%d / %d)	الخبرة: %d%% (%d / %d)
@@ -1400,6 +1417,7 @@ Dwuklik: załóż	نقر مزدوج: تجهيز
 Dwuręczne	بيدين
 Dwutlenek Tytanu	ثاني أكسيد التيتانيوم
 Dykta+	خشب رقائقي+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	هذا القرع يعيد نقاط الحياة (HP) أو الطاقة (SP). إذا لمسته بعصا سحرية، يتحول إلى صندوق مرعب. يسقط من الوحوش خلال الهالوين.
 Dyniowa Maska Zombie	قناع القرع الزومبي
 Dyniowa Maska Zombie+	قناع القرع الزومبي+
 Dystans: nie	عن بُعد: لا
@@ -1427,6 +1445,7 @@ Dziki Sluga	خادم متوحش
 Dziki Sluga Zodiaku	التابع الهمجي للأبراج
 Dziki Z. Piech. Zodiaku	المشاة الهمجي للأبراج
 Dziki Zolnierz Piechoty	جندي مشاة متوحش
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	باستخدام هذه العصا يمكنك تحويل الوحوش القريبة في نطاق مستواك إلى رجال ثلج (حتى 8 وحوش). لا يمكن تحويل الزعماء أو أحجار الماتين، ولا تعمل العصا في الأبراج المحصنة. الاستراحة الإجبارية 30 دقيقة. انتباه! حتى إذا لم تكن هناك وحوش قابلة للتحويل في مكان قريب، فسيتم استهلاك العصا عند استخدامها! احتفالية ندفة الثلج.
 Dzięki tej pieczęci możesz przywołać jednorożca.	بهذا الختم يمكنك استدعاء وحيد القرن.
 Dzięki tej pieczęci możesz przywołać marę senną.	بهذا الختم يمكنك استدعاء كابوس الأحلام.
 Dzięki tej pieczęci możesz przywołać swojego zwierzaka.	بهذا الختم يمكنك استدعاء حيوانك الأليف.
@@ -1479,7 +1498,10 @@ Dźwięk	الصوت
 Dźwięk Honoru	صوت الشرف
 Dźwięki zabójstw (boss, metin, gracz)	أصوات القتل (زعيم، ماتين، لاعب)
 Earrings	أقراط
+Echa Mocy	أصداء القوة
 Echo Grzmotu	صدى الرعد
+Echo Siły	صدى القوة
+Echo Umiejętności	صدى المهارة
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	محرر قاعدة البيانات -> تطبيق -> تنزيل ملفات العميل الحديثة (zip)
 Edytowanie sklepu	تعديل المتجر
 Edytuj	تعديل
@@ -1513,6 +1535,10 @@ Elegancka, gładka fryzura. Na stałe zmienia fryzurę Twojej postaci.	تسري�
 Elektryczna Wieża	البرج الكهربائي
 Elfie Łowy	صيد الجان
 Eliksir Bogów	إكسير الآلهة
+Eliksir Mocy (L)	إكسير القوة (L)
+Eliksir Mocy (M)	إكسير القوة (M)
+Eliksir Mocy (S)	إكسير القوة (S)
+Eliksir Mocy (XL)	إكسير القوة (XL)
 Eliksir Mocy Płn. Wiatru	إكسير قوة رياح الشمال
 Eliksir Mocy Ziemi	إكسير قوة الأرض
 Eliksir Mrocznej Mocy	إكسير قوة الظلام
@@ -1529,7 +1555,16 @@ Eliksir W. SungMa (INT)	إكسير إرادة SungMa (ذكاء)
 Eliksir W. SungMa (ODP)	إكسير إرادة SungMa (مقاومة)
 Eliksir W. SungMa (SIŁA)	إكسير إرادة SungMa (قوة)
 Eliksir W. SungMa (WIT)	إكسير إرادة SungMa (حيوية)
+Eliksir Walki (L)	إكسير القتال (L)
+Eliksir Walki (M)	إكسير القتال (M)
+Eliksir Walki (S)	إكسير القتال (S)
+Eliksir Walki (XL)	إكسير القتال (XL)
+Eliksir Witalności (L)	إكسير الحيوية (L)
+Eliksir Witalności (M)	إكسير الحيوية (M)
+Eliksir Witalności (S)	إكسير الحيوية (S)
+Eliksir Witalności (XL)	إكسير الحيوية (XL)
 Eliksir jest pusty,|udaj się do Alchemika.	الإكسير فارغ،|اذهب إلى الخيميائي.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	يحسّن الإكسير جودة البنود المخصصة للفحص، فتزداد فرصة قبولها. يمكن تداول هذا البند.
 Elit. Ogn. Krol Zodiaku	ملك اللهب النخبوي للأبراج
 Elit. Ork Czar. Zodiaku	ساحر الأورك النخبوي للأبراج
 Elit. Ork Gen. Zodiaku	قائد الأورك النخبوي للأبراج
@@ -1568,6 +1603,10 @@ Esencja Wody	جوهر الماء
 Eskorta nie powiodła się.	فشلت المرافقة.
 Eun-Jung Zodiaku	Eun-Jung الأبراج
 Event Boss Świata jest teraz wyłączony.	فعالية زعيم العالم معطّلة حالياً.
+Event Płatków Śniegu	احتفالية ندفة الثلج
+Event Płatków Śniegu dobiegł końca.	انتهت احتفالية ندفة الثلج.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	احتفالية ندفة الثلج: ستحصل على سحر ندفة الثلج
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	احتفالية ندفة الثلج: ستظهر نافذة الاحتفالية مع تحديث العميل. يمكنك إجراء التبادلات عند مُوزع الهدايا في العاصمة.
 Event doświadczenia: +%d%%	فعالية الخبرة: +%d%%
 Event dropu przedmiotów: +%d%%	فعالية سقوط البنود: +%d%%
 Event dropu yang: +%d%%	فعالية سقوط اليانغ: +%d%%
@@ -1577,6 +1616,8 @@ Event wyłączony	الفعالية معطّلة
 Eventy (bonus imperium)	الفعاليات (مكافأة الممالك)
 Eventy w dniu %s:	أحداث يوم %s:
 Eventy wylaczone	الفعاليات معطّلة
+Ewolucja	التطور
+Ewolucja: %s	التطور: %s
 Ewoluować szatę za %s Yang i materiał?	هل تريد تطوير الرداء مقابل %s يانغ والمادة؟
 Expimy razem	لنكسب الخبرة معاً
 Expimy: polują wokół ciebie.	كسب الخبرة: يصطادون حولك.
@@ -1635,6 +1676,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	تسري
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	تسريحة تشبه ذيل الحصان. تغيّر تسريحة شخصيتك بشكل دائم.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	تسريحة بذيل حصان طويل. تغيّر تسريحة شخصيتك بشكل دائم.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	تسريحة بذيل حصان. تغيّر تسريحة شخصيتك بشكل دائم.
+Fryzura znowu widoczna.	التسريحة ظاهرة من جديد.
 Fryzury +	تسريحات +
 Funkcja	الوظيفة
 Funkcja będzie dostępna za: %s.	ستتوفر الميزة بعد: %s.
@@ -1651,6 +1693,7 @@ Gatunek: %s	النوع: %s
 Gaya	Gaya
 Gaya za ponowną próbę	غايا لمحاولة مكررة
 Gaya: %d (masz %d)	غايا: %d (لديك %d)
+Gałązka bałwana	غصن الثلج
 Gałąź wciąż bijąca życiem, tętniąca energią.	غصن ما زال ينبض بالحياة والطاقة.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	عندما يضعف الختم إلى 100%%، سيوجّه بالاثور نظرته القاتلة إليكم. (ضعف الختم: %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	عند استخدامها تزيد سرعة حركة شخصيتك بمقدار 30. يمر الوقت حتى عندما تكون غير متصل.
@@ -1778,6 +1821,7 @@ Gwiazda Nocy	نجمة الليل\r\n
 Gwiazda Północy (PB)	نجمة الشمال (ا.ح)
 Gwiazda Północy (SZC)	نجمة الشمال (ف.ز)
 Gwiezdny Skarb	الكنز النجمي
+Góra Grzmotów	جبل الرعود
 Górnik	عامل منجم
 Górski Behemot	بهيموث الجبل
 Góry Gromu	جبال الرعد
@@ -1979,10 +2023,12 @@ Jadeit Słońca	يشم الشمس
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	بيض الحيوانات الأليفة الأخرى وأختامها يجدد المدة.
 Jajko wielkanocne	بيضة عيد الفصح
 Jajo Aamona	بيضة آمون
+Jajo Czerwonego Smoczka	بيضة التنين الأحمر الصغير
 Jajo Feniksa	بيضة العنقاء
 Jajo Grubego Mini Kata	بيضة الجلاد الصغير السمين
 Jajo Hydry	بيضة الهيدرا
 Jajo Mini Azraela	بيضة ميني عزرائيل
+Jajo Smoczka	بيضة التنين الصغير
 Jajo Smoka	بيضة التنين
 Jajo Smoka Balathora wraca na swoje miejsce.	بيضة تنين بالاثور تعود إلى مكانها.
 Jajo Strażnika	بيضة الحارس
@@ -2049,6 +2095,7 @@ Jedyni w swoim rodzaju	الفريدون من نوعهم
 Jedzenie (max. 2)	الطعام (الحد الأقصى 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	نُسيت قصته منذ زمن بعيد، لكن اسمه ما زال أسطورة. سلاح للأبطال الشباب: يختفي بعد 15 يومًا من الحصول عليه (حتى لو كان مرتدىً). لا يمكن تطويره أو تغييره أو إضافة مكافآت إليه أو وضع أحجار شبحية فيه أو تبادله أو بيعه أو إيداعه في المخزن.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	مصاصة بتركيبة غامضة. تمنح: +50% خبرة، +20% سرعة هجوم، +20% سرعة تعويذات، +30% هجوم، +10% أقصى صحة، +10% أقصى مانا.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	صندوق منقوش عليه وجه قرع مرعب. افتحه لتكتشف محتواه الثمين - وبقليل من الحظ ستجد فيه بطاقة أقنعة الهالوين.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	إنه وسيلة لدعم المشروع بانتظام، وهو أيضاً أفضل حزمة للاعب،[ENTER]بأفضل نسبة بين السعر والقيمة التي تحصل عليها بعد الانضمام إلى لاعبي بريميوم.
 Jestem pewny, że nie mogę podejść bliżej.	أنا متأكد أنني لا أستطيع الاقتراب أكثر.
 Jesteś połączony z kanałem specjalnym.	أنت متصل بالقناة الخاصة.
@@ -2069,6 +2116,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	إذا متّ أنت أو غوبلن الكنوز، تفشل الرحلة.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	إذا ظهرت مشاكل في الرسوميات، فاختر 'خيارات النظام' أو 'CONFIG.exe'
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	إذا كانت [5] المخفية مجاورة لبطاقة مكشوفة،
+Ji Jin	جي جين
 Jin Bing (lód)	Jin Bing (جليد)
 Jin Bing (mrok)	Jin Bing (ظلام)
 Jin-Hee Zodiaku	Jin-Hee الأبراج
@@ -2115,7 +2163,10 @@ Kamień Duszy Antymagii	حجر الروح المضاد للسحر
 Kamień Księżycowy	حجر القمر
 Kamień Maat (PB)	حجر ماعت (ا.ح)
 Kamień Maat (SZC)	حجر ماعت (ف.ز)
+Kamień Metin	حجر الماتين
 Kamień Metin z Yohara	حجر ميتين من يوهارا
+Kamień Metin: Nie otrzymano	حجر الماتين: لم يتم الحصول عليه
+Kamień Metin: Otrzymano	حجر الماتين: تم الحصول عليه
 Kamień Mocy Demonów	حجر قوة الشياطين
 Kamień Mocy Żywiołów	حجر قوة العناصر
 Kamień Ochrony Żywiołów	حجر حماية العناصر
@@ -2160,6 +2211,8 @@ Karmazynowa Mikstura	جرعة قرمزية
 Karmazynowa Rosa	ندى قرمزي
 Karmazynowa Woda	ماء قرمزي
 Karmazynowy Sok	عصير قرمزي
+Karta Nowego Początku	بطاقة بداية جديدة
+Karta Nowego Układu	بطاقة ترتيب جديد
 Karta Przetasowania	بطاقة الخلط
 Karta Resetu	بطاقة إعادة الضبط
 Karta Wędkarska	رخصة الصيد
@@ -2180,6 +2233,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	كنتوروس
 Kerberos	كيربيروس
 Kiedy	متى
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	طالما أن قائد المجموعة مجهز بهذا الكتاب، تحصل المجموعة على 100% نقاط خبرة إضافية. (غير قابل للتداول!)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	كانت هذه التسريحة البنية المربوطة يوماً التسريحة التقليدية للمحاربين. تغيّر تسريحة شخصيتك بشكل دائم.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	كانت هذه التسريحة الحمراء المربوطة يوماً التسريحة التقليدية للمحاربين. تغيّر تسريحة شخصيتك بشكل دائم.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	كانت هذه التسريحة البنفسجية المربوطة يوماً التسريحة التقليدية للمحاربين. تغيّر تسريحة شخصيتك بشكل دائم.
@@ -2209,15 +2263,27 @@ Kliknij komende, zeby wypisac ja na czacie	انقر على أمر لكتابته
 Kliknij ołówek, aby ustawić opis.	انقر على القلم لتعيين وصف.
 Kliknij prawym przyciskiem, aby dodać pień do gry Yutnori. 28 pni łączy się w planszę do Yutnori. Działa tylko w czasie eventu.	انقر بزر الفأرة الأيمن لإضافة جذع إلى لعبة Yutnori. تتحد 28 جذعاً لتشكل لوحة Yutnori. تعمل فقط أثناء الحدث.
 Kliknij prawym przyciskiem, aby dodać planszę do gry Yutnori (okno wydarzeń lub Stół do Yutnori). Jedna gra kosztuje planszę i 30 000 Yang.	انقر بزر الفأرة الأيمن لإضافة لوحة إلى لعبة Yutnori (نافذة الأحداث أو طاولة Yutnori). تكلف لعبة واحدة لوحة و30 000 Yang.
+Kliknij prawym przyciskiem, aby przyjąć peta z transportera (najwyżej 3 pety na postać). Nie sprzedawaj go w sklepie NPC - pet by przepadł.	انقر بزر الفأرة الأيمن لإخراج الرفيق من الناقل (حتى 3 رفاق لكل شخصية). لا تبعه لتاجر عادي - سيضيع الرفيق.
+Kliknij prawym przyciskiem, aby wykluć peta (Czerwony Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (التنين الأحمر الصغير، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Małpka, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (القرد، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Mały Baashido, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (بااشيدو الصغير، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Nemere, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (نمير صغير، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Razador, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (رازادور صغير، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Nessie, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (نيس، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Pajączek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (العنكبوت الصغير، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Pisklę Exedyara, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (فرخ أزكدار، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
+Kliknij prawym przyciskiem, aby wykluć peta (Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	انقر بزر الفأرة الأيمن لتفقيس الرفيق (التنين الصغير، 100.000 يانغ). الرفيق المستدعى بجانب رفيق متجر البنود يكتسب الخبرة معك، ويتطور ويمنحك علاوات. نافذة الرفيق: /newpet أو الزر في الشريط.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Gwiezdny Skarb.	انقر هنا لاستلام كنزك النجمي كمكافأة.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	انقر هنا لاستلام كنز أوريولين كمكافأة.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	انقر هنا لاستلام كنز أفنتورين كمكافأة.
 Kliknij umiejętność powyżej.	انقر على مهارة بالأعلى.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	انقر على صف للانتقال إلى البند. النسبة: الوصفة أو التطوير أو الصندوق.
+Kliknij środek koła, aby zakręcić.	انقر على مركز العجلة لتدويرها.
 Kliknij, aby go wyjąć.	انقر لإخراجه.
 Kliknij, aby pokazać.	انقر للإظهار.
 Kliknij, aby ukryć.	انقر للإخفاء.
 Kliknij, aby wybrać ten przepis.	انقر لاختيار هذه الوصفة.
+Kliknij, aby włączyć lub wyłączyć.	انقر للتفعيل أو التعطيل.
 Kliknij, aby zapomnieć (Pet Revertus)	انقر للنسيان (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	انقر لرؤية وقت التجدد المتبقي.
 Kliknij: następny pet (%d/%d)	انقر: الحيوان التالي (%d/%d)
@@ -2228,6 +2294,7 @@ Klipsy Jadeitu Słońca	مشابك أذن يشم الشمس
 Klucz Atlantydy	مفتاح أتلانتس
 Klucz Lod. Kwiatu (PB)	مفتاح زهرة الجليد (ا.ح)
 Klucz Lod. Kwiatu (SZC)	مفتاح زهرة الجليد (ف.ز)
+Klucz Miejsca Umiejętności	مفتاح خانة المهارة
 Klucz Mrozu	مفتاح الصقيع
 Klucz Nimfy Wodnej	مفتاح حورية الماء
 Klucz Wężowy	مفتاح الأفعى
@@ -2261,6 +2328,7 @@ Kolor umiejętności %s został zapisany.	تم حفظ لون المهارة %s.
 Kolor ustawisz od poziomu P tej umiejętności.	يمكنك تعيين اللون من المستوى P لهذه المهارة.
 Kolorowe jajko wielkanocne	بيضة فصح ملونة
 Kolory	الألوان
+Koloseum	الكولوسيوم
 Kolumna Węży	عمود الأفاعي
 Kolumna z Muszli	عمود المحار
 Komandor z Yohara	قائد Yohara
@@ -2384,6 +2452,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	زي من مجموعة Arezzo (مجموعة الفايكنغ). يعمل 30 يوماً من الارتداء.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	زي من مجموعة Arezzo (المجموعة المذهّبة). يعمل 30 يوماً من الارتداء.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	زي من مجموعة أريتزو (التنين الذهبي). يدوم 30 يومًا من لحظة الارتداء.
+Kostium znowu widoczny.	الزي ظاهر من جديد.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	زي الرفيق وتسريحته ومظهر سلاحه ودابته ووشاحه.
 Kostium: %s, dopóki brakuje bonusów, potem %s	الزي: %s ما دامت الخصائص ناقصة، ثم %s
 Kostiumy Buffi nie dają bonusów.	أزياء بوفي لا تمنح خصائص.
@@ -2538,11 +2607,14 @@ Koszyk napełniony jajkami wielkanocnymi.	سلة مليئة ببيض الفصح.
 Kowadło	السندان
 Kowadło Płn. Wiatru	سندان رياح الشمال
 Kowal Świątyni Węży	حداد معبد الأفاعي
+Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał (obrażenia jak ze Srebrnej Strzały). Działa 14 dni od zakupu.	جعبة مليئة بسهام لا تنفد. ارتدِها بدل السهام: يطلق قوس النينجا دون استهلاك السهام (الضرر كما مع السهم الفضي). تدوم 14 يومًا من الشراء.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 1 dzień od zakupu.	جعبة مليئة بسهام لا تنفد أبدًا. ارتدها بدل السهام: يطلق قوس النينجا دون استهلاك السهام، ولا يقل الضرر مع المسافة. تعمل يومًا واحدًا من الشراء.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 14 dni od zakupu.	جعبة مليئة بسهام لا تنفد أبداً. ضعها مكان السهام: قوس النينجا يطلق دون استهلاك السهام، ولا ينخفض الضرر مع المسافة. تعمل 14 يوماً من الشراء.
 Koło Cor Daemonis	عجلة كور دايمونيس
 Koło Dyniowych Płomieni	عجلة لهب القرع
 Koło Fortuny	عجلة الحظ
+Koło Fortuny jest teraz wyłączone.	عجلة الحظ معطلة حاليًا.
+Koło Fortuny: otrzymujesz %s.	عجلة الحظ: تحصل على %s.
 Koło Księżycowego Ognia	عجلة نار القمر
 Koło Księżycowego Wilka	عجلة ذئب القمر
 Koło Losu	عجلة الحظ
@@ -2627,6 +2699,7 @@ Księga Dzielnego Zwierza	كتاب الحيوان الشجاع
 Księga Dzikiego Zwierza	كتاب الحيوان البري
 Księga Erudyty	كتاب العالِم
 Księga Lekkie jak Piórko	كتاب خفيف كالريشة
+Księga Lidera+	كتاب القائد+
 Księga Misji (W.Płn.W.)	كتاب المهام (وادي رياح الشمال)
 Księga Młodego Zwierza	كتاب الحيوان الصغير
 Księga Nieśmiertelności	كتاب الخلود
@@ -2661,6 +2734,27 @@ Księga ta uczy cię umiejętności wzmacniającej Uderzenie Palcem.	يعلّم�
 Księga ta uczy cię umiejętności wzmacniającej Wir Miecza.	يعلّمك هذا الكتاب مهارة تعزز دوامة السيف.
 Księga ta uczy cię umiejętności wzmacniającej Zasadzkę.	يعلّمك هذا الكتاب مهارة تعزز الكمين.
 Księga ta umożliwia ci wybór jednej z ośmiu ripost i naukę jej 1. poziomu. Można znać tylko jedną ripostę - wybieraj mądrze! Wymaga 5. poziomu i wybranej drogi umiejętności.	يتيح لك هذا الكتاب اختيار أحد ثمانية ردود وتعلم مستواه الأول. يمكن معرفة رد واحد فقط - اختر بحكمة! يتطلب المستوى 5 ومسار مهارات مختاراً.
+Księga umiejętności peta: blok do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: الصد حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: inteligencja do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: الذكاء حتى 10. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: obrażenia umiejętności do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: ضرر المهارة حتى 5%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: obrona przed umiejętnościami do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: الدفاع ضد المهارات حتى 5%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: obrona przed średnimi obrażeniami do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: الدفاع ضد معدل الضرر حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: odporność na krytyczne do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: مقاومة الضربات الحرجة حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: odporność na lód, ziemię i ciemność do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: مقاومة الجليد والأرض والظلام حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: odporność na przeszywające do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: مقاومة الضربات الخارقة حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: odporność na półludzi do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: مقاومة أنصاف البشر حتى 5%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: odporność na truciznę do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: مقاومة السم حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: podwójne doświadczenie i przedmioty do 10%, yang do 20%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: خبرة مضاعفة وبنود مضاعفة حتى 10%، ويانغ حتى 20%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: silny przeciwko bossom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: قوي ضد الزعماء حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: silny przeciwko kamieniom Metin do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: قوي ضد أحجار ماتين حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: silny przeciwko nieumarłym i diabłom do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: قوي ضد الزومبي والشياطين حتى 15%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: silny przeciwko potworom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: قوي ضد الوحوش حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: silny przeciwko półludziom do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: قوي ضد أنصاف البشر حتى 5%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: siła do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: القوة حتى 10. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: szybkość czarowania do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: سرعة السحر حتى 15%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: witalność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: قوة الحياة حتى 10. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: zręczność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: المناورة حتى 10. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
+Księga umiejętności peta: średnie obrażenia do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	كتاب مهارة الرفيق: معدل الضرر حتى 10%. الكتاب الأول يعلّم المهارة (المستوى 1)، وكل كتاب لاحق يرفع مستواها (حتى 20 كحد أقصى). تُفتح خانات المهارات الجديدة بتطور الرفيق.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Błogosławieństwo" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	كتاب مسحوب - لم يعد من الممكن الحصول عليه. يعلّم مهارة بوفي «البركة» من الرتبة M1 إلى G1. الآن يُستخدم لبلوغ G1 كتب مهارات الشامان العادية المسحوبة في نافذة بوفي (المفتاح P) على مهارتها.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Pomoc Smoka" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	كتاب مسحوب - لم يعد من الممكن الحصول عليه. يعلّم مهارة بوفي «مساعدة التنين» من الرتبة M1 إلى G1. الآن يُستخدم لبلوغ G1 كتب مهارات الشامان العادية المسحوبة في نافذة بوفي (المفتاح P) على مهارتها.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Szybkość" od stopnia M1 do G1. Działa, gdy Buffi ma imię. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	كتاب مسحوب - لم يعد من الممكن الحصول عليه. يعلّم مهارة بوفي «السرعة» من الرتبة M1 إلى G1. يعمل عندما يكون لبوفي اسم. الآن يُستخدم لبلوغ G1 كتب مهارات الشامان العادية المسحوبة في نافذة بوفي (المفتاح P) على مهارتها.
@@ -2905,6 +2999,7 @@ Mapy	الخرائط
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	خرائط من ملفات الظهور وزنازين (بعثات) من زعمائها.
 Marmur Błogosławieństwa	رخامة البركة
 Marmur Poli:	رخامة التحول:
+Marmur Rybaka	رخام الصياد
 Marmur Rybaka jest aktywny	كرة الصياد الرخامية مفعّلة
 Marmur Zielarza	رخامة العشّاب
 Marmur dodany do EQ.	أُضيفت الرخامة إلى الحقيبة.
@@ -2921,6 +3016,14 @@ Maska Dziadka Mroza	قناع بابا نويل
 Maska Dziadka Mroza+	قناع بابا نويل+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	قناع الباطني هو أثر صوفي ارتداه لقرون أتباع الفنون الخفية المرتبطة بعبادة إله النمر Sabah. الأنماط المرسومة يدوياً، المستوحاة من رؤى الباطنيين الروحية، ترمز إلى الاتصال بعالم الأرواح وفهم القوى الغامضة.
 Maska Sabaha	قناع صباح
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع للشامان. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع للشامانة. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع للمحاربة. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع للمحارب. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع لمحاربة النينجا. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع لمحاربة السورا. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع لمحارب النينجا. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	قناع لمحارب السورا. يدوم 7 أيام، والخاصية تُحدد عشوائيًا. يستبدل تسريحة شعرك الحالية.
 Masywna Lodowa Ściana	جدار الجليد الضخم
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	لديك %d دوبلون. أنفقها قبل أن تدخل مجدداً.
 Masz już cele misji.	لديك أهداف مهمة بالفعل.
@@ -2939,6 +3042,7 @@ Masz za mało Yang na to uszlachetnianie.	ليس لديك يانغ كافٍ له
 Masz za mało Yang na tę rozbudowę.	ليس لديك يانغ كافٍ لهذا التوسيع.
 Masz za mało Yang.	ليس لديك يانغ كافٍ.
 Masz za mało latorośli tego kwiatu.	ليس لديك براعم كافية من هذه الزهرة.
+Masz za mało śnieżek lub gałązek bałwana.	ليس لديك ما يكفي من كرات الثلج أو أغصان الثلج.
 Masz za niski poziom na tę rozbudowę.	مستواك منخفض جداً لهذا التوسيع.
 Masz: %d / %d	لديك: %d / %d
 Maszt	الصاري
@@ -3022,13 +3126,17 @@ Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu
 Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu u Seon-Hae - do przedmiotów na 75. poziom. Jeden odłamek daje 2% szansy, najwyżej 10 naraz (20%).	مادة تتيح باحتمال معين إضافة المكافأة السادسة أو السابعة عند Seon-Hae - للعناصر من المستوى 75. تمنح شظية واحدة فرصة 2%، وبحد أقصى 10 دفعة واحدة (20%).
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 0-29.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 0-29.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 105-119.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 105-119.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 106-119. عناصر المستوى 105: شظية لامعة صفراء.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 120 i wyżej.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 120 فأعلى.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 30-39.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 30-39.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 31-39. عناصر المستوى 30: شظية لامعة رمادية.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 40-49.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 40-49.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 50-59.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 50-59.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 60-74.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 60-74.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 75-89.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 75-89.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 76-89. عناصر المستوى 75 (مثل سيف الحقد): شظية لامعة خضراء.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 90-104.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 90-104. أسلحة ودروع وخوذ المستوى 96: شظية لامعة صفراء.
 Materiały	المواد
 Materiały Rzemieślnicze	مواد الحرفيين
 Materiały ulepszeń	مواد التطوير
@@ -3307,6 +3415,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	يمكنه التقاط البط�
 Może schwytać karty: [K]	يمكنه أسر البطاقات: [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	قد يُنزل بعض الحالمين إلى الأرض. سلاح للأبطال الشباب: يختفي بعد 15 يومًا من الحصول عليه (حتى لو كان مرتدىً). لا يمكن تطويره أو تغييره أو إضافة مكافآت إليه أو وضع أحجار شبحية فيه أو تبادله أو بيعه أو إيداعه في المخزن.
 Możesz mieć najwyżej %d własnych kategorii.	يمكنك امتلاك %d فئات مخصصة كحد أقصى.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	يمكنك الحصول على أغصان الثلج من خلال هزيمة الوحوش أثناء تنشيط سحر ندفة الثلج.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	يمكنك الحصول على كرات الثلج من خلال هزيمة الوحوش أثناء تنشيط سحر ندفة الثلج.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	يمكنك نقل الخصائص من المجوهرات (السوار والقلادة والأقراط) والدرع إلى رداء الهالة بدرجة امتصاص معينة - عند Theowahdan. أعلى مستوى: 250 (امتصاص 25%). يمكن تبادله.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	يمكنك نقل الخصائص من المجوهرات (السوار والقلادة والأقراط) والدرع إلى رداء الهالة بدرجة امتصاص معينة - عند Theowahdan. بواسطة رونات الهالة يمكنك تطوير رداء الهالة. يمكن تطويره حتى المستوى 49 وتنميته من المستوى 49.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	يمكنك نقل الخصائص من المجوهرات (السوار والقلادة والأقراط) والدرع إلى رداء الهالة بدرجة امتصاص معينة - عند Theowahdan. بواسطة رونات الهالة يمكنك تطوير رداء الهالة. يمكن تنميته من المستوى 99.
@@ -3332,6 +3442,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	يمكن تحويله �
 Można przywołać Enasira.	يمكن استدعاء إيناسير.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	يمكن سماع كلمات شؤم عندما تشد الوتر وتطلق السهم. سلاح للأبطال الشباب: يختفي بعد 15 يومًا من الحصول عليه (حتى لو كان مرتدىً). لا يمكن تطويره أو تغييره أو إضافة مكافآت إليه أو وضع أحجار شبحية فيه أو تبادله أو بيعه أو إيداعه في المخزن.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	يمكن استخدامه فقط في برج الجحيم لسونغ ماهي.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	يمكن استبدالها بـ 15 عصا ندفة الثلج.
 Można znać tylko jedną ripostę.	يمكن معرفة رد واحد فقط.
 Mroczna Paproć	السرخس المظلم
 Mroczna Wieża	البرج المظلم
@@ -3422,7 +3533,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	هل تريد استبدال الموقع %d (%s) بمكانك الحالي؟
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	الفائض %d (الإغماء والإبطاء +1 بالمئة لكل 100)
 Nadwyżka %d (prędkość ruchu +1 co 100)	الفائض %d (سرعة الحركة +1 لكل 100)
+Nagroda jest w ekwipunku.	الجائزة في الجرد.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	جائزة الترتيب للأبطال الذين احتلوا المركز الأول في أحد مستويات برج جحيم سونغ ماهي.
+Nagroda specjalna	جائزة خاصة
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	مكافأة لعبة اصطد الملك بنتيجة 550 نقطة أو أكثر وللمركز ضمن العشرة الأوائل في الترتيب. انقر بزر الفأرة الأيمن للفتح.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	مكافأة لعبة اصطد الملك بنتيجة من 400 إلى 549 نقطة. انقر بزر الفأرة الأيمن للفتح.
 Nagroda za grę w Okey zakończoną z wynikiem 300-399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	مكافأة لعبة Okey المنتهية بنتيجة 300-399 نقطة. انقر بزر الفأرة الأيمن للفتح.
@@ -3434,6 +3547,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	مكافأة هزيمة ملك العقارب في أطلال العقرب. انقر بزر الفأرة الأيمن للفتح.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	مكافأة هزيمة ملكة الأدغال في الأدغال القديمة. انقر بزر الفأرة الأيمن للفتح.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	مكافأة هزيمة WuKong في تل Wukong. انقر بزر الفأرة الأيمن للفتح.
+Nagrody (losowań: %d)	الجوائز (عدد السحوبات: %d)
 Nagrody do odebrania: %d	مكافآت للاستلام: %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	لا يمكنك إعادة تعيين المكافآت إلا بعد استلام مكافأة واحدة على الأقل.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	لا تُمنح مكافآت. ستظهر مهام جديدة مع مستواك التالي.
@@ -3445,6 +3559,7 @@ Najbliższy	الأقرب
 Najczęściej zabijani	الأكثر تعرضاً للقتل
 Najdłuższa sesja	أطول جلسة
 Najedź myszką na przedmiot, aby zobaczyć opis.	مرّر الفأرة فوق العنصر لعرض وصفه.
+Najemnicy	المرتزقة
 Najlepsza sesja (yang)	أفضل جلسة (يانغ)
 Najlepszy czas: %s	أفضل وقت: %s
 Najpierw dezaktywuj Relikt Duszy.	عطّل أثر الروح أولاً.
@@ -3711,10 +3826,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	لا يمكن إزالة ا�
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	لا يمكنك تفعيل وضع الرابطة إذا كنت لا تنتمي إلى أي رابطة.
 Nie możesz dodać tego przedmiotu.	لا يمكنك إضافة هذا العنصر.
 Nie możesz dodać więcej przedmiotów.	لا يمكنك إضافة المزيد من العناصر.
+Nie możesz już tego wymienić.	لم يعد بإمكانك استبدال هذا.
+Nie możesz już tego zrobić, ponieważ event skończył się.	لم يعد بإمكانك القيام بذلك لأن الاحتفالية قد انتهت.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	لا يمكنك حمل المزيد من الدوبلونات. أنفق بعضها لترى المكافآت.
 Nie możesz nakarmić zwierzaka nim samym.	لا يمكنك إطعام الحيوان الأليف بنفسه.
 Nie możesz porządkować ekwipunku po śmierci.	لا يمكنك ترتيب الحقيبة بعد الموت.
 Nie możesz porządkować magazynu po śmierci.	لا يمكنك ترتيب المخزن وأنت ميت.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	لا يمكنك امتلاك المزيد من أغصان الثلج.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	لا يمكنك امتلاك المزيد من كرات الثلج.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	لا يمكنك وضع عنصر في هذه الخانة من المتجر.
 Nie możesz położyć przedmiotu na innym przedmiocie.	لا يمكنك وضع عنصر فوق عنصر آخر.
 Nie możesz się teleportować do NPC wrogiego królestwa.	لا يمكنك الانتقال إلى شخصية غير لاعبة تابعة لمملكة معادية.
@@ -3743,6 +3862,7 @@ Nie można teraz kupić.	لا يمكن الشراء الآن.
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	لا يمكن ترتيب الحقيبة الآن - أغلق التبادل أو المتجر أو نافذة أخرى.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	لا يمكن ترتيب المخزن الآن - أغلق التبادل أو المتجر أو نافذة أخرى.
 Nie należysz do żadnej gildii.	أنت لا تنتمي إلى أي نقابة.
+Nie otrzymano	لم يتم الحصول عليه
 Nie otrzymujesz doświadczenia.	لا تحصل على خبرة.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	لا يلتقط البنود (Z / ~ كالمعتاد).
 Nie podnoszę	لا ألتقط
@@ -4000,6 +4120,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	من مستوى الحصان 30
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	من G1 إلى P: حجر روح بوفي (استخدمه).
 Od G1 do P: Kamień Duchowy+.	من G1 إلى P: الحجر الروحي+.
 Od M1 do G1: księgi.	من M1 إلى G1: الكتب.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	يمكنك الحصول على كرات الثلج وأغصان الثلج من الوحوش المهزومة.
 Od:	من:
 Od: %s Do: %s	من: %s إلى: %s
 Odbicie Ataku Fizycznego: %.1f%%	انعكاس الهجوم الجسدي: %.1f%%
@@ -4320,11 +4441,15 @@ Ostrze Złotego Smoka	نصل التنين الذهبي
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	نصل حاد إلى درجة أنه يستطيع اقتلاع الروح من الجسد. سلاح للأبطال الشباب: يختفي بعد 15 يومًا من الحصول عليه (حتى لو كان مرتدىً). لا يمكن تطويره أو تغييره أو إضافة مكافآت إليه أو وضع أحجار شبحية فيه أو تبادله أو بيعه أو إيداعه في المخزن.
 Ostrze wypełnione mocą mrocznego smoka.	نصل مفعم بقوة التنين المظلم.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	تحيط بك هالة مفعمة بالطاقة. خاتم مصنوع من نار التنين يحطم التماثيل في ملاذ ميلي في لمح البصر - عندما تتوهج التماثيل بالأزرق، قف بجانب التمثال وانقر على الخاتم بزر الفأرة الأيمن. يختفي عند مغادرة الملاذ.
+Otrzymano	تم الحصول عليه
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	تحصل على نقطة مهارة ركوب واحدة عند قراءته. يختفي بعد القراءة.
 Otrzymałeś %s.	لقد حصلت على %s.
+Otrzymujesz	تحصل على
 Otrzymujesz %d Kluczy Goblina.	تحصل على %d من مفاتيح الغوبلن.
 Otrzymujesz %s Gaya.	تحصل على %s غايا.
 Otrzymujesz 1 Doblona.	تحصل على 1 دوبلون.
+Otrzymujesz 1 gałązkę bałwana.	لقد حصلت على 1 غصن ثلج.
+Otrzymujesz 1 śnieżkę.	لقد حصلت على 1 كرة ثلج.
 Otrzymujesz 100 Doblonów.	تحصل على 100 دوبلون.
 Otrzymujesz jedną z wymienionych nagród.	تحصل على إحدى المكافآت المذكورة.
 Otrzymujesz kartę królewską.	حصلت على بطاقة ملكية.
@@ -4347,6 +4472,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	تحصل على مقاومة
 Otrzymujesz odporność na ziemię na %d sek. w walce	تحصل على مقاومة الأرض لمدة %d ث في القتال
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	حصلت على اللقب %s. جهّزه في نافذة الألقاب (الصورة في نافذة الشخصية).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	تحصل في القتال على نقاط خبرة أكثر بنسبة 50%.
+Otrzymujesz Śnieżnego Bambi.	لقد حصلت على بامبي ندفة الثلج.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	لقد حصلت على عصا ندفة الثلج.
+Otrzymujesz Śnieżną Kometę.	لقد حصلت على كوميت ندفة الثلج.
 Otrzymujesz: %s.	تحصل على: %s.
 Otrzymywane Obrażenia +%d%%	الضرر المتلقى +%d%%
 Otrzymywane obrażenia +%.0f%%	الضرر المتلقى +%.0f%%
@@ -4356,6 +4484,7 @@ Otwarto: %d szt.	تم فتح: %d قطعة
 Otwiera drzwi do chwały i mocy. Nadaje wszystkie benefity Konta Premium na okres 30 dni.|Przedmiot jest zdatny do handlu.	يفتح أبواب المجد والقوة. يمنح جميع مزايا الحساب المميز لمدة 30 يوماً.|العنصر قابل للتبادل.
 Otwiera je ewolucja peta	يُفتح بتطور الحيوان الأليف
 Otwiera nawet najtrudniejsze zamki z lekkością.	يفتح حتى أصعب الأقفال بسهولة.
+Otwiera nowe miejsce na umiejętność heroicznego peta od 100 poziomu.	يفتح خانة مهارة جديدة للرفيق البطل من المستوى 100.
 Otwiera odnośnik do strony www.	يفتح رابطاً لموقع إلكتروني.
 Otwiera okno Kolekcjonera z dowolnego miejsca.	يفتح نافذة الجامع من أي مكان.
 Otwieranie przerwane, otwarto skrzynek: %d.	توقف الفتح، الصناديق المفتوحة: %d.
@@ -4493,6 +4622,7 @@ Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Ciała.	حزمة تحتوي على 25 كتابًا من كتب تعليمات المهارات المختارة عشوائيًا لـالمحاربين من فرع قوة الجسد.
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Duchowej.	حزمة تحتوي على 25 كتابًا من كتب تعليمات المهارات المختارة عشوائيًا لـالمحاربين من فرع القوة الروحية.
 Pakt Krwi	ميثاق الدم
+Pakuje wybranego peta (okno peta, klawisz U) do transportera, który można sprzedać, oddać w handlu albo schować do magazynu. Kto użyje pełnego transportera, dostaje peta z jego poziomem, ewolucją, bonusami i umiejętnościami.	يعبّئ الرفيق المحدد (نافذة الرفيق، مفتاح U) في ناقل يمكن بيعه أو تبادله أو حفظه في المستودع. من يستخدم الناقل الممتلئ يحصل على الرفيق بمستواه وتطوره وعلاواته ومهاراته.
 Palący Gniew	الغضب المحرق
 Pamiątka po bracie	تذكار الأخ
 Pamiętaj jednak, że Boss Świata nie może Ci umknąć.	لكن تذكّر أن زعيم العالم يجب ألا يفلت منك.
@@ -4530,6 +4660,8 @@ Pergamin Więzi	رق الرباط
 Perłowe Wiechy	سنابل اللؤلؤ
 Perły	اللآلئ
 Pet	حيوان أليف
+Pet Reverti	رفيق ريفيرتي
+Pet Revertus	رفيق ريفيرتوس
 Pety	الحيوانات الأليفة
 Pewne zmiany wymagają restartu gry, kontynuować?	بعض التغييرات تتطلب إعادة تشغيل اللعبة، هل تريد المتابعة؟
 Pełen werwy	مفعم بالحيوية
@@ -4670,6 +4802,7 @@ Platynowa Woda	ماء بلاتيني
 Platynowe Pudełko Kart Potwora	صندوق بطاقات الوحوش البلاتيني
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	يحتوي الصندوق البلاتيني دائمًا على بطاقة وحش عشوائية واحدة من بين جميع البطاقات - من كل مستويات المهام الـ18، بما فيها وحوش يوهارا. استخدم البطاقة لإضافتها إلى مجموعتك (نافذة بطاقات الوحوش، المفتاح J). لا يمكن المتاجرة به ولا إيداعه في المخزن.
 Platynowy Sok	عصير بلاتيني
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	ملفات pack\\dbdata ليست من zip - هل تم فك الضغط واللعبة تعمل؟
 Po ewolucji:	بعد التطور:
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	بعد إبراز هذه التذكرة لحارس الإسطبل ستتمكن من ركوب الحصان لفترة محددة.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	بعد بلوغ مستوى البطل يمكنك بهذه اللفافة الانتقال إلى مكان سري. تذكر أنه بعد الوصول إلى معبد Enigma لديك دقيقة واحدة للاستعداد لبدء الجولة. بعد ذلك لديك 4 دقائق لبدء القتال قبل نقلك من المعبد. (بلا استخدام حالياً - سيأتي مع تحديث Yohara القادم.)
@@ -4725,6 +4858,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	أثناء القتا�
 Podczas walki otrzymasz efekt eliksiru księżyca	ستحصل أثناء القتال على تأثير إكسير القمر
 Podczas walki otrzymasz efekt eliksiru słońca	ستحصل أثناء القتال على تأثير إكسير الشمس
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	تسلل إلى العدو من الخلف ووجّه ضربة قاتلة.|تتعزز بـ: القوة (++)، المناورة (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	اقترب من العدو بسرعة ووجّه ضربة قاتلة.|يتقوى بـ: القوة (++)، المناورة (++).
 Podglad EQ	معاينة العتاد
 Podgląd niedostępny.	المعاينة غير متاحة.
 Podgląd skrzynki	معاينة الصندوق
@@ -4741,9 +4875,13 @@ Podnosi PE i magiczny atak.	يرفع نقاط الأسلوب والهجوم ال
 Podnosi PŻ i obronę.	يرفع نقاط الحياة والدفاع.
 Podnosi atak i uniki.	يرفع الهجوم والمراوغة.
 Podnosi atak.	يرفع الهجوم.
+Podnosi bonus peta: maks. PŻ (do 4000) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	يرفع علاوة الرفيق: أقصى HP (حتى 4000) بمستوى واحد (المستويات 0-5، رفيق من المستوى 1).
+Podnosi bonus peta: silny przeciwko potworom (do 20%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	يرفع علاوة الرفيق: قوي ضد الوحوش (حتى 20%) بمستوى واحد (المستويات 0-5، رفيق من المستوى 1).
+Podnosi bonus peta: szansa na krytyczne uderzenie (do 10%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	يرفع علاوة الرفيق: فرصة الضربة الحرجة (حتى 10%) بمستوى واحد (المستويات 0-5، رفيق من المستوى 1).
 Podnosi szansę na pomyślne przeczytanie następnej Księgi Umiejętności (lub Kamienia Duchowego). Niezdatna do handlu.	ترفع فرصة النجاح في قراءة كتاب المهارات التالي (أو الحجر الروحي). غير قابلة للمتاجرة.
 Podnosi szansę na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.	يرفع فرصة توجيه ضربة حرجة أثناء القتال بنسبة 20% لمدة 10 دقائق.
 Podnosi szansę na zadanie przeszywającego uderzenia podczas walki o 20% przez 10 minut.	يرفع فرصة توجيه ضربة نافذة أثناء القتال بنسبة 20% لمدة 10 دقائق.
+Podnosi szansę pomyślnej nauki o mnożnik 1,75.	يرفع فرصة التعلّم الناجح بمضاعف 1,75.
 Podnosi szansę pomyślnej nauki umiejętności w następnej książce o mnożnik 2,5.	يرفع فرصة نجاح تعلم المهارة في الكتاب التالي بمعامل 2.5.
 Podnoszenie (filtr jak pod Ctrl+Z)	الالتقاط (مرشّح Ctrl+Z)
 Podnoszenie przedmiotów z ziemii szybsze o 500%.	التقاط العناصر من الأرض أسرع بنسبة 500%.
@@ -4823,6 +4961,7 @@ Polowanie na metiny zamiast na zwykle potwory.	صيد أحجار ماتين بد
 Pomarańczowa Woda	ماء برتقالي
 Pomarańczowy Sok	عصير برتقالي
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	تم تخطي %d بندًا لعدم توفر سعر للوضع المختار.
+Pomiń animację	تخطي الرسوم المتحركة
 Pomoc Smoka Buffi	مساعدة التنين من بوفي
 Pomocy!	النجدة!
 Pomocy: walczą z tym, co cię atakuje.	النجدة: يقاتلون ما يهاجمك.
@@ -4841,9 +4980,11 @@ Poniedziałek	الاثنين
 Poniżej %d godz.	أقل من %d ساعة
 Ponowne użycie po %s	يمكن استخدامه مجدداً بعد %s
 Ponowne użycie za: %d min %d s	إعادة الاستخدام بعد: %d د %d ث
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	يحسّن جودة البنود المخصصة للفحص، فتزداد فرصة قبولها.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	يحسّن جودة العناصر المخصصة للأبحاث، مما يزيد فرصة قبولها. العنصر التالي المسلَّم للأبحاث إلى عالم الأحياء Chaegirab أو Seon-Pyeong تبلغ فرصة قبوله 90% بدلاً من 60%. لا ينطبق على مهام Yohara.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	يحسّن جودة العناصر المخصصة للأبحاث، مما يزيد فرصة قبولها. العنصر التالي المسلَّم للأبحاث إلى عالم الأحياء Chaegirab أو Seon-Pyeong تبلغ فرصة قبوله 90% بدلاً من 60%. لا ينطبق على مهام Yohara. هذا العنصر غير قابل للتبادل.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	يحسّن جودة العناصر المخصصة للأبحاث، مما يزيد فرصة قبولها. العنصر التالي المسلَّم للأبحاث إلى عالم الأحياء Chaegirab أو Seon-Pyeong تبلغ فرصة قبوله 90% بدلاً من 60%. لا ينطبق على مهام Yohara. هذا العنصر قابل للتبادل.
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest niezdatny do handlu.	يحسّن جودة البنود المخصصة للفحص، فتزداد فرصة قبولها. هذا البند غير قابل للتداول.
 Poproś o nowy kod (max 2 razy)	اطلب رمزاً جديداً (الحد الأقصى: 2)
 Poprzednia	السابق
 Poprzednia próba nieudana - ta kosztuje też Gaya i się uda.	فشلت المحاولة السابقة - هذه تكلّف أيضاً غايا وستنجح.
@@ -4901,6 +5042,7 @@ Potrzebujesz %d Kart Nowego Początku.	تحتاج إلى %d من بطاقات ا
 Potrzebujesz Resetu Sklepu Gaya.	تحتاج إلى إعادة تعيين متجر غايا.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	تحتاج إلى كرة مصير الحيوان الأليف (تاجرة المتفرقات).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	تحتاج إلى المستوى %d على الأقل لتتمكن من استخدام وضع PvP.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	ما زلت بحاجة إلى 15 عصا ندفة الثلج.
 Potrzebujesz pieczęci Buffi.	تحتاج إلى ختم بوفي.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	تحتاج إلى روح واحدة من كل من السيف والحماية والحلية والنور.
 Potrzebuję Wędki.	أحتاج إلى صنارة صيد.
@@ -4942,6 +5084,7 @@ Powszechne mięso, cenione za smak.	لحم شائع يُقدَّر لمذاقه.
 Powód	السبب
 Powód zgłoszenia:	سبب البلاغ:
 Poz.	مس. 
+Poz. / CL	مس. / CL
 Poz. czempiona	مستوى البطل
 Poziom %d	المستوى %d
 Poziom %d (%s), absorpcja %.1f%%	المستوى %d (%s)، الامتصاص %.1f%%
@@ -4987,8 +5130,10 @@ Pozostały Czas Używania	مدة الاستخدام المتبقية
 Pozostały czas: %d	الوقت المتبقي: %d
 Pozostały czas: %d s	الوقت المتبقي: %d ث
 Pozwala Ci na pokazanie przedmiotu z twojego ekwipunku na czacie.	يتيح لك عرض عنصر من مخزونك في الدردشة.
+Pozwala na przeczytanie następnej księgi w przypadku niepomyślnej nauki.	يتيح لك قراءة الكتاب التالي في حال فشل التعلّم.
 Pozwala przedłużyć Pierścień Wielkanocny o dodatkowy 1 dzień. Istnieje szansa na niepowodzenie.	يتيح تمديد خاتم الفصح يوماً إضافياً واحداً. هناك فرصة للفشل.
 Pozwala wylosować nowe cele misji Kart Potworów.	يتيح سحب أهداف جديدة لمهمة بطاقات الوحوش.
+Pozwala zapomnieć jedną umiejętność peta: kliknij ją prawym przyciskiem w oknie peta.	يتيح نسيان مهارة واحدة للرفيق: انقر عليها بزر الفأرة الأيمن في نافذة الرفيق.
 Pozwala zresetować misję Kart Potworów ponad darmowy reset (raz na 24 godziny).	يتيح إعادة ضبط مهمة بطاقات الوحوش بما يزيد على إعادة الضبط المجانية (مرة كل 24 ساعة).
 Pozwolenie na Wzmocn. Przedmiotu	تصريح تعزيز العنصر
 Pozwolenie na Zaczar. Przedmiotu	تصريح سحر العنصر
@@ -5078,6 +5223,7 @@ Prosty filtr (zaawansowany: Opcje Gry -> Dodatkowe).	مرشّح بسيط (الم
 Prosty rozpryskowy atak	هجوم متناثر بسيط
 Proszę wpisać nazwę sklepu	يرجى إدخال اسم المتجر
 Proszę wybrać czas trwania sklepu	يرجى اختيار مدة المتجر
+Proteinowa Przekąska	وجبة بروتين خفيفة
 Prowadza stragan: %s	يدير متجرا: %s
 Prowadza stragan: -	يدير متجرا: -
 Prywatność	الخصوصية
@@ -5088,6 +5234,7 @@ Przeb. Księga Zwierza	كتاب الحيوان المستيقظ
 Przebicie	الاختراق
 Przebicie bloku	اختراق الصد
 Przebicie odpornosci na omdlenie	اختراق مقاومة الإغماء
+Przebudzenie Echa	إيقاظ الصدى
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	كتاب مستيقظ مليء بالمعرفة عن الحيوانات. افتحه لتحصل على كتاب حيوان عشوائي (مثل صندوق كتب الحيوانات الأليفة).
 Przebudzony	المستيقظ
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	اسحب سلاحاً أو درعاً أو زياً إلى إحدى الخانات في الأعلى.
@@ -5482,6 +5629,7 @@ Rozmiar okna:	حجم النافذة:
 Rozpadlina Dusz	صدع الأرواح
 RozpadlinaD. 1830 15794	صدع الأرواح 1830 15794
 Rozpocznij	ابدأ
+Rozpoczął się Event Płatków Śniegu.	لقد بدأت احتفالية ندفة الثلج.
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	لتبديد السحر فرصة %d%% لصعق الخصم
 Rozszerzenie	التوسعة
 Rozszerzenie Sklepu Gaya	توسيع متجر غايا
@@ -5559,6 +5707,7 @@ Rynek dla takiego stosu: %s - %s	السوق لكومة كهذه: %s - %s
 Rynek: brak porownywalnych ofert.	السوق: لا توجد عروض مماثلة.
 Rytualny składnik, symbol siły i odwagi.	مكوّن طقسي، رمز القوة والشجاعة.
 Ryzykujesz utratą przedmiotu!	أنت تخاطر بفقدان عنصر!
+Rzadki kamień z bossów. U Kowala przemienia broń 75. poziomu +9 w broń przebudzoną +0, zachowując bonusy i kamienie (koszt: 200 000 000 Yang).	حجر نادر يسقط من الزعماء. لدى الحداد يحوّل سلاح المستوى 75 +9 إلى سلاح مستيقظ +0، مع الاحتفاظ بعلاواته وأحجاره (التكلفة: 200 000 000 يانغ).
 Rzadki metal, wchłaniający energię magiczną, idealny do potężnych broni i pancerzy.	معدن نادر يمتص الطاقة السحرية، مثالي للأسلحة والدروع القوية.
 Rzadki minerał o ogromnej mocy, niezbędny do tworzenia potężnych przedmiotów alchemicznych.	معدن نادر ذو قوة هائلة، ضروري لصنع عناصر كيميائية قوية.
 Rzadkie drewno, pulsujące magiczną energią.	خشب نادر ينبض بالطاقة السحرية.
@@ -5998,6 +6147,7 @@ Skrzynia Nemere (PB)	صندوق نيميري (ا.ح)
 Skrzynia Nimfy Wodnej	صندوق حورية الماء
 Skrzynia Piasków	صندوق الرمال
 Skrzynia Przebudzenia	صندوق اليقظة
+Skrzynia Płatków Śniegu	صندوق ندفة الثلج
 Skrzynia Rankingu Wieży	صندوق ترتيب برج الجحيم
 Skrzynia Razadora (PB)	صندوق رازادور (ا.ح)
 Skrzynia Sierpu	صندوق الهلال
@@ -6030,6 +6180,7 @@ Skróty klawiszowe	اختصارات لوحة المفاتيح
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	ركّز هجماتك على بيضة التنين المتجمدة قبل أن تختفي بعد %d ثانية.
 Skóra Przeklętego Niedźwiedzia	جلد الدب الملعون
 Skóra Przeklętego Tygrysa	جلد النمر الملعون
+Skórka broni znowu widoczna.	مظهر السلاح ظاهر من جديد.
 Skąd	المصدر
 Składnik do produkcji lekarstwa iluzji.	مكوّن لإنتاج دواء الوهم.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	مكوّن لتطوير أحجار الروح عند الحداد (من +4): يلزم 1 و1 و2 و2 و3 قطع للدرجات التالية، إلى جانب الغبار السحري. يسقط من ساحرة الجليد القوية (كهف المنفيين) وBeran-Setaou (عرين التنين) وملكة الأدغال (الأدغال القديمة).
@@ -6113,6 +6264,7 @@ Sprzedaż: bez powiadomienia	البيع: بدون إشعار
 Sprzedaż: tylko linijka na czacie (bez szeptu)	البيع: سطر في الدردشة فقط (بدون همس)
 Spróbować awansu konia na %d poziom?	هل تريد محاولة ترقية الحصان إلى المستوى %d؟
 Spróbuj awansu	جرّب الترقية
+Spróbuj ponownie za %d min.	يرجى المحاولة مرة أخرى في غضون %d دقيقة.
 Spróbuj ponownie za chwilę.	حاول مجدداً بعد قليل.
 Spróbuj później.	حاول لاحقاً.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	أنزل الأجراس على خصمك ودع الصدى المتردد يحطم جمجمته. سلاح للأبطال الشباب: يختفي بعد 15 يومًا من الحصول عليه (حتى لو كان مرتدىً). لا يمكن تطويره أو تغييره أو إضافة مكافآت إليه أو وضع أحجار شبحية فيه أو تبادله أو بيعه أو إيداعه في المخزن.
@@ -6193,6 +6345,31 @@ Stone	حجر
 Stop: główna nagroda	توقف: المكافأة الرئيسية
 Stopien absorpcji: %d%%	نسبة الامتصاص: %d%%
 Stopien absorpcji: %d%% - %d%%	نسبة الامتصاص: %d%% - %d%%
+Stopień 2.	مستوى 2
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين موجود
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين غير موجود
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين موجود
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين موجود
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين غير موجود
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين موجود
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين موجود
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين غير موجود
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين موجود
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين موجود
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين غير موجود
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين موجود
+Stopień 2.: Nie otrzymano	مستوى 2: لم يتم الحصول عليه
+Stopień 2.: Otrzymano	مستوى 2: تم الحصول عليه
+Stopień 3.	مرتبة 3
+Stopień 3.: Nie otrzymano	مرتبة 3: لم يتم الحصول عليه
+Stopień 3.: Otrzymano	مرتبة 3: تم الحصول عليه
+Stopień 4.	مرتبة 4
+Stopień 4.: Nie otrzymano	مرتبة 4: لم يتم الحصول عليه
+Stopień 4.: Otrzymano	مرتبة 4: تم الحصول عليه
 Stopień absorpcji: %.1f%%	نسبة الامتصاص: %.1f%%
 Stopień: %s	الرتبة: %s
 Straszydlo Zodiaku	بعبع الأبراج
@@ -6296,6 +6473,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	لا يمكن �
 Sun Herb	عشبة الشمس
 Super Kamienie Metin (+%d)	أحجار ماتين الخارقة (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	المكمّل (حتى 5 قطع): صغير +1%، متوسط +2%، كبير +4%، قوي +10% للقطعة.
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	تزيد الإضافات (حتى 5) الفرصة - وكلما زادت الشظايا زادت أكثر.
 Sura (Broń)	سورا (سلاح)
 Sura (Czarna Magia)	سورا (السحر الأسود)
 Sura Armor	درع السورا
@@ -6396,6 +6574,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	النسبة: %d%%
 Szansa: %s%%	النسبة: %s%%
 Szansa: %s%% (+%d%%)	النسبة: %s%% (+%d%%)
+Szanse na nagrody	فرص الجوائز
 Szara Mikstura	جرعة رمادية
 Szara Woda	ماء رمادي
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	سيتم تدمير الوشاح 2 إذا فشل الدمج.
@@ -6477,6 +6656,28 @@ Sztandar Czaszki	راية الجمجمة
 Sztuk: %d	الكمية: %d
 Sztuk: %d |	القطع: %d | 
 Sztuk: %s	القطع: %s
+Sztuka Bogobójcy	فن قاتل الآلهة
+Sztuka Bożego Błogosławieństwa	فن البركة الإلهية
+Sztuka Cienia	فن الظل
+Sztuka Mistrza Bossów	فن سيد الزعماء
+Sztuka Mistrza Broni	فن سيد الأسلحة
+Sztuka Mistrza Magii	فن سيد السحر
+Sztuka Mistrza Łowów	فن سيد الصيد
+Sztuka Najwyższego Mędrca	فن الحكيم الأعظم
+Sztuka Najwyższego Wojownika	فن المحارب الأعظم
+Sztuka Siły	فن القوة
+Sztuka Wiedzy	فن المعرفة
+Sztuka Łowcy Bossów	فن صائد الزعماء
+Sztuka Łowcy Broni	فن صائد الأسلحة
+Sztuka Łowcy Magii	فن صائد السحر
+Sztuka Łowcy Metinów	فن صائد ماتين
+Sztuka Łowcy Nieumarłych	فن صائد الزومبي
+Sztuka Łowcy Potworów	فن صائد الوحوش
+Sztuka Świętego Żywiołu	فن العنصر المقدس
+Sztuka Świętej Ochrony	فن الحماية المقدسة
+Sztuka Świętej Wody	فن الماء المقدس
+Sztuka Świętej Zbroi	فن الدرع المقدس
+Sztuka Życia	فن الحياة
 Szturmowy Okrzyk	صرخة المعركة
 Sztylet Anielski	خنجر الملاك
 Sztylet Arkt. Króla	خنجر ملك القطب
@@ -6564,9 +6765,11 @@ Ta mocno zamknięta skrzynia zawiera naszyjnik. Aby ją otworzyć, potrzebny jes
 Ta mocno zamknięta skrzynia zawiera talizman. Aby ją otworzyć, potrzebny jest idealny klucz.	يحتوي هذا الصندوق المحكم الإغلاق على تميمة. لفتحه تحتاج إلى المفتاح المثالي.
 Ta opcja jest dostępna od 2. gwiazdki.	هذا الخيار متاح بدءًا من النجمة رقم 2.
 Ta pieczęć przywołuje uroczego Feniksa Jadeitu.	يستدعي هذا الختم عنقاء اليشب اللطيفة.
+Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb.	تم استخراج هذا الصندوق من جحيم النار، عرين رازادور. وفيه كنز ملكي حقيقي.
 Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	استُخرج هذا الصندوق من مطهر النار، عرين Razador. بداخله كنز ملكي حقيقي. يمكن فتحه 3 مرات - في كل مرة يمنح شيئاً.
 Ta skrzynia została wydobyta z Erebu. Znajduje się w niej prawdziwy królewski skarb.	استُخرج هذا الصندوق من إيريبوس. بداخله كنز ملكي حقيقي.
 Ta skrzynia została wydobyta z Groty Wygnańców. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 2 razy - za każdym razem coś daje.	استُخرج هذا الصندوق من كهف المنفيين. بداخله كنز ملكي حقيقي. يمكن فتحه مرتين - في كل مرة يمنح شيئاً.
+Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb.	تم استخراج هذا الصندوق من أرض الجليد، عرين نمير. وفيه كنز ملكي حقيقي.
 Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	استُخرج هذا الصندوق من أرض الجليد، عرين Nemere. بداخله كنز ملكي حقيقي. يمكن فتحه 3 مرات - في كل مرة يمنح شيئاً.
 Ta skrzynia została wydobyta ze Schronienia Królowej Smoków Meley. Znajduje się w niej prawdziwy królewski skarb. Przedmiot ten jest zdatny do handlu.	استُخرج هذا الصندوق من ملاذ ملكة التنانين ميلي. بداخله كنز ملكي حقيقي. هذا البند قابل للمتاجرة.
 Ta skrzynka nic nie wydaje.	هذا الصندوق لا يعطي شيئاً.
@@ -6650,6 +6853,7 @@ Ten legendarny kamień służy do ulepszenia mistrzowskich umiejętności dopala
 Ten magiczny klucz aktywuje portal do Świątyni Smoka (SZC). Zostawia go Generał Yonghan (SZC), który pojawia się po Kapitanie Yonghanie (SZC-110). Duch Sura (SZC) chce trzech od każdego.	يفعّل هذا المفتاح السحري بوابة معبد التنين (ف.ز). يسقطه الجنرال يونغهان (ف.ز) الذي يظهر بعد القائد يونغهان (ف.ز-110). روح السورا (ف.ز) تريد ثلاثة من كل نوع.
 Ten magiczny marmur daje szansę na zerwanie dodatkowych kwiatów na 1 godzinę.	يمنحك هذا الرخام السحري فرصة لقطف أزهار إضافية لمدة ساعة واحدة.
 Ten magiczny marmur pokazuje informacje o złowionej rybie i zwiększa szansę na udany połów o 2%.	يكشف هذا الرخام السحري معلومات عن السمكة التي اصطدتها ويزيد فرصة نجاح الصيد بنسبة 2%.
+Ten magiczny marmur pokazuje informacje o złowionej rybie. Zwiększa szansę na pomyślne wyłowienie ryby o 2%.	يعرض هذا الرخام السحري معلومات عن السمكة المصطادة. يزيد فرصة صيد السمكة بنجاح بنسبة 2%.
 Ten materiał jest potrzebny do ulepszania Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora+.	هذه المادة لازمة لتطوير قبعة الأفعى. يمكنك العثور عليها في صندوق بالاتور الجليدي+.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora.	هذه المادة مطلوبة لصنع قبعة الأفعى. يمكنك العثور عليها في صندوق بالاتور الجليدي.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz otrzymać go w Sklepie Gaya.	هذه المادة مطلوبة لصنع قبعة الأفعى. يمكنك الحصول عليها من متجر غايا.
@@ -6733,6 +6937,7 @@ The store is closed. You cannot sell items.	المتجر مغلق. لا يمكن
 Theowahdan	ثيووهدان
 This item is not available for sale at this time.	هذا العنصر غير متاح للبيع في الوقت الحالي.
 Tigris Zodiaku	تيغريس الأبراج
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	اضرب عدوك بسرعة مذهلة.|يتقوى بـ: القوة (++).
 To jajo straciło ważność.	انتهت صلاحية هذه البيضة.
 To nie jest Suplement albo nie można go teraz użyć.	هذا ليس مكمّلاً أو لا يمكن استخدامه الآن.
 To nie jest księga umiejętności.	هذا ليس كتاب مهارة.
@@ -6769,7 +6974,9 @@ Trafienia	الإصابات
 Transfer bonusów	نقل المكافآت
 Transfer obrazen do PM	تحويل الضرر إلى نقاط المانا
 Transformuj kostium	تحويل الزي
+Transporter Peta	ناقل الرفيق
 Transporter jest pusty.	المنقل فارغ.
+Transporter z Petem	ناقل مع رفيق
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	يدرّب مهارة بوفي من الرتبة G1 إلى P، مثل الحجر الروحي للمهارات العادية (نقاط الرتبة، المحاولة التالية بعد 12 ساعة، لفيفة طرد أرواح الشر فورًا). يسقط من أحجار ماتين والزعماء بدءًا من الغابة المسحورة فما فوق.
 Trio z Jaskiń	ثلاثي الكهوف
 Troll Strzelec (mrok)	رامي التروّل (ظلام)
@@ -6825,8 +7032,10 @@ Twoje buffy: %d	تعزيزاتك: %d
 Twoje konto jest zablokowane.	حسابك محظور.
 Twoje konto nie może być użyte.	لا يمكن استخدام حسابك.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	مركزك عند آخر زعيم: %d (مستوى الغنيمة %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	مركزك: %d   (مستوى البطل: %d، الخبرة: %s)
 Twoje miejsce: %d (wynik: %s)	مركزك: %d   (النتيجة: %s)
 Twoje obrażenia: %s	ضررك: %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	ملفاتك من zip مختلف عن التغييرات الحالية للخادم.
 Twoje podarki	هداياك
 Twoje punkty i pozostałe karty zostaną zresetowane.	ستُعاد نقاطك والبطاقات المتبقية إلى الصفر.
 Twoje punkty rangi w tym sezonie: %d	نقاط رتبتك في هذا الموسم: %d
@@ -6837,6 +7046,8 @@ Tworzenie sklepu	إنشاء متجر
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	هجومك سريع كالقذيفة.|تتعزز بـ: القوة (++)، المناورة (+)، قوة الحياة (+).
 Twój drop	غنيمتك
 Twój drop - trzyma go dla ciebie	غنائمك - يحتفظ بها لك
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	العميل لديك قديم (العميل %s، الخادم يتطلب %s) - شغّل برنامج تحديث Yohara.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	العميل لديك أحدث من إصدار الخادم (العميل %s، الخادم %s) - حدّث الخادم (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	بلغ حصانك المستوى %(a)d!
 Twój koń osiągnął najwyższy poziom.	بلغ حصانك أعلى مستوى.
 Twój koń osiągnął najwyższy, 40 poziom.	بلغ حصانك أعلى مستوى، وهو 40.
@@ -6886,6 +7097,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	اللقب: %s  -  فائزو الم
 Tytuły	الألقاب
 Tytuły rankingu:	ألقاب التصنيف:
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	تحيط بهذا الإرث العائلي الشيطاني هالة شؤم لا يرتعد منها الأعداء وحدهم. سلاح للأبطال الشباب: يختفي بعد 15 يومًا من الحصول عليه (حتى لو كان مرتدىً). لا يمكن تطويره أو تغييره أو إضافة مكافآت إليه أو وضع أحجار شبحية فيه أو تبادله أو بيعه أو إيداعه في المخزن.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	هذا الصندوق تركه رجل ثلج ويحتوي على مكافآت مختلفة. غير قابل للمتاجرة. احتفالية ندفة الثلج.
 Ubr. Krwaw. Księżyca	بدلة القمر الدموي
 Ubr. Śmiertelnej Nocy	بدلة الليل القاتل
 Ubranie Morfa	بدلة مورف
@@ -6940,6 +7152,7 @@ Ukończone księgi misji	كتب المهام المكتملة
 Ukończone lochy	السجون المكتملة
 Ukończone wyprawy	البعثات المكتملة
 Ukończone: %d / %d	المكتمل: %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	إخفاء Buffi (الخاص بك والآخرين؛ تستمر التعزيزات في العمل)
 Ukryj aury umiejętności	إخفاء هالات المهارات
 Ukryj budynki i obiekty	إخفاء المباني والأجسام
 Ukryj cudze	أخفِ الآخرين
@@ -7102,12 +7315,14 @@ Vargulf	فارغولف
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	قد يحتوي الصندوق الذهبي اللامع على تعاويذ العناصر أو سلاح أو أوشحة الأبراج.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	في قديم الزمان كان البشر يطاردون الطرائد حتى الموت. تستهلك نقاط التحمل (الشريط الأصفر). تزيد سرعة الحركة حتى 150 نقطة (مشيًا)، وعلى الظهر دون حد.
 W dół	لأسفل
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	لا يوجد ملف dbdata_stamp.txt في مجلد اللعبة - هل تم فك ضغط zip في مكان آخر؟
 W górę	لأعلى
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	قد يحتوي الصندوق الأخضر الزاهي على سلاح أو أوشحة أو شارات الأبراج.
 W klatce: %s	في القفص: %s
 W magazynie nie ma stosów do połączenia.	لا توجد حزم للدمج في المخزن.
 W magazynie: %s szt.	في المخزن: %s قطعة
 W pobliżu jest zakryta [5].	توجد [5] مقلوبة بالقرب.
+W przypadku oddania uszkodzonego przedmiotu do analizy Biologa, będziesz mógł oddać następny bez potrzeby odczekania czasu.	عند تسليم بند تالف إلى البيولوجي للتحليل، ستتمكن من تسليم البند التالي دون انتظار.
 W przypadku użycia Burzy Szponów z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Burzy Szponów o 5 sekund.	عند استخدام عاصفة المخالب، باحتمال %d%% يقل وقت إعادة شحن عاصفة المخالب التالية بمقدار 5 ثوانٍ.
 W przypadku użycia Fali Śmierci z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Fali Śmierci o 5 sekund.	عند استخدام موجة الموت، باحتمال %d%% يقل وقت إعادة شحن موجة الموت التالية بمقدار 5 ثوانٍ.
 W przypadku użycia Meteoru z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Meteoru o 5 sekund.	عند استخدام النيزك، باحتمال %d%% يقل وقت إعادة شحن النيزك التالي بمقدار 5 ثوانٍ.
@@ -7121,6 +7336,7 @@ W skrzyni był Bilet Skarbów!	كانت في الصندوق تذكرة كنز!
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	في الصندوق مكافأة ثمينة لك. مكافأة تركيب أحجية الصيد في 10 محاولات أو أقل. يمكن فتحه ثلاث مرات.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	في الصندوق مكافأة ثمينة لك. مكافأة تركيب أحجية الصيد في 11-24 محاولة. يمكن فتحه مرتين.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	في الصندوق مكافأة ثمينة لك. مكافأة تركيب أحجية الصيد في 25 محاولة أو أكثر. يمكن فتحه مرة واحدة.
+W slocie	يبقى
 W sprzedaży są cenne przedmioty (%d), kontynuować?	هناك بنود ثمينة معروضة للبيع (%d)، هل تريد المتابعة؟
 W stacku jest: %d szt.	في الكومة: %d قطعة
 W stosie: %d szt. za %s	في الكومة: %d قطعة بمبلغ %s
@@ -7209,6 +7425,7 @@ Wartość bonusu taka albo wyższa	قيمة المكافأة مساوية أو �
 Wartość sklepu przekracza 2 miliardy Yang.	قيمة المتجر تتجاوز 2 مليار يانغ.
 Warunek: bonus o co najmniej podanej wartości	الشرط: خاصية بقيمة لا تقل عن القيمة المحددة
 Warunki	الشروط
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	شروط التحويل (برج محصن، خريطة الاحتفاليات، عدم تطابق مستوى الوحش، لا يوجد وحوش في الجوار)
 Warunki Użytkowania	شروط الاستخدام
 WawozPlnW 1106 15997	مضيق رياح الشمال 1106 15997
 Waz Kerberos	أفعى كيربيروس
@@ -7514,9 +7731,14 @@ Wymagany poziom do zakupu: %d	المستوى المطلوب للشراء: %d
 Wymagany poziom postaci: 75	مستوى الشخصية المطلوب: 75
 Wymagany poziom: %d	المستوى المطلوب: %d
 Wymiana ksiąg umiejętności	تبديل كتب المهارات
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	الاستبدال مقابل 1 عصا ندفة الثلج
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	الاستبدال غير ممكن. يمكنك الاستبدال مرة أخرى في:
 Wymiana u: %s	استبدال لدى: %s
 Wymiana: %s	استبدال: %s
 Wymiany	التبادلات
+Wymiany możesz dokonać 3x podczas eventu.	يمكنك التبادل 3 مرات خلال الاحتفالية.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	يمكنك التبادل 5 مرات في غضون 24 ساعة. الوقت المتبقي حتى اعادة التعيين:
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	يمكنك التبادل 5 مرات في غضون 24 ساعة. الوقت المتبقي حتى اعادة التعيين: -
 Wymienić %d ksiąg na %d nowych za %s Yang?	هل تريد تبديل %d كتب بـ%d جديدة مقابل %s يانغ؟
 Wyniki odświeżają się co minutę.	تتحدث النتائج كل دقيقة.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	يسقط من محارة الأعماق في أطلال أتلانتس. سلّمه إلى عمود المحار المناسب.
@@ -7571,11 +7793,13 @@ Wyzeruj	تصفير
 Wyzwiska	شتائم
 Wyłowione ryby	الأسماك المصيدة
 Wyłączone	معطّل
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	معطّل - لن تلقي Buffi هذا التعزيز.
 Wyłączone - decydują tylko warunki poniżej	معطّل - تقرر الشروط أدناه فقط
 Wyłączono tryb edycji sklepu.	تم تعطيل وضع تعديل المتجر.
 Wyłączony	معطّل
 Wyślij boty	أرسل الروبوتات
 Wzgórze Wukonga	تل ووكونغ
+Wziąć udział mogą tylko postaci od poziomu 60.	يمكن فقط للشخصيات من المستوى 60 المشاركة.
 Wzmacnia losową wolę SungMa.	يعزز إرادة SungMa عشوائية.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	تعزز إرادة سونغ ما عشوائية. عند إضافتها توجد فرصة لمكافأة مضاعفة.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	تقوي قوة الشريك.|تتعزز بـ: الذكاء (++)، مستوى الشخصية.
@@ -7585,6 +7809,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	يعزز إرادة سون�
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	يعزز إرادة سونغ ما (قوة الحياة) لديك بمقدار +5 لمدة 30 دقيقة.
 Wzmacniające	تعزيزية
 Wzmocnienie (max. 5)	التعزيز (الحد الأقصى 5)
+Wzmocnienie Echa	تعزيز الصدى
 Wzmocnienie Obrony +%d%%	تعزيز الدفاع +%d%%
 Wzmocnienie obrony	تعزيز الدفاع
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	عزّز نصلك بروح قوية.|تتعزز بـ: الذكاء (++)، مستوى الشخصية.
@@ -7640,11 +7865,13 @@ Włóż oba przedmioty.	ضع البندين معاً.
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	تفعيل / تعطيل المرشّح (معطّل: تلتقط كل شيء)
 Włącza je właściciel serwera w launcherze.	يفعّلها مالك الخادم في المشغّل.
 Włącza tryb nocy na większości map.	يفعّل الوضع الليلي على معظم الخرائط.
+Włączone - Buffi rzuca to wzmocnienie.	مفعّل - تلقي Buffi هذا التعزيز.
 Włączono tryb edycji sklepu.	تم تفعيل وضع تعديل المتجر.
 Włączony	مفعّل
 Wściekły Cierń	الشوكة الغاضبة
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	غاضب، شائك، وبلا رحمة. سلاح للأبطال الشباب: يختفي بعد 15 يومًا من الحصول عليه (حتى لو كان مرتدىً). لا يمكن تطويره أو تغييره أو إضافة مكافآت إليه أو وضع أحجار شبحية فيه أو تبادله أو بيعه أو إيداعه في المخزن.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	X/Y بالأمتار العامة. Ctrl + نقرة على الخريطة = انتقال فوري.
+YOHARA+ i misje	YOHARA+ والمهام
 Ya-Sang-Gab	يا-سانغ-غاب
 Yang na zabójstwo	يانغ لكل قتلة
 Yang z potworów +%d%%	اليانغ من الوحوش +%d%%
@@ -7690,6 +7917,7 @@ Z jaja: %s	من البيضة: %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	من كل خانة يمكنك شراء شيء واحد في كل عرض.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	مع زي مطابق: +800 نقطة حياة، +15 قيمة هجوم
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	مع تسريحة مطابقة: +800 نقطة حياة، +15 قيمة هجوم
+Z poziomem Czempiona: +50%, +10%, +5%	مع مستوى البطل: +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	بفرصة %d%% تتم إعادة ضبط فترة تهدئة مهاراتك
 Z łukiem	بالقوس
 Z. Eliksir Mocy Płn. W.	إكسير قوة رياح الشمال الذهبي
@@ -7809,6 +8037,7 @@ Zamarznięty Wódz Wojenny	سيد الحرب المتجمد
 Zamarznięty Zwiadowca	الكشاف المتجمد
 Zamarznięty Łowca	الصياد المتجمد
 Zamek Przeznaczenia	قفل القدر
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	أغلق اللعبة وشغّلها عبر MT2009-Yohara-Patcher.exe - سيقوم بتنزيل الملفات بنفسه.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	أغلق التبادل أو نافذة إعداد المتجر قبل دمج البنود أو فرزها.
 Zamknij liste	إغلاق القائمة
 Zamknij najpierw handel, sklep i magazyn.	أغلق التبادل والمتجر والمخزن أولًا.
@@ -7868,6 +8097,7 @@ Zawiera losowy przedmiot.	يحتوي على عنصر عشوائي.
 Zawiera losowy przedmiot. Może zawierać księgę do nauki 9. umiejętności.	يحتوي على عنصر عشوائي. قد يحتوي على كتاب لتعلم المهارة التاسعة.
 Zawiera losowy rzadki przedmiot. Nagroda za pokonanie Bossa Świata.	يحتوي على بند نادر عشوائي. مكافأة هزيمة زعيم العالم.
 Zawiera losową księgę umiejętności konia.	يحتوي على كتاب مهارات عشوائي للحصان.
+Zawiera losową księgę umiejętności peta.	يحتوي على كتاب مهارة عشوائي للرفيق.
 Zawiera misję w Wąwozie Północnego Wiatru, za którą otrzymasz nagrodę, jeśli ją pomyślnie ukończysz. Od poziomu: 120.	يحتوي على مهمة في مضيق رياح الشمال تحصل منها على مكافأة إذا أكملتها بنجاح. من المستوى: 120.
 Zawiera nagrody dla dzielnych wojowników służących w Dolinie Seungryong.	يحتوي على مكافآت للمحاربين الشجعان الذين يخدمون في وادي Seungryong.
 Zawiodłeś.	لقد فشلت.
@@ -7878,6 +8108,8 @@ Zaznacz wszystkie	تحديد الكل
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	ستختفي المهام المحددة من القائمة كأنها لم تكن قط.
 Zaznaczone: %d z %d	المحدد: %d من %d
 Zaznaczony/Losowy cel	هدف محدد/عشوائي
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	اشحن نجومك الروحية بـ 30 حياة لتحصل بها على دخول معبد زودياك.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	اشحن نجومك الروحية بـ 30 حياة لتحصل بها على دخول معبد زودياك. بند قابل للتداول.
 Założone części zestawu: %d/%d	أجزاء المجموعة المرتداة: %d/%d
 Założone części zestawu: %d/2	أجزاء المجموعة المرتداة: %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	جهّزته أنت - لن ينزعه الرفيق
@@ -7891,6 +8123,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	اجمع الشارات لاستبدالها بصناديق أو بمواد التطوير.
 Zbieranie dla Biologa zamiast bicia poziomow.	الجمع من أجل عالم الأحياء بدلًا من رفع المستويات.
 Zbierz %(n)s ziół	اجمع %(n)s من الأعشاب
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	اجمع 12 كرة ثلج و 12 غصن ثلج واستبدلها بعصا ندفة الثلج.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
 Zbierz yang	اجمع اليانغ
 Zbierz zioła	اجمع الأعشاب
 Zbir Piekielnej Wieży	بلطجي البرج الجحيمي
@@ -7956,6 +8190,8 @@ Zespawnowano bossow: %s/%s.	تم استدعاء الزعماء: %s/%s.
 Zestaw %d	الطقم %d
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	مجموعة من 24 بطاقة Okey. انقر بزر الفأرة الأيمن لإضافتها - تكلف لعبة Okey واحدة مجموعة بطاقات و30 000 Yang.
 Zestaw Opieki nad Koniem	مجموعة العناية بالحصان
+Zestaw Płatków Śniegu (Kometa i Bambi)	طقم ندفة الثلج (كوميت وبامبي)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	طقم ندفة الثلج (كوميت وبامبي);الخبرة +50%, قوي ضد الماتين +3%
 Zestaw kostiumów	طقم أزياء
 Zestaw kostiumów:	طقم الأزياء: 
 Zestaw:	الطقم: 
@@ -7988,6 +8224,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	أراضي النقابة
 Ziemie neutralne	الأراضي المحايدة
 Ziemiopust 3069 10174	أرض القفر 3069 10174
 Ziemne Pnącze	متسلق الأرض
+Zimowe Czary	سحر الشتاء
+Zimowe Czary (cząstki czaru):	سحر الشتاء (أجزاء السحر):
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
 Zioła	أعشاب
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	عشبة تغيّرت بقوة Sung Mahi. مطلوبة لتحضير إكسيرات رياح الشمال. يحضّر الإكسيرات العشاب Huahn-So (Bokjung وBakra وJayang).
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	عشبة تغيّرت بقوة Sung Mahi. مطلوبة لتحضير إكسيرات الأرض. يحضّر الإكسيرات العشاب Huahn-So (Bokjung وBakra وJayang).
@@ -8027,6 +8281,7 @@ Zmien poziom konia	تغيير مستوى الحصان
 Zmien range	غيّر الرتبة
 Zmien skille	غيّر المهارات
 Zmienia bonusy mitycznego Smoczego Kamienia w oknie Smoczej Alchemii (zakładka zmiany bonusów).	يغيّر مكافآت حجر التنين الأسطوري في نافذة كيمياء التنين (تبويب تغيير المكافآت).
+Zmienia imię aktywnego peta (dodatkowo 100.000 yang).	يغيّر اسم الرفيق النشط (بتكلفة إضافية 100.000 يانغ).
 Zmienia imię zwierzaka domowego (100.000 Yang).	يغيّر اسم الحيوان الأليف (100.000 Yang).
 Zmienia z niewielkim prawdopodobieństwem 6. i 7. bonus. Przeciągnij na przedmiot: ma 12% szansy na zmianę 6. i 7. bonusu, pierwsze 5 bonusów pozostaje bez zmian. Przy niepowodzeniu przedmiot się zużywa, a bonusy zostają takie jak były.	يغيّر بنسبة احتمال ضئيلة المكافأتين السادسة والسابعة. اسحبه إلى البند: لديه فرصة 12% لتغيير المكافأتين السادسة والسابعة، وتبقى المكافآت الخمس الأولى دون تغيير. عند الفشل يُستهلك البند وتبقى المكافآت كما كانت.
 Zmienic ceny wszystkich przedmiotow na: %s?	هل تغيّر أسعار جميع البنود إلى: %s؟
@@ -8127,6 +8382,7 @@ Zrzutka yang	جمع اليانغ
 Zrób miejsce w ekwipunku.	وفّر مساحة في حقيبتك.
 Zręczność	الرشاقة
 Zsiadam po buffy	أنزل لتفعيل التعزيزات
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	النزول يعيد ختم المطية إلى الحقيبة
 Zsiądź z konia, aby go rozwijać.	انزل عن الحصان لتدريبه.
 Zung-Seon	زونغ-سيون
 Zupa Grzybowa	حساء الفطر
@@ -8159,6 +8415,7 @@ Zwiększa Obronę	تزيد الدفاع
 Zwiększa Obronę i pomaga wygrać.|Wzmacnia: Witalność (++), Siła (+).	تزيد الدفاع وتساعد على الفوز.|تتعزز بـ: قوة الحياة (++)، القوة (+).
 Zwiększa Szybkośc Ruchu	تزيد سرعة الحركة
 Zwiększa Szybkość Ruchu o 30 na 30 minut. Efekt utrzymuje się po śmierci.	يزيد سرعة الحركة بمقدار 30 لمدة 30 دقيقة. يستمر التأثير بعد الموت.
+Zwiększa Twoją Szybkość Ataku o 10% na okres 30 minut. Niezdatna do handlu.	يزيد سرعة هجومك بنسبة 10% لمدة 30 دقيقة. غير قابل للتداول.
 Zwiększa efektywność mikstur regeneracyjnych.	تزيد فعالية جرعات التجديد.
 Zwiększa ilość Punktów Energii o 20% przez 30 min.	يزيد نقاط طاقتك بنسبة 20% لمدة 30 دقيقة.
 Zwiększa ilość Punktów Życia o 20% na okres 30 minut.	يزيد نقاط صحتك بنسبة 20% لمدة 30 دقيقة.
@@ -8206,6 +8463,7 @@ Zwiększa szanse na przeszywający cios.	تزيد فرصة الضربة الثا
 Zwiększa szansę na blok ciosów.	تزيد فرصة صد الضربات.
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +12% przy 5 Suplementach i 10 Odłamkach).	يزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae (حتى +12% مع 5 مكملات و10 شظايا).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +24% przy 5 Suplementach i 10 Odłamkach).	يزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae (حتى +24% مع 5 مكملات و10 شظايا).
+Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +5% przy 5 Suplementach i 10 Odłamkach).	يزيد فرصة إضافة العلاوة السادسة أو السابعة لدى سيون-هاي (حتى +5% مع 5 إضافات و10 شظايا).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +6% przy 5 Suplementach i 10 Odłamkach).	يزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae (حتى +6% مع 5 مكملات و10 شظايا).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +60% przy 5 Suplementach i 10 Odłamkach).	يزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae (حتى +60% مع 5 مكملات و10 شظايا).
 Zwiększa szansę na drop Yang.	تزيد فرصة إسقاط اليانغ.
@@ -8296,6 +8554,7 @@ Zwykły sklep	متجر عادي
 Zwykły sklep | %s	متجر عادي | %s
 Zwój Błyskawicy	لفافة البرق
 Zwój Imienia Buffi	لفافة اسم بافي
+Zwój Imienia Peta	لفيفة اسم الرفيق
 Zwój Inkarnacji	لفافة التجسد
 Zwój Klątwy	لفافة اللعنة
 Zwój Lodu	لفافة الجليد
@@ -8363,7 +8622,11 @@ Złów ryby	اصطد الأسماك
 [NIE]	[لا]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[ملفات العميل] أو شغّل اللعبة عبر MT2009-Patcher.exe - سينزّلها بنفسه من لوحة الخادم.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[ملفات العميل] لديك ملفات عميل قديمة - قد لا تعمل البنود الجديدة وقد لا تتطابق الأوصاف.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[ملفات العميل] ملفات pack\\dbdata ليست من zip - هل تم فك الضغط واللعبة تعمل؟
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[ملفات العميل] نزّل ملفات العميل الحديثة من اللوحة: محرر قاعدة البيانات -> تطبيق -> تنزيل ملفات العميل الحديثة (zip) وفك ضغطها في مجلد اللعبة.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[ملفات العميل] ملفاتك من zip مختلف عن التغييرات الحالية للخادم.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[ملفات العميل] لا يوجد ملف dbdata_stamp.txt في مجلد اللعبة - هل تم فك ضغط zip في مكان آخر؟
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[ملفات العميل] أغلق اللعبة وشغّلها عبر MT2009-Yohara-Patcher.exe أو فك ضغط zip من اللوحة (واللعبة مغلقة) مباشرة في مجلد metin2client.exe.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[البحث عن الكنوز] تم بلوغ جولة جديدة!
 [Sklep]	[المتجر]
 [TAK]	[نعم]
@@ -8378,8 +8641,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	تهاجم الأعداء مباشرة.|تتعزز بـ: القوة (++)، المناورة (+)، قوة الحياة (+).
 autotarget: no Kolejny cel row in the game options	autotarget: لا يوجد صف "الهدف التالي" في خيارات اللعبة
 bez bonusu	بلا مكافأة
+bez limitu czasu	بدون حد زمني
 bije wszystko w pobliżu	يضرب كل ما حوله
 bonusów 1-5 spoza warunków	خصائص 1-5 خارج الشروط
+brak	غير موجود
 brak bonusu	بلا خاصية
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8411,6 +8676,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	كل (ساعة)
 czas trwania wraca do 100%, bonusy i umiejętności	تعود المدة إلى 100%، وتبقى المكافآت والمهارات،
+czeka w miejscu	ينتظر في مكانه
 czekamy na kolejnego bossa	بانتظار الزعيم التالي
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	يمنح حتى 4 خصائص - تُفعَّل كل واحدة تلقائياً في القتال، بنسبة احتمال
 dni	أيام
@@ -8439,6 +8705,7 @@ i zmień na GPU TNL.	وغيّر إلى GPU TNL.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	المطلوب من الضرر. مغادرة الخريطة أو الخروج من اللعبة
 informacje o niej oraz przedmioty,	معلومات عنها والبنود
 inna mapa	خريطة أخرى
+jest	موجود
 jeśli wyprawa jest dostępna.	إذا كانت البعثة متاحة.
 kodu Captcha. Proszę o jego poprawne	رمز كابتشا. يرجى إدخاله بشكل صحيح
 księga Twojej klasy i drogi. Stos liczy się cały.	لفئتك ومسارك. تُحسب الحزمة كاملة.
@@ -8508,6 +8775,7 @@ rodzaj bez filtra	النوع بلا مرشّح
 rodzaj wyłączony	النوع معطّل
 rozbijają kamień i wchodzą do wieży.	تحطّم الحجر وتدخل البرج.
 rozdanie kończy się bez punktów.	تنتهي الجولة بلا نقاط.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	فك ضغطه واللعبة مغلقة مباشرة في مجلد metin2client.exe (استبدل الملفات).
 ryby i zapasowe narzędzia.	والأسماك والأدوات الاحتياطية.
 ręcznie	يدوياً
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	الخادم لا يستجيب (تصحيح autohunttest مفقود) - لم يبدأ.
@@ -8562,6 +8830,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	توقف - بدأ الصيد التلقائي العادي.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	الدروع والأزياء فيما بينها، ومظهر السلاح مع سلاح من النوع نفسه.
 zeruje Twoje obrażenia.	تصفّر ضررك.
+zmiany nie zostały spełnione.	لم تتحقق.
 zmieniła się cena albo ilość	تغيّر السعر أو الكمية
 zostają, a zwierzak zachowuje 80% swojego wieku.	ويحتفظ الحيوان الأليف بنسبة 80% من عمره.
 zostanie zresetowany.	عدّاد الضرر.
@@ -8634,6 +8903,8 @@ zwykłe Auto Łowy zatrzymane.	تم إيقاف الصيد التلقائي ال�
 Łowca Snów	صائد الأحلام
 Łowienie i kopanie	الصيد والتعدين
 Łowienie ryb	صيد الأسماك
+Łucznicy	الرماة
+Łucznicy: najpierw moby bijące z daleka	الرماة: الوحوش بعيدة المدى أولاً
 Łucznik	رامي
 Łucznik Gong	الرامي Gong
 Łucznik P. Wieży	رامي البرج الجحيمي
@@ -8684,6 +8955,9 @@ zwykłe Auto Łowy zatrzymane.	تم إيقاف الصيد التلقائي ال�
 Śnieżna Czapa Leoparda+	قبعة الفهد الثلجي+
 Śnieżna Czapa Zajęcza	قبعة الأرنب الثلجي
 Śnieżna Czapa Zajęcza+	قبعة الأرنب الثلجي+
+Śnieżna Czar. Różdżka	عصا ندفة الثلج
+Śnieżna Kometa	كوميت ندفة الثلج
+Śnieżna kula	كرة الثلج
 Śnieżny Bambi	بامبي الثلجي
 Śnieżny Kwiat	زهرة الثلج\r\n
 Śnieżny Leonidas	Leonidas الثلجي
@@ -8729,6 +9003,7 @@ zwykłe Auto Łowy zatrzymane.	تم إيقاف الصيد التلقائي ال�
 Święty Efekt Zestawu	تأثير الطقم المقدس
 Święty Kowal Zestawu	حداد المجموعة المقدسة
 Święty Miecz Bogów+	سيف الآلهة المقدس+
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	مُوزع الهدايا في العواصم يمنح سحر ندفة الثلج (من المستوى 60). مع السحر، تُسقط الوحوش كرات الثلج وأغصان الثلج - استبدلها بعصا ندفة الثلج التي تحوّل الوحوش إلى رجال ثلج. رجل الثلج المهزوم يترك صندوق ندفة الثلج.
 Święty Odłamek	شظية القوة المقدسة
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	زهرة مقدسة من حديقة إله التنين. تُستخدم لتطوير العتاد.
 Śś	Śś
@@ -8773,142 +9048,3 @@ zwykłe Auto Łowy zatrzymane.	تم إيقاف الصيد التلقائي ال�
 Żądza Krwi +%.0f	عطش الدم +%.0f
 Żż	Żż
 żadne	لا شيء
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 31-39. عناصر المستوى 30: شظية لامعة رمادية.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 76-89. عناصر المستوى 75 (مثل سيف الحقد): شظية لامعة خضراء.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 90-104. أسلحة ودروع وخوذ المستوى 96: شظية لامعة صفراء.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	مادة تزيد فرصة إضافة المكافأة السادسة أو السابعة عند Seon-Hae. مستوى العنصر: 106-119. عناصر المستوى 105: شظية لامعة صفراء.
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	يمكنك التبرع بالخبرة للنقابة حتى المستوى 119 فقط (لا يمكن ابتداءً من المستوى 120).
-Najemnicy	المرتزقة
-Koloseum	الكولوسيوم
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	إخفاء Buffi (الخاص بك والآخرين؛ تستمر التعزيزات في العمل)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	العميل لديك قديم (العميل %s، الخادم يتطلب %s) - شغّل برنامج تحديث Yohara.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	العميل لديك أحدث من إصدار الخادم (العميل %s، الخادم %s) - حدّث الخادم (launcher/VPS).
-Poz. / CL	مس. / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	مركزك: %d   (مستوى البطل: %d، الخبرة: %s)
-Łucznicy	الرماة
-Łucznicy: najpierw moby bijące z daleka	الرماة: الوحوش بعيدة المدى أولاً
-Echo Siły	صدى القوة
-Echo Umiejętności	صدى المهارة
-Wzmocnienie Echa	تعزيز الصدى
-Przebudzenie Echa	إيقاظ الصدى
-Echa Mocy	أصداء القوة
-Czas gry	وقت اللعب
-Włączone - Buffi rzuca to wzmocnienie.	مفعّل - تلقي Buffi هذا التعزيز.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	معطّل - لن تلقي Buffi هذا التعزيز.
-Kliknij, aby włączyć lub wyłączyć.	انقر للتفعيل أو التعطيل.
-YOHARA+ i misje	YOHARA+ والمهام
-Do EQ	للحقيبة
-W slocie	يبقى
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	النزول يعيد ختم المطية إلى الحقيبة
-Księga Lidera+	كتاب القائد+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	طالما أن قائد المجموعة مجهز بهذا الكتاب، تحصل المجموعة على 100% نقاط خبرة إضافية. (غير قابل للتداول!)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); ae machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	احتفالية ندفة الثلج
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	الاستبدال مقابل 1 عصا ندفة الثلج
-Wymiany możesz dokonać 3x podczas eventu.	يمكنك التبادل 3 مرات خلال الاحتفالية.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	يمكنك التبادل 5 مرات في غضون 24 ساعة. الوقت المتبقي حتى اعادة التعيين:
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	يمكنك التبادل 5 مرات في غضون 24 ساعة. الوقت المتبقي حتى اعادة التعيين: -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	اجمع 12 كرة ثلج و 12 غصن ثلج واستبدلها بعصا ندفة الثلج.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	يمكن استبدالها بـ 15 عصا ندفة الثلج.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	يمكنك الحصول على كرات الثلج من خلال هزيمة الوحوش أثناء تنشيط سحر ندفة الثلج.
-Śnieżna kula	كرة الثلج
-Gałązka bałwana	غصن الثلج
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	يمكنك الحصول على أغصان الثلج من خلال هزيمة الوحوش أثناء تنشيط سحر ندفة الثلج.
-Otrzymujesz 1 śnieżkę.	لقد حصلت على 1 كرة ثلج.
-Otrzymujesz 1 gałązkę bałwana.	لقد حصلت على 1 غصن ثلج.
-Spróbuj ponownie za %d min.	يرجى المحاولة مرة أخرى في غضون %d دقيقة.
-Event Płatków Śniegu dobiegł końca.	انتهت احتفالية ندفة الثلج.
-Rozpoczął się Event Płatków Śniegu.	لقد بدأت احتفالية ندفة الثلج.
-Nie możesz już tego zrobić, ponieważ event skończył się.	لم يعد بإمكانك القيام بذلك لأن الاحتفالية قد انتهت.
-Nie możesz już tego wymienić.	لم يعد بإمكانك استبدال هذا.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	ما زلت بحاجة إلى 15 عصا ندفة الثلج.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	الاستبدال غير ممكن. يمكنك الاستبدال مرة أخرى في:
-Masz za mało śnieżek lub gałązek bałwana.	ليس لديك ما يكفي من كرات الثلج أو أغصان الثلج.
-Wziąć udział mogą tylko postaci od poziomu 60.	يمكن فقط للشخصيات من المستوى 60 المشاركة.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	احتفالية ندفة الثلج: ستحصل على سحر ندفة الثلج
-Nie możesz posiadać jeszcze większej liczby śnieżek.	لا يمكنك امتلاك المزيد من كرات الثلج.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	لا يمكنك امتلاك المزيد من أغصان الثلج.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	شروط التحويل (برج محصن، خريطة الاحتفاليات، عدم تطابق مستوى الوحش، لا يوجد وحوش في الجوار)
-zmiany nie zostały spełnione.	لم تتحقق.
-Czar Płatków Śniegu	سحر ندفة الثلج
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	يمكنك الحصول على كرات الثلج وأغصان الثلج من الوحوش المهزومة.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	احتفالية ندفة الثلج: ستظهر نافذة الاحتفالية مع تحديث العميل. يمكنك إجراء التبادلات عند مُوزع الهدايا في العاصمة.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	لقد حصلت على عصا ندفة الثلج.
-Otrzymujesz Śnieżnego Bambi.	لقد حصلت على بامبي ندفة الثلج.
-Otrzymujesz Śnieżną Kometę.	لقد حصلت على كوميت ندفة الثلج.
-bez limitu czasu	بدون حد زمني
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	سحر ندفة الثلج;يمكنك الحصول على كرات الثلج وأغصان الثلج من الوحوش المهزومة.;الخبرة +30%, فرصة سقوط الأشياء +5%, قوي ضد الوحوش +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	مُوزع الهدايا في العواصم يمنح سحر ندفة الثلج (من المستوى 60). مع السحر، تُسقط الوحوش كرات الثلج وأغصان الثلج - استبدلها بعصا ندفة الثلج التي تحوّل الوحوش إلى رجال ثلج. رجل الثلج المهزوم يترك صندوق ندفة الثلج.
-Śnieżna Czar. Różdżka	عصا ندفة الثلج
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	باستخدام هذه العصا يمكنك تحويل الوحوش القريبة في نطاق مستواك إلى رجال ثلج (حتى 8 وحوش). لا يمكن تحويل الزعماء أو أحجار الماتين، ولا تعمل العصا في الأبراج المحصنة. الاستراحة الإجبارية 30 دقيقة. انتباه! حتى إذا لم تكن هناك وحوش قابلة للتحويل في مكان قريب، فسيتم استهلاك العصا عند استخدامها! احتفالية ندفة الثلج.
-Skrzynia Płatków Śniegu	صندوق ندفة الثلج
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	هذا الصندوق تركه رجل ثلج ويحتوي على مكافآت مختلفة. غير قابل للمتاجرة. احتفالية ندفة الثلج.
-Śnieżna Kometa	كوميت ندفة الثلج
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; ae machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	مستوى 2
-Stopień 3.	مرتبة 3
-Stopień 4.	مرتبة 4
-Kamień Metin	حجر الماتين
-Zimowe Czary	سحر الشتاء
-Zimowe Czary (cząstki czaru):	سحر الشتاء (أجزاء السحر):
-jest	موجود
-brak	غير موجود
-Otrzymano	تم الحصول عليه
-Nie otrzymano	لم يتم الحصول عليه
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	سحر ندفة الثلج;يمكنك الحصول على كرات الثلج وأغصان الثلج من الوحوش المهزومة.;الخبرة +30%, فرصة سقوط الأشياء +5%, قوي ضد الوحوش +3%;مع مستوى البطل: +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	الخبرة +30%, فرصة سقوط الأشياء +5%, قوي ضد الوحوش +3%
-Z poziomem Czempiona: +50%, +10%, +5%	مع مستوى البطل: +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	طقم ندفة الثلج (كوميت وبامبي);الخبرة +50%, قوي ضد الماتين +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	طقم ندفة الثلج (كوميت وبامبي)
-Doświadczenie +50%, silny przeciwko Metinom +3%	الخبرة +50%, قوي ضد الماتين +3%
-Stopień 2.: Otrzymano	مستوى 2: تم الحصول عليه
-Stopień 2.: Nie otrzymano	مستوى 2: لم يتم الحصول عليه
-Stopień 3.: Otrzymano	مرتبة 3: تم الحصول عليه
-Stopień 3.: Nie otrzymano	مرتبة 3: لم يتم الحصول عليه
-Stopień 4.: Otrzymano	مرتبة 4: تم الحصول عليه
-Stopień 4.: Nie otrzymano	مرتبة 4: لم يتم الحصول عليه
-Kamień Metin: Otrzymano	حجر الماتين: تم الحصول عليه
-Kamień Metin: Nie otrzymano	حجر الماتين: لم يتم الحصول عليه
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: لم يتم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين غير موجود
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 غير موجود, حجر الماتين موجود
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: لم يتم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 غير موجود, حجر الماتين موجود
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: لم يتم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 غير موجود, مرتبة 4 موجود, حجر الماتين موجود
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: لم يتم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	مستوى 2 غير موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين موجود
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	سحر الشتاء;مستوى 2: تم الحصول عليه;مرتبة 3: تم الحصول عليه;مرتبة 4: تم الحصول عليه;حجر الماتين: تم الحصول عليه;اجمع الأربعة كلها لتحصل على سحر ندفة الثلج.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	مستوى 2 موجود, مرتبة 3 موجود, مرتبة 4 موجود, حجر الماتين موجود
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	لا يوجد ملف dbdata_stamp.txt في مجلد اللعبة - هل تم فك ضغط zip في مكان آخر؟
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	ملفات pack\\dbdata ليست من zip - هل تم فك الضغط واللعبة تعمل؟
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	ملفاتك من zip مختلف عن التغييرات الحالية للخادم.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	أغلق اللعبة وشغّلها عبر MT2009-Yohara-Patcher.exe - سيقوم بتنزيل الملفات بنفسه.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	أو في اللوحة: محرر قاعدة البيانات -> تطبيق -> تنزيل ملفات العميل الحالية (zip)،
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	فك ضغطه واللعبة مغلقة مباشرة في مجلد metin2client.exe (استبدل الملفات).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[ملفات العميل] أغلق اللعبة وشغّلها عبر MT2009-Yohara-Patcher.exe أو فك ضغط zip من اللوحة (واللعبة مغلقة) مباشرة في مجلد metin2client.exe.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[ملفات العميل] لا يوجد ملف dbdata_stamp.txt في مجلد اللعبة - هل تم فك ضغط zip في مكان آخر؟
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[ملفات العميل] ملفات pack\\dbdata ليست من zip - هل تم فك الضغط واللعبة تعمل؟
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[ملفات العميل] ملفاتك من zip مختلف عن التغييرات الحالية للخادم.

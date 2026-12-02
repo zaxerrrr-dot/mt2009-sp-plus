@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - the lines our quests glue together, as formats (tools/i18n/data/quest_templates_pl.tsv)
-# Polish<TAB>fr (by hand; UTF-8). tools/i18n/extract_server_texts.py --check fr lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>fr (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   %sx Materiały Rzemieślnicze 	  %sx Matériaux d'artisan 
   %sx Medal Konny	  %sx Médaille équestre
 %s (Czyściec Ognia)	%s (Purgatoire du Feu)
@@ -23,6 +22,7 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s prépare une puissante attaque en ligne - esquivez sur le côté !
 %s tys. Yang	%s k Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s dans la fenêtre = casque Dragon, sans eux - casque des Dragons.
+%s wyszkolił(a) Czarnego Rumaka!	%s a entraîné un Coursier noir !
 %s znalazł odpowiedni klucz!	%s a trouvé la bonne clé !
 %s, %s albo %s)	%s, %s ou %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	%se étage conquis en %s ! L'escalier mène à l'étage suivant.
@@ -57,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Bibliothèque du Savoir : il reste %s min.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Bibliothèque du Savoir : pas de coffre cette fois (partage du butin : %s sur %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Bibliothèque du Savoir : les cibles disparues de l'étape réapparaissent (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Ticket pour l'Atlantide utilisé. Expédition du jour %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Bonus du cheval : +%s %% Fort contre les monstres, +%s %% contre les boss, +%s %% contre les Metin.
 Bron 65 > 80: 2x %s,	Arme 65 > 80 : 2x %s,
 Bron 80 > 87: 3x %s,	Arme 80 > 87 : 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Arme 87 > Kyanite : 3x %s,
@@ -86,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Casque Dragon (défense) : 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Casque des Dragons (attaque) : 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	et %s Yang, je polis %s précieux Gaya.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	Vous êtes trop faible. Revenez quand vous aurez le niveau %s.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki : il faut %sx Médaille équestre et %sx Matériaux d'artisanat.
+Juki: potrzebny %s poziom konia.	Juki : il faut le niveau %s de cheval.
 Kamienie smoka: %s / %s	Pierres de dragon : %s / %s
 Kamień Duszy %s	Pierre d'âme %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Catacombes du Diable : vous quitterez le donjon dans %s secondes.
@@ -125,6 +128,8 @@ Nagroda: %s PD.	Récompense : %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	Terminez d'abord le %se étage cette saison.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	Au maximum %s entrées par jour (aujourd'hui : %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	Au maximum %s expéditions par jour (aujourd'hui : %s/%s).
+Nemere: %s	Nemere : %s
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere : vous recevez des Coffres de Nemere : %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere : sceau brisé. Il reste : %s
 Nemere: Pozostało %s min.	Nemere : il reste %s min.
 Nemere: Szel pokonany (%s/4).	Nemere : Szel vaincu (%s/4).
@@ -165,6 +170,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	B
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Battez 60 singes, puis utilisez le Sceau de la Colline (%s/%s).
 Pokonane potwory: %s/100	Monstres vaincus : %s/100
 Pokonane: %s / %s	Vaincus : %s / %s
+Pokonane: %s / 20	Vaincus : %s / 20
+Pokonani Łucznicy Setaou: %s/50	Archers Setaou vaincus : %s/50
 Pokonani: %s / 50	Vaincus : %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	Le Port du Nouveau Continent est accessible à partir du niveau %s. Le bateau vous ramène au Cap.
 Portowy Sklep Gaya - kupiono: %s.	Boutique Gaya du port - acheté : %s.
@@ -183,6 +190,8 @@ Pozostały czas: %s min.	Temps restant : %s min.
 Przy Strazniku zostaja: %s	Restent avec le Gardien : %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Poussière de serpent : +1 minute. Il reste %s min.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	Le Plateau de l'Illusion accueille les guerriers à partir du niveau %s.
+Razador: %s	Razador : %s
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razador : vous recevez des Coffres de Razador : %s.
 Razador: Pozostało %s min.	Razador : il reste %s min.
 Razador: Stela zgaszona. Pozostało: %s	Razador : stèle éteinte. Il reste : %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador : les cibles disparues de l'étape réapparaissent (%s).
@@ -326,6 +335,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Metins détruits : %s / %s.
 Zniszczone: %s / 5	Détruits : %s / 5
 Złota Księga Konia: %s/100	Livre chevalin d'or : %s/100
+Łucznicy Setaou: %s/50	Archers Setaou : %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Le Froid mortel d'Alastor gèle le sol (%s/12) - évitez les cercles blancs !
 Świetnie! Oto twoja pasza: %s sztuk.	Parfait ! Voici votre avoine : %s pièces.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Temple des Serpents : le combat a commencé ! Temps : %s min. Retenez les éléments des quatre premiers groupes.

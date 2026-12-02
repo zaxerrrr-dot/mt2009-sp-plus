@@ -45,7 +45,8 @@ HOLDERS = re.compile(r"\{\d+\}|\{\w+\}|%\.?\d*[sdf]|%%|</?[a-zA-Z][^>]*>")
 BRAND = re.compile(r"metin\s*2|gameforge|\bt[i]eru\b|\bameria\b|metin2alerts", re.I)
 OFFICIAL = re.compile(r"\bofficial|oficjal|offiziell|\bofficiel|ufficial|\boficial|\bresm[iî]\b|hivatalos|oficiáln|επίσημ|رسمي", re.I)
 ALLOWED = re.compile(r"Metin2Distribute\.exe|metin2sp\.pl|/opt/metin2\S*|\bmetin2\b(?= *$)", re.I)
-MOJIBAKE = re.compile(r"Ã.|Å.|Ä.|Å‚|â€|Ĺ.|Ă.")
+# Ä / Å / Ă before a letter are real letters (German Änderung, Romanian Ă...); UTF-8 read as cp1252 puts a symbol there.
+MOJIBAKE = re.compile(r"Ã.|Å[^\w\s]|Ä[^\w\s]|â€|Ĺ.|Ă[^\w\s]")
 CONTROL = re.compile(r"[\x00-\x08\x0b-\x1f\x7f]")
 
 

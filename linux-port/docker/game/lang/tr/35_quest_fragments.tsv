@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - pieces our quests glue to values (tools/i18n/data/quest_fragments_pl.tsv) - replaced inside a line
-# Polish<TAB>tr (by hand; UTF-8). tools/i18n/extract_server_texts.py --check tr lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>tr (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (Czyściec Ognia)	 (Araf Ateşi)
  (dzisiejsze wejścia)	 (bugünkü girişler)
  (Kamień Driad)	 (Orman Perisi Taşı)
@@ -33,6 +32,7 @@
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 Atlantis Anahtarı'na sahip. Onu doğru Deniz Kabuğu Sütunu'na verin!
  Metiny Drzewnych Stworzeń (PB).	 Ağaç Yaratığı Metini (TS).
  Metinów Drzewnych Stworzeń (SZC).	 Ağaç Yaratığı Metini (ZÇ).
+ min)	 dk)
  min. Po czasie grupa wróci do Zaklętego Lasu.	 dk. Süre bitince grup Büyülü Orman'a döner.
  min. Po czasie grupa wróci na Płaskowyż Iluzji.	 dk. Süre bitince grup İllüzyon Platosuna döner.
  min. Zapamiętajcie żywioły pierwszych czterech grup.	 dk. İlk dört grubun elementlerini aklınızda tutun.
@@ -46,6 +46,7 @@
  PD.	 EXP.
  potworów głębin.	 derinlik canavarı.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 yeniden doğuyor - Beran-Setaou yine dokunulmaz!
+ poziom konia.	 seviyeli at gerekli.
  Ros En-Tai (PB).	 En-Tai şebnemi (TS).
  Ros En-Tai (SZC).	 En-Tai şebnemi (ZÇ).
  s wracacie do Upiornego Strażnika po nagrodę.	 sn sonra ödül için Hayalet bekçiye dönüyorsunuz.
@@ -77,6 +78,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 En-Tai Dövüşçüsü (TS) yen ve bana dön.
  Wojowników En-Tai (SZC) i wróć do mnie.	 En-Tai Dövüşçüsü (ZÇ) yen ve bana dön.
  wypraw dziennie (dziś: 	 sefer günlük (bugün: 
+ wyszkolił(a) Czarnego Rumaka!	 Kara At'ı eğitti!
  Yang - nie masz tyle przy sobie.	 Yang - üzerinde o kadar yok.
  Yang - za mało przy sobie:	 Yang - üzerinde yetersiz:
  Yang oraz	 Yang ve
@@ -96,7 +98,10 @@
  śmiałków - ma 	 cesur - elinde 
 ! Pokonaj ich, by zdobyć piętro.	! Katı almak için onları yen.
 ! Schody prowadzą na następne piętro.	! Merdivenler sonraki kata çıkıyor.
+% p. Bossom, +	% Boss'lara karşı, +
+% p. Metinom.	% Metin'lere karşı.
 % PŻ). Antidotum SungMa ją zdejmuje.	% HP). Sung Ma Panzehiri onu kaldırır.
+% Silny p. Potworom, +	% Canavarlara karşı güçlü, +
 % więcej życia.	% kadar fazla HP.
 %. Kontynuować?	%. Devam edilsin mi?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Çakılları üzerime de sürükleyebilirsin.
@@ -156,6 +161,7 @@ Biblioteka Wiedzy: Pozostało 	Bilgi Kütüphanesi: Kalan:
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Bilgi Kütüphanesi: bu sefer sandık yok (ganimet paylaşımı: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Bilgi Kütüphanesi: Aşamanın kayıp hedefleri yeniden beliriyor (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Atlantis Bileti kullanıldı. Bugünkü sefer 
+Bonus konia: +	At bonusu: +
 Bron 65 > 80: 2x 	Silah 65 > 80: 2x 
 Bron 80 > 87: 3x 	Silah 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Silah 87 > Siyanit: 3x 
@@ -185,6 +191,8 @@ Hełm Dragona (obrona): 5x 	Dragon Kaskı (savunma): 5x
 Hełm Smoków (atak): 5x 	Ejderha Kaskı (saldırı): 5x 
 ich: 	onlardan: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Çok zayıfsın. Şu seviyeye ulaşınca gel: 
+Juki: potrzeba 	Juki: gerekli 
+Juki: potrzebny 	Juki: 
 Kamienie smoka: 	Ejderha taşları: 
 Kamień Duszy 	Ruh Taşı 
 Katakumby Diabła: Wyjdziesz z lochu za 	Şeytan Katakombu: Zindandan çıkacağın süre: 
@@ -217,6 +225,7 @@ Mój wynik: 	Skorum:
 Nadciąga grupa żywiołu 	Element grubu geliyor: 
 Najpierw ukończ 	Önce şunu tamamla: 
 Najwyżej 	En fazla 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: Nemere Sandıkları alırsın: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Mühür kırıldı. Kalan: 
 Nemere: Pozostało 	Nemere: Kalan: 
 Nemere: Szel pokonany (	Nemere: Szel yenildi (
@@ -241,6 +250,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	40 orman
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	60 maymunu yenin, sonra Tepe Mührü'nü kullanın (
 Pokonane potwory: 	Yenilen canavarlar: 
 Pokonane: 	Yenilen: 
+Pokonani Łucznicy Setaou: 	Yenilen Setaou Okçuları: 
 Pokonani: 	Yenilenler: 
 Port Nowego Kontynentu jest dostępny od poziomu 	Yeni Kıta Limanı şu seviyeden itibaren açık: 
 Portowy Sklep Gaya - kupiono: 	Liman Gaya Dükkanı - satın alındı: 
@@ -255,6 +265,8 @@ Pozostało: 	Kalan:
 Przy Strazniku zostaja: 	Bekçide kalanlar: 
 Pył Wężowy: +1 minuta. Zostało 	Yılan tozu: +1 dakika. Kalan: 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	İllüzyon Platosu savaşçıları şu seviyeden kabul eder: 
+Razador: 	Razadör: 
+Razador: otrzymujesz Skrzynie Razadora: 	Razadör: Razadör Sandıkları alırsın: 
 Razador: Pozostało 	Razador: Kalan: 
 Razador: Stela zgaszona. Pozostało: 	Razador: Stel söndü. Kalan: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Aşamanın kayıp hedefleri yeniden beliriyor (
@@ -341,7 +353,9 @@ Wzgórze Wukonga: Pozostało: 	Wukong Tepesi: Kalan:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Wukong Tepesi: bu sefer sandık yok (ganimet paylaşımı: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Wukong Tepesi: Aşamanın kayıp hedefleri yeniden beliriyor (
 x Materiały Rzemieślnicze 	x Zanaat Malzemesi 
+x Materiały Rzemieślnicze.	x Zanaat Malzemeleri.
 x Medal Konny	x At Madalyası
+x Medal Konny i 	x At Madalyonu ve 
 Z tej zbroi zrobie: 	Bu zırhtan yaparım: 
 Z łusek i rogów Balathora zrobię 	Balathor'un pullarından ve boynuzlarından yaparım: 
 Za 	Tam 
@@ -368,6 +382,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Yok edilen Metinler: 
 Zniszczone: 	Yok edilen: 
 Złota Księga Konia: 	Altın at kitabı: 
+Łucznicy Setaou: 	Setaou Okçuları: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Alastor'un Ölümcül Ayazı toprağı donduruyor (
 Świetnie! Oto twoja pasza: 	Harika! İşte yemin: 
 Świątynia Węży: walka się zaczęła! Czas: 	Yılan Tapınağı: savaş başladı! Süre: 

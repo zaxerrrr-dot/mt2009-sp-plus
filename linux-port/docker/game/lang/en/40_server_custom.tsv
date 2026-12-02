@@ -1,11 +1,16 @@
-# MT2009_PLUS_LANGUAGE_V1 - our engine code's lines (tools/i18n/data/server_custom_pl.tsv)
-# Polish<TAB>en (by hand; UTF-8). tools/i18n/extract_server_texts.py --check en lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>en (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   #%d %s = %d, odnowienie %d s: %s	  #%d %s = %d, cooldown %d s: %s
   %u %s - jeszcze %u min	  %u %s - %u min left
   %u %s - na stałe	  %u %s - permanent
  (bot, także odpoczynek)	 (bot, rest included)
  i premie do dropu	 and drop bonuses
+ Nagroda trafila do ekwipunku.	 The reward went to your inventory.
+%s (lista eventow: przycisk przy minimapie)	%s (event list: button by the minimap)
 %s (offline): zapis do player.quest się nie udał.	%s (offline): saving to player.quest failed.
+%s - efekt aktywny.	%s - effect active.
+%s - efekt wyczerpany.	%s - effect used up.
+%s dropi z potworow	%s drops from monsters
+%s ginie! | Drużyna A: %d - Drużyna B: %d	%s dies! | Team A: %d - Team B: %d
 %s idzie do kogos, kto go zawolal, i nie przyjmie teraz pojedynku.	%s is going to someone who summoned them and won't accept a duel now.
 %s idzie z rajdem i nie przyjmie teraz pojedynku.	%s is on a raid and won't accept a duel now.
 %s jest czyims towarzyszem i nie bierze udzialu w pojedynkach.	%s is someone's companion and doesn't take part in duels.
@@ -19,9 +24,12 @@
 %s nie walczy w strefie bezpiecznej.	%s doesn't fight in a safe zone.
 %s odrzuca zaproszenie do znajomych.	%s declines the friend request.
 %s otworzył Skarb Balathora - twoja nagroda trafiła do ekwipunku.	%s opened Balathor's Treasure - your reward went to your inventory.
+%s pokonuje: %s! | Drużyna A: %d - Drużyna B: %d	%s defeats %s! | Team A: %d - Team B: %d
 %s posiada teraz żywioł: %s!	%s now has the element: %s!
 %s przyjmuje zaproszenie do gildii %s.	%s accepts the invitation to guild %s.
 %s Sung Ma ma juz najwyzsza wartosc (%d).	%s Sung Ma is already at its highest value (%d).
+%s wzywa swoich sluzacych!	%s calls his servants!
+%s ładuje się w panelu.	%s is charging in the panel.
 %s: %d/3 części - efekt zestawu aktywny	%s: %d/3 parts - set effect active
 %s: %s nie ma dziennego limitu (odpoczynek jest tylko botom w grze).	%s: %s has no daily limit (rest applies only to bots in the game).
 %s: %s, koniec za %ld min, nagrody jeszcze %ld min, wartosc %d, flaga %s = %d	%s: %s, ends in %ld min, rewards for %ld more min, value %d, flag %s = %d
@@ -30,43 +38,84 @@
 %s: ten gracz jest na Twojej liście zablokowanych.	%s: this player is on your block list.
 %s: ten gracz nie przyjmuje od Ciebie zaproszeń.	%s: this player does not accept invitations from you.
 %s: tytułów %u, założony %u	%s: titles %u, worn %u
+, wyszedł	, left
 /dungeon_reset <nick> [loch|all] (/resetdungi) - zeruje dzisiejszy limit wypraw postaci.	/dungeon_reset <nick> [loch|all] (/resetdungi) - resets the character's daily dungeon run limit.
 /dw create | start | info | wave <1-4> | end   (Obrona Statku, map %ld; ships here: %u)	/dw create | start | info | wave <1-4> | end   (Ship Defence, map %ld; ships here: %u)
+<Koloseum> %s = %d ustawione; działa od razu na wszystkich rdzeniach.	<Colosseum> %s = %d set; in force on every core at once.
+<Koloseum> Aby odebrać nagrodę, potrzebujesz %d wolnych miejsc w ekwipunku.	<Colosseum> You need %d free inventory slots to take the reward.
+<Koloseum> Kupiono: %s (%u PA).	<Colosseum> Bought: %s (%u AP).
+<Koloseum> Kupiono: %s x%u (%u PA).	<Colosseum> Bought: %s x%u (%u AP).
+<Koloseum> Masz za mało PA (potrzeba %u PA).	<Colosseum> Not enough AP (%u AP needed).
+<Koloseum> Nagrody i sklep PA są wyłączone - Koloseum to walka dla zabawy.	<Colosseum> Rewards and the AP shop are off - the Colosseum is fighting for fun.
+<Koloseum> Nie było cię w tygodniowym Top 5 zeszłego tygodnia, nie masz nagrody do odebrania.	<Colosseum> You were not in last week's weekly Top 5, there is no reward for you.
+<Koloseum> Nie było cię we wczorajszym dziennym Top 5, nie masz nagrody do odebrania.	<Colosseum> You were not in yesterday's daily Top 5, there is no reward for you.
+<Koloseum> Nie ma takiego ustawienia albo zła wartość.	<Colosseum> No such setting, or a wrong value.
+<Koloseum> Ostatnie %d dni - gildie, które najczęściej walczyły (walki punktowane):	<Colosseum> Last %d days - guilds that fought most often (scored fights):
+<Koloseum> Ostatnie %d dni - najczęściej ten sam rywal (zwycięzca -> przegrany: wygrane):	<Colosseum> Last %d days - most frequent same rival (winner -> loser: wins):
+<Koloseum> Otrzymujesz nagrodę %s Top 5 (%d. miejsce).	<Colosseum> You receive the %s Top 5 reward (place %d).
+<Koloseum> Potrzebujesz %d wolnych miejsc w ekwipunku.	<Colosseum> You need %d free inventory slots.
+<Koloseum> Ta nagroda została już odebrana.	<Colosseum> This reward has been taken already.
+<Koloseum> Tego towaru nie można kupić.	<Colosseum> This item cannot be bought.
+<Koloseum> Ten towar nie jest już sprzedawany.	<Colosseum> This item is no longer sold.
+<Koloseum> To miejsce nie ma nagrody.	<Colosseum> This place has no reward.
+<Koloseum> Ustawienia (tabela kolezyum_ustawienia):	<Colosseum> Settings (table kolezyum_ustawienia):
+[Buffi] %s - wyłączone: Buffi nie będzie rzucać tego wzmocnienia.	[Buffi] %s - disabled: Buffi will not cast this buff.
+[Buffi] %s - włączone.	[Buffi] %s - enabled.
 [Buffi] Buffi dostępna od %d poziomu.	[Buffi] Buffi is available from level %d.
 [Buffi] To miejsce Buffi przyjmuje tylko: %s.	[Buffi] This Buffi slot only accepts: %s.
 [Buffi] Tę umiejętność trenuje Księga Umiejętności: %s (szaman).	[Buffi] This skill is trained with the Skill Book: %s (shaman).
+[Echa Mocy] efekt %d: +%d, zostalo %ld	[Echoes of Power] effect %d: +%d, left %ld
 [Gildia] %s	[Guild] %s
+[Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta (takze +), Kamien Runiczny, Flaga Jubileuszowa.	[Guild] Bots only collect building materials: Log, Coal Stone, Plywood (also +), Rune Stone, Jubilee Flag.
 [Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta.	[Guild] Bots only collect building materials: Log, Coal Stone, Plywood.
 [Gildia] Brak miejsca w ekwipunku.	[Guild] Not enough space in your inventory.
 [Gildia] Budynek nie miesci sie na terenie gildii. Przesun go blizej srodka terenu.	[Guild] The building doesn't fit on the guild land. Move it closer to the centre of the land.
+[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Guild] Experience can be offered to the guild only up to level 119 inclusive (not from level 120).
 [Gildia] Ilosc: od 1 do %d sztuk.	[Guild] Amount: from 1 to %d pieces.
 [Gildia] Jedna misja na przedmioty juz trwa - anuluj ja, zeby zlecic nowa.	[Guild] An item mission is already running - cancel it to order a new one.
 [Gildia] Jedna zrzutka juz trwa - poczekaj, az sie skonczy, albo ja anuluj.	[Guild] A fundraiser is already running - wait until it ends or cancel it.
 [Gildia] Misja anulowana - przedmioty z banku wracaja do botow, ktore je przyniosly.	[Guild] Mission cancelled - items from the bank go back to the bots that brought them.
+[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Guild] At a Champion Level you cannot offer experience to the guild.
 [Gildia] Nie ma trwajacej misji na przedmioty.	[Guild] There is no item mission running.
 [Gildia] Nie ma trwajacej zrzutki.	[Guild] There is no fundraiser running.
 [Gildia] Nie ma wyprawy do odwolania (w wiezy nie da sie juz jej odwolac).	[Guild] There is no expedition to call off (it can't be called off once in the tower).
 [Gildia] Obowiazki gildii sa chwilowo niedostepne.	[Guild] Guild duties are unavailable at the moment.
 [Gildia] Obowiazki gildii zleca tylko lider gildii.	[Guild] Only the guild leader can assign guild duties.
 [Gildia] Stoisz tam, gdzie ma stanac budynek. Odejdz kawalek albo przesun budynek.	[Guild] You are standing where the building should go. Step aside or move the building.
+[Gildia] Ta dzialka ma juz wlasciciela. Nic nie zostalo pobrane ze skarbca.	[Guild] This plot already has an owner. Nothing was taken from the treasury.
 [Gildia] Tam, gdzie ma stanac budynek, stoi %s. Poczekaj, az odejdzie, albo przesun budynek.	[Guild] %s is standing where the building should go. Wait until they leave or move the building.
 [Gildia] Tej umiejętności można użyć tylko podczas wojny gildii albo w Krypcie Balathora.	[Guild] This skill can only be used during a guild war or in Balathor's Crypt.
+[Gildia] Ten budynek mozna postawic tylko na ziemi gildii w Dongan.	[Guild] This building can only be built on guild land in Dongan.
+[Gildia] Twoja gildia ma juz ziemie gildii (jedna na gildie). Nic nie zostalo pobrane ze skarbca.	[Guild] Your guild already has guild land (one per guild). Nothing was taken from the treasury.
 [Gildia] W banku gildii nie ma tego przedmiotu.	[Guild] This item is not in the guild bank.
+[Gildia] W skarbcu gildii brakuje Yang (potrzeba %lld). Nic nie zostalo pobrane.	[Guild] The guild treasury is short of Yang (%lld needed). Nothing was taken.
 [Gildia] W tym miejscu stoi juz inny budynek. Przesun nowy budynek albo go obroc.	[Guild] Another building already stands here. Move the new building or rotate it.
 [Gildia] Wyplacono z banku gildii: %d x %s.	[Guild] Withdrawn from the guild bank: %d x %s.
 [Gildia] Wyprawa na Wieze Demonow juz jest zorganizowana.	[Guild] An expedition to the Demon Tower is already organised.
 [Gildia] Wyprawa na Wieze Demonow odwolana.	[Guild] The expedition to the Demon Tower has been called off.
 [Gildia] Yang ze skarbca gildii mozna wydac tylko na gildie: zakup ziemi i budynki. Nie da sie go wyplacic.	[Guild] Yang from the guild treasury can only be spent on the guild: land and buildings. It can't be withdrawn.
+[Gildia] Zakup ziemi nie powiodl sie (kod %u). Nic nie zostalo pobrane ze skarbca.	[Guild] Buying the land failed (code %u). Nothing was taken from the treasury.
 [Gildia] Ze skarbca gildii zaplacono %lld Yang, z Twojego ekwipunku %lld Yang.	[Guild] Paid %lld Yang from the guild treasury and %lld Yang from your inventory.
 [Gildia] Zrzutka zakonczona. Wplacone yang zostaje w skarbcu gildii.	[Guild] Fundraiser finished. The Yang paid in stays in the guild treasury.
 [Gildia] Zrzutka: od %s do %s yang.	[Guild] Fundraiser: from %s to %s Yang.
+[Legenda] %s traci tytul Czempiona Krolestwa %s - gildia %s prowadzi w rankingu krolestwa.	[Legend] %s loses the title of Champion of the %s Kingdom - guild %s leads the kingdom ranking.
+[Legenda] %s z krolestwa %s zostaje Chodzaca Legenda!	[Legend] %s from the %s kingdom becomes a Walking Legend!
+[Legenda] %s zostaje Czempionem Krolestwa %s - jego gildia %s prowadzi w rankingu krolestwa!	[Legend] %s becomes Champion of the %s Kingdom - their guild %s leads the kingdom ranking!
+[Legenda] Gildia Chodzacej Legendy %s, %s, wygrywa wojne z %s.	[Legend] The Walking Legend's guild %s, %s, wins the war against %s.
+[Legenda] Gildia Czempiona %s, %s, wygrywa wojne z %s!	[Legend] The Champion's guild %s, %s, wins the war against %s!
+[Magazyn ItemShopu] Najpierw zamknij handel, sklep, ItemShop lub okno wytwarzania - przedmioty czekaja w magazynie.	[ItemShop storage] Close the trade, shop, ItemShop or crafting window first - the items are waiting in the storage.
+[Najemnicy] %s	[Mercenaries] %s
+[Ranking] Sezon %u zakończony! Najlepsi: %s. Tytuły i bonusy na sezon %u - okno Rankingu.	[Ranking] Season %u is over! The best: %s. Titles and bonuses for season %u - Ranking window.
+[Ranking] Sezon %u zakończony. Rozpoczyna się sezon %u!	[Ranking] Season %u is over. Season %u begins!
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Truce] A bot was attacked - the truce with the bots is broken.
 [Towarzysz] %s	[Companion] %s
 [Wojna] Arena tej wojny jeszcze sie przygotowuje - sprobuj za kilka sekund.	[War] The arena of this war is still being prepared - try again in a few seconds.
 [Wojna] Arena wojen jest na innym rdzeniu - wejdz na mape swojego krolestwa M1 i kliknij jeszcze raz.	[War] The war arena is on another core - go to your kingdom's M1 map and click again.
 [Wojna] Boty walcza w wojnach gildii tylko na kanale 1 - zmien kanal i kliknij jeszcze raz.	[War] Bots fight in guild wars only on channel 1 - change channel and click again.
 [Wojna] Gildia %s walczy teraz w innej wojnie.	[War] Guild %s is fighting in another war right now.
+[Wojna] Gildia botow %s przyjmuje wyzwanie! Pole bitwy: arena wojen, kanal 1 - wejdzcie przyciskiem na tablicy wojny. Boty buffuja sie %u s przy swoim obozie i ruszaja na srodek.	[War] Bot guild %s accepts the challenge! Battlefield: war arena, channel 1 - enter with the button on the war board. The bots buff for %u s at their camp and then march to the centre.
 [Wojna] Jestes juz na polu wojny.	[War] You are already on the battlefield.
+[Wojna] Nagroda za wygrana wojne: %d x %s (twoje zabojstwa: %d).	[War] Reward for the won war: %d x %s (your kills: %d).
 [Wojna] Nagroda za wygrana wojne: %d x Szkatulka Blasku Ksiezyca (twoje zabojstwa: %d).	[War] Reward for winning the war: %d x Moonlight Treasure Chest (your kills: %d).
 [Wojna] Nie nalezysz do gildii.	[War] You are not in a guild.
 [Wojna] Nie znam areny tej wojny.	[War] I don't know the arena of this war.
@@ -86,11 +135,25 @@
 [Zlap Krola] Tego mozna uzyc tylko w czasie eventu.	[Catch the King] This can only be used during the event.
 [Zlap Krola] Zrob miejsce w ekwipunku, zeby odebrac nagrode.	[Catch the King] Make room in your inventory to collect the reward.
 Auto-obnizka: od 1 do %d%% co 1-%d godzin.	Auto price cut: from 1 to %d%% every 1-%d hours.
+Automatyczne mikstury: czerwone i niebieskie piją się same. Wyłączają się na ostatnie %d sekund.	Auto potions: red and blue potions are drunk by themselves. They switch off for the last %d seconds.
+Azrael (BŚ)	Azrael (WB)
+Bagjanamu (BŚ)	Bagjanamu (WB)
 Balathor pokonany! Zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor defeated! He left his treasure behind - collect your reward. Leaving the crypt in %s.
 balathor skip: nie ma etapu do pominiecia (tylko w Krypcie, w trakcie rajdu)	balathor skip: no stage to skip (only in the Crypt, during a raid)
 Balathor uciekł, ale zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor fled, but left his treasure behind - collect your reward. Leaving the crypt in %s.
 Balathor zwyciężył - wyprawa nieudana, bez nagrody. Opuszczenie krypty za %s.	Balathor won - the expedition failed, no reward. Leaving the crypt in %s.
+Battle Pass: dane wczytane ponownie.	Battle Pass: data reloaded.
+Battle Pass: misja powtarzalna ukonczona (%u. raz)!%s	Battle Pass: repeatable mission completed (%u. time)!%s
+Battle Pass: misja ukonczona!%s	Battle Pass: mission completed!%s
+Battle Pass: misje wczytane ponownie (%u).	Battle Pass: missions reloaded (%u).
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: the final reward of this season has already been collected.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: complete all the season's missions first.
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: all season missions completed - collect the final reward!
 Bonus zestawu kostiumow (%s): %ld czesci.	Costume set bonus (%s): %ld parts.
+Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	World Boss %s is terrorising %s (channel %d)! Defeat him within %d min - rewards for the damage ranking.
+Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	World Boss %s has escaped! The damage counter has been reset - nobody gets a reward.
+Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	World Boss %s is still terrorising %s (channel %d) - %d%% HP left, escapes in %d min.
+Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	World Boss %s has been defeated! Rewards (%d characters in the ranking) await in the World Boss window - collect them before the next boss appears.
 Boss Swiata jest chwilowo niedostepny.	The World Boss is unavailable at the moment.
 Boss Swiata: %d. miejsce, poziom lupu %s (%lld obrazen, +%d pkt rangi). Odbierz nagrode w oknie Bossa Swiata, zanim pojawi sie kolejny boss.	World Boss: place %d, loot tier %s (%lld damage, +%d rank pts). Collect the reward in the World Boss window before the next boss appears.
 Boss Swiata: brak miejsca w ekwipunku (potrzeba %d wolnych pol) - zwolnij miejsce i kliknij ponownie.	World Boss: not enough inventory space (%d free slots needed) - free up space and click again.
@@ -103,30 +166,66 @@ Boss Swiata: odebrano nagrode za %d. miejsce (poziom lupu %s)%s.	World Boss: rew
 Boss Swiata: premia misji - wartosc ataku +%d%% na %d h.	World Boss: mission bonus - attack value +%d%% for %d h.
 Boss Swiata: zadales %lld obrazen - za malo na nagrode (potrzeba %u).	World Boss: you dealt %lld damage - not enough for a reward (%u needed).
 Boss Swiata: zamknij inne okna (handel, sklep, magazyn), zanim odbierzesz nagrode.	World Boss: close other windows (trade, shop, storeroom) before collecting the reward.
+Bot %s dostal %d run (%s).	Bot %s got %d runes (%s).
 Boty opuszczaja Wieze Demonow.	The bots are leaving the Demon Tower.
+Boty z krolestwa %s pokonaly: %s (%u min).	Bots from the %s kingdom defeated: %s (%u min).
 Brak miejsca w kategorii: %s.	No space in category: %s.
+Brak wolnego miejsca w ekwipunku - eliksir ze stosu potrzebuje osobnego pola, nie zostal wlaczony.	No free inventory space - an elixir from the stack needs its own slot, it was not activated.
+Brakowało graczy: do walki dołączyły boty (%d).	Not enough players: bots joined the match (%d).
 Broni dla Mlodych Bohaterow nie mozna ulepszac ani zmieniac.	Weapons for Young Heroes can't be upgraded or changed.
 champion %s: nieznana komenda lub zle argumenty (%s) - nic nie zmieniono	champion %s: unknown command or wrong arguments (%s) - nothing changed
 champion %s: postac na innym rdzeniu (kanal %d) - komenda wyslana	champion %s: character on another core (channel %d) - command sent
 champion %s: postac offline - zmiana (%s) zapisana, wejdzie przy jej nastepnym wejsciu do gry	champion %s: character offline - change (%s) saved, applied when they next enter the game
 champion: nie ma postaci %s	champion: no character %s
 champion: nieznana komenda lub zle argumenty (%s) - nic nie zmieniono	champion: unknown command or wrong arguments (%s) - nothing changed
+closed (below Bohaterski)	closed (below Heroic)
 Czas minął - Balathor zwyciężył. Opuszczenie krypty za %s.	Time's up - Balathor won. Leaving the crypt in %s.
 Czas przejecia bota minal - postac wraca do bota.	The bot takeover time is over - the character returns to the bot.
+Czekamy na pozostałych graczy...	Waiting for the other players...
+Czę¶ć przedmiotów z transferu czeka na miejsce w ekwipunku (%d). Zwolnij miejsce i zaloguj się ponownie.	Some items from the transfer are waiting for inventory space (%d). Free up space and log in again.
+Członkowie jednej gildii nie zdobywają punktów między sobą: walka bez punktów.	Members of one guild earn no points against each other: an unranked match.
 Dawny system petów zastąpił System Zwierząt Domowych - okno zwierzaka otwiera klawisz U.	The old pet system has been replaced by the Pet System - press U to open the pet window.
 Do ewolucji tej szaty potrzeba: %s x%d.	Evolving this outfit requires: %s x%d.
 Do rekawic pasuja tylko Kamienie Demonow.	Only Demon Stones fit into gloves.
+Dolina Seungryong (północno-zachodnia część)	Valley of Seungryong (north-western part)
+Dolina Seungryong (wschodnia część)	Valley of Seungryong (eastern part)
+Dolina Seungryong (środkowa część)	Valley of Seungryong (central part)
 Dom Aukcyjny jest dostepny tylko w M1.	The Auction House is only available in M1.
 Dom Aukcyjny jest wylaczony na tym swiecie.	The Auction House is disabled in this world.
 Doskonale! Kamien Mocy Demonow dal podwojna wartosc.	Excellent! The Mighty Demon Stone gave double the value.
+doswiadczenia	experience
+Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (south-eastern part)
+Doyyumhwan (północna część)	Doyyumhwan (northern part)
+Doyyumhwan (północno-wschodnia część)	Doyyumhwan (north-eastern part)
+Doyyumhwan (zachodnia część)	Doyyumhwan (western part)
 Drop wiki: %u przedmiotów, %u potworów.	Drop wiki: %u items, %u monsters.
+Druzyna %s (%s) pokonala Azraela w Katakumbach Diabla!	Party %s (%s) has defeated Azrael in the Devil's Catacomb!
+Druzyna %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Party %s (%s) has defeated the Death Reaper on the ninth floor of the Demon Tower!
+Druzyna %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Party %s (%s) heads for the Demon Tower: gather on the ground floor of the tower, start in %u minutes. Whoever stands on the ground floor goes in with them.
+Druzyna %s (%s) zbiera sie przy Strazniku Katakumb w Swiatyni Hwang - rusza na Azraela.	Party %s (%s) gathers at the Catacomb Guardian in Hwang Temple - heading for Azrael.
+Druzyna gracza %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	%s's party has defeated the Death Reaper on the ninth floor of the Demon Tower!
+DRUŻYNA %c WYGRYWA! | Wynik: %d - %d	TEAM %c WINS! | Score: %d - %d
+Drużyna przeciwna nie walczyła (prawie nie zadała obrażeń): wygrana bez punktów.	The other team did not fight (it dealt almost no damage): an unranked win.
+Dzieci Kwiaty	Flower Children
 Dzieci Kwiaty: event i czas na wymiane juz sie skonczyly.	Flower Children: the event and the exchange time are over.
 Dzieci Kwiaty: nagroda jest chwilowo niedostepna - zglos to administracji.	Flower Children: the reward is unavailable at the moment - report it to the staff.
 Dzieci Kwiaty: zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Flower Children: close other windows (trade, shop, storeroom) before exchanging.
 Dzieci Kwiaty: zdobywasz Nasiona Kwiatow (masz %d).	Flower Children: you get Flower Seeds (you have %d).
 dziś nie było wypraw	no runs today
+Echa Mocy - misja u Ah-Yu w stolicach (od 70 poz.)	Echoes of Power - quest from Ah-Yu in the capitals (from lv. 70)
+Echa Mocy są dostępne od %d poziomu.	The Echoes of Power are available from level %d.
+Echa Mocy teraz nie działają.	The Echoes of Power are not active now.
+Echa Mocy: pokonane potwory %d/%d - odbierz nagrodę w misji Echa Mocy (okno misji) albo u Ah-Yu.	Echoes of Power: monsters defeated %d/%d - collect your reward in the Echoes of Power mission (missions window) or from Ah-Yu.
+Echa Mocy: pokonane potwory %d/%d.	Echoes of Power: monsters defeated %d/%d.
+Echo jeszcze się ładuje.	The Echo is still charging.
+Echo rozpłynęło się w powietrzu. Panel jest pusty.	The Echo faded into thin air. The panel is empty.
+Echo Siły	Echo of Strength
+Echo tego rodzaju już działa. Wyczerp je najpierw.	An Echo of this kind is already active. Use it up first.
+Echo Umiejętności	Echo of Skill
 Efekt zestawu nadany: %s.	Set effect applied: %s.
+Ekipa z %s melduje sie w %s. Kto pierwszy do odstrzalu?	The crew from %s reports in at %s. Who's first in line to get shot?
 Ekwipunek jest pelny - kupiona czesc stosu lezy pod Twoimi stopami.	Your inventory is full - the bought part of the stack lies at your feet.
+Eliksir zostal wyczerpany i zniknal.	The elixir is used up and has disappeared.
 Eliminados! Vuestro tiempo en la mazmorra concluye si nadie revive en el plazo de un minuto.	Eliminated! Your time in the dungeon ends if nobody revives within one minute.
 Enasir będzie przy tobie przez 3 minuty. Zniknie, jeśli się oddalisz albo zmienisz mapę.	Enasir will stay with you for 3 minutes. He disappears if you move away or change maps.
 Enasir odszedł.	Enasir has left.
@@ -134,12 +233,45 @@ Enasir pobrał opłatę za usługę: %lld Yang (10%%).	Enasir took a service fee
 Enasir: %s - pozostały czas %s.	Enasir: %s - time left %s.
 Enasir: Magazyn %s, Sklep %s, przywołany: %s, tu wolno: %s.	Enasir: Storeroom %s, Shop %s, summoned: %s, allowed here: %s.
 Enasir: usługi zabrane.	Enasir: services removed.
+Event %s wlaczony na %d min (wartosc %d). Rdzenie odczytaja w 5 s.	Event %s enabled for %d min (value %d). Cores will read it in 5 s.
+Event %s zatrzymany (linie "Aktywuj teraz"; harmonogram tygodniowy zostaje). Rdzenie odczytaja w 5 s.	Event %s stopped ("Activate now" lines; the weekly schedule stays). Cores will read it in 5 s.
+Event %s: nie udalo sie zapisac %s	Event %s: failed to save %s
 Event Dzieci Kwiaty sie skonczyl - tego kwiatu nie mozna juz uzyc.	The Flower Children event is over - this flower can no longer be used.
+Event Platkow Sniegu	Snowflake Event
+Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Snowflake Event - Santa Claus in the capitals gives the Snowflake Spell (from lv. 60)
+Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	The Snowflake Event is over - the wand can no longer be used.
+Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Snowflake Event: you receive 1 Snowman Twig (you have %d).
+Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Snowflake Event: you receive 1 Snowball (you have %d).
+Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Snowflake Event: you receive the Snowflake Spell.
+Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Snowflake Event: you obtain a piece of the Winter Spells (%s) - %d/4.
+Event Rybacki - Puzzle	Fishing Event - Puzzle
 Event Rybacki - Puzzle nie trwa teraz - pudełka otworzysz podczas następnego eventu.	The Fishing Event - Puzzle is not running now - you can open the boxes during the next event.
+Event wielkanocny (metiny wielkanocne i Wielkanocny Zajac)	Easter event (Easter Metin stones and the Easter Bunny)
+Event zakonczony: %s wraca do normy.	Event over: %s is back to normal.
+Event zakonczony: %s.	Event over: %s.
+Event zakonczony: %s. Nagrody za ranking mozna odebrac przy stole przez 7 dni.	Event over: %s. Ranking rewards can be claimed at the table for 7 days.
+Event zakonczony: drop szkatulek.	Event over: chest drop.
+Event zakonczony: Echa Mocy. Aktywne Echa dzialaja do wyczerpania.	Event over: Echoes of Power. Active Echoes work until used up.
+Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Event over: Snowflake Event. Santa Claus stays for 7 more days - exchange your wands with him for Bambi and Comet.
+Event zakonczony: Halloween. Jack Pumpkin zostaje w miastach jeszcze 7 dni - wymien u niego Karte Maski Dyni na maske.	Event over: Halloween. Jack Pumpkin stays in the towns for 7 more days - trade your Pumpkin Mask Card for a mask with him.
+Event zakonczony: podwojny loot z bossow.	Event over: double loot from bosses.
+Event zakonczony: podwojny loot z Metinow.	Event over: double loot from Metin stones.
+Event zakonczony: Poszukiwanie skarbow z Goblinem Skarbow.	Event over: Treasure hunt with the Treasure Goblin.
+Event zakonczony: Potega madrosci. Otrzymany bonus PD trwa do konca swojego czasu.	Event over: Power of Wisdom. An EXP bonus you received lasts until its time runs out.
+Event zakonczony: Rytual Krwi. Zebrane dusze trafily na Oltarz Krwi.	Event ended: Blood Ritual. The souls collected went to the Blood Altar.
+Event zakonczony: Super Kamienie Metin.	Event over: Super Metin Stones.
+Event zakonczony: Szkatulki Blasku Ksiezyca juz nie dropia.	Event over: Moonlight Treasure Chests no longer drop.
+Event: %s do %s!	Event: %s until %s!
 Ewolucja jest możliwa dopiero na poziomie %d ze 100%% doświadczenia.	Evolution is only possible at level %d with 100%% experience.
 Ewolucja udana: %s, poziom %d.	Evolution successful: %s, level %d.
 Gaya jest teraz walutą: %d Gaya trafiło na twój licznik Gaya (obok Yang w ekwipunku).	Gaya is now a currency: %d Gaya went to your Gaya counter (next to Yang in the inventory).
 Gaya nie kładzie się w oknie - kowal bierze ją sam z ekwipunku.	Gaya is not placed in the window - the blacksmith takes it from your inventory himself.
+Gildia %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Guild %s (%s) has defeated the Death Reaper on the ninth floor of the Demon Tower!
+Gildia %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Guild %s (%s) heads for the Demon Tower: gather on the ground floor of the tower, start in %u minutes. Whoever stands on the ground floor goes in with them.
+Gildia %s kupila ziemie w Dongan (dzialka %u). Ze skarbca gildii zaplacono %lld Yang.	Guild %s bought land in Dongan (plot %u). %lld Yang were paid from the guild treasury.
+Gildia %s kupila ziemie w Dongan.	Guild %s bought land in Dongan.
+Gildia %s melduje sie w %s. Kto pierwszy do odstrzalu?	Guild %s reports in at %s. Who's first in line to get shot?
+Gildia %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Guild %s has defeated the Death Reaper on the ninth floor of the Demon Tower!
 Gildia nauczyła się: %s (poziom %d/%d).	The guild learned: %s (level %d/%d).
 Gildia nie ma rozdanych punktów umiejętności.	The guild has no skill points spent.
 Gildia odzyskała punkty umiejętności: %d.	The guild regained skill points: %d.
@@ -147,35 +279,60 @@ GM zresetował Twój limit dziennych dungeonów.	A GM reset your daily dungeon l
 Gracz %s nie ma tytułu %s.	Player %s doesn't have the title %s.
 Gracza %s nie ma na tym kanale (albo to bot).	Player %s is not on this channel (or is a bot).
 Gratulacje - %d. poziom!	Congratulations - level %d!
+Gratulacje! Twoja drużyna wygrała. +%d PA | +%d pkt dziennych | +%d pkt tygodniowych	Congratulations! Your team won. +%d AP | +%d daily points | +%d weekly points
+Gratulacje! Twoja drużyna wygrała. +%d pkt rankingu | +%d pkt dziennych | +%d pkt tygodniowych	Congratulations! Your team won. +%d ranking points | +%d daily points | +%d weekly points
+Góra Sohan (południowo-wschodnia część)	Mount Sohan (south-eastern part)
+Góra Sohan (południowo-zachodnia część)	Mount Sohan (south-western part)
+Góra Sohan (północna część)	Mount Sohan (northern part)
+Góra Sohan (środkowa część)	Mount Sohan (central part)
+Halloween: Upiorne Dynie i Jack Pumpkin	Halloween: Halloween Pumpkins and Jack Pumpkin
 Jedno z Jaj Smoka przywołuje lodowe zimno! Skupcie na nim ataki, by je powstrzymać.	One of the Dragon Eggs summons icy cold! Focus your attacks on it to stop it.
+Już jesteś na arenie.	You are in the arena already.
 Kamien Demonow osadzony.	Demon Stone inserted.
 Kamien Demonow pasuje tylko do rekawic.	The Demon Stone only fits gloves.
 Kamien Demonow pekl przy osadzaniu.	The Demon Stone cracked while being inserted.
+Kamien Metin	Metin Stone
 Kamienie Smierci strzega siodmego pietra. Rozbijcie wszystkie cztery!	The Death Stones guard the seventh floor. Smash all four of them!
 Kamień Rytualny działa tylko na przedmioty powyżej 80. poziomu.	The Ritual Stone only works on items above level 80.
+Kanał, na którym stoi twoja postać, jest teraz wyłączony.	The channel your character stands on is down right now.
 karty: konto %u, poziom %d, cele %u/%u/%u, zabite %d, potwory %d, zestawy zalozone %d	cards: account %u, level %d, goals %u/%u/%u, killed %d, monsters %d, sets worn %d
 Kazda proba czytania tej ksiegi kosztuje %u PD Czempiona - masz za malo.	Each attempt to read this book costs %u Champion EXP - you don't have enough.
 Klatwa Sunga Mahi blokuje twoje umiejetnosci.	Sung Mahi's curse blocks your skills.
 Klienci z lista eventow na tym rdzeniu: %u, lider: %s.	Clients with the event list on this core: %u, leader: %s.
 Kod zrealizowany: %s.	Code redeemed: %s.
+Kod zrealizowany: +%u SM.	Code redeemed: +%u Dragon Coins.
+Kolejny eliksir nie zostal wlaczony - brak wolnego miejsca w ekwipunku na sztuke ze stosu.	The next elixir was not activated - no free inventory space for a piece from the stack.
 Kolo Fortuny (stare): otrzymujesz %ux %s.	Wheel of Fortune (old): you receive %ux %s.
 Kolo Fortuny: %s	Wheel of Fortune: %s
 Kolo Fortuny: brak miejsca - %u nagrod czeka. Zrob miejsce i otworz kolo ponownie.	Wheel of Fortune: no space - %u rewards waiting. Make room and open the wheel again.
+Kolo Fortuny: nagrody wczytane ponownie (%u).	Wheel of Fortune: rewards reloaded (%u).
 Kolo Fortuny: zrob miejsce w ekwipunku - nagroda czeka.	Wheel of Fortune: make room in your inventory - a reward is waiting.
 Kolo Losu: %s	Wheel of Destiny: %s
 Kolo Losu: dane wczytane ponownie (%u kol, %u przedmiotow), aktywne kolo %d.	Wheel of Destiny: data reloaded (%u wheels, %u items), active wheel %d.
 Kolor umiejętności konnej można zmienić, gdy ją znasz.	You can change the colour of a horse skill once you know it.
 Kolor umiejętności można zmienić od poziomu P tej umiejętności.	The skill colour can be changed from skill level P.
+Koloseum: do kolejki %dv%d dodano %d testowych rywali (%s). Teraz szukaj walki w tym samym trybie.	Colosseum: queue %dv%d - added %d test rivals (%s). Now look for a fight in the same mode.
+Koloseum: nie jesteś na arenie w trakcie walki.	Colosseum: you are not in the arena during a fight.
+Koloseum: nie ma takiego gracza na tym rdzeniu.	Colosseum: there is no such player on this core.
+Koloseum: testowi rywale usunięci.	Colosseum: test rivals removed.
+Koloseum: w drużynie przeciwnej nie stoi żaden testowy rywal.	Colosseum: no test rival stands in the opposing team.
+Koniec areny! Za %d sekund wrócisz na swoje miejsce.	The arena is over! In %d seconds you go back to your place.
+Koniec przed rozpoczęciem walki: bez zwycięzcy, bez punktów.	Over before the battle began: no winner, no points.
 kostium (strój)	costume (outfit)
 Kostium broni nie pasuje do broni tej strony - zdjęty do ekwipunku.	The weapon costume doesn't match the weapon on this page - moved to the inventory.
 Kostium broni nie pasuje do broni tej strony, a w ekwipunku brak miejsca, aby go zdjąć.	The weapon costume doesn't match the weapon on this page, and there is no inventory space to take it off.
 kostium broni szamana	shaman weapon costume
 kostium fryzury	hairstyle costume
+Koło jeszcze się kręci.	The wheel is still spinning.
 Krwawisz! (%d sek.)	You are bleeding! (%d sec.)
 Krypty Balathora nie można otworzyć na tym rdzeniu.	Balathor's Crypt can't be opened on this core.
 Ksiege Precyzji przeczytasz od 1. Poziomu Czempiona.	You can read the Book of Precision from Champion Level 1.
 Księgi się zmieniły - ułóż je od nowa.	The books have changed - arrange them again.
+Lider %s oglasza zrzutke na gildie: %s yang w %d godz. Boty wplacaja do skarbca gildii.	Leader %s announces a guild collection: %s Yang in %d h. Bots pay into the guild treasury.
+Lider %s organizuje wyprawe na Wieze Demonow (%d osob, od %d poziomu). Zbiorka na parterze wiezy, kanal 1.	Leader %s organises an expedition to the Demon Tower (%d people, from level %d). Gather on the ground floor of the tower, channel 1.
+Lider %s zleca misje: zebrac %d x %s (boty od %d poziomu).	Leader %s gives a mission: collect %d x %s (bots from level %d).
 Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (bot rest only); no dungeon or all - all of them.
+Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (bot rest only); no dungeon or all - all of them.
 Lokalizator NPC jest włączony dla każdej postaci - ten przedmiot nie jest już potrzebny.	The NPC Locator is enabled for every character - this item is no longer needed.
 Male Blogoslawienstwo nie zadzialalo - 6. i 7. bonus bez zmian.	The Small Orison didn't work - the 6th and 7th bonus are unchanged.
 Masz już najwięcej Gaya, ile można mieć (999 999).	You already have the most Gaya you can hold (999 999).
@@ -183,15 +340,22 @@ Masz już odblokowane wszystkie 4 strony ekwipunku.	You have already unlocked al
 Masz już ten tytuł.	You already have this title.
 Masz nowy punkt statystyk Sung Ma (wolne: %d).	You have a new Sung Ma stat point (free: %d).
 Masz przy sobie wiecej Yang, niz pozwala limit (100 mld). Nie mozesz handlowac.	You carry more Yang than the limit allows (100 bln). You can't trade.
+Masz za malo miejsca w ekwipunku.	You don't have enough space in your inventory.
+Masz za malo sniezek lub galazek balwana.	You don't have enough Snowballs or Snowman Twigs.
 Masz za mało Gaya (potrzeba %d).	You don't have enough Gaya (%d needed).
 Masz za mało materiału (potrzeba %d).	You don't have enough material (%d needed).
 Masz za mało Yang (potrzeba %d).	You don't have enough Yang (%d needed).
 Masz za mało Yang.	You don't have enough Yang.
 Miejsca Arezzo są wyłączone na tym serwerze - wracasz do miasta.	Arezzo places are disabled on this server - you are returning to town.
+Miesięczny reset Ech Mocy: Echo ładowane w panelu przepadło.	Monthly reset of the Echoes of Power: the Echo charging in the panel is lost.
+Mikstury są wyłączone.	Potions are disabled.
 Misja "Pokonaj Bossa Swiata" wykonana - premia +%d%% wartosci ataku na %d h czeka w oknie Bossa Swiata.	Mission "Defeat the World Boss" done - a +%d%% attack value bonus for %d h awaits in the World Boss window.
 Możesz nosić tylko jeden Kamień Żywiołów naraz (Ochrony albo Mocy). Najpierw zdejmij ten, który nosisz.	You can only wear one Elemental Stone at a time (Protection or Power). Take off the one you are wearing first.
 Możesz łowić ryby od 30 poziomu.	You can fish from level 30.
+Musisz najpierw zdobyć Licencję na Rękawice (misje od Strażnika z Yohara w Opuszczonej Twierdzy).	You must first obtain the Glove License (missions from the Yohara Guardian in the Abandoned Fortress).
 Musisz stać spokojnie, aby zmienić stronę ekwipunku.	You must stand still to change the inventory page.
+Na arenie nie ma odrodzenia: wstaniesz, gdy zacznie się nowa runda.	No restart in the arena: you stand up when the next round begins.
+Na arenie nie można tego zrobić.	You cannot do that in the arena.
 na stałe	permanent
 Na te umiejetnosc nie wydano punktow umiejetnosci - poziomu z Podrecznika i z ksiag nie mozna cofnac. Cala riposte i dopalacz usuwa Zwoj Zmiany Treningu.	No skill points were spent on this skill - levels from the Manual and books can't be undone. The Scroll of Fluid Training removes the whole ward and boost.
 Na tym kanale magazyn jest niedostępny.	The storeroom is unavailable on this channel.
@@ -213,13 +377,18 @@ Najpierw zamknij okno szaty aury.	Close the aura outfit window first.
 Najwyżej 1000 dni.	At most 1000 days.
 Nie ma postaci %s.	There is no character %s.
 Nie ma takiego tytułu (/tytul lista).	There is no such title (/tytul lista).
+Nie ma tu zarzadzanego bota %s.	There is no managed bot %s here.
+Nie masz już tego Echa.	You no longer have this Echo.
 Nie masz w ekwipunku broni, zbroi ani hełmu od 75. poziomu ulepszonych co najmniej do +7 (bez efektu zestawu tego kowala). Połóż przedmiot w oknie razem z odłamkami i Projektem Zestawu.	You have no weapon, armour or helmet from level 75 upgraded to at least +7 in your inventory (without this blacksmith's set effect). Place the item in the window with the shards and a Set Design.
 Nie masz wolnych punktow Sung Ma.	You have no free Sung Ma points.
+Nie mozesz juz tego wymienic w tym evencie.	You can't exchange that any more in this event.
+Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	The event is over. You cannot do that any more.
 Nie mozesz przywolac kamienia Metin w lochu.	You can't summon a Metin Stone in a dungeon.
 Nie mozesz przywolac zyly w lochu.	You can't summon a vein in a dungeon.
 Nie mozesz sprzedac - przekroczylbys limit 100 mld Yang przy sobie.	You can't sell - you would exceed the 100 bln Yang carry limit.
 Nie mozna przeniesc zalozonego przedmiotu do Switchbota.	An equipped item can't be moved to the Switchbot.
 Nie możesz się teleportować z lochu.	You can't teleport out of a dungeon.
+Nie możesz teraz przejść na arenę: zamknij okno handlu, sklepu lub magazynu i chwilę zaczekaj.	You cannot go to the arena now: close the trade, shop or storage window and wait a moment.
 Nie możesz teraz zmienić strony ekwipunku.	You can't change the inventory page right now.
 Nie możesz tutaj użyć tego przedmiotu.	You can't use this item here.
 Nie możesz założyć przedmiotu %s ze strony ekwipunku %s - strona bez zmian.	You can't equip item %s from inventory page %s - page unchanged.
@@ -231,19 +400,32 @@ Nie przeniesiono bota %s: %s.	Bot %s was not moved: %s.
 nie trwa	not running
 Nie udało się nadać efektu zestawu. Przedmiot pozostał nienaruszony.	Failed to apply the set effect. The item remains untouched.
 Nie udało się otworzyć Krypty Balathora.	Failed to open Balathor's Crypt.
+Nie udało się przygotować postaci areny.	The arena character could not be prepared.
 Nie udało się. Materiały i Yang przepadły, przedmiot został w oknie.	Failed. The materials and Yang are lost, the item stays in the window.
+nie wszyscy gracze dotarli na czas.	not every player arrived in time.
 Nie znasz tej umiejetnosci.	You don't know this skill.
+Niedostępne podczas pobytu na arenie.	Not available while you are in the arena.
 Nieznany loch "%s". Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby albo all.	Unknown dungeon "%s". Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby or all.
+Nieznany loch "%s". Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby albo all.	Unknown dungeon "%s". Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby or all.
 Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	None of the bots is level 75 - the Tower ends on the sixth floor.
+Nowa runda! Wszyscy wstają z pełnym życiem, walka za %d s.	New round! Everyone stands up with full health, the fight starts in %d s.
+Nowa runda! Wszyscy wstają z pełnym życiem.	New round! Everyone stands up with full health.
 Od 1 do %d wymian naraz.	From 1 to %d exchanges at once.
 Od stopnia G1 do P riposte i dopalacz rozwija Kamien Duchowy+.	From grade G1 to P, the ward and boost are developed with the Soul Stone+.
 Odblokowano stronę ekwipunku %s (stron: %d/4). Przełączasz je zakładkami w oknie ekwipunku albo umiejętnością "Zmiana strony ekwipunku" (umiejętności pomocnicze).	Inventory page %s unlocked (pages: %d/4). Switch between them with the tabs in the inventory window or with the "Inventory Page Change" skill (support skills).
 Ogniste Strzały załadowane do Hwachy: %u.	Fire Arrows loaded into the Hwacha: %u.
+Ogr Maximus (BŚ)	The Great Ogre (WB)
 Osiagnieto limit zakupu tego przedmiotu.	The purchase limit for this item has been reached.
+Ostatnie %d sekund! Mikstury wyłączone.	Last %d seconds! Potions disabled.
+OSTATNIE 10 SEKUND!	LAST 10 SECONDS!
 Otrzymujesz %d Gaya.	You receive %d Gaya.
 Otrzymujesz kartę Okey (%d/%d).	You receive an Okey card (%d/%d).
+Otrzymujesz Sniezna Czarodziejska Rozdzke.	You receive a Snowflake Wand.
+Otrzymujesz Sniezna Komete.	You receive a Snowflake Comet.
+Otrzymujesz Snieznego Bambi.	You receive a Snowflake Bambi.
 Otrzymujesz zestaw kart Okey (masz %d).	You receive an Okey Card Set (you have %d).
 Otworzyłeś Skarb Balathora - nagroda trafiła do twojego ekwipunku.	You opened Balathor's Treasure - the reward went to your inventory.
+Panel jest pusty.	The panel is empty.
 Parametry można przenieść tylko z bransolety, naszyjnika, kolczyków albo tarczy.	Bonuses can only be transferred from a bracelet, necklace, earrings or shield.
 Parametry przeniesione na szatę aury.	Bonuses transferred to the aura outfit.
 Parametry szaty aury usunięte - możesz przenieść nowe.	Aura outfit bonuses removed - you can transfer new ones.
@@ -254,14 +436,22 @@ Poczekaj chwile przed kolejna zmiana stanu.	Wait a moment before changing the st
 Poczekaj chwile przed kolejnym zaproszeniem.	Wait a moment before the next invitation.
 Podaj gracza.	Specify a player.
 Podejdź do Seon-Hae.	Go to Seon-Hae.
+podwojny loot z bossow	double loot from bosses
+podwojny loot z Metinow	double loot from Metin stones
 Pojawiło się Ogniste Jajo Smoka.	A Fiery Dragon Egg has appeared.
 Pokonajcie wszystkie pobliskie potwory.	Defeat all nearby monsters.
+Polifem (BŚ)	Polyphemos (WB)
 Polimorfia działa tylko na wierzchowcach.	Polymorph only works on mounts.
 Polimorfia wierzchowca zakończona.	Mount polymorph ended.
 Porazka! Efekt %s sie nie wlaczyl - kwiat zwiedl.	Failure! The effect %s didn't activate - the flower withered.
 Porazka! Nie udalo sie podniesc efektu %s do poziomu %d - kwiat zwiedl.	Failure! The effect %s couldn't be raised to level %d - the flower withered.
 Porazka! Nie udalo sie zamienic efektu na %s - kwiat zwiedl, poprzedni efekt zostaje.	Failure! The effect couldn't be changed to %s - the flower withered, the previous effect stays.
+Poszukiwanie skarbow z Goblinem Skarbow - Bilety Skarbow w skrzyniach	Treasure hunt with the Treasure Goblin - Treasure Tickets in chests
+Potega madrosci - spytaj Uriela w pierwszej wiosce o bonus PD	Power of Wisdom - ask Uriel in the first village for an EXP bonus
 Potrzeba %lld ksiąg (w oknie: %lld).	%lld books needed (in the window: %lld).
+Potrzebujesz %d dusz na Ołtarzu Krwi (masz %d).	You need %d souls on the Blood Altar (you have %d).
+Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	You need 15 Snowflake Wands.
+Potrzebujesz 250 000 Yang, aby zakręcić Ruletką Dusz.	You need 250,000 Yang to spin the Soul Roulette.
 Potężny Koń Wojskowy je tylko Czer. Żeń-szeń (premium).	The Mighty War Horse only eats Red Ginseng (Premium).
 Poziom Czempiona: %d.	Champion Level: %d.
 Połóż w oknie broń, zbroję albo hełm od 75. poziomu, ulepszony co najmniej do +7.	Place a weapon, armour or helmet from level 75, upgraded to at least +7, in the window.
@@ -277,8 +467,19 @@ Przeniesiono do dodatkowego ekwipunku: %d (dołączono do stosów: %d).	Moved to
 Przenosić można raz na 3 sekundy.	You can move items once every 3 seconds.
 Przy następnym ataku potrzeba będzie więcej obrażeń.	The next attack will need more damage.
 Przycisk przywołania Enasira wymaga nowej wersji klienta - zaktualizuj grę.	The Enasir summon button needs a new client version - update the game.
+Przygotujcie się przed walką!	Get ready for the battle!
 Przywolana zyla zniknie po 15 minutach.	The summoned vein disappears after 15 minutes.
 Przywolany kamien Metin zniknie po 15 minutach, jesli go nie zniszczysz.	The summoned Metin Stone disappears after 15 minutes if you don't destroy it.
+Pustynia Yongbi (południowa część)	Yongbi Desert (southern part)
+Pustynia Yongbi (południowo-wschodnia część)	Yongbi Desert (south-eastern part)
+Pustynia Yongbi (północna część)	Yongbi Desert (northern part)
+Pustynia Yongbi (zachodnia część)	Yongbi Desert (western part)
+Pustynia Yongbi (środkowa część)	Yongbi Desert (central part)
+PvP - ochrona włączona do startu walki.	PvP - protection on until the battle starts.
+PvP - tryb pokoju włączony.	PvP - peace mode on.
+PvP Fan "%s": %s - boty wchodza na arene!	PvP Fan "%s": %s - bots are entering the arena!
+PvP Fan "%s": %s na arenie - czekaja na sygnal (/pvpfan gotowi %s)	PvP Fan "%s": %s in the arena - waiting for the signal (/pvpfan gotowi %s)
+PvP Fan "%s": walka za %d...	PvP Fan "%s": fight in %d...
 Pytanie wygasło - spróbuj zdjąć przedmiot jeszcze raz.	The question expired - try taking the item off again.
 Ranking: sezon %u konczy sie teraz (podsumowanie za ok. 2 minuty).	Ranking: season %u is ending now (summary in about 2 minutes).
 Ranking: sezon %u, %s, posiadaczy tytulow: %u.	Ranking: season %u, %s, title holders: %u.
@@ -288,32 +489,61 @@ Relikt debug: odnowienia wyzerowane.	Relic debug: cooldowns reset.
 Relikt debug: okienko %s puste.	Relic debug: slot %s empty.
 Relikt debug: okienko %s, %s (%u), flagi %ld, czas %ld / %ld s, działa: %s, tik: %s, walka: %d s	Relic debug: slot %s, %s (%u), flags %ld, time %ld / %ld s, active: %s, tick: %s, combat: %d s
 Relikt debug: PŻ %d / %d, PE %d / %d, wierzchowiec: %s	Relic debug: HP %d / %d, MP %d / %d, mount: %s
+Relikt Duszy: %s +%d%s na %d sek.	Soul Relic: %s +%d%s for %d sec.
 Relikt Duszy: nowy bonus - %s (%d).	Soul Relic: new bonus - %s (%d).
+Remis w punktach: wygrywa drużyna z większymi obrażeniami. (Obrażenia: A: %d - B: %d)	Points level: the team with more damage wins. (Damage: A: %d - B: %d)
+REMIS! | Wynik: %d - %d	DRAW! | Score: %d - %d
+Remis. Twoje punkty się nie zmieniły.	Draw. Your points did not change.
 Riposty i dopalacza od stopnia M1 nie mozna cofnac.	The ward and boost from grade M1 can't be undone.
+rodzaje: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; flagi: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on	types: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; flags: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on
+Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	The wand cannot be used in a dungeon or on an event map.
 Rozwój udany. Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Development successful. The outfit can now evolve (Aura outfit: evolution).
 Rozwój udany: poziom %d.	Development successful: level %d.
+Rozwój udany: zużyto %d run, poziom %d -> %d (zostało %d). Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Development successful: used %d runes, level %d -> %d (%d left). The robe can now evolve (Aura robe: evolution).
+Rozwój udany: zużyto %d run, poziom %d -> %d.	Development successful: used %d runes, level %d -> %d.
+Ruletkę Dusz można kręcić tylko przy Ołtarzu Krwi.	The Soul Roulette can only be spun at the Blood Altar.
+Runy (%s) dla %d botow, razem %d.	Runes (%s) for %d bots, %d in total.
+Runy botow: %s	Bot runes: %s
 Ryba się zerwała z haczyka.	The fish slipped off the hook.
+Rytual Krwi - Oltarz Krwi w stolicach, na Przyladku Smoczego Ognia i w Dongan (od 30 poz.)	Blood Ritual - the Blood Altar in the capitals, on Cape Dragon Fire and in Dongan (from level 30)
+Rytual Krwi: event %s, misja dnia %u, efekt %s %d/%d, dusze na oltarzu %d, zuzyte %d, specjalna %d s	Blood Ritual: event %s, daily mission %u, effect %s %d/%d, souls on the altar %d, used %d, special %d s
+Rytuał Krwi dobiegł końca. Zebrane dusze (%d) trafiły na Ołtarz Krwi.	The Blood Ritual has ended. The souls collected (%d) went to the Blood Altar.
+Schwytałeś duszę (%d / %d).	You captured a soul (%d / %d).
 Seon-Hae nie ma ksiąg dla Twojej drogi.	Seon-Hae has no books for your path.
 Seon-Hae: %s, czas %d min, trzymany przedmiot %d, wynik %d, szansa %d%%. /seonhae gm now	Seon-Hae: %s, time %d min, held item %d, score %d, chance %d%%. /seonhae gm now
 Seon-Hae: czas ustawiony na zero.	Seon-Hae: time set to zero.
+Serwer areny jest teraz wyłączony.	The arena server is down right now.
+Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	World Boss season %u is over! Ranking rewards (%d) await in the World Boss window. Season %u begins.
 Silniejszy efekt tego rodzaju już działa.	A stronger effect of this kind is already active.
 Sklep jest zamkniety - otworz go ponownie zamiast przedluzac.	The shop is closed - reopen it instead of extending it.
 Sklep ma juz maksymalny czas (%d dni).	The shop already has the maximum time (%d days).
 Sklep przedluzony o %u h (zostalo ok. %u h %u min).	Shop extended by %u h (about %u h %u min left).
 Skupcie się na Zamrożonym Jaju Smoka, zanim zniknie (%d s).	Focus on the Frozen Dragon Egg before it disappears (%d s).
+Sm. Strażnik Idall (BŚ)	Dragon Guardian Idall (WB)
 Sortowac mozna raz na 3 sekundy.	You can sort once every 3 seconds.
+Sprawdzanie graczy: %d s...	Checking players: %d s...
+Sprobuj ponownie za %d min.	Please try again in %d minutes.
+Stan drużyn: Drużyna A %d/%d - Drużyna B %d/%d	Teams: Team A %d/%d - Team B %d/%d
 Statystyki Sung Ma ma tylko Czempion.	Only a Champion has Sung Ma stats.
+Stopien 2.	Level 2.
+Stopien 3.	Level 3.
+Stopien 4.	Level 4.
 Strona ekwipunku %s jest jeszcze zablokowana - odblokowuje ją kolejny przedmiot "Strona ekwipunku II".	Inventory page %s is still locked - another "Inventory Page II" item unlocks it.
 Strona ekwipunku: %s.	Inventory page: %s.
 Stronę ekwipunku można zmieniać raz na 5 sekund.	The inventory page can be changed once every 5 seconds.
 Sukces! Efekt %s jest aktywny (poziom 1).	Success! The effect %s is active (level 1).
 Sukces! Efekt %s wzrosl do poziomu %d.	Success! The effect %s rose to level %d.
+Super Kamienie Metin - przy kazdym Metinie %d dodatkowe	Super Metin Stones - %d extra at every Metin stone
 Switchbot zatrzymany. Brak przedmiotu Zaczaruj kostium.	Switchbot stopped. No Enchant Costume item.
 Switchbot zatrzymany. Brak Zaczarowan Przedmiotu.	Switchbot stopped. No Enchant Item.
 Switchbot: nie udalo sie zmienic bonusow tego kostiumu.	Switchbot: failed to change the bonuses of this costume.
 Switchbot: tego przedmiotu nie mozna zaczarowac (brak bonusow).	Switchbot: this item can't be enchanted (no bonuses).
+Szansa podwyższona o %d%% (zużyto %d przedm.).	Chance increased by %d%% (%d items used).
 Szansa podwyższona o %d%% (zużyto 1 przedmiot).	Chance increased by %d%% (1 item used).
+szansy na drop	drop chance
 Szarfa ma nowy wyglad (bonusy i pochlanianie bez zmian).	The sash has a new look (bonuses and absorption unchanged).
+Szkatulka	Chest
+Szkatulki Blasku Ksiezyca dropia z potworow i metinow	Moonlight Treasure Chests drop from monsters and Metin stones
 Ta Anulacja działa tylko na wierzchowcach.	This Reversal only works on mounts.
 Ta ksiega jest dla Czempionow: przeczytasz ja od 1. Poziomu Czempiona.	This book is for Champions: you can read it from Champion Level 1.
 Ta szarfa ma juz te nakladke.	This sash already has this overlay.
@@ -321,6 +551,7 @@ Ta szata aury ma już najwyższy poziom.	This aura outfit is already at the high
 Ta szata jest na szczycie swojego rodzaju - teraz ewolucja (Szata aury: ewolucja).	This outfit is at the top of its kind - now evolve it (Aura Outfit: evolution).
 Ta szata ma już przeniesione parametry. Wyczyść ją Świadectwem Aury+.	This outfit already has transferred stats. Clear it with an Aura Certificate+.
 Ta szata nie ma przeniesionych parametrów.	This outfit has no transferred stats.
+Te dwie gildie stoczyły już %d punktowane walki w ciągu 24 godzin: walka bez punktów.	These two guilds have played %d ranked matches in 24 hours: an unranked match.
 Te Kolumne moze zranic tylko Ninja albo Szaman.	Only a Ninja or a Shaman can damage this Column.
 Tego przedmiotu mozna uzyc tylko w Piekielnej Wiezy Sunga Mahi.	This item can only be used in Sung Mahi's Hell Tower.
 Tego przedmiotu nie mozna dodac do Switchbota.	This item cannot be added to the Switchbot.
@@ -330,9 +561,12 @@ Tego stosu nie da sie podzielic przy tej cenie - kup caly stos.	This stack canno
 Teleport pod wejście kosztuje %lld Yang - nie masz tyle przy sobie.	The teleport to the entrance costs %lld Yang - you do not have that much on you.
 Teleport pod wejście: zapłacono %lld Yang.	Teleport to the entrance: paid %lld Yang.
 Ten certyfikat nie nadaje żadnego tytułu.	This certificate does not grant any title.
+Ten Cor Draconis jest z ItemShopu - nie mozna nim handlowac.	This Cor Draconis comes from the ItemShop - it cannot be traded.
+Ten Cor Draconis jest z ItemShopu - nie można nim handlować.	This Cor Draconis comes from the ItemShop - it cannot be traded.
 Ten dopalacz nie jest dla twojej klasy i drogi umiejetnosci.	This booster is not for your class and skill path.
 Ten efekt już działa i potrwa dłużej niż nowy.	This effect is already active and will last longer than the new one.
 Ten element nie pasuje w tym miejscu.	This piece does not fit here.
+Ten eliksir byl pusty i zniknal.	This elixir was empty and has disappeared.
 Ten gracz nie zmiesci tylu Yang (limit 100 mld przy sobie).	This player cannot hold that much Yang (limit: 100 billion on hand).
 Ten loch jest dla poziomów %d - %d.	This dungeon is for levels %d - %d.
 Ten Metin moze zranic tylko Szaman.	Only a Shaman can damage this Metin.
@@ -347,15 +581,19 @@ Ten przedmiot nie pasuje do tej kategorii dodatkowego ekwipunku.	This item does 
 Ten przedmiot nie zwiększa szansy wytwarzania.	This item does not increase the crafting chance.
 Ten wygląd nie pasuje do tego przedmiotu.	This look does not fit this item.
 Ten zwój sprzedaję tylko członkom gildii co najmniej na %d. poziomie.	I sell this scroll only to members of guilds of at least level %d.
+To miejsce w panelu jest zajęte.	This place in the panel is taken.
 To nie jest bilet do tej przemiany.	This is not the ticket for this transformation.
 To ziemia Sung Ma: bez Poziomu Czempiona nie zranisz tutejszych potworow.	This is Sung Ma land: without a Champion Level you cannot hurt the monsters here.
 Transmutacja usunięta - przedmiot ma znowu swój wygląd.	Transmutation removed - the item has its own look again.
 Transmutacja zakończona.	Transmutation completed.
 Transmutacji podlegają tylko bronie, zbroje, kostiumy i wizerunki broni.	Only weapons, armour, costumes and weapon skins can be transmuted.
+Trwa event: %s do %s!	Event running: %s until %s!
 Tu można włożyć tylko Lodową albo Ognistą Runę Aury.	Only an Ice or a Fire Aura Rune can be placed here.
 Tu można włożyć tylko szatę aury.	Only an aura outfit can be placed here.
+Twoja drużyna przegrała. -%d pkt rankingu	Your team lost. -%d ranking points
 Twoja gildia ma już otwartą Kryptę Balathora.	Your guild already has an open Balathor's Crypt.
 Twoja gildia nie ma otwartej Krypty Balathora.	Your guild has no open Balathor's Crypt.
+Twoja postać wyrusza w podróż na inny serwer. Następuje wylogowanie.	Your character is setting off to another server. Logging out.
 Twoja Precyzja ma juz najwyzszy poziom (P).	Your Precision is already at the highest level (P).
 Twój Poziom Czempiona jest za niski, aby użyć tego przedmiotu (wymagany: %ld).	Your Champion Level is too low to use this item (required: %ld).
 Twój Poziom Czempiona jest za niski, aby założyć ten przedmiot (wymagany: %ld).	Your Champion Level is too low to equip this item (required: %ld).
@@ -363,31 +601,63 @@ Tytuły wymagają nowej wersji klienta - zaktualizuj grę.	Titles need a newer c
 Tę księgę może przeczytać tylko lider gildii.	Only the guild leader can read this book.
 Udało się odeprzeć lodowe zimno.	You fought off the icy cold.
 Użycie: /kod MT2009-PLUS-XXXX	Usage: /kod MT2009-PLUS-XXXX
+Użycie: /tytul lista | /tytul <numer> | /tytul daj <gracz> <numer> [dni] | /tytul zabierz <gracz> <numer> | /tytul pokaz <gracz>	Usage: /tytul lista | /tytul <number> | /tytul daj <player> <number> [days] | /tytul zabierz <player> <number> | /tytul pokaz <player>
 W ekwipunku nie ma przedmiotów do dodatkowego ekwipunku.	There are no items for the additional equipment in your inventory.
 W jednym handlu mozna dac najwyzej 10 mld Yang.	You can give at most 10 billion Yang in one trade.
 W Piekielnej Wiezy Sunga Mahi dzialaja tylko mikstury wiezowe (W) od Handlarki.	In Sung Mahi's Hell Tower only the tower potions (W) from the Merchant work.
 W tych rekawicach nie ma wolnego miejsca na kamien.	There is no free slot for a stone in these gloves.
 W tym stosie nie ma juz tylu sztuk.	This stack no longer has that many pieces.
+Walka odwołana: %s	Match called off: %s
+Walka skończyła się, zanim dotarłeś.	The match ended before you arrived.
+Walka z botami nie daje punktów (ustawienie serwera).	A match with bots gives no points (server setting).
+Walka za %d sekund!	Battle in %d seconds!
+Walka za %d sekund! Przygotujcie się!	Battle in %d seconds! Get ready!
+WALKA!	FIGHT!
 Wartosc sklepu i Twoje Yang przekroczylyby limit 100 mld Yang.	The shop's value and your Yang would exceed the limit of 100 billion Yang.
+Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Transformation requirements (dungeon, event map, invalid monster level, no nearby monsters) have not been met.
+Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za %u minut rozbijamy go razem.	Demon Tower! Gather on the ground floor of the tower at the Metin of Toughness - in %u minutes we smash it together.
+Wlaczono kolejny eliksir: %s.	Next elixir activated: %s.
+Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Guild war: %s (%s) versus %s (%s)! Battlefield: the war arena, %d minutes.
+Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Guild war: %s versus the bot guild %s! Battlefield: the war arena, 30 minutes.
+Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Guild war: %s is the first to kill %d enemies and beats %s (%d:%d)!
+Wojna gildii: %s wygrywa z %s (%d:%d) - 3 nagrody dnia juz ma, dostaje doswiadczenie gildii.	Guild war: %s beats %s (%d:%d) - it already has 3 daily rewards, it receives guild experience.
+Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Guild war: %s beats %s (%d:%d) - it already has today's reward, so it gets guild experience.
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Guild war: %s beats %s (%d:%d) and receives %d Moonlight Treasure Chests!
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje perly (10 bialych, 5 niebieskich, 5 krwawych)!	Guild war: %s beats %s (%d:%d) and receives pearls (10 white, 5 blue, 5 blood)!
+Wojna gildii: %s wygrywa z %s (%d:%d)!	Guild war: %s beats %s (%d:%d)!
+Wszyscy są na arenie! Walka zacznie się za %d sekund.	Everyone is in the arena! The battle starts in %d seconds.
+Wyczerpałeś limit punktowanych wygranych z tymi rywalami w ciągu 24 godzin: wygrana bez punktów.	You have used up your ranked wins against these rivals for 24 hours: an unranked win.
 Wygląd tego przedmiotu nie pasuje do Twojej klasy.	The look of this item does not fit your class.
 Wygląd tego przedmiotu nie pasuje do Twojej płci.	The look of this item does not fit your gender.
+Wygrywa pierwszy, kto zdobędzie %d pkt!	The first to %d points wins!
+Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Exchange not possible: 5 wands within 24 hours. Try again later.
 Wyprawa przerwana - Ukryty Balathor uciekł, ale zostawił swój skarb. Opuszczenie krypty za %s.	Expedition aborted - the Hidden Balathor fled but left his treasure behind. Leaving the crypt in %s.
 Wyprawa przerwana. Opuszczenie krypty za %s.	Expedition aborted. Leaving the crypt in %s.
 Wyspa Skarbow: %s (flaga %s).	Treasure Island: %s (flag %s).
+Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Islands on this core: %u, event %s, generation %d, island %s.
+Wziac udzial moga tylko postaci od %d poziomu.	Only characters from level %d can take part.
+Wziac udzial moga tylko postaci od wymaganego poziomu.	Only characters from the required level can take part.
 Wędkarskie Puzzle wymagaj± nowej wersji klienta - zaktualizuj grę.	The Fishing Puzzle needs a newer client - please update the game.
 Włóż bilet w okno transmutacji u Teowadena.	Place the ticket in Teowaden's transmutation window.
 Włóż oba przedmioty.	Place both items.
+yang z potworow	Yang from monsters
 Yut Nori: event %s, sezon %u (zamkniety %d), gry na tym rdzeniu %u, plansze %d, pnie %d, nagroda czeka %d	Yut Nori: event %s, season %u (closed %d), games on this core %u, boards %d, logs %d, reward waiting %d
 Yut Nori: event sie nie odbywa.	Yut Nori: the event is not running.
 Yut Nori: event wlasnie sie zaczyna, sprobuj za chwile.	Yut Nori: the event is just starting, try again in a moment.
 Yut Nori: pnie brzozy mozna dodac tylko w czasie eventu.	Yut Nori: birch logs can only be added during the event.
 Yut Nori: potrzebujesz %d x plansza do Yut Nori i %d yang.	Yut Nori: you need %d x Yut Nori board and %d Yang.
 Yut Nori: zwolnij miejsce w ekwipunku, aby odebrac nagrode.	Yut Nori: free some inventory space to collect the reward.
+Z drużyny przeciwnej nikt nie został.	Nobody is left on the other team.
+z jednej drużyny nikt nie przyszedł.	nobody came from one team.
+Z lochu ani z prywatnej mapy nie można wejść na arenę.	You cannot enter the arena from a dungeon or a private map.
 Za 10 sekund pojawi się Zamrożone Jajo Smoka - wtedy uderzcie w nie wspólnie.	In 10 seconds the Frozen Dragon Egg will appear - then strike it together.
+Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	A bot guild war is about to begin: %s (%s) versus %s (%s). Battlefield: the war arena.
 Za mało Yang (potrzeba %lld).	Not enough Yang (%lld needed).
 Zabrano tytuł %s graczowi %s.	Title %s taken from player %s.
+Zaczarowanie żywiołu jest dostępne tylko dla broni +%d lub wyższej.	Element enchantment is only available for weapons +%d or higher.
 Zaczarowanie żywiołu nie powiodło się! Broń pozostała bez zmian.	The element enchantment failed! The weapon stayed unchanged.
 Zaczarowanie żywiołu powiodło się! %s.	The element enchantment succeeded! %s.
+Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Close the other windows (trade, shop, storeroom) before you exchange.
 Zamknij inne okna (handel, sklep, magazyn).	Close the other windows (trade, shop, storeroom).
 Zamknij inne okna (handel, sklep, magazyn, kostkę) i spróbuj jeszcze raz.	Close the other windows (trade, shop, storeroom, dice) and try again.
 Zamknij inne okna, aby posortowac dodatkowy ekwipunek.	Close the other windows to sort the additional equipment.
@@ -395,301 +665,30 @@ Zamknij inne okna, aby połączyć stosy w dodatkowym ekwipunku.	Close the other
 Zamknij inne okna, aby przenieść przedmioty do dodatkowego ekwipunku.	Close the other windows to move items to the additional equipment.
 Zamknij inne okna, aby użyć tego przedmiotu.	Close the other windows to use this item.
 Zamknij inne okna, aby zmienić stronę ekwipunku.	Close the other windows to change the inventory page.
+Zamknij najpierw handel, sklep, magazyn albo okno wytwarzania.	First close the trade, the shop, the storeroom or the crafting window.
 Zaprosic do grupy mozna tylko gracza na tej samej mapie i tym samym kanale.	You can only invite a player on the same map and the same channel to a group.
 Zatrzymaj się, żeby ukryć albo pokazać kostium.	Stand still to hide or show the costume.
 Zdejmij przedmiot i weĽ go do ekwipunku.	Take the item off and put it in your inventory.
 Zdejmij szatę i weź ją do ekwipunku.	Take the outfit off and put it in your inventory.
+Zebrałeś %d dusz - przeniesiono je na Ołtarz Krwi, efekt Ofiary Krwi wygasł. Dusze na ołtarzu: %d.	You collected %d souls - they were moved to the Blood Altar and the Blood Sacrifice effect ended. Souls on the altar: %d.
 Zestaw kostiumow niepelny - bonus zestawu zniknal.	Costume set incomplete - the set bonus is gone.
 Zestaw kostiumow: +%ld PZ i +%ld wartosci ataku.	Costume set: +%ld HP and +%ld attack value.
 Ziemia Sung Ma wymaga: Sila %d, Witalnosc %d, Odpornosc %d, Inteligencja %d - przy brakach Twoja sila slabnie o polowe.	Sung Ma land requires: Strength %d, Vitality %d, Resistance %d, Intelligence %d - if you fall short, your power is halved.
+Zjawa Żółt. Tygrysa (BŚ)	Yellow Tiger Ghost (WB)
+Zlap Krola	Catch the King
+Zmiana: /kolezyum_ayar <nazwa> <wartość>   np. /kolezyum_ayar boty_czekaj 10	Change: /kolezyum_ayar <name> <value>   e.g. /kolezyum_ayar boty_czekaj 10
 Znasz juz inna riposte - mozna miec tylko jedna. Ta ksiega jej nie rozwija.	You already know another riposte - you can only have one. This book does not develop it.
 Zniszczcie Masywną Lodową Ścianę, która chroni[ENTER]Zamrożone Jaja Smoka!	Destroy the Massive Ice Wall that protects[ENTER]the Frozen Dragon Eggs!
 Zniszczono: %s.	Destroyed: %s.
 Został zmniejszony poziom zaczarowania żywiołu: %s +%d.	The element enchantment level was lowered: %s +%d.
 Został zmniejszony poziom zaczarowania żywiołu: broń nie ma już żywiołu (%s).	The element enchantment level was lowered: the weapon no longer has an element (%s).
+Zostało 30 sekund!	30 seconds left!
+Zostało 60 sekund!	60 seconds left!
 Zostało w ekwipunku: %d - brak miejsca w kategorii: %s.	Left in the inventory: %d - no room in the category: %s.
 Zresetowano dzienny limit (%s) postaci %s (offline): %s.	Daily limit (%s) of character %s (offline) reset: %s.
 Zresetowano dzienny limit (%s) postaci %s%s: %s.	Daily limit (%s) of character %s%s reset: %s.
 Zrób miejsce w ekwipunku (potrzeba %d wolnych pól).	Make room in your inventory (%d free slots needed).
 Zrób miejsce w ekwipunku - przedmiot z magazynu stron ekwipunku czeka na wolne pole.	Make room in your inventory - an item from the inventory pages' storeroom is waiting for a free slot.
+Zużyłeś już 4000 dusz - Specjalna Ruletka Dusz jest dostępna przez godzinę.	You have spent 4000 souls - the Special Soul Roulette is open for an hour.
 Zwój albo broń nie leży już w ekwipunku.	The scroll or the weapon is no longer in your inventory.
 Łączyć stosy można raz na 3 sekundy.	Stacks can be merged once every 3 seconds.
-[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Guild] At a Champion Level you cannot offer experience to the guild.
-Eliksir zostal wyczerpany i zniknal.	The elixir is used up and has disappeared.
-Ten eliksir byl pusty i zniknal.	This elixir was empty and has disappeared.
-# MT2009_PLUS_WORLDBOSS_TLUM_V1 (report #39): the world boss's and the bots' guild war notices, the bosses' names and the
-# areas they stand in (playerbot_worldboss.h, playerbot_guild_war.h; names as the client's lang/en/tm.tsv)
-Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	World Boss %s is terrorising %s (channel %d)! Defeat him within %d min - rewards for the damage ranking.
-%s wzywa swoich sluzacych!	%s calls his servants!
-Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	World Boss %s has escaped! The damage counter has been reset - nobody gets a reward.
-Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	World Boss %s has been defeated! Rewards (%d characters in the ranking) await in the World Boss window - collect them before the next boss appears.
-Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	World Boss season %u is over! Ranking rewards (%d) await in the World Boss window. Season %u begins.
-Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	World Boss %s is still terrorising %s (channel %d) - %d%% HP left, escapes in %d min.
-Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Guild war: %s is the first to kill %d enemies and beats %s (%d:%d)!
-Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Guild war: %s versus the bot guild %s! Battlefield: the war arena, 30 minutes.
-Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Guild war: %s (%s) versus %s (%s)! Battlefield: the war arena, %d minutes.
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Guild war: %s beats %s (%d:%d) and receives %d Moonlight Treasure Chests!
-Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Guild war: %s beats %s (%d:%d) - it already has today's reward, so it gets guild experience.
-Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	A bot guild war is about to begin: %s (%s) versus %s (%s). Battlefield: the war arena.
-Azrael (BŚ)	Azrael (WB)
-Bagjanamu (BŚ)	Bagjanamu (WB)
-Ogr Maximus (BŚ)	The Great Ogre (WB)
-Polifem (BŚ)	Polyphemos (WB)
-Sm. Strażnik Idall (BŚ)	Dragon Guardian Idall (WB)
-Zjawa Żółt. Tygrysa (BŚ)	Yellow Tiger Ghost (WB)
-Dolina Seungryong (środkowa część)	Valley of Seungryong (central part)
-Dolina Seungryong (północno-zachodnia część)	Valley of Seungryong (north-western part)
-Dolina Seungryong (wschodnia część)	Valley of Seungryong (eastern part)
-Pustynia Yongbi (środkowa część)	Yongbi Desert (central part)
-Pustynia Yongbi (południowo-wschodnia część)	Yongbi Desert (south-eastern part)
-Pustynia Yongbi (północna część)	Yongbi Desert (northern part)
-Pustynia Yongbi (zachodnia część)	Yongbi Desert (western part)
-Pustynia Yongbi (południowa część)	Yongbi Desert (southern part)
-Doyyumhwan (północna część)	Doyyumhwan (northern part)
-Doyyumhwan (zachodnia część)	Doyyumhwan (western part)
-Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (south-eastern part)
-Doyyumhwan (północno-wschodnia część)	Doyyumhwan (north-eastern part)
-Góra Sohan (północna część)	Mount Sohan (northern part)
-Góra Sohan (południowo-zachodnia część)	Mount Sohan (south-western part)
-Góra Sohan (południowo-wschodnia część)	Mount Sohan (south-eastern part)
-Góra Sohan (środkowa część)	Mount Sohan (central part)
-# MT2009_PLUS_KOLEZYUM_V1 - the Koloseum (kolezyum.cpp, kolezyum_avatar.cpp; Arena Kolezyum by Manji)
-<Koloseum> %s = %d ustawione; działa od razu na wszystkich rdzeniach.	<Colosseum> %s = %d set; in force on every core at once.
-<Koloseum> Aby odebrać nagrodę, potrzebujesz %d wolnych miejsc w ekwipunku.	<Colosseum> You need %d free inventory slots to take the reward.
-<Koloseum> Kupiono: %s (%u PA).	<Colosseum> Bought: %s (%u AP).
-<Koloseum> Kupiono: %s x%u (%u PA).	<Colosseum> Bought: %s x%u (%u AP).
-<Koloseum> Masz za mało PA (potrzeba %u PA).	<Colosseum> Not enough AP (%u AP needed).
-<Koloseum> Nie było cię w tygodniowym Top 5 zeszłego tygodnia, nie masz nagrody do odebrania.	<Colosseum> You were not in last week's weekly Top 5, there is no reward for you.
-<Koloseum> Nie było cię we wczorajszym dziennym Top 5, nie masz nagrody do odebrania.	<Colosseum> You were not in yesterday's daily Top 5, there is no reward for you.
-<Koloseum> Nie ma takiego ustawienia albo zła wartość.	<Colosseum> No such setting, or a wrong value.
-<Koloseum> Otrzymujesz nagrodę %s Top 5 (%d. miejsce).	<Colosseum> You receive the %s Top 5 reward (place %d).
-<Koloseum> Potrzebujesz %d wolnych miejsc w ekwipunku.	<Colosseum> You need %d free inventory slots.
-<Koloseum> Ta nagroda została już odebrana.	<Colosseum> This reward has been taken already.
-<Koloseum> Tego towaru nie można kupić.	<Colosseum> This item cannot be bought.
-<Koloseum> Ten towar nie jest już sprzedawany.	<Colosseum> This item is no longer sold.
-<Koloseum> To miejsce nie ma nagrody.	<Colosseum> This place has no reward.
-<Koloseum> Ustawienia (tabela kolezyum_ustawienia):	<Colosseum> Settings (table kolezyum_ustawienia):
-Gratulacje! Twoja drużyna wygrała. +%d PA | +%d pkt dziennych | +%d pkt tygodniowych	Congratulations! Your team won. +%d AP | +%d daily points | +%d weekly points
-Już jesteś na arenie.	You are in the arena already.
-Kanał, na którym stoi twoja postać, jest teraz wyłączony.	The channel your character stands on is down right now.
-Mikstury są wyłączone.	Potions are disabled.
-Na arenie nie ma odrodzenia: wstaniesz, gdy zacznie się nowa runda.	No restart in the arena: you stand up when the next round begins.
-Na arenie nie można tego zrobić.	You cannot do that in the arena.
-Nie możesz teraz przejść na arenę: zamknij okno handlu, sklepu lub magazynu i chwilę zaczekaj.	You cannot go to the arena now: close the trade, shop or storage window and wait a moment.
-Nie udało się przygotować postaci areny.	The arena character could not be prepared.
-Niedostępne podczas pobytu na arenie.	Not available while you are in the arena.
-PvP - ochrona włączona do startu walki.	PvP - protection on until the battle starts.
-Remis. Twoje punkty się nie zmieniły.	Draw. Your points did not change.
-Serwer areny jest teraz wyłączony.	The arena server is down right now.
-Twoja drużyna przegrała. -%d pkt rankingu	Your team lost. -%d ranking points
-Walka skończyła się, zanim dotarłeś.	The match ended before you arrived.
-Z lochu ani z prywatnej mapy nie można wejść na arenę.	You cannot enter the arena from a dungeon or a private map.
-Stan drużyn: Drużyna A %d/%d - Drużyna B %d/%d	Teams: Team A %d/%d - Team B %d/%d
-Walka odwołana: %s	Match called off: %s
-Nowa runda! Wszyscy wstają z pełnym życiem.	New round! Everyone stands up with full health.
-%s pokonuje: %s! | Drużyna A: %d - Drużyna B: %d	%s defeats %s! | Team A: %d - Team B: %d
-%s ginie! | Drużyna A: %d - Drużyna B: %d	%s dies! | Team A: %d - Team B: %d
-Ostatnie %d sekund! Mikstury wyłączone.	Last %d seconds! Potions disabled.
-Koniec przed rozpoczęciem walki: bez zwycięzcy, bez punktów.	Over before the battle began: no winner, no points.
-DRUŻYNA %c WYGRYWA! | Wynik: %d - %d	TEAM %c WINS! | Score: %d - %d
-Remis w punktach: wygrywa drużyna z większymi obrażeniami. (Obrażenia: A: %d - B: %d)	Points level: the team with more damage wins. (Damage: A: %d - B: %d)
-REMIS! | Wynik: %d - %d	DRAW! | Score: %d - %d
-Członkowie jednej gildii nie zdobywają punktów między sobą: walka bez punktów.	Members of one guild earn no points against each other: an unranked match.
-Te dwie gildie stoczyły już %d punktowane walki w ciągu 24 godzin: walka bez punktów.	These two guilds have played %d ranked matches in 24 hours: an unranked match.
-Drużyna przeciwna nie walczyła (prawie nie zadała obrażeń): wygrana bez punktów.	The other team did not fight (it dealt almost no damage): an unranked win.
-Wyczerpałeś limit punktowanych wygranych z tymi rywalami w ciągu 24 godzin: wygrana bez punktów.	You have used up your ranked wins against these rivals for 24 hours: an unranked win.
-Walka z botami nie daje punktów (ustawienie serwera).	A match with bots gives no points (server setting).
-PvP - tryb pokoju włączony.	PvP - peace mode on.
-Koniec areny! Za %d sekund wrócisz na swoje miejsce.	The arena is over! In %d seconds you go back to your place.
-Wszyscy są na arenie! Walka zacznie się za %d sekund.	Everyone is in the arena! The battle starts in %d seconds.
-Przygotujcie się przed walką!	Get ready for the battle!
-Walka za %d sekund! Przygotujcie się!	Battle in %d seconds! Get ready!
-WALKA!	FIGHT!
-Wygrywa pierwszy, kto zdobędzie %d pkt!	The first to %d points wins!
-Automatyczne mikstury: czerwone i niebieskie piją się same. Wyłączają się na ostatnie %d sekund.	Auto potions: red and blue potions are drunk by themselves. They switch off for the last %d seconds.
-z jednej drużyny nikt nie przyszedł.	nobody came from one team.
-nie wszyscy gracze dotarli na czas.	not every player arrived in time.
-Sprawdzanie graczy: %d s...	Checking players: %d s...
-Czekamy na pozostałych graczy...	Waiting for the other players...
-Z drużyny przeciwnej nikt nie został.	Nobody is left on the other team.
-Walka za %d sekund!	Battle in %d seconds!
-Zostało 60 sekund!	60 seconds left!
-Zostało 30 sekund!	30 seconds left!
-OSTATNIE 10 SEKUND!	LAST 10 SECONDS!
-Brakowało graczy: do walki dołączyły boty (%d).	Not enough players: bots joined the match (%d).
-Nowa runda! Wszyscy wstają z pełnym życiem, walka za %d s.	New round! Everyone stands up with full health, the fight starts in %d s.
-<Koloseum> Nagrody i sklep PA są wyłączone - Koloseum to walka dla zabawy.	<Colosseum> Rewards and the AP shop are off - the Colosseum is fighting for fun.
-Gratulacje! Twoja drużyna wygrała. +%d pkt rankingu | +%d pkt dziennych | +%d pkt tygodniowych	Congratulations! Your team won. +%d ranking points | +%d daily points | +%d weekly points
-# MT2009_PLUS_RYTUAL_KRWI_V1 - rytual_krwi.cpp and the event notices (Blood Ritual)
-Rytuał Krwi dobiegł końca. Zebrane dusze (%d) trafiły na Ołtarz Krwi.	The Blood Ritual has ended. The souls collected (%d) went to the Blood Altar.
-Zebrałeś %d dusz - przeniesiono je na Ołtarz Krwi, efekt Ofiary Krwi wygasł. Dusze na ołtarzu: %d.	You collected %d souls - they were moved to the Blood Altar and the Blood Sacrifice effect ended. Souls on the altar: %d.
-Zużyłeś już 4000 dusz - Specjalna Ruletka Dusz jest dostępna przez godzinę.	You have spent 4000 souls - the Special Soul Roulette is open for an hour.
-Ruletkę Dusz można kręcić tylko przy Ołtarzu Krwi.	The Soul Roulette can only be spun at the Blood Altar.
-Koło jeszcze się kręci.	The wheel is still spinning.
-Potrzebujesz %d dusz na Ołtarzu Krwi (masz %d).	You need %d souls on the Blood Altar (you have %d).
-Potrzebujesz 250 000 Yang, aby zakręcić Ruletką Dusz.	You need 250,000 Yang to spin the Soul Roulette.
-Schwytałeś duszę (%d / %d).	You captured a soul (%d / %d).
-Rytual Krwi - Oltarz Krwi w stolicach, na Przyladku Smoczego Ognia i w Dongan (od 30 poz.)	Blood Ritual - the Blood Altar in the capitals, on Cape Dragon Fire and in Dongan (from level 30)
-Event zakonczony: Rytual Krwi. Zebrane dusze trafily na Oltarz Krwi.	Event ended: Blood Ritual. The souls collected went to the Blood Altar.
-[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Guild] Experience can be offered to the guild only up to level 119 inclusive (not from level 120).
-# MT2009_PLUS_ECHA_MOCY_V1 - echa_mocy.cpp (Echa Mocy)
-Miesięczny reset Ech Mocy: Echo ładowane w panelu przepadło.	Monthly reset of the Echoes of Power: the Echo charging in the panel is lost.
-Echa Mocy: pokonane potwory %d/%d - odbierz nagrodę w misji Echa Mocy (okno misji) albo u Ah-Yu.	Echoes of Power: monsters defeated %d/%d - collect your reward in the Echoes of Power mission (missions window) or from Ah-Yu.
-Echa Mocy: pokonane potwory %d/%d.	Echoes of Power: monsters defeated %d/%d.
-%s - efekt wyczerpany.	%s - effect used up.
-Echo Siły	Echo of Strength
-Echo Umiejętności	Echo of Skill
-%s - efekt aktywny.	%s - effect active.
-%s ładuje się w panelu.	%s is charging in the panel.
-To miejsce w panelu jest zajęte.	This place in the panel is taken.
-Nie masz już tego Echa.	You no longer have this Echo.
-Echo jeszcze się ładuje.	The Echo is still charging.
-Echo tego rodzaju już działa. Wyczerp je najpierw.	An Echo of this kind is already active. Use it up first.
-Panel jest pusty.	The panel is empty.
-Echo rozpłynęło się w powietrzu. Panel jest pusty.	The Echo faded into thin air. The panel is empty.
-Echa Mocy teraz nie działają.	The Echoes of Power are not active now.
-Echa Mocy są dostępne od %d poziomu.	The Echoes of Power are available from level %d.
-Zamknij najpierw handel, sklep, magazyn albo okno wytwarzania.	First close the trade, the shop, the storeroom or the crafting window.
-Ten Cor Draconis jest z ItemShopu - nie można nim handlować.	This Cor Draconis comes from the ItemShop - it cannot be traded.
-Ten Cor Draconis jest z ItemShopu - nie mozna nim handlowac.	This Cor Draconis comes from the ItemShop - it cannot be traded.
-# MT2009_PLUS_TL_FIX_20261120_V1 - translations for the players' reports of 20 November 2026 (Discord "Translation issues")
-[Echa Mocy] efekt %d: +%d, zostalo %ld	[Echoes of Power] effect %d: +%d, left %ld
-closed (below Bohaterski)	closed (below Heroic)
-Koloseum: nie ma takiego gracza na tym rdzeniu.	Colosseum: there is no such player on this core.
-Koloseum: testowi rywale usunięci.	Colosseum: test rivals removed.
-Koloseum: do kolejki %dv%d dodano %d testowych rywali (%s). Teraz szukaj walki w tym samym trybie.	Colosseum: queue %dv%d - added %d test rivals (%s). Now look for a fight in the same mode.
-Koloseum: nie jesteś na arenie w trakcie walki.	Colosseum: you are not in the arena during a fight.
-Koloseum: w drużynie przeciwnej nie stoi żaden testowy rywal.	Colosseum: no test rival stands in the opposing team.
-Zmiana: /kolezyum_ayar <nazwa> <wartość>   np. /kolezyum_ayar boty_czekaj 10	Change: /kolezyum_ayar <name> <value>   e.g. /kolezyum_ayar boty_czekaj 10
-<Koloseum> Ostatnie %d dni - najczęściej ten sam rywal (zwycięzca -> przegrany: wygrane):	<Colosseum> Last %d days - most frequent same rival (winner -> loser: wins):
-<Koloseum> Ostatnie %d dni - gildie, które najczęściej walczyły (walki punktowane):	<Colosseum> Last %d days - guilds that fought most often (scored fights):
-, wyszedł	, left
-Rozwój udany: zużyto %d run, poziom %d -> %d (zostało %d). Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Development successful: used %d runes, level %d -> %d (%d left). The robe can now evolve (Aura robe: evolution).
-Rozwój udany: zużyto %d run, poziom %d -> %d.	Development successful: used %d runes, level %d -> %d.
-[Buffi] %s - włączone.	[Buffi] %s - enabled.
-[Buffi] %s - wyłączone: Buffi nie będzie rzucać tego wzmocnienia.	[Buffi] %s - disabled: Buffi will not cast this buff.
-Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (bot rest only); no dungeon or all - all of them.
-Nieznany loch "%s". Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby albo all.	Unknown dungeon "%s". Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby or all.
-Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Islands on this core: %u, event %s, generation %d, island %s.
-[Gildia] Ta dzialka ma juz wlasciciela. Nic nie zostalo pobrane ze skarbca.	[Guild] This plot already has an owner. Nothing was taken from the treasury.
-[Gildia] Twoja gildia ma juz ziemie gildii (jedna na gildie). Nic nie zostalo pobrane ze skarbca.	[Guild] Your guild already has guild land (one per guild). Nothing was taken from the treasury.
-[Gildia] W skarbcu gildii brakuje Yang (potrzeba %lld). Nic nie zostalo pobrane.	[Guild] The guild treasury is short of Yang (%lld needed). Nothing was taken.
-[Gildia] Zakup ziemi nie powiodl sie (kod %u). Nic nie zostalo pobrane ze skarbca.	[Guild] Buying the land failed (code %u). Nothing was taken from the treasury.
-[Wojna] Nagroda za wygrana wojne: %d x %s (twoje zabojstwa: %d).	[War] Reward for the won war: %d x %s (your kills: %d).
-[Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta (takze +), Kamien Runiczny, Flaga Jubileuszowa.	[Guild] Bots only collect building materials: Log, Coal Stone, Plywood (also +), Rune Stone, Jubilee Flag.
-[Najemnicy] %s	[Mercenaries] %s
-Runy botow: %s	Bot runes: %s
-rodzaje: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; flagi: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on	types: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; flags: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on
-Nie ma tu zarzadzanego bota %s.	There is no managed bot %s here.
-Bot %s dostal %d run (%s).	Bot %s got %d runes (%s).
-Runy (%s) dla %d botow, razem %d.	Runes (%s) for %d bots, %d in total.
-Użycie: /tytul lista | /tytul <numer> | /tytul daj <gracz> <numer> [dni] | /tytul zabierz <gracz> <numer> | /tytul pokaz <gracz>	Usage: /tytul lista | /tytul <number> | /tytul daj <player> <number> [days] | /tytul zabierz <player> <number> | /tytul pokaz <player>
-Kod zrealizowany: +%u SM.	Code redeemed: +%u Dragon Coins.
-Rytual Krwi: event %s, misja dnia %u, efekt %s %d/%d, dusze na oltarzu %d, zuzyte %d, specjalna %d s	Blood Ritual: event %s, daily mission %u, effect %s %d/%d, souls on the altar %d, used %d, special %d s
-Twoja postać wyrusza w podróż na inny serwer. Następuje wylogowanie.	Your character is setting off to another server. Logging out.
-Czę¶ć przedmiotów z transferu czeka na miejsce w ekwipunku (%d). Zwolnij miejsce i zaloguj się ponownie.	Some items from the transfer are waiting for inventory space (%d). Free up space and log in again.
-Brak wolnego miejsca w ekwipunku - eliksir ze stosu potrzebuje osobnego pola, nie zostal wlaczony.	No free inventory space - an elixir from the stack needs its own slot, it was not activated.
-Kolejny eliksir nie zostal wlaczony - brak wolnego miejsca w ekwipunku na sztuke ze stosu.	The next elixir was not activated - no free inventory space for a piece from the stack.
-Wlaczono kolejny eliksir: %s.	Next elixir activated: %s.
-Szansa podwyższona o %d%% (zużyto %d przedm.).	Chance increased by %d%% (%d items used).
-Event %s: nie udalo sie zapisac %s	Event %s: failed to save %s
-Event %s zatrzymany (linie "Aktywuj teraz"; harmonogram tygodniowy zostaje). Rdzenie odczytaja w 5 s.	Event %s stopped ("Activate now" lines; the weekly schedule stays). Cores will read it in 5 s.
-Event %s wlaczony na %d min (wartosc %d). Rdzenie odczytaja w 5 s.	Event %s enabled for %d min (value %d). Cores will read it in 5 s.
-[Gildia] Ten budynek mozna postawic tylko na ziemi gildii w Dongan.	[Guild] This building can only be built on guild land in Dongan.
-Musisz najpierw zdobyć Licencję na Rękawice (misje od Strażnika z Yohara w Opuszczonej Twierdzy).	You must first obtain the Glove License (missions from the Yohara Guardian in the Abandoned Fortress).
-Wojna gildii: %s wygrywa z %s (%d:%d)!	Guild war: %s beats %s (%d:%d)!
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje perly (10 bialych, 5 niebieskich, 5 krwawych)!	Guild war: %s beats %s (%d:%d) and receives pearls (10 white, 5 blue, 5 blood)!
-Wojna gildii: %s wygrywa z %s (%d:%d) - 3 nagrody dnia juz ma, dostaje doswiadczenie gildii.	Guild war: %s beats %s (%d:%d) - it already has 3 daily rewards, it receives guild experience.
-[Wojna] Gildia botow %s przyjmuje wyzwanie! Pole bitwy: arena wojen, kanal 1 - wejdzcie przyciskiem na tablicy wojny. Boty buffuja sie %u s przy swoim obozie i ruszaja na srodek.	[War] Bot guild %s accepts the challenge! Battlefield: war arena, channel 1 - enter with the button on the war board. The bots buff for %u s at their camp and then march to the centre.
-Druzyna %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Party %s (%s) has defeated the Death Reaper on the ninth floor of the Demon Tower!
-Gildia %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Guild %s (%s) has defeated the Death Reaper on the ninth floor of the Demon Tower!
-Gildia %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Guild %s has defeated the Death Reaper on the ninth floor of the Demon Tower!
-Druzyna gracza %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	%s's party has defeated the Death Reaper on the ninth floor of the Demon Tower!
-Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za %u minut rozbijamy go razem.	Demon Tower! Gather on the ground floor of the tower at the Metin of Toughness - in %u minutes we smash it together.
-Gildia %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Guild %s (%s) heads for the Demon Tower: gather on the ground floor of the tower, start in %u minutes. Whoever stands on the ground floor goes in with them.
-Druzyna %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Party %s (%s) heads for the Demon Tower: gather on the ground floor of the tower, start in %u minutes. Whoever stands on the ground floor goes in with them.
-[Ranking] Sezon %u zakończony. Rozpoczyna się sezon %u!	[Ranking] Season %u is over. Season %u begins!
-[Ranking] Sezon %u zakończony! Najlepsi: %s. Tytuły i bonusy na sezon %u - okno Rankingu.	[Ranking] Season %u is over! The best: %s. Titles and bonuses for season %u - Ranking window.
-Gildia %s kupila ziemie w Dongan (dzialka %u). Ze skarbca gildii zaplacono %lld Yang.	Guild %s bought land in Dongan (plot %u). %lld Yang were paid from the guild treasury.
-Gildia %s kupila ziemie w Dongan.	Guild %s bought land in Dongan.
-Druzyna %s (%s) pokonala Azraela w Katakumbach Diabla!	Party %s (%s) has defeated Azrael in the Devil's Catacomb!
-Druzyna %s (%s) zbiera sie przy Strazniku Katakumb w Swiatyni Hwang - rusza na Azraela.	Party %s (%s) gathers at the Catacomb Guardian in Hwang Temple - heading for Azrael.
-Zaczarowanie żywiołu jest dostępne tylko dla broni +%d lub wyższej.	Element enchantment is only available for weapons +%d or higher.
-Relikt Duszy: %s +%d%s na %d sek.	Soul Relic: %s +%d%s for %d sec.
-PvP Fan "%s": %s - boty wchodza na arene!	PvP Fan "%s": %s - bots are entering the arena!
-PvP Fan "%s": %s na arenie - czekaja na sygnal (/pvpfan gotowi %s)	PvP Fan "%s": %s in the arena - waiting for the signal (/pvpfan gotowi %s)
-PvP Fan "%s": walka za %d...	PvP Fan "%s": fight in %d...
-Boty z krolestwa %s pokonaly: %s (%u min).	Bots from the %s kingdom defeated: %s (%u min).
-[Legenda] %s z krolestwa %s zostaje Chodzaca Legenda!	[Legend] %s from the %s kingdom becomes a Walking Legend!
-[Legenda] %s traci tytul Czempiona Krolestwa %s - gildia %s prowadzi w rankingu krolestwa.	[Legend] %s loses the title of Champion of the %s Kingdom - guild %s leads the kingdom ranking.
-[Legenda] %s zostaje Czempionem Krolestwa %s - jego gildia %s prowadzi w rankingu krolestwa!	[Legend] %s becomes Champion of the %s Kingdom - their guild %s leads the kingdom ranking!
-[Legenda] Gildia Czempiona %s, %s, wygrywa wojne z %s!	[Legend] The Champion's guild %s, %s, wins the war against %s!
-[Legenda] Gildia Chodzacej Legendy %s, %s, wygrywa wojne z %s.	[Legend] The Walking Legend's guild %s, %s, wins the war against %s.
-Ekipa z %s melduje sie w %s. Kto pierwszy do odstrzalu?	The crew from %s reports in at %s. Who's first in line to get shot?
-Gildia %s melduje sie w %s. Kto pierwszy do odstrzalu?	Guild %s reports in at %s. Who's first in line to get shot?
-Lider %s oglasza zrzutke na gildie: %s yang w %d godz. Boty wplacaja do skarbca gildii.	Leader %s announces a guild collection: %s Yang in %d h. Bots pay into the guild treasury.
-Lider %s zleca misje: zebrac %d x %s (boty od %d poziomu).	Leader %s gives a mission: collect %d x %s (bots from level %d).
-Lider %s organizuje wyprawe na Wieze Demonow (%d osob, od %d poziomu). Zbiorka na parterze wiezy, kanal 1.	Leader %s organises an expedition to the Demon Tower (%d people, from level %d). Gather on the ground floor of the tower, channel 1.
-Event: %s do %s!	Event: %s until %s!
-Trwa event: %s do %s!	Event running: %s until %s!
-Szkatulki Blasku Ksiezyca dropia z potworow i metinow	Moonlight Treasure Chests drop from monsters and Metin stones
-podwojny loot z bossow	double loot from bosses
-podwojny loot z Metinow	double loot from Metin stones
-Poszukiwanie skarbow z Goblinem Skarbow - Bilety Skarbow w skrzyniach	Treasure hunt with the Treasure Goblin - Treasure Tickets in chests
-Super Kamienie Metin - przy kazdym Metinie %d dodatkowe	Super Metin Stones - %d extra at every Metin stone
-Potega madrosci - spytaj Uriela w pierwszej wiosce o bonus PD	Power of Wisdom - ask Uriel in the first village for an EXP bonus
-Echa Mocy - misja u Ah-Yu w stolicach (od 70 poz.)	Echoes of Power - quest from Ah-Yu in the capitals (from lv. 70)
-%s dropi z potworow	%s drops from monsters
-%s (lista eventow: przycisk przy minimapie)	%s (event list: button by the minimap)
-doswiadczenia	experience
-szansy na drop	drop chance
-yang z potworow	Yang from monsters
-Zlap Krola	Catch the King
-Dzieci Kwiaty	Flower Children
-Event wielkanocny (metiny wielkanocne i Wielkanocny Zajac)	Easter event (Easter Metin stones and the Easter Bunny)
-Halloween: Upiorne Dynie i Jack Pumpkin	Halloween: Halloween Pumpkins and Jack Pumpkin
-Event Rybacki - Puzzle	Fishing Event - Puzzle
-Event zakonczony: Szkatulki Blasku Ksiezyca juz nie dropia.	Event over: Moonlight Treasure Chests no longer drop.
-Event zakonczony: podwojny loot z bossow.	Event over: double loot from bosses.
-Event zakonczony: podwojny loot z Metinow.	Event over: double loot from Metin stones.
-Event zakonczony: Poszukiwanie skarbow z Goblinem Skarbow.	Event over: Treasure hunt with the Treasure Goblin.
-Event zakonczony: drop szkatulek.	Event over: chest drop.
-Event zakonczony: Super Kamienie Metin.	Event over: Super Metin Stones.
-Event zakonczony: Potega madrosci. Otrzymany bonus PD trwa do konca swojego czasu.	Event over: Power of Wisdom. An EXP bonus you received lasts until its time runs out.
-Event zakonczony: Echa Mocy. Aktywne Echa dzialaja do wyczerpania.	Event over: Echoes of Power. Active Echoes work until used up.
-Event zakonczony: %s. Nagrody za ranking mozna odebrac przy stole przez 7 dni.	Event over: %s. Ranking rewards can be claimed at the table for 7 days.
-Event zakonczony: Halloween. Jack Pumpkin zostaje w miastach jeszcze 7 dni - wymien u niego Karte Maski Dyni na maske.	Event over: Halloween. Jack Pumpkin stays in the towns for 7 more days - trade your Pumpkin Mask Card for a mask with him.
-Event zakonczony: %s.	Event over: %s.
-Event zakonczony: %s wraca do normy.	Event over: %s is back to normal.
-Szkatulka	Chest
-Battle Pass: dane wczytane ponownie.	Battle Pass: data reloaded.
-[Magazyn ItemShopu] Najpierw zamknij handel, sklep, ItemShop lub okno wytwarzania - przedmioty czekaja w magazynie.	[ItemShop storage] Close the trade, shop, ItemShop or crafting window first - the items are waiting in the storage.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); en by hand (snowflake_event.cpp, playerbot_events.h)
-Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Snowflake Event: you receive the Snowflake Spell.
-Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Snowflake Event: you receive 1 Snowball (you have %d).
-Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Snowflake Event: you receive 1 Snowman Twig (you have %d).
-Otrzymujesz Sniezna Czarodziejska Rozdzke.	You receive a Snowflake Wand.
-Otrzymujesz Snieznego Bambi.	You receive a Snowflake Bambi.
-Otrzymujesz Sniezna Komete.	You receive a Snowflake Comet.
-Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	The event is over. You cannot do that any more.
-Masz za malo sniezek lub galazek balwana.	You don't have enough Snowballs or Snowman Twigs.
-Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	You need 15 Snowflake Wands.
-Nie mozesz juz tego wymienic w tym evencie.	You can't exchange that any more in this event.
-Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Exchange not possible: 5 wands within 24 hours. Try again later.
-Masz za malo miejsca w ekwipunku.	You don't have enough space in your inventory.
-Wziac udzial moga tylko postaci od wymaganego poziomu.	Only characters from the required level can take part.
-Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Close the other windows (trade, shop, storeroom) before you exchange.
-Sprobuj ponownie za %d min.	Please try again in %d minutes.
-Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Transformation requirements (dungeon, event map, invalid monster level, no nearby monsters) have not been met.
-Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	The Snowflake Event is over - the wand can no longer be used.
-Wziac udzial moga tylko postaci od %d poziomu.	Only characters from level %d can take part.
-Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	The wand cannot be used in a dungeon or on an event map.
-Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Snowflake Event - Santa Claus in the capitals gives the Snowflake Spell (from lv. 60)
-Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Event over: Snowflake Event. Santa Claus stays for 7 more days - exchange your wands with him for Bambi and Comet.
-Event Platkow Sniegu	Snowflake Event
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; en by hand (snowflake_event.cpp)
-Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Snowflake Event: you obtain a piece of the Winter Spells (%s) - %d/4.
-Stopien 2.	Level 2.
-Stopien 3.	Level 3.
-Stopien 4.	Level 4.
-Kamien Metin	Metin Stone

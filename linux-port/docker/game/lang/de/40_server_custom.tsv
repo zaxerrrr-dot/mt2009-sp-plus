@@ -1,11 +1,18 @@
-# MT2009_PLUS_LANGUAGE_V1 - our engine code's lines (tools/i18n/data/server_custom_pl.tsv)
-# Polish<TAB>de (by hand; UTF-8). tools/i18n/extract_server_texts.py --check de lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>de (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (bot, także odpoczynek)	 (Bot, auch Erholung)
  i premie do dropu	 und Drop-Boni
+ Nagroda trafila do ekwipunku.	 Die Belohnung ist im Inventar gelandet.
+%s (lista eventow: przycisk przy minimapie)	%s (Eventliste: Button an der Minimap)
+%s (offline): zapis do player.quest się nie udał.	%s (offline): Speichern in player.quest ist fehlgeschlagen.
+%s - efekt aktywny.	%s - Effekt aktiv.
+%s - efekt wyczerpany.	%s - Effekt aufgebraucht.
+%s dropi z potworow	%s fällt bei Monstern
 %s idzie do kogos, kto go zawolal, i nie przyjmie teraz pojedynku.	%s ist auf dem Weg zu jemandem, der ihn gerufen hat, und nimmt jetzt kein Duell an.
 %s idzie z rajdem i nie przyjmie teraz pojedynku.	%s ist mit einem Raid unterwegs und nimmt jetzt kein Duell an.
 %s jest czyims towarzyszem i nie bierze udzialu w pojedynkach.	%s ist jemandes Begleiter und nimmt nicht an Duellen teil.
 %s jest czyims towarzyszem i nie dolaczy do twojej grupy.	%s ist jemandes Begleiter und tritt deiner Gruppe nicht bei.
+%s jest na innym rdzeniu (kanał %u), a kolejka player.web_admin_queue nie przyjęła zlecenia.	%s ist auf einem anderen Kern (Kanal %u), und die Warteschlange player.web_admin_queue hat den Auftrag nicht angenommen.
+%s jest na kanale %u - reset (%s) zlecony; wykona się tam w ciągu kilku sekund.	%s ist auf Kanal %u - Reset (%s) beauftragt; er wird dort innerhalb weniger Sekunden ausgeführt.
 %s kopie rude i nie przyjmie teraz pojedynku.	%s baut Erz ab und nimmt jetzt kein Duell an.
 %s lowi ryby i nie przyjmie teraz pojedynku.	%s angelt und nimmt jetzt kein Duell an.
 %s nie ma broni w reku i nie przyjmie pojedynku.	%s hat keine Waffe in der Hand und nimmt kein Duell an.
@@ -16,46 +23,92 @@
 %s posiada teraz żywioł: %s!	%s besitzt jetzt das Element: %s!
 %s przyjmuje zaproszenie do gildii %s.	%s nimmt die Einladung in die Gilde %s an.
 %s Sung Ma ma juz najwyzsza wartosc (%d).	%s Sung Ma hat bereits den höchsten Wert (%d).
+%s wzywa swoich sluzacych!	%s ruft seine Diener!
 %s: %d/3 części - efekt zestawu aktywny	%s: %d/3 Teile - Set-Effekt aktiv
+%s: %s nie ma dziennego limitu (odpoczynek jest tylko botom w grze).	%s: %s hat kein Tageslimit (Ruhepausen gelten nur für Bots im Spiel).
+%s: %s, koniec za %ld min, nagrody jeszcze %ld min, wartosc %d, flaga %s = %d	%s: %s, Ende in %ld Min., Belohnungen noch %ld Min., Wert %d, Flag %s = %d
 %s: efekt ma juz najwyzszy poziom (%d).	%s: Der Effekt hat bereits die höchste Stufe (%d).
 %s: ta umiejętność gildii ma już najwyższy poziom.	%s: Diese Gildenfertigkeit hat bereits die höchste Stufe.
 %s: ten gracz jest na Twojej liście zablokowanych.	%s: Dieser Spieler steht auf deiner Blockierliste.
 %s: ten gracz nie przyjmuje od Ciebie zaproszeń.	%s: Dieser Spieler nimmt keine Einladungen von dir an.
+%s: tytułów %u, założony %u	%s: Titel %u, angelegt %u
+, wyszedł	, ist gegangen
+/dungeon_reset <nick> [loch|all] (/resetdungi) - zeruje dzisiejszy limit wypraw postaci.	/dungeon_reset <nick> [loch|all] (/resetdungi) - setzt das heutige Dungeon-Limit des Charakters zurück.
+<Koloseum> %s = %d ustawione; działa od razu na wszystkich rdzeniach.	<Kolosseum> %s = %d gesetzt; gilt sofort auf allen Kernen.
+<Koloseum> Aby odebrać nagrodę, potrzebujesz %d wolnych miejsc w ekwipunku.	<Kolosseum> Um die Belohnung abzuholen, brauchst du %d freie Inventarplätze.
+<Koloseum> Kupiono: %s (%u PA).	<Kolosseum> Gekauft: %s (%u AP).
+<Koloseum> Kupiono: %s x%u (%u PA).	<Kolosseum> Gekauft: %s x%u (%u AP).
+<Koloseum> Masz za mało PA (potrzeba %u PA).	<Kolosseum> Du hast zu wenig AP (benötigt: %u AP).
+<Koloseum> Nagrody i sklep PA są wyłączone - Koloseum to walka dla zabawy.	<Kolosseum> Belohnungen und der AP-Shop sind deaktiviert - im Kolosseum kämpft man zum Spaß.
+<Koloseum> Nie było cię w tygodniowym Top 5 zeszłego tygodnia, nie masz nagrody do odebrania.	<Kolosseum> Du warst letzte Woche nicht in den wöchentlichen Top 5, du hast keine Belohnung abzuholen.
+<Koloseum> Nie było cię we wczorajszym dziennym Top 5, nie masz nagrody do odebrania.	<Kolosseum> Du warst gestern nicht in den täglichen Top 5, du hast keine Belohnung abzuholen.
+<Koloseum> Nie ma takiego ustawienia albo zła wartość.	<Kolosseum> Diese Einstellung gibt es nicht oder der Wert ist falsch.
+<Koloseum> Ostatnie %d dni - gildie, które najczęściej walczyły (walki punktowane):	<Kolosseum> Letzte %d Tage - Gilden, die am häufigsten gekämpft haben (gewertete Kämpfe):
+<Koloseum> Ostatnie %d dni - najczęściej ten sam rywal (zwycięzca -> przegrany: wygrane):	<Kolosseum> Letzte %d Tage - am häufigsten derselbe Gegner (Sieger -> Verlierer: Siege):
+<Koloseum> Otrzymujesz nagrodę %s Top 5 (%d. miejsce).	<Kolosseum> Du erhältst die Top-5-Belohnung %s (%d. Platz).
+<Koloseum> Potrzebujesz %d wolnych miejsc w ekwipunku.	<Kolosseum> Du brauchst %d freie Inventarplätze.
+<Koloseum> Ta nagroda została już odebrana.	<Kolosseum> Diese Belohnung wurde bereits abgeholt.
+<Koloseum> Tego towaru nie można kupić.	<Kolosseum> Diese Ware kann nicht gekauft werden.
+<Koloseum> Ten towar nie jest już sprzedawany.	<Kolosseum> Diese Ware wird nicht mehr verkauft.
+<Koloseum> To miejsce nie ma nagrody.	<Kolosseum> Für diesen Platz gibt es keine Belohnung.
+<Koloseum> Ustawienia (tabela kolezyum_ustawienia):	<Kolosseum> Einstellungen (Tabelle kolezyum_ustawienia):
+[224]Mission complete. As soon as the group leader hits the button, you will be teleported directly to level %u.	[224]Mission abgeschlossen. Sobald der Gruppenleiter den Knopf drückt, wirst du direkt auf Stufe %u teleportiert.
+[Buffi] %s - wyłączone: Buffi nie będzie rzucać tego wzmocnienia.	[Buffi] %s - deaktiviert: Buffi wirkt diese Verstärkung nicht mehr.
+[Buffi] %s - włączone.	[Buffi] %s - aktiviert.
 [Buffi] Buffi dostępna od %d poziomu.	[Buffi] Buffi ist ab Level %d verfügbar.
 [Buffi] To miejsce Buffi przyjmuje tylko: %s.	[Buffi] Dieser Buffi-Platz nimmt nur an: %s.
 [Buffi] Tę umiejętność trenuje Księga Umiejętności: %s (szaman).	[Buffi] Diese Fertigkeit trainiert das Fertigkeitsbuch: %s (Schamane).
+[Echa Mocy] efekt %d: +%d, zostalo %ld	[Echos der Macht] Effekt %d: +%d, übrig %ld
 [Gildia] %s	[Gilde] %s
+[Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta (takze +), Kamien Runiczny, Flaga Jubileuszowa.	[Gilde] Bots sammeln nur Baumaterial: Baumstamm, Kohlestein, Sperrholz (auch +), Runenstein, Jubiläumsflagge.
 [Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta.	[Gilde] Bots sammeln nur Baumaterial: Baumstamm, Kohlestein, Sperrholz.
 [Gildia] Brak miejsca w ekwipunku.	[Gilde] Kein Platz im Inventar.
 [Gildia] Budynek nie miesci sie na terenie gildii. Przesun go blizej srodka terenu.	[Gilde] Das Gebäude passt nicht auf das Gildengelände. Schieb es näher zur Mitte des Geländes.
+[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Gilde] Erfahrung kann der Gilde nur bis einschließlich Stufe 119 gespendet werden (ab Stufe 120 nicht mehr).
 [Gildia] Ilosc: od 1 do %d sztuk.	[Gilde] Menge: 1 bis %d Stück.
 [Gildia] Jedna misja na przedmioty juz trwa - anuluj ja, zeby zlecic nowa.	[Gilde] Eine Gegenstandsmission läuft bereits - brich sie ab, um eine neue zu vergeben.
 [Gildia] Jedna zrzutka juz trwa - poczekaj, az sie skonczy, albo ja anuluj.	[Gilde] Eine Sammlung läuft bereits - warte, bis sie endet, oder brich sie ab.
 [Gildia] Misja anulowana - przedmioty z banku wracaja do botow, ktore je przyniosly.	[Gilde] Mission abgebrochen - die Gegenstände aus der Bank gehen an die Bots zurück, die sie gebracht haben.
+[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Gilde] Ab einem Champion-Level kannst du der Gilde keine Erfahrung spenden.
 [Gildia] Nie ma trwajacej misji na przedmioty.	[Gilde] Es läuft keine Gegenstandsmission.
 [Gildia] Nie ma trwajacej zrzutki.	[Gilde] Es läuft keine Sammlung.
 [Gildia] Nie ma wyprawy do odwolania (w wiezy nie da sie juz jej odwolac).	[Gilde] Es gibt keine Expedition zum Absagen (im Turm kann man sie nicht mehr absagen).
 [Gildia] Obowiazki gildii sa chwilowo niedostepne.	[Gilde] Die Gildenpflichten sind vorübergehend nicht verfügbar.
 [Gildia] Obowiazki gildii zleca tylko lider gildii.	[Gilde] Gildenpflichten vergibt nur der Gildenleiter.
 [Gildia] Stoisz tam, gdzie ma stanac budynek. Odejdz kawalek albo przesun budynek.	[Gilde] Du stehst dort, wo das Gebäude stehen soll. Geh ein Stück weg oder verschieb das Gebäude.
+[Gildia] Ta dzialka ma juz wlasciciela. Nic nie zostalo pobrane ze skarbca.	[Gilde] Dieses Grundstück hat bereits einen Besitzer. Aus der Schatzkammer wurde nichts abgebucht.
 [Gildia] Tam, gdzie ma stanac budynek, stoi %s. Poczekaj, az odejdzie, albo przesun budynek.	[Gilde] Dort, wo das Gebäude stehen soll, steht %s. Warte, bis er weggeht, oder verschieb das Gebäude.
 [Gildia] Tej umiejętności można użyć tylko podczas wojny gildii albo w Krypcie Balathora.	[Gilde] Diese Fertigkeit kann nur während eines Gildenkriegs oder in Balathors Krypta benutzt werden.
+[Gildia] Ten budynek mozna postawic tylko na ziemi gildii w Dongan.	[Gilde] Dieses Gebäude kann nur auf Gildenland in Dongan errichtet werden.
+[Gildia] Twoja gildia ma juz ziemie gildii (jedna na gildie). Nic nie zostalo pobrane ze skarbca.	[Gilde] Deine Gilde hat bereits ein Gildenland (eins pro Gilde). Aus der Schatzkammer wurde nichts abgebucht.
 [Gildia] W banku gildii nie ma tego przedmiotu.	[Gilde] Dieser Gegenstand ist nicht in der Gildenbank.
+[Gildia] W skarbcu gildii brakuje Yang (potrzeba %lld). Nic nie zostalo pobrane.	[Gilde] In der Gildenschatzkammer fehlt Yang (benötigt: %lld). Es wurde nichts abgebucht.
 [Gildia] W tym miejscu stoi juz inny budynek. Przesun nowy budynek albo go obroc.	[Gilde] An dieser Stelle steht bereits ein anderes Gebäude. Verschieb oder dreh das neue Gebäude.
 [Gildia] Wyplacono z banku gildii: %d x %s.	[Gilde] Aus der Gildenbank ausgezahlt: %d x %s.
 [Gildia] Wyprawa na Wieze Demonow juz jest zorganizowana.	[Gilde] Eine Expedition zum Dämonenturm ist bereits organisiert.
 [Gildia] Wyprawa na Wieze Demonow odwolana.	[Gilde] Expedition zum Dämonenturm abgesagt.
 [Gildia] Yang ze skarbca gildii mozna wydac tylko na gildie: zakup ziemi i budynki. Nie da sie go wyplacic.	[Gilde] Yang aus der Gildenkasse kann nur für die Gilde ausgegeben werden: Landkauf und Gebäude. Es lässt sich nicht auszahlen.
+[Gildia] Zakup ziemi nie powiodl sie (kod %u). Nic nie zostalo pobrane ze skarbca.	[Gilde] Der Landkauf ist fehlgeschlagen (Code %u). Aus der Schatzkammer wurde nichts abgebucht.
 [Gildia] Ze skarbca gildii zaplacono %lld Yang, z Twojego ekwipunku %lld Yang.	[Gilde] Aus der Gildenkasse wurden %lld Yang bezahlt, aus deinem Inventar %lld Yang.
 [Gildia] Zrzutka zakonczona. Wplacone yang zostaje w skarbcu gildii.	[Gilde] Sammlung beendet. Das eingezahlte Yang bleibt in der Gildenkasse.
 [Gildia] Zrzutka: od %s do %s yang.	[Gilde] Sammlung: von %s bis %s Yang.
+[Legenda] %s traci tytul Czempiona Krolestwa %s - gildia %s prowadzi w rankingu krolestwa.	[Legende] %s verliert den Titel Champion des Reiches %s - die Gilde %s führt die Reichsrangliste an.
+[Legenda] %s z krolestwa %s zostaje Chodzaca Legenda!	[Legende] %s aus dem Reich %s wird zur Wandelnden Legende!
+[Legenda] %s zostaje Czempionem Krolestwa %s - jego gildia %s prowadzi w rankingu krolestwa!	[Legende] %s wird Champion des Reiches %s - seine Gilde %s führt die Reichsrangliste an!
+[Legenda] Gildia Chodzacej Legendy %s, %s, wygrywa wojne z %s.	[Legende] Die Gilde der Wandelnden Legende %s, %s, gewinnt den Krieg gegen %s.
+[Legenda] Gildia Czempiona %s, %s, wygrywa wojne z %s!	[Legende] Die Gilde des Champions %s, %s, gewinnt den Krieg gegen %s!
+[Najemnicy] %s	[Söldner] %s
+[Ranking] Sezon %u zakończony! Najlepsi: %s. Tytuły i bonusy na sezon %u - okno Rankingu.	[Rangliste] Saison %u ist beendet! Die Besten: %s. Titel und Boni für Saison %u - Ranglistenfenster.
+[Ranking] Sezon %u zakończony. Rozpoczyna się sezon %u!	[Rangliste] Saison %u ist beendet. Saison %u beginnt!
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Waffenruhe] Ein Bot wurde angegriffen - die Waffenruhe mit den Bots ist gebrochen.
 [Towarzysz] %s	[Begleiter] %s
 [Wojna] Arena tej wojny jeszcze sie przygotowuje - sprobuj za kilka sekund.	[Krieg] Die Arena dieses Kriegs wird noch vorbereitet - versuch es in ein paar Sekunden.
 [Wojna] Arena wojen jest na innym rdzeniu - wejdz na mape swojego krolestwa M1 i kliknij jeszcze raz.	[Krieg] Die Kriegsarena ist auf einem anderen Kern - geh auf die Karte M1 deines Reiches und klick noch einmal.
 [Wojna] Boty walcza w wojnach gildii tylko na kanale 1 - zmien kanal i kliknij jeszcze raz.	[Krieg] Bots kämpfen in Gildenkriegen nur auf Kanal 1 - wechsle den Kanal und klick noch einmal.
 [Wojna] Gildia %s walczy teraz w innej wojnie.	[Krieg] Die Gilde %s kämpft gerade in einem anderen Krieg.
+[Wojna] Gildia botow %s przyjmuje wyzwanie! Pole bitwy: arena wojen, kanal 1 - wejdzcie przyciskiem na tablicy wojny. Boty buffuja sie %u s przy swoim obozie i ruszaja na srodek.	[Krieg] Die Bot-Gilde %s nimmt die Herausforderung an! Schlachtfeld: Kriegsarena, Kanal 1 - betretet sie über den Button an der Kriegstafel. Die Bots buffen sich %u s in ihrem Lager und ziehen dann zur Mitte.
 [Wojna] Jestes juz na polu wojny.	[Krieg] Du bist bereits auf dem Schlachtfeld.
+[Wojna] Nagroda za wygrana wojne: %d x %s (twoje zabojstwa: %d).	[Krieg] Belohnung für den gewonnenen Krieg: %d x %s (deine Kills: %d).
 [Wojna] Nagroda za wygrana wojne: %d x Szkatulka Blasku Ksiezyca (twoje zabojstwa: %d).	[Krieg] Belohnung für den gewonnenen Krieg: %d x Mondscheinkästchen (deine Tötungen: %d).
 [Wojna] Nie nalezysz do gildii.	[Krieg] Du gehörst keiner Gilde an.
 [Wojna] Nie znam areny tej wojny.	[Krieg] Ich kenne die Arena dieses Kriegs nicht.
@@ -75,10 +128,28 @@
 [Zlap Krola] Tego mozna uzyc tylko w czasie eventu.	[Fang den König] Das kann nur während des Events benutzt werden.
 [Zlap Krola] Zrob miejsce w ekwipunku, zeby odebrac nagrode.	[Fang den König] Mach Platz im Inventar, um die Belohnung abzuholen.
 Auto-obnizka: od 1 do %d%% co 1-%d godzin.	Auto-Preissenkung: 1 bis %d%% alle 1-%d Stunden.
+Automatyczne mikstury: czerwone i niebieskie piją się same. Wyłączają się na ostatnie %d sekund.	Automatische Tränke: Rote und blaue Tränke werden von selbst getrunken. Sie schalten sich für die letzten %d Sekunden ab.
+Azrael (BŚ)	Azrael (WB)
+Bagjanamu (BŚ)	Bagjanamu (WB)
 Balathor pokonany! Zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor besiegt! Er hat seinen Schatz zurückgelassen - holt euch die Belohnung. Verlassen der Krypta in %s.
 Balathor uciekł, ale zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor ist geflohen, hat aber seinen Schatz zurückgelassen - holt euch die Belohnung. Verlassen der Krypta in %s.
 Balathor zwyciężył - wyprawa nieudana, bez nagrody. Opuszczenie krypty za %s.	Balathor hat gesiegt - Expedition gescheitert, keine Belohnung. Verlassen der Krypta in %s.
+Battle Pass: dane wczytane ponownie.	Battle Pass: Daten neu geladen.
+Battle Pass: misja powtarzalna ukonczona (%u. raz)!%s	Battle Pass: Wiederholbare Mission abgeschlossen (%u. Mal)!%s
+Battle Pass: misja ukonczona!%s	Battle Pass: Mission abgeschlossen!%s
+Battle Pass: misje wczytane ponownie (%u).	Battle Pass: Missionen neu geladen (%u).
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: Die Abschlussbelohnung dieser Saison wurde bereits abgeholt.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: Schließe zuerst alle Missionen der Saison ab.
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: Alle Missionen der Saison abgeschlossen - hole die Abschlussbelohnung ab!
+Before you open the Cor Draconis, you have to complete the Dragon Stone quest and activate the Dragon Stone Alchemy.	Bevor du das Cor Draconis öffnest, musst du die Drachenstein-Quest abschließen und die Drachenstein-Alchemie aktivieren.
+Bonus level: Destroy a Metin stone.	Bonusstufe: Zerstöre einen Metinstein.
+Bonus level: Destroy Metin stones.	Bonusstufe: Zerstöre Metinsteine.
+Bonus level: You have 5 minutes to trade with the merchant and stock up on supplies.	Bonusstufe: Du hast 5 Minuten, um mit dem Händler zu handeln und Vorräte aufzufüllen.
 Bonus zestawu kostiumow (%s): %ld czesci.	Kostümset-Bonus (%s): %ld Teile.
+Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Weltboss %s terrorisiert: %s (Kanal %d)! Besiegt ihn innerhalb von %d Min. - Belohnungen für die Schadensrangliste.
+Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Weltboss %s ist entkommen! Der Schadenszähler wurde zurückgesetzt - niemand erhält eine Belohnung.
+Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Weltboss %s terrorisiert noch immer: %s (Kanal %d) - noch %d%% Leben, entkommt in %d Min.
+Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Weltboss %s wurde besiegt! Belohnungen (%d Charaktere in der Rangliste) warten im Weltboss-Fenster - holt sie ab, bevor der nächste Boss erscheint.
 Boss Swiata jest chwilowo niedostepny.	Der Weltboss ist vorübergehend nicht verfügbar.
 Boss Swiata: %d. miejsce, poziom lupu %s (%lld obrazen, +%d pkt rangi). Odbierz nagrode w oknie Bossa Swiata, zanim pojawi sie kolejny boss.	Weltboss: Platz %d, Beutestufe %s (%lld Schaden, +%d Rangpunkte). Hol dir die Belohnung im Weltboss-Fenster, bevor der nächste Boss erscheint.
 Boss Swiata: brak miejsca w ekwipunku (potrzeba %d wolnych pol) - zwolnij miejsce i kliknij ponownie.	Weltboss: Kein Platz im Inventar (%d freie Felder nötig) - mach Platz und klick erneut.
@@ -91,35 +162,106 @@ Boss Swiata: odebrano nagrode za %d. miejsce (poziom lupu %s)%s.	Weltboss: Beloh
 Boss Swiata: premia misji - wartosc ataku +%d%% na %d h.	Weltboss: Missionsbonus - Angriffswert +%d%% für %d h.
 Boss Swiata: zadales %lld obrazen - za malo na nagrode (potrzeba %u).	Weltboss: Du hast %lld Schaden verursacht - zu wenig für eine Belohnung (nötig: %u).
 Boss Swiata: zamknij inne okna (handel, sklep, magazyn), zanim odbierzesz nagrode.	Weltboss: Schließe andere Fenster (Handel, Laden, Lager), bevor du die Belohnung abholst.
+Bot %s dostal %d run (%s).	Bot %s hat %d Runen erhalten (%s).
 Boty opuszczaja Wieze Demonow.	Die Bots verlassen den Dämonenturm.
+Boty z krolestwa %s pokonaly: %s (%u min).	Bots aus dem Reich %s haben besiegt: %s (%u Min.).
+Brak miejsca w ekwipunku.	Kein Platz im Inventar.
 Brak miejsca w kategorii: %s.	Kein Platz in der Kategorie: %s.
+Brak wolnego miejsca w ekwipunku - eliksir ze stosu potrzebuje osobnego pola, nie zostal wlaczony.	Kein freier Platz im Inventar - ein Elixier aus dem Stapel braucht ein eigenes Feld, es wurde nicht aktiviert.
+Brakowało graczy: do walki dołączyły boty (%d).	Es fehlten Spieler: Bots sind dem Kampf beigetreten (%d).
 Broni dla Mlodych Bohaterow nie mozna ulepszac ani zmieniac.	Waffen für Junge Helden können weder verbessert noch verändert werden.
+closed (below Bohaterski)	geschlossen (unter Heldenhaft)
 Czas minął - Balathor zwyciężył. Opuszczenie krypty za %s.	Die Zeit ist um - Balathor hat gesiegt. Verlassen der Krypta in %s.
 Czas przejecia bota minal - postac wraca do bota.	Die Übernahmezeit des Bots ist abgelaufen - der Charakter kehrt zum Bot zurück.
+Czę¶ć przedmiotów z transferu czeka na miejsce w ekwipunku (%d). Zwolnij miejsce i zaloguj się ponownie.	Ein Teil der Gegenstände aus dem Transfer wartet auf Platz im Inventar (%d). Schaffe Platz und logge dich erneut ein.
 Dawny system petów zastąpił System Zwierząt Domowych - okno zwierzaka otwiera klawisz U.	Das alte Pet-System wurde durch das Haustiersystem ersetzt - das Haustierfenster öffnet die Taste U.
+Defeat all monsters without dying.	Besiege alle Monster, ohne zu sterben.
+Defeat all monsters.	Besiege alle Monster.
+Defeat all Zodiac bosses.	Besiege alle Zodiak-Bosse.
+Defeat monsters.	Besiege Monster.
+Defeat the Zodiac boss without dying.	Besiege den Zodiak-Boss, ohne zu sterben.
+Defeat the Zodiac boss.	Besiege den Zodiak-Boss.
+Destroy a Metin stone. If you are successful, you'll receive a bonus buff.	Zerstöre einen Metinstein. Wenn du Erfolg hast, erhältst du einen Bonus-Buff.
+Destroy all Metin stones.	Zerstöre alle Metinsteine.
+Destroy Metin stones.	Zerstöre Metinsteine.
 Do ewolucji tej szaty potrzeba: %s x%d.	Für die Evolution dieses Gewands wird benötigt: %s x%d.
 Do rekawic pasuja tylko Kamienie Demonow.	In die Handschuhe passen nur Dämonensteine.
+Dolina Seungryong (północno-zachodnia część)	Tal von Seungryong (nordwestlicher Teil)
+Dolina Seungryong (wschodnia część)	Tal von Seungryong (östlicher Teil)
+Dolina Seungryong (środkowa część)	Tal von Seungryong (mittlerer Teil)
 Dom Aukcyjny jest dostepny tylko w M1.	Das Auktionshaus ist nur in M1 verfügbar.
 Dom Aukcyjny jest wylaczony na tym swiecie.	Das Auktionshaus ist in dieser Welt deaktiviert.
 Doskonale! Kamien Mocy Demonow dal podwojna wartosc.	Ausgezeichnet! Der Dämonenkraftstein hat den doppelten Wert gegeben.
+doswiadczenia	Erfahrung
+Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (südöstlicher Teil)
+Doyyumhwan (północna część)	Doyyumhwan (nördlicher Teil)
+Doyyumhwan (północno-wschodnia część)	Doyyumhwan (nordöstlicher Teil)
+Doyyumhwan (zachodnia część)	Doyyumhwan (westlicher Teil)
+Drop wiki: %u przedmiotów, %u potworów.	Drop-Wiki: %u Gegenstände, %u Monster.
+Druzyna %s (%s) pokonala Azraela w Katakumbach Diabla!	Die Gruppe %s (%s) hat Azrael in der Teufelskatakombe besiegt!
+Druzyna %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gruppe %s (%s) hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
+Druzyna %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Die Gruppe %s (%s) bricht zum Dämonenturm auf: Treffpunkt im Erdgeschoss des Turms, Start in %u Minuten. Wer im Erdgeschoss steht, geht mit hinein.
+Druzyna %s (%s) zbiera sie przy Strazniku Katakumb w Swiatyni Hwang - rusza na Azraela.	Die Gruppe %s (%s) sammelt sich beim Wächter der Katakomben im Hwang-Tempel - auf zu Azrael.
+Druzyna gracza %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gruppe von %s hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
+Dzieci Kwiaty	Blumenkinder
 Dzieci Kwiaty: event i czas na wymiane juz sie skonczyly.	Blumenkinder: Das Event und die Tauschzeit sind bereits vorbei.
 Dzieci Kwiaty: nagroda jest chwilowo niedostepna - zglos to administracji.	Blumenkinder: Die Belohnung ist vorübergehend nicht verfügbar - melde das der Administration.
 Dzieci Kwiaty: zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Blumenkinder: Schließe andere Fenster (Handel, Laden, Lager), bevor du tauschst.
 Dzieci Kwiaty: zdobywasz Nasiona Kwiatow (masz %d).	Blumenkinder: Du erhältst Blumensamen (du hast %d).
 dziś nie było wypraw	heute gab es keine Expeditionen
+Echa Mocy - misja u Ah-Yu w stolicach (od 70 poz.)	Echos der Macht - Mission bei Ah-Yu in den Hauptstädten (ab Lv. 70)
+Echa Mocy: pokonane potwory %d/%d - odbierz nagrodę w misji Echa Mocy (okno misji) albo u Ah-Yu.	Echos der Macht: besiegte Monster %d/%d - hol deine Belohnung in der Mission Echos der Macht (Missionsfenster) oder bei Ah-Yu ab.
+Echa Mocy: pokonane potwory %d/%d.	Echos der Macht: besiegte Monster %d/%d.
 Efekt zestawu nadany: %s.	Set-Effekt verliehen: %s.
+Ekipa z %s melduje sie w %s. Kto pierwszy do odstrzalu?	Die Truppe aus %s meldet sich in %s. Wer ist als Erster dran?
 Ekwipunek jest pelny - kupiona czesc stosu lezy pod Twoimi stopami.	Das Inventar ist voll - der gekaufte Teil des Stapels liegt dir zu Füßen.
+Eliksir zostal wyczerpany i zniknal.	Das Elixier ist aufgebraucht und verschwunden.
 Eliminados! Vuestro tiempo en la mazmorra concluye si nadie revive en el plazo de un minuto.	Ausgeschieden! Eure Zeit im Dungeon endet, wenn niemand innerhalb einer Minute wiederbelebt wird.
 Enasir będzie przy tobie przez 3 minuty. Zniknie, jeśli się oddalisz albo zmienisz mapę.	Enasir bleibt 3 Minuten bei dir. Er verschwindet, wenn du dich entfernst oder die Karte wechselst.
 Enasir odszedł.	Enasir ist gegangen.
 Enasir pobrał opłatę za usługę: %lld Yang (10%%).	Enasir hat eine Servicegebühr erhoben: %lld Yang (10%%).
 Enasir: %s - pozostały czas %s.	Enasir: %s - verbleibende Zeit %s.
+Enasir: Magazyn %s, Sklep %s, przywołany: %s, tu wolno: %s.	Enasir: Lager %s, Shop %s, herbeigerufen: %s, hier erlaubt: %s.
+Enasir: usługi zabrane.	Enasir: Dienste entzogen.
+Event %s wlaczony na %d min (wartosc %d). Rdzenie odczytaja w 5 s.	Event %s für %d Min. aktiviert (Wert %d). Die Kerne lesen es in 5 s ein.
+Event %s zatrzymany (linie "Aktywuj teraz"; harmonogram tygodniowy zostaje). Rdzenie odczytaja w 5 s.	Event %s gestoppt (Zeilen "Jetzt aktivieren"; der Wochenplan bleibt). Die Kerne lesen es in 5 s ein.
+Event %s: nie udalo sie zapisac %s	Event %s: %s konnte nicht gespeichert werden
 Event Dzieci Kwiaty sie skonczyl - tego kwiatu nie mozna juz uzyc.	Das Blumenkinder-Event ist vorbei - diese Blume kann nicht mehr benutzt werden.
+Event Platkow Sniegu	Schneeflocken-Event
+Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Schneeflocken-Event - der Weihnachtsmann in den Hauptstädten gibt den Schneeflocken-Zauber (ab Lv. 60)
+Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	Das Schneeflocken-Event ist vorbei - der Stab kann nicht mehr benutzt werden.
+Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Schneeflocken-Event: Du erhältst 1 Schneemann-Zweig (du hast %d).
+Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Schneeflocken-Event: Du erhältst 1 Schneeball (du hast %d).
+Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Schneeflocken-Event: Du erhältst den Schneeflocken-Zauber.
+Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Schneeflocken-Event: Du erhältst einen Teil der Winterzauber (%s) - %d/4.
+Event Rybacki - Puzzle	Angelevent - Puzzle
 Event Rybacki - Puzzle nie trwa teraz - pudełka otworzysz podczas następnego eventu.	Das Angel-Event - Puzzle läuft gerade nicht - die Schachteln öffnest du beim nächsten Event.
+Event wielkanocny (metiny wielkanocne i Wielkanocny Zajac)	Osterevent (Oster-Metinsteine und der Osterhase)
+Event zakonczony: %s wraca do normy.	Event beendet: %s ist wieder normal.
+Event zakonczony: %s.	Event beendet: %s.
+Event zakonczony: %s. Nagrody za ranking mozna odebrac przy stole przez 7 dni.	Event beendet: %s. Ranglistenbelohnungen kannst du 7 Tage lang am Tisch abholen.
+Event zakonczony: drop szkatulek.	Event beendet: Truhen-Drop.
+Event zakonczony: Echa Mocy. Aktywne Echa dzialaja do wyczerpania.	Event beendet: Echos der Macht. Aktive Echos wirken, bis sie verbraucht sind.
+Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Event beendet: Schneeflocken-Event. Der Weihnachtsmann bleibt noch 7 Tage - tausche bei ihm deine Stäbe gegen Bambi und Komet.
+Event zakonczony: Halloween. Jack Pumpkin zostaje w miastach jeszcze 7 dni - wymien u niego Karte Maski Dyni na maske.	Event beendet: Halloween. Jack Pumpkin bleibt noch 7 Tage in den Städten - tausch bei ihm deine Kürbismasken-Karte gegen eine Maske.
+Event zakonczony: podwojny loot z bossow.	Event beendet: doppelte Beute von Bossen.
+Event zakonczony: podwojny loot z Metinow.	Event beendet: doppelte Beute von Metinsteinen.
+Event zakonczony: Poszukiwanie skarbow z Goblinem Skarbow.	Event beendet: Schatzsuche mit dem Schatzgoblin.
+Event zakonczony: Potega madrosci. Otrzymany bonus PD trwa do konca swojego czasu.	Event beendet: Macht der Weisheit. Ein erhaltener EP-Bonus läuft bis zum Ende seiner Zeit.
+Event zakonczony: Super Kamienie Metin.	Event beendet: Super-Metinsteine.
+Event zakonczony: Szkatulki Blasku Ksiezyca juz nie dropia.	Event beendet: Mondlicht-Schatztruhen fallen nicht mehr.
+Event: %s do %s!	Event: %s bis %s!
 Ewolucja jest możliwa dopiero na poziomie %d ze 100%% doświadczenia.	Die Evolution ist erst auf Stufe %d mit 100%% Erfahrung möglich.
 Ewolucja udana: %s, poziom %d.	Evolution gelungen: %s, Stufe %d.
+Failed to craft.	Herstellung fehlgeschlagen.
 Gaya jest teraz walutą: %d Gaya trafiło na twój licznik Gaya (obok Yang w ekwipunku).	Gaya ist jetzt eine Währung: %d Gaya wurden deinem Gaya-Zähler gutgeschrieben (neben dem Yang im Inventar).
 Gaya nie kładzie się w oknie - kowal bierze ją sam z ekwipunku.	Gaya legt man nicht ins Fenster - der Schmied nimmt es selbst aus dem Inventar.
+Gildia %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gilde %s (%s) hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
+Gildia %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Die Gilde %s (%s) bricht zum Dämonenturm auf: Treffpunkt im Erdgeschoss des Turms, Start in %u Minuten. Wer im Erdgeschoss steht, geht mit hinein.
+Gildia %s kupila ziemie w Dongan (dzialka %u). Ze skarbca gildii zaplacono %lld Yang.	Die Gilde %s hat Land in Dongan gekauft (Grundstück %u). Aus der Gildenkasse wurden %lld Yang bezahlt.
+Gildia %s kupila ziemie w Dongan.	Die Gilde %s hat Land in Dongan gekauft.
+Gildia %s melduje sie w %s. Kto pierwszy do odstrzalu?	Die Gilde %s meldet sich in %s. Wer ist als Erster dran?
+Gildia %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gilde %s hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
 Gildia nauczyła się: %s (poziom %d/%d).	Die Gilde hat gelernt: %s (Stufe %d/%d).
 Gildia nie ma rozdanych punktów umiejętności.	Die Gilde hat keine vergebenen Fertigkeitspunkte.
 Gildia odzyskała punkty umiejętności: %d.	Die Gilde hat Fertigkeitspunkte zurückerhalten: %d.
@@ -127,31 +269,61 @@ GM zresetował Twój limit dziennych dungeonów.	Ein GM hat dein tägliches Dung
 Gracz %s nie ma tytułu %s.	Der Spieler %s hat den Titel %s nicht.
 Gracza %s nie ma na tym kanale (albo to bot).	Der Spieler %s ist nicht auf diesem Kanal (oder ist ein Bot).
 Gratulacje - %d. poziom!	Glückwunsch - Level %d!
+Gratulacje! Twoja drużyna wygrała. +%d PA | +%d pkt dziennych | +%d pkt tygodniowych	Glückwunsch! Dein Team hat gewonnen. +%d AP | +%d Tagespunkte | +%d Wochenpunkte
+Gratulacje! Twoja drużyna wygrała. +%d pkt rankingu | +%d pkt dziennych | +%d pkt tygodniowych	Glückwunsch! Dein Team hat gewonnen. +%d Ranglistenpunkte | +%d Tagespunkte | +%d Wochenpunkte
+Góra Sohan (południowo-wschodnia część)	Berg Sohan (südöstlicher Teil)
+Góra Sohan (południowo-zachodnia część)	Berg Sohan (südwestlicher Teil)
+Góra Sohan (północna część)	Berg Sohan (nördlicher Teil)
+Góra Sohan (środkowa część)	Berg Sohan (mittlerer Teil)
+Halloween: Upiorne Dynie i Jack Pumpkin	Halloween: Gruselkürbisse und Jack Pumpkin
+Item price edited successfully.	Gegenstandspreis erfolgreich geändert.
 Jedno z Jaj Smoka przywołuje lodowe zimno! Skupcie na nim ataki, by je powstrzymać.	Eines der Dracheneier ruft eisige Kälte herbei! Konzentriert eure Angriffe darauf, um es aufzuhalten.
+Już jesteś na arenie.	Du bist bereits in der Arena.
 Kamien Demonow osadzony.	Dämonenstein eingesetzt.
 Kamien Demonow pasuje tylko do rekawic.	Der Dämonenstein passt nur in Handschuhe.
 Kamien Demonow pekl przy osadzaniu.	Der Dämonenstein ist beim Einsetzen zerbrochen.
+Kamien Metin	Metinstein
 Kamienie Smierci strzega siodmego pietra. Rozbijcie wszystkie cztery!	Todessteine bewachen die siebte Etage. Zerschlagt alle vier!
 Kamień Rytualny działa tylko na przedmioty powyżej 80. poziomu.	Der Ritualstein wirkt nur auf Gegenstände über Level 80.
+Kanał, na którym stoi twoja postać, jest teraz wyłączony.	Der Kanal, auf dem dein Charakter steht, ist gerade ausgeschaltet.
+karty: konto %u, poziom %d, cele %u/%u/%u, zabite %d, potwory %d, zestawy zalozone %d	Karten: Konto %u, Level %d, Ziele %u/%u/%u, getötet %d, Monster %d, angelegte Sets %d
 Kazda proba czytania tej ksiegi kosztuje %u PD Czempiona - masz za malo.	Jeder Leseversuch dieses Buches kostet %u Champion-EP - du hast zu wenig.
 Klatwa Sunga Mahi blokuje twoje umiejetnosci.	Der Fluch von Sung Mahi blockiert deine Fertigkeiten.
+Klienci z lista eventow na tym rdzeniu: %u, lider: %s.	Clients mit Eventliste auf diesem Kern: %u, Leiter: %s.
 Kod zrealizowany: %s.	Code eingelöst: %s.
+Kod zrealizowany: +%u SM.	Code eingelöst: +%u Drachenmünzen.
+Kolejny eliksir nie zostal wlaczony - brak wolnego miejsca w ekwipunku na sztuke ze stosu.	Das nächste Elixier wurde nicht aktiviert - kein freier Platz im Inventar für ein Stück aus dem Stapel.
 Kolo Fortuny (stare): otrzymujesz %ux %s.	Glücksrad (alt): Du erhältst %ux %s.
 Kolo Fortuny: %s	Glücksrad: %s
 Kolo Fortuny: brak miejsca - %u nagrod czeka. Zrob miejsce i otworz kolo ponownie.	Glücksrad: Kein Platz - %u Belohnungen warten. Mach Platz und öffne das Rad erneut.
+Kolo Fortuny: nagrody wczytane ponownie (%u).	Glücksrad: Belohnungen neu geladen (%u).
 Kolo Fortuny: zrob miejsce w ekwipunku - nagroda czeka.	Glücksrad: Mach Platz im Inventar - die Belohnung wartet.
 Kolo Losu: %s	Schicksalsrad: %s
+Kolo Losu: dane wczytane ponownie (%u kol, %u przedmiotow), aktywne kolo %d.	Schicksalsrad: Daten neu geladen (%u Räder, %u Gegenstände), aktives Rad %d.
 Kolor umiejętności konnej można zmienić, gdy ją znasz.	Die Farbe der Reitfertigkeit kann geändert werden, sobald du sie kennst.
 Kolor umiejętności można zmienić od poziomu P tej umiejętności.	Die Farbe einer Fertigkeit kann ab Stufe P dieser Fertigkeit geändert werden.
+Koloseum: do kolejki %dv%d dodano %d testowych rywali (%s). Teraz szukaj walki w tym samym trybie.	Kolosseum: Warteschlange %dv%d - %d Testgegner hinzugefügt (%s). Suche jetzt einen Kampf im selben Modus.
+Koloseum: nie jesteś na arenie w trakcie walki.	Kolosseum: Du bist nicht während eines Kampfes in der Arena.
+Koloseum: nie ma takiego gracza na tym rdzeniu.	Kolosseum: Auf diesem Kern gibt es keinen solchen Spieler.
+Koloseum: testowi rywale usunięci.	Kolosseum: Testgegner entfernt.
+Koloseum: w drużynie przeciwnej nie stoi żaden testowy rywal.	Kolosseum: Im gegnerischen Team steht kein Testgegner.
+Koniec areny! Za %d sekund wrócisz na swoje miejsce.	Die Arena ist vorbei! In %d Sekunden kehrst du an deinen Platz zurück.
 kostium (strój)	Kostüm (Outfit)
 Kostium broni nie pasuje do broni tej strony - zdjęty do ekwipunku.	Das Waffenkostüm passt nicht zur Waffe dieser Seite - ins Inventar abgelegt.
 Kostium broni nie pasuje do broni tej strony, a w ekwipunku brak miejsca, aby go zdjąć.	Das Waffenkostüm passt nicht zur Waffe dieser Seite, und im Inventar ist kein Platz, um es abzulegen.
 kostium broni szamana	Waffenkostüm des Schamanen
 kostium fryzury	Frisurkostüm
+Koło jeszcze się kręci.	Das Rad dreht sich noch.
 Krwawisz! (%d sek.)	Du blutest! (%d Sek.)
 Krypty Balathora nie można otworzyć na tym rdzeniu.	Balathors Krypta kann auf diesem Kern nicht geöffnet werden.
 Ksiege Precyzji przeczytasz od 1. Poziomu Czempiona.	Das Buch der Präzision kannst du ab Champion-Level 1 lesen.
 Księgi się zmieniły - ułóż je od nowa.	Die Bücher haben sich verändert - ordne sie neu.
+Lider %s oglasza zrzutke na gildie: %s yang w %d godz. Boty wplacaja do skarbca gildii.	Anführer %s ruft zur Gildensammlung auf: %s Yang in %d Std. Bots zahlen in die Gildenkasse ein.
+Lider %s organizuje wyprawe na Wieze Demonow (%d osob, od %d poziomu). Zbiorka na parterze wiezy, kanal 1.	Anführer %s organisiert eine Expedition zum Dämonenturm (%d Personen, ab Level %d). Treffpunkt im Erdgeschoss des Turms, Kanal 1.
+Lider %s zleca misje: zebrac %d x %s (boty od %d poziomu).	Anführer %s vergibt eine Mission: %d x %s sammeln (Bots ab Level %d).
+List of the available colors:	Liste der verfügbaren Farben:
+Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (nur Bot-Ruhe); ohne Dungeon oder all - alle.
+Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (nur Bot-Pause); ohne Dungeon oder all - alle.
 Lokalizator NPC jest włączony dla każdej postaci - ten przedmiot nie jest już potrzebny.	Der NPC-Lokalisierer ist für jeden Charakter aktiviert - dieser Gegenstand wird nicht mehr benötigt.
 Male Blogoslawienstwo nie zadzialalo - 6. i 7. bonus bez zmian.	Der Kleine Segen hat nicht gewirkt - 6. und 7. Bonus unverändert.
 Masz już najwięcej Gaya, ile można mieć (999 999).	Du hast bereits die maximale Menge Gaya (999 999).
@@ -159,15 +331,23 @@ Masz już odblokowane wszystkie 4 strony ekwipunku.	Du hast bereits alle 4 Inven
 Masz już ten tytuł.	Du hast diesen Titel bereits.
 Masz nowy punkt statystyk Sung Ma (wolne: %d).	Du hast einen neuen Sung-Ma-Statuspunkt (frei: %d).
 Masz przy sobie wiecej Yang, niz pozwala limit (100 mld). Nie mozesz handlowac.	Du trägst mehr Yang bei dir, als das Limit erlaubt (100 Mrd.). Du kannst nicht handeln.
+Masz za malo miejsca w ekwipunku.	Du hast nicht genügend Platz im Inventar.
+Masz za malo sniezek lub galazek balwana.	Du hast nicht genügend Schneebälle oder Schneemann-Zweige.
 Masz za mało Gaya (potrzeba %d).	Du hast zu wenig Gaya (benötigt: %d).
 Masz za mało materiału (potrzeba %d).	Du hast zu wenig Material (benötigt: %d).
 Masz za mało Yang (potrzeba %d).	Du hast zu wenig Yang (benötigt: %d).
 Masz za mało Yang.	Du hast zu wenig Yang.
 Miejsca Arezzo są wyłączone na tym serwerze - wracasz do miasta.	Die Arezzo-Orte sind auf diesem Server deaktiviert - du kehrst in die Stadt zurück.
+Miesięczny reset Ech Mocy: Echo ładowane w panelu przepadło.	Monatlicher Reset der Echos der Macht: Das im Panel geladene Echo ist verloren.
+Mikstury są wyłączone.	Tränke sind deaktiviert.
 Misja "Pokonaj Bossa Swiata" wykonana - premia +%d%% wartosci ataku na %d h czeka w oknie Bossa Swiata.	Mission "Besiege den Weltboss" erfüllt - ein Bonus von +%d%% Angriffswert für %d h wartet im Weltboss-Fenster.
+Missing data. Please, contact an administrator.	Fehlende Daten. Bitte kontaktiere einen Administrator.
 Możesz nosić tylko jeden Kamień Żywiołów naraz (Ochrony albo Mocy). Najpierw zdejmij ten, który nosisz.	Du kannst nur einen Elementstein gleichzeitig tragen (Schutz oder Kraft). Leg zuerst den ab, den du trägst.
 Możesz łowić ryby od 30 poziomu.	Du kannst ab Level 30 angeln.
+Musisz najpierw zdobyć Licencję na Rękawice (misje od Strażnika z Yohara w Opuszczonej Twierdzy).	Du musst zuerst die Handschuhlizenz erhalten (Missionen vom Wächter aus Yohara in der Verlassenen Festung).
 Musisz stać spokojnie, aby zmienić stronę ekwipunku.	Du musst stillstehen, um die Inventarseite zu wechseln.
+Na arenie nie ma odrodzenia: wstaniesz, gdy zacznie się nowa runda.	In der Arena gibt es keine Wiederbelebung: Du stehst auf, wenn eine neue Runde beginnt.
+Na arenie nie można tego zrobić.	Das kannst du in der Arena nicht tun.
 na stałe	dauerhaft
 Na te umiejetnosc nie wydano punktow umiejetnosci - poziomu z Podrecznika i z ksiag nie mozna cofnac. Cala riposte i dopalacz usuwa Zwoj Zmiany Treningu.	Für diese Fertigkeit wurden keine Fertigkeitspunkte ausgegeben - die Stufe aus dem Handbuch und den Büchern kann nicht zurückgesetzt werden. Riposte und Booster komplett entfernt die Schriftrolle des Trainingswechsels.
 Na tym kanale magazyn jest niedostępny.	Auf diesem Kanal ist das Lager nicht verfügbar.
@@ -189,13 +369,17 @@ Najpierw zamknij okno szaty aury.	Schließe zuerst das Fenster des Aura-Gewands.
 Najwyżej 1000 dni.	Höchstens 1000 Tage.
 Nie ma postaci %s.	Es gibt keinen Charakter %s.
 Nie ma takiego tytułu (/tytul lista).	Es gibt keinen solchen Titel (/tytul lista).
+Nie ma tu zarzadzanego bota %s.	Hier gibt es keinen verwalteten Bot %s.
 Nie masz w ekwipunku broni, zbroi ani hełmu od 75. poziomu ulepszonych co najmniej do +7 (bez efektu zestawu tego kowala). Połóż przedmiot w oknie razem z odłamkami i Projektem Zestawu.	Du hast keine Waffe, Rüstung oder Helm ab Level 75 im Inventar, die mindestens auf +7 verbessert sind (ohne den Set-Effekt dieses Schmieds). Leg den Gegenstand zusammen mit den Splittern und dem Set-Entwurf ins Fenster.
 Nie masz wolnych punktow Sung Ma.	Du hast keine freien Sung-Ma-Punkte.
+Nie mozesz juz tego wymienic w tym evencie.	Das kannst du in diesem Event nicht mehr tauschen.
+Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Du kannst das nicht mehr tun, da das Event vorbei ist.
 Nie mozesz przywolac kamienia Metin w lochu.	Du kannst im Dungeon keinen Metinstein beschwören.
 Nie mozesz przywolac zyly w lochu.	Du kannst im Dungeon keine Erzader beschwören.
 Nie mozesz sprzedac - przekroczylbys limit 100 mld Yang przy sobie.	Du kannst nicht verkaufen - du würdest das Limit von 100 Mrd. Yang überschreiten.
 Nie mozna przeniesc zalozonego przedmiotu do Switchbota.	Ein angelegter Gegenstand kann nicht in den Switchbot verschoben werden.
 Nie możesz się teleportować z lochu.	Du kannst dich nicht aus einem Dungeon teleportieren.
+Nie możesz teraz przejść na arenę: zamknij okno handlu, sklepu lub magazynu i chwilę zaczekaj.	Du kannst jetzt nicht in die Arena wechseln: Schließe das Handels-, Shop- oder Lagerfenster und warte einen Moment.
 Nie możesz teraz zmienić strony ekwipunku.	Du kannst die Inventarseite jetzt nicht wechseln.
 Nie możesz tutaj użyć tego przedmiotu.	Du kannst diesen Gegenstand hier nicht benutzen.
 Nie możesz założyć przedmiotu %s ze strony ekwipunku %s - strona bez zmian.	Du kannst den Gegenstand %s von der Inventarseite %s nicht anlegen - Seite unverändert.
@@ -207,21 +391,34 @@ Nie przeniesiono bota %s: %s.	Bot %s nicht verschoben: %s.
 nie trwa	läuft nicht
 Nie udało się nadać efektu zestawu. Przedmiot pozostał nienaruszony.	Der Set-Effekt konnte nicht verliehen werden. Der Gegenstand blieb unversehrt.
 Nie udało się otworzyć Krypty Balathora.	Balathors Krypta konnte nicht geöffnet werden.
+Nie udało się przygotować postaci areny.	Der Arena-Charakter konnte nicht vorbereitet werden.
 Nie udało się. Materiały i Yang przepadły, przedmiot został w oknie.	Fehlgeschlagen. Materialien und Yang sind verloren, der Gegenstand blieb im Fenster.
 Nie znasz tej umiejetnosci.	Du kennst diese Fertigkeit nicht.
+Niedostępne podczas pobytu na arenie.	Nicht verfügbar, während du in der Arena bist.
+Nieznany loch "%s". Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby albo all.	Unbekannter Dungeon "%s". Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby oder all.
+Nieznany loch "%s". Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby albo all.	Unbekannter Dungeon "%s". Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby oder all.
 Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Kein Bot hat Level 75 - der Turm endet in der sechsten Etage.
+no proto	kein Proto
+Not enough inventory space.	Nicht genug Platz im Inventar.
 Od 1 do %d wymian naraz.	1 bis %d Tausche auf einmal.
 Od stopnia G1 do P riposte i dopalacz rozwija Kamien Duchowy+.	Ab Stufe G1 bis P entwickelt der Geiststein+ Riposte und Booster.
 Odblokowano stronę ekwipunku %s (stron: %d/4). Przełączasz je zakładkami w oknie ekwipunku albo umiejętnością "Zmiana strony ekwipunku" (umiejętności pomocnicze).	Inventarseite %s freigeschaltet (Seiten: %d/4). Du wechselst sie mit den Reitern im Inventarfenster oder mit der Fertigkeit "Inventarseite wechseln" (Hilfsfertigkeiten).
 Ogniste Strzały załadowane do Hwachy: %u.	Feuerpfeile in die Hwacha geladen: %u.
+Ogr Maximus (BŚ)	Oger Maximus (WB)
+Only GM have access to this command	Nur GMs haben Zugriff auf diesen Befehl
 Osiagnieto limit zakupu tego przedmiotu.	Das Kauflimit für diesen Gegenstand wurde erreicht.
 Otrzymujesz %d Gaya.	Du erhältst %d Gaya.
 Otrzymujesz kartę Okey (%d/%d).	Du erhältst eine Okey-Karte (%d/%d).
+Otrzymujesz Sniezna Czarodziejska Rozdzke.	Du erhältst einen Schneeflocken-Zauberstab.
+Otrzymujesz Sniezna Komete.	Du erhältst einen Schneeflocken-Komet.
+Otrzymujesz Snieznego Bambi.	Du erhältst ein Schneeflocken-Bambi.
 Otrzymujesz zestaw kart Okey (masz %d).	Du erhältst ein Okey-Kartenset (du hast %d).
 Otworzyłeś Skarb Balathora - nagroda trafiła do twojego ekwipunku.	Du hast Balathors Schatz geöffnet - die Belohnung liegt in deinem Inventar.
 Parametry można przenieść tylko z bransolety, naszyjnika, kolczyków albo tarczy.	Werte lassen sich nur von Armband, Halskette, Ohrringen oder Schild übertragen.
 Parametry przeniesione na szatę aury.	Werte auf das Aura-Gewand übertragen.
 Parametry szaty aury usunięte - możesz przenieść nowe.	Werte des Aura-Gewands entfernt - du kannst neue übertragen.
+pet_set %s done (pet %u lv %u cl %u evo %u type %u)	pet_set %s erledigt (pet %u lv %u cl %u evo %u type %u)
+pet_set <level|clevel|evo|type|exp|iexp|cexp|life|age|skill slot id lv> <value> | info [name] (summoned pet)	pet_set <level|clevel|evo|type|exp|iexp|cexp|life|age|skill slot id lv> <value> | info [name] (beschworenes Haustier)
 Poczekaj 10 sekund po walce.	Warte nach dem Kampf 10 Sekunden.
 Poczekaj 3 sekundy przed kolejną zmianą.	Warte 3 Sekunden vor dem nächsten Wechsel.
 Poczekaj chwile przed kolejna zmiana opisu.	Warte einen Moment, bevor du die Beschreibung wieder änderst.
@@ -229,14 +426,22 @@ Poczekaj chwile przed kolejna zmiana stanu.	Warte einen Moment, bevor du den Sta
 Poczekaj chwile przed kolejnym zaproszeniem.	Warte einen Moment vor der nächsten Einladung.
 Podaj gracza.	Gib einen Spieler an.
 Podejdź do Seon-Hae.	Geh zu Seon-Hae.
+podwojny loot z bossow	doppelte Beute von Bossen
+podwojny loot z Metinow	doppelte Beute von Metinsteinen
 Pojawiło się Ogniste Jajo Smoka.	Ein Feuriges Drachenei ist erschienen.
 Pokonajcie wszystkie pobliskie potwory.	Besiegt alle Monster in der Nähe.
+Polifem (BŚ)	Polyphem (WB)
 Polimorfia działa tylko na wierzchowcach.	Die Polymorphie wirkt nur bei Reittieren.
 Polimorfia wierzchowca zakończona.	Reittier-Polymorphie beendet.
 Porazka! Efekt %s sie nie wlaczyl - kwiat zwiedl.	Misserfolg! Der Effekt %s wurde nicht aktiviert - die Blume ist verwelkt.
 Porazka! Nie udalo sie podniesc efektu %s do poziomu %d - kwiat zwiedl.	Misserfolg! Der Effekt %s konnte nicht auf Stufe %d erhöht werden - die Blume ist verwelkt.
 Porazka! Nie udalo sie zamienic efektu na %s - kwiat zwiedl, poprzedni efekt zostaje.	Misserfolg! Der Effekt konnte nicht in %s geändert werden - die Blume ist verwelkt, der vorherige Effekt bleibt.
+Poszukiwanie skarbow z Goblinem Skarbow - Bilety Skarbow w skrzyniach	Schatzsuche mit dem Schatzgoblin - Schatztickets in Truhen
+Potega madrosci - spytaj Uriela w pierwszej wiosce o bonus PD	Macht der Weisheit - frag Uriel im ersten Dorf nach einem EP-Bonus
 Potrzeba %lld ksiąg (w oknie: %lld).	Es werden %lld Bücher benötigt (im Fenster: %lld).
+Potrzebujesz %d dusz na Ołtarzu Krwi (masz %d).	Du brauchst %d Seelen auf dem Blutaltar (du hast %d).
+Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Du brauchst 15 Schneeflocken-Zauberstäbe.
+Potrzebujesz 250 000 Yang, aby zakręcić Ruletką Dusz.	Du brauchst 250.000 Yang, um das Seelenroulette zu drehen.
 Potężny Koń Wojskowy je tylko Czer. Żeń-szeń (premium).	Das Mächtige Militärpferd frisst nur Roten Ginseng (Premium).
 Poziom Czempiona: %d.	Champion-Level: %d.
 Połóż w oknie broń, zbroję albo hełm od 75. poziomu, ulepszony co najmniej do +7.	Leg eine Waffe, Rüstung oder einen Helm ab Level 75, mindestens auf +7 verbessert, ins Fenster.
@@ -254,35 +459,77 @@ Przy następnym ataku potrzeba będzie więcej obrażeń.	Beim nächsten Angriff
 Przycisk przywołania Enasira wymaga nowej wersji klienta - zaktualizuj grę.	Die Schaltfläche zum Rufen von Enasir erfordert eine neue Client-Version - aktualisiere das Spiel.
 Przywolana zyla zniknie po 15 minutach.	Die beschworene Erzader verschwindet nach 15 Minuten.
 Przywolany kamien Metin zniknie po 15 minutach, jesli go nie zniszczysz.	Der beschworene Metinstein verschwindet nach 15 Minuten, wenn du ihn nicht zerstörst.
+Pustynia Yongbi (południowa część)	Yongbi-Wüste (südlicher Teil)
+Pustynia Yongbi (południowo-wschodnia część)	Yongbi-Wüste (südöstlicher Teil)
+Pustynia Yongbi (północna część)	Yongbi-Wüste (nördlicher Teil)
+Pustynia Yongbi (zachodnia część)	Yongbi-Wüste (westlicher Teil)
+Pustynia Yongbi (środkowa część)	Yongbi-Wüste (mittlerer Teil)
+PvP - ochrona włączona do startu walki.	PvP - Schutz aktiv bis zum Kampfbeginn.
+PvP Fan "%s": %s - boty wchodza na arene!	PvP Fan "%s": %s - die Bots betreten die Arena!
+PvP Fan "%s": %s na arenie - czekaja na sygnal (/pvpfan gotowi %s)	PvP Fan "%s": %s in der Arena - warten auf das Signal (/pvpfan gotowi %s)
+PvP Fan "%s": walka za %d...	PvP Fan "%s": Kampf in %d...
 Pytanie wygasło - spróbuj zdjąć przedmiot jeszcze raz.	Die Frage ist abgelaufen - versuch noch einmal, den Gegenstand abzulegen.
 Ranking: sezon %u konczy sie teraz (podsumowanie za ok. 2 minuty).	Rangliste: Saison %u endet jetzt (Zusammenfassung in ca. 2 Minuten).
 Ranking: sezon %u, %s, posiadaczy tytulow: %u.	Rangliste: Saison %u, %s, Titelträger: %u.
+refused (already started?)	abgelehnt (bereits gestartet?)
 Rekawice: kolejny czas odnowienia tej umiejetnosci krotszy o 5 sek.	Handschuhe: Die nächste Abklingzeit dieser Fertigkeit ist 5 Sek. kürzer.
 Rekrutacja potworow jest wylaczona.	Die Monsterrekrutierung ist deaktiviert.
+Relikt debug: odnowienia wyzerowane.	Relikt-Debug: Abklingzeiten zurückgesetzt.
+Relikt debug: okienko %s puste.	Relikt-Debug: Slot %s leer.
+Relikt debug: okienko %s, %s (%u), flagi %ld, czas %ld / %ld s, działa: %s, tik: %s, walka: %d s	Relikt-Debug: Slot %s, %s (%u), Flags %ld, Zeit %ld / %ld s, aktiv: %s, Tick: %s, Kampf: %d s
+Relikt debug: PŻ %d / %d, PE %d / %d, wierzchowiec: %s	Relikt-Debug: TP %d / %d, MP %d / %d, Reittier: %s
+Relikt Duszy: %s +%d%s na %d sek.	Seelenrelikt: %s +%d%s für %d Sek.
 Relikt Duszy: nowy bonus - %s (%d).	Seelenrelikt: neuer Bonus - %s (%d).
+Remis w punktach: wygrywa drużyna z większymi obrażeniami. (Obrażenia: A: %d - B: %d)	Punktegleichstand: Es gewinnt das Team mit mehr Schaden. (Schaden: A: %d - B: %d)
+Remis. Twoje punkty się nie zmieniły.	Unentschieden. Deine Punkte haben sich nicht verändert.
 Riposty i dopalacza od stopnia M1 nie mozna cofnac.	Riposte und Booster ab Stufe M1 können nicht zurückgesetzt werden.
+rodzaje: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; flagi: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on	Arten: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; Flags: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on
+Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	Der Stab kann nicht in einem Dungeon oder auf einer Event-Karte benutzt werden.
 Rozwój udany. Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Entwicklung gelungen. Jetzt ist die Evolution des Gewands möglich (Aura-Gewand: Evolution).
 Rozwój udany: poziom %d.	Entwicklung gelungen: Stufe %d.
+Rozwój udany: zużyto %d run, poziom %d -> %d (zostało %d). Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Entwicklung erfolgreich: %d Runen verbraucht, Stufe %d -> %d (%d übrig). Jetzt ist die Evolution des Gewands möglich (Gewand der Aura: Evolution).
+Rozwój udany: zużyto %d run, poziom %d -> %d.	Entwicklung erfolgreich: %d Runen verbraucht, Stufe %d -> %d.
+Ruletkę Dusz można kręcić tylko przy Ołtarzu Krwi.	Das Seelenroulette kann nur am Blutaltar gedreht werden.
+Runy (%s) dla %d botow, razem %d.	Runen (%s) für %d Bots, insgesamt %d.
+Runy botow: %s	Bot-Runen: %s
 Ryba się zerwała z haczyka.	Der Fisch hat sich vom Haken gerissen.
+Rytual Krwi: event %s, misja dnia %u, efekt %s %d/%d, dusze na oltarzu %d, zuzyte %d, specjalna %d s	Blutritual: Event %s, Tagesmission %u, Effekt %s %d/%d, Seelen auf dem Altar %d, verbraucht %d, Spezial %d s
+Rytuał Krwi dobiegł końca. Zebrane dusze (%d) trafiły na Ołtarz Krwi.	Das Blutritual ist beendet. Die gesammelten Seelen (%d) sind auf den Blutaltar gewandert.
+Schwytałeś duszę (%d / %d).	Du hast eine Seele eingefangen (%d / %d).
 Seon-Hae nie ma ksiąg dla Twojej drogi.	Seon-Hae hat keine Bücher für deinen Weg.
+Seon-Hae: %s, czas %d min, trzymany przedmiot %d, wynik %d, szansa %d%%. /seonhae gm now	Seon-Hae: %s, Zeit %d Min., gehaltener Gegenstand %d, Ergebnis %d, Chance %d%%. /seonhae gm now
+Seon-Hae: czas ustawiony na zero.	Seon-Hae: Zeit auf null gesetzt.
+Serwer areny jest teraz wyłączony.	Der Arena-Server ist gerade ausgeschaltet.
+Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Weltboss-Saison %u beendet! Ranglistenbelohnungen (%d) warten im Weltboss-Fenster. Saison %u beginnt.
 Silniejszy efekt tego rodzaju już działa.	Ein stärkerer Effekt dieser Art ist bereits aktiv.
 Sklep jest zamkniety - otworz go ponownie zamiast przedluzac.	Der Laden ist geschlossen - öffne ihn erneut, statt ihn zu verlängern.
 Sklep ma juz maksymalny czas (%d dni).	Der Laden hat bereits die maximale Zeit (%d Tage).
 Sklep przedluzony o %u h (zostalo ok. %u h %u min).	Laden um %u h verlängert (noch ca. %u h %u Min.).
 Skupcie się na Zamrożonym Jaju Smoka, zanim zniknie (%d s).	Konzentriert euch auf das Gefrorene Drachenei, bevor es verschwindet (%d s).
+Sm. Strażnik Idall (BŚ)	Drachenwächter Idall (WB)
 Sortowac mozna raz na 3 sekundy.	Sortieren ist einmal alle 3 Sekunden möglich.
+Sprobuj ponownie za %d min.	Bitte versuche es in %d Minuten erneut.
 Statystyki Sung Ma ma tylko Czempion.	Sung-Ma-Statuswerte hat nur ein Champion.
+Stopien 2.	Stufe 2.
+Stopien 3.	Stufe 3.
+Stopien 4.	Stufe 4.
 Strona ekwipunku %s jest jeszcze zablokowana - odblokowuje ją kolejny przedmiot "Strona ekwipunku II".	Die Inventarseite %s ist noch gesperrt - sie schaltet ein weiterer Gegenstand "Inventarseite II" frei.
 Strona ekwipunku: %s.	Inventarseite: %s.
 Stronę ekwipunku można zmieniać raz na 5 sekund.	Die Inventarseite kann einmal alle 5 Sekunden gewechselt werden.
 Sukces! Efekt %s jest aktywny (poziom 1).	Erfolg! Der Effekt %s ist aktiv (Stufe 1).
 Sukces! Efekt %s wzrosl do poziomu %d.	Erfolg! Der Effekt %s ist auf Stufe %d gestiegen.
+Summon your horse to get access to horse inventory.	Rufe dein Pferd, um Zugriff auf das Pferdeinventar zu erhalten.
+Super Kamienie Metin - przy kazdym Metinie %d dodatkowe	Super-Metinsteine - an jedem Metinstein %d zusätzliche
 Switchbot zatrzymany. Brak przedmiotu Zaczaruj kostium.	Switchbot angehalten. Kein Gegenstand Kostüm verzaubern.
 Switchbot zatrzymany. Brak Zaczarowan Przedmiotu.	Switchbot angehalten. Keine Gegenstandsverzauberungen.
 Switchbot: nie udalo sie zmienic bonusow tego kostiumu.	Switchbot: Die Boni dieses Kostüms konnten nicht geändert werden.
 Switchbot: tego przedmiotu nie mozna zaczarowac (brak bonusow).	Switchbot: Dieser Gegenstand kann nicht verzaubert werden (keine Boni).
+Szansa podwyższona o %d%% (zużyto %d przedm.).	Chance um %d%% erhöht (%d Gegenst. verbraucht).
 Szansa podwyższona o %d%% (zużyto 1 przedmiot).	Chance um %d%% erhöht (1 Gegenstand verbraucht).
+szansy na drop	Dropchance
 Szarfa ma nowy wyglad (bonusy i pochlanianie bez zmian).	Die Schärpe hat ein neues Aussehen (Boni und Absorption unverändert).
+Szkatulka	Truhe
+Szkatulki Blasku Ksiezyca dropia z potworow i metinow	Mondlicht-Schatztruhen fallen bei Monstern und Metinsteinen
 Ta Anulacja działa tylko na wierzchowcach.	Diese Aufhebung wirkt nur bei Reittieren.
 Ta ksiega jest dla Czempionow: przeczytasz ja od 1. Poziomu Czempiona.	Dieses Buch ist für Champions: Du kannst es ab Champion-Level 1 lesen.
 Ta szarfa ma juz te nakladke.	Diese Schärpe hat dieses Overlay bereits.
@@ -299,9 +546,11 @@ Tego stosu nie da sie podzielic przy tej cenie - kup caly stos.	Dieser Stapel l�
 Teleport pod wejście kosztuje %lld Yang - nie masz tyle przy sobie.	Der Teleport zum Eingang kostet %lld Yang - so viel hast du nicht dabei.
 Teleport pod wejście: zapłacono %lld Yang.	Teleport zum Eingang: %lld Yang bezahlt.
 Ten certyfikat nie nadaje żadnego tytułu.	Dieses Zertifikat verleiht keinen Titel.
+Ten Cor Draconis jest z ItemShopu - nie można nim handlować.	Dieses Cor Draconis stammt aus dem ItemShop - es kann nicht gehandelt werden.
 Ten dopalacz nie jest dla twojej klasy i drogi umiejetnosci.	Dieser Booster ist nicht für deine Klasse und deinen Fertigkeitsweg.
 Ten efekt już działa i potrwa dłużej niż nowy.	Dieser Effekt ist bereits aktiv und hält länger als der neue.
 Ten element nie pasuje w tym miejscu.	Dieses Teil passt hier nicht.
+Ten eliksir byl pusty i zniknal.	Dieses Elixier war leer und ist verschwunden.
 Ten gracz nie zmiesci tylu Yang (limit 100 mld przy sobie).	Dieser Spieler kann nicht so viel Yang tragen (Limit 100 Mrd. bei sich).
 Ten loch jest dla poziomów %d - %d.	Dieser Dungeon ist für Level %d - %d.
 Ten Metin moze zranic tylko Szaman.	Diesen Metin kann nur ein Schamane verletzen.
@@ -316,46 +565,105 @@ Ten przedmiot nie pasuje do tej kategorii dodatkowego ekwipunku.	Dieser Gegensta
 Ten przedmiot nie zwiększa szansy wytwarzania.	Dieser Gegenstand erhöht die Herstellungschance nicht.
 Ten wygląd nie pasuje do tego przedmiotu.	Dieses Aussehen passt nicht zu diesem Gegenstand.
 Ten zwój sprzedaję tylko członkom gildii co najmniej na %d. poziomie.	Diese Schriftrolle verkaufe ich nur an Mitglieder von Gilden ab Stufe %d.
+The effect is already active.	Der Effekt ist bereits aktiv.
+The mission was unsuccessful.	Die Mission ist fehlgeschlagen.
+The person you are trying to revive is not human.	Die Person, die du wiederbeleben willst, ist kein Mensch.
+The war is already over.	Der Krieg ist bereits vorbei.
+There is no one to resuscitate.	Es gibt niemanden zum Wiederbeleben.
+There isn't enough space in your inventory.	Es ist nicht genug Platz in deinem Inventar.
+This action can only be done in the Zodiac Temple.	Diese Aktion ist nur im Zodiaktempel möglich.
+This effect is already activated.	Dieser Effekt ist bereits aktiviert.
+This item cannot be advanced this way.	Dieser Gegenstand kann auf diese Weise nicht aufgewertet werden.
+This item cannot be improved.	Dieser Gegenstand kann nicht verbessert werden.
+Time's up.	Die Zeit ist um.
 To nie jest bilet do tej przemiany.	Das ist nicht das Ticket für diese Verwandlung.
 To ziemia Sung Ma: bez Poziomu Czempiona nie zranisz tutejszych potworow.	Das ist Sung-Ma-Land: Ohne Champion-Level kannst du die Monster hier nicht verletzen.
 Transmutacja usunięta - przedmiot ma znowu swój wygląd.	Transmutation entfernt - der Gegenstand hat wieder sein eigenes Aussehen.
 Transmutacja zakończona.	Transmutation abgeschlossen.
 Transmutacji podlegają tylko bronie, zbroje, kostiumy i wizerunki broni.	Nur Waffen, Rüstungen, Kostüme und Waffen-Skins können transmutiert werden.
+Trwa event: %s do %s!	Laufendes Event: %s bis %s!
 Tu można włożyć tylko Lodową albo Ognistą Runę Aury.	Hier kann nur eine Eis- oder Feuer-Aurarune eingesetzt werden.
 Tu można włożyć tylko szatę aury.	Hier kann nur ein Aura-Gewand eingesetzt werden.
+Twoja drużyna przegrała. -%d pkt rankingu	Dein Team hat verloren. -%d Ranglistenpunkte
 Twoja gildia ma już otwartą Kryptę Balathora.	Deine Gilde hat bereits eine offene Krypta von Balathor.
 Twoja gildia nie ma otwartej Krypty Balathora.	Deine Gilde hat keine offene Krypta von Balathor.
+Twoja postać wyrusza w podróż na inny serwer. Następuje wylogowanie.	Dein Charakter reist auf einen anderen Server. Du wirst ausgeloggt.
 Twoja Precyzja ma juz najwyzszy poziom (P).	Deine Präzision hat bereits die höchste Stufe (P).
 Twój Poziom Czempiona jest za niski, aby użyć tego przedmiotu (wymagany: %ld).	Dein Champion-Level ist zu niedrig, um diesen Gegenstand zu benutzen (benötigt: %ld).
 Twój Poziom Czempiona jest za niski, aby założyć ten przedmiot (wymagany: %ld).	Dein Champion-Level ist zu niedrig, um diesen Gegenstand anzulegen (benötigt: %ld).
 Tytuły wymagają nowej wersji klienta - zaktualizuj grę.	Titel erfordern eine neue Client-Version - aktualisiere das Spiel.
 Tę księgę może przeczytać tylko lider gildii.	Dieses Buch kann nur der Gildenleiter lesen.
 Udało się odeprzeć lodowe zimno.	Die eisige Kälte wurde abgewehrt.
+Unfortunately you don't have enough space in your inventory.	Leider hast du nicht genug Platz im Inventar.
 Użycie: /kod MT2009-PLUS-XXXX	Benutzung: /kod MT2009-PLUS-XXXX
+Użycie: /tytul lista | /tytul <numer> | /tytul daj <gracz> <numer> [dni] | /tytul zabierz <gracz> <numer> | /tytul pokaz <gracz>	Verwendung: /tytul lista | /tytul <Nummer> | /tytul daj <Spieler> <Nummer> [Tage] | /tytul zabierz <Spieler> <Nummer> | /tytul pokaz <Spieler>
 W ekwipunku nie ma przedmiotów do dodatkowego ekwipunku.	Im Inventar sind keine Gegenstände für die zusätzliche Ausrüstung.
 W jednym handlu mozna dac najwyzej 10 mld Yang.	In einem Handel kann man höchstens 10 Mrd. Yang geben.
 W Piekielnej Wiezy Sunga Mahi dzialaja tylko mikstury wiezowe (W) od Handlarki.	In Sung Mahis Höllenturm wirken nur Turmtränke (W) von der Händlerin.
 W tych rekawicach nie ma wolnego miejsca na kamien.	In diesen Handschuhen ist kein freier Platz für einen Stein.
 W tym stosie nie ma juz tylu sztuk.	Dieser Stapel hat nicht mehr so viele Stück.
+Walka skończyła się, zanim dotarłeś.	Der Kampf war vorbei, bevor du angekommen bist.
 Wartosc sklepu i Twoje Yang przekroczylyby limit 100 mld Yang.	Der Ladenwert und dein Yang würden das Limit von 100 Mrd. Yang überschreiten.
+Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Die Bedingungen zur Verwandlung (Dungeon, Event-Karte, Monster-Level nicht passend, keine Monster in der Nähe) sind nicht erfüllt.
+Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za %u minut rozbijamy go razem.	Dämonenturm! Treffpunkt im Erdgeschoss des Turms am Metin der Härte - in %u Minuten zerschlagen wir ihn gemeinsam.
+Wlaczono kolejny eliksir: %s.	Nächstes Elixier aktiviert: %s.
+Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Gildenkrieg: %s (%s) gegen %s (%s)! Schlachtfeld: Kriegsarena, %d Minuten.
+Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Gildenkrieg: %s gegen die Bot-Gilde %s! Schlachtfeld: Kriegsarena, 30 Minuten.
+Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Gildenkrieg: %s tötet als Erste %d Feinde und besiegt %s (%d:%d)!
+Wojna gildii: %s wygrywa z %s (%d:%d) - 3 nagrody dnia juz ma, dostaje doswiadczenie gildii.	Gildenkrieg: %s besiegt %s (%d:%d) - sie hat bereits 3 Tagesbelohnungen, sie erhält Gildenerfahrung.
+Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Gildenkrieg: %s besiegt %s (%d:%d) - die Tagesbelohnung hat sie schon, sie erhält Gildenerfahrung.
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Gildenkrieg: %s besiegt %s (%d:%d) und erhält %d Mondscheinkästchen!
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje perly (10 bialych, 5 niebieskich, 5 krwawych)!	Gildenkrieg: %s besiegt %s (%d:%d) und erhält Perlen (10 weiße, 5 blaue, 5 Blutperlen)!
+Wojna gildii: %s wygrywa z %s (%d:%d)!	Gildenkrieg: %s besiegt %s (%d:%d)!
 Wygląd tego przedmiotu nie pasuje do Twojej klasy.	Das Aussehen dieses Gegenstands passt nicht zu deiner Klasse.
 Wygląd tego przedmiotu nie pasuje do Twojej płci.	Das Aussehen dieses Gegenstands passt nicht zu deinem Geschlecht.
+Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Tausch nicht möglich: 5 Stäbe innerhalb von 24 Stunden. Versuche es später.
 Wyprawa przerwana - Ukryty Balathor uciekł, ale zostawił swój skarb. Opuszczenie krypty za %s.	Expedition abgebrochen - der Verborgene Balathor ist geflohen, hat aber seinen Schatz zurückgelassen. Verlassen der Krypta in %s.
 Wyprawa przerwana. Opuszczenie krypty za %s.	Expedition abgebrochen. Verlassen der Krypta in %s.
 Wyspa Skarbow: %s (flaga %s).	Schatzinsel: %s (Flagge %s).
+Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Inseln auf diesem Kern: %u, Event %s, Generation %d, Insel %s.
+Wziac udzial moga tylko postaci od %d poziomu.	Teilnehmen können nur Charaktere ab Level %d.
+Wziac udzial moga tylko postaci od wymaganego poziomu.	Teilnehmen können nur Charaktere ab dem erforderlichen Level.
 Wędkarskie Puzzle wymagaj± nowej wersji klienta - zaktualizuj grę.	Das Angel-Puzzle erfordert eine neue Client-Version - aktualisiere das Spiel.
 Włóż bilet w okno transmutacji u Teowadena.	Leg das Ticket in Teowadens Transmutationsfenster.
 Włóż oba przedmioty.	Leg beide Gegenstände ein.
+yang z potworow	Yang von Monstern
+You are not able to use that item because you do not have the right gender.	Du kannst diesen Gegenstand nicht benutzen, weil du nicht das richtige Geschlecht hast.
+You can not resurrect someone who is alive.	Du kannst niemanden wiederbeleben, der noch lebt.
+You can not use this while you have an open window.	Du kannst das nicht benutzen, während ein Fenster geöffnet ist.
+You cannot change the upgrade of this item.	Du kannst die Verbesserungsstufe dieses Gegenstands nicht ändern.
+You cannot erect a building at this place.	Du kannst an diesem Ort kein Gebäude errichten.
+You cannot feed a dead Horse.	Du kannst kein totes Pferd füttern.
+You cannot read any more Riding Guides.	Du kannst keine weiteren Reitbücher lesen.
+You cannot read books while transformed.	Du kannst während einer Verwandlung keine Bücher lesen.
+You cannot trade this item.	Du kannst diesen Gegenstand nicht handeln.
+You cannot train this skill with a Book.	Du kannst diese Fertigkeit nicht mit einem Buch trainieren.
+You cannot train this skill.	Du kannst diese Fertigkeit nicht trainieren.
+You cannot use this in the duel arena.	Du kannst das nicht in der Duellarena benutzen.
+You do not have enough Yang to use this item.	Du hast nicht genug Yang, um diesen Gegenstand zu benutzen.
+You do not have enough Yang.	Du hast nicht genug Yang.
+You do not have the right material.	Du hast nicht das richtige Material.
+You don't have enough insignia.	Du hast nicht genug Insignien.
+You have fed the Horse.	Du hast das Pferd gefüttert.
+You haven't enough animasphere.	Du hast nicht genug Animasphären.
+You just missed the bonus level.	Du hast die Bonusstufe knapp verpasst.
+You need room for atleast 3 slot item to open the box.	Du brauchst Platz für mindestens 3 Felder, um die Truhe zu öffnen.
+Your guild does not have enough Yang to erect this building.	Deine Gilde hat nicht genug Yang, um dieses Gebäude zu errichten.
+Yut Nori: event %s, sezon %u (zamkniety %d), gry na tym rdzeniu %u, plansze %d, pnie %d, nagroda czeka %d	Yut Nori: Event %s, Saison %u (geschlossen %d), Spiele auf diesem Kern %u, Bretter %d, Stämme %d, wartende Belohnung %d
 Yut Nori: event sie nie odbywa.	Yut Nori: Das Event findet nicht statt.
 Yut Nori: event wlasnie sie zaczyna, sprobuj za chwile.	Yut Nori: Das Event beginnt gerade, versuch es gleich noch einmal.
 Yut Nori: pnie brzozy mozna dodac tylko w czasie eventu.	Yut Nori: Birkenstämme können nur während des Events hinzugefügt werden.
 Yut Nori: potrzebujesz %d x plansza do Yut Nori i %d yang.	Yut Nori: Du brauchst %d x Yut-Nori-Brett und %d Yang.
 Yut Nori: zwolnij miejsce w ekwipunku, aby odebrac nagrode.	Yut Nori: Mach Platz im Inventar, um die Belohnung abzuholen.
+Z lochu ani z prywatnej mapy nie można wejść na arenę.	Aus einem Dungeon oder einer privaten Karte kannst du die Arena nicht betreten.
 Za 10 sekund pojawi się Zamrożone Jajo Smoka - wtedy uderzcie w nie wspólnie.	In 10 Sekunden erscheint das Gefrorene Drachenei - dann schlagt gemeinsam darauf ein.
+Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Gleich beginnt ein Bot-Gildenkrieg: %s (%s) gegen %s (%s). Schlachtfeld: Kriegsarena.
 Za mało Yang (potrzeba %lld).	Zu wenig Yang (benötigt: %lld).
 Zabrano tytuł %s graczowi %s.	Titel %s wurde dem Spieler %s entzogen.
+Zaczarowanie żywiołu jest dostępne tylko dla broni +%d lub wyższej.	Die Elementverzauberung ist nur für Waffen ab +%d verfügbar.
 Zaczarowanie żywiołu nie powiodło się! Broń pozostała bez zmian.	Die Elementverzauberung ist fehlgeschlagen! Die Waffe blieb unverändert.
 Zaczarowanie żywiołu powiodło się! %s.	Die Elementverzauberung ist gelungen! %s.
+Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Schließe die anderen Fenster (Handel, Laden, Lager), bevor du tauschst.
 Zamknij inne okna (handel, sklep, magazyn).	Schließe andere Fenster (Handel, Laden, Lager).
 Zamknij inne okna (handel, sklep, magazyn, kostkę) i spróbuj jeszcze raz.	Schließe andere Fenster (Handel, Laden, Lager, Würfel) und versuch es noch einmal.
 Zamknij inne okna, aby posortowac dodatkowy ekwipunek.	Schließe andere Fenster, um die zusätzliche Ausrüstung zu sortieren.
@@ -367,9 +675,13 @@ Zaprosic do grupy mozna tylko gracza na tej samej mapie i tym samym kanale.	In e
 Zatrzymaj się, żeby ukryć albo pokazać kostium.	Bleib stehen, um das Kostüm aus- oder einzublenden.
 Zdejmij przedmiot i weĽ go do ekwipunku.	Nimm den Gegenstand ab und leg ihn ins Inventar.
 Zdejmij szatę i weź ją do ekwipunku.	Nimm das Gewand ab und leg es ins Inventar.
+Zebrałeś %d dusz - przeniesiono je na Ołtarz Krwi, efekt Ofiary Krwi wygasł. Dusze na ołtarzu: %d.	Du hast %d Seelen gesammelt - sie wurden auf den Blutaltar übertragen, der Effekt des Blutopfers ist abgelaufen. Seelen auf dem Altar: %d.
 Zestaw kostiumow niepelny - bonus zestawu zniknal.	Kostümset unvollständig - der Set-Bonus ist verschwunden.
 Zestaw kostiumow: +%ld PZ i +%ld wartosci ataku.	Kostümset: +%ld TP und +%ld Angriffswert.
 Ziemia Sung Ma wymaga: Sila %d, Witalnosc %d, Odpornosc %d, Inteligencja %d - przy brakach Twoja sila slabnie o polowe.	Sung-Ma-Land erfordert: Stärke %d, Vitalität %d, Widerstand %d, Intelligenz %d - bei Mängeln wird deine Kraft halbiert.
+Zjawa Żółt. Tygrysa (BŚ)	Gelber Tigergeist (WB)
+Zlap Krola	Fang den König
+Zmiana: /kolezyum_ayar <nazwa> <wartość>   np. /kolezyum_ayar boty_czekaj 10	Ändern: /kolezyum_ayar <Name> <Wert>   z. B. /kolezyum_ayar boty_czekaj 10
 Znasz juz inna riposte - mozna miec tylko jedna. Ta ksiega jej nie rozwija.	Du kennst bereits eine andere Riposte - man kann nur eine haben. Dieses Buch entwickelt sie nicht.
 Zniszczcie Masywną Lodową Ścianę, która chroni[ENTER]Zamrożone Jaja Smoka!	Zerstört die Massive Eiswand, die[ENTER]die Gefrorenen Dracheneier schützt!
 Zniszczono: %s.	Zerstört: %s.
@@ -380,313 +692,6 @@ Zresetowano dzienny limit (%s) postaci %s (offline): %s.	Tageslimit (%s) des Cha
 Zresetowano dzienny limit (%s) postaci %s%s: %s.	Tageslimit (%s) des Charakters %s%s zurückgesetzt: %s.
 Zrób miejsce w ekwipunku (potrzeba %d wolnych pól).	Mach Platz im Inventar (%d freie Felder nötig).
 Zrób miejsce w ekwipunku - przedmiot z magazynu stron ekwipunku czeka na wolne pole.	Mach Platz im Inventar - ein Gegenstand aus dem Lager der Inventarseiten wartet auf ein freies Feld.
+Zużyłeś już 4000 dusz - Specjalna Ruletka Dusz jest dostępna przez godzinę.	Du hast bereits 4000 Seelen verbraucht - das Spezielle Seelenroulette ist eine Stunde lang verfügbar.
 Zwój albo broń nie leży już w ekwipunku.	Die Schriftrolle oder die Waffe liegt nicht mehr im Inventar.
 Łączyć stosy można raz na 3 sekundy.	Stapel zusammenfügen ist einmal alle 3 Sekunden möglich.
-[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Gilde] Ab einem Champion-Level kannst du der Gilde keine Erfahrung spenden.
-Eliksir zostal wyczerpany i zniknal.	Das Elixier ist aufgebraucht und verschwunden.
-Ten eliksir byl pusty i zniknal.	Dieses Elixier war leer und ist verschwunden.
-# MT2009_PLUS_WORLDBOSS_TLUM_V1 (report #39): the world boss's and the bots' guild war notices, the bosses' names and the
-# areas they stand in (playerbot_worldboss.h, playerbot_guild_war.h; names as the client's lang/de/tm.tsv)
-Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Weltboss %s terrorisiert: %s (Kanal %d)! Besiegt ihn innerhalb von %d Min. - Belohnungen für die Schadensrangliste.
-%s wzywa swoich sluzacych!	%s ruft seine Diener!
-Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Weltboss %s ist entkommen! Der Schadenszähler wurde zurückgesetzt - niemand erhält eine Belohnung.
-Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Weltboss %s wurde besiegt! Belohnungen (%d Charaktere in der Rangliste) warten im Weltboss-Fenster - holt sie ab, bevor der nächste Boss erscheint.
-Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Weltboss-Saison %u beendet! Ranglistenbelohnungen (%d) warten im Weltboss-Fenster. Saison %u beginnt.
-Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Weltboss %s terrorisiert noch immer: %s (Kanal %d) - noch %d%% Leben, entkommt in %d Min.
-Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Gildenkrieg: %s tötet als Erste %d Feinde und besiegt %s (%d:%d)!
-Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Gildenkrieg: %s gegen die Bot-Gilde %s! Schlachtfeld: Kriegsarena, 30 Minuten.
-Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Gildenkrieg: %s (%s) gegen %s (%s)! Schlachtfeld: Kriegsarena, %d Minuten.
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Gildenkrieg: %s besiegt %s (%d:%d) und erhält %d Mondscheinkästchen!
-Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Gildenkrieg: %s besiegt %s (%d:%d) - die Tagesbelohnung hat sie schon, sie erhält Gildenerfahrung.
-Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Gleich beginnt ein Bot-Gildenkrieg: %s (%s) gegen %s (%s). Schlachtfeld: Kriegsarena.
-Azrael (BŚ)	Azrael (WB)
-Bagjanamu (BŚ)	Bagjanamu (WB)
-Ogr Maximus (BŚ)	Oger Maximus (WB)
-Polifem (BŚ)	Polyphem (WB)
-Sm. Strażnik Idall (BŚ)	Drachenwächter Idall (WB)
-Zjawa Żółt. Tygrysa (BŚ)	Gelber Tigergeist (WB)
-Dolina Seungryong (środkowa część)	Tal von Seungryong (mittlerer Teil)
-Dolina Seungryong (północno-zachodnia część)	Tal von Seungryong (nordwestlicher Teil)
-Dolina Seungryong (wschodnia część)	Tal von Seungryong (östlicher Teil)
-Pustynia Yongbi (środkowa część)	Yongbi-Wüste (mittlerer Teil)
-Pustynia Yongbi (południowo-wschodnia część)	Yongbi-Wüste (südöstlicher Teil)
-Pustynia Yongbi (północna część)	Yongbi-Wüste (nördlicher Teil)
-Pustynia Yongbi (zachodnia część)	Yongbi-Wüste (westlicher Teil)
-Pustynia Yongbi (południowa część)	Yongbi-Wüste (südlicher Teil)
-Doyyumhwan (północna część)	Doyyumhwan (nördlicher Teil)
-Doyyumhwan (zachodnia część)	Doyyumhwan (westlicher Teil)
-Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (südöstlicher Teil)
-Doyyumhwan (północno-wschodnia część)	Doyyumhwan (nordöstlicher Teil)
-Góra Sohan (północna część)	Berg Sohan (nördlicher Teil)
-Góra Sohan (południowo-zachodnia część)	Berg Sohan (südwestlicher Teil)
-Góra Sohan (południowo-wschodnia część)	Berg Sohan (südöstlicher Teil)
-Góra Sohan (środkowa część)	Berg Sohan (mittlerer Teil)
-[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Gilde] Erfahrung kann der Gilde nur bis einschließlich Stufe 119 gespendet werden (ab Stufe 120 nicht mehr).
-# MT2009_PLUS_TL_FIX_20261120_V1 - translations for the players' reports of 20 November 2026 (Discord "Translation issues")
-[Echa Mocy] efekt %d: +%d, zostalo %ld	[Echos der Macht] Effekt %d: +%d, übrig %ld
-closed (below Bohaterski)	geschlossen (unter Heldenhaft)
-no proto	kein Proto
-pet_set <level|clevel|evo|type|exp|iexp|cexp|life|age|skill slot id lv> <value> | info [name] (summoned pet)	pet_set <level|clevel|evo|type|exp|iexp|cexp|life|age|skill slot id lv> <value> | info [name] (beschworenes Haustier)
-pet_set %s done (pet %u lv %u cl %u evo %u type %u)	pet_set %s erledigt (pet %u lv %u cl %u evo %u type %u)
-Koloseum: nie ma takiego gracza na tym rdzeniu.	Kolosseum: Auf diesem Kern gibt es keinen solchen Spieler.
-Koloseum: testowi rywale usunięci.	Kolosseum: Testgegner entfernt.
-Koloseum: do kolejki %dv%d dodano %d testowych rywali (%s). Teraz szukaj walki w tym samym trybie.	Kolosseum: Warteschlange %dv%d - %d Testgegner hinzugefügt (%s). Suche jetzt einen Kampf im selben Modus.
-Koloseum: nie jesteś na arenie w trakcie walki.	Kolosseum: Du bist nicht während eines Kampfes in der Arena.
-Koloseum: w drużynie przeciwnej nie stoi żaden testowy rywal.	Kolosseum: Im gegnerischen Team steht kein Testgegner.
-Zmiana: /kolezyum_ayar <nazwa> <wartość>   np. /kolezyum_ayar boty_czekaj 10	Ändern: /kolezyum_ayar <Name> <Wert>   z. B. /kolezyum_ayar boty_czekaj 10
-<Koloseum> Ostatnie %d dni - najczęściej ten sam rywal (zwycięzca -> przegrany: wygrane):	<Kolosseum> Letzte %d Tage - am häufigsten derselbe Gegner (Sieger -> Verlierer: Siege):
-<Koloseum> Ostatnie %d dni - gildie, które najczęściej walczyły (walki punktowane):	<Kolosseum> Letzte %d Tage - Gilden, die am häufigsten gekämpft haben (gewertete Kämpfe):
-, wyszedł	, ist gegangen
-Rozwój udany: zużyto %d run, poziom %d -> %d (zostało %d). Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Entwicklung erfolgreich: %d Runen verbraucht, Stufe %d -> %d (%d übrig). Jetzt ist die Evolution des Gewands möglich (Gewand der Aura: Evolution).
-Rozwój udany: zużyto %d run, poziom %d -> %d.	Entwicklung erfolgreich: %d Runen verbraucht, Stufe %d -> %d.
-[Buffi] %s - włączone.	[Buffi] %s - aktiviert.
-[Buffi] %s - wyłączone: Buffi nie będzie rzucać tego wzmocnienia.	[Buffi] %s - deaktiviert: Buffi wirkt diese Verstärkung nicht mehr.
-You cannot read books while transformed.	Du kannst während einer Verwandlung keine Bücher lesen.
-You cannot use this in the duel arena.	Du kannst das nicht in der Duellarena benutzen.
-Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby (nur Bot-Pause); ohne Dungeon oder all - alle.
-Nieznany loch "%s". Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby albo all.	Unbekannter Dungeon "%s". Dungeons: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, meley, swiatynia, katakumby oder all.
-Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Inseln auf diesem Kern: %u, Event %s, Generation %d, Insel %s.
-[Gildia] Ta dzialka ma juz wlasciciela. Nic nie zostalo pobrane ze skarbca.	[Gilde] Dieses Grundstück hat bereits einen Besitzer. Aus der Schatzkammer wurde nichts abgebucht.
-[Gildia] Twoja gildia ma juz ziemie gildii (jedna na gildie). Nic nie zostalo pobrane ze skarbca.	[Gilde] Deine Gilde hat bereits ein Gildenland (eins pro Gilde). Aus der Schatzkammer wurde nichts abgebucht.
-[Gildia] W skarbcu gildii brakuje Yang (potrzeba %lld). Nic nie zostalo pobrane.	[Gilde] In der Gildenschatzkammer fehlt Yang (benötigt: %lld). Es wurde nichts abgebucht.
-[Gildia] Zakup ziemi nie powiodl sie (kod %u). Nic nie zostalo pobrane ze skarbca.	[Gilde] Der Landkauf ist fehlgeschlagen (Code %u). Aus der Schatzkammer wurde nichts abgebucht.
-[Wojna] Nagroda za wygrana wojne: %d x %s (twoje zabojstwa: %d).	[Krieg] Belohnung für den gewonnenen Krieg: %d x %s (deine Kills: %d).
-[Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta (takze +), Kamien Runiczny, Flaga Jubileuszowa.	[Gilde] Bots sammeln nur Baumaterial: Baumstamm, Kohlestein, Sperrholz (auch +), Runenstein, Jubiläumsflagge.
-[Najemnicy] %s	[Söldner] %s
-Runy botow: %s	Bot-Runen: %s
-rodzaje: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; flagi: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on	Arten: pasy bron zbroja pozostale akcesoria ksiegi zestbron zesthelm zestzbroja rekawice zwierzaki; Flags: m2_bot_runes_off, m2_bot_rune_exchange_on, m2_bot_rune_rewards_on
-Nie ma tu zarzadzanego bota %s.	Hier gibt es keinen verwalteten Bot %s.
-Bot %s dostal %d run (%s).	Bot %s hat %d Runen erhalten (%s).
-Runy (%s) dla %d botow, razem %d.	Runen (%s) für %d Bots, insgesamt %d.
-refused (already started?)	abgelehnt (bereits gestartet?)
-Użycie: /tytul lista | /tytul <numer> | /tytul daj <gracz> <numer> [dni] | /tytul zabierz <gracz> <numer> | /tytul pokaz <gracz>	Verwendung: /tytul lista | /tytul <Nummer> | /tytul daj <Spieler> <Nummer> [Tage] | /tytul zabierz <Spieler> <Nummer> | /tytul pokaz <Spieler>
-Kod zrealizowany: +%u SM.	Code eingelöst: +%u Drachenmünzen.
-You don't have enough insignia.	Du hast nicht genug Insignien.
-Unfortunately you don't have enough space in your inventory.	Leider hast du nicht genug Platz im Inventar.
-Defeat all monsters.	Besiege alle Monster.
-Defeat the Zodiac boss without dying.	Besiege den Zodiak-Boss, ohne zu sterben.
-Destroy a Metin stone. If you are successful, you'll receive a bonus buff.	Zerstöre einen Metinstein. Wenn du Erfolg hast, erhältst du einen Bonus-Buff.
-Destroy all Metin stones.	Zerstöre alle Metinsteine.
-Defeat the Zodiac boss.	Besiege den Zodiak-Boss.
-Defeat all monsters without dying.	Besiege alle Monster, ohne zu sterben.
-Destroy Metin stones.	Zerstöre Metinsteine.
-Bonus level: Destroy Metin stones.	Bonusstufe: Zerstöre Metinsteine.
-Defeat monsters.	Besiege Monster.
-Defeat all Zodiac bosses.	Besiege alle Zodiak-Bosse.
-Bonus level: Destroy a Metin stone.	Bonusstufe: Zerstöre einen Metinstein.
-Bonus level: You have 5 minutes to trade with the merchant and stock up on supplies.	Bonusstufe: Du hast 5 Minuten, um mit dem Händler zu handeln und Vorräte aufzufüllen.
-The mission was unsuccessful.	Die Mission ist fehlgeschlagen.
-You just missed the bonus level.	Du hast die Bonusstufe knapp verpasst.
-Time's up.	Die Zeit ist um.
-Missing data. Please, contact an administrator.	Fehlende Daten. Bitte kontaktiere einen Administrator.
-There is no one to resuscitate.	Es gibt niemanden zum Wiederbeleben.
-The person you are trying to revive is not human.	Die Person, die du wiederbeleben willst, ist kein Mensch.
-You can not resurrect someone who is alive.	Du kannst niemanden wiederbeleben, der noch lebt.
-This action can only be done in the Zodiac Temple.	Diese Aktion ist nur im Zodiaktempel möglich.
-List of the available colors:	Liste der verfügbaren Farben:
-Only GM have access to this command	Nur GMs haben Zugriff auf diesen Befehl
-You haven't enough animasphere.	Du hast nicht genug Animasphären.
-[224]Mission complete. As soon as the group leader hits the button, you will be teleported directly to level %u.	[224]Mission abgeschlossen. Sobald der Gruppenleiter den Knopf drückt, wirst du direkt auf Stufe %u teleportiert.
-Rytual Krwi: event %s, misja dnia %u, efekt %s %d/%d, dusze na oltarzu %d, zuzyte %d, specjalna %d s	Blutritual: Event %s, Tagesmission %u, Effekt %s %d/%d, Seelen auf dem Altar %d, verbraucht %d, Spezial %d s
-Twoja postać wyrusza w podróż na inny serwer. Następuje wylogowanie.	Dein Charakter reist auf einen anderen Server. Du wirst ausgeloggt.
-Czę¶ć przedmiotów z transferu czeka na miejsce w ekwipunku (%d). Zwolnij miejsce i zaloguj się ponownie.	Ein Teil der Gegenstände aus dem Transfer wartet auf Platz im Inventar (%d). Schaffe Platz und logge dich erneut ein.
-Brak wolnego miejsca w ekwipunku - eliksir ze stosu potrzebuje osobnego pola, nie zostal wlaczony.	Kein freier Platz im Inventar - ein Elixier aus dem Stapel braucht ein eigenes Feld, es wurde nicht aktiviert.
-Kolejny eliksir nie zostal wlaczony - brak wolnego miejsca w ekwipunku na sztuke ze stosu.	Das nächste Elixier wurde nicht aktiviert - kein freier Platz im Inventar für ein Stück aus dem Stapel.
-Wlaczono kolejny eliksir: %s.	Nächstes Elixier aktiviert: %s.
-You cannot trade this item.	Du kannst diesen Gegenstand nicht handeln.
-Szansa podwyższona o %d%% (zużyto %d przedm.).	Chance um %d%% erhöht (%d Gegenst. verbraucht).
-This item cannot be improved.	Dieser Gegenstand kann nicht verbessert werden.
-There isn't enough space in your inventory.	Es ist nicht genug Platz in deinem Inventar.
-This item cannot be advanced this way.	Dieser Gegenstand kann auf diese Weise nicht aufgewertet werden.
-Event %s: nie udalo sie zapisac %s	Event %s: %s konnte nicht gespeichert werden
-Event %s zatrzymany (linie "Aktywuj teraz"; harmonogram tygodniowy zostaje). Rdzenie odczytaja w 5 s.	Event %s gestoppt (Zeilen "Jetzt aktivieren"; der Wochenplan bleibt). Die Kerne lesen es in 5 s ein.
-Event %s wlaczony na %d min (wartosc %d). Rdzenie odczytaja w 5 s.	Event %s für %d Min. aktiviert (Wert %d). Die Kerne lesen es in 5 s ein.
-#%u item not exist by that vnum(%s).	#%u Gegenstand mit dieser vnum existiert nicht (%s).
-Not enough inventory space.	Nicht genug Platz im Inventar.
-You do not have enough Yang to use this item.	Du hast nicht genug Yang, um diesen Gegenstand zu benutzen.
-This effect is already activated.	Dieser Effekt ist bereits aktiviert.
-The effect is already active.	Der Effekt ist bereits aktiv.
-Your guild does not have enough Yang to erect this building.	Deine Gilde hat nicht genug Yang, um dieses Gebäude zu errichten.
-Summon your horse to get access to horse inventory.	Rufe dein Pferd, um Zugriff auf das Pferdeinventar zu erhalten.
-You cannot erect a building at this place.	Du kannst an diesem Ort kein Gebäude errichten.
-You do not have the right material.	Du hast nicht das richtige Material.
-Failed to craft.	Herstellung fehlgeschlagen.
-[Gildia] Ten budynek mozna postawic tylko na ziemi gildii w Dongan.	[Gilde] Dieses Gebäude kann nur auf Gildenland in Dongan errichtet werden.
-Musisz najpierw zdobyć Licencję na Rękawice (misje od Strażnika z Yohara w Opuszczonej Twierdzy).	Du musst zuerst die Handschuhlizenz erhalten (Missionen vom Wächter aus Yohara in der Verlassenen Festung).
-The war is already over.	Der Krieg ist bereits vorbei.
-You cannot feed a dead Horse.	Du kannst kein totes Pferd füttern.
-You have fed the Horse.	Du hast das Pferd gefüttert.
-You cannot change the upgrade of this item.	Du kannst die Verbesserungsstufe dieses Gegenstands nicht ändern.
-You cannot read any more Riding Guides.	Du kannst keine weiteren Reitbücher lesen.
-You cannot train this skill.	Du kannst diese Fertigkeit nicht trainieren.
-Item price edited successfully.	Gegenstandspreis erfolgreich geändert.
-You do not have enough Yang.	Du hast nicht genug Yang.
-You cannot train this skill with a Book.	Du kannst diese Fertigkeit nicht mit einem Buch trainieren.
-You are not able to use that item because you do not have the right gender.	Du kannst diesen Gegenstand nicht benutzen, weil du nicht das richtige Geschlecht hast.
-Before you open the Cor Draconis, you have to complete the Dragon Stone quest and activate the Dragon Stone Alchemy.	Bevor du das Cor Draconis öffnest, musst du die Drachenstein-Quest abschließen und die Drachenstein-Alchemie aktivieren.
-You need room for atleast 3 slot item to open the box.	Du brauchst Platz für mindestens 3 Felder, um die Truhe zu öffnen.
-You can not use this while you have an open window.	Du kannst das nicht benutzen, während ein Fenster geöffnet ist.
-Miesięczny reset Ech Mocy: Echo ładowane w panelu przepadło.	Monatlicher Reset der Echos der Macht: Das im Panel geladene Echo ist verloren.
-Echa Mocy: pokonane potwory %d/%d - odbierz nagrodę w misji Echa Mocy (okno misji) albo u Ah-Yu.	Echos der Macht: besiegte Monster %d/%d - hol deine Belohnung in der Mission Echos der Macht (Missionsfenster) oder bei Ah-Yu ab.
-Echa Mocy: pokonane potwory %d/%d.	Echos der Macht: besiegte Monster %d/%d.
-%s - efekt wyczerpany.	%s - Effekt aufgebraucht.
-%s - efekt aktywny.	%s - Effekt aktiv.
-Gratulacje! Twoja drużyna wygrała. +%d PA | +%d pkt dziennych | +%d pkt tygodniowych	Glückwunsch! Dein Team hat gewonnen. +%d AP | +%d Tagespunkte | +%d Wochenpunkte
-Gratulacje! Twoja drużyna wygrała. +%d pkt rankingu | +%d pkt dziennych | +%d pkt tygodniowych	Glückwunsch! Dein Team hat gewonnen. +%d Ranglistenpunkte | +%d Tagespunkte | +%d Wochenpunkte
-Twoja drużyna przegrała. -%d pkt rankingu	Dein Team hat verloren. -%d Ranglistenpunkte
-Remis. Twoje punkty się nie zmieniły.	Unentschieden. Deine Punkte haben sich nicht verändert.
-Niedostępne podczas pobytu na arenie.	Nicht verfügbar, während du in der Arena bist.
-<Koloseum> Nagrody i sklep PA są wyłączone - Koloseum to walka dla zabawy.	<Kolosseum> Belohnungen und der AP-Shop sind deaktiviert - im Kolosseum kämpft man zum Spaß.
-<Koloseum> Nie było cię we wczorajszym dziennym Top 5, nie masz nagrody do odebrania.	<Kolosseum> Du warst gestern nicht in den täglichen Top 5, du hast keine Belohnung abzuholen.
-<Koloseum> Nie było cię w tygodniowym Top 5 zeszłego tygodnia, nie masz nagrody do odebrania.	<Kolosseum> Du warst letzte Woche nicht in den wöchentlichen Top 5, du hast keine Belohnung abzuholen.
-<Koloseum> To miejsce nie ma nagrody.	<Kolosseum> Für diesen Platz gibt es keine Belohnung.
-<Koloseum> Aby odebrać nagrodę, potrzebujesz %d wolnych miejsc w ekwipunku.	<Kolosseum> Um die Belohnung abzuholen, brauchst du %d freie Inventarplätze.
-<Koloseum> Ta nagroda została już odebrana.	<Kolosseum> Diese Belohnung wurde bereits abgeholt.
-<Koloseum> Otrzymujesz nagrodę %s Top 5 (%d. miejsce).	<Kolosseum> Du erhältst die Top-5-Belohnung %s (%d. Platz).
-<Koloseum> Ten towar nie jest już sprzedawany.	<Kolosseum> Diese Ware wird nicht mehr verkauft.
-<Koloseum> Tego towaru nie można kupić.	<Kolosseum> Diese Ware kann nicht gekauft werden.
-<Koloseum> Potrzebujesz %d wolnych miejsc w ekwipunku.	<Kolosseum> Du brauchst %d freie Inventarplätze.
-<Koloseum> Masz za mało PA (potrzeba %u PA).	<Kolosseum> Du hast zu wenig AP (benötigt: %u AP).
-<Koloseum> Kupiono: %s x%u (%u PA).	<Kolosseum> Gekauft: %s x%u (%u AP).
-<Koloseum> Kupiono: %s (%u PA).	<Kolosseum> Gekauft: %s (%u AP).
-Walka skończyła się, zanim dotarłeś.	Der Kampf war vorbei, bevor du angekommen bist.
-PvP - ochrona włączona do startu walki.	PvP - Schutz aktiv bis zum Kampfbeginn.
-Mikstury są wyłączone.	Tränke sind deaktiviert.
-<Koloseum> Ustawienia (tabela kolezyum_ustawienia):	<Kolosseum> Einstellungen (Tabelle kolezyum_ustawienia):
-<Koloseum> Nie ma takiego ustawienia albo zła wartość.	<Kolosseum> Diese Einstellung gibt es nicht oder der Wert ist falsch.
-<Koloseum> %s = %d ustawione; działa od razu na wszystkich rdzeniach.	<Kolosseum> %s = %d gesetzt; gilt sofort auf allen Kernen.
-Na arenie nie można tego zrobić.	Das kannst du in der Arena nicht tun.
-Już jesteś na arenie.	Du bist bereits in der Arena.
-Z lochu ani z prywatnej mapy nie można wejść na arenę.	Aus einem Dungeon oder einer privaten Karte kannst du die Arena nicht betreten.
-Nie możesz teraz przejść na arenę: zamknij okno handlu, sklepu lub magazynu i chwilę zaczekaj.	Du kannst jetzt nicht in die Arena wechseln: Schließe das Handels-, Shop- oder Lagerfenster und warte einen Moment.
-Serwer areny jest teraz wyłączony.	Der Arena-Server ist gerade ausgeschaltet.
-Nie udało się przygotować postaci areny.	Der Arena-Charakter konnte nicht vorbereitet werden.
-Na arenie nie ma odrodzenia: wstaniesz, gdy zacznie się nowa runda.	In der Arena gibt es keine Wiederbelebung: Du stehst auf, wenn eine neue Runde beginnt.
-Kanał, na którym stoi twoja postać, jest teraz wyłączony.	Der Kanal, auf dem dein Charakter steht, ist gerade ausgeschaltet.
-%s jest na innym rdzeniu (kanał %u), a kolejka player.web_admin_queue nie przyjęła zlecenia.	%s ist auf einem anderen Kern (Kanal %u), und die Warteschlange player.web_admin_queue hat den Auftrag nicht angenommen.
-%s jest na kanale %u - reset (%s) zlecony; wykona się tam w ciągu kilku sekund.	%s ist auf Kanal %u - Reset (%s) beauftragt; er wird dort innerhalb weniger Sekunden ausgeführt.
-%s: %s nie ma dziennego limitu (odpoczynek jest tylko botom w grze).	%s: %s hat kein Tageslimit (Ruhepausen gelten nur für Bots im Spiel).
-%s (offline): zapis do player.quest się nie udał.	%s (offline): Speichern in player.quest ist fehlgeschlagen.
-Brak miejsca w ekwipunku.	Kein Platz im Inventar.
-%s: %s, koniec za %ld min, nagrody jeszcze %ld min, wartosc %d, flaga %s = %d	%s: %s, Ende in %ld Min., Belohnungen noch %ld Min., Wert %d, Flag %s = %d
-Klienci z lista eventow na tym rdzeniu: %u, lider: %s.	Clients mit Eventliste auf diesem Kern: %u, Leiter: %s.
-karty: konto %u, poziom %d, cele %u/%u/%u, zabite %d, potwory %d, zestawy zalozone %d	Karten: Konto %u, Level %d, Ziele %u/%u/%u, getötet %d, Monster %d, angelegte Sets %d
-Relikt debug: odnowienia wyzerowane.	Relikt-Debug: Abklingzeiten zurückgesetzt.
-Relikt debug: okienko %s puste.	Relikt-Debug: Slot %s leer.
-Relikt debug: okienko %s, %s (%u), flagi %ld, czas %ld / %ld s, działa: %s, tik: %s, walka: %d s	Relikt-Debug: Slot %s, %s (%u), Flags %ld, Zeit %ld / %ld s, aktiv: %s, Tick: %s, Kampf: %d s
-Relikt debug: PŻ %d / %d, PE %d / %d, wierzchowiec: %s	Relikt-Debug: TP %d / %d, MP %d / %d, Reittier: %s
-Seon-Hae: czas ustawiony na zero.	Seon-Hae: Zeit auf null gesetzt.
-%s: tytułów %u, założony %u	%s: Titel %u, angelegt %u
-Kolo Losu: dane wczytane ponownie (%u kol, %u przedmiotow), aktywne kolo %d.	Schicksalsrad: Daten neu geladen (%u Räder, %u Gegenstände), aktives Rad %d.
-Yut Nori: event %s, sezon %u (zamkniety %d), gry na tym rdzeniu %u, plansze %d, pnie %d, nagroda czeka %d	Yut Nori: Event %s, Saison %u (geschlossen %d), Spiele auf diesem Kern %u, Bretter %d, Stämme %d, wartende Belohnung %d
-Enasir: Magazyn %s, Sklep %s, przywołany: %s, tu wolno: %s.	Enasir: Lager %s, Shop %s, herbeigerufen: %s, hier erlaubt: %s.
-Enasir: usługi zabrane.	Enasir: Dienste entzogen.
-Rytuał Krwi dobiegł końca. Zebrane dusze (%d) trafiły na Ołtarz Krwi.	Das Blutritual ist beendet. Die gesammelten Seelen (%d) sind auf den Blutaltar gewandert.
-Zebrałeś %d dusz - przeniesiono je na Ołtarz Krwi, efekt Ofiary Krwi wygasł. Dusze na ołtarzu: %d.	Du hast %d Seelen gesammelt - sie wurden auf den Blutaltar übertragen, der Effekt des Blutopfers ist abgelaufen. Seelen auf dem Altar: %d.
-Zużyłeś już 4000 dusz - Specjalna Ruletka Dusz jest dostępna przez godzinę.	Du hast bereits 4000 Seelen verbraucht - das Spezielle Seelenroulette ist eine Stunde lang verfügbar.
-Ruletkę Dusz można kręcić tylko przy Ołtarzu Krwi.	Das Seelenroulette kann nur am Blutaltar gedreht werden.
-Koło jeszcze się kręci.	Das Rad dreht sich noch.
-Potrzebujesz %d dusz na Ołtarzu Krwi (masz %d).	Du brauchst %d Seelen auf dem Blutaltar (du hast %d).
-Potrzebujesz 250 000 Yang, aby zakręcić Ruletką Dusz.	Du brauchst 250.000 Yang, um das Seelenroulette zu drehen.
-Schwytałeś duszę (%d / %d).	Du hast eine Seele eingefangen (%d / %d).
-Ten Cor Draconis jest z ItemShopu - nie można nim handlować.	Dieses Cor Draconis stammt aus dem ItemShop - es kann nicht gehandelt werden.
-Drop wiki: %u przedmiotów, %u potworów.	Drop-Wiki: %u Gegenstände, %u Monster.
-Wojna gildii: %s wygrywa z %s (%d:%d)!	Gildenkrieg: %s besiegt %s (%d:%d)!
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje perly (10 bialych, 5 niebieskich, 5 krwawych)!	Gildenkrieg: %s besiegt %s (%d:%d) und erhält Perlen (10 weiße, 5 blaue, 5 Blutperlen)!
-Wojna gildii: %s wygrywa z %s (%d:%d) - 3 nagrody dnia juz ma, dostaje doswiadczenie gildii.	Gildenkrieg: %s besiegt %s (%d:%d) - sie hat bereits 3 Tagesbelohnungen, sie erhält Gildenerfahrung.
-[Wojna] Gildia botow %s przyjmuje wyzwanie! Pole bitwy: arena wojen, kanal 1 - wejdzcie przyciskiem na tablicy wojny. Boty buffuja sie %u s przy swoim obozie i ruszaja na srodek.	[Krieg] Die Bot-Gilde %s nimmt die Herausforderung an! Schlachtfeld: Kriegsarena, Kanal 1 - betretet sie über den Button an der Kriegstafel. Die Bots buffen sich %u s in ihrem Lager und ziehen dann zur Mitte.
-Druzyna %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gruppe %s (%s) hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
-Gildia %s (%s) pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gilde %s (%s) hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
-Gildia %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gilde %s hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
-Druzyna gracza %s pokonala Umarlego Rozpruwacza na dziewiatym pietrze Wiezy Demonow!	Die Gruppe von %s hat den Sensenmann in der neunten Etage des Dämonenturms besiegt!
-Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za %u minut rozbijamy go razem.	Dämonenturm! Treffpunkt im Erdgeschoss des Turms am Metin der Härte - in %u Minuten zerschlagen wir ihn gemeinsam.
-Gildia %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Die Gilde %s (%s) bricht zum Dämonenturm auf: Treffpunkt im Erdgeschoss des Turms, Start in %u Minuten. Wer im Erdgeschoss steht, geht mit hinein.
-Druzyna %s (%s) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za %u minut. Kto stoi na parterze, wchodzi razem z nimi.	Die Gruppe %s (%s) bricht zum Dämonenturm auf: Treffpunkt im Erdgeschoss des Turms, Start in %u Minuten. Wer im Erdgeschoss steht, geht mit hinein.
-[Ranking] Sezon %u zakończony. Rozpoczyna się sezon %u!	[Rangliste] Saison %u ist beendet. Saison %u beginnt!
-[Ranking] Sezon %u zakończony! Najlepsi: %s. Tytuły i bonusy na sezon %u - okno Rankingu.	[Rangliste] Saison %u ist beendet! Die Besten: %s. Titel und Boni für Saison %u - Ranglistenfenster.
-Remis w punktach: wygrywa drużyna z większymi obrażeniami. (Obrażenia: A: %d - B: %d)	Punktegleichstand: Es gewinnt das Team mit mehr Schaden. (Schaden: A: %d - B: %d)
-Koniec areny! Za %d sekund wrócisz na swoje miejsce.	Die Arena ist vorbei! In %d Sekunden kehrst du an deinen Platz zurück.
-Brakowało graczy: do walki dołączyły boty (%d).	Es fehlten Spieler: Bots sind dem Kampf beigetreten (%d).
-Automatyczne mikstury: czerwone i niebieskie piją się same. Wyłączają się na ostatnie %d sekund.	Automatische Tränke: Rote und blaue Tränke werden von selbst getrunken. Sie schalten sich für die letzten %d Sekunden ab.
-Gildia %s kupila ziemie w Dongan (dzialka %u). Ze skarbca gildii zaplacono %lld Yang.	Die Gilde %s hat Land in Dongan gekauft (Grundstück %u). Aus der Gildenkasse wurden %lld Yang bezahlt.
-Gildia %s kupila ziemie w Dongan.	Die Gilde %s hat Land in Dongan gekauft.
-Druzyna %s (%s) pokonala Azraela w Katakumbach Diabla!	Die Gruppe %s (%s) hat Azrael in der Teufelskatakombe besiegt!
-Druzyna %s (%s) zbiera sie przy Strazniku Katakumb w Swiatyni Hwang - rusza na Azraela.	Die Gruppe %s (%s) sammelt sich beim Wächter der Katakomben im Hwang-Tempel - auf zu Azrael.
-Zaczarowanie żywiołu jest dostępne tylko dla broni +%d lub wyższej.	Die Elementverzauberung ist nur für Waffen ab +%d verfügbar.
-Relikt Duszy: %s +%d%s na %d sek.	Seelenrelikt: %s +%d%s für %d Sek.
-PvP Fan "%s": %s - boty wchodza na arene!	PvP Fan "%s": %s - die Bots betreten die Arena!
-PvP Fan "%s": %s na arenie - czekaja na sygnal (/pvpfan gotowi %s)	PvP Fan "%s": %s in der Arena - warten auf das Signal (/pvpfan gotowi %s)
-PvP Fan "%s": walka za %d...	PvP Fan "%s": Kampf in %d...
-Boty z krolestwa %s pokonaly: %s (%u min).	Bots aus dem Reich %s haben besiegt: %s (%u Min.).
-[Legenda] %s z krolestwa %s zostaje Chodzaca Legenda!	[Legende] %s aus dem Reich %s wird zur Wandelnden Legende!
-[Legenda] %s traci tytul Czempiona Krolestwa %s - gildia %s prowadzi w rankingu krolestwa.	[Legende] %s verliert den Titel Champion des Reiches %s - die Gilde %s führt die Reichsrangliste an.
-[Legenda] %s zostaje Czempionem Krolestwa %s - jego gildia %s prowadzi w rankingu krolestwa!	[Legende] %s wird Champion des Reiches %s - seine Gilde %s führt die Reichsrangliste an!
-[Legenda] Gildia Czempiona %s, %s, wygrywa wojne z %s!	[Legende] Die Gilde des Champions %s, %s, gewinnt den Krieg gegen %s!
-[Legenda] Gildia Chodzacej Legendy %s, %s, wygrywa wojne z %s.	[Legende] Die Gilde der Wandelnden Legende %s, %s, gewinnt den Krieg gegen %s.
-Ekipa z %s melduje sie w %s. Kto pierwszy do odstrzalu?	Die Truppe aus %s meldet sich in %s. Wer ist als Erster dran?
-Gildia %s melduje sie w %s. Kto pierwszy do odstrzalu?	Die Gilde %s meldet sich in %s. Wer ist als Erster dran?
-Lider %s oglasza zrzutke na gildie: %s yang w %d godz. Boty wplacaja do skarbca gildii.	Anführer %s ruft zur Gildensammlung auf: %s Yang in %d Std. Bots zahlen in die Gildenkasse ein.
-Lider %s zleca misje: zebrac %d x %s (boty od %d poziomu).	Anführer %s vergibt eine Mission: %d x %s sammeln (Bots ab Level %d).
-Lider %s organizuje wyprawe na Wieze Demonow (%d osob, od %d poziomu). Zbiorka na parterze wiezy, kanal 1.	Anführer %s organisiert eine Expedition zum Dämonenturm (%d Personen, ab Level %d). Treffpunkt im Erdgeschoss des Turms, Kanal 1.
-Event: %s do %s!	Event: %s bis %s!
-Trwa event: %s do %s!	Laufendes Event: %s bis %s!
-Szkatulki Blasku Ksiezyca dropia z potworow i metinow	Mondlicht-Schatztruhen fallen bei Monstern und Metinsteinen
-podwojny loot z bossow	doppelte Beute von Bossen
-podwojny loot z Metinow	doppelte Beute von Metinsteinen
-Poszukiwanie skarbow z Goblinem Skarbow - Bilety Skarbow w skrzyniach	Schatzsuche mit dem Schatzgoblin - Schatztickets in Truhen
-Super Kamienie Metin - przy kazdym Metinie %d dodatkowe	Super-Metinsteine - an jedem Metinstein %d zusätzliche
-Potega madrosci - spytaj Uriela w pierwszej wiosce o bonus PD	Macht der Weisheit - frag Uriel im ersten Dorf nach einem EP-Bonus
-Echa Mocy - misja u Ah-Yu w stolicach (od 70 poz.)	Echos der Macht - Mission bei Ah-Yu in den Hauptstädten (ab Lv. 70)
-%s dropi z potworow	%s fällt bei Monstern
-%s (lista eventow: przycisk przy minimapie)	%s (Eventliste: Button an der Minimap)
-doswiadczenia	Erfahrung
-szansy na drop	Dropchance
-yang z potworow	Yang von Monstern
-Zlap Krola	Fang den König
-Dzieci Kwiaty	Blumenkinder
-Event wielkanocny (metiny wielkanocne i Wielkanocny Zajac)	Osterevent (Oster-Metinsteine und der Osterhase)
-Halloween: Upiorne Dynie i Jack Pumpkin	Halloween: Gruselkürbisse und Jack Pumpkin
-Event Rybacki - Puzzle	Angelevent - Puzzle
-Event zakonczony: Szkatulki Blasku Ksiezyca juz nie dropia.	Event beendet: Mondlicht-Schatztruhen fallen nicht mehr.
-Event zakonczony: podwojny loot z bossow.	Event beendet: doppelte Beute von Bossen.
-Event zakonczony: podwojny loot z Metinow.	Event beendet: doppelte Beute von Metinsteinen.
-Event zakonczony: Poszukiwanie skarbow z Goblinem Skarbow.	Event beendet: Schatzsuche mit dem Schatzgoblin.
-Event zakonczony: drop szkatulek.	Event beendet: Truhen-Drop.
-Event zakonczony: Super Kamienie Metin.	Event beendet: Super-Metinsteine.
-Event zakonczony: Potega madrosci. Otrzymany bonus PD trwa do konca swojego czasu.	Event beendet: Macht der Weisheit. Ein erhaltener EP-Bonus läuft bis zum Ende seiner Zeit.
-Event zakonczony: Echa Mocy. Aktywne Echa dzialaja do wyczerpania.	Event beendet: Echos der Macht. Aktive Echos wirken, bis sie verbraucht sind.
-Event zakonczony: %s. Nagrody za ranking mozna odebrac przy stole przez 7 dni.	Event beendet: %s. Ranglistenbelohnungen kannst du 7 Tage lang am Tisch abholen.
-Event zakonczony: Halloween. Jack Pumpkin zostaje w miastach jeszcze 7 dni - wymien u niego Karte Maski Dyni na maske.	Event beendet: Halloween. Jack Pumpkin bleibt noch 7 Tage in den Städten - tausch bei ihm deine Kürbismasken-Karte gegen eine Maske.
-Event zakonczony: %s.	Event beendet: %s.
-Event zakonczony: %s wraca do normy.	Event beendet: %s ist wieder normal.
-Szkatulka	Truhe
-Battle Pass: dane wczytane ponownie.	Battle Pass: Daten neu geladen.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); de by hand (snowflake_event.cpp, playerbot_events.h)
-Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Schneeflocken-Event: Du erhältst den Schneeflocken-Zauber.
-Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Schneeflocken-Event: Du erhältst 1 Schneeball (du hast %d).
-Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Schneeflocken-Event: Du erhältst 1 Schneemann-Zweig (du hast %d).
-Otrzymujesz Sniezna Czarodziejska Rozdzke.	Du erhältst einen Schneeflocken-Zauberstab.
-Otrzymujesz Snieznego Bambi.	Du erhältst ein Schneeflocken-Bambi.
-Otrzymujesz Sniezna Komete.	Du erhältst einen Schneeflocken-Komet.
-Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Du kannst das nicht mehr tun, da das Event vorbei ist.
-Masz za malo sniezek lub galazek balwana.	Du hast nicht genügend Schneebälle oder Schneemann-Zweige.
-Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Du brauchst 15 Schneeflocken-Zauberstäbe.
-Nie mozesz juz tego wymienic w tym evencie.	Das kannst du in diesem Event nicht mehr tauschen.
-Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Tausch nicht möglich: 5 Stäbe innerhalb von 24 Stunden. Versuche es später.
-Masz za malo miejsca w ekwipunku.	Du hast nicht genügend Platz im Inventar.
-Wziac udzial moga tylko postaci od wymaganego poziomu.	Teilnehmen können nur Charaktere ab dem erforderlichen Level.
-Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Schließe die anderen Fenster (Handel, Laden, Lager), bevor du tauschst.
-Sprobuj ponownie za %d min.	Bitte versuche es in %d Minuten erneut.
-Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Die Bedingungen zur Verwandlung (Dungeon, Event-Karte, Monster-Level nicht passend, keine Monster in der Nähe) sind nicht erfüllt.
-Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	Das Schneeflocken-Event ist vorbei - der Stab kann nicht mehr benutzt werden.
-Wziac udzial moga tylko postaci od %d poziomu.	Teilnehmen können nur Charaktere ab Level %d.
-Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	Der Stab kann nicht in einem Dungeon oder auf einer Event-Karte benutzt werden.
-Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Schneeflocken-Event - der Weihnachtsmann in den Hauptstädten gibt den Schneeflocken-Zauber (ab Lv. 60)
-Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Event beendet: Schneeflocken-Event. Der Weihnachtsmann bleibt noch 7 Tage - tausche bei ihm deine Stäbe gegen Bambi und Komet.
-Event Platkow Sniegu	Schneeflocken-Event
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; de by hand (snowflake_event.cpp)
-Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Schneeflocken-Event: Du erhältst einen Teil der Winterzauber (%s) - %d/4.
-Stopien 2.	Stufe 2.
-Stopien 3.	Stufe 3.
-Stopien 4.	Stufe 4.
-Kamien Metin	Metinstein

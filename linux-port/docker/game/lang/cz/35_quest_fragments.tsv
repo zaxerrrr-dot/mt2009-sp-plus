@@ -29,6 +29,7 @@
  Kamyków i 	 Blýskavých kamenů a 
  Kamyków, 	 Blýskavých kamenů, 
  Kamyków, Kamienia Duszy (+0 do +3)	 Blýskavých kamenů, Kamene duše (+0 až +3)
+ kk Yang	 kk Yangů
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 má Klíč Atlantidy. Odevzdejte ho správnému Sloupu z mušle!
  Metiny Drzewnych Stworzeń (PB).	 Metiny Stromových stvoření (BO).
  Metinów Drzewnych Stworzeń (SZC).	 Metinů Stromových stvoření (ČT).
@@ -45,6 +46,7 @@
  PD.	 EXP.
  potworów głębin.	 monster hlubin.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 vzniká znovu - Beran-Setaou je opět nedotknutelný!
+ poziom konia.	 a vyšší.
  Ros En-Tai (PB).	 Ros En-Tai (BO).
  Ros En-Tai (SZC).	 Ros En-Tai (ČT).
  s wracacie do Upiornego Strażnika po nagrodę.	 s se vracíte k Přízračnému strážci pro odměnu.
@@ -76,11 +78,14 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 Vojáků En-Tai (BO) a vrať se ke mně.
  Wojowników En-Tai (SZC) i wróć do mnie.	 Vojáků En-Tai (ČT) a vrať se ke mně.
  wypraw dziennie (dziś: 	 výprav denně (dnes: 
+ wyszkolił(a) Czarnego Rumaka!	 vycvičil(a) Černého oře!
  Yang - nie masz tyle przy sobie.	 Yangů - tolik u sebe nemáš.
  Yang - za mało przy sobie:	 Yangů - u sebe máš málo:
  Yang oraz	 Yangů a
  Yang oszlifuję 	 Yangů obrousím 
  Yang za bilet.	 Yangů za vstupenku.
+ Yang).	 Yangů).
+ Yang.	 Yangů.
  Yang. Dzisiejsza wyprawa 	 Yangů. Dnešní výprava 
  Yang. Najwyżej 	 Yangů. Nejvýše 
  Zamarznięte Klucze.	 Zmrzlé klíče.
@@ -95,7 +100,10 @@
  śmiałków - ma 	 smělců - má 
 ! Pokonaj ich, by zdobyć piętro.	! Poraz je, abys dobyl patro.
 ! Schody prowadzą na następne piętro.	! Schody vedou do dalšího patra.
+% p. Bossom, +	% proti bossům, +
+% p. Metinom.	% proti Metinům.
 % PŻ). Antidotum SungMa ją zdejmuje.	% HP). Protijed Sung Ma ji odstraní.
+% Silny p. Potworom, +	% Silný proti příšerám, +
 % więcej życia.	% více života.
 %. Kontynuować?	%. Pokračovat?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Můžeš také přetáhnout Blýskavé kameny na mě.
@@ -155,6 +163,7 @@ Biblioteka Wiedzy: Pozostało 	Knihovna vědomostí: Zbývá
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Knihovna vědomostí: tentokrát bez truhly (rozdělení kořisti: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Knihovna vědomostí: Ztracené cíle etapy se objeví znovu (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Vstupenka do Atlantidy spotřebována. Dnešní výprava 
+Bonus konia: +	Bonus koně: +
 Bron 65 > 80: 2x 	Zbraň 65 > 80: 2x 
 Bron 80 > 87: 3x 	Zbraň 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Zbraň 87 > Kyanit: 3x 
@@ -183,6 +192,8 @@ Hełm Dragona (obrona): 5x 	Dragonova helma (obrana): 5x
 Hełm Smoków (atak): 5x 	Dračí helma (útok): 5x 
 ich: 	jich: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Jsi příliš slabý. Vrať se, až dosáhneš úrovně 
+Juki: potrzeba 	Juki: potřeba 
+Juki: potrzebny 	Juki: potřebný kůň úrovně 
 Kamienie smoka: 	Dračí kameny: 
 Kamień Duszy 	Kámen duše 
 Katakumby Diabła: Wyjdziesz z lochu za 	Ďáblovy katakomby: Z dungeonu odejdeš za 
@@ -215,6 +226,7 @@ Mój wynik: 	Můj výsledek:
 Nadciąga grupa żywiołu 	Přichází skupina elementu 
 Najpierw ukończ 	Nejdřív dokonči 
 Najwyżej 	Nejvýše 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: získáváš Nemerovy truhly: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Pečeť prolomena. Zbývá: 
 Nemere: Pozostało 	Nemere: Zbývá 
 Nemere: Szel pokonany (	Nemere: Szel poražen (
@@ -239,6 +251,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Poražte
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Poražte 60 opic a poté použijte Pečeť vrchu (
 Pokonane potwory: 	Poražená monstra: 
 Pokonane: 	Poraženo: 
+Pokonani Łucznicy Setaou: 	Poraženi lučištníci Setaou: 
 Pokonani: 	Poraženo: 
 Port Nowego Kontynentu jest dostępny od poziomu 	Přístav nového kontinentu je přístupný od úrovně 
 Portowy Sklep Gaya - kupiono: 	Přístavní Gaya tržiště - zakoupeno: 
@@ -253,6 +266,7 @@ Pozostało: 	Zbývá:
 Przy Strazniku zostaja: 	U Strážce zůstává: 
 Pył Wężowy: +1 minuta. Zostało 	Hadí prach: +1 minuta. Zbývá 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	Plošina iluzí přijímá bojovníky od úrovně 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador: získáváš Razadorovy truhly: 
 Razador: Pozostało 	Razador: Zbývá 
 Razador: Stela zgaszona. Pozostało: 	Razador: Náhrobek zhasnut. Zbývá: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Ztracené cíle etapy se objeví znovu (
@@ -339,7 +353,9 @@ Wzgórze Wukonga: Pozostało: 	Wukongův vrch: Zbývá:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Wukongův vrch: tentokrát bez truhly (rozdělení kořisti: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Wukongův vrch: Ztracené cíle etapy se objeví znovu (
 x Materiały Rzemieślnicze 	x Řemeslné materiály 
+x Materiały Rzemieślnicze.	x Řemeslné materiály.
 x Medal Konny	x Koňská medaile
+x Medal Konny i 	x Koňská medaile a 
 Z tej zbroi zrobie: 	Z této zbroje vyrobím: 
 Z łusek i rogów Balathora zrobię 	Z šupin a rohů Balathora vyrobím 
 Za chwilę zostaniecie przeniesieni na 	Za chvíli budete přeneseni na 
@@ -365,6 +381,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Zničené Metiny: 
 Zniszczone: 	Zničeno: 
 Złota Księga Konia: 	Zlatá kniha koní: 
+Łucznicy Setaou: 	Lučištníci Setaou: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Smrtelný chlad Alastora svazuje zem (
 Świetnie! Oto twoja pasza: 	Skvělé! Tady je tvé krmivo: 
 Świątynia Węży: walka się zaczęła! Czas: 	Hadí chrám: boj začal! Čas: 

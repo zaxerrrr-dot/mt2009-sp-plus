@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - pieces our quests glue to values (tools/i18n/data/quest_fragments_pl.tsv) - replaced inside a line
-# Polish<TAB>ro (by hand; UTF-8). tools/i18n/extract_server_texts.py --check ro lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>ro (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (Czyściec Ognia)	 (Purgatoriul de Foc)
  (dzisiejsze wejścia)	 (intrările de azi)
  (Kamień Driad)	 (Piatra Driadelor)
@@ -46,6 +45,7 @@
  PD.	 EXP.
  potworów głębin.	 monştri ai adâncurilor.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 renaşte - Beran-Setaou e din nou invulnerabil!
+ poziom konia.	 al calului.
  Ros En-Tai (PB).	 Roua En-Tai (RX).
  Ros En-Tai (SZC).	 Roua En-Tai (TR).
  s wracacie do Upiornego Strażnika po nagrodę.	 s vă întoarceţi la Gardianul Fantomatic pentru recompensă.
@@ -77,6 +77,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 Războinici En-Tai (RX) şi întoarce-te la mine.
  Wojowników En-Tai (SZC) i wróć do mnie.	 Războinici En-Tai (TR) şi întoarce-te la mine.
  wypraw dziennie (dziś: 	 expediţii pe zi (azi: 
+ wyszkolił(a) Czarnego Rumaka!	 a dresat un Armăsar Negru!
  Yang - nie masz tyle przy sobie.	 Yang - nu ai atât la tine.
  Yang - za mało przy sobie:	 Yang - prea puţin la tine:
  Yang oraz	 Yang şi
@@ -96,7 +97,10 @@
  śmiałków - ma 	 curajoşi - are 
 ! Pokonaj ich, by zdobyć piętro.	! Învinge-i ca să cucereşti etajul.
 ! Schody prowadzą na następne piętro.	! Scările duc la etajul următor.
+% p. Bossom, +	% vs. Boss, +
+% p. Metinom.	% vs. Metin.
 % PŻ). Antidotum SungMa ją zdejmuje.	% PV). Antidotul Sung Ma îl înlătură.
+% Silny p. Potworom, +	% Puternic vs. Monştri, +
 % więcej życia.	% mai multă viaţă.
 %. Kontynuować?	%. Continui?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Poţi trage şi Pietrele Lucioase pe mine.
@@ -115,6 +119,7 @@
 . Bez czekania między wyprawami.	. Fără aşteptare între expediţii.
 . Broń zniknie za 15 dni (także założona).	. Arma dispare după 15 zile (şi dacă e echipată).
 . Doświadczenie z tamtych	. Experienţa de pe acele
+. Limit 	. Limită 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	. etaj nu a putut fi salvată acum - o primeşti data viitoare când termini acest etaj.
 . piętro ukończone w 	. etaj terminat în 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	. etaj din acest sezon te aşteaptă în Depozitul ItemShop.
@@ -156,6 +161,7 @@ Biblioteka Wiedzy: Pozostało 	Biblioteca Cunoaşterii: Au rămas
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Biblioteca Cunoaşterii: de data asta fără cufăr (împărţirea prăzii: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Biblioteca Cunoaşterii: Ţintele dispărute ale etapei apar din nou (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Biletul spre Atlantida a fost folosit. Expediţia de azi 
+Bonus konia: +	Bonus cal: +
 Bron 65 > 80: 2x 	Armă 65 > 80: 2x 
 Bron 80 > 87: 3x 	Armă 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Armă 87 > Cianit: 3x 
@@ -185,6 +191,8 @@ Hełm Dragona (obrona): 5x 	Coif Dragoneer (apărare): 5x
 Hełm Smoków (atak): 5x 	Coif Dragon (atac): 5x 
 ich: 	din ele: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Eşti prea slab. Revino când ajungi la nivelul 
+Juki: potrzeba 	Juki: ai nevoie de 
+Juki: potrzebny 	Juki: este necesar nivelul 
 Kamienie smoka: 	Pietre de dragon: 
 Kamień Duszy 	Piatra Spiritului 
 Katakumby Diabła: Wyjdziesz z lochu za 	Catacomba Diavolului: Vei ieşi din temniţă peste 
@@ -217,6 +225,7 @@ Mój wynik: 	Scorul meu:
 Nadciąga grupa żywiołu 	Se apropie un grup al elementului 
 Najpierw ukończ 	Mai întâi termină 
 Najwyżej 	Cel mult 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: primeşti Cufere Nemere: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Sigiliu spart. Au rămas: 
 Nemere: Pozostało 	Nemere: Au rămas 
 Nemere: Szel pokonany (	Nemere: Szel învins (
@@ -241,6 +250,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Învinge
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Învingeţi 60 de maimuţe, apoi folosiţi Sigiliul Dealului (
 Pokonane potwory: 	Monştri învinşi: 
 Pokonane: 	Învinse: 
+Pokonani Łucznicy Setaou: 	Arcaşi Setaou învinşi: 
 Pokonani: 	Învinşi: 
 Port Nowego Kontynentu jest dostępny od poziomu 	Portul Noului Continent e accesibil de la nivelul 
 Portowy Sklep Gaya - kupiono: 	Piaţa Gaya din Port - cumpărat: 
@@ -255,6 +265,7 @@ Pozostało: 	Au rămas:
 Przy Strazniku zostaja: 	La Gardian rămân: 
 Pył Wężowy: +1 minuta. Zostało 	Praf de Şarpe: +1 minut. Au rămas 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	Platoul Iluziei primeşte războinici de la nivelul 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador: primeşti Cufere Razador: 
 Razador: Pozostało 	Razador: Au rămas 
 Razador: Stela zgaszona. Pozostało: 	Razador: Stelă stinsă. Au rămas: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Ţintele dispărute ale etapei apar din nou (
@@ -341,7 +352,9 @@ Wzgórze Wukonga: Pozostało: 	Dealul lui Wukong: Au rămas:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Dealul lui Wukong: de data asta fără cufăr (împărţirea prăzii: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Dealul lui Wukong: Ţintele dispărute ale etapei apar din nou (
 x Materiały Rzemieślnicze 	x Materiale de Meşteşug 
+x Materiały Rzemieślnicze.	x Materiale de Meşteşug.
 x Medal Konny	x Medalie de cal
+x Medal Konny i 	x Medalie de cal şi 
 Z tej zbroi zrobie: 	Din această armură fac: 
 Z łusek i rogów Balathora zrobię 	Din solzii şi coarnele lui Balathor fac 
 Za 	Pentru 
@@ -368,6 +381,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Metine distruse: 
 Zniszczone: 	Distruse: 
 Złota Księga Konia: 	Cartea Cal de Aur: 
+Łucznicy Setaou: 	Arcaşi Setaou: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Frigul Mortal al lui Alastor îngheaţă pământul (
 Świetnie! Oto twoja pasza: 	Excelent! Iată furajul tău: 
 Świątynia Węży: walka się zaczęła! Czas: 	Templul Şarpelui: lupta a început! Timp: 

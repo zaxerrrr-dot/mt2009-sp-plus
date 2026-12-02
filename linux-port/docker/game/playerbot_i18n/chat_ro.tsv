@@ -3,7 +3,7 @@
 # "-" = not text. Slots $NAME / {n} as in the Polish. Merged by tools/playerbot_i18n/staging.py import.
 #@codepage	1250
 an arrival radius below the navigation's own strands the bot short of it	o rază de sosire sub distanța proprie a navigației lasă botul înainte de țintă
-FAIL (-10% points)	EȘEC (-10% puncte)
+REMOVE (REFINE FISH_ROD)	REMOVE (REFINE FISH_ROD)
 threw away	a aruncat
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Armistițiu] Un bot a fost atacat - armistițiul cu boții s-a rupt.
 [Rozejm] Boty odpuszczaja ci na {1} minut. Rozejm skonczy sie, jesli zaatakujesz ktoregos z nich.	[Armistițiu] Boții te lasă în pace {1} minute. Armistițiul se termină dacă ataci pe vreunul dintre ei.
@@ -20,12 +20,34 @@ Starozytna Dzungla	Jungla Antică
 {1}({2},{3})	{1}({2},{3})
 {1}{2}@({3},{4})hp{5}	{1}{2}@({3},{4})hp{5}
 mt2009_dgbot	-
+{1} AND pid IN (	{1} AND pid IN (
+CASE mission	CASE mission
+WHEN {1} THEN {2}	WHEN {1} THEN {2}
+Battle Pass: misja powtarzalna ukonczona ({1}. raz)!{2}	Battle Pass: misiune repetabilă finalizată (a {1}-a oară)!{2}
+Nagroda trafila do ekwipunku.	Recompensa a ajuns în inventar.
+Battle Pass: misja ukonczona!{1}	Battle Pass: misiune finalizată!{1}
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: toate misiunile sezonului sunt finalizate - ridică recompensa finală!
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: recompensa finală a acestui sezon a fost deja ridicată.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: finalizează mai întâi toate misiunile sezonului.
+Battle Pass: misje wczytane ponownie ({1}).	Battle Pass: misiunile au fost reîncărcate ({1}).
 an add stone	piatră de adăugare
 a change stone	piatră de schimbare
+msg {1} {2}	msg {1} {2}
+attrs {1} {2}	attrs {1} {2}
+{1}:{2} {3}:{4}	{1}:{2} {3}:{4}
+{1}:{2}	{1}:{2}
+items {1} {2} {3} {4}	items {1} {2} {3} {4}
+reagent {1} id {2} vnum {3}	reagent {1} id {2} vnum {3}
+progress {1} {2}	progress {1} {2}
+done {1} {2} {3} {4} {5}	done {1} {2} {3} {4} {5}
+state {1} 0	state {1} 0
+state {1} {2}	state {1} {2}
+state {1} 1	state {1} 1
+changed {1}	changed {1}
 {1}:away	{1}:away
-{1} stoi! Zbieramy sie na niego.	{1} a apărut! Ne adunăm pe el.
 {1} stoi! Chodzcie {2}, zbieramy sie na niego - potrzebuje pomocy!	{1} a apărut! Hai {2}, ne adunăm pe el - am nevoie de ajutor!
 {1} stoi! Zbieramy sie na niego - potrzebuje pomocy!	{1} a apărut! Ne adunăm pe el - am nevoie de ajutor!
+{1} stoi! Zbieramy sie na niego.	{1} a apărut! Ne adunăm pe el.
 Boty trzech krolestw pokonaly: {1} ({2} min).	Boții celor trei regate au învins: {1} ({2} min).
 Boty z krolestwa {1} pokonaly: {2} ({3} min).	Boții din regatul {1} au învins: {2} ({3} min).
 Jasne, dodaje cie do znajomych!	Sigur, te adaug la prieteni!
@@ -37,7 +59,6 @@ Mam juz pelna liste znajomych, sorki.	Lista mea de prieteni e deja plină, scuze
 {1} odrzuca zaproszenie do znajomych.	{1} refuză cererea de prietenie.
 Dolinie Orkow	Valea Orcilor
 Lochu Pajakow	Temnița Păianjenilor
-Lochu Pajakow 3	Temnița Păianjenilor 3
 Lesie Duchow	Pădurea Fantomelor
 Czerwonym Lesie	Pădurea Roșie
 Wiezy Demonow	Turnul Demonilor
@@ -100,6 +121,8 @@ gdzie sa metki na {1}?	unde sunt metinele pentru {1}?
 ktos wie gdzie metiny {1} lvl?	știe cineva unde sunt metinele de {1} lvl?
 zwoj blogoslawienstwa	pergament de binecuvântare
 kamien duszy	piatră de suflet
+ile teraz stoja {1}?	cât costă acum {1}?
+po ile {1} na straganach?	cu cât se vinde {1} pe tarabe?
 kto jeszcze nie spi? xd	cine nu doarme încă? xd
 nocna zmiana melduje sie	tura de noapte la raport
 dobranoc wszystkim, jeszcze jeden lvl i ide	noapte bună tuturor, încă un lvl și plec
@@ -182,15 +205,6 @@ przegralem w karty, znowu xd	am pierdut iar la cărți xd
 halloween trwa, dynie leca z mobow	e halloween, cad dovleci din mobi
 ktos juz ma maske dyni?	are cineva deja masca de dovleac?
 Jack Pumpkin stoi w miescie, widzieliscie?	Jack Pumpkin stă în oraș, l-ați văzut?
-super kamienie trwaja, metiny stoja po kilka naraz	e event de super pietre, metinele apar câte mai multe deodată
-bije metina a obok jeszcze trzy xd	bat un metin și lângă mai sunt trei xd
-event na kamienie, kto idzie bic?	event de pietre, cine vine să bată?
-event rybacki trwa, ktos lowi?	e event de pescuit, pescuiește cineva?
-ile prob wam wyszlo w puzzlach?	din câte încercări v-a ieșit puzzle-ul?
-z wedka nad wode, puzzle same sie nie ulozo xd	cu undița la apă, puzzle-ul nu se face singur xd
-bylem u Uriela, bonus PD wziety	am fost la Uriel, am luat bonusul de exp
-potega madrosci trwa, idzcie do Uriela	e puterea înțelepciunii, mergeți la Uriel
-z bonusem od Uriela leci szybciej xd	cu bonusul de la Uriel merge mai repede xd
 event trwa, zbieram co sie da	e event, strâng ce pot
 kwiaty dzis wszedzie xd	flori peste tot azi xd
 kto robi event? ile macie?	cine face eventul? câte aveți?
@@ -213,9 +227,6 @@ Dzieci Kwiaty	Copiii Florilor
 event wielkanocny	event de Paște
 skrzynki z mobow	cufere din mobi
 Halloween (dynie z mobow)	Halloween (dovleci din mobi)
-super kamienie	super pietre
-potega madrosci u Uriela	puterea înțelepciunii la Uriel
-puzzle rybackie	puzzle-uri de pescuit
 a summon's walk must end inside the distance that counts as beside the person	mersul unui însoțitor chemat trebuie să se termine în distanța considerată lângă persoană
 the walk resumes past the stop distance, or it starts and stops on one step	mersul reîncepe după distanța de oprire, altfel pornește și se oprește la un pas
 [Gildia] {1} nie moze do ciebie dojsc.	[Breaslă] {1} nu poate ajunge la tine.
@@ -309,6 +320,8 @@ kto ma	cine are
 kto kupi	cine cumpără
 ktos kupi	cumpără cineva
 kupi ktos	cumpără cineva
+Mam {1} x{2} na straganie w {3}, {4} yang za calosc	Am {1} x{2} la taraba din {3}, {4} yang pe toate
+Mam {1} na straganie w {2}, {3} yang	Am {1} la taraba din {2}, {3} yang
 Kupie KU {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Cumpăr Carte de abilități {1} - pune-o în shop în Joan sau Bokjung, boții cumpără acolo
 Kupie {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Cumpăr {1} - pune în shop în Joan sau Bokjung, boții cumpără acolo
 Nie luruje dla ciebie	Nu trag mobi pentru tine
@@ -398,6 +411,9 @@ ktos ma {1}? dam {2}/szt	are cineva {1}? dau {2}/buc
 {1} na {2} najlepiej {3}	{1} la {2} cel mai bine {3}
 {1}, ja na {2} expilem {3}	{1}, eu la {2} am făcut exp {3}
 {1} {2} lvl? {3}	{1} {2} lvl? {3}
+{1} {2} chodzi ok {3}	{1} {2} se vinde pe la {3}
+{1}, {2} stoi teraz po {3}	{1}, {2} acum e pe {3}
+{1} na straganach {2} jest po {3}	{1} pe tarabele {2} e cu {3}
 siema {1}	salut {1}
 elo {1}	hey {1}
 hej {1} :)	bună {1} :)
@@ -413,7 +429,6 @@ the client	clientul
 {1}Hired the mercenary {2} ({3} min left)	{1}Am angajat mercenarul {2} (mai sunt {3} min)
 {1}Ide zaoferowac pomoc {2} ({3} yang za godzine)	{1}Merg să-i ofer ajutor lui {2} ({3} yang pe oră)
 {1}Going to offer {2} my help ({3} yang an hour)	{1}Merg să-i ofer ajutor lui {2} ({3} yang pe oră)
-{1}:{2}	{1}:{2}
 przychodzi gracz do kowala: +9 prosze. kowal: a mial pan kiedys +9? gracz: nie. kowal: no i nie bedzie xd	vine un jucător la fierar: +9 vă rog. fierarul: ați mai avut vreodată +9? jucătorul: nu. fierarul: și nici n-o să aveți xd
 czemu metin nie chodzi na imprezy? bo i tak wszyscy go tam bija :D	de ce nu merge metinul la petreceri? pentru că oricum toată lumea îl bate acolo :D
 ilu ninja trzeba, zeby wkrecic zarowke? nie wiadomo, nikt ich nigdy nie widzial :P	câți ninja trebuie ca să schimbi un bec? nu se știe, nimeni nu i-a văzut vreodată :P
@@ -1605,7 +1620,12 @@ Ale czego cena?	Prețul la ce?
 U mnie na straganie	În shopul meu
 stoi za	e pus la
 U mnie	Am
+Na targu widzialem $ITEM po $PRICE.	Am văzut $ITEM la $PRICE în piaţă.
+$ITEM chodzi teraz po jakies $PRICE.	$ITEM merge acum pe vreo $PRICE.
+Najtaniej widzialem $ITEM za $PRICE.	Cel mai ieftin am văzut $ITEM cu $PRICE.
+Ceny sie jednak zmieniaja.	Preţurile se mai schimbă totuşi.
 Nie wiem, dawno nie widzialem tego na targu.	Nu știu, n-am mai văzut asta la piață de mult.
+Ciezko powiedziec, nikt tego ostatnio nie wystawial.	Greu de zis, nimeni nu l-a mai pus la vânzare în ultima vreme.
 Wlasnie ide na targ, zobacze co jest.	Tocmai merg la piață, văd ce e.
 Ceny ostatnio skacza, trzeba uwazac.	Prețurile sar în ultima vreme, trebuie atenție.
 Handel to moja dzialka. Kupuje tanio, sprzedaje drozej.	Comerțul e treaba mea. Cumpăr ieftin, vând mai scump.
@@ -2456,6 +2476,9 @@ O, dzieki! Zajrze tam.	O, mersi! Mă uit acolo.
 No, szukam metek	Da, caut metine
 No, szukam spota na exp	Da, caut spot de exp
 . Wiesz gdzie?	. Știi unde?
+Dzieki, czyli	Mersi, deci
+. Dobrze wiedziec.	. Bine de ştiut.
+Pytalem ile stoi	Întrebam cât costă
 Zbieramy ekipe na bossa, wbijasz?	Strângem echipă pentru boss, intri?
 Tak, dalej sprzedaje	Da, încă vând
 . Chcesz kupic?	. Vrei să cumperi?
@@ -2620,9 +2643,9 @@ Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Niciun bo
 Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za {1} minut rozbijamy go razem.	Turnul Demonilor! Adunarea la parterul turnului lângă Metinul Durității - peste {1} minute îl spargem împreună.
 Gildia {1} ({2}) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za {3} minut. Kto stoi na parterze, wchodzi razem z nimi.	Breasla {1} ({2}) pornește spre Turnul Demonilor: adunarea la parterul turnului, start peste {3} minute. Cine stă la parter intră împreună cu ei.
 Rozbijamy Metin Twardosci!	Spargem Metinul Durității!
-{1}{2}({3}{4},{5},c{6},hp{7})	{1}{2}({3}{4},{5},c{6},hp{7})
-{1}{2}(offline)	{1}{2}(offline)
-PLAYERBOT_EREBU: parties {1} of {2} - the free bots of 95+ (a healing Shaman each, {3} a party) are {4}/{5}/{6}	PLAYERBOT_EREBU: grupuri {1} din {2} - boții liberi de 95+ (câte un Șaman vindecător, {3} pe grup) sunt {4}/{5}/{6}
+farm:{1}/{2}	farm:{1}/{2}
+{1}{2}{3}	{1}{2}{3}
+{1}{2}(lv{3}):{4}%@{5}	{1}{2}(lv{3}):{4}%@{5}
 challenged side gave up	partea provocată a renunțat
 despawn preparation	pregătire de dispariție
 despawn duel	duel de dispariție
@@ -2643,8 +2666,6 @@ ruin skorpiona	ruinele scorpionului
 lodowej krainy	ținutul de gheață
 ruiny atlantydy	ruinele atlantidei
 ruin atlantydy	ruinele atlantidei
-schronienie meley	refugiul lui meley
-schronienia meley	refugiul lui meley
 wieza demonow	turnul demonilor
 jak najbardziej	absolut
 pewnie ze	sigur că
@@ -2770,8 +2791,6 @@ ok jestem w pt, idziemy	ok sunt în pt, mergem
 git, idziemy	super, mergem
 ok, wchodzimy?	ok, intrăm?
 mt2009_dgrun	-
-(no cap)	(fără limită)
-(no scaling)	(fără scalare)
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	pt pentru $NA, mai caut $NEED, lvl $MIN+
 lf $NEED na $NA ($MIN-$MAX lvl)	caut $NEED pentru $NA ($MIN-$MAX lvl)
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - fac pt, cine are $MIN-$MAX să scrie
@@ -2795,27 +2814,16 @@ jest ekipa, lecimy	echipa e gata, plecăm
 gg wp, $NA za nami ($TIME min)	gg wp, $NA terminat ($TIME min)
 gg, $TIME minut na $NA	gg, $TIME minute în $NA
 gg ez, $NA w $TIME min	gg ez, $NA în $TIME min
-key2_used	-
-key8_used	-
-{1}:{2}:{3}s:st{4}	{1}:{2}:{3}s:st{4}
 stone dagger	pumnal de piatră
 backup weapon	armă de rezervă
 backup armor	armură de rezervă
-talisman:{1}	talisman:{1}
-{1}{2}:none	{1}{2}:none
-{1}{2}:{3}	{1}{2}:{3}
-{1}:none	{1}:none
-mt2009_ss.e2	-
-mt2009_ss.map	-
-mt2009_ss.amap	-
-mt2009_ss.worn	-
-mt2009_ss.{1}{2}	mt2009_ss.{1}{2}
 ({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})	({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})
 ({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})	({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})
 ({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})	({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})
 recording the bots' decisions	înregistrarea deciziilor boților
 off, nothing recorded	oprit, nu se înregistrează nimic
 level30_anvil	-
+{1}{2}:{3}	{1}{2}:{3}
 m2_bestials	-
 m3_waryong	-
 m2_sworn	-
@@ -2873,8 +2881,6 @@ goblin.rety	-
 goblin.phase	-
 goblin.req	-
 goblin.buffs	-
-msg {1} {2}	msg {1} {2}
-goblin.earned	-
 event {1} {2}	event {1} {2}
 info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}	info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}
 slots {1}	slots {1}
@@ -3027,9 +3033,7 @@ a herb arrival inside the walk's own stopping distance strands the bot	o sosire 
 konie.nm	-
 konie.nb	-
 konie.ns	-
-playerbot.ishop3_chest	-
 item:{1}:{2}:{3}:{4}:{5}	item:{1}:{2}:{3}:{4}:{5}
-juki.reviewed	-
 {1}, wychodzic! Przyszlismy po was!	{1}, ieșiți afară! Am venit după voi!
 Najazd na {1}! Bierzemy ta wioske!	Atac asupra {1}! Luăm satul ăsta!
 Hej {1}, wasza wioska jest teraz nasza!	Hei {1}, satul vostru e acum al nostru!
@@ -3088,8 +3092,6 @@ Sorki, musze juz wracac do siebie.	Scuze, trebuie să mă întorc acasă.
 Ekipa z {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	Echipa din {1} la raport în {2}. Cine e primul la doborât?
 Gildia {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	Breasla {1} la raport în {2}. Cine e primul la doborât?
 playerbot.l30_dropper	-
-labirynth.__status	-
-labirynth.complete	-
 Wallander4ever	Wallander4ever
 Wyrozniajacy sie	Remarcabil
 Chodzaca Legenda	Legenda Vie
@@ -3211,6 +3213,7 @@ Mlodszy Hazardzista	Jucător de Noroc Începător
 Starszy Hazardzista	Jucător de Noroc Avansat
 Naczelny Hazardzista	Jucător de Noroc Șef
 Szalony Hazardzista	Jucătorul de Noroc Nebun
+from PLAYERBOT_LOCK_TIMEOUT_MIN	de la PLAYERBOT_LOCK_TIMEOUT_MIN
 {1} lv{2}+{3} (ma lv{4}+{5})	{1} lv{2}+{3} (are lv{4}+{5})
 {1} lv{2}+{3} (brak)	{1} lv{2}+{3} (lipsă)
 caly ekwipunek lv{1}+{2} ({3} lv{4}+{5})	tot echipamentul lv{1}+{2} ({3} lv{4}+{5})
@@ -3228,16 +3231,10 @@ nothing to sell	nimic de vândut
 offline shop visible	shop offline vizibil
 sold out	vândut tot
 time is up	timpul a expirat
+the Stajenny	Grăjdarul
+the Dozorca	Paznicul
 (the statement failed)	(interogarea a eșuat)
 NOW() + INTERVAL {1} SECOND	NOW() + INTERVAL {1} SECOND
-playerbot.g67_glove	-
-playerbot.g67_rolls	-
-glove67_refused	-
-playerbot.r67_id_{1}	playerbot.r67_id_{1}
-playerbot.r67_n_{1}	playerbot.r67_n_{1}
-rare67_refused	-
-bonus_67add	-
-bonus_67change	-
 do PŻ	la HP
 odp strzaly	rez. săgeți
 odp sztylety	rez. pumnale
@@ -3432,8 +3429,10 @@ Najpierw musze wstac.	Mai întâi trebuie să mă ridic.
 Juz lowie ryby. Zawolaj mnie (Przywolaj), jesli mam wrocic wczesniej.	Deja pescuiesc. Cheamă-mă (Cheamă) dacă vrei să mă întorc mai devreme.
 Jestem na zakupach - najpierw mnie zawolaj.	Sunt la cumpărături - cheamă-mă mai întâi.
 Na ryby potrzebuje {1} poziomu.	Pentru pescuit îmi trebuie nivelul {1}.
+Daj mi Karte Wedkarska (w oknie mojej torby) - bez niej nie moge lowic.	Dă-mi Permisul de pescuit (în fereastra gentii mele) - fără el nu pot pescui.
 Stad nie dojde nad wode - zabierz mnie do pierwszej wioski, tam jest lowisko.	De aici nu ajung la apă - du-mă în primul sat, acolo e loc de pescuit.
-Ide na ryby. Lowie, dopoki mnie nie zawolasz (Przywolaj).	Merg la pescuit. Pescuiesc până mă chemi (Cheamă).
+Ide na ryby. Lowie, dopoki Karta Wedkarska nie wygasnie - zawolaj mnie (Przywolaj), jesli bede potrzebny.	Mă duc la pescuit. Pescuiesc până expiră Permisul de pescuit - cheamă-mă (Cheamă) dacă am treabă.
+Karta Wedkarska sie skonczyla - wracam do ciebie.	Permisul de pescuit a expirat - mă întorc la tine.
 Jestem na zakupach. Zawolaj mnie, jesli mam wrocic wczesniej.	Sunt la cumpărături. Cheamă-mă dacă vrei să mă întorc mai devreme.
 Czekam tutaj. Zawolaj mnie, kiedy bede potrzebny.	Aștept aici. Cheamă-mă când o să ai nevoie.
 Od ciebie zostawiam {1} rzeczy:	Din lucrurile tale păstrez {1}:
@@ -3515,7 +3514,6 @@ Ten stos jest juz pelny.	Stack-ul ăsta e deja plin.
 Polaczone.	Unite.
 Przeniesione.	Mutat.
 Kamieni smoka nie da sie tu przekazac.	Pietrele dragonului nu se pot transmite aici.
-Broni Mlodych Bohaterow nie da sie przekazac.	Armele Tinerilor Eroi nu se pot transmite.
 Nie ma tego w twojej torbie.	Asta nu e în rucsacul tău.
 Dolozone do stosu towarzysza: {1} z {2}.	Adăugat la stack-ul însoțitorului: {1} din {2}.
 Dane towarzyszowi:	Dat însoțitorului:
@@ -3982,14 +3980,6 @@ Zuo event: fighting a boss	Eventul Zuo: mă bat cu un boss
 walks to the portal	merge la portal
 goes for the guardian	merge după gardian
 hunts while the guardian is away	vânează cât gardianul lipsește
-mt2009_g0.banked	-
-mt2009_g0.given	-
-mt2009_g0.given2	-
-mt2009_g0.given2_at	-
-an element a Loch spot	un element un loc din temniță
-fastBossSpawn{1}	fastBossSpawn{1}
-{1}{2}:{3}:{4}k	{1}{2}:{3}:{4}k
-a census slot a map	un loc de recensământ o hartă
 revive {1}	înviere {1}
 {1}{2}/lv{3}/{4}%{5}	{1}{2}/lv{3}/{4}%{5}
 zbieram pt do swiatyni zodiaku ({1}), jeszcze {2} osob, idziemy na {3} pietro	fac pt la templul zodiacului ({1}), încă {2} oameni, mergem la etajul {3}
@@ -3997,7 +3987,6 @@ zodiak {1}, {2} wolnych miejsc, kto ma animosfery?	zodiac {1}, {2} locuri libere
 pt na zodiaka {1}, wbijac pod portal na dziedzincu	pt la zodiac {1}, veniți la portalul din curte
 zrun_{1}	zrun_{1}
 do Lochu Pajakow 2	la Temnița Păianjenilor 2
-do Lochu Pajakow 3	la Temnița Păianjenilor 3
 do Lasu	în Pădurea Fantomelor
 do Doyyumhwaji	la Doyyumhwaji
 do Groty Wygnancow	la Grota Exilului
@@ -4005,24 +3994,13 @@ do Groty Wygnancow 2	la Grota Exilului 2
 do Swiatyni Ochao	la Templul Ochao
 do Doliny Cyklopow	în Valea Ciclopilor
 na Pustkowie Faraona	în Pustiul Faraonului
-na Wezowe Pole	pe Câmpul Șerpilor
-do Krainy Gigantow	în Țara Giganților
 do Zakletego Lasu	în Pădurea Fermecată
-do Szczeliny Czasu	la Falia Timpului
-na Hydre	la Hidra
 na Przyladek Smoczej Glowy	la Capul Capului de Dragon
 na Zbocze Gautama	pe Panta Zorilor
 do Nefrytowej Zatoki	în Golful Nisipului Negru
 w Gromiste Gory	în Munții Tunetului
-do Opuszczonej Twierdzy	la Fortăreața Părăsită
-do Dongan	la Dongan
-do Seoganland	la Seoganland
-do Namgan	la Namgan
-na Przelecz Yilad	în Pasul Yilad
-do Wawozu Polnocnego Wiatru	în Defileul Vântului de Nord
-do Rozpadliny Dusz	în Falia Sufletelor
-do Schronienia Polnocnego Wiatru	la Adăpostul Vântului de Nord
-do Zejscia Polnocnego Wiatru	la Coborârea Vântului de Nord
+na Wezowe Pole	pe Câmpul Șerpilor
+do Krainy Gigantow	în Țara Giganților
 $X na CH$N	$X pe CH$N
 $A albo $B	$A sau $B
 $A lub $B	$A sau $B

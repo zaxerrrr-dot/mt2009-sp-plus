@@ -3,7 +3,7 @@
 # "-" = not text. Slots $NAME / {n} as in the Polish. Merged by tools/playerbot_i18n/staging.py import.
 #@codepage	1253
 an arrival radius below the navigation's own strands the bot short of it	μια ακτίνα άφιξης μικρότερη από της πλοήγησης αφήνει το bot κολλημένο πριν τον στόχο
-FAIL (-10% points)	ΑΠΟΤΥΧΙΑ (-10% πόντοι)
+REMOVE (REFINE FISH_ROD)	REMOVE (REFINE FISH_ROD)
 threw away	πετάχτηκε
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Εκεχειρία] Ένα bot δέχτηκε επίθεση - η εκεχειρία με τα bots έσπασε.
 [Rozejm] Boty odpuszczaja ci na {1} minut. Rozejm skonczy sie, jesli zaatakujesz ktoregos z nich.	[Εκεχειρία] Τα bots σε αφήνουν ήσυχο για {1} λεπτά. Η εκεχειρία λήγει αν επιτεθείς σε κάποιο από αυτά.
@@ -20,12 +20,34 @@ Starozytna Dzungla	Αρχαία Ζούγκλα
 {1}({2},{3})	{1}({2},{3})
 {1}{2}@({3},{4})hp{5}	{1}{2}@({3},{4})hp{5}
 mt2009_dgbot	-
+{1} AND pid IN (	{1} AND pid IN (
+CASE mission	CASE mission
+WHEN {1} THEN {2}	WHEN {1} THEN {2}
+Battle Pass: misja powtarzalna ukonczona ({1}. raz)!{2}	Battle Pass: η επαναλαμβανόμενη αποστολή ολοκληρώθηκε ({1}η φορά)!{2}
+Nagroda trafila do ekwipunku.	Η ανταμοιβή μπήκε στις αποσκευές σου.
+Battle Pass: misja ukonczona!{1}	Battle Pass: η αποστολή ολοκληρώθηκε!{1}
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: όλες οι αποστολές της σεζόν ολοκληρώθηκαν - παρέλαβε την τελική ανταμοιβή!
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: η τελική ανταμοιβή αυτής της σεζόν έχει ήδη παραληφθεί.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: ολοκλήρωσε πρώτα όλες τις αποστολές της σεζόν.
+Battle Pass: misje wczytane ponownie ({1}).	Battle Pass: οι αποστολές φορτώθηκαν ξανά ({1}).
 an add stone	μια πέτρα προσθήκης
 a change stone	μια πέτρα αλλαγής
+msg {1} {2}	msg {1} {2}
+attrs {1} {2}	attrs {1} {2}
+{1}:{2} {3}:{4}	{1}:{2} {3}:{4}
+{1}:{2}	{1}:{2}
+items {1} {2} {3} {4}	items {1} {2} {3} {4}
+reagent {1} id {2} vnum {3}	reagent {1} id {2} vnum {3}
+progress {1} {2}	progress {1} {2}
+done {1} {2} {3} {4} {5}	done {1} {2} {3} {4} {5}
+state {1} 0	state {1} 0
+state {1} {2}	state {1} {2}
+state {1} 1	state {1} 1
+changed {1}	changed {1}
 {1}:away	{1}:λείπει
-{1} stoi! Zbieramy sie na niego.	Το {1} έσκασε! Μαζευόμαστε εκεί.
 {1} stoi! Chodzcie {2}, zbieramy sie na niego - potrzebuje pomocy!	Το {1} έσκασε! Ελάτε {2}, μαζευόμαστε εκεί - θέλω βοήθεια!
 {1} stoi! Zbieramy sie na niego - potrzebuje pomocy!	Το {1} έσκασε! Μαζευόμαστε εκεί - θέλω βοήθεια!
+{1} stoi! Zbieramy sie na niego.	Το {1} έσκασε! Μαζευόμαστε εκεί.
 Boty trzech krolestw pokonaly: {1} ({2} min).	Τα bots των τριών βασιλείων νίκησαν: {1} ({2} λεπτά).
 Boty z krolestwa {1} pokonaly: {2} ({3} min).	Τα bots από το βασίλειο {1} νίκησαν: {2} ({3} λεπτά).
 Jasne, dodaje cie do znajomych!	Φυσικά, σε προσθέτω στους φίλους!
@@ -37,7 +59,6 @@ Mam juz pelna liste znajomych, sorki.	Η λίστα φίλων μου είναι
 {1} odrzuca zaproszenie do znajomych.	Ο {1} απορρίπτει το αίτημα φιλίας.
 Dolinie Orkow	Κοιλάδα των Ορκ
 Lochu Pajakow	Μπουντρούμι των Αράχνων
-Lochu Pajakow 3	Μπουντρούμι των Αράχνων 3
 Lesie Duchow	Δάσος των Φαντασμάτων
 Czerwonym Lesie	Κόκκινο Δάσος
 Wiezy Demonow	Πύργος των Δαιμόνων
@@ -100,6 +121,8 @@ gdzie sa metki na {1}?	πού είναι τα metin για {1};
 ktos wie gdzie metiny {1} lvl?	ξέρει κανείς πού είναι τα metin {1} lvl;
 zwoj blogoslawienstwa	πάπυρος ευλογίας
 kamien duszy	πέτρα ψυχής
+ile teraz stoja {1}?	πόσο πάνε τώρα τα {1};
+po ile {1} na straganach?	πόσο πάει το {1} στους πάγκους;
 kto jeszcze nie spi? xd	ποιος δεν κοιμάται ακόμα; xd
 nocna zmiana melduje sie	η νυχτερινή βάρδια παρούσα
 dobranoc wszystkim, jeszcze jeden lvl i ide	καληνύχτα σε όλους, ένα lvl ακόμα και φεύγω
@@ -182,15 +205,6 @@ przegralem w karty, znowu xd	έχασα στα χαρτιά, πάλι xd
 halloween trwa, dynie leca z mobow	halloween σε εξέλιξη, οι κολοκύθες πέφτουν από mobs
 ktos juz ma maske dyni?	έχει κανείς ήδη μάσκα κολοκύθας;
 Jack Pumpkin stoi w miescie, widzieliscie?	ο Jack Pumpkin είναι στην πόλη, τον είδατε;
-super kamienie trwaja, metiny stoja po kilka naraz	σούπερ πέτρες σε εξέλιξη, τα metin βγαίνουν πολλά μαζί
-bije metina a obok jeszcze trzy xd	χτυπάω ένα metin και δίπλα άλλα τρία xd
-event na kamienie, kto idzie bic?	event πετρών, ποιος έρχεται να χτυπήσει;
-event rybacki trwa, ktos lowi?	event ψαρέματος σε εξέλιξη, ψαρεύει κανείς;
-ile prob wam wyszlo w puzzlach?	πόσες προσπάθειες σας πήρε το παζλ;
-z wedka nad wode, puzzle same sie nie ulozo xd	με το καλάμι στο νερό, το παζλ δεν λύνεται μόνο του xd
-bylem u Uriela, bonus PD wziety	ήμουν στον Uriel, πήρα το bonus exp
-potega madrosci trwa, idzcie do Uriela	η δύναμη της σοφίας σε εξέλιξη, πηγαίνετε στον Uriel
-z bonusem od Uriela leci szybciej xd	με το bonus του Uriel πάει πιο γρήγορα xd
 event trwa, zbieram co sie da	event σε εξέλιξη, μαζεύω ό,τι μπορώ
 kwiaty dzis wszedzie xd	λουλούδια παντού σήμερα xd
 kto robi event? ile macie?	ποιος κάνει το event; πόσα έχετε;
@@ -213,9 +227,6 @@ Dzieci Kwiaty	Παιδιά των Λουλουδιών
 event wielkanocny	πασχαλινό event
 skrzynki z mobow	σεντούκια από mobs
 Halloween (dynie z mobow)	Halloween (κολοκύθες από mobs)
-super kamienie	σούπερ πέτρες
-potega madrosci u Uriela	δύναμη της σοφίας στον Uriel
-puzzle rybackie	παζλ ψαρέματος
 a summon's walk must end inside the distance that counts as beside the person	η διαδρομή μιας κλήσης πρέπει να τελειώνει μέσα στην απόσταση που μετράει ως δίπλα στο άτομο
 the walk resumes past the stop distance, or it starts and stops on one step	η διαδρομή συνεχίζει πέρα από την απόσταση στάσης, αλλιώς ξεκινά και σταματά σε ένα βήμα
 [Gildia] {1} nie moze do ciebie dojsc.	[Συντεχνία] Ο {1} δεν μπορεί να φτάσει σε σένα.
@@ -309,6 +320,8 @@ kto ma	ποιος έχει
 kto kupi	ποιος αγοράζει
 ktos kupi	αγοράζει κανείς
 kupi ktos	κάποιος αγοράζει
+Mam {1} x{2} na straganie w {3}, {4} yang za calosc	Έχω {1} x{2} στον πάγκο μου {3}, {4} yang όλα μαζί
+Mam {1} na straganie w {2}, {3} yang	Έχω {1} στον πάγκο μου {2}, {3} yang
 Kupie KU {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Αγοράζω ΒΙ {1} - βάλ' το σε μαγαζί στο Joan ή στο Bokjung, τα bots αγοράζουν εκεί
 Kupie {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Αγοράζω {1} - βάλ' το σε μαγαζί στο Joan ή στο Bokjung, τα bots αγοράζουν εκεί
 Nie luruje dla ciebie	Δεν κάνω lure για σένα
@@ -398,6 +411,9 @@ ktos ma {1}? dam {2}/szt	έχει κανείς {1}; δίνω {2}/τμχ
 {1} na {2} najlepiej {3}	{1} για {2} καλύτερα {3}
 {1}, ja na {2} expilem {3}	{1}, εγώ στο {2} έκανα exp {3}
 {1} {2} lvl? {3}	{1} {2} lvl; {3}
+{1} {2} chodzi ok {3}	{1} {2} πάει περίπου {3}
+{1}, {2} stoi teraz po {3}	{1}, το {2} πάει τώρα {3}
+{1} na straganach {2} jest po {3}	{1} στους πάγκους {2} πάει {3}
 siema {1}	γεια {1}
 elo {1}	τι λέει {1}
 hej {1} :)	γεια σου {1} :)
@@ -413,7 +429,6 @@ the client	ο client
 {1}Hired the mercenary {2} ({3} min left)	{1}Προσέλαβα τον μισθοφόρο {2} (ακόμα {3} λεπτά)
 {1}Ide zaoferowac pomoc {2} ({3} yang za godzine)	{1}Πάω να προσφέρω βοήθεια στον {2} ({3} yang την ώρα)
 {1}Going to offer {2} my help ({3} yang an hour)	{1}Πάω να προσφέρω βοήθεια στον {2} ({3} yang την ώρα)
-{1}:{2}	{1}:{2}
 przychodzi gracz do kowala: +9 prosze. kowal: a mial pan kiedys +9? gracz: nie. kowal: no i nie bedzie xd	πάει ένας παίκτης στον σιδερά: +9 παρακαλώ. ο σιδεράς: είχατε ποτέ +9; ο παίκτης: όχι. ο σιδεράς: ε, ούτε θα έχετε xd
 czemu metin nie chodzi na imprezy? bo i tak wszyscy go tam bija :D	γιατί το metin δεν πάει ποτέ σε πάρτι; γιατί κι εκεί όλοι το χτυπάνε :D
 ilu ninja trzeba, zeby wkrecic zarowke? nie wiadomo, nikt ich nigdy nie widzial :P	πόσοι νίντζα χρειάζονται για να αλλάξουν λάμπα; κανείς δεν ξέρει, δεν τους έχει δει ποτέ κανείς :P
@@ -1605,7 +1620,12 @@ Ale czego cena?	Η τιμή τίνος;
 U mnie na straganie	Στο μαγαζί μου
 stoi za	είναι
 U mnie	Εγώ έχω
+Na targu widzialem $ITEM po $PRICE.	Στην αγορά είδα $ITEM προς $PRICE.
+$ITEM chodzi teraz po jakies $PRICE.	Το $ITEM πάει τώρα γύρω στα $PRICE.
+Najtaniej widzialem $ITEM za $PRICE.	Πιο φθηνά είδα το $ITEM προς $PRICE.
+Ceny sie jednak zmieniaja.	Οι τιμές αλλάζουν πάντως.
 Nie wiem, dawno nie widzialem tego na targu.	Δεν ξέρω, καιρό έχω να το δω στην αγορά.
+Ciezko powiedziec, nikt tego ostatnio nie wystawial.	Δύσκολο να πω, κανείς δεν το έβαλε τελευταία.
 Wlasnie ide na targ, zobacze co jest.	Πάω τώρα στην αγορά, θα δω τι έχει.
 Ceny ostatnio skacza, trzeba uwazac.	Οι τιμές τελευταία χοροπηδάνε, πρέπει προσοχή.
 Handel to moja dzialka. Kupuje tanio, sprzedaje drozej.	Το εμπόριο είναι το δικό μου. Αγοράζω φθηνά, πουλάω ακριβότερα.
@@ -2456,6 +2476,9 @@ O, dzieki! Zajrze tam.	Ω, ευχαριστώ! Θα περάσω από εκεί
 No, szukam metek	Ναι, ψάχνω metin
 No, szukam spota na exp	Ναι, ψάχνω spot για exp
 . Wiesz gdzie?	. Ξέρεις πού;
+Dzieki, czyli	Thx, δηλαδή
+. Dobrze wiedziec.	. Καλό να το ξέρω.
+Pytalem ile stoi	Ρώταγα πόσο πάει το
 Zbieramy ekipe na bossa, wbijasz?	Μαζεύουμε παρέα για boss, μπαίνεις;
 Tak, dalej sprzedaje	Ναι, ακόμα πουλάω
 . Chcesz kupic?	. Θες να αγοράσεις;
@@ -2620,9 +2643,9 @@ Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Κανέ�
 Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za {1} minut rozbijamy go razem.	Πύργος των Δαιμόνων! Μαζευόμαστε στο ισόγειο του πύργου δίπλα στο Metin της Σκληρότητας - σε {1} λεπτά το σπάμε όλοι μαζί.
 Gildia {1} ({2}) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za {3} minut. Kto stoi na parterze, wchodzi razem z nimi.	Η συντεχνία {1} ({2}) ξεκινά για τον Πύργο των Δαιμόνων: μαζευόμαστε στο ισόγειο του πύργου, εκκίνηση σε {3} λεπτά. Όποιος είναι στο ισόγειο μπαίνει μαζί τους.
 Rozbijamy Metin Twardosci!	Σπάμε το Metin της Σκληρότητας!
-{1}{2}({3}{4},{5},c{6},hp{7})	{1}{2}({3}{4},{5},c{6},hp{7})
-{1}{2}(offline)	{1}{2}(εκτός σύνδεσης)
-PLAYERBOT_EREBU: parties {1} of {2} - the free bots of 95+ (a healing Shaman each, {3} a party) are {4}/{5}/{6}	PLAYERBOT_EREBU: party {1} από {2} - τα ελεύθερα bot επιπέδου 95+ (από ένας θεραπευτής Σαμάνος ανά party, {3} το party) είναι {4}/{5}/{6}
+farm:{1}/{2}	farm:{1}/{2}
+{1}{2}{3}	{1}{2}{3}
+{1}{2}(lv{3}):{4}%@{5}	{1}{2}(lv{3}):{4}%@{5}
 challenged side gave up	η πλευρά που προκλήθηκε τα παράτησε
 despawn preparation	απομάκρυνση για προετοιμασία
 despawn duel	απομάκρυνση μονομαχίας
@@ -2643,8 +2666,6 @@ ruin skorpiona	ερείπια σκορπιού
 lodowej krainy	παγωμένης χώρας
 ruiny atlantydy	ερείπια ατλαντίδας
 ruin atlantydy	ερείπια ατλαντίδας
-schronienie meley	καταφύγιο του meley
-schronienia meley	καταφύγιο του meley
 wieza demonow	πύργος δαιμόνων
 jak najbardziej	απολύτως
 pewnie ze	φυσικά
@@ -2769,8 +2790,6 @@ nikogo nie ma, wracam do swoich spraw	δεν είναι κανείς, γυρνά
 ok jestem w pt, idziemy	οκ είμαι στο party, πάμε
 git, idziemy	οκ, πάμε
 ok, wchodzimy?	οκ, μπαίνουμε;
-(no cap)	(χωρίς όριο)
-(no scaling)	(χωρίς κλιμάκωση)
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	party για $NA, ψάχνω ακόμα $NEED, lvl $MIN+
 lf $NEED na $NA ($MIN-$MAX lvl)	ψάχνω $NEED για $NA ($MIN-$MAX lvl)
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - μαζεύω party, όποιος είναι $MIN-$MAX ας γράψει
@@ -2794,20 +2813,15 @@ jest ekipa, lecimy	η παρέα είναι έτοιμη, πάμε
 gg wp, $NA za nami ($TIME min)	gg wp, το $NA τελείωσε ($TIME λεπτά)
 gg, $TIME minut na $NA	gg, $TIME λεπτά στο $NA
 gg ez, $NA w $TIME min	gg ez, το $NA σε $TIME λεπτά
-{1}:{2}:{3}s:st{4}	{1}:{2}:{3}s:st{4}
 stone dagger	πέτρινο στιλέτο
 backup weapon	εφεδρικό όπλο
 backup armor	εφεδρική πανοπλία
-talisman:{1}	φυλαχτό:{1}
-{1}{2}:none	{1}{2}:κανένα
-{1}{2}:{3}	{1}{2}:{3}
-{1}:none	{1}:κανένα
-mt2009_ss.{1}{2}	mt2009_ss.{1}{2}
 ({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})	({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})
 ({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})	({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})
 ({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})	({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})
 recording the bots' decisions	καταγραφή των αποφάσεων των bot
 off, nothing recorded	ανενεργό, δεν καταγράφεται τίποτα
+{1}{2}:{3}	{1}{2}:{3}
 draws the stone weapon	τραβάει το πέτρινο όπλο
 takes the bow back	παίρνει πάλι το τόξο
 slot {1} zamiast {2}	θέση {1} αντί για {2}
@@ -2846,7 +2860,6 @@ Moj klucz nie pasuje. Szukajmy dalej!	Το κλειδί μου δεν ταιρι
 Dziekuje! W koncu znalezlismy skrzynie.	Ευχαριστώ! Επιτέλους βρήκαμε το σεντούκι.
 To nie ta skrzynia. Szukajmy dalej!	Δεν είναι αυτό το σεντούκι. Ας συνεχίσουμε να ψάχνουμε!
 Chodzmy dalej!	Πάμε παρακάτω!
-msg {1} {2}	msg {1} {2}
 event {1} {2}	event {1} {2}
 info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}	info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}
 slots {1}	θέσεις {1}
@@ -3165,6 +3178,7 @@ Mlodszy Hazardzista	Νεότερος Τζογαδόρος
 Starszy Hazardzista	Παλαιότερος Τζογαδόρος
 Naczelny Hazardzista	Αρχιτζογαδόρος
 Szalony Hazardzista	Τρελός Τζογαδόρος
+from PLAYERBOT_LOCK_TIMEOUT_MIN	from PLAYERBOT_LOCK_TIMEOUT_MIN
 {1} lv{2}+{3} (ma lv{4}+{5})	{1} lv{2}+{3} (έχει lv{4}+{5})
 {1} lv{2}+{3} (brak)	{1} lv{2}+{3} (λείπει)
 caly ekwipunek lv{1}+{2} ({3} lv{4}+{5})	όλος ο εξοπλισμός lv{1}+{2} ({3} lv{4}+{5})
@@ -3182,10 +3196,10 @@ nothing to sell	δεν υπάρχει τίποτα για πώληση
 offline shop visible	το offline μαγαζί είναι ορατό
 sold out	εξαντλήθηκε
 time is up	ο χρόνος τελείωσε
+the Stajenny	ο Σταβλίτης
+the Dozorca	ο Αποθηκάριος
 (the statement failed)	(η εντολή απέτυχε)
 NOW() + INTERVAL {1} SECOND	NOW() + INTERVAL {1} SECOND
-playerbot.r67_id_{1}	playerbot.r67_id_{1}
-playerbot.r67_n_{1}	playerbot.r67_n_{1}
 do PŻ	στα HP
 odp strzaly	αντ. βέλη
 odp sztylety	αντ. στιλέτα
@@ -3366,8 +3380,10 @@ Najpierw musze wstac.	Πρώτα πρέπει να σηκωθώ.
 Juz lowie ryby. Zawolaj mnie (Przywolaj), jesli mam wrocic wczesniej.	Ήδη ψαρεύω. Φώναξέ με (Κλήση) αν πρέπει να γυρίσω νωρίτερα.
 Jestem na zakupach - najpierw mnie zawolaj.	Είμαι για ψώνια - φώναξέ με πρώτα.
 Na ryby potrzebuje {1} poziomu.	Για ψάρεμα χρειάζομαι επίπεδο {1}.
+Daj mi Karte Wedkarska (w oknie mojej torby) - bez niej nie moge lowic.	Δώσε μου την Άδεια Ψαρέματος (στο παράθυρο της τσάντας μου) - χωρίς αυτήν δεν μπορώ να ψαρέψω.
 Stad nie dojde nad wode - zabierz mnie do pierwszej wioski, tam jest lowisko.	Από εδώ δεν φτάνω στο νερό - πάρε με στο πρώτο χωριό, εκεί υπάρχει ψαρότοπος.
-Ide na ryby. Lowie, dopoki mnie nie zawolasz (Przywolaj).	Πάω για ψάρεμα. Ψαρεύω μέχρι να με φωνάξεις (Κλήση).
+Ide na ryby. Lowie, dopoki Karta Wedkarska nie wygasnie - zawolaj mnie (Przywolaj), jesli bede potrzebny.	Πάω για ψάρεμα. Ψαρεύω μέχρι να λήξει η Άδεια Ψαρέματος - φώναξέ με (Κάλεσμα) αν με χρειαστείς.
+Karta Wedkarska sie skonczyla - wracam do ciebie.	Η Άδεια Ψαρέματος έληξε - γυρνάω σε σένα.
 Jestem na zakupach. Zawolaj mnie, jesli mam wrocic wczesniej.	Είμαι για ψώνια. Φώναξέ με αν πρέπει να γυρίσω νωρίτερα.
 Czekam tutaj. Zawolaj mnie, kiedy bede potrzebny.	Περιμένω εδώ. Φώναξέ με όταν με χρειαστείς.
 Od ciebie zostawiam {1} rzeczy:	Από σένα κρατάω {1} πράγματα:
@@ -3449,7 +3465,6 @@ Ten stos jest juz pelny.	Αυτή η στοίβα είναι ήδη γεμάτη
 Polaczone.	Συγχωνεύτηκε.
 Przeniesione.	Μεταφέρθηκε.
 Kamieni smoka nie da sie tu przekazac.	Οι πέτρες δράκου δεν μπορούν να δοθούν εδώ.
-Broni Mlodych Bohaterow nie da sie przekazac.	Τα όπλα των Νέων Ηρώων δεν μπορούν να δοθούν.
 Nie ma tego w twojej torbie.	Αυτό δεν υπάρχει στην τσάντα σου.
 Dolozone do stosu towarzysza: {1} z {2}.	Προστέθηκε στη στοίβα του συντρόφου: {1} από {2}.
 Dane towarzyszowi:	Δόθηκαν στον σύντροφο:
@@ -3908,10 +3923,6 @@ Zuo event: fighting a boss	Event Zuo: μάχομαι με boss
 walks to the portal	περπατά προς την πύλη
 goes for the guardian	πηγαίνει για τον φύλακα
 hunts while the guardian is away	κυνηγά όσο λείπει ο φύλακας
-an element a Loch spot	ένα στοιχείο ένα spot Loch
-fastBossSpawn{1}	fastBossSpawn{1}
-{1}{2}:{3}:{4}k	{1}{2}:{3}:{4}k
-a census slot a map	μια θέση απογραφής ένας χάρτης
 revive {1}	ανάσταση {1}
 {1}{2}/lv{3}/{4}%{5}	{1}{2}/lv{3}/{4}%{5}
 zbieram pt do swiatyni zodiaku ({1}), jeszcze {2} osob, idziemy na {3} pietro	μαζεύω party για τον ναό του ζωδιακού ({1}), ακόμα {2} άτομα, πάμε στον {3} όροφο
@@ -3919,7 +3930,6 @@ zodiak {1}, {2} wolnych miejsc, kto ma animosfery?	ζωδιακός {1}, {2} ε�
 pt na zodiaka {1}, wbijac pod portal na dziedzincu	party για ζωδιακό {1}, μπείτε στην πύλη στην αυλή
 zrun_{1}	zrun_{1}
 do Lochu Pajakow 2	στο Μπουντρούμι των Αράχνων 2
-do Lochu Pajakow 3	στο Μπουντρούμι των Αράχνων 3
 do Lasu	στο Δάσος των Φαντασμάτων
 do Doyyumhwaji	στο Doyyumhwaji
 do Groty Wygnancow	στη Σπηλιά της Εξορίας
@@ -3927,24 +3937,13 @@ do Groty Wygnancow 2	στη Σπηλιά της Εξορίας 2
 do Swiatyni Ochao	στον Ναό του Ochao
 do Doliny Cyklopow	στην Κοιλάδα των Κυκλώπων
 na Pustkowie Faraona	στην Ερημιά του Φαραώ
-na Wezowe Pole	στο Πεδίο των Φιδιών
-do Krainy Gigantow	στη Γη των Γιγάντων
 do Zakletego Lasu	στο Μαγεμένο Δάσος
-do Szczeliny Czasu	στη Ρωγμή του Χρόνου
-na Hydre	στην Ύδρα
 na Przyladek Smoczej Glowy	στο Ακρωτήρι Κεφαλή του Δράκου
 na Zbocze Gautama	στην Πλαγιά της Αυγής
 do Nefrytowej Zatoki	στον Κόλπο της Μαύρης Άμμου
 w Gromiste Gory	στα Βουνά της Βροντής
-do Opuszczonej Twierdzy	στο Εγκαταλελειμμένο Φρούριο
-do Dongan	στο Dongan
-do Seoganland	στο Seoganland
-do Namgan	στο Namgan
-na Przelecz Yilad	στο Πέρασμα Yilad
-do Wawozu Polnocnego Wiatru	στο Φαράγγι του Βόρειου Ανέμου
-do Rozpadliny Dusz	στη Ρωγμή των Ψυχών
-do Schronienia Polnocnego Wiatru	στο Καταφύγιο του Βόρειου Ανέμου
-do Zejscia Polnocnego Wiatru	στην Κατάβαση του Βόρειου Ανέμου
+na Wezowe Pole	στο Πεδίο των Φιδιών
+do Krainy Gigantow	στη Γη των Γιγάντων
 $X na CH$N	$X στο CH$N
 $A albo $B	$A ή $B
 $A lub $B	$A ή $B

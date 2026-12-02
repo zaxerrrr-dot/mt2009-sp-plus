@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - our quests and quest libraries (tools/i18n/data/quest_custom_pl.tsv)
-# Polish<TAB>tr (by hand; UTF-8). tools/i18n/extract_server_texts.py --check tr lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>tr (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
     2 Ładne + Dusza = Zacny (30%)	    2 Orta + Ruh = İyi (%30)
     3 Drobne + Dusza = Ładny (35%)	    3 Ufak + Ruh = Orta (%35)
     5 Małych + Dusza = Drobny (45%)	    5 Küçük + Ruh = Ufak (%45)
@@ -30,6 +29,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(eşyanın üzerine gel). Başarısız olursa malzemeler yok olur.
 (PB) od każdego z was.	(TS) her birinizden.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(TS). Görev bitince geri gel.
+(poziom trudnosci swiata).	(dünya zorluk seviyesi).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(rölik üzerine sağ tık) ve ruhlarla ona bonus ekle.
 (SZC) od każdego z was.	(ZÇ) her birinizden.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(ZÇ). Görev bitince geri gel.
@@ -39,6 +39,9 @@
 +120 Obrony	+120 Savunma
 +140 Obrony	+140 Savunma
 +5% albo +10%. Każda maska jest inna. 	+%5 ya da +%10. Her maske farklıdır. 
++5% p. Bossom, +5% p. Metinom.	+5% Boss'lara karşı, +5% Metin'lere karşı.
++5% p. Metinom - na stałe.	+5% Metin'lere karşı - kalıcı.
++5% Silny p. Potworom, +5% p. Bossom,	+5% Canavarlara karşı güçlü, +5% Boss'lara karşı,
 +51 Wartości Ataku	+51 Saldırı Değeri
 +60 Wartości Ataku	+60 Saldırı Değeri
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- Coşku Ayakkabısı +5..+9 - onlardan Okyanus Ayakkabısı yaparım.
@@ -59,7 +62,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 Gece jediti ve silah için 5 Kuzey Rüzgarı Örsü
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 Örs, 5 silah planı, 5 Aşındırıcı,
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 Yang ya da tecrübe,
+12 + 12 na Różdżkę 	12 + 12 karşılığında Değnek 
 120 i Championem 4, 600 pkt rankingu gildii	120 ve Şampiyon 4, 600 lonca sıralama puanı
+15 Różdżek na Bambi 	15 Değnek karşılığında Bambi 
+15 Różdżek na Kometę 	15 Değnek karşılığında Yıldız 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	2 parça: +500 HP, canavarlara karşı +%1 güç; 3 parça: +1500 HP, canavarlara karşı +%5 güç
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	2 parça: +500 HP, +%3 hareket hızı; 3 parça: +1500 HP, +%7 hareket hızı
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	2 parça: +500 HP, +%5 EXP; 3 parça: +1500 HP, +%15 EXP
@@ -72,13 +78,20 @@
 300 - 399 punktow - srebrna	300 - 399 puan - gümüş
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	4. - 10. sıra: 1x Altın Yutnori kupası
 400 punktow i wiecej - zlota	400 puan ve üstü - altın
+5 Skarpetek 	5 Çorap 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 Çelik, bir uyanış taşı ve 2 500 000 Yang.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 Yang, tecrübe ya da
+50% more drops, and you drop items when you die, as the	50% daha fazla ganimet kazanırsın, ölünce de eşya düşürürsün, tıpkı
 550 punktów i więcej	550 puan ve üstü
+6 Grzańców 	6 Punç 
 6. i 7. bonus (Seon-Hae)	6. ve 7. bonus (Seon-Hae)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	75. eşya seviyesi ve en az +7 geliştirme.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 ya da 16000 puan - türüne bağlı olarak.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[Lonca] Lonca hazinesinden %d Yang, envanterinden %d Yang ödendi.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Risk] Yüksek Risk: +50% deneyim, +50% ganimet. Yüksek Risk'teki diğer oyuncular seni her yerde, kendi krallığında bile öldürebilir ve onlar öldürürse eşya düşürürsün. Risksiz oyuncular seninle savaşamaz, sen de onlarla savaşamazsın.
+[Risk] No Risk: the ordinary rules apply.	[Risk] Risksiz: normal kurallar geçerlidir.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Risk] Yüksek Risk'tesin: +50% deneyim, +50% ganimet ve herkes seni öldürebilir. Herhangi bir Muhafız veya Şehir Bekçisi bunu değiştirir.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	ve Kar Tanesi Sihrini al. Ho ho ho! 
 a kto polegnie, wraca do portu.	ve düşen limana geri döner.
 a nie każdy nadaje się do badań.	ve her biri araştırmaya uygun değil.
 a obecne bonusy celu zostana nadpisane.	ve hedefin mevcut bonuslarının üzerine yazılır.
@@ -100,6 +113,7 @@ albo trzy kolejne liczby daja punkty - seria	ya da art arda üç sayı puan veri
 albo u Statuy Wojownika (z odłamków I).	ya da Savaşçı heykelinde (I parçacıklarından).
 Alchemia to nieobliczalna nauka i każdy kolejny	Simya öngörülemez bir bilimdir ve her yeni
 Alchemik w Dongan potrzebuje pomocy.	Dongan'daki Simyacının yardıma ihtiyacı var.
+and it shows. Any Guardian or City Guard will take	ve bu belli oluyor. Herhangi bir Muhafız veya Şehir Bekçisi
 Appaloosa bedzie z toba o 7 dni dluzej.	Appaloosa seninle 7 gün daha uzun kalacak.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	İlaç Çantası! Cesaretine hayranım - nasıl başardın
 Apteczka! W ostatniej chwili - dziękuję.	İlaç Çantası! Son anda - teşekkürler.
@@ -131,10 +145,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	Beyaz Ejderha Balathor buz mahzen
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	Örümcek Barones %d:%02d sürede yenildi! Zindan tamamlandı.
 Baronówny zagnieździły się między regałami i nikt	Baronesler raflar arasına yuva yaptı ve kimse
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	seçilen zırha göre boya ve plakalar, 10 000 000 Yang
+bałwan zostawia Skrzynię Płatków Śniegu.	kardan adam bir Kar Tanesi Sandığı bırakır.
 Beran-Setaou (PB) został pokonany!	Beran-Setaou (TS) yenildi!
 Beran-Setaou (SZC) został pokonany!	Beran-Setaou (ZÇ) yenildi!
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	Beran-Setaou öldü. Yakında hepiniz geri
 Beran-Setaou został pokonany!	Beran-Setaou yenildi!
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	Beran-Setaou: Ejderha Pulu ve Ejderha Pençesi alırsın.
 BETA: czas skrocony do 10s	BETA: süre 10 sn'ye kısaltıldı
 BETA: DT jest dostepne od 2 etapu.	BETA: DT 2. aşamadan itibaren kullanılabilir.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	Atlantis Bileti olmadan derinliklerde hayatta kalamazsın. Onu Atlantis Büyücüsünden al.
@@ -220,6 +236,7 @@ Błyskawicy	Şimşek
 błyskawicę, lód, wiatr, ziemię albo mrok.	şimşek, buz, rüzgar, toprak ya da karanlık.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	Parlak - 10x Güzel kaos taşı ve 5 000 000 Yang,
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	Hata yapmak insanidir - akıllıca seç.
+cannot touch them. In exchange, 50% more experience and	onlara dokunamazsın. Karşılığında 50% daha fazla deneyim ve
 całą drużynę stojącą obok.	yanında duran tüm grubu.
 Cel (otrzyma bonusy zrodla):	Hedef (kaynağın bonuslarını alır):
 Chaegirab ciągle jeszcze zajęty jest swoimi	Chaegirab hala kendi
@@ -227,12 +244,15 @@ Chaegirab w Dongan potrzebuje pomocy.	Dongan'daki Chaegirab'ın yardıma ihtiyac
 Chaos w Zaklętym Lesie	Büyülü Ormanda Kaos
 Chcesz opuścić Kryptę Balathora?	Balathor'un Mahzeninden çıkmak istiyor musun?
 Chcesz teraz wymienić Kartę Maski Dyni	J. Pumpkin Maskesi Kartını şimdi değiştirmek
+Chcę Czar Płatków Śniegu 	Kar Tanesi Sihri istiyorum 
 Chcę zabić tego smoka!	Bu ejderhayı öldürmek istiyorum!
+cheat?	hile mi?
 choć jeden, żaden cios go nie zrani.	bir tane bile olsa, hiçbir darbe ona işlemez.
 Cialo (Body)	Gövde (Body)
 ciebie ekwipunek Smoka Mroku.	sana Karanlık Ejderha teçhizatı.
 cię wieczne potępienie.	sana sonsuz lanet.
 Co mam zrobic?	Ne yapmalıyım?
+Co mi przynosisz? 	Bana ne getirdin? 
 co najmniej jednego towarzysza z grupy.	gruptan en az bir arkadaş.
 Co się dzieje?! Morze się wzburzyło... Czyżby	Neler oluyor?! Deniz kabardı... Yoksa
 Codzienna misja Świat Iluzji: Nemere pokonany.	Günlük görev İllüzyon Dünyası: Nemere yenildi.
@@ -240,11 +260,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	Günlük görev İllüzyon Dün
 Codzienna misja: Świat Iluzji	Günlük görev: İllüzyon Dünyası
 Cor Draconis (zwyczajne, szlachetne), perły,	Cor Draconis (sıradan, asil), inciler,
 Cos poszlo nie tak.	Bir şeyler ters gitti.
+cruellest do.	en acımasız olanlar yapar.
+Czar Płatków Śniegu. 	Kar Tanesi Sihri. 
 Czarna Magia	Kara Büyü
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	süre - 10 ile 60 dakika arası. Yılan tozu bir dakika ekler.
 Czas minął - Alastor wypędza was z Głębi.	Süre doldu - Alastor sizi Derinliklerden kovuyor.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	Süre doldu! Sung Mahi seni kuleden atıyor.
 Czas minął. Możesz spróbować jeszcze raz.	Süre doldu. Bir kez daha deneyebilirsin.
+Czas minął. Wróć do Stajennego.	Süre doldu. Seyis'e geri dön.
 Czas oczekiwania został skrócony.	Bekleme süresi kısaltıldı.
 Czas odbioru nagrod juz minal.	Ödül alma süresi zaten geçti.
 czeka Morkhot, władca głębin.	derinliklerin efendisi Morkhot bekliyor.
@@ -281,6 +304,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	Nemere (TS) karşısına çık
 Czy jesteście gotowi stanąć przed Nemere (SZC),	Nemere (ZÇ) karşısına çıkmaya hazır mısınız,
 Czy na pewno chcesz zregenerować wszystkie portale?	Tüm portalları yenilemek istediğine emin misin?
 Czy na pewno chcesz zregenerować?	Yenilemek istediğine emin misin?
+Czy przyniosles ze soba odpowiednie przedmioty,	Doğru eşyaları yanında getirdin mi,
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	Gnoll Mağaralarını hala hatırlıyor musun
 Czy znasz legendę o Świątyni Zodiaku?	Zodyak Tapınağı efsanesini biliyor musun?
 czyste egzemplarze.	temiz kopyalar.
@@ -348,10 +372,13 @@ Dopalacz: Wir Miecza	Güçlendirme: Kılıç Çevirme
 Dopalacz: Zasadzka	Güçlendirme: Suikast
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	Herhangi bir karşı saldırıyı P seviyesine çıkarınca güçlendirmeyi öğrenirsin.
 dopiero początek. Teraz potrzebuję Klejnotów	sadece başlangıç. Şimdi Mücevherlere ihtiyacım var
+Dopóki działa czar, pokonane potwory dają 	Sihir aktifken yenilen canavarlar sana 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	Onlardan biri bile ayakta olduğu sürece ejderhaya zarar verilemez.
 Doskonały okaz! Dziękuję.	Mükemmel bir örnek! Teşekkürler.
 dostajesz jeden taki Łup za każdą postawioną talię.	ortaya koyduğun her deste için böyle bir ganimet alırsın.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	1 Dublon alırsın, doğru olanı bulduğumuzda
+dostaniesz magiczną nagrodę. 	büyülü bir ödül kazan. 
+dostaniesz nagrodę. Wesołych Świąt! 	bir ödül kazan. Mutlu Noeller! 
 dostaniesz ode mnie maski! He he! 	benden maskeler alacaksın! He he! 
 Dostarcz apteczkę Zwiadowcy	İlaç Çantasını Casusa götür
 doszedł na szczyt i obronił statek przed Hydrą.	zirveye ulaştı ve gemiyi Hidra'dan korudu.
@@ -392,6 +419,8 @@ Dziekuje! Oto twoje szkatulki.	Teşekkürler! İşte sandıkçıkların.
 Dziekuje, ze mnie tu odprowadziles.	Beni buraya kadar getirdiğin için teşekkürler.
 Dziesieciu graczy z najwieksza suma punktow	En yüksek toplam puana sahip on oyuncu
 Dziesięciu graczy z najwyższym łącznym wynikiem	En yüksek toplam skora sahip on oyuncu
+Dzisiaj już dostałeś ode mnie Grzaniec.	Bugün benden zaten bir Punç aldın.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Bugün zaten 5 değnek takas ettin. Sonra gel. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	Benim gücüm sayesinde Uyanış Zindanlarına girersin.
 Dzięki temu skróci się czas oczekiwania. Wybierz	Böylece bekleme süresi kısalır. Seç
 Dzięki tobie moje badania są ukończone.	Senin sayende araştırmalarım tamamlandı.
@@ -436,6 +465,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	A�
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	Aşama 2: doğru Metin Taşını yok et! Tek şansın var.
 Etap ukończony - przejdź przez portal	Aşama tamamlandı - portaldan geç
 Event jeszcze trwa - nagrody za ranking	Etkinlik hala sürüyor - sıralama ödüllerini
+Event Płatków Śniegu - co to jest? 	Kar Tanesi Etkinliği - nedir bu? 
+Event się skończył, ale wymiany są jeszcze	Etkinlik sona erdi, ama takaslar hâlâ
+Event się skończył. 	Etkinlik sona erdi. 
+Event teraz nie trwa. 	Etkinlik şu anda devam etmiyor. 
+Event właśnie trwa. Wesołych Świąt! 	Etkinlik şu anda devam ediyor. Mutlu Noeller! 
 eventu odbiera tu po jego końcu (przez 7 dni):	etkinliğin sonunda burada alır (7 gün boyunca):
 Ewolucja zawsze się udaje i daje +1 poziom,	Evrim her zaman başarılı olur ve +1 seviye verir,
 Fabuła	Hikaye
@@ -446,6 +480,7 @@ Gardziel Am-heha	Am-heh Yutağı
 Gaya biorę sam z twojego licznika Gaya.	Gaya'yı Gaya sayacından kendim alırım.
 Gaya biorę z twojego licznika Gaya.	Gaya'yı Gaya sayacından alırım.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	Gaya'yı Gaya sayacından alırım. Bir tarife tıkla,
+gałązek dostaniesz Śnieżną Czarodziejską 	ve 12 Dal karşılığında bir Kar Tanesi 
 gdy się nie uda, hełm i materiały przepadają.	başarısız olursa kask ve malzemeler yok olur.
 gdy skończę.	bitirdiğimde.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	Gemi yola çıkınca geri dönüş yok - Hidra
@@ -493,6 +528,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	Sürgün Mağarası
 Grota Wygnańców 2 (zablokowane)	Sürgün Mağarası 2 (kilitli)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	Sürgün Mağarası 2'ye yalnızca Sürgün Mağarası'ndan gidilebilir.
 Grrr, to nie jest kryształ Metin, lecz kawałek	Grrr, bu bir Metin kristali değil, bir parça
+Grzaniec dostaną postaci od %d poziomu.	Punç %d. seviyeden itibaren karakterlere verilir.
+Grzańce daję ci sam raz na 24 godziny, a	Punçları sana 24 saatte bir kendim veririm,
 Głębie (silny)	Derinlikler (güçlü)
 Głębie (słaby)	Derinlikler (zayıf)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	Derinlikler sizi şimdi içeri almıyor. Birazdan tekrar dene.
@@ -509,8 +546,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	Hey! Taşa dönüştürüldüğüm
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	Hey, sen! Evet, sen! Bir şeyler yapabilen birine
 hełm 120. poziomu dla każdej klasy. Połóż materiały	her sınıf için 120. seviye kask. Malzemeleri koy
 Hełmy na 100 poziom	100. seviye kasklar
+High Risk	Yüksek Risk
+High Risk: others who chose it may kill you, anywhere,	Yüksek Risk: bunu seçen diğerleri seni her yerde öldürebilir,
 Hmm... Nie mam maski, która pasowałaby	Hmm... Sana uyacak bir maskem
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	Hmmm, bu eğrelti otu ne yazık ki hasarlı. Hiç
+Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho! Kar Tanesi Etkinliği sırasında
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, yeterince Çorap toplamışsın. Hmm,
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	Hwacha henüz hazır değil (Ateşli Ok gerekiyor).
 Hydra pokonana! Statek może teraz dopłynąć do	Hidra yenildi! Gemi artık şuraya gidebilir:
 i 400 000 Yang. Szansa zależy od plusa butów:	ve 400 000 Yang. Şans ayakkabının artısına bağlı:
@@ -524,6 +565,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	ve malzemeler - tüm tarifl
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	ve düzgün çalışmayabilir. Onu sahibi açar
 i Podziemnych Lodowych Golemów w Grocie.	ve Mağaradaki Yeraltı Buz Golemleri.
 i Starożytna Dżungla (wiatr). Odporność	ve Antik Orman (rüzgar). Direnç
+i stały bonus konia: +5% Silny p. Potworom,	ve atın kalıcı bonusu: +5% Canavarlara karşı güçlü,
 i te dodane. Im wyższy poziom szaty, tym większa	ve eklenenler. Elbisenin seviyesi ne kadar yüksekse, o kadar büyük
 i wrócić do Portu Nowego Kontynentu?	ve Yeni Kıta Limanına dönmek istiyor musun?
 i Zaczarowanego Lasu (wiatr) oraz lochy:	ve Büyülü Orman (rüzgar) ile zindanlar:
@@ -545,6 +587,7 @@ innym... Czegoś takiego na pewno jeszcze nie	başka... Böyle bir şeyi kesinli
 Inteligencja %d.	Zeka %d.
 Inteligencja - trucizna, ogień i krwawienie	Zeka - zehir, ateş ve kanama
 Inteligencja Sung Ma	Sung Ma Zekası
+it back.	geri al.
 ja wyrzucasz. Trzy karty o tej samej liczbie	onu atarsın. Aynı sayıda üç kart
 Jak grac w Okey?	Okey nasıl oynanır?
 Jak ma sie nazywac?	Adı ne olsun?
@@ -617,6 +660,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	Sefer hala sürüyorsa, 
 Jotun Thrym (PB) przybył do Erebu!	Jotun Thrym (TS) Erebos'a geldi!
 Jotun Thrym (SZC) przybył do Erebu!	Jotun Thrym (ZÇ) Erebos'a geldi!
 Jotun Thrym przybył do Erebu!	Jotun Thrym Erebos'a geldi!
+Juki: odblokowano kolejny rząd.	Juki: bir sonraki sıra açıldı.
 Juz mam to blogoslawienstwo.	Bu kutsamaya zaten sahibim.
 ją pokonali.	onu yendi.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	Taştan bir Gizemli tılsım yaparım. Üretim penceresinde
@@ -638,6 +682,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	Yohara Met
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	Yohara Metin taşı 1. Şampiyon Seviyesi gerektirir.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	bir uyanış taşı ve 2 500 000 Yang. Taş belirler
 Kamień użyty na złej steli się rozpadnie.	Yanlış stelde kullanılan taş parçalanır.
+Karta Wedkarska	Balıkçılık Ruhsatı
+Karte Wedkarska sprzedaje od 30 poziomu.	Balıkçılık Ruhsatı 30. seviyeden itibaren satılıyor.
 karty Okey. 24 karty tworza zestaw kart.	Okey kartları. 24 kart bir kart destesi oluşturur.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	Şeytan Katakombu: 1 saniye sonra zindandan çıkacaksın.
 Każda klasa i droga ma swój dopalacz - twój to:	Her sınıfın ve yolun kendi güçlendirmesi var - seninki:
@@ -646,6 +692,7 @@ Każde pełne 10% Siły daje też +1% do	Her tam %10 Güç ayrıca doğrudan +%1
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	Her gün her zaman iki farklı tapınak[ENTER]açılır.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	Herkes %d. seviye, Şampiyon 4 olmalı ve 24 saattir loncada bulunmalı. Şartı karşılamayanlar:
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	Her savaşçı Altın Ejderha Kutusundan bir ödül seçebilir - bunun için bir dakikanız var.
+kieszenie na mikstury - im wyżej go	iksir cepleri - onu Demirci'de ne kadar
 Klejnoty dla Seona-Pyeonga	Seon-Pyeong için Mücevherler
 Klejnoty Zawiści wypadają z Podziemnych Lod.	Kin Mücevherleri Yeraltı Buz Golemlerinden
 Klejnoty Zawiści zdradziły mi wiele, ale to	Kin Mücevherleri bana çok şey anlattı, ama bu
@@ -763,6 +810,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	Ejderha İni: geçit beklem
 Leże Smoka: przejście się otwiera...	Ejderha İni: geçit açılıyor...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	sayısız savaş. En Tai Hükümdarını (ZÇ) bul ve
 Liczy się łączna liczba punktów ze wszystkich gier	Tüm oyunlardaki toplam puan sayılır
+Limit odnowi się za %d godz. %d min.	Limit %d sa. %d dk. sonra sıfırlanır.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	Zindan sizi şimdi alamıyor. Birazdan tekrar dene.
 Loch Pająków 1 (Kuahklo Dong)	Örümcek Zindanı 1 (Kuahklo Dong)
 Lochy Przebudzenia	Uyanış Zindanları
@@ -801,8 +849,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	İlaç sende. Şuna götür: Cha
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	İlaç sende. Şuna götür: Silah Satıcısı (Dongan).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	İlaç sende. Şuna götür: Zırh Satıcısı (Dongan).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	İlaç sende. Şuna götür: Uriel (Dongan).
+Masz za mało miejsca w ekwipunku. 	Envanterinde yeterli alan yok. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	Rütbe puanın çok az - rütben sıfırın altına düşer.
 Masz za mało Yang.	Yeterli Yang'ın yok.
+Masz za mało śnieżek lub gałązek bałwana. 	Yeterli Kartopu veya Kardan Adam Dalın yok. 
 Masz za niski poziom.	Seviyen çok düşük.
 materialy, Yang i szanse (najedz na przedmiot).	malzemeler, Yang ve şanslar (eşyanın üzerine gel).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	Malzemeler, Yang ve şanslar - pencerede (eşyanın üzerine gel).
@@ -869,6 +919,7 @@ mozesz wybrac od razu.	hemen seçebilirsin.
 Mozesz zabrac w droge stalego towarzysza: postac,	Yola kalıcı bir yoldaş alabilirsin: bir karakter,
 Może później	Belki sonra
 może się nie udać.	başarısız olabilir.
+możesz ode mnie dostać Czar Płatków Śniegu.	benden Kar Tanesi Sihri alabilirsin.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	Yalnız ya da grupla girebilirsin; gruptaki botlar biletsiz girer.
 możesz znaleźć Kartę Maski Dyni. 	J. Pumpkin Maskesi Kartı bulabilirsin. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	Yalnızca bir karşı saldırın olabilir. Eğitim Dönüşüm Parşömeni
@@ -885,6 +936,7 @@ mu apteczkę.	ona ilaç çantasını.
 musi najpierw osiągnąć stopień G1 (księgami).	önce G1 derecesine ulaşmalı (kitaplarla).
 Musisz dalej szukać.	Aramaya devam etmelisin.
 Musisz jeszcze trochę potrenować! Wróć, gdy	Biraz daha antrenman yapmalısın! Geri gel,
+Musisz mieć %d poziom, aby otrzymać 	Şu sihri almak için %d. seviye olmalısın: 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	Girmek için en az 12 Animosfer[ENTER]yüklemelisin.
 Mój przyjaciel Chaegirab bada teraz nowy	Dostum Chaegirab şimdi yeni bir şey araştırıyor
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	Demir Ejderhanın tapınağı tek bir ateşli[ENTER]nefesle 12 Zodyak bekçisinin onuruna[ENTER]yükselttiği söylenir. Bekçilerin kutsal[ENTER]odalarından dönen cesurları ün, onur ve[ENTER]sonsuz zenginlikler bekler.
@@ -904,6 +956,7 @@ Na nagrodę jest jeszcze za wcześnie.	Ödül için henüz çok erken.
 na niej już żadnych zarodników. Przynieś mi inną.	üzerinde hiç spor kalmamış. Bana başkasını getir.
 na nowym kontynencie.	yeni kıtada.
 Na pewno poddać wyprawę?	Seferden gerçekten vazgeçilsin mi?
+na pewno te właściwe! Wesołych Świąt! 	kesinlikle doğru olanlar! Mutlu Noeller! 
 Na pewno? Towarzysz odejdzie, a jego postac	Emin misin? Yoldaş ayrılacak, ve karakteri
 Na pokład!	Herkes gemiye!
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	10, 20, 30, 40, 50, 60 ve 70. seviyede - her zaman
@@ -938,6 +991,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	Ödül: 5 825 000 EXP ve 5 Alp Gül�
 Nagroda: 7 766 000 PD i 10 Wód Young.	Ödül: 7 766 000 EXP ve 10 Yöng Suyu.
 Nagroda: 7 766 000 PD.	Ödül: 7 766 000 EXP.
 Nagroda: 776 600 PD.	Ödül: 776 600 EXP.
+Nagroda: Czarny Rumak (30 poziom)	Ödül: Kara At (30. seviye)
 Nagroda: Książka Przebudzenia. Misję można	Ödül: Uyanış kitabı. Görev
 Nagrody dla najlepszych	En iyilere ödüller
 Nagrody w Łupach Królewskich	Kraliyet Ganimetindeki ödüller
@@ -991,6 +1045,7 @@ Nemere: Klucz Mrozu otworzył przejście.	Nemere: Ayaz Anahtarı geçidi açtı.
 Nemere: Lodowy Klucz otworzył przejście.	Nemere: Buz Anahtarı geçidi açtı.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	Nemere: Sefere başlamak için Taş Aslan ile konuş.
 Nic	Hiçbir şey
+Nic, dziękuję 	Hiçbir şey, teşekkürler 
 Nie atakuje pierwszy	Önce saldırmaz
 nie bedzie mi szkodzic.	bana zarar vermeyecek.
 Nie będziesz żałować, że zostałem przez ciebie	Seni yanıma aldığıma pişman
@@ -1062,6 +1117,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	tehlikeli. Hazırsan 
 Niebieskie Pudło Zodiaku	Mavi Zodyak Sandukası
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	%s sana Uyanış Prizması'nın nasıl[ENTER]yapıldığını anlatsın.
 Niech moje błogosławieństwo ci w tym pomoże.	Bunda kutsamam sana yardım etsin.
+niech no zobaczę. Fuj, co za zapach! Ale to	bir bakayım. Öff, bu ne koku! Ama bunlar
 niedopracowana. Tak to już bywa z alchemią.	yarım kalmış. Simya böyledir işte.
 Niedziela (WSZYSTKIE)	Pazar (HEPSİ)
 niego wrócić?	ona geri dönmek mi?
@@ -1090,6 +1146,8 @@ Niszczyciele En-Tai noszą Rosę En-Tai - z niej	En Tai İmhacıları En Tai Şe
 Niszczycieli En-Tai.	En Tai İmhacıları.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	ardında İsfet Steli'nin (TS) gizli mekanizması var. Dişliyi iblisler taşır.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	ardında İsfet Steli'nin (ZÇ) gizli mekanizması var. Dişliyi iblisler taşır.
+No Risk	Risksiz
+No Risk: the ordinary rules.	Risksiz: normal kurallar.
 Nowa wyprawa	Yeni sefer
 Nowego Kontynentu.	Yeni Kıta'nın.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	Yeni kask +0 olur, eskisinin bonusları ve taşları kaybolur.
@@ -1170,6 +1228,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	%s yok ettikten sonra yarın bana
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	Parça ufalanıyor - Yılan başı kımıldamıyor bile.
 Odłamek Smoczego Kamienia?!	Ejderha Taşı Parçası mı?!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	parça için 10 kül daha lazım. Topla onları
+Odłamki Energii wydobywa Alchemik	Enerji Parçalarını Simyacı çıkarır
 Ogień i wiatr (mapa 2)	Ateş ve rüzgar (harita 2)
 Ognia	Ateş
 Ognioszczyt	AteşTepesi
@@ -1184,6 +1243,7 @@ Opusc Swiatynie	Tapınaktan ayrıl
 Opuszczona Twierdza	Terk Edilmiş Kale
 Opuść Leże Smoka	Ejderha İni'nden ayrıl
 Opuść Schronienie	Sığınaktan ayrıl
+oraz zbroje w legendarny, potezniejszy ekwipunek.	ve zırhı efsanevi, daha güçlü ekipmana dönüştürebilirim.
 Ornament i drugi Talizman +0 tego	Süs ve aynı türden ikinci bir +0 Tılsım
 osiągniesz co najmniej poziom 35.	en az 35. seviyeye ulaştığında.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	Son Metin düştü - Beran-Setaou (TS) kalkanını kaybetti!
@@ -1202,6 +1262,7 @@ Otrzymujesz kwiaty żywiołu: %d	Element çiçeği aldın: %d
 Otrzymujesz niebieskie pudła Zodiaku: %d	Mavi Zodyak sandukası aldın: %d
 Otrzymujesz Złotą Księgę Konia!	Altın at kitabı aldın!
 Otrzymujesz: %dx Złote Trofeum Yutnori	Aldın: %dx Altın Yutnori kupası
+otwarte. 	açık. 
 Otworz okno ulepszania	Yükseltme penceresini aç
 Otworz okno wytwarzania	Üretim penceresini aç
 Otworz skrzynie	Sandıkları aç
@@ -1219,6 +1280,7 @@ Otwórz przejście	Geçidi aç
 Otwórz przejście do Lodowej Krainy	Buz Diyarı'na giden geçidi aç
 Otwórz sklep	Dükkanı aç
 ożyły - wojownicy En-Tai napadają na strażników lasu.	canlandı - En Tai Savaşçıları orman bekçilerine saldırıyor.
+palców. Na zdrowie! Wesołych Świąt! 	parmaklarına kadar ısıtır. Şerefe! Mutlu Noeller! 
 Panel wypraw pokaże ci ranking każdego lochu.	Sefer paneli her zindanın sıralamasını gösterir.
 Pasza dla konia	At yemi
 Pasza dla konia: 30/30 - wróć do Stajennego.	At yemi: 30/30 - Seyis'e dön.
@@ -1264,6 +1326,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	birer tane. Yeraltı Buz Adamları
 po jednym. Wypadają z Łuczników i Komendantów	birer tane. Okçulardan ve Komutanlardan düşer
 po prostu mój kostium. Jestem nieco rozkojarzony,	sadece kostümüm. Biraz dalgınım,
 po prostu przeciagnac na mnie.	sadece üzerime sürükle.
+pobliżu, z twojego przedziału poziomu. Pokonany	8 canavarı kardan adama dönüştürür. Yenilen
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	Ticaret ya da konuşmadan sonra biraz bekle ve tekrar dene.
 Poczekaj chwilę po handlu lub rozmowie.	Ticaret ya da konuşmadan sonra biraz bekle.
 Poczekaj tu na niego - zabierze całą drużynę.	Onu burada bekle - tüm grubu götürecek.
@@ -1337,6 +1400,7 @@ ponownie 2 godziny po zakończeniu.	bittikten 2 saat sonra yeniden.
 ponownie jutro.	yarın yeniden.
 Popioły	Küller
 Popiół: %d / 10	Kül: %d / 10
+Poproszę Grzaniec 	Bir Punç lütfen 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	Önceki tecrübe balığının etkisi bitti - yerine daha iyisi geldi.
 Poprzednia strona	Önceki sayfa
 poprzedniej próbki. Wróć do mnie trochę później!	önceki örnek. Biraz sonra bana geri gel!
@@ -1363,6 +1427,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	Gerekli: parça (üretilmi�
 potrzebny 75. poziom	75. seviye gerekli
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	Yanılsama tüccarı'ndan bir Cep Saati gerekiyor.
 Potrzebujesz %d poziomu i Championa 4.	%d. seviye ve Şampiyon 4 gerekli.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	15 Kar Tanesi Değneğine
 Potrzebujesz 300 PE.	300 SP gerekli.
 potrzebujesz przedmiotu:	şu eşya gerekli:
 Potrzebujesz Przepustki.	Bir Geçit Bileti gerekli.
@@ -1387,8 +1452,10 @@ Powodzenia!	Bol şans!
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	Gücün tükeniyor, ha? Bu kadar çok çalışma,
 powtarzać co 24 godziny.	her 24 saatte bir tekrarla.
 Poziom	Seviye
+poziom 30 - Czarny Rumak	30. seviye - Kara At
 Poziom Czempiona	Şampiyon Seviyesi
 Poziom Czempiona: %d, doświadczenie %d / %d.	Şampiyon Seviyesi: %d, tecrübe %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	Loncanın seviyesi: %d. Gereken seviye: %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	seviye): 10 Sıradan Deri, 5 plan, 5 İnce
 Pozniej	Sonra
 pozwala zapomnieć ją i wybrać nową.	onu unutup yenisini seçmeni sağlar.
@@ -1403,8 +1470,10 @@ proba zaliczona	deneme geçildi
 Projekty Zestawu i odłamki I wypadają w Królestwie	Set tasarımları ve parçalar I Krallıkta düşer
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	Işıltılı - 20x Görkemli kaos taşı ve 10 000 000 Yang.
 Prosta - 10x Agat i 5 000 000 Yang,	Basit - 10x Akik ve 5 000 000 Yang,
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Al bakalım, işte 6 Punç. Onları bana geri ver,
 Proszę, oto ona. Załóż ją w oknie kostiumów -	Buyur, işte. Kostüm penceresinde giy -
 Proszę, oto twój Kryształ Energii. Pamiętaj	Buyur, işte Enerji Kristalin. Unutma
+Proszę, to dla ciebie. Wesołych Świąt! 	Al bakalım, bu senin için. Mutlu Noeller! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	Buyur. Derinlikler sana merhametli olsun.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	Ochao Tapınağı'ndaki En Tai Bekçisi'nin portalı götürür.
 prowadzić badania. Pracuję nad czymś zupełnie	araştırma yapmak. Tamamen farklı bir şey
@@ -1464,6 +1533,9 @@ Przynieś mi 10 fragmentów duszy światła.	Bana 10 ışık ruhu parçası geti
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	Bana 10 Kem Göz Mücevheri getir. Onları getir
 Przynieś mi 10 popiołów z potworów w Dongan,	Bana Dongan'daki canavarlardan 10 kül getir,
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	Bana 20 Bilgelik Mücevheri getir, tek tek.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	Bana 5 Çorap veya 6 Punç getir.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Bana 6 Punç veya 5 Çorap getir,
+Przynieś mi co najmniej 5 Skarpetek, a	Bana en az 5 Çorap getir,
 przynieś mi jego szlachetne drewno.	bana onun değerli tahtasını getir.
 Przynieś mi jeszcze %d szt.	Bana %d adet daha getir.
 Przynieś mi kryształy Metin - małe odłamki	Bana Metin kristalleri getir - küçük parçalar
@@ -1473,12 +1545,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	Seon-Pyeong'a 20 Bilgelik Mü
 Przywolaj do mnie	Yanıma çağır
 Przywołaj konia, aby go nakarmić.	Beslemek için atını çağır.
 Przywołaj konia, aby go szkolić.	Eğitmek için atını çağır.
+Przywołaj konia, aby odebrać nagrodę.	Ödülü almak için atını çağır.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	Orman Muhafız Lideri (TS) seni oraya götürecek.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	Orman Muhafız Lideri (TS) sizi Erebus'a götürecek.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	Orman Muhafız Lideri (ZÇ) seni oraya götürecek.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	Orman Muhafız Lideri (ZÇ) sizi Erebus'a götürecek.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	İplik, 5 Zafer Rozeti (zırh) ya da 5 Çelik (kask),
 Próba Czarnego Rumaka	Kara At Sınavı
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	Kara At sınavı geçildi! Seyis'e geri dön.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	Kara At Sınavı: süre doldu. Seyis'te tekrar dene.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	Sınav: 30 dakika içinde 50 Setaou Okçusu'nu yen (Sürgün Mağarası).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	Kara At Sınavı artık yok - at gelişimi hakkında benimle konuş.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	Akıntı seni grubunun savaştığı yere götürür.
 Punkty jednej statystyki odda Nowa Wola.	Bir statünün puanlarını Yeni irade geri verir.
@@ -1491,9 +1567,11 @@ Płaskowyż Iluzji	İllüzyon Platosu
 Płaskowyż Iluzji otwiera się przed wojownikami od	İllüzyon Platosu şu savaşçılara açılır:
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	İlkel Kuvvet Platosu: HP'n sürekli düşecek. İlkel Kuvvet Klanı 10 dakika korur.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	İlkel Kuvvet Platosu: İlkel Kuvvet
+Płomienia znajdziesz w skrzyniach	Alev'i sandıklarda bulabilirsin
 Płyń do portu	Limana yelken aç
 Płyń na Przylądek	Burna yelken aç
 Raczej nie	Pek sanmam
+Ranking	Sıralama
 Ranking lochów	Zindan sıralaması
 Ranking nie jest jeszcze zamknięty.	Sıralama henüz kapanmadı.
 Ranking Okey	Okey sıralaması
@@ -1509,6 +1587,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	Razadör: Görev
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	Razadör: Tüm mühürler kırıldı. Yutağı uyandırmak için Am-heh heykeline dön.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	Razadör: Am-heh Yutağı uyanıyor! Birazdan Razadör'ün karşısında olacaksınız.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	Razadör: Görev tamamlandı. Sonraki için Am-heh heykeline dön.
+Razadora i Nemere.	Razadör ve Nemere.
 Regeneracja PE +30%	SP Yenilenmesi +%30
 Regeneracja PE -30%	SP Yenilenmesi -%30
 Regeneracja PŻ +30%	HP Yenilenmesi +%30
@@ -1528,6 +1607,7 @@ Riposta: Strzelający Smok	Savuşturma: Ejderha Atışı
 Riposta: Uderzenie Palcem	Savuşturma: Parmak Darbesi
 Riposta: Wir Miecza	Savuşturma: Kılıç Çevirme
 Riposta: Zasadzka	Savuşturma: Pusu
+Risk mode	Risk modu
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	Meyve suları, Uzman kitapları, Yanılsama ilacı ve Aura Cübbesi yaparım.
 Robie soki, wody i rosy.	Meyve suları, sular ve şebnemler yaparım.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	Meyve suları, sular, kemerler ve Dövme Runları yaparım (iki rundan - bir yıldız üstü run).
@@ -1535,6 +1615,7 @@ Rosy En-Tai	En Tai Şebnemleri
 Rosy En-Tai (PB)	En Tai Şebnemleri (TS)
 Rosy En-Tai (SZC)	En Tai Şebnemleri (ZÇ)
 Rozpocznij obronę masztu	Direk savunmasını başlat
+Rozpocznij próbę 	Sınavı başlat 
 Rozpocznij walkę!	Savaşı başlat!
 Rozpocznij wyprawę na Nemere	Nemere seferini başlat
 Rozpocznij zadanie	Görevi başlat
@@ -1579,7 +1660,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	Akrep Harabele
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	Aura runları cübbenin seviyesini yükseltir: Auranın Buz Runiği
 Ruszajmy w droge!	Haydi yola çıkalım!
 Rycerski	Şövalye
+Różdżek. 	ihtiyacın var. 
+Różdżka zamienia w bałwany do 8 potworów w	Değnek, yakındaki seviye aralığındaki en fazla
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	Metin taşlarından düşen asalar. Kabağa asayla dokun,
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	24 saatte takas edilen değnekler: %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	Değneği alırsın - 24 saatte en fazla 5. 
 rękawic Sung Ma.	Sung Ma eldivenleri.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	yükseltme eşyası olmadan eldiven... ama sende göremiyorum
 Sala tronowa Nemere	Nemere'nin Taht Odası
@@ -1622,6 +1707,7 @@ Siły żywiołowe	Element güçleri
 Skarb Królowej Meley należy do tych, którzy	Kraliçe Meley'in Hazinesi şunlara aittir:
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	Hazine açıldı! Mahzende bulunan her lonca üyesi
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	Lonca kasasında en az 500 000 Yang olmalı.
+Skarpetki zostawiają potwory. 	Çorapları ise canavarlar düşürür. 
 Sklep	Dükkan
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	Gaya Mağazasını Yeni Kıta Limanı'ndaki Savaşçı heykelinde açabilirsin.
 Skrytobojca (sztylety)	Suikastçı (hançer)
@@ -1644,11 +1730,13 @@ Spirala Czasu (20%)	Hızlandırıcı (%20)
 Spirala Czasu (30%)	Hızlandırıcı (%30)
 Spirala Czasu może skrócić czas oczekiwania.	Hızlandırıcı bekleme süresini kısaltabilir.
 Spróbuj ponownie później.	Sonra tekrar dene.
+Spróbuj za chwilę. 	Biraz sonra tekrar dene. 
 Spytaj go o nią w pierwszej wiosce.	İlk köyde ona bunu sor.
 Srebrna skrzynia (300 - 399 punktow)	Gümüş sandık (300 - 399 puan)
 Srebrne Trofeum Yutnori	Gümüş Yutnori kupası
 Stajenny	Seyis
 Stajenny - pasza dla konia	Seyis - at yemi
+Stajenny - Próba Czarnego Rumaka	Seyis - Kara At Sınavı
 Stajenny - rozwój konia	Seyis - at gelişimi
 Stajenny - szkolenie konia	Seyis - at eğitimi
 Stajenny - umiejętności konia	Seyis - at becerileri
@@ -1797,12 +1885,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	Element tılsımı o elementin G�
 Talizmany wypadają z bossów swojego	Tılsımlar kendi bölgelerinin patronlarından
 Tamta wyprawa już się skończyła.	O sefer zaten bitti.
 Tarcza Eteru	Eter Kalkanı
+Tego nie wymienisz już w tym evencie. 	Bunu bu etkinlikte artık takas edemezsin. 
 Tego przedmiotu może użyć tylko Czempion.	Bu eşyayı sadece bir Şampiyon kullanabilir.
 Tego przedmiotu teraz nie przekuje.	Bu eşyayı şu an yeniden dövemem.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	Bu harita kayıtlı konumlarda yok (zindanlar, etkinlikler ve özel haritalar hariç).
 Tej umiejętności nie możesz się nauczyć.	Bu beceriyi öğrenemezsin.
 Tej umiejętności nie można się nauczyć.	Bu beceri öğrenilemez.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	Işınlanma başarısız - parşömen envanterine geri döndü.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	Işınlanma için envanterinde temiz bir Geri Dönüş Kağıdı (ItemShop) olmalı.
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	Işınlanma için envanterinde boş bir Konum Parşömeni gerekli.
 Teleportacja: %s (zużyto 1 zwój).	Işınlanma: %s (1 parşömen kullanıldı).
 Teleportuj do portu	Limana ışınlan
@@ -1813,9 +1903,14 @@ Ten list zostaje: to menu twojego towarzysza.	Bu mektup kalıyor: yoldaşının 
 Ten loch został już ukończony.	Bu zindan zaten tamamlandı.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	Bu yüzük dinleniyor - hazır olan başka birini kullanacaksın.
 Ten pierścień upuściła Hydra, konając.	Bu yüzüğü Hydra ölürken düşürdü.
+Ten pyszny napój rozgrzeje cię aż po czubki	Bu lezzetli içecek seni ta ayak
 Ten slot już kupiono - poczekaj na nową ofertę.	Bu yuva zaten satın alındı - yeni teklifi bekle.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	Bu işlem %d Yang tutar. Ödeyecek misin?
 Teraz nie ma nagród do odebrania.	Şu an alınacak ödül yok.
+That is a choice for grown men and women. Come back	Bu, yetişkinlerin vereceği bir karar. Geri dön,
+The ordinary rules, then. Come back if you change	O halde normal kurallar. Eğer fikrin
+Then you are free game to the others who chose it,	O zaman onu seçen diğerleri için serbest av olursun,
+Those who did not choose it cannot touch you -- and you	Seçmeyenler sana dokunamaz -- sen de
 To był zły klucz. Znajdź właściwy!	Yanlış anahtardı. Doğrusunu bul!
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	Arkasında En Tai Rahipleri var. İlk yardım çantasını onlardan al.
 To dziwna kreatura jest wszystkiemu winna - Druid	Her şeyin suçlusu bu garip yaratık - Rahip
@@ -1880,10 +1975,13 @@ Twój bonus potrwa jeszcze: %s	Bonusunun kalan süresi: %s
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	Ruhunun son eğitimden sonra hâlâ dinlenmesi gerek.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	Atın terfi sınavına hazır. At terfisi hakkında benimle konuş.
 Twój koń jest już przywołany.	Atın zaten çağrılmış.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	Atın, krallığın en hızlı atı Kara At'a dönüşebilir.
+Twój koń nie jest gotów do awansu.	Atın terfi için hazır değil.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	Atının boş yuvası yok (21. seviyeden bir, 31'den iki). Seyis unutmana yardım eder.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	Atın hiçbir beceri bilmiyor. Bir at becerisi kitabı oku (21. at seviyesinden bir, 31'den iki).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	Atın öldü - Asil çim onu diriltir.
 Twój koń osiągnął najwyższy, 40 poziom.	Atın en yüksek seviyeye, 40'a ulaştı.
+Twój koń stał się Czarnym Rumakiem!	Atın Kara At oldu!
 Twój koń wrócił do życia. Przywołaj go ponownie.	Atın yeniden canlandı. Onu tekrar çağır.
 Twój koń zapomniał tę umiejętność.	Atın bu beceriyi unuttu.
 Twój koń zna już tę umiejętność.	Atın bu beceriyi zaten biliyor.
@@ -1930,9 +2028,11 @@ Udało się! Weź tę duszę.	Başardın! Bu ruhu al.
 Ulepsz rękawice	Eldivenleri yükselt
 Ulepsz wędkę za darmo	Oltayı ücretsiz yükselt
 ulepsza je do +200: 10 Kwiatów Żywiołu,	onları +200'e yükseltir: 10 Element Çiçeği,
+ulepszacze oraz wystarczajaca ilosc Yang?	yükseltme malzemeleri ve yeterli Yang?
 Ulepszenie przedmiotu usuwa transmutację.	Eşyayı yükseltmek dönüşümü kaldırır.
 ulepszona: SIŁA, ODP, WIT lub INT.	yükseltilen: STR, RES, VIT ya da INT.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	Onları at gelişim penceresinde yükseltirsin (seviye başına 1000 Gaya ve 20 000 000 Yang). Unutmak ücretsiz.
+ulepszysz u Kowala, tym więcej kieszeni.	yükseltirsen, o kadar çok cep olur.
 Umiejętności konia	At becerileri
 Umiejętności konne zna dopiero koń od 21 poziomu.	At becerilerini ancak 21. seviye ve üstü at bilebilir.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	rakibin becerilerinden. Sadece bir savuşturma bilebilirsin -
@@ -2005,6 +2105,7 @@ W środku: Srebrny Pakiet Yutnori, czasem Zwój	İçinde: Gümüş Yutnori Paket
 W środku: Złoty Pakiet Yutnori i Cor Draconis	İçinde: Altın Yutnori Paketi ve Cor Draconis
 Walczymy dalej	Savaşmaya devam
 Walkę zaczyna mistrz gildii.	Savaşı lonca lideri başlatır.
+warp na %d	%d konumuna warp
 Wartość Ataku +200	Saldırı Değeri +200
 Wartość Ataku -1600	Saldırı Değeri -1600
 wartość i czas losuję przy sporządzaniu.	değeri ve süreyi hazırlarken rastgele belirlerim.
@@ -2030,6 +2131,7 @@ Wejść do Krypty Balathora?	Balathor Mahzeni'ne girilsin mi?
 wejść do środka?	içeri girmek mi?
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	Sadece grupla girilebilir: heykel bu seviyedeki[ENTER]tüm grup üyelerini taşır.
 wezwany! Chętnie zaoferuję ci swoje usługi.	çağrıldım! Sana hizmetlerimi memnuniyetle sunarım.
+when you have reached level 15.	15. seviyeye ulaşınca.
 Wiatru	Rüzgarı
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	çiçeği - rüzgar, Toprak filizi - toprak,
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	Rüzgarı. Size yol açabilirim - daha zayıf ya da
@@ -2059,6 +2161,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	Sung Ma
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	Sung Mahi Kulesi: bu tırmanış zaten bitti.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	Sung Mahi Kulesi: binekler kuleye giremez.
 WIT	VIT
+Witaj! Potrafie przekuc na wyzsze poziomy bron	Merhaba! Silahı daha yüksek seviyelere
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	Selam, gezgin! İyi ayakkabılardan dikebilirim
 Witaj, wojowniku! Z dobrze ulepszonej broni	Selam, savaşçı! İyi yükseltilmiş bir silahtan
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	Merhaba. Görüyorum ki ilk seviye sana hiç[ENTER]sorun çıkarmadı.
@@ -2067,6 +2170,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	Selam! İyi ki geldin.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	Selam! Sana bir hediyem var ama önce senden[ENTER]bir iyilik isteyeceğim. Zodyak Tapınağı'nda[ENTER]karanlık enerjinin gücü aniden arttı. Neyse[ENTER]ki onu emmek mümkün:[ENTER]Animasferlerle. Tapınağa git ve 24[ENTER]Animasfer kullanarak enerji seviyesini tekrar düşür.[ENTER]Dikkat: bekçi işaretin aktifse görevi[ENTER]tamamlayamazsın.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	silah görünümü, zırh ve kostüm - zırh görünümü ya da
+Wlacza je wlasciciel serwera w launcherze	Sunucu sahibi bunu launcher'da açar
 Wojownicy En-Tai	En Tai Savaşçıları
 Wojownicy En-Tai (PB)	En Tai Savaşçıları (TS)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	En Tai Savaşçıları (TS) hâlâ ormanda dolaşıyor. Yen
@@ -2103,6 +2207,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	Yeniden 24 Animasfer toplad�
 Wróć na 1. poziom Świątyni	Tapınağın 1. katına dön
 Wróć na Przełęcz Yilad	Yilad Geçidi'ne dön
 Wróć na Przylądek Smoczego Ognia	Ejderha Ateşi Burnu'na dön
+Wróć za %d godz. %d min. 	%d sa. %d dk. sonra tekrar gel. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	En az 24 Animasferin olduğunda gel.
 Wróć, gdy osiągniesz 75 poziom.	75. seviyeye ulaştığında gel.
 Wróć, gdy osiągniesz najwyższy poziom.	En yüksek seviyeye ulaştığında gel.
@@ -2150,6 +2255,7 @@ wyjdź z lochu.	zindandan çık.
 Wyjdź z wieży	Kuleden çık
 wyjścia nie ma.	çıkış yok.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	Sana Karanlık Ejderha silahı döveceğim (96. seviyeden):
+wykuję dla ciebie pas. Każdy pas ma	senin için bir kemer dövüyorum. Her kemerin
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	Sana ejderha zırhı ya da kaskı döveceğim (96.
 Wylogowanie albo zmiana mapy w trakcie gry	Oyun sırasında çıkış yapmak ya da harita değiştirmek
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	1. Şampiyon Seviyesi ve Gizemli bilet gerekir.
@@ -2157,6 +2263,8 @@ Wymagany jest co najmniej 5. poziom postaci.	En az 5. seviye karakter gerekir.
 Wymagany Poziom Czempiona: 1	Gereken Şampiyon Seviyesi: 1
 Wymagany poziom postaci: 75	Gereken karakter seviyesi: 75
 Wymiana ksiąg umiejętności	Beceri kitabı takası
+Wymiana od %d poziomu. 	%d. seviyeden itibaren takas. 
+Wymiana Śnieżnych Różdżek 	Kar Tanesi Değneği takası 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	Nişanları 'Kutuyu kullan' altında Aureolin, Aventurin[ENTER]hazineleri ve Yıldız Hazinesi ile takas et.[ENTER]Nişanları doğrudan üzerime sürükle, ben de[ENTER]bir türden her 10 nişanı kırmızı bir Zodyak[ENTER]sandukasıyla ya da Element Çiçeği ile takas ederim (Zodyak[ENTER]nişanlarını mavi Zodyak sandukasıyla da). Element[ENTER]Çiçekleri ile elementel tılsımlarını[ENTER]geliştirebilirsin! 10 nişana bir çiçek veririm.
 Wynagrodzę cię za pomoc.	Yardımın için seni ödüllendireceğim.
 Wynik badań 	Araştırma sonucu 
@@ -2179,6 +2287,7 @@ Wytwarzanie broni	Silah üretimi
 Wytwarzanie Butow	Ayakkabı üretimi
 Wytwarzanie Ekwipunku	Teçhizat üretimi
 Wytwarzanie mikstur	İksir üretimi
+Wytwarzanie pasów	Kemer Üretimi
 Wytwarzanie wężowego ekwipunku	Yılan teçhizatı üretimi
 Wytwarzanie zbroi i hełmów	Zırh ve kask üretimi
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	Görkemli - 10x Görkemli kaos taşı ve 8 000 000 Yang,
@@ -2196,6 +2305,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	Wukong Tepesi: Bu zindan zaten tamamlandı.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	Wukong Tepesi: Hoş geldiniz. 5 saniye sonra maymunlar saldırıya geçecek.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	Wukong Tepesi: Kayıp Bulut Koruyucusu yerine dönüyor.
+Wziąć udział mogą postaci od %d poziomu.	%d. seviyeden itibaren karakterler katılabilir.
 Wzmocnij goblina	Goblini güçlendir
 wzrosna o 20% (do 225 000).	%20 artar (225 000'e kadar).
 wzrosnie o 50.	50 artar.
@@ -2220,6 +2330,10 @@ Władcę En-Tai jeszcze raz.	En-Tai Hükümdarı'nı bir kez daha.
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	Doğru anahtar! Birazdan 3. kata taşınacaksınız.
 Wśród potworów czeka Ignitor. Pokonaj go.	Canavarların arasında İgnatör bekliyor. Onu yen.
 Wśród ziół znaleziono Złote Zioło!	Otların arasında Altın ot bulundu!
+You are living in High Risk.	Yüksek Risk'te yaşıyorsun.
+You are living in No Risk.	Risksiz'de yaşıyorsun.
+your mind.	değişirse geri gel.
+your own empire included, and they pay no price for it.	kendi krallığın dahil, ve bunun bedelini ödemezler.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	10 Prens'ten - Muhteşem (5 000 000 Yang).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	2. seviyeden 1. seviyeye dönüş yok.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	20 Hayat Yaprağı'ndan sana Yanılsama ilacı yaparım -
@@ -2231,8 +2345,10 @@ z Beran-Setaou i Generała Huashin.	Beran-Setaou ve General Huashin'den.
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	Dört İrade tılsımından (STR, VIT, RES, INT)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	Üretim parçalarından yılan silahı ya da zırhı döverim (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	kaplan ve ejderha kemiklerinden, Bilgelik İksiri
+Z kruszców, pereł i Odłamków Energii	Cevherlerden, incilerden ve Enerji Parçalarından
 Z kwiatow i ziol zrobie ci soki.	Çiçeklerden ve otlardan sana meyve suyu yaparım.
 z potworów w Dongan.	Dongan'daki canavarlardan.
+z rozebranych przedmiotów, a Kamienie	parçalanmış eşyalardan, Taşlar ise
 Z tego miejsca nie mozna sie teleportowac.	Buradan ışınlanamazsın.
 Z tego miejsca nie można się teleportować.	Buradan ışınlanamazsın.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	Bu parçayla Ruh kalıntısını arıtabilirim
@@ -2248,6 +2364,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	1 saniye sonra Hwang
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	1 saniye sonra Ochao Tapınağı'na ışınlanacaksın.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	1 saniye sonra Sohan Dağı'na ışınlanacaksın.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	1 saniye sonra Ateş Diyarı'na ışınlanacaksın.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	15 değneğe sana bir Kar Tanesi Bambi veya
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	3 dakika sonra herkes Büyülü Orman'a döner.
 Za chwile odesle cie z wyspy. Do zobaczenia!	Birazdan seni adadan göndereceğim. Görüşürüz!
 Za chwilę zaczyna się walka	Savaş birazdan başlıyor
@@ -2278,6 +2395,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	Bu kapının ardında Ejderha 
 Za Świątynią Ochao rośnie Starożytna Dżungla.	Ochao Tapınağı'nın ötesinde Kadim Orman büyüyor.
 Zabierz mnie	Beni götür
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	Bunu yaptıklarının ödülü olarak al.[ENTER]Umarım gerçekten işine yarar.
+Zabij 20 potworów w otwartej komnacie.	Açık odadaki 20 canavarı öldür.
+Zabij 20 potworów.	20 canavarı öldür.
 Zabij władcę En-Tai	En-Tai Hükümdarı'nı öldür
 zachowują się co najmniej dziwnie.	en hafif deyimle tuhaf davranıyorlar.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	Eşya Büyüleme ve Güçlendirme, Rüzgar Ayakkabısı,
@@ -2349,6 +2468,7 @@ Zamień Kartę Maski Dyni 	J. Pumpkin Maskesi Kartı takas et
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	Ticareti, dükkanı ve depoyu kapat, biraz bekle ve tekrar dene.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	Ticareti, dükkanı ve depoyu kapat; biraz bekle.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	Ticareti, dükkanı, depoyu ve yükseltme pencerelerini kapat, sonra tekrar seç.
+Zamknij inne okna (handel, sklep, magazyn). 	Diğer pencereleri kapat (ticaret, dükkan, depo). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	Kargaşa! Bir süre karakterini kontrol edemiyorsun.
 zanieczyszczonych. Przynieś mi tylko całkowicie	kirlenmiş. Bana yalnızca tamamen
 zaniesiesz ją moim braciom.	onu kardeşlerime götüreceksin.
@@ -2363,6 +2483,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	Bu Toprak Hayaleti'ni Orman 
 Zanieś Szlachetne Drewno Badaczowi Lasu.	Değerli Tahta'yı Orman Kaşifi'ne götür.
 zanim któryś z nich powstanie na nowo.	onlardan biri yeniden dirilmeden önce.
 Zanim ruszymy, mozesz mnie poblogoslawic.	Yola çıkmadan önce beni kutsayabilirsin.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	Kayıtlı konumlar yalnızca envanterinde temiz bir Geri Dönüş Kağıdı (ItemShop) varken çalışır.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	Kayıtlı konumlar yalnızca envanterde boş bir Geri Dönüş Kağıdı ile çalışır.
 Zapisane pozycje są teraz wyłączone.	Kayıtlı konumlar artık kapalı.
 Zapisano pozycję %d: %s.	Konum %d kaydedildi: %s.
@@ -2477,6 +2598,7 @@ Zrodlo (zostanie zniszczone):	Kaynak (yok edilecek):
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	kaynak ve bir Kostüm Bonusu Aktarımı kullanıldı.
 Zrób miejsce w ekwipunku i wróć.	Envanterde yer aç ve geri gel.
 Zrób miejsce w ekwipunku.	Envanterde yer aç.
+Zrób miejsce w ekwipunku. 	Envanterinde yer aç. 
 Zsiądź z wierzchowca, by wejść.	Girmek için bineğinden in.
 Zuzyjesz 1x Transfer bonusow.	1x Kostüm Bonusu Aktarımı kullanacaksın.
 Zużyto %d punktów rangi.	%d rütbe puanı kullanıldı.
@@ -2511,6 +2633,10 @@ Złóż Kryształ Energii	Enerji Kristali oluştur
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	Balık tutmaya devam et - tüm puanları toplayınca onu bedavaya yükseltirim.
 Łączna liczba punktów	Toplam puan sayısı
 Łączny wynik	Toplam skor
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	Kartopu ve Kardan Adam Dalı verir. 12 Kartopu
+Śnieżki: %d, gałązki bałwana: %d.	Kartopu: %d, Kardan Adam Dalı: %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Kar Tanesi Bambi: %d/3, Kar Tanesi Yıldızı: %d/3.
+Śnieżną Kometę (każde 3 razy w evencie). 	Kar Tanesi Yıldızı veririm (etkinlikte 3'er kez). 
 Środa (Chen-Si)	Çarşamba (Chen-Si)
 Świat Iluzji otwiera się przed wojownikami od	İllüzyon Dünyası savaşçılara şuradan itibaren açılıyor:
 Światło Gwiazd	Işık yıldızı
@@ -2537,6 +2663,7 @@ Złóż Kryształ Energii	Enerji Kristali oluştur
 Świątynia Zodiaku	Zodyak Tapınağı
 świętować Halloween! 	Cadılar Bayramı'nı kutlamak! 
 Święty	Kutsal
+Święty Mikołaj:	Noel Baba:
 że się uda.	başaracağımı.
 żołnierzy, a Statua Węży prowadzi głębiej.	askerler, Yılan heykeli ise daha derine götürüyor.
 Żywioł mają bossowie, potwory Groty	Element sahibi olanlar: patronlar, Mağara canavarları
@@ -2544,68 +2671,3 @@ Złóż Kryształ Energii	Enerji Kristali oluştur
 żywiołu, a Talizman Ognia i Lodu także	element, Ateş ve Buz Tılsımı da
 Żywioły i talizmany	Elementler ve tılsımlar
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	Elementler, II parçacıkları Doğa Güçleri Platosunda
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	Loncanın seviyesi: %d. Gereken seviye: %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); tr machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	Kar Tanesi Etkinliği - nedir bu? 
-Święty Mikołaj:	Noel Baba:
-Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho! Kar Tanesi Etkinliği sırasında
-możesz ode mnie dostać Czar Płatków Śniegu.	benden Kar Tanesi Sihri alabilirsin.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	Bana 5 Çorap veya 6 Punç getir.
-Grzańce daję ci sam raz na 24 godziny, a	Punçları sana 24 saatte bir kendim veririm,
-Skarpetki zostawiają potwory. 	Çorapları ise canavarlar düşürür. 
-Dopóki działa czar, pokonane potwory dają 	Sihir aktifken yenilen canavarlar sana 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	Kartopu ve Kardan Adam Dalı verir. 12 Kartopu
-gałązek dostaniesz Śnieżną Czarodziejską 	ve 12 Dal karşılığında bir Kar Tanesi 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	Değneği alırsın - 24 saatte en fazla 5. 
-Różdżka zamienia w bałwany do 8 potworów w	Değnek, yakındaki seviye aralığındaki en fazla
-pobliżu, z twojego przedziału poziomu. Pokonany	8 canavarı kardan adama dönüştürür. Yenilen
-bałwan zostawia Skrzynię Płatków Śniegu.	kardan adam bir Kar Tanesi Sandığı bırakır.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	15 değneğe sana bir Kar Tanesi Bambi veya
-Śnieżną Kometę (każde 3 razy w evencie). 	Kar Tanesi Yıldızı veririm (etkinlikte 3'er kez). 
-Wziąć udział mogą postaci od %d poziomu.	%d. seviyeden itibaren karakterler katılabilir.
-Event właśnie trwa. Wesołych Świąt! 	Etkinlik şu anda devam ediyor. Mutlu Noeller! 
-Event się skończył, ale wymiany są jeszcze	Etkinlik sona erdi, ama takaslar hâlâ
-Event teraz nie trwa. 	Etkinlik şu anda devam etmiyor. 
-Chcę Czar Płatków Śniegu 	Kar Tanesi Sihri istiyorum 
-Musisz mieć %d poziom, aby otrzymać 	Şu sihri almak için %d. seviye olmalısın: 
-Czar Płatków Śniegu. 	Kar Tanesi Sihri. 
-Co mi przynosisz? 	Bana ne getirdin? 
-5 Skarpetek 	5 Çorap 
-6 Grzańców 	6 Punç 
-Nic, dziękuję 	Hiçbir şey, teşekkürler 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, yeterince Çorap toplamışsın. Hmm,
-niech no zobaczę. Fuj, co za zapach! Ale to	bir bakayım. Öff, bu ne koku! Ama bunlar
-na pewno te właściwe! Wesołych Świąt! 	kesinlikle doğru olanlar! Mutlu Noeller! 
-Przynieś mi co najmniej 5 Skarpetek, a	Bana en az 5 Çorap getir,
-dostaniesz nagrodę. Wesołych Świąt! 	bir ödül kazan. Mutlu Noeller! 
-Ten pyszny napój rozgrzeje cię aż po czubki	Bu lezzetli içecek seni ta ayak
-palców. Na zdrowie! Wesołych Świąt! 	parmaklarına kadar ısıtır. Şerefe! Mutlu Noeller! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Bana 6 Punç veya 5 Çorap getir,
-dostaniesz magiczną nagrodę. 	büyülü bir ödül kazan. 
-Poproszę Grzaniec 	Bir Punç lütfen 
-Grzaniec dostaną postaci od %d poziomu.	Punç %d. seviyeden itibaren karakterlere verilir.
-Dzisiaj już dostałeś ode mnie Grzaniec.	Bugün benden zaten bir Punç aldın.
-Wróć za %d godz. %d min. 	%d sa. %d dk. sonra tekrar gel. 
-Zrób miejsce w ekwipunku. 	Envanterinde yer aç. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Al bakalım, işte 6 Punç. Onları bana geri ver,
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	ve Kar Tanesi Sihrini al. Ho ho ho! 
-Wymiana Śnieżnych Różdżek 	Kar Tanesi Değneği takası 
-Śnieżki: %d, gałązki bałwana: %d.	Kartopu: %d, Kardan Adam Dalı: %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	24 saatte takas edilen değnekler: %d / 5.
-Limit odnowi się za %d godz. %d min.	Limit %d sa. %d dk. sonra sıfırlanır.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Kar Tanesi Bambi: %d/3, Kar Tanesi Yıldızı: %d/3.
-12 + 12 na Różdżkę 	12 + 12 karşılığında Değnek 
-15 Różdżek na Bambi 	15 Değnek karşılığında Bambi 
-15 Różdżek na Kometę 	15 Değnek karşılığında Yıldız 
-Proszę, to dla ciebie. Wesołych Świąt! 	Al bakalım, bu senin için. Mutlu Noeller! 
-Event się skończył. 	Etkinlik sona erdi. 
-Masz za mało śnieżek lub gałązek bałwana. 	Yeterli Kartopu veya Kardan Adam Dalın yok. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	15 Kar Tanesi Değneğine
-Różdżek. 	ihtiyacın var. 
-Tego nie wymienisz już w tym evencie. 	Bunu bu etkinlikte artık takas edemezsin. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Bugün zaten 5 değnek takas ettin. Sonra gel. 
-Masz za mało miejsca w ekwipunku. 	Envanterinde yeterli alan yok. 
-Wymiana od %d poziomu. 	%d. seviyeden itibaren takas. 
-Zamknij inne okna (handel, sklep, magazyn). 	Diğer pencereleri kapat (ticaret, dükkan, depo). 
-Spróbuj za chwilę. 	Biraz sonra tekrar dene. 
-otwarte. 	açık. 

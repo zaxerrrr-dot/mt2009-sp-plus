@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - our quests and quest libraries (tools/i18n/data/quest_custom_pl.tsv)
-# Polish<TAB>fr (by hand; UTF-8). tools/i18n/extract_server_texts.py --check fr lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>fr (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
     2 Ładne + Dusza = Zacny (30%)	    2 Intermédiaires + Âme = Raffinée (30%)
     3 Drobne + Dusza = Ładny (35%)	    3 Mineures + Âme = Intermédiaire (35%)
     5 Małych + Dusza = Drobny (45%)	    5 Petites + Âme = Mineure (45%)
@@ -30,6 +29,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(survolez l'objet). En cas d'échec, les matériaux sont perdus.
 (PB) od każdego z was.	(ÉV) de chacun de vous.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(ÉV). Revenez quand la mission sera accomplie.
+(poziom trudnosci swiata).	(niveau de difficulté du monde).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(clic droit sur la relique) et ajoutez-lui des bonus avec des âmes.
 (SZC) od każdego z was.	(ST) de chacun de vous.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(ST). Revenez quand la mission sera accomplie.
@@ -39,6 +39,9 @@
 +120 Obrony	+120 Défense
 +140 Obrony	+140 Défense
 +5% albo +10%. Każda maska jest inna. 	+5% ou +10%. Chaque masque est différent. 
++5% p. Bossom, +5% p. Metinom.	+5 % contre les boss, +5 % contre les Metin.
++5% p. Metinom - na stałe.	+5 % contre les Metin - de façon permanente.
++5% Silny p. Potworom, +5% p. Bossom,	+5 % Fort contre les monstres, +5 % contre les boss,
 +51 Wartości Ataku	+51 Valeur d'attaque
 +60 Wartości Ataku	+60 Valeur d'attaque
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- Chausses d'euphorie +5..+9 - j'en ferai des Chaussures d'océan.
@@ -59,7 +62,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 Jadéites nocturnes et pour les armes 5 Enclumes d'Aquilon
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 Enclumes, 5 plans d'arme, 5 Abrasifs,
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 Yangs ou de l'expérience,
+12 + 12 na Różdżkę 	12 + 12 contre une baguette 
 120 i Championem 4, 600 pkt rankingu gildii	120 et Champion 4, 600 points de classement de guilde
+15 Różdżek na Bambi 	15 baguettes contre le Bambi 
+15 Różdżek na Kometę 	15 baguettes contre la comète 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	2 pièces : +500 PV, +1% de force contre les monstres ; 3 pièces : +1500 PV, +5% de force contre les monstres
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	2 pièces : +500 PV, +3% vitesse de déplacement ; 3 pièces : +1500 PV, +7% vitesse de déplacement
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	2 pièces : +500 PV, +5% EXP ; 3 pièces : +1500 PV, +15% EXP
@@ -72,13 +78,20 @@
 300 - 399 punktow - srebrna	300 - 399 points - argent
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	4e - 10e place : 1x Trophée Yutnori d'or
 400 punktow i wiecej - zlota	400 points et plus - or
+5 Skarpetek 	5 chaussettes 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 Aciers, une pierre d'éveil et 2 500 000 Yangs.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 Yangs, de l'expérience ou
+50% more drops, and you drop items when you die, as the	50 % de butin en plus, et vous lâchez des objets à votre mort, comme
 550 punktów i więcej	550 points et plus
+6 Grzańców 	6 vins chauds 
 6. i 7. bonus (Seon-Hae)	6e et 7e bonus (Seon-Hae)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	niveau d'objet 75 et une amélioration d'au moins +7.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 ou 16000 points - selon son type.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[Guilde] %d Yangs payés par le trésor de guilde, %d Yangs par votre inventaire.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Risque] Risque élevé : +50 % d'expérience, +50 % de butin. Les autres joueurs à risque élevé peuvent vous tuer partout, même dans votre propre royaume, et vous lâchez des objets quand ils le font. Les joueurs sans risque ne peuvent pas vous combattre, et vous ne pouvez pas les combattre.
+[Risk] No Risk: the ordinary rules apply.	[Risque] Sans risque : les règles habituelles s'appliquent.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Risque] Vous êtes en risque élevé : +50 % d'expérience, +50 % de butin, et n'importe qui peut vous tuer. Tout Gardien ou Garde de la ville peut le changer.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	et vous aurez le sort du flocon. Ho ho ho ! 
 a kto polegnie, wraca do portu.	et qui tombe retourne au port.
 a nie każdy nadaje się do badań.	et tous ne conviennent pas à la recherche.
 a obecne bonusy celu zostana nadpisane.	et les bonus actuels de la cible seront écrasés.
@@ -100,6 +113,7 @@ albo trzy kolejne liczby daja punkty - seria	ou trois nombres consécutifs donne
 albo u Statuy Wojownika (z odłamków I).	ou à la Statue de Guerrier (avec les morceaux I).
 Alchemia to nieobliczalna nauka i każdy kolejny	L'alchimie est une science imprévisible et chaque nouveau
 Alchemik w Dongan potrzebuje pomocy.	L'Alchimiste de Dongan a besoin d'aide.
+and it shows. Any Guardian or City Guard will take	et ça se voit. Tout Gardien ou Garde de la ville reprendra
 Appaloosa bedzie z toba o 7 dni dluzej.	Appaloosa restera avec vous 7 jours de plus.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	Trousse de secours ! J'admire votre courage - comment avez-vous
 Apteczka! W ostatniej chwili - dziękuję.	Trousse de secours ! Juste à temps - merci.
@@ -131,10 +145,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	Balathor, le Dragon blanc, dort d
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	Baronne araignée vaincue en %d:%02d ! Le donjon est terminé.
 Baronówny zagnieździły się między regałami i nikt	Les Baronnes ont fait leur nid entre les étagères et personne
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	teinture et plaques selon l'armure choisie, 10 000 000 Yangs
+bałwan zostawia Skrzynię Płatków Śniegu.	bonhomme vaincu laisse un coffre du flocon.
 Beran-Setaou (PB) został pokonany!	Beran-Setaou (ÉV) a été vaincu !
 Beran-Setaou (SZC) został pokonany!	Beran-Setaou (ST) a été vaincu !
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	Beran-Setaou est mort. Bientôt vous retournerez tous
 Beran-Setaou został pokonany!	Beran-Setaou a été vaincu !
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	Beran-Setaou : vous recevez une Écaille de dragon et une Griffe de dragon.
 BETA: czas skrocony do 10s	BETA : temps réduit à 10s
 BETA: DT jest dostepne od 2 etapu.	BETA : DT est disponible à partir de l'étape 2.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	Sans Ticket pour l'Atlantide, vous ne survivrez pas dans les profondeurs. Achetez-le au Mage de l'Atlantide.
@@ -220,6 +236,7 @@ Błyskawicy	Foudre
 błyskawicę, lód, wiatr, ziemię albo mrok.	la foudre, la glace, le vent, la terre ou les ténèbres.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	Brillante - 10x Pierre du chaos splen. et 5 000 000 Yangs,
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	L'erreur est humaine - choisissez avec soin.
+cannot touch them. In exchange, 50% more experience and	ne peuvent pas les toucher. En échange, 50 % d'expérience en plus et
 całą drużynę stojącą obok.	tout le groupe qui se tient à côté.
 Cel (otrzyma bonusy zrodla):	Cible (recevra les bonus de la source) :
 Chaegirab ciągle jeszcze zajęty jest swoimi	Chaegirab est toujours occupé par ses
@@ -227,12 +244,15 @@ Chaegirab w Dongan potrzebuje pomocy.	Chaegirab à Dongan a besoin d'aide.
 Chaos w Zaklętym Lesie	Chaos dans la Forêt enchantée
 Chcesz opuścić Kryptę Balathora?	Voulez-vous quitter la Crypte de Balathor ?
 Chcesz teraz wymienić Kartę Maski Dyni	Voulez-vous échanger maintenant la Carte: masque citrouille
+Chcę Czar Płatków Śniegu 	Je veux le sort du flocon 
 Chcę zabić tego smoka!	Je veux tuer ce dragon !
+cheat?	tricher ?
 choć jeden, żaden cios go nie zrani.	ne serait-ce qu'un, aucun coup ne le blessera.
 Cialo (Body)	Corps (Body)
 ciebie ekwipunek Smoka Mroku.	vous l'équipement du Dragon des ténèbres.
 cię wieczne potępienie.	vous la damnation éternelle.
 Co mam zrobic?	Que dois-je faire ?
+Co mi przynosisz? 	Que m'apportez-vous ? 
 co najmniej jednego towarzysza z grupy.	au moins un compagnon du groupe.
 Co się dzieje?! Morze się wzburzyło... Czyżby	Que se passe-t-il ?! La mer est déchaînée... Serait-ce
 Codzienna misja Świat Iluzji: Nemere pokonany.	Mission quotidienne Monde des illusions : Nemere vaincu.
@@ -240,11 +260,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	Mission quotidienne Monde des i
 Codzienna misja: Świat Iluzji	Mission quotidienne : Monde des illusions
 Cor Draconis (zwyczajne, szlachetne), perły,	Cor Draconis (ordinaire, noble), perles,
 Cos poszlo nie tak.	Quelque chose s'est mal passé.
+cruellest do.	les plus cruels le font.
+Czar Płatków Śniegu. 	le sort du flocon. 
 Czarna Magia	Magie noire
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	temps - de 10 à 60 minutes. La Poussière de serpent ajoute une minute.
 Czas minął - Alastor wypędza was z Głębi.	Le temps est écoulé - Alastor vous chasse des Profondeurs.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	Le temps est écoulé ! Sung Mahi vous jette hors de la tour.
 Czas minął. Możesz spróbować jeszcze raz.	Le temps est écoulé. Vous pouvez réessayer.
+Czas minął. Wróć do Stajennego.	Le temps est écoulé. Retournez voir le Palefrenier.
 Czas oczekiwania został skrócony.	Le temps d'attente a été réduit.
 Czas odbioru nagrod juz minal.	Le délai pour récupérer les récompenses est déjà passé.
 czeka Morkhot, władca głębin.	Morkhot, seigneur des profondeurs, attend.
@@ -281,6 +304,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	Êtes-vous prêts à affronter
 Czy jesteście gotowi stanąć przed Nemere (SZC),	Êtes-vous prêts à affronter Nemere (ST),
 Czy na pewno chcesz zregenerować wszystkie portale?	Voulez-vous vraiment régénérer tous les portails ?
 Czy na pewno chcesz zregenerować?	Voulez-vous vraiment régénérer ?
+Czy przyniosles ze soba odpowiednie przedmioty,	Avez-vous apporté les objets nécessaires,
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	Vous souvenez-vous encore des Grottes des Gnolls
 Czy znasz legendę o Świątyni Zodiaku?	Connaissez-vous la légende du Temple du zodiaque ?
 czyste egzemplarze.	exemplaires intacts.
@@ -348,10 +372,13 @@ Dopalacz: Wir Miecza	Bonus Moulinet à l'épée
 Dopalacz: Zasadzka	Bonus Embuscade
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	Vous apprendrez un Bonus quand vous aurez monté une parade au niveau P.
 dopiero początek. Teraz potrzebuję Klejnotów	que le début. Maintenant il me faut des Gemmes
+Dopóki działa czar, pokonane potwory dają 	Tant que le sort agit, les monstres vaincus 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	Tant qu'un seul d'entre eux tient debout, le dragon est invulnérable.
 Doskonały okaz! Dziękuję.	Un spécimen parfait ! Merci.
 dostajesz jeden taki Łup za każdą postawioną talię.	vous obtenez un tel butin pour chaque jeu misé.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	vous recevrez 1 Doublon, et quand nous trouverons la bonne
+dostaniesz magiczną nagrodę. 	vous aurez une récompense magique. 
+dostaniesz nagrodę. Wesołych Świąt! 	vous aurez une récompense. Joyeux Noël ! 
 dostaniesz ode mnie maski! He he! 	vous aurez des masques de ma part ! Hé hé ! 
 Dostarcz apteczkę Zwiadowcy	Livrer la trousse de secours au Guetteur
 doszedł na szczyt i obronił statek przed Hydrą.	a atteint le sommet et défendu le navire contre l'Hydre.
@@ -392,6 +419,8 @@ Dziekuje! Oto twoje szkatulki.	Merci ! Voici vos coffrets.
 Dziekuje, ze mnie tu odprowadziles.	Merci de m'avoir escorté jusqu'ici.
 Dziesieciu graczy z najwieksza suma punktow	Les dix joueurs ayant le plus grand total de points
 Dziesięciu graczy z najwyższym łącznym wynikiem	Les dix joueurs ayant le meilleur score total
+Dzisiaj już dostałeś ode mnie Grzaniec.	Vous avez déjà eu un vin chaud aujourd'hui.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Déjà 5 baguettes aujourd'hui. Revenez plus tard. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	Grâce à mon pouvoir, vous entrerez dans les Donjons de l'éveil.
 Dzięki temu skróci się czas oczekiwania. Wybierz	Cela réduira le temps d'attente. Choisissez
 Dzięki tobie moje badania są ukończone.	Grâce à vous, mes recherches sont terminées.
@@ -436,6 +465,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	É
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	Étape 2 : détruisez la bonne Pierre Metin ! Vous n'avez qu'une chance.
 Etap ukończony - przejdź przez portal	Étape terminée - passez par le portail
 Event jeszcze trwa - nagrody za ranking	L'événement est encore en cours - les récompenses du classement
+Event Płatków Śniegu - co to jest? 	Évènement du flocon - qu'est-ce que c'est ? 
+Event się skończył, ale wymiany są jeszcze	L'évènement est terminé, mais les échanges sont
+Event się skończył. 	L'évènement est terminé. 
+Event teraz nie trwa. 	L'évènement n'est pas en cours. 
+Event właśnie trwa. Wesołych Świąt! 	L'évènement est en cours. Joyeux Noël ! 
 eventu odbiera tu po jego końcu (przez 7 dni):	de l'événement se récupèrent ici après sa fin (pendant 7 jours) :
 Ewolucja zawsze się udaje i daje +1 poziom,	L'évolution réussit toujours et donne +1 niveau,
 Fabuła	Histoire
@@ -446,6 +480,7 @@ Gardziel Am-heha	Gorges d'Am-Heh
 Gaya biorę sam z twojego licznika Gaya.	Je prends moi-même les Gaya sur votre compteur de Gaya.
 Gaya biorę z twojego licznika Gaya.	Je prends les Gaya sur votre compteur de Gaya.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	Je prends les Gaya sur votre compteur de Gaya. Cliquez sur une recette,
+gałązek dostaniesz Śnieżną Czarodziejską 	Pour 12 boules et 12 branches, je vous donne une 
 gdy się nie uda, hełm i materiały przepadają.	en cas d'échec, le casque et les matériaux sont perdus.
 gdy skończę.	quand j'aurai fini.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	Une fois le navire parti, pas de retour possible - l'Hydre
@@ -493,6 +528,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	Grotte de l'Exil 2 
 Grota Wygnańców 2 (zablokowane)	Grotte de l'Exil 2 (verrouillée)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	La Grotte de l'Exil 2 n'est accessible que depuis la Grotte de l'Exil.
 Grrr, to nie jest kryształ Metin, lecz kawałek	Grrr, ce n'est pas un Cristal de Metin, mais un morceau
+Grzaniec dostaną postaci od %d poziomu.	Le vin chaud est offert dès le niveau %d.
+Grzańce daję ci sam raz na 24 godziny, a	Je vous donne du vin chaud toutes les 24 h,
 Głębie (silny)	Profondeurs (difficile)
 Głębie (słaby)	Profondeurs (facile)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	Les Profondeurs ne vous laissent pas entrer pour l'instant. Réessayez dans un moment.
@@ -509,8 +546,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	Hé ! Je sais qu'on m'a changé en
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	Hé, vous ! Oui, vous ! Vous avez l'air de quelqu'un qui sait
 hełm 120. poziomu dla każdej klasy. Połóż materiały	un casque de niveau 120 pour chaque classe. Posez les matériaux
 Hełmy na 100 poziom	Casques de niveau 100
+High Risk	Risque élevé
+High Risk: others who chose it may kill you, anywhere,	Risque élevé : les autres joueurs qui l'ont choisi peuvent vous tuer, n'importe où,
 Hmm... Nie mam maski, która pasowałaby	Hmm... Je n'ai pas de masque qui irait
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	Hmmm, cette fougère est malheureusement abîmée. Il n'y a
+Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho ! Pendant l'évènement du flocon,
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, vous avez assez de chaussettes. Hmm,
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	Le Hwacha n'est pas encore prêt (il faut des Flèches de feu).
 Hydra pokonana! Statek może teraz dopłynąć do	L'Hydre est vaincue ! Le navire peut maintenant voguer vers
 i 400 000 Yang. Szansa zależy od plusa butów:	et 400 000 Yangs. La chance dépend du plus des chaussures :
@@ -524,6 +565,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	et les matériaux - vous ve
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	et peut mal fonctionner. Il est activé par le propriétaire
 i Podziemnych Lodowych Golemów w Grocie.	et les Golems de glace d'enfer dans la Grotte.
 i Starożytna Dżungla (wiatr). Odporność	et la Jungle antique (vent). Résistance
+i stały bonus konia: +5% Silny p. Potworom,	et le bonus permanent du cheval : +5 % Fort contre les monstres,
 i te dodane. Im wyższy poziom szaty, tym większa	et celles ajoutées. Plus le niveau de la robe est élevé, plus
 i wrócić do Portu Nowego Kontynentu?	et retourner au Port du Nouveau Continent ?
 i Zaczarowanego Lasu (wiatr) oraz lochy:	et la Forêt enchantée (vent) et les donjons :
@@ -545,7 +587,9 @@ innym... Czegoś takiego na pewno jeszcze nie	autre... Vous n'avez sûrement jam
 Inteligencja %d.	Intelligence %d.
 Inteligencja - trucizna, ogień i krwawienie	Intelligence - poison, feu et saignement
 Inteligencja Sung Ma	Intelligence Sung Ma
+it back.	le récupérer.
 ja wyrzucasz. Trzy karty o tej samej liczbie	vous la défaussez. Trois cartes du même nombre
+Jack Pumpkin:	Jack Pumpkin :
 Jak grac w Okey?	Comment jouer à l'Okey ?
 Jak ma sie nazywac?	Quel doit être son nom ?
 Jak ma walczyc?	Comment doit-il combattre ?
@@ -617,6 +661,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	Si l'expédition est enc
 Jotun Thrym (PB) przybył do Erebu!	Jotun Thrym (ÉV) est arrivé à Erebu !
 Jotun Thrym (SZC) przybył do Erebu!	Jotun Thrym (ST) est arrivé à Erebu !
 Jotun Thrym przybył do Erebu!	Jotun Thrym est arrivé à Erebu !
+Juki: odblokowano kolejny rząd.	Juki : une nouvelle rangée a été débloquée.
 Juz mam to blogoslawienstwo.	J'ai déjà cette bénédiction.
 ją pokonali.	l'ont vaincue.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	Pierres, je créerai un Talisman mystérieux. Dans la fenêtre de fabrication
@@ -638,6 +683,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	Une Pierre
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	Une Pierre Metin de Yohara requiert le Niveau de Champion 1.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	une pierre d'éveil et 2 500 000 Yangs. La pierre fixe
 Kamień użyty na złej steli się rozpadnie.	Une pierre utilisée sur la mauvaise stèle tombera en poussière.
+Karta Wedkarska	Carte de pêche
+Karte Wedkarska sprzedaje od 30 poziomu.	Il vend la Carte de pêche à partir du niveau 30.
 karty Okey. 24 karty tworza zestaw kart.	cartes Okey. 24 cartes forment un jeu de cartes.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	Catacombes du Diable : vous quitterez le donjon dans 1 seconde.
 Każda klasa i droga ma swój dopalacz - twój to:	Chaque classe et voie a son propre bonus - le vôtre est :
@@ -646,6 +693,7 @@ Każde pełne 10% Siły daje też +1% do	Chaque tranche complète de 10% de Forc
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	Chaque jour, deux temples différents sont[ENTER]toujours ouverts.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	Chacun doit avoir le niveau %d, Champion 4 et être dans la guilde depuis 24 heures. Ne remplissent pas :
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	Chaque guerrier peut choisir une récompense au Coffre du dragon doré - vous avez une minute.
+kieszenie na mikstury - im wyżej go	poches à potions - plus vous l'améliorez,
 Klejnoty dla Seona-Pyeonga	Joyaux pour Seon-Pyeong
 Klejnoty Zawiści wypadają z Podziemnych Lod.	Les Joyaux de Cruauté tombent des Golems de glace
 Klejnoty Zawiści zdradziły mi wiele, ale to	Les Joyaux de Cruauté m'ont appris beaucoup, mais ce
@@ -763,6 +811,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	Antre du Dragon : le passag
 Leże Smoka: przejście się otwiera...	Antre du Dragon : le passage s'ouvre...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	nombreux combats. Trouvez le Seigneur En-Tai (ST) et
 Liczy się łączna liczba punktów ze wszystkich gier	Ce qui compte, c'est le total des points de toutes les parties
+Limit odnowi się za %d godz. %d min.	La limite se réinitialise dans %d h %d min.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	Le donjon ne peut pas vous accueillir maintenant. Réessayez dans un moment.
 Loch Pająków 1 (Kuahklo Dong)	Donjon des araignées 1 (Kuahklo Dong)
 Lochy Przebudzenia	Donjons de l'éveil
@@ -801,8 +850,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	Vous avez les Médicaments. Appo
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	Vous avez les Médicaments. Apportez-les : Marchand d'armes (Dongan).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	Vous avez les Médicaments. Apportez-les : Marchand d'armures (Dongan).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	Vous avez les Médicaments. Apportez-les : Uriel (Dongan).
+Masz za mało miejsca w ekwipunku. 	Il n'y a pas assez de place dans votre inventaire. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	Vous avez trop peu de points de rang - votre rang passerait sous zéro.
 Masz za mało Yang.	Vous n'avez pas assez de Yangs.
+Masz za mało śnieżek lub gałązek bałwana. 	Vous n'avez pas assez de boules ou de branches. 
 Masz za niski poziom.	Votre niveau est trop bas.
 materialy, Yang i szanse (najedz na przedmiot).	matériaux, Yangs et chances (survolez l'objet).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	Matériaux, Yangs et chances - dans la fenêtre (survolez l'objet).
@@ -869,6 +920,7 @@ mozesz wybrac od razu.	vous pouvez choisir tout de suite.
 Mozesz zabrac w droge stalego towarzysza: postac,	Vous pouvez emmener un compagnon permanent : un personnage,
 Może później	Peut-être plus tard
 może się nie udać.	peut échouer.
+możesz ode mnie dostać Czar Płatków Śniegu.	vous pouvez recevoir de moi le sort du flocon.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	Vous pouvez entrer seul ou en groupe ; les bots du groupe entrent sans ticket.
 możesz znaleźć Kartę Maski Dyni. 	vous pouvez trouver une Carte: masque citrouille. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	On ne peut avoir qu'une parade. Le Parch. de modif. d'entr.
@@ -885,6 +937,7 @@ mu apteczkę.	lui la trousse de secours.
 musi najpierw osiągnąć stopień G1 (księgami).	doit d'abord atteindre le grade G1 (avec des livres).
 Musisz dalej szukać.	Vous devez continuer à chercher.
 Musisz jeszcze trochę potrenować! Wróć, gdy	Vous devez encore vous entraîner un peu ! Revenez quand
+Musisz mieć %d poziom, aby otrzymać 	Vous devez être niveau %d pour recevoir 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	Vous devez charger au moins 12 Animosphères pour[ENTER]entrer.
 Mój przyjaciel Chaegirab bada teraz nowy	Mon ami Chaegirab étudie en ce moment un nouveau
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	On dit que le Dragon de fer a élevé le temple[ENTER]d'un seul souffle de feu en l'honneur des 12 gardiens[ENTER]du zodiaque. Gloire, honneur et richesses sans fin[ENTER]attendent les braves qui reviennent des salles[ENTER]sacrées des gardiens.
@@ -904,6 +957,7 @@ Na nagrodę jest jeszcze za wcześnie.	Il est encore trop tôt pour la récompen
 na niej już żadnych zarodników. Przynieś mi inną.	plus de spores dessus. Apportez-m'en une autre.
 na nowym kontynencie.	sur le nouveau continent.
 Na pewno poddać wyprawę?	Abandonner vraiment l'expédition ?
+na pewno te właściwe! Wesołych Świąt! 	bien les bonnes ! Joyeux Noël ! 
 Na pewno? Towarzysz odejdzie, a jego postac	Vous êtes sûr ? Le compagnon partira, et son personnage
 Na pokład!	Tous à bord !
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	aux niveaux 10, 20, 30, 40, 50, 60 et 70 - toujours
@@ -938,6 +992,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	Récompense : 5 825 000 EXP et 5 Ros
 Nagroda: 7 766 000 PD i 10 Wód Young.	Récompense : 7 766 000 EXP et 10 Eaux de Yuong.
 Nagroda: 7 766 000 PD.	Récompense : 7 766 000 EXP.
 Nagroda: 776 600 PD.	Récompense : 776 600 EXP.
+Nagroda: Czarny Rumak (30 poziom)	Récompense : Coursier noir (niveau 30)
 Nagroda: Książka Przebudzenia. Misję można	Récompense : Livre de l'éveil. La mission peut
 Nagrody dla najlepszych	Récompenses pour les meilleurs
 Nagrody w Łupach Królewskich	Récompenses du Butin royal
@@ -991,6 +1046,7 @@ Nemere: Klucz Mrozu otworzył przejście.	Nemere : la Clé du gel a ouvert le pa
 Nemere: Lodowy Klucz otworzył przejście.	Nemere : la Clé de glace a ouvert le passage.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	Nemere : parlez au Lion de pierre pour lancer l'expédition.
 Nic	Rien
+Nic, dziękuję 	Rien, merci 
 Nie atakuje pierwszy	N'attaque pas en premier
 nie bedzie mi szkodzic.	ne me fera pas de mal.
 Nie będziesz żałować, że zostałem przez ciebie	Vous ne regretterez pas que je sois
@@ -1062,6 +1118,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	dangereux. Si vous ê
 Niebieskie Pudło Zodiaku	Coffret zodiacal bleu
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	Que %s vous explique comment créer un Prisme[ENTER]du réveil.
 Niech moje błogosławieństwo ci w tym pomoże.	Que ma bénédiction vous y aide.
+niech no zobaczę. Fuj, co za zapach! Ale to	voyons voir. Pouah, quelle odeur ! Mais ce sont
 niedopracowana. Tak to już bywa z alchemią.	inachevée. Ainsi va l'alchimie.
 Niedziela (WSZYSTKIE)	Dimanche (TOUS)
 niego wrócić?	y retourner ?
@@ -1090,6 +1147,8 @@ Niszczyciele En-Tai noszą Rosę En-Tai - z niej	Les Destructeurs En-Tai portent
 Niszczycieli En-Tai.	Destructeurs En-Tai.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	elle le mécanisme caché de la Stèle de l'Isfet (ÉV). Les démons portent le rouage.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	elle le mécanisme caché de la Stèle de l'Isfet (ST). Les démons portent le rouage.
+No Risk	Sans risque
+No Risk: the ordinary rules.	Sans risque : les règles habituelles.
 Nowa wyprawa	Nouvelle expédition
 Nowego Kontynentu.	du Nouveau Continent.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	Le nouveau casque est +0, les bonus et pierres de l'ancien sont perdus.
@@ -1170,6 +1229,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	Revenez me voir demain, après av
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	Le morceau s'effrite - la Tête de serpent ne bouge pas.
 Odłamek Smoczego Kamienia?!	Un Fragment pierre-dragon ?!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	morceau, il me faut encore 10 cendres. Récoltez-les
+Odłamki Energii wydobywa Alchemik	Les Fragments d'énergie sont extraits par l'Alchimiste
 Ogień i wiatr (mapa 2)	Feu et vent (carte 2)
 Ognia	Feu
 Ognioszczyt	Pic de feu
@@ -1184,6 +1244,7 @@ Opusc Swiatynie	Quitter le Temple
 Opuszczona Twierdza	Forteresse abandonnée
 Opuść Leże Smoka	Quitter l'Antre du dragon
 Opuść Schronienie	Quitter le Refuge
+oraz zbroje w legendarny, potezniejszy ekwipunek.	et les armures en équipement légendaire, plus puissant.
 Ornament i drugi Talizman +0 tego	Ornement et un second Talisman +0 du
 osiągniesz co najmniej poziom 35.	vous atteindrez au moins le niveau 35.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	Le dernier Metin est tombé - Beran-Setaou (ÉV) a perdu son bouclier !
@@ -1202,6 +1263,7 @@ Otrzymujesz kwiaty żywiołu: %d	Vous recevez des fleurs d'élément : %d
 Otrzymujesz niebieskie pudła Zodiaku: %d	Vous recevez des coffrets zodiacaux bleus : %d
 Otrzymujesz Złotą Księgę Konia!	Vous recevez le Livre chevalin d'or !
 Otrzymujesz: %dx Złote Trofeum Yutnori	Vous recevez : %dx Trophée Yutnori d'or
+otwarte. 	ouverts. 
 Otworz okno ulepszania	Ouvrir la fenêtre d'amélioration
 Otworz okno wytwarzania	Ouvrir la fenêtre de fabrication
 Otworz skrzynie	Ouvrir les coffres
@@ -1219,6 +1281,7 @@ Otwórz przejście	Ouvrir le passage
 Otwórz przejście do Lodowej Krainy	Ouvrir le passage vers la Terre de glace
 Otwórz sklep	Ouvrir la boutique
 ożyły - wojownicy En-Tai napadają na strażników lasu.	se sont animés - les guerriers En-Tai attaquent les gardiens de la forêt.
+palców. Na zdrowie! Wesołych Świąt! 	jusqu'au bout des orteils. Santé ! Joyeux Noël ! 
 Panel wypraw pokaże ci ranking każdego lochu.	Le panneau d'expéditions vous montre le classement de chaque donjon.
 Pasza dla konia	Avoine
 Pasza dla konia: 30/30 - wróć do Stajennego.	Avoine : 30/30 - retournez voir le palefrenier.
@@ -1264,6 +1327,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	un par un. Ils tombent des Hommes 
 po jednym. Wypadają z Łuczników i Komendantów	un par un. Ils tombent des Archers et Commandants
 po prostu mój kostium. Jestem nieco rozkojarzony,	tout simplement mon costume. Je suis un peu distrait,
 po prostu przeciagnac na mnie.	il suffit de le glisser sur moi.
+pobliżu, z twojego przedziału poziomu. Pokonany	8 monstres proches de votre tranche de niveau. Un
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	Attendez un peu après un échange ou une discussion et réessayez.
 Poczekaj chwilę po handlu lub rozmowie.	Attendez un peu après un échange ou une discussion.
 Poczekaj tu na niego - zabierze całą drużynę.	Attendez-le ici - il emmènera tout le groupe.
@@ -1337,6 +1401,7 @@ ponownie 2 godziny po zakończeniu.	de nouveau 2 heures après la fin.
 ponownie jutro.	de nouveau demain.
 Popioły	Cendres
 Popiół: %d / 10	Cendres : %d / 10
+Poproszę Grzaniec 	Un vin chaud, s'il vous plaît 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	L'ancien poisson d'expérience ne fait plus effet - un meilleur l'a remplacé.
 Poprzednia strona	Page précédente
 poprzedniej próbki. Wróć do mnie trochę później!	l'échantillon précédent. Revenez me voir un peu plus tard !
@@ -1363,6 +1428,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	Requis : pièce (fabriquée
 potrzebny 75. poziom	niveau 75 requis
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	il faut une Montre de poche de la Marchande d'illusions.
 Potrzebujesz %d poziomu i Championa 4.	Il vous faut le niveau %d et Champion 4.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	Il vous faut 15 baguettes magiques du
 Potrzebujesz 300 PE.	Il vous faut 300 PM.
 potrzebujesz przedmiotu:	il vous faut l'objet :
 Potrzebujesz Przepustki.	Il vous faut un Ticket.
@@ -1387,8 +1453,10 @@ Powodzenia!	Bonne chance !
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	Vous vous épuisez, hein ? Ne travaillez pas si dur,
 powtarzać co 24 godziny.	répéter toutes les 24 heures.
 Poziom	Niveau
+poziom 30 - Czarny Rumak	niveau 30 - Coursier noir
 Poziom Czempiona	Niveau de Champion
 Poziom Czempiona: %d, doświadczenie %d / %d.	Niveau de Champion : %d, expérience %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	Niveau de votre guilde : %d. Niveau requis : %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	niveau) : 10 Cuirs ordinaires, 5 plans, 5 Cuirs
 Pozniej	Plus tard
 pozwala zapomnieć ją i wybrać nową.	permet de l'oublier et d'en choisir une nouvelle.
@@ -1403,8 +1471,10 @@ proba zaliczona	épreuve réussie
 Projekty Zestawu i odłamki I wypadają w Królestwie	Les Plans d'ensemble et éclats I tombent dans le Royaume
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	Rayonnante - 20x Pierre chaos précieuse et 10 000 000 yangs.
 Prosta - 10x Agat i 5 000 000 Yang,	Sobre - 10x Agate et 5 000 000 yangs,
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Voici 6 vins chauds. Rendez-les-moi
 Proszę, oto ona. Załóż ją w oknie kostiumów -	Tenez, la voici. Équipez-la dans la fenêtre des costumes -
 Proszę, oto twój Kryształ Energii. Pamiętaj	Tenez, voici votre Cristal d'énergie. Rappelez-vous
+Proszę, to dla ciebie. Wesołych Świąt! 	Voici, c'est pour vous. Joyeux Noël ! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	Tenez. Que les profondeurs vous soient clémentes.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	mène le portail du Gardien En-Tai au Temple d'Ochao.
 prowadzić badania. Pracuję nad czymś zupełnie	faire mes recherches. Je travaille sur quelque chose de tout
@@ -1464,6 +1534,9 @@ Przynieś mi 10 fragmentów duszy światła.	Apportez-moi 10 fragments d'âme de
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	Apportez-moi 10 Joyaux de Cruauté. Apportez-les
 Przynieś mi 10 popiołów z potworów w Dongan,	Apportez-moi 10 cendres de monstres de Dongan,
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	Apportez-moi 20 Joyaux de Sagesse, un par un.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	Apportez-moi 5 chaussettes ou 6 vins chauds.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Apportez-moi 6 vins chauds ou 5 chaussettes et
+Przynieś mi co najmniej 5 Skarpetek, a	Apportez-moi au moins 5 chaussettes et
 przynieś mi jego szlachetne drewno.	apportez-moi son bois précieux.
 Przynieś mi jeszcze %d szt.	Apportez-m'en encore %d.
 Przynieś mi kryształy Metin - małe odłamki	Apportez-moi des cristaux de Metin - de petits éclats
@@ -1473,12 +1546,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	Apportez à Seon-Pyeong 20 Jo
 Przywolaj do mnie	Appeler auprès de moi
 Przywołaj konia, aby go nakarmić.	Appelez votre cheval pour le nourrir.
 Przywołaj konia, aby go szkolić.	Appelez votre cheval pour l'entraîner.
+Przywołaj konia, aby odebrać nagrodę.	Invoquez votre cheval pour recevoir la récompense.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	Le Chef gardien de la forêt (ÉV) vous y conduira.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	Le Chef gardien de la forêt (ÉV) vous conduira à l'Érèbe.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	Le Chef gardien de la forêt (ST) vous y conduira.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	Le Chef gardien de la forêt (ST) vous conduira à l'Érèbe.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	Fil, 5 Galons de la gloire (armure) ou 5 Aciers (casque),
 Próba Czarnego Rumaka	Épreuve du Destrier noir
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	Épreuve du Coursier noir réussie ! Retournez voir le Palefrenier.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	Épreuve du Coursier noir : le temps est écoulé. Réessayez auprès du Palefrenier.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	Épreuve : vainquez 50 Archers Setaou en 30 minutes (Grotte de l'Exil).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	L'épreuve du Destrier noir n'existe plus - parlez-moi du développement du cheval.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	Le courant vous emmènera là où votre groupe combat.
 Punkty jednej statystyki odda Nowa Wola.	La Volonté nouvelle rend les points d'une stat.
@@ -1491,9 +1568,11 @@ Płaskowyż Iluzji	Plateau des illusions
 Płaskowyż Iluzji otwiera się przed wojownikami od	Le Plateau des illusions s'ouvre aux guerriers dès
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	Plateau primal : vos PV baissent sans cesse. L'Ordre primal vous protège 10 minutes.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	Plateau primal : utilisez l'Anneau
+Płomienia znajdziesz w skrzyniach	La Flamme se trouve dans les coffres
 Płyń do portu	Naviguer vers le port
 Płyń na Przylądek	Naviguer vers le Cap
 Raczej nie	Plutôt pas
+Ranking	Classement
 Ranking lochów	Classement des donjons
 Ranking nie jest jeszcze zamknięty.	Le classement n'est pas encore clos.
 Ranking Okey	Classement Okey
@@ -1509,6 +1588,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	Razador : parlez
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	Razador : tous les sceaux sont brisés. Retournez à la statue d'Am-Heh pour éveiller les gorges.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	Razador : les Gorges d'Am-Heh s'éveillent ! Vous allez bientôt affronter Razador.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	Razador : tâche accomplie. Retournez à la statue d'Am-Heh pour la suivante.
+Razadora i Nemere.	Razador et Nemere.
 Regeneracja PE +30%	Régénération PM +30%
 Regeneracja PE -30%	Régénération PM -30%
 Regeneracja PŻ +30%	Régénération PV +30%
@@ -1528,6 +1608,7 @@ Riposta: Strzelający Smok	Parade : Dragon chassant
 Riposta: Uderzenie Palcem	Parade : Toucher brûlant
 Riposta: Wir Miecza	Parade : Moulinet à l'épée
 Riposta: Zasadzka	Parade : Embuscade
+Risk mode	Mode risque
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	Je fais des jus, des livres d'Expert, le Médicament illusoire et la Tenue d'aura.
 Robie soki, wody i rosy.	Je fais des jus, des eaux et des rosées.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	Je fais des jus, des eaux, des ceintures et des Runes de forge (de deux runes - une rune d'une étoile de plus).
@@ -1535,6 +1616,7 @@ Rosy En-Tai	Rosées En-Tai
 Rosy En-Tai (PB)	Rosées En-Tai (ÉV)
 Rosy En-Tai (SZC)	Rosées En-Tai (ST)
 Rozpocznij obronę masztu	Lancer la défense du mât
+Rozpocznij próbę 	Commencer l'épreuve 
 Rozpocznij walkę!	Lancer le combat !
 Rozpocznij wyprawę na Nemere	Lancer l'expédition contre Nemere
 Rozpocznij zadanie	Lancer la tâche
@@ -1579,7 +1661,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	Ruines du Scor
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	Les runes d'aura augmentent le niveau de la tenue : Rune d'aura glacée
 Ruszajmy w droge!	En route !
 Rycerski	Chevaleresque
+Różdżek. 	flocon. 
+Różdżka zamienia w bałwany do 8 potworów w	La baguette change en bonshommes de neige jusqu'à
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	Baguettes des pierres Metin. Touchez la citrouille avec la baguette,
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Baguettes échangées en 24 heures : %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	baguette magique du flocon - 5 max. en 24 heures. 
 rękawic Sung Ma.	gants Sung Ma.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	des gants sans objets d'amélioration... mais je ne vois pas sur vous
 Sala tronowa Nemere	Salle du trône de Nemere
@@ -1622,6 +1708,7 @@ Siły żywiołowe	Forces élémentaires
 Skarb Królowej Meley należy do tych, którzy	Le Trésor de la reine Meley appartient à ceux qui
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	Trésor ouvert ! Chaque membre de la guilde présent dans la Crypte
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	Le trésor de guilde doit contenir au moins 500 000 yangs.
+Skarpetki zostawiają potwory. 	et les monstres laissent des chaussettes. 
 Sklep	Boutique
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	Vous ouvrez la Bourse aux Gayas près de la Statue du guerrier au Port du Nouveau Continent.
 Skrytobojca (sztylety)	Assassin (dagues)
@@ -1644,11 +1731,13 @@ Spirala Czasu (20%)	Accélérateur (20 %)
 Spirala Czasu (30%)	Accélérateur (30 %)
 Spirala Czasu może skrócić czas oczekiwania.	Un Accélérateur peut réduire le temps d'attente.
 Spróbuj ponownie później.	Réessayez plus tard.
+Spróbuj za chwilę. 	Réessayez dans un instant. 
 Spytaj go o nią w pierwszej wiosce.	Demandez-le-lui dans le premier village.
 Srebrna skrzynia (300 - 399 punktow)	Coffre d'argent (300 - 399 points)
 Srebrne Trofeum Yutnori	Trophée Yutnori d'argent
 Stajenny	Palefrenier
 Stajenny - pasza dla konia	Palefrenier - avoine
+Stajenny - Próba Czarnego Rumaka	Palefrenier - Épreuve du Coursier noir
 Stajenny - rozwój konia	Palefrenier - développement du cheval
 Stajenny - szkolenie konia	Palefrenier - entraînement du cheval
 Stajenny - umiejętności konia	Palefrenier - compétences du cheval
@@ -1797,12 +1886,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	Un talisman d'élément donne la 
 Talizmany wypadają z bossów swojego	Les talismans tombent des boss de leur
 Tamta wyprawa już się skończyła.	Cette expédition-là est déjà terminée.
 Tarcza Eteru	Bouclier d'éther
+Tego nie wymienisz już w tym evencie. 	Plus d'échange possible durant cet évènement. 
 Tego przedmiotu może użyć tylko Czempion.	Seul un Champion peut utiliser cet objet.
 Tego przedmiotu teraz nie przekuje.	Je ne peux pas reforger cet objet maintenant.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	Cette carte n'est pas dans les positions enregistrées (donjons, évènements et cartes spéciales sont exclus).
 Tej umiejętności nie możesz się nauczyć.	Vous ne pouvez pas apprendre cette compétence.
 Tej umiejętności nie można się nauczyć.	Cette compétence ne peut pas être apprise.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	Téléportation échouée - le parchemin est revenu dans l'inventaire.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	La téléportation nécessite un Parchemin du lieu vierge (ItemShop) dans votre inventaire.
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	La téléportation requiert un Parchemin du lieu vierge dans l'inventaire.
 Teleportacja: %s (zużyto 1 zwój).	Téléportation : %s (1 parchemin utilisé).
 Teleportuj do portu	Téléporter au port
@@ -1813,9 +1904,14 @@ Ten list zostaje: to menu twojego towarzysza.	Cette lettre reste : c'est le menu
 Ten loch został już ukończony.	Ce donjon a déjà été terminé.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	Cet anneau se repose - vous en utiliserez un autre, prêt.
 Ten pierścień upuściła Hydra, konając.	L'Hydre a lâché cet anneau en mourant.
+Ten pyszny napój rozgrzeje cię aż po czubki	Cette délicieuse boisson vous réchauffera
 Ten slot już kupiono - poczekaj na nową ofertę.	Cet emplacement a déjà été acheté - attendez une nouvelle offre.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	Ce soin coûte %d yangs. Vous payez ?
 Teraz nie ma nagród do odebrania.	Aucune récompense à récupérer pour l'instant.
+That is a choice for grown men and women. Come back	C'est un choix pour les adultes. Revenez
+The ordinary rules, then. Come back if you change	Les règles habituelles, alors. Revenez si vous changez
+Then you are free game to the others who chose it,	Alors vous êtes une proie pour les autres joueurs qui l'ont choisi,
+Those who did not choose it cannot touch you -- and you	Ceux qui ne l'ont pas choisi ne peuvent pas vous toucher -- et vous
 To był zły klucz. Znajdź właściwy!	C'était la mauvaise clé. Trouvez la bonne !
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	Ce sont les Druides En-Tai qui sont derrière ça. Reprenez-leur la trousse.
 To dziwna kreatura jest wszystkiemu winna - Druid	Cette étrange créature est responsable de tout - le Druide
@@ -1880,10 +1976,13 @@ Twój bonus potrwa jeszcze: %s	Votre bonus dure encore : %s
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	Votre esprit doit encore se reposer après le dernier entraînement.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	Votre cheval est prêt pour l'épreuve de promotion. Parlez-moi de la promotion du cheval.
 Twój koń jest już przywołany.	Votre cheval est déjà appelé.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	Votre cheval peut devenir un Coursier noir - le cheval le plus rapide du royaume.
+Twój koń nie jest gotów do awansu.	Votre cheval n'est pas prêt pour la promotion.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	Votre cheval n'a pas d'emplacement libre (un dès le niveau 21, deux dès le 31). Le palefrenier peut vous aider à oublier.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	Votre cheval ne connaît aucune compétence. Lisez un livre de compétence équestre (un dès le niveau de cheval 21, deux dès le 31).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	Votre cheval est mort - l'Herbe luxuriante le ressuscitera.
 Twój koń osiągnął najwyższy, 40 poziom.	Votre cheval a atteint le niveau maximal, 40.
+Twój koń stał się Czarnym Rumakiem!	Votre cheval est devenu un Coursier noir !
 Twój koń wrócił do życia. Przywołaj go ponownie.	Votre cheval est revenu à la vie. Appelez-le de nouveau.
 Twój koń zapomniał tę umiejętność.	Votre cheval a oublié cette compétence.
 Twój koń zna już tę umiejętność.	Votre cheval connaît déjà cette compétence.
@@ -1930,9 +2029,11 @@ Udało się! Weź tę duszę.	Réussi ! Prenez cette âme.
 Ulepsz rękawice	Améliorer les gants
 Ulepsz wędkę za darmo	Améliorer la canne à pêche gratuitement
 ulepsza je do +200: 10 Kwiatów Żywiołu,	les améliore jusqu'à +200 : 10 Fleurs d'élément,
+ulepszacze oraz wystarczajaca ilosc Yang?	les améliorations et assez de Yang ?
 Ulepszenie przedmiotu usuwa transmutację.	Améliorer un objet supprime la transmutation.
 ulepszona: SIŁA, ODP, WIT lub INT.	améliorée : FOR, RÉS, VIT ou INT.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	Vous les améliorez dans la fenêtre de développement du cheval (1000 Gaya et 20 000 000 yangs par niveau). Oublier est gratuit.
+ulepszysz u Kowala, tym więcej kieszeni.	chez le Forgeron, plus il y a de poches.
 Umiejętności konia	Compétences du cheval
 Umiejętności konne zna dopiero koń od 21 poziomu.	Seul un cheval de niveau 21 ou plus peut connaître des compétences équestres.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	compétences de l'adversaire. Vous ne pouvez connaître qu'une parade -
@@ -2031,6 +2132,7 @@ Wejść do Krypty Balathora?	Entrer dans la Crypte de Balathor ?
 wejść do środka?	entrer à l'intérieur ?
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	On n'entre qu'en groupe : la statue transporte[ENTER]tous ses membres qui sont à cet étage.
 wezwany! Chętnie zaoferuję ci swoje usługi.	appelé ! Je vous offre volontiers mes services.
+when you have reached level 15.	quand vous aurez atteint le niveau 15.
 Wiatru	d'Aquilon
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	- vent, Sarment de terre - terre,
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	d'Aquilon. Je peux vous ouvrir la voie - plus faible ou
@@ -2060,6 +2162,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	Tour de
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	Tour de Sung Mahi : cette ascension est déjà terminée.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	Tour de Sung Mahi : les montures n'entrent pas dans la tour.
 WIT	VIT
+Witaj! Potrafie przekuc na wyzsze poziomy bron	Bienvenue ! Je sais forger des armes de niveau supérieur
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	Salut, voyageur ! Avec de bonnes chaussures, je sais coudre
 Witaj, wojowniku! Z dobrze ulepszonej broni	Salut, guerrier ! Avec une arme bien améliorée
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	Bonjour. Je vois que le premier niveau ne vous a pas[ENTER]posé de problème.
@@ -2068,6 +2171,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	Bonjour ! Heureusement que vous êtes là.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	Bonjour ! J'ai un cadeau pour vous, mais je dois d'abord[ENTER]vous demander un service. Au Temple du zodiaque,[ENTER]l'énergie obscure a brusquement augmenté. Par[ENTER]chance, on peut l'absorber avec des[ENTER]Animasphères. Allez au temple et utilisez 24[ENTER]Animasphères pour réduire à nouveau l'énergie.[ENTER]Attention : impossible de terminer la quête si vous avez[ENTER]le Signum des gardiens actif.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	apparence d'arme, armure et costume - apparence d'armure ou
+Wlacza je wlasciciel serwera w launcherze	Le propriétaire du serveur l'active dans le lanceur
 Wojownicy En-Tai	Guerriers En-Tai
 Wojownicy En-Tai (PB)	Guerriers En-Tai (ÉV)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	Les Guerriers En-Tai (ÉV) rôdent encore dans la forêt. Battez
@@ -2104,6 +2208,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	Revenez demain quand vous au
 Wróć na 1. poziom Świątyni	Retourner au 1er niveau du Temple
 Wróć na Przełęcz Yilad	Retourner au Col de Yilad
 Wróć na Przylądek Smoczego Ognia	Retourner au Cap du Feu du dragon
+Wróć za %d godz. %d min. 	Revenez dans %d h %d min. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	Revenez quand vous aurez au moins 24 Animasphères.
 Wróć, gdy osiągniesz 75 poziom.	Revenez quand vous aurez atteint le niveau 75.
 Wróć, gdy osiągniesz najwyższy poziom.	Revenez quand vous aurez atteint le niveau maximal.
@@ -2151,6 +2256,7 @@ wyjdź z lochu.	quittez le donjon.
 Wyjdź z wieży	Quitter la tour
 wyjścia nie ma.	il n'y a pas de sortie.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	Je vous forge une arme du Dragon des Ténèbres (dès le niveau 96) :
+wykuję dla ciebie pas. Każdy pas ma	je vais vous forger une ceinture. Chaque ceinture a
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	Je vous forge une armure ou un casque de dragon (dès le niveau 96
 Wylogowanie albo zmiana mapy w trakcie gry	Déconnexion ou changement de carte pendant la partie
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	Requis : niveau de Champion 1 et un Ticket mystérieux.
@@ -2158,6 +2264,8 @@ Wymagany jest co najmniej 5. poziom postaci.	Il faut être au moins niveau 5.
 Wymagany Poziom Czempiona: 1	Niveau de Champion requis : 1
 Wymagany poziom postaci: 75	Niveau de personnage requis : 75
 Wymiana ksiąg umiejętności	Échange de livres de compétence
+Wymiana od %d poziomu. 	Échange dès le niveau %d. 
+Wymiana Śnieżnych Różdżek 	Échange de baguettes du flocon 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	Échangez des insignes contre les trésors Auréoline, Aventurine[ENTER]et le Trésor d'étoile sous 'Utiliser la boîte'.[ENTER]Faites glisser les insignes directement sur moi et[ENTER]j'échangerai chaque lot de 10 insignes d'un type contre[ENTER]une boîte rouge du Zodiaque ou une Fleur d'élément (insignes[ENTER]du Zodiaque aussi contre une boîte bleue du Zodiaque). Avec[ENTER]les Fleurs d'élément, vous pouvez améliorer les talismans[ENTER]élémentaires ! Pour 10 insignes je vous donne une fleur.
 Wynagrodzę cię za pomoc.	Je vous récompenserai pour votre aide.
 Wynik badań 	Résultat des recherches 
@@ -2176,10 +2284,12 @@ Wyspowiatr	Île-du-Vent
 Wystapil blad (fishing_drop_success).	Une erreur est survenue (fishing_drop_success).
 Wystapil blad (kod bledu: fish_no_pool_found)	Une erreur est survenue (code d'erreur : fish_no_pool_found)
 Wystapil blad (kod: fishing_predict).	Une erreur est survenue (code : fishing_predict).
+Wytwarzanie	Fabrication
 Wytwarzanie broni	Fabrication d'armes
 Wytwarzanie Butow	Fabrication de bottes
 Wytwarzanie Ekwipunku	Fabrication d'équipement
 Wytwarzanie mikstur	Fabrication de potions
+Wytwarzanie pasów	Fabrication de ceintures
 Wytwarzanie wężowego ekwipunku	Fabrication d'équipement de serpent
 Wytwarzanie zbroi i hełmów	Fabrication d'armures et de casques
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	Raffinée - 10x Pierre chaos précieuse et 8 000 000 Yang,
@@ -2197,6 +2307,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	Colline de Wukong : ce donjon a déjà été terminé.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	Colline de Wukong : bienvenue. Les singes attaquent dans 5 secondes.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	Colline de Wukong : le Défenseur des Nuages disparu reprend sa place.
+Wziąć udział mogą postaci od %d poziomu.	Participation à partir du niveau %d.
 Wzmocnij goblina	Renforcer le gobelin
 wzrosna o 20% (do 225 000).	augmentent de 20% (jusqu'à 225 000).
 wzrosnie o 50.	augmente de 50.
@@ -2221,6 +2332,11 @@ Władcę En-Tai jeszcze raz.	le Seigneur En-Tai encore une fois.
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	La bonne clé ! Vous serez bientôt transportés au 3e étage.
 Wśród potworów czeka Ignitor. Pokonaj go.	Ignator attend parmi les monstres. Battez-le.
 Wśród ziół znaleziono Złote Zioło!	Des Herbes dorées ont été trouvées parmi les herbes !
+Yonah:	Yonah :
+You are living in High Risk.	Vous vivez en risque élevé.
+You are living in No Risk.	Vous vivez sans risque.
+your mind.	d'avis.
+your own empire included, and they pay no price for it.	même dans votre propre royaume, et ils n'en paient aucun prix.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	avec 10 Royales - Majestueuse (5 000 000 Yang).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	Depuis le niveau 2, plus de retour possible au niveau 1.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	Avec 20 Feuilles de la vie je vous prépare un Médicament illusoire -
@@ -2232,8 +2348,10 @@ z Beran-Setaou i Generała Huashin.	sur Beran-Setaou et le Général Huashin.
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	Avec quatre Talismans de volonté (FOR, VIT, RÉS, INT)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	Avec les pièces de fabrication je forge une arme ou armure de serpent (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	avec des os de tigre et de dragon, une Potion de sagesse
+Z kruszców, pereł i Odłamków Energii	Avec des minerais, des perles et des Fragments d'énergie
 Z kwiatow i ziol zrobie ci soki.	Je vous fais des jus avec des fleurs et des herbes.
 z potworów w Dongan.	sur les monstres de Dongan.
+z rozebranych przedmiotów, a Kamienie	des objets démontés, et les Pierres
 Z tego miejsca nie mozna sie teleportowac.	Impossible de se téléporter depuis cet endroit.
 Z tego miejsca nie można się teleportować.	Impossible de se téléporter depuis cet endroit.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	Avec cet éclat, je peux raffiner la Relique d'âme
@@ -2249,6 +2367,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	Vous serez télépor
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	Vous serez téléporté au Temple Ochao dans 1 seconde.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	Vous serez téléporté au Mont Sohan dans 1 seconde.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	Vous serez téléporté sur la Terre de Feu dans 1 seconde.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	Pour 15 baguettes, je vous donne un Bambi du
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	Dans 3 minutes, tout le monde retourne à la Forêt enchantée.
 Za chwile odesle cie z wyspy. Do zobaczenia!	Je vais bientôt vous renvoyer de l'île. À bientôt !
 Za chwilę zaczyna się walka	Le combat commence bientôt
@@ -2279,6 +2398,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	Derrière cette porte dort Mel
 Za Świątynią Ochao rośnie Starożytna Dżungla.	Derrière le Temple Ochao pousse la Jungle ancienne.
 Zabierz mnie	Emmenez-moi
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	Prenez ceci en récompense de vos actes. J'espère[ENTER]que cela vous sera vraiment utile.
+Zabij 20 potworów w otwartej komnacie.	Tuez 20 monstres dans la salle ouverte.
+Zabij 20 potworów.	Tuez 20 monstres.
 Zabij władcę En-Tai	Tuer le Seigneur En-Tai
 zachowują się co najmniej dziwnie.	se comportent pour le moins étrangement.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	Enchantement et Objet de renforcement, Bottes du vent,
@@ -2350,6 +2471,7 @@ Zamień Kartę Maski Dyni 	Échanger la Carte Masque de citrouille
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	Fermez l'échange, la boutique et l'entrepôt, attendez un instant et réessayez.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	Fermez l'échange, la boutique et l'entrepôt ; attendez un instant.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	Fermez l'échange, la boutique, l'entrepôt et les fenêtres d'amélioration, puis choisissez à nouveau.
+Zamknij inne okna (handel, sklep, magazyn). 	Fermez les fenêtres (échange, boutique, entrepôt). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	Confusion ! Vous perdez le contrôle de votre personnage un instant.
 zanieczyszczonych. Przynieś mi tylko całkowicie	contaminés. Apportez-moi seulement des
 zaniesiesz ją moim braciom.	vous l'apporterez à mes frères.
@@ -2364,6 +2486,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	Apportez cet Esprit de la te
 Zanieś Szlachetne Drewno Badaczowi Lasu.	Apportez le Bois précieux à l'Éclaireur de la forêt.
 zanim któryś z nich powstanie na nowo.	avant que l'un d'eux ne se relève.
 Zanim ruszymy, mozesz mnie poblogoslawic.	Avant de partir, vous pouvez me bénir.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	Les positions enregistrées ne fonctionnent qu'avec un Parchemin du lieu vierge (ItemShop) dans l'inventaire.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	Les positions enregistrées ne marchent qu'avec un Parchemin du lieu vierge dans l'inventaire.
 Zapisane pozycje są teraz wyłączone.	Les positions enregistrées sont maintenant désactivées.
 Zapisano pozycję %d: %s.	Position %d enregistrée : %s.
@@ -2391,6 +2514,7 @@ Zbroja 105 > Cyjanit: to samo co bron 87	Armure 105 > Kyanite : comme l'arme 87
 Zbroja nie lezy juz tam, gdzie byla.	L'armure n'est plus là où elle était.
 Zbroje 66. poziomu ulepszone na +9 przekuje	Je reforge les armures de niveau 66 améliorées à +9
 Zdejmij pieczęcie Kamieniem Pieczęci we właściwej kolejności	Retirez les sceaux avec la Pierre de sceau dans le bon ordre
+Zdobyłeś Kamień Duchowy Lasu. 	Vous avez obtenu la Pierre d'âme du Bois Rouge. 
 Zdobądź 5 Ros En-Tai od Niszczycieli En-Tai.	Obtenez 5 Rosées En-Tai des Destructeurs En-Tai.
 Zdobądź Kamień Dusz Beran-Setaou: wypada	Obtenez la Pierre d'âme de Beran-Setaou : elle tombe
 Zdobądź Klucz Mrozu z potworów i użyj go.	Obtenez la Clé gelée sur les monstres et utilisez-la.
@@ -2427,11 +2551,13 @@ Znajdź i pokonaj Szela (SZC), władcę lodu i zimna - trzy z czterech to sobowt
 Znajdź odpowiedni Zagadkowy Klucz	Trouvez la bonne Clé énigmatique
 Znajdź prawdziwą.	Trouvez la vraie.
 Znak żywiołu widać przy pasku życia celu.	Le signe d'élément s'affiche près de la barre de vie de la cible.
+Znalazłeś Konar Zelkova. 	Vous avez trouvé un Rameau de Zelkova. 
 Znalazłeś Lekarstwo. Wróć do: Alchemik.	Vous avez trouvé le Médicament. Retournez voir : Alchimiste.
 Znalazłeś Lekarstwo. Wróć do: Chaegirab.	Vous avez trouvé le Médicament. Retournez voir : Chaegirab.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Bronią.	Vous avez trouvé le Médicament. Retournez voir : Marchand d'armes.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Zbrojami.	Vous avez trouvé le Médicament. Retournez voir : Marchand d'armures.
 Znalazłeś Lekarstwo. Wróć do: Uriel.	Vous avez trouvé le Médicament. Retournez voir : Uriel.
+Znalazłeś Notatkę Przywódcy. 	Vous avez trouvé le Certificat du Chef. 
 Znasz już dopalacz: %s (%s).	Vous connaissez déjà le boost : %s (%s).
 Znasz już ripostę: %s (%s).	Vous connaissez déjà la riposte : %s (%s).
 Znasz już tę umiejętność - wystarczy ją rozwijać.	Vous connaissez déjà cette compétence - il suffit de l'entraîner.
@@ -2478,6 +2604,7 @@ Zrodlo (zostanie zniszczone):	Source (sera détruite) :
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	source et un Transfert de bonus ont été utilisés.
 Zrób miejsce w ekwipunku i wróć.	Faites de la place dans votre inventaire et revenez.
 Zrób miejsce w ekwipunku.	Faites de la place dans votre inventaire.
+Zrób miejsce w ekwipunku. 	Libérez de la place dans votre inventaire. 
 Zsiądź z wierzchowca, by wejść.	Descendez de votre monture pour entrer.
 Zuzyjesz 1x Transfer bonusow.	Vous utiliserez 1x Transfert de bonus.
 Zużyto %d punktów rangi.	%d points de rang utilisés.
@@ -2512,6 +2639,10 @@ Złóż Kryształ Energii	Assembler un Cristal d'énergie
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	Continuez à pêcher - quand vous aurez tous les points, je l'améliore gratuitement.
 Łączna liczba punktów	Nombre total de points
 Łączny wynik	Score total
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	donnent boules de neige et branches de bonhomme.
+Śnieżki: %d, gałązki bałwana: %d.	Boules de neige : %d, branches de bonhomme : %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Bambi du flocon : %d / 3, comète du flocon : %d / 3.
+Śnieżną Kometę (każde 3 razy w evencie). 	flocon ou une comète du flocon (3x chacun). 
 Środa (Chen-Si)	Mercredi (Chen-Si)
 Świat Iluzji otwiera się przed wojownikami od	Le Monde de l'Illusion s'ouvre aux guerriers à partir
 Światło Gwiazd	Lumière des étoiles
@@ -2538,6 +2669,7 @@ Złóż Kryształ Energii	Assembler un Cristal d'énergie
 Świątynia Zodiaku	Temple du Zodiaque
 świętować Halloween! 	fêter Halloween ! 
 Święty	Sacré
+Święty Mikołaj:	Père Noël :
 że się uda.	que ça marche.
 żołnierzy, a Statua Węży prowadzi głębiej.	soldats, et la Statue de serpent mène plus loin.
 Żywioł mają bossowie, potwory Groty	Les boss et les monstres de la Grotte ont un élément
@@ -2545,72 +2677,3 @@ Złóż Kryształ Energii	Assembler un Cristal d'énergie
 żywiołu, a Talizman Ognia i Lodu także	d'élément, et le Talisman du feu et de glace aussi
 Żywioły i talizmany	Éléments et talismans
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	des Éléments, éclats II sur le Plateau des Forces de la Nature
-# MT2009_PLUS_LANGUAGE_QUESTINFO_V1: the collect quests' letters (titles) the stock texts lack
-Zdobyłeś Kamień Duchowy Lasu. 	Vous avez obtenu la Pierre d'âme du Bois Rouge. 
-Znalazłeś Konar Zelkova. 	Vous avez trouvé un Rameau de Zelkova. 
-Znalazłeś Notatkę Przywódcy. 	Vous avez trouvé le Certificat du Chef. 
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	Niveau de votre guilde : %d. Niveau requis : %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); fr machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	Évènement du flocon - qu'est-ce que c'est ? 
-Święty Mikołaj:	Père Noël :
-Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho ! Pendant l'évènement du flocon,
-możesz ode mnie dostać Czar Płatków Śniegu.	vous pouvez recevoir de moi le sort du flocon.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	Apportez-moi 5 chaussettes ou 6 vins chauds.
-Grzańce daję ci sam raz na 24 godziny, a	Je vous donne du vin chaud toutes les 24 h,
-Skarpetki zostawiają potwory. 	et les monstres laissent des chaussettes. 
-Dopóki działa czar, pokonane potwory dają 	Tant que le sort agit, les monstres vaincus 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	donnent boules de neige et branches de bonhomme.
-gałązek dostaniesz Śnieżną Czarodziejską 	Pour 12 boules et 12 branches, je vous donne une 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	baguette magique du flocon - 5 max. en 24 heures. 
-Różdżka zamienia w bałwany do 8 potworów w	La baguette change en bonshommes de neige jusqu'à
-pobliżu, z twojego przedziału poziomu. Pokonany	8 monstres proches de votre tranche de niveau. Un
-bałwan zostawia Skrzynię Płatków Śniegu.	bonhomme vaincu laisse un coffre du flocon.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	Pour 15 baguettes, je vous donne un Bambi du
-Śnieżną Kometę (każde 3 razy w evencie). 	flocon ou une comète du flocon (3x chacun). 
-Wziąć udział mogą postaci od %d poziomu.	Participation à partir du niveau %d.
-Event właśnie trwa. Wesołych Świąt! 	L'évènement est en cours. Joyeux Noël ! 
-Event się skończył, ale wymiany są jeszcze	L'évènement est terminé, mais les échanges sont
-Event teraz nie trwa. 	L'évènement n'est pas en cours. 
-Chcę Czar Płatków Śniegu 	Je veux le sort du flocon 
-Musisz mieć %d poziom, aby otrzymać 	Vous devez être niveau %d pour recevoir 
-Czar Płatków Śniegu. 	le sort du flocon. 
-Co mi przynosisz? 	Que m'apportez-vous ? 
-5 Skarpetek 	5 chaussettes 
-6 Grzańców 	6 vins chauds 
-Nic, dziękuję 	Rien, merci 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, vous avez assez de chaussettes. Hmm,
-niech no zobaczę. Fuj, co za zapach! Ale to	voyons voir. Pouah, quelle odeur ! Mais ce sont
-na pewno te właściwe! Wesołych Świąt! 	bien les bonnes ! Joyeux Noël ! 
-Przynieś mi co najmniej 5 Skarpetek, a	Apportez-moi au moins 5 chaussettes et
-dostaniesz nagrodę. Wesołych Świąt! 	vous aurez une récompense. Joyeux Noël ! 
-Ten pyszny napój rozgrzeje cię aż po czubki	Cette délicieuse boisson vous réchauffera
-palców. Na zdrowie! Wesołych Świąt! 	jusqu'au bout des orteils. Santé ! Joyeux Noël ! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Apportez-moi 6 vins chauds ou 5 chaussettes et
-dostaniesz magiczną nagrodę. 	vous aurez une récompense magique. 
-Poproszę Grzaniec 	Un vin chaud, s'il vous plaît 
-Grzaniec dostaną postaci od %d poziomu.	Le vin chaud est offert dès le niveau %d.
-Dzisiaj już dostałeś ode mnie Grzaniec.	Vous avez déjà eu un vin chaud aujourd'hui.
-Wróć za %d godz. %d min. 	Revenez dans %d h %d min. 
-Zrób miejsce w ekwipunku. 	Libérez de la place dans votre inventaire. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Voici 6 vins chauds. Rendez-les-moi
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	et vous aurez le sort du flocon. Ho ho ho ! 
-Wymiana Śnieżnych Różdżek 	Échange de baguettes du flocon 
-Śnieżki: %d, gałązki bałwana: %d.	Boules de neige : %d, branches de bonhomme : %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Baguettes échangées en 24 heures : %d / 5.
-Limit odnowi się za %d godz. %d min.	La limite se réinitialise dans %d h %d min.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Bambi du flocon : %d / 3, comète du flocon : %d / 3.
-12 + 12 na Różdżkę 	12 + 12 contre une baguette 
-15 Różdżek na Bambi 	15 baguettes contre le Bambi 
-15 Różdżek na Kometę 	15 baguettes contre la comète 
-Proszę, to dla ciebie. Wesołych Świąt! 	Voici, c'est pour vous. Joyeux Noël ! 
-Event się skończył. 	L'évènement est terminé. 
-Masz za mało śnieżek lub gałązek bałwana. 	Vous n'avez pas assez de boules ou de branches. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	Il vous faut 15 baguettes magiques du
-Różdżek. 	flocon. 
-Tego nie wymienisz już w tym evencie. 	Plus d'échange possible durant cet évènement. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Déjà 5 baguettes aujourd'hui. Revenez plus tard. 
-Masz za mało miejsca w ekwipunku. 	Il n'y a pas assez de place dans votre inventaire. 
-Wymiana od %d poziomu. 	Échange dès le niveau %d. 
-Zamknij inne okna (handel, sklep, magazyn). 	Fermez les fenêtres (échange, boutique, entrepôt). 
-Spróbuj za chwilę. 	Réessayez dans un instant. 
-otwarte. 	ouverts. 

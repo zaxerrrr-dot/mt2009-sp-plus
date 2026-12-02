@@ -29,6 +29,7 @@
  Kamyków i 	 Pedras Reluzentes e 
  Kamyków, 	 Pedras Reluzentes, 
  Kamyków, Kamienia Duszy (+0 do +3)	 Pedras Reluzentes, Pedra da Alma (+0 a +3)
+ kk Yang	 mi Yang
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 tem a Chave de Atlântida. Entreguem-na à Coluna de Conchas certa!
  Metiny Drzewnych Stworzeń (PB).	 Metins dos Seres-Árvore (DT).
  Metinów Drzewnych Stworzeń (SZC).	 Metins dos Seres-Árvore (FT).
@@ -45,6 +46,7 @@
  PD.	 PE.
  potworów głębin.	 monstros das profundezas.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 forma-se de novo - Beran-Setaou volta a ser intocável!
+ poziom konia.	 do cavalo.
  Ros En-Tai (PB).	 Orvalhos En-Tai (DT).
  Ros En-Tai (SZC).	 Orvalhos En-Tai (FT).
  s wracacie do Upiornego Strażnika po nagrodę.	 s voltam ao Guarda Fantasmagórico para a recompensa.
@@ -76,6 +78,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 Guerreiros En-Tai (DT) e volta a falar comigo.
  Wojowników En-Tai (SZC) i wróć do mnie.	 Guerreiros En-Tai (FT) e volta a falar comigo.
  wypraw dziennie (dziś: 	 expedições por dia (hoje: 
+ wyszkolił(a) Czarnego Rumaka!	 treinou um Corcel Negro!
  Yang - nie masz tyle przy sobie.	 Yang - não tens tanto contigo.
  Yang - za mało przy sobie:	 Yang - tens pouco contigo:
  Yang oraz	 Yang e
@@ -95,7 +98,10 @@
  śmiałków - ma 	 aventureiros - tem 
 ! Pokonaj ich, by zdobyć piętro.	! Derrota-os para conquistar o andar.
 ! Schody prowadzą na następne piętro.	! As escadas levam ao andar seguinte.
+% p. Bossom, +	% contra Chefes, +
+% p. Metinom.	% contra Metins.
 % PŻ). Antidotum SungMa ją zdejmuje.	% PV). O Antídoto de Sung Ma remove-a.
+% Silny p. Potworom, +	% Forte contra Monstros, +
 % więcej życia.	% mais vida.
 %. Kontynuować?	%. Continuar?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Também podes arrastar as Pedras Reluzentes para cima de mim.
@@ -114,6 +120,7 @@
 . Bez czekania między wyprawami.	. Sem espera entre expedições.
 . Broń zniknie za 15 dni (także założona).	. A arma desaparece em 15 dias (mesmo equipada).
 . Doświadczenie z tamtych	. A experiência desses
+. Limit 	. Limite 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	.º andar não foi possível guardar agora - receberás na próxima vez que concluíres este andar.
 . piętro ukończone w 	.º andar concluído em 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	.º andar nesta temporada espera no Armazém ItemShop.
@@ -155,6 +162,7 @@ Biblioteka Wiedzy: Pozostało 	Biblioteca do Saber: Restam
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Biblioteca do Saber: desta vez sem cofre (divisão do saque: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Biblioteca do Saber: Os alvos da fase desaparecidos reaparecem (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Bilhete para Atlântida gasto. A expedição de hoje 
+Bonus konia: +	Bônus do cavalo: +
 Bron 65 > 80: 2x 	Arma 65 > 80: 2x 
 Bron 80 > 87: 3x 	Arma 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Arma 87 > Kyanite: 3x 
@@ -184,6 +192,8 @@ Hełm Dragona (obrona): 5x 	Elmo Dragontino (defesa): 5x
 Hełm Smoków (atak): 5x 	Elmo do Dragão (ataque): 5x 
 ich: 	deles: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	És demasiado fraco. Volta quando alcançares o nível 
+Juki: potrzeba 	Juki: são necessários 
+Juki: potrzebny 	Juki: é necessário o nível 
 Kamienie smoka: 	Pedras do dragão: 
 Kamień Duszy 	Pedra da Alma 
 Katakumby Diabła: Wyjdziesz z lochu za 	Catacumbas do Diabo: Sais da masmorra dentro de 
@@ -216,6 +226,7 @@ Mój wynik: 	O meu resultado:
 Nadciąga grupa żywiołu 	Aproxima-se um grupo do elemento 
 Najpierw ukończ 	Primeiro conclui 
 Najwyżej 	No máximo 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: você recebe Baús de Nemere: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Selo quebrado. Restam: 
 Nemere: Pozostało 	Nemere: Restam 
 Nemere: Szel pokonany (	Nemere: Szel derrotado (
@@ -240,6 +251,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Derrotem
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Derrotem 60 macacos, e depois usem o Selo da Colina (
 Pokonane potwory: 	Monstros derrotados: 
 Pokonane: 	Derrotados: 
+Pokonani Łucznicy Setaou: 	Arqueiros Setaou derrotados: 
 Pokonani: 	Derrotados: 
 Port Nowego Kontynentu jest dostępny od poziomu 	O Porto do Novo Continente está disponível a partir do nível 
 Portowy Sklep Gaya - kupiono: 	Loja de Gaya do Porto - comprado: 
@@ -254,6 +266,7 @@ Pozostało: 	Restam:
 Przy Strazniku zostaja: 	Ficam com o Guarda: 
 Pył Wężowy: +1 minuta. Zostało 	Poeira da Serpente: +1 minuto. Restam 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	O Planalto da Ilusão aceita guerreiros a partir do nível 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador: você recebe Baús de Razador: 
 Razador: Pozostało 	Razador: Restam 
 Razador: Stela zgaszona. Pozostało: 	Razador: Estela apagada. Restam: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Os alvos da fase desaparecidos reaparecem (
@@ -340,7 +353,9 @@ Wzgórze Wukonga: Pozostało: 	Colina de Wukong: Restam:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Colina de Wukong: desta vez sem cofre (divisão do saque: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Colina de Wukong: Os alvos da fase desaparecidos reaparecem (
 x Materiały Rzemieślnicze 	x Materiais de Artesanato 
+x Materiały Rzemieślnicze.	x Materiais de Artesanato.
 x Medal Konny	x Medalha de Equitação
+x Medal Konny i 	x Medalha de Equitação e 
 Z tej zbroi zrobie: 	Desta armadura farei: 
 Z łusek i rogów Balathora zrobię 	De escamas e cornos de Balathor farei 
 Za 	Por 
@@ -367,6 +382,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Metins destruídos: 
 Zniszczone: 	Destruídos: 
 Złota Księga Konia: 	Livro do Cavalo Dourado: 
+Łucznicy Setaou: 	Arqueiros Setaou: 
 Śmiertelny Chłód Alastora skuwa ziemię (	O Frio Mortal de Alastor congela o chão (
 Świetnie! Oto twoja pasza: 	Ótimo! Aqui está a tua forragem: 
 Świątynia Węży: walka się zaczęła! Czas: 	Templo das Serpentes: o combate começou! Tempo: 

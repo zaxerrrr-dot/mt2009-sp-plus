@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (Balíček 25)
 %s (obecnie %s/%s):	%s (nyní %s/%s):
 %s (poz. %d)	%s (úr. %d)
 %s - %s. LPM: tak / nie%s	%s - %s. LTM: ano / ne%s
+%s - bonusy działają dalej.	%s - bonusy fungují dál.
 %s - odwołana.	%s - odvolána.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - úroveň %d (klikni: okno mazlíčka)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - úroveň %d, šampion %d (klikni: okno mazlíčka)
@@ -391,6 +392,7 @@ Aktywne Umiejętności	Aktivní dovednosti
 Aktywne boty	Aktivní boti
 Aktywne boty: %s	Aktivní boti: %s
 Aktywne boty: -	Aktivní boti: -
+Aktywny pet zapomina wszystkie umiejętności (miejsca zostają otwarte).	Aktivní mazlíček zapomene všechny schopnosti (místa zůstanou otevřená).
 Aktywowane tylko wtedy, gdy zostaniesz trafiony	Aktivuje se pouze tehdy, když jsi zasažen
 Aktywuje Smoczy Gniew	Aktivuje Dračí hněv
 Aktywuje na krótki czas „Bezszelestny chód”.	Na krátkou dobu aktivuje „Neslyšnou chůzi“.
@@ -410,6 +412,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	Aktivuje se, když na tebe někdo zaú
 Alastor	Alastor
 Albo inne	Nebo jiné
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	Nebo spusť hru přes MT2009-Patcher.exe - stáhne je sám.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Nebo v panelu: Editor databáze -> Použít -> Stáhnout aktuální soubory klienta (zip),
 Alchemia	Alchymie
 Alchemia antyczna	Starověká alchymie
 Alchemia jest wyłączona na tym serwerze.	Alchymie je na tomto serveru vypnuta.
@@ -677,6 +680,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	Lístek na jedno zatočení Kolem štěstí (F12). Koupíš ho v ItemShopu za Dračí mince.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	Tato vstupenka umožňuje vstup na novou úroveň v Pavoučím sklepení i v Pevnosti Rudého draka. Stačí ji ukázat příslušnému strážci. S tímto předmětem nelze obchodovat.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	Tato vstupenka umožňuje vstup na novou úroveň v Pavoučím sklepení.
+Bilety: %d | Koszt obrotu: %d x %s	Lístky: %d   |   Cena otočení: %d x %s
 Biolog	Biolog
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	Biolog dává trvalé bonusy a smazaný krok nelze vrátit.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	Biolog nepotřebuje čas na analýzu vzorku špatné kvality.
@@ -812,6 +816,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	Není místo
 Brak miejsca w EQ.	V EQ není místo.
 Brak miejsca w ekwipunku.	V inventáři není místo.
 Brak misji. Zleć zbieranie poniżej.	Žádná mise. Níže zadej sběr.
+Brak nagród.	Žádné odměny.
 Brak odpowiedzi serwera	Server neodpovídá
 Brak odpowiedzi serwera - otworz karte ponownie.	Server neodpovídá - otevři kartu znovu.
 Brak odpowiedzi serwera, sprobuj ponownie.	Server neodpovídá, zkus to znovu.
@@ -944,6 +949,7 @@ Chegal, Goliat Cienia	Chegal, stínový goliáš
 Chodząca Legenda	Kráčející legenda
 Chrobry Moa (pieczęć)	Udatný Moa (pečeť)
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	Chrání před vodou, tlakem a temnotou hlubin. Vpustí jednu osobu do Ruin Atlantidy (úroveň 75+). K dostání u Mága Atlantidy v Orčím údolí, někdy padá z velitelů a generálů Jeskyně vyhnanců.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	Chraň své tělo temným pancířem.|Posiluje: Inteligenci (++).
 Chryzantema: szansa na cios krytyczny +%d%%	Chryzantéma: šance na kritický zásah +%d%%
 Chung-Hee, Opiekun Hwang	Čung-Hee, strážce Hwangu
 Chung-Zin	Chung-Zin
@@ -1019,6 +1025,9 @@ Czapka Jokera (m)	Čepice Žolíka (m)
 Czapka z Pomp. (czerw.)	Bambulová čepice (červ.)
 Czapka z Pomp.+ (biała)	Bambulová čepice+ (bílá)
 Czapka z Pomp.+ (czerw.)	Bambulová čepice+ (červ.)
+Czar Płatków Śniegu	Kouzlo Sněhové vločky
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Kouzlo Sněhové vločky;Sněhové koule a Sněhulákovy větvičky získáš zabíjením příšer.;Zkušenosti +30%, šance na předměty +5%, silný proti příšerám +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Kouzlo Sněhové vločky;Sněhové koule a Sněhulákovy větvičky získáš zabíjením příšer.;Zkušenosti +30%, šance na předměty +5%, silný proti příšerám +3%;S úrovní Šampiona: +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	Kouzlo této pečeti přivolá tvého oře, majestátního bengálského tygra (bílý).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	Kouzlo této pečeti přivolá tvého oře, majestátního bengálského tygra (červený).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	Kouzlo této pečeti přivolá tvého oře, majestátního bengálského tygra (modrý).
@@ -1044,6 +1053,7 @@ Czarownik Sch. Płn. W.	Čaroděj úkrytu sev. větru
 Czas blokady	Doba blokace
 Czas działania: %.0f s	Doba působení: %.0f s
 Czas działania: %s s	Doba působení: %s s
+Czas gry	Herní čas
 Czas gry (min):	Herní čas (min):
 Czas minal.	Čas vypršel.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	Čas vypršel - boti dorovnávají nedoplatek.   Vkládajících botů: %d
@@ -1192,6 +1202,8 @@ Daj mu przedmiot z torby.	Dej mu předmět z tašky.
 Daj przedmiot	Dát předmět
 Daj przedmiot (vnum / ilosc):	Dát předmět (vnum / množství):
 Daj to Yu-Hwan'owi	Dej to Yu-Hwanovi
+Daje aktywnemu petowi 5% doświadczenia potrzebnego na następny poziom.	Dává aktivnímu mazlíčkovi 5% zkušeností potřebných na další úroveň.
+Daje aktywnemu petowi 800.000 punktów doświadczenia.	Dává aktivnímu mazlíčkovi 800.000 zkušenostních bodů.
 Daje członkom gildii obok odporność na odrzucenie i powalenie.	Dává členům gildy poblíž odolnost proti odhození a povalení.
 Daje członkom gildii obok odporność na ogłuszenie, kajdany i zamrożenie.	Dává členům gildy poblíž odolnost proti omráčení, poutům a zmrazení.
 Daje członkom gildii obok odporność na omdlenie i spowolnienie.	Dává členům gildy poblíž odolnost proti omdlení a zpomalení.
@@ -1229,6 +1241,7 @@ Dni	Dny
 Dni (tylko blokada tymczasowa):	Dny (pouze dočasná blokace):
 Dni:	Dny:
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	Až 5 bonusů najednou, každý s minimálním prahem:
+Do EQ	Do inv.
 Do G1: Księga Umiejętności - %s (szaman).	Do G1: Kniha dovedností - %s (šaman).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	Do M1: body dovedností nebo knihy (bez záruky).
 Do czego	K čemu
@@ -1255,6 +1268,7 @@ Dodaj przedmioty do sklepu.	Přidej do obchodu předměty.
 Dodaj punkt Sung Ma	Přidat bod Sung Ma
 Dodaj ulepszacz do wymiany.	Přidej vylepšovací předmět k výměně.
 Dodaj znajomego	Přidat přítele
+Dodaje aktywnemu petowi 7 dni energii życiowej (najwyżej 84). Pet bez energii nie może zostać przywołany.	Dává aktivnímu mazlíčkovi 7 dní životní energie (maximálně 84). Mazlíčka bez energie nelze přivolat.
 Dodano ksiąg: %d.	Přidáno knih: %d.
 Dodatkowa szansa na pomyślne wyłowienie ryby.	Další šance na úspěšný úlovek ryby.
 Dodatkowe	Další
@@ -1332,8 +1346,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	Připojí se 
 Dośw.	Zkuš.
 Doświadczenie +%(v)s%% podczas jazdy	Zkušenosti +%(v)s%% při jízdě
 Doświadczenie +%d%%	Zkušenosti +%d%%
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Zkušenosti +30%, šance na předměty +5%, silný proti příšerám +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	Zkušenosti +50%, silný proti Metinům +3%
 Doświadczenie Czempiona : %.2f%%	Zkušenosti šampiona : %.2f%%
 Doświadczenie Czempiona: %s / %s	Zkušenosti šampiona: %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Zkušenosti lze cechu věnovat jen do úrovně 119 včetně (od úrovně 120 ne).
 Doświadczenie łącznie	Zkušenosti celkem
 Doświadczenie: %d%%	Zkušenosti: %d%%
 Doświadczenie: %d%% (%d / %d)	Zkušenosti: %d%% (%d / %d)
@@ -1399,6 +1416,7 @@ Dwuklik: załóż	Dvojklik: nasadit
 Dwuręczne	Obouruční
 Dwutlenek Tytanu	Oxid titaničitý
 Dykta+	Překližka+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	Tato dýně doplňuje ZB nebo MB. Když se jí dotkneš Magickou hůlkou, promění se ve Strašidelnou truhlu. Padá z příšer během Halloweenu.
 Dyniowa Maska Zombie	Dýňová maska zombie
 Dyniowa Maska Zombie+	Dýňová maska zombie+
 Dystans: nie	Vzdálenost: ne
@@ -1426,6 +1444,7 @@ Dziki Sluga	Divoký sluha
 Dziki Sluga Zodiaku	Divoký sluha zvěrokruhu
 Dziki Z. Piech. Zodiaku	Divoký pěšák zvěrokruhu
 Dziki Zolnierz Piechoty	Divoký pěší voják
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Použij to pro přeměnu příšer v okolí z tvého rozsahu úrovní na Sněhuláky (až 8 příšer). Bossy a kameny Metin nelze přeměnit a v bludištích hůlka nefunguje. Čas obnovení: 30 minut. Upozornění! Hůlka se při použití spotřebuje, i když v okolí nejsou žádné příšery vhodné pro proměnu! Událost Sněhové vločky.
 Dzięki tej miksturze w ciągu 3 godz. gry zbierzesz 150% więcej doświadczenia. Niezdatna do handlu.	Díky tomuto lektvaru nasbíráš během 3 hod. hry o 150% více zkušeností. S předmětem nelze obchodovat.
 Dzięki tej pieczęci możesz przywołać jednorożca.	Díky této pečeti můžeš přivolat jednorožce.
 Dzięki tej pieczęci możesz przywołać marę senną.	Díky této pečeti můžeš přivolat můru.
@@ -1479,7 +1498,10 @@ Dźwięk	Zvuk
 Dźwięk Honoru	Zvuk cti
 Dźwięki zabójstw (boss, metin, gracz)	Zvuky zabití (boss, metin, hráč)
 Earrings	Náušnice
+Echa Mocy	Ozvěny moci
 Echo Grzmotu	Ozvěna hromu
+Echo Siły	Ozvěna síly
+Echo Umiejętności	Ozvěna dovednosti
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	Editor databáze -> Použít -> Stáhnout aktuální soubory klienta (zip)
 Edytowanie sklepu	Úprava obchodu
 Edytuj	Upravit
@@ -1513,6 +1535,10 @@ Elegancka, gładka fryzura. Na stałe zmienia fryzurę Twojej postaci.	Elegantn�
 Elektryczna Wieża	Elektrická věž
 Elfie Łowy	Elfí lov
 Eliksir Bogów	Elixír bohů
+Eliksir Mocy (L)	Elixír síly (L)
+Eliksir Mocy (M)	Elixír síly (M)
+Eliksir Mocy (S)	Elixír síly (S)
+Eliksir Mocy (XL)	Elixír síly (XL)
 Eliksir Mocy Płn. Wiatru	Elixír moci sev. větru
 Eliksir Mocy Ziemi	Elixír moci země
 Eliksir Mrocznej Mocy	Elixír temné moci
@@ -1529,7 +1555,16 @@ Eliksir W. SungMa (INT)	Elixír vůle SungMa (INT)
 Eliksir W. SungMa (ODP)	Elixír vůle SungMa (ODO)
 Eliksir W. SungMa (SIŁA)	Elixír vůle SungMa (SIL)
 Eliksir W. SungMa (WIT)	Elixír vůle SungMa (VIT)
+Eliksir Walki (L)	Elixír boje (L)
+Eliksir Walki (M)	Elixír boje (M)
+Eliksir Walki (S)	Elixír boje (S)
+Eliksir Walki (XL)	Elixír boje (XL)
+Eliksir Witalności (L)	Elixír vitality (L)
+Eliksir Witalności (M)	Elixír vitality (M)
+Eliksir Witalności (S)	Elixír vitality (S)
+Eliksir Witalności (XL)	Elixír vitality (XL)
 Eliksir jest pusty,|udaj się do Alchemika.	Elixír je prázdný,|navštiv alchymistu.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	Elixír zlepšuje kvalitu předmětů určených k výzkumu, čímž zvyšuje šanci na jejich přijetí. S tímto předmětem lze obchodovat.
 Elit. Ogn. Krol Zodiaku	Elitní ohn. král zvěrokruhu
 Elit. Ork Czar. Zodiaku	Elitní ork kouzelník zvěrokruhu
 Elit. Ork Gen. Zodiaku	Elitní ork generál zvěrokruhu
@@ -1570,6 +1605,10 @@ Esencja Wody	Esence vody
 Eskorta nie powiodła się.	Doprovod se nezdařil.
 Eun-Jung Zodiaku	Eun-Jung zvěrokruhu
 Event Boss Świata jest teraz wyłączony.	Event Světový boss je nyní vypnut.
+Event Płatków Śniegu	Událost Sněhové vločky
+Event Płatków Śniegu dobiegł końca.	Událost Sněhové vločky skončila.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Událost Sněhové vločky: Získáváš Kouzlo Sněhové vločky
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Událost Sněhové vločky: okno události přijde s aktualizací klienta. Směny provedeš u Svatého Mikuláše v hlavním městě.
 Event doświadczenia: +%d%%	Event zkušeností: +%d%%
 Event dropu przedmiotów: +%d%%	Event dropu předmětů: +%d%%
 Event dropu yang: +%d%%	Event dropu Yang: +%d%%
@@ -1579,6 +1618,8 @@ Event wyłączony	Event vypnut
 Eventy (bonus imperium)	Eventy (bonus říše)
 Eventy w dniu %s:	Události dne %s:
 Eventy wylaczone	Eventy vypnuty
+Ewolucja	Vývoj
+Ewolucja: %s	Vývoj: %s
 Ewoluować szatę za %s Yang i materiał?	Vyvinout šat za %s Yang a materiál?
 Expimy razem	Expíme společně
 Expimy: polują wokół ciebie.	Expíme: loví kolem tebe.
@@ -1637,6 +1678,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	Účes u
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	Účes vypadající jako ohon poníka. Trvale změní účes tvé postavy.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Účes s dlouhým culíkem. Trvale změní účes tvé postavy.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Účes s culíkem. Trvale změní účes tvé postavy.
+Fryzura znowu widoczna.	Účes je opět viditelný.
 Fryzury +	Účesy +
 Funkcja	Funkce
 Funkcja będzie dostępna za: %s.	Funkce bude dostupná za: %s.
@@ -1653,6 +1695,7 @@ Gatunek: %s	Druh: %s
 Gaya	Gaya
 Gaya za ponowną próbę	Gaya za opakovaný pokus
 Gaya: %d (masz %d)	Gaya: %d (máš %d)
+Gałązka bałwana	Sněhulákova větvička
 Gałąź wciąż bijąca życiem, tętniąca energią.	Větev stále plná života, pulzující energií.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	Když pečeť zeslábne na 100%%, Balathor na vás obrátí svůj smrtící pohled. (Oslabení pečeti: %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	Když je používáš, rychlost pohybu tvé postavy se zvýší o 30. Čas ubíhá i když jsi odhlášen.
@@ -1780,6 +1823,7 @@ Gwiazda Nocy	Hvězda noci\r\n
 Gwiazda Północy (PB)	Polárka (BO)
 Gwiazda Północy (SZC)	Polárka (ČT)
 Gwiezdny Skarb	Hvězdný poklad
+Góra Grzmotów	Bouřné hory
 Górnik	Horník
 Górski Behemot	Horský behemot
 Góry Gromu	Hory hromu
@@ -1982,10 +2026,12 @@ Jadeit Słońca	Sluneční nefrit
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	Vejce a pečeti jiných mazlíčků obnovují dobu trvání.
 Jajko wielkanocne	Velikonoční vajíčko
 Jajo Aamona	Aamonovo vejce
+Jajo Czerwonego Smoczka	Vejce červeného dráčka
 Jajo Feniksa	Fénixovo vejce
 Jajo Grubego Mini Kata	Vejce tlustého Mini Kata
 Jajo Hydry	Vejce Hydry
 Jajo Mini Azraela	Vejce Mini Azraela
+Jajo Smoczka	Vejce dráčka
 Jajo Smoka	Dračí vejce
 Jajo Smoka Balathora wraca na swoje miejsce.	Balathorovo Dračí vejce se vrací na své místo.
 Jajo Strażnika	Vejce strážce
@@ -2052,6 +2098,7 @@ Jedyni w swoim rodzaju	Jediní svého druhu
 Jedzenie (max. 2)	Jídlo (max. 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Její příběh je dávno zapomenut, ale její jméno je stále legendou. Zbraň pro mladé hrdiny: zmizí 15 dní po obdržení (i nasazená). Nelze ji vylepšovat, měnit ani přidávat bonusy, vkládat kameny duší, obchodovat, prodávat ani ukládat do skladu.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	Je to lízátko s tajemným složením. Dává: +50% zkušeností, +20% rychlosti útoku, +20% rychlosti kouzel, +30% útoku, +10% max. ZB, +10% max. MB.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	Tato truhla je ozdobena rytinou strašidelné dýňové tváře. Otevři ji a zjistíš, co cenného skrývá - s trochou štěstí v ní najdeš Kartu dýňové masky.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	Je to způsob, jak projekt pravidelně podporovat, a také nejlepší balíček pro hráče,[ENTER]s nejlepším poměrem ceny a hodnoty, který získáš po připojení k hráčům Premium.
 Jestem pewny, że nie mogę podejść bliżej.	Jsem si jistý, že už se nemohu přiblížit.
 Jesteś połączony z kanałem specjalnym.	Jsi připojen ke speciálnímu kanálu.
@@ -2072,6 +2119,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	Pokud ty nebo Goblin pokladů zemřete, výprava selže.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	Máš-li potíže s grafikou, vyber 'Nastavení systému' nebo 'CONFIG.exe'
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	Pokud zakrytá [5] sousedí s odkrytou kartou,
+Ji Jin	Ji Jin
 Jin Bing (lód)	Jin Bing (led)
 Jin Bing (mrok)	Jin Bing (temnota)
 Jin-Hee Zodiaku	Jin-Hee zvěrokruhu
@@ -2118,7 +2166,10 @@ Kamień Duszy Antymagii	Kámen duše antimagie
 Kamień Księżycowy	Měsíční kámen
 Kamień Maat (PB)	Kámen Maat (BO)
 Kamień Maat (SZC)	Kámen Maat (ČT)
+Kamień Metin	Kámen Metin
 Kamień Metin z Yohara	Kámen Metin z Yohary
+Kamień Metin: Nie otrzymano	Kámen Metin: Neobdrženo
+Kamień Metin: Otrzymano	Kámen Metin: Obdrženo
 Kamień Mocy Demonów	Kámen moci démonů
 Kamień Mocy Żywiołów	Kámen moci živlů
 Kamień Ochrony Żywiołów	Kámen ochrany živlů
@@ -2163,6 +2214,8 @@ Karmazynowa Mikstura	Karmínový lektvar
 Karmazynowa Rosa	Karmínová rosa
 Karmazynowa Woda	Karmínová voda
 Karmazynowy Sok	Karmínová šťáva
+Karta Nowego Początku	Karta nového začátku
+Karta Nowego Układu	Karta nového uspořádání
 Karta Przetasowania	Karta promíchání
 Karta Resetu	Karta resetu
 Karta Wędkarska	Rybářský lístek
@@ -2184,6 +2237,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	Kentauros
 Kerberos	Kerberos
 Kiedy	Kdy
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Dokud má vůdce skupiny tuto knihu nasazenou, získává skupina o 100% více zkušenostních bodů. (Nelze předat!)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Tento hnědý svázaný účes býval tradičním účesem válečníků. Trvale změní účes tvé postavy.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Tento červený svázaný účes býval tradičním účesem válečníků. Trvale změní účes tvé postavy.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Tento fialový svázaný účes býval tradičním účesem válečníků. Trvale změní účes tvé postavy.
@@ -2213,15 +2267,27 @@ Kliknij komende, zeby wypisac ja na czacie	Klikni na příkaz, aby se vypsal do 
 Kliknij ołówek, aby ustawić opis.	Klikni na tužku pro nastavení popisu.
 Kliknij prawym przyciskiem, aby dodać pień do gry Yutnori. 28 pni łączy się w planszę do Yutnori. Działa tylko w czasie eventu.	Klikni pravým tlačítkem pro přidání špalku do hry Yutnori. 28 špalků se spojí v desku Yutnori. Působí jen během události.
 Kliknij prawym przyciskiem, aby dodać planszę do gry Yutnori (okno wydarzeń lub Stół do Yutnori). Jedna gra kosztuje planszę i 30 000 Yang.	Klikni pravým tlačítkem pro přidání desky do hry Yutnori (okno událostí nebo Stůl Yutnori). Jedna hra stojí desku a 30 000 Yangů.
+Kliknij prawym przyciskiem, aby przyjąć peta z transportera (najwyżej 3 pety na postać). Nie sprzedawaj go w sklepie NPC - pet by przepadł.	Klikni pravým tlačítkem a vyndáš mazlíčka z přepravky (maximálně 3 mazlíčci na postavu). Neprodávej ji v obchodě u NPC - mazlíček by zanikl.
+Kliknij prawym przyciskiem, aby wykluć peta (Czerwony Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Červený dráček, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Małpka, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Opička, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Mały Baashido, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Malý Baashido, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Nemere, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Mini Nemere, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Razador, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Mini Razador, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Nessie, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Nessie, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Pajączek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Pavouček, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Pisklę Exedyara, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Mládě Exedyara, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
+Kliknij prawym przyciskiem, aby wykluć peta (Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Klikni pravým tlačítkem a vylíhneš mazlíčka (Dráček, 100.000 yangů). Mazlíček přivolaný vedle mazlíčka z ItemShopu získává zkušenosti spolu s tebou, vyvíjí se a dává ti bonusy. Okno mazlíčka: /newpet nebo tlačítko na liště.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Gwiezdny Skarb.	Klikni zde a vyzvedni si jako odměnu svůj Hvězdný poklad.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	Klikni zde a vyzvedni si jako odměnu svůj Aureolinový poklad.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	Klikni zde a vyzvedni si jako odměnu svůj Aventurinový poklad.
 Kliknij umiejętność powyżej.	Klikni na dovednost výše.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	Klikni na řádek pro přechod k předmětu. Šance: recepty, vylepšení, bedny.
+Kliknij środek koła, aby zakręcić.	Klikni na střed kola a roztoč ho.
 Kliknij, aby go wyjąć.	Klikni pro vyjmutí.
 Kliknij, aby pokazać.	Klikni pro zobrazení.
 Kliknij, aby ukryć.	Klikni pro skrytí.
 Kliknij, aby wybrać ten przepis.	Klikni pro výběr tohoto receptu.
+Kliknij, aby włączyć lub wyłączyć.	Kliknutím zapneš nebo vypneš.
 Kliknij, aby zapomnieć (Pet Revertus)	Klikni pro zapomenutí (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	Klikni a uvidíš zbývající dobu obnovy.
 Kliknij: następny pet (%d/%d)	Klikni: další mazlíček (%d/%d)
@@ -2232,6 +2298,7 @@ Klipsy Jadeitu Słońca	Klipsy slunečního nefritu
 Klucz Atlantydy	Klíč Atlantidy
 Klucz Lod. Kwiatu (PB)	Klíč ledového květu (BO)
 Klucz Lod. Kwiatu (SZC)	Klíč ledového květu (ČT)
+Klucz Miejsca Umiejętności	Klíč slotu schopností
 Klucz Mrozu	Klíč mrazu
 Klucz Nimfy Wodnej	Klíč vodní nymfy
 Klucz Wężowy	Hadí klíč
@@ -2265,6 +2332,7 @@ Kolor umiejętności %s został zapisany.	Barva dovednosti %s byla uložena.
 Kolor ustawisz od poziomu P tej umiejętności.	Barvu nastavíš od úrovně P této dovednosti.
 Kolorowe jajko wielkanocne	Barevné velikonoční vejce
 Kolory	Barvy
+Koloseum	Koloseum
 Kolumna Węży	Hadí sloup
 Kolumna z Muszli	Mušlový sloup
 Komandor z Yohara	Velitel z Yohary
@@ -2388,6 +2456,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	Kostým ze sady Arezzo (Sada Vikinga). Působí 30 dní od nasazení.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	Kostým ze sady Arezzo (Zlatavá sada). Působí 30 dní od nasazení.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	Kostým ze sady Arezzo (Sada zlatého draka). Platí 30 dní od nasazení.
+Kostium znowu widoczny.	Kostým je opět viditelný.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	Kostým, účes, skin zbraně, jezdecké zvíře a šerpa společníka.
 Kostium: %s, dopóki brakuje bonusów, potem %s	Kostým: %s, dokud chybí bonusy, potom %s
 Kostiumy Buffi nie dają bonusów.	Kostýmy Buffi nedávají bonusy.
@@ -2542,11 +2611,14 @@ Koszyk napełniony jajkami wielkanocnymi.	Košík naplněný velikonočními vej
 Kowadło	Kovadlina
 Kowadło Płn. Wiatru	Kovadlina severního větru
 Kowal Świątyni Węży	Kovář Chrámu hadů
+Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał (obrażenia jak ze Srebrnej Strzały). Działa 14 dni od zakupu.	Toulec plný šípů, které nikdy nedojdou. Nasaď ho místo šípů: luk ninji střílí bez spotřeby šípů (poškození jako ze Stříbrného šípu). Platí 14 dní od zakoupení.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 1 dzień od zakupu.	Toulec plný šípů, které nikdy nedojdou. Nasaď ho místo šípů: luk ninji střílí bez spotřeby šípů a poškození s vzdáleností neklesá. Platí 1 den od nákupu.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 14 dni od zakupu.	Toulec plný šípů, které nikdy nedojdou. Nasaď ho na místo šípů: luk ninji střílí bez spotřeby šípů a poškození neklesá se vzdáleností. Působí 14 dní od zakoupení.
 Koło Cor Daemonis	Kolo Cor Daemonis
 Koło Dyniowych Płomieni	Kolo dýňových plamenů
 Koło Fortuny	Kolo štěstěny
+Koło Fortuny jest teraz wyłączone.	Kolo štěstěny je momentálně vypnuté.
+Koło Fortuny: otrzymujesz %s.	Kolo štěstěny: získáváš %s.
 Koło Księżycowego Ognia	Kolo měsíčního ohně
 Koło Księżycowego Wilka	Kolo měsíčního vlka
 Koło Losu	Kolo štěstí
@@ -2631,6 +2703,7 @@ Księga Dzielnego Zwierza	Kniha statečného zvířete
 Księga Dzikiego Zwierza	Kniha divokého zvířete
 Księga Erudyty	Kniha erudity
 Księga Lekkie jak Piórko	Kniha Lehké jako pírko
+Księga Lidera+	Kniha náčelníka+
 Księga Misji (W.Płn.W.)	Kniha úkolů (Soutěska sev. větru)
 Księga Młodego Zwierza	Kniha mladého zvířete
 Księga Nieśmiertelności	Kniha nesmrtelnosti
@@ -2665,6 +2738,27 @@ Księga ta uczy cię umiejętności wzmacniającej Uderzenie Palcem.	Tato kniha 
 Księga ta uczy cię umiejętności wzmacniającej Wir Miecza.	Tato kniha tě naučí dovednost posilující Vír meče.
 Księga ta uczy cię umiejętności wzmacniającej Zasadzkę.	Tato kniha tě naučí dovednost posilující Léčku.
 Księga ta umożliwia ci wybór jednej z ośmiu ripost i naukę jej 1. poziomu. Można znać tylko jedną ripostę - wybieraj mądrze! Wymaga 5. poziomu i wybranej drogi umiejętności.	Tato kniha ti umožní vybrat jednu z osmi odvet a naučit se její 1. úroveň. Lze znát jen jednu odvetu - vybírej moudře! Vyžaduje 5. úroveň a zvolenou cestu dovedností.
+Księga umiejętności peta: blok do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: blokování do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: inteligencja do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: inteligence do 10. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: obrażenia umiejętności do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: poškození schopnostmi do 5%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: obrona przed umiejętnościami do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: obrana proti schopnostem do 5%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: obrona przed średnimi obrażeniami do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: obrana proti průměrné škodě do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: odporność na krytyczne do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: odolnost proti kritickým zásahům do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: odporność na lód, ziemię i ciemność do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: odolnost proti ledu, zemi a temnotě do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: odporność na przeszywające do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: odolnost proti pronikavým zásahům do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: odporność na półludzi do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: odolnost proti pololidem do 5%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: odporność na truciznę do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: odolnost proti jedu do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: podwójne doświadczenie i przedmioty do 10%, yang do 20%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: dvojnásobné zkušenosti a předměty do 10%, yangy do 20%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: silny przeciwko bossom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: silný proti bossům do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: silny przeciwko kamieniom Metin do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: silný proti kamenům Metin do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: silny przeciwko nieumarłym i diabłom do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: silný proti nemrtvým a ďáblům do 15%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: silny przeciwko potworom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: silný proti příšerám do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: silny przeciwko półludziom do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: silný proti pololidem do 5%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: siła do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: síla do 10. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: szybkość czarowania do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: rychlost sesílání do 15%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: witalność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: vitalita do 10. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: zręczność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: obratnost do 10. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
+Księga umiejętności peta: średnie obrażenia do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Kniha schopností mazlíčka: průměrná škoda do 10%. První kniha naučí schopnost (úroveň 1), každá další zvyšuje její úroveň (maximálně 20). Nová místa na schopnosti otevírá vývoj mazlíčka.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Błogosławieństwo" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Kniha vyřazena - už ji nelze získat. Učí dovednost Buffi "Požehnání" od stupně M1 do G1. Nyní se do G1 používají běžné Knihy schopností šamana přetažené v okně Buffi (klávesa P) na její dovednost.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Pomoc Smoka" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Kniha vyřazena - už ji nelze získat. Učí dovednost Buffi "Pomoc draka" od stupně M1 do G1. Nyní se do G1 používají běžné Knihy schopností šamana přetažené v okně Buffi (klávesa P) na její dovednost.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Szybkość" od stopnia M1 do G1. Działa, gdy Buffi ma imię. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Kniha vyřazena - už ji nelze získat. Učí dovednost Buffi "Rychlost" od stupně M1 do G1. Působí, když má Buffi jméno. Nyní se do G1 používají běžné Knihy schopností šamana přetažené v okně Buffi (klávesa P) na její dovednost.
@@ -2911,6 +3005,7 @@ Mapy	Mapy
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	Mapy ze souborů výskytu a dungeony (výpravy) od jejich bossů.
 Marmur Błogosławieństwa	Kulička požehnání
 Marmur Poli:	Mramor poly:
+Marmur Rybaka	Rybářův mramor
 Marmur Rybaka jest aktywny	Rybářská kulička je aktivní
 Marmur Zielarza	Bylinkářova kulička
 Marmur dodany do EQ.	Mramor přidán do EQ.
@@ -2927,6 +3022,14 @@ Maska Dziadka Mroza	Maska Dědy Mráze
 Maska Dziadka Mroza+	Maska Dědy Mráze+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	Maska esoterika je mystický artefakt, který po staletí nosili adepti tajných umění spojených s kultem Boha Tygra Sabaha. Ručně malované vzory, inspirované duchovními vizemi esoteriků, symbolizují spojení se světem duchů a pochopení mystických sil.
 Maska Sabaha	Sabahova maska
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro šamana. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro šamanku. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro válečnici. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro válečníka. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro ženu ninja. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro ženu sura. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro muže ninja. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maska pro muže sura. Platí 7 dní, atribut se určuje náhodně. Nahradí současný účes.
 Masywna Lodowa Ściana	Masivní ledová stěna
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	Máš %d dublonů. Využij je, než vstoupíš znovu.
 Masz już cele misji.	Už máš cíle úkolu.
@@ -2945,6 +3048,7 @@ Masz za mało Yang na to uszlachetnianie.	Máš příliš málo Yang na toto zu�
 Masz za mało Yang na tę rozbudowę.	Máš příliš málo Yang na toto rozšíření.
 Masz za mało Yang.	Máš příliš málo Yangů.
 Masz za mało latorośli tego kwiatu.	Máš příliš málo výhonků této květiny.
+Masz za mało śnieżek lub gałązek bałwana.	Nemáš dostatek Sněhových koulí nebo Sněhulákových větviček.
 Masz za niski poziom na tę rozbudowę.	Máš příliš nízkou úroveň na toto rozšíření.
 Masz: %d / %d	Máš: %d / %d
 Maszt	Stěžeň
@@ -3306,6 +3410,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	Může chytit karty: [1], [2], [3
 Może schwytać karty: [K]	Může zajmout karty: [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Může stáhnout na zem některé snílky. Zbraň pro mladé hrdiny: zmizí 15 dní po obdržení (i nasazená). Nelze ji vylepšovat, měnit ani přidávat bonusy, vkládat kameny duší, obchodovat, prodávat ani ukládat do skladu.
 Możesz mieć najwyżej %d własnych kategorii.	Můžeš mít nejvýše %d vlastních kategorií.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Sněhulákovy větvičky můžeš získat zabíjením příšer, pokud je aktivní Kouzlo Sněhové vločky.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Sněhové koule můžeš získat zabíjením příšer, pokud je aktivní Kouzlo Sněhové vločky.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	Můžeš přenášet parametry ze šperků (náramku, náhrdelníku, náušnic) a štítu na plášť aury s určitým stupněm absorpce - u Theowahdana. Nejvyšší úroveň: 250 (25% absorpce). S předmětem lze obchodovat.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	Můžeš přenášet parametry ze šperků (náramku, náhrdelníku, náušnic) a štítu na plášť aury s určitým stupněm absorpce - u Theowahdana. Pomocí run aury můžeš plášť aury vylepšovat. Lze ho vylepšovat do úrovně 49 a rozvíjet od úrovně 49.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	Můžeš přenášet parametry ze šperků (náramku, náhrdelníku, náušnic) a štítu na plášť aury s určitým stupněm absorpce - u Theowahdana. Pomocí run aury můžeš plášť aury vylepšovat. Od úrovně 99 ho lze rozvíjet.
@@ -3331,6 +3437,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	Lze zpracovat v oblasti
 Można przywołać Enasira.	Lze přivolat Enasira.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Je slyšet zlověstná slova, když napínáš tětivu a vypouštíš šíp. Zbraň pro mladé hrdiny: zmizí 15 dní po obdržení (i nasazená). Nelze ji vylepšovat, měnit ani přidávat bonusy, vkládat kameny duší, obchodovat, prodávat ani ukládat do skladu.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	Lze použít pouze v Pekelné věži Sung Mahi.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Lze získat za 15 Hůlek Sněhové vločky.
 Można znać tylko jedną ripostę.	Lze znát jen jeden protiúder.
 Mroczna Paproć	Temné kapradí
 Mroczna Wieża	Temná věž
@@ -3421,7 +3528,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	Přepsat pozici %d (%s) současným místem?
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	Přebytek %d (omdlení a zpomalení +1 proc. za každých 100)
 Nadwyżka %d (prędkość ruchu +1 co 100)	Přebytek %d (rychlost pohybu +1 za každých 100)
+Nagroda jest w ekwipunku.	Odměna je v inventáři.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	Odměna za umístění pro hrdiny, kteří se umístili na 1. místě jedné z úrovně Věže Sung Mahi.
+Nagroda specjalna	Speciální odměna
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	Odměna za hru Chyť krále s výsledkem 550 bodů nebo více a za umístění v první desítce žebříčku. Klikni pravým tlačítkem pro otevření.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Odměna za hru Chyť krále s výsledkem od 400 do 549 bodů. Klikni pravým tlačítkem pro otevření.
 Nagroda za grę w Okey zakończoną z wynikiem 300-399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Odměna za hru Okey dokončenou s výsledkem 300-399 bodů. Klikni pravým tlačítkem pro otevření.
@@ -3433,6 +3542,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	Odměna za porážku Krále škorpionů ve Škorpionových ruinách. Klikni pravým tlačítkem pro otevření.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	Odměna za porážku Královny džungle v Prastaré džungli. Klikni pravým tlačítkem pro otevření.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	Odměna za porážku WuKonga na Pahorku Wukonga. Klikni pravým tlačítkem pro otevření.
+Nagrody (losowań: %d)	Odměny (losování: %d)
 Nagrody do odebrania: %d	Odměny k vyzvednutí: %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	Odměny můžeš resetovat až po vyzvednutí alespoň jedné.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	Odměny se neudělují. Nové mise se objeví s další úrovní.
@@ -3444,6 +3554,7 @@ Najbliższy	Nejbližší
 Najczęściej zabijani	Nejčastěji zabíjení
 Najdłuższa sesja	Nejdelší relace
 Najedź myszką na przedmiot, aby zobaczyć opis.	Najeď myší na předmět pro zobrazení popisu.
+Najemnicy	Žoldnéři
 Najlepsza sesja (yang)	Nejlepší relace (yang)
 Najlepszy czas: %s	Nejlepší čas: %s
 Najpierw dezaktywuj Relikt Duszy.	Nejprve deaktivuj Duchovní relikvii.
@@ -3710,10 +3821,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	Pohlcené bonusy z této še
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	Cechovní režim nelze aktivovat, pokud nepatříš do žádného cechu.
 Nie możesz dodać tego przedmiotu.	Tento předmět nemůžeš přidat.
 Nie możesz dodać więcej przedmiotów.	Nemůžeš přidat další předměty.
+Nie możesz już tego wymienić.	Více již vyměnit nemůžeš.
+Nie możesz już tego zrobić, ponieważ event skończył się.	Událost je u konce. Toto již nemůžeš dělat.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	Nemůžeš mít více dublonů. Utrať část, abys viděl odměny.
 Nie możesz nakarmić zwierzaka nim samym.	Nemůžeš nakrmit mazlíčka jím samotným.
 Nie możesz porządkować ekwipunku po śmierci.	Po smrti nemůžeš inventář uspořádat.
 Nie możesz porządkować magazynu po śmierci.	Po smrti nemůžeš sklad uspořádat.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Více Sněhulákových větviček již nemůžeš vlastnit.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	Více Sněhových koulí již nemůžeš vlastnit.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	Na toto místo v obchodě nemůžeš umístit předmět.
 Nie możesz położyć przedmiotu na innym przedmiocie.	Nemůžeš položit předmět na jiný předmět.
 Nie możesz się teleportować do NPC wrogiego królestwa.	Nemůžeš se teleportovat k NPC nepřátelského království.
@@ -3742,6 +3857,7 @@ Nie można teraz kupić.	Nyní nelze koupit.
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	Nyní nelze inventář uspořádat - zavři obchod, sklad nebo jiné okno.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	Sklad nyní nelze uspořádat - zavři obchod, krám nebo jiné okno.
 Nie należysz do żadnej gildii.	Nepatříš do žádného cechu.
+Nie otrzymano	Neobdrženo
 Nie otrzymujesz doświadczenia.	Nezískáváš zkušenosti.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	Nesbírá předměty (Z / ~ jako vždy).
 Nie podnoszę	Nesbírám
@@ -3999,6 +4115,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	Od úrovně koně 30: požadov�
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	Od G1 do P: Duchovní kámen Buffi (použij ho).
 Od G1 do P: Kamień Duchowy+.	Od G1 do P: Kámen duše+.
 Od M1 do G1: księgi.	Od M1 do G1: knihy.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Sněhové koule a Sněhulákovy větvičky získáš zabíjením příšer.
 Od:	Od:
 Od: %s Do: %s	Od: %s Do: %s
 Odbicie Ataku Fizycznego: %.1f%%	Odražení fyzického útoku: %.1f%%
@@ -4319,11 +4436,15 @@ Ostrze Złotego Smoka	Čepel Zlatého draka
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Čepel tak ostrá, že dokáže vyříznout duši z těla. Zbraň pro mladé hrdiny: zmizí 15 dní po obdržení (i nasazená). Nelze ji vylepšovat, měnit ani přidávat bonusy, vkládat kameny duší, obchodovat, prodávat ani ukládat do skladu.
 Ostrze wypełnione mocą mrocznego smoka.	Čepel naplněná silou temného draka.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	Obklopuje tě aura plná energie. Prsten vykovaný z dračího ohně v okamžiku zničí sochy v Úkrytu Meley - když sochy zazáří modře, stoupni si k soše a klikni na prsten pravým tlačítkem myši. Po opuštění Úkrytu zmizí.
+Otrzymano	Obdrženo
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	Po přečtení získáš 1 bod dovednosti Jezdectví. Po přečtení zmizí.
 Otrzymałeś %s.	Obdržel jsi %s.
+Otrzymujesz	Získáváš
 Otrzymujesz %d Kluczy Goblina.	Získáváš %d Goblinových klíčů.
 Otrzymujesz %s Gaya.	Získáváš %s Gaye.
 Otrzymujesz 1 Doblona.	Získáváš 1 dublon.
+Otrzymujesz 1 gałązkę bałwana.	Získal jsi 1 Sněhulákovu větvičku.
+Otrzymujesz 1 śnieżkę.	Získal jsi 1 Sněhovou kouli.
 Otrzymujesz 100 Doblonów.	Získáváš 100 dublonů.
 Otrzymujesz jedną z wymienionych nagród.	Získáš jednu z uvedených odměn.
 Otrzymujesz kartę królewską.	Získáváš královskou kartu.
@@ -4346,6 +4467,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	Získáš odolnost proti vě
 Otrzymujesz odporność na ziemię na %d sek. w walce	Získáš odolnost proti zemi na %d s v boji
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	Získáváš titul %s. Nasaď ho v okně titulů (portrét v okně postavy).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	V boji získáš o 50% více zkušeností.
+Otrzymujesz Śnieżnego Bambi.	Získáváš Sněhovou vločku Bambi.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Získáváš Hůlku Sněhové vločky.
+Otrzymujesz Śnieżną Kometę.	Získáváš Sněhovou vločku Kometu.
 Otrzymujesz: %s.	Získáváš: %s.
 Otrzymywane Obrażenia +%d%%	Přijaté poškození +%d%%
 Otrzymywane obrażenia +%.0f%%	Obdržené poškození +%.0f%%
@@ -4355,6 +4479,7 @@ Otwarto: %d szt.	Otevřeno: %d ks
 Otwiera drzwi do chwały i mocy. Nadaje wszystkie benefity Konta Premium na okres 30 dni.|Przedmiot jest zdatny do handlu.	Otevírá dveře ke slávě a moci. Uděluje všechny výhody Prémiového účtu na dobu 30 dní.|S předmětem lze obchodovat.
 Otwiera je ewolucja peta	Otevře je evoluce mazlíčka
 Otwiera nawet najtrudniejsze zamki z lekkością.	Otevře i ty nejtěžší zámky s lehkostí.
+Otwiera nowe miejsce na umiejętność heroicznego peta od 100 poziomu.	Otevře nové místo na schopnost hrdinného mazlíčka od úrovně 100.
 Otwiera odnośnik do strony www.	Otevře odkaz na webovou stránku.
 Otwiera okno Kolekcjonera z dowolnego miejsca.	Otevře okno Sběratele odkudkoli.
 Otwieranie przerwane, otwarto skrzynek: %d.	Otevírání přerušeno, otevřeno beden: %d.
@@ -4492,6 +4617,7 @@ Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Ciała.	Balíček obsahující 25 náhodně vybraných knih s návody na dovednosti pro Válečníky větve Tělesná síla.
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Duchowej.	Balíček obsahující 25 náhodně vybraných knih s návody na dovednosti pro Válečníky větve Duševní síla.
 Pakt Krwi	Krevní pakt
+Pakuje wybranego peta (okno peta, klawisz U) do transportera, który można sprzedać, oddać w handlu albo schować do magazynu. Kto użyje pełnego transportera, dostaje peta z jego poziomem, ewolucją, bonusami i umiejętnościami.	Zabalí vybraného mazlíčka (okno mazlíčka, klávesa U) do přepravky, kterou lze prodat, vyměnit nebo uložit do skladu. Kdo použije plnou přepravku, dostane mazlíčka s jeho úrovní, vývojem, bonusy a schopnostmi.
 Palący Gniew	Pálivý hněv
 Pamiątka po bracie	Památka po bratrovi
 Pamiętaj jednak, że Boss Świata nie może Ci umknąć.	Pamatuj však, že Světový boss ti nemůže uniknout.
@@ -4529,6 +4655,8 @@ Pergamin Więzi	Pergamen pouta
 Perłowe Wiechy	Perlové laty
 Perły	Perly
 Pet	Mazlíček
+Pet Reverti	Pet Reverti
+Pet Revertus	Pet Revertus
 Pety	Mazlíčci
 Pewne zmiany wymagają restartu gry, kontynuować?	Některé změny vyžadují restart hry, pokračovat?
 Pełen werwy	Plný elánu
@@ -4669,6 +4797,7 @@ Platynowa Woda	Platinová voda
 Platynowe Pudełko Kart Potwora	Platinová krabice karet příšer
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	Platinová krabice vždy obsahuje jednu náhodnou Kartu příšery ze všech karet - z každé z 18 úrovní úkolů, včetně příšer Yohary. Použij kartu a přidáš ji do své sbírky (okno Karet příšer, klávesa J). S předmětem nelze obchodovat ani ho ukládat do skladu.
 Platynowy Sok	Platinová šťáva
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Soubory pack\\dbdata nejsou ze zipu - rozbaleno při spuštěné hře?
 Po ewolucji:	Po evoluci:
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	Po předložení této vstupenky Správci stájí budeš moci jezdit na koni po určitou dobu.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	Po dosažení úrovně šampiona se můžeš tímto svitkem přenést na tajné místo. Pamatuj, že po dosažení Chrámu Enigma máš 1 min. na přípravu k zahájení kola. Poté máš k dispozici 4 min., abys zahájil boj, než budeš z chrámu teleportován. (Zatím bez využití - přijde s další aktualizací Yohary.)
@@ -4724,6 +4853,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	Během boje se počít
 Podczas walki otrzymasz efekt eliksiru księżyca	Během boje získáš efekt elixíru měsíce
 Podczas walki otrzymasz efekt eliksiru słońca	Během boje získáš efekt elixíru slunce
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Připlíž se k nepříteli zezadu a zasaď smrtelnou ránu.|Posiluje: Síla (++), Obratnost (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Rychle se přibliž k nepříteli a zasaď smrtelnou ránu.|Posiluje: Sílu (++), Obratnost (++).
 Podglad EQ	Náhled výbavy
 Podgląd niedostępny.	Náhled není dostupný.
 Podgląd skrzynki	Náhled bedny
@@ -4740,9 +4870,13 @@ Podnosi PE i magiczny atak.	Zvyšuje MP a magický útok.
 Podnosi PŻ i obronę.	Zvyšuje HP a obranu.
 Podnosi atak i uniki.	Zvyšuje útok a úhyb.
 Podnosi atak.	Zvyšuje útok.
+Podnosi bonus peta: maks. PŻ (do 4000) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Zvyšuje bonus mazlíčka: max. ZB (až 4000) o jednu úroveň (úrovně 0-5, mazlíček od úrovně 1).
+Podnosi bonus peta: silny przeciwko potworom (do 20%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Zvyšuje bonus mazlíčka: silný proti příšerám (až 20%) o jednu úroveň (úrovně 0-5, mazlíček od úrovně 1).
+Podnosi bonus peta: szansa na krytyczne uderzenie (do 10%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Zvyšuje bonus mazlíčka: šance na kritický zásah (až 10%) o jednu úroveň (úrovně 0-5, mazlíček od úrovně 1).
 Podnosi szansę na pomyślne przeczytanie następnej Księgi Umiejętności (lub Kamienia Duchowego). Niezdatna do handlu.	Zvyšuje šanci na úspěšné přečtení další Knihy schopností (nebo Kamene duše). S předmětem nelze obchodovat.
 Podnosi szansę na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.	Zvyšuje šanci na kritický zásah v boji o 20% na 10 minut.
 Podnosi szansę na zadanie przeszywającego uderzenia podczas walki o 20% przez 10 minut.	Zvyšuje šanci na pronikavý zásah v boji o 20% na 10 minut.
+Podnosi szansę pomyślnej nauki o mnożnik 1,75.	Zvyšuje šanci na úspěšné učení násobkem 1,75.
 Podnosi szansę pomyślnej nauki umiejętności w następnej książce o mnożnik 2,5.	Zvyšuje šanci na úspěšné naučení dovednosti v další knize násobkem 2,5.
 Podnoszenie (filtr jak pod Ctrl+Z)	Sbírání (filtr jako u Ctrl+Z)
 Podnoszenie przedmiotów z ziemii szybsze o 500%.	Sbírání předmětů ze země je o 500% rychlejší.
@@ -4823,6 +4957,7 @@ Polowanie na metiny zamiast na zwykle potwory.	Lov metinů místo běžných př
 Pomarańczowa Woda	Oranžová voda
 Pomarańczowy Sok	Oranžová šťáva
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	Přeskočeno %d předmětů bez dostupné ceny pro vybraný režim.
+Pomiń animację	Přeskočit animaci
 Pomoc Smoka Buffi	Pomoc draka Buffi
 Pomocy!	Pomoc!
 Pomocy: walczą z tym, co cię atakuje.	Pomoc: bojují s tím, co na tebe útočí.
@@ -4841,9 +4976,11 @@ Poniedziałek	Pondělí
 Poniżej %d godz.	Pod %d hod.
 Ponowne użycie po %s	Znovu použitelné za %s
 Ponowne użycie za: %d min %d s	Opětovné použití za: %d min %d s
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	Zlepšuje kvalitu předmětů určených k výzkumu, čímž zvyšuje šanci na jejich přijetí.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	Zlepšuje kvalitu předmětů určených k výzkumu, čímž zvyšuje šanci na jejich přijetí. Další předmět odevzdaný k výzkumu biologovi Chaegirabovi nebo Seon-Pyeongovi má 90% šanci na přijetí místo 60%. Netýká se úkolů na Yoharě.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	Zlepšuje kvalitu předmětů určených k výzkumu, čímž zvyšuje šanci na jejich přijetí. Další předmět odevzdaný k výzkumu biologovi Chaegirabovi nebo Seon-Pyeongovi má 90% šanci na přijetí místo 60%. Netýká se úkolů na Yoharě. S tímto předmětem nelze obchodovat.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	Zlepšuje kvalitu předmětů určených k výzkumu, čímž zvyšuje šanci na jejich přijetí. Další předmět odevzdaný k výzkumu biologovi Chaegirabovi nebo Seon-Pyeongovi má 90% šanci na přijetí místo 60%. Netýká se úkolů na Yoharě. S tímto předmětem lze obchodovat.
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest niezdatny do handlu.	Zlepšuje kvalitu předmětů určených k výzkumu, čímž zvyšuje šanci na jejich přijetí. S tímto předmětem nelze obchodovat.
 Poproś o nowy kod (max 2 razy)	Požádat o nový kód (max. 2krát)
 Poprzednia	Předchozí
 Poprzednia próba nieudana - ta kosztuje też Gaya i się uda.	Předchozí pokus se nezdařil - tento stojí i Gaya a podaří se.
@@ -4901,6 +5038,7 @@ Potrzebujesz %d Kart Nowego Początku.	Potřebuješ %d Karet nového začátku.
 Potrzebujesz Resetu Sklepu Gaya.	Potřebuješ Reset obchodu Gaya.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	Potřebuješ Sféru osudu mazlíčka (Obchodnice smíšeným zbožím).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	K použití režimu PvP potřebuješ alespoň úroveň %d.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Ještě potřebuješ 15 Hůlek Sněhové vločky.
 Potrzebujesz pieczęci Buffi.	Potřebuješ pečeť Buffi.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	Potřebuješ po jedné Duši meče, ochrany, ozdoby a světla.
 Potrzebuję Wędki.	Potřebuji rybářský prut.
@@ -4942,6 +5080,7 @@ Powszechne mięso, cenione za smak.	Běžné maso, ceněné pro svou chuť.
 Powód	Důvod
 Powód zgłoszenia:	Důvod nahlášení:
 Poz.	Poz. 
+Poz. / CL	Úr. / CL
 Poz. czempiona	Úr. šampiona
 Poziom %d	Úroveň %d
 Poziom %d (%s), absorpcja %.1f%%	Úroveň %d (%s), absorpce %.1f%%
@@ -4987,8 +5126,10 @@ Pozostały Czas Używania	Zbývající doba používání
 Pozostały czas: %d	Zbývající čas: %d
 Pozostały czas: %d s	Zbývající čas: %d s
 Pozwala Ci na pokazanie przedmiotu z twojego ekwipunku na czacie.	Umožňuje ti ukázat předmět ze svého inventáře v chatu.
+Pozwala na przeczytanie następnej księgi w przypadku niepomyślnej nauki.	Umožňuje přečíst další knihu v případě neúspěšného učení.
 Pozwala przedłużyć Pierścień Wielkanocny o dodatkowy 1 dzień. Istnieje szansa na niepowodzenie.	Umožňuje prodloužit Velikonoční prsten o další 1 den. Existuje šance na neúspěch.
 Pozwala wylosować nowe cele misji Kart Potworów.	Umožňuje vylosovat nové cíle úkolu Karet příšer.
+Pozwala zapomnieć jedną umiejętność peta: kliknij ją prawym przyciskiem w oknie peta.	Umožňuje zapomenout jednu schopnost mazlíčka: klikni na ni pravým tlačítkem v okně mazlíčka.
 Pozwala zresetować misję Kart Potworów ponad darmowy reset (raz na 24 godziny).	Umožňuje resetovat úkol Karet příšer nad rámec bezplatného resetu (jednou za 24 hodin).
 Pozwolenie na Wzmocn. Przedmiotu	Povolení k posílení předmětu
 Pozwolenie na Zaczar. Przedmiotu	Povolení k zaklínání předmětu
@@ -5078,6 +5219,7 @@ Prosty filtr (zaawansowany: Opcje Gry -> Dodatkowe).	Jednoduchý filtr (pokroči
 Prosty rozpryskowy atak	Prostý plošný útok
 Proszę wpisać nazwę sklepu	Zadej prosím název obchodu
 Proszę wybrać czas trwania sklepu	Vyber prosím dobu trvání obchodu
+Proteinowa Przekąska	Proteinová svačina
 Prowadza stragan: %s	Provozuje obchod: %s
 Prowadza stragan: -	Provozuje obchod: -
 Prywatność	Soukromí
@@ -5088,6 +5230,7 @@ Przeb. Księga Zwierza	Kniha probuzeného zvířete
 Przebicie	Průraz
 Przebicie bloku	Průraz bloku
 Przebicie odpornosci na omdlenie	Prolomení odolnosti proti omdlení
+Przebudzenie Echa	Probuzení ozvěny
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	Probuzená kniha plná vědomostí o zvířatech. Otevři ji a získáš náhodnou Knihu zvířete (jako z Truhly knih mazlíčků).
 Przebudzony	Probuzený
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	Přetáhni zbraň, zbroj nebo kostým do jednoho z polí nahoře.
@@ -5483,6 +5626,7 @@ Rozmiar okna:	Velikost okna:
 Rozpadlina Dusz	Propast duší
 RozpadlinaD. 1830 15794	TrhlinaD. 1830 15794
 Rozpocznij	Zahájit
+Rozpoczął się Event Płatków Śniegu.	Událost Sněhové vločky byla zahájena!
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	Rozptýlení magie má %d%% šanci omráčit protivníka
 Rozszerzenie	Rozšíření
 Rozszerzenie Sklepu Gaya	Rozšíření obchodu Gaya
@@ -5560,6 +5704,7 @@ Rynek dla takiego stosu: %s - %s	Trh pro takový stoh: %s - %s
 Rynek: brak porownywalnych ofert.	Trh: žádné srovnatelné nabídky.
 Rytualny składnik, symbol siły i odwagi.	Rituální složka, symbol síly a odvahy.
 Ryzykujesz utratą przedmiotu!	Riskuješ ztrátu předmětu!
+Rzadki kamień z bossów. U Kowala przemienia broń 75. poziomu +9 w broń przebudzoną +0, zachowując bonusy i kamienie (koszt: 200 000 000 Yang).	Vzácný kámen z bossů. U Kováře promění zbraň úrovně 75 +9 na probuzenou zbraň +0 se zachováním bonusů a kamenů (cena: 200 000 000 Yangů).
 Rzadki metal, wchłaniający energię magiczną, idealny do potężnych broni i pancerzy.	Vzácný kov, pohlcující magickou energii, ideální pro mocné zbraně a brnění.
 Rzadki minerał o ogromnej mocy, niezbędny do tworzenia potężnych przedmiotów alchemicznych.	Vzácný minerál s obrovskou silou, nezbytný k tvorbě mocných alchymistických předmětů.
 Rzadkie drewno, pulsujące magiczną energią.	Vzácné dřevo, pulzující magickou energií.
@@ -6001,6 +6146,7 @@ Skrzynia Nemere (PB)	Nemerina truhla (BO)
 Skrzynia Nimfy Wodnej	Truhla vodní nymfy
 Skrzynia Piasków	Truhla písků
 Skrzynia Przebudzenia	Truhla probuzení
+Skrzynia Płatków Śniegu	Strongbox Sněhové vločky
 Skrzynia Rankingu Wieży	Truhla umístění Věže
 Skrzynia Razadora (PB)	Razadorova truhla (BO)
 Skrzynia Sierpu	Truhla Srpku
@@ -6033,6 +6179,7 @@ Skróty klawiszowe	Klávesové zkratky
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	Soustřeď útoky na Zmrzlé dračí vejce, než zmizí za %d s.
 Skóra Przeklętego Niedźwiedzia	Kůže prokletého medvěda
 Skóra Przeklętego Tygrysa	Kůže prokletého tygra
+Skórka broni znowu widoczna.	Vzhled zbraně je opět viditelný.
 Skąd	Odkud
 Składnik do produkcji lekarstwa iluzji.	Přísada k výrobě léku iluze.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	Složka pro vylepšování Kamenů metin u kováře (od +4): na další stupně je potřeba 1, 1, 2, 2, 3 kusy, vedle Magického prachu. Padá ze Silné ledové čarodějnice (Jeskyně vyhnanců), Beran-Setaou (Dračí doupě) a Královny džungle (Prastará džungle).
@@ -6116,6 +6263,7 @@ Sprzedaż: bez powiadomienia	Prodej: bez upozornění
 Sprzedaż: tylko linijka na czacie (bez szeptu)	Prodej: pouze řádek v chatu (bez šeptání)
 Spróbować awansu konia na %d poziom?	Zkusit povýšit koně na úroveň %d?
 Spróbuj awansu	Zkusit povýšení
+Spróbuj ponownie za %d min.	Prosím, zkus to znovu za %d minut.
 Spróbuj ponownie za chwilę.	Zkus to za chvíli znovu.
 Spróbuj później.	Zkus to později.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Spusť na protivníka zvonky a nech doznívající ozvěnu rozbít mu lebku. Zbraň pro mladé hrdiny: zmizí 15 dní po obdržení (i nasazená). Nelze ji vylepšovat, měnit ani přidávat bonusy, vkládat kameny duší, obchodovat, prodávat ani ukládat do skladu.
@@ -6196,6 +6344,31 @@ Stone	Kámen
 Stop: główna nagroda	Stop: hlavní odměna
 Stopien absorpcji: %d%%	Míra absorpce: %d%%
 Stopien absorpcji: %d%% - %d%%	Míra absorpce: %d%% - %d%%
+Stopień 2.	Stupeň 2.
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin chybí
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin máš
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin chybí
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin máš
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin chybí
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin máš
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin chybí
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin máš
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin chybí
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin máš
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin chybí
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin máš
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin chybí
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin máš
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin chybí
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin máš
+Stopień 2.: Nie otrzymano	Stupeň 2.: Neobdrženo
+Stopień 2.: Otrzymano	Stupeň 2.: Obdrženo
+Stopień 3.	Stupeň 3.
+Stopień 3.: Nie otrzymano	Stupeň 3.: Neobdrženo
+Stopień 3.: Otrzymano	Stupeň 3.: Obdrženo
+Stopień 4.	Stupeň 4.
+Stopień 4.: Nie otrzymano	Stupeň 4.: Neobdrženo
+Stopień 4.: Otrzymano	Stupeň 4.: Obdrženo
 Stopień absorpcji: %.1f%%	Stupeň absorpce: %.1f%%
 Stopień: %s	Stupeň: %s
 Straszydlo Zodiaku	Strašidlo zvěrokruhu
@@ -6299,6 +6472,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	Celkový výdě
 Sun Herb	Sluneční bylina
 Super Kamienie Metin (+%d)	Super kameny Metin (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	Doplněk (až 5 ks): Malý +1%, Střední +2%, Velký +4%, Silný +10% za kus.
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	Přísady (až 5) zvyšují šanci - čím víc Úlomků, tím víc.
 Sura (Broń)	Sura (Zbraň)
 Sura (Czarna Magia)	Sura (Černá magie)
 Sura Armor	Zbroj sury
@@ -6400,6 +6574,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	Šance: %d%%
 Szansa: %s%%	Šance: %s%%
 Szansa: %s%% (+%d%%)	Šance: %s%% (+%d%%)
+Szanse na nagrody	Šance na odměny
 Szara Mikstura	Šedý lektvar
 Szara Woda	Šedá voda
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	Šerpa 2 bude zničena, pokud se spojení nezdaří.
@@ -6481,6 +6656,28 @@ Sztandar Czaszki	Lebkový prapor
 Sztuk: %d	Kusů: %d
 Sztuk: %d |	Kusů: %d | 
 Sztuk: %s	Kusů: %s
+Sztuka Bogobójcy	Umění zabijáka bohů
+Sztuka Bożego Błogosławieństwa	Umění božího požehnání
+Sztuka Cienia	Umění stínu
+Sztuka Mistrza Bossów	Umění mistra bossů
+Sztuka Mistrza Broni	Umění mistra zbraní
+Sztuka Mistrza Magii	Umění mistra magie
+Sztuka Mistrza Łowów	Umění mistra lovu
+Sztuka Najwyższego Mędrca	Umění nejvyššího mudrce
+Sztuka Najwyższego Wojownika	Umění nejvyššího válečníka
+Sztuka Siły	Umění síly
+Sztuka Wiedzy	Umění vědění
+Sztuka Łowcy Bossów	Umění lovce bossů
+Sztuka Łowcy Broni	Umění lovce zbraní
+Sztuka Łowcy Magii	Umění lovce magie
+Sztuka Łowcy Metinów	Umění lovce Metinů
+Sztuka Łowcy Nieumarłych	Umění lovce nemrtvých
+Sztuka Łowcy Potworów	Umění lovce příšer
+Sztuka Świętego Żywiołu	Umění svatého živlu
+Sztuka Świętej Ochrony	Umění svaté ochrany
+Sztuka Świętej Wody	Umění svaté vody
+Sztuka Świętej Zbroi	Umění svaté zbroje
+Sztuka Życia	Umění života
 Szturmowy Okrzyk	Bojový pokřik
 Sztylet Anielski	Andělská dýka
 Sztylet Arkt. Króla	Dýka Arkt. krále
@@ -6568,9 +6765,11 @@ Ta mocno zamknięta skrzynia zawiera naszyjnik. Aby ją otworzyć, potrzebny jes
 Ta mocno zamknięta skrzynia zawiera talizman. Aby ją otworzyć, potrzebny jest idealny klucz.	Tato pevně zamčená truhla ukrývá talisman. K jejímu otevření je třeba dokonalý klíč.
 Ta opcja jest dostępna od 2. gwiazdki.	Tato možnost je dostupná od 2. hvězdy.
 Ta pieczęć przywołuje uroczego Feniksa Jadeitu.	Tato pečeť přivolá rozkošného Nefritového fénixe.
+Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb.	Tato truhla byla vyzvednuta z Ohnivého očistce, doupěte Razadora. Skrývá opravdový královský poklad.
 Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Tato truhla byla vytažena z Ohnivého očistce, doupěte Razadora. Je v ní opravdový královský poklad. Lze ji otevřít 3krát - pokaždé něco dá.
 Ta skrzynia została wydobyta z Erebu. Znajduje się w niej prawdziwy królewski skarb.	Tato truhla byla vydobyta z Erebu. Ukrývá opravdový královský poklad.
 Ta skrzynia została wydobyta z Groty Wygnańców. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 2 razy - za każdym razem coś daje.	Tato truhla byla vytažena z Jeskyně vyhnanců. Je v ní opravdový královský poklad. Lze ji otevřít 2krát - pokaždé něco dá.
+Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb.	Tato truhla byla vyzvednuta z Ledové země, doupěte Nemere. Skrývá opravdový královský poklad.
 Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Tato truhla byla vytažena z Ledové země, doupěte Nemere. Je v ní opravdový královský poklad. Lze ji otevřít 3krát - pokaždé něco dá.
 Ta skrzynia została wydobyta ze Schronienia Królowej Smoków Meley. Znajduje się w niej prawdziwy królewski skarb. Przedmiot ten jest zdatny do handlu.	Tato truhla byla vydobyta z Úkrytu Královny draků Meley. Ukrývá opravdový královský poklad. S tímto předmětem lze obchodovat.
 Ta skrzynka nic nie wydaje.	Tato bedna nic nedává.
@@ -6655,6 +6854,7 @@ Ten legendarny kamień służy do ulepszenia mistrzowskich umiejętności dopala
 Ten magiczny klucz aktywuje portal do Świątyni Smoka (SZC). Zostawia go Generał Yonghan (SZC), który pojawia się po Kapitanie Yonghanie (SZC-110). Duch Sura (SZC) chce trzech od każdego.	Tento magický klíč aktivuje portál do Chrámu draka (ČT). Nechává ho po sobě Generál Yonghan (ČT), který se objeví po Kapitánovi Yonghanovi (ČT-110). Duch Sury (ČT) chce od každého tři.
 Ten magiczny marmur daje szansę na zerwanie dodatkowych kwiatów na 1 godzinę.	Tento magický kuličkový kámen ti na 1 hodinu dává šanci utrhnout navíc květiny.
 Ten magiczny marmur pokazuje informacje o złowionej rybie i zwiększa szansę na udany połów o 2%.	Tento magický kuličkový kámen ukáže informace o chycené rybě a zvyšuje šanci na úspěšný úlovek o 2%.
+Ten magiczny marmur pokazuje informacje o złowionej rybie. Zwiększa szansę na pomyślne wyłowienie ryby o 2%.	Tento kouzelný mramor ukazuje informace o chycené rybě. Zvyšuje šanci na úspěšné vylovení ryby o 2%.
 Ten materiał jest potrzebny do ulepszania Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora+.	Tento materiál je potřebný k vylepšování Hadí čelenky. Najdeš ho v Mrazivé truhle Balathora+.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora.	Tento materiál je potřebný k výrobě Hadí čelenky. Najdeš ho v Mrazivé truhle Balathora.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz otrzymać go w Sklepie Gaya.	Tento materiál je potřebný k výrobě Hadí čelenky. Můžeš ho získat v Gayově obchodě.
@@ -6738,6 +6938,7 @@ The store is closed. You cannot sell items.	Obchod je zavřen. Nemůžeš prodá
 Theowahdan	Theowahdan
 This item is not available for sale at this time.	Tento předmět momentálně není k prodeji.
 Tigris Zodiaku	Tigris zvěrokruhu
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	Rozsekej nepřítele neuvěřitelnou rychlostí.|Posiluje: Sílu (++).
 To jajo straciło ważność.	Toto vejce ztratilo platnost.
 To nie jest Suplement albo nie można go teraz użyć.	Toto není Doplněk nebo ho nyní nelze použít.
 To nie jest księga umiejętności.	Toto není kniha dovedností.
@@ -6774,7 +6975,9 @@ Trafienia	Zásahy
 Transfer bonusów	Přenos bonusů
 Transfer obrazen do PM	Přenos poškození do SP
 Transformuj kostium	Proměnit kostým
+Transporter Peta	Přepravka na mazlíčka
 Transporter jest pusty.	Přepravka je prázdná.
+Transporter z Petem	Přepravka s mazlíčkem
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	Trénuje dovednost Buffi od stupně G1 do P, jako Kámen duše běžné dovednosti (body hodnosti, další pokus po 12 hodinách, Pergamen exorcismu ihned). Padá z Metinů a bossů od Začarovaného lesa výše.
 Trio z Jaskiń	Trojice z jeskyní
 Troll Strzelec (mrok)	Trol střelec (temnota)
@@ -6831,8 +7034,10 @@ Twoje buffy: %d	Tvé buffy: %d
 Twoje konto jest zablokowane.	Tvůj účet je zablokován.
 Twoje konto nie może być użyte.	Tvůj účet nelze použít.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	Tvoje místo u posledního bosse: %d (úroveň kořisti %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Tvé místo: %d   (Úroveň šampiona: %d, zkuš.: %s)
 Twoje miejsce: %d (wynik: %s)	Tvoje místo: %d   (výsledek: %s)
 Twoje obrażenia: %s	Tvé poškození: %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	Tvoje soubory jsou z jiného zipu než současné změny serveru.
 Twoje podarki	Tvé dárky
 Twoje punkty i pozostałe karty zostaną zresetowane.	Tvé body a zbývající karty budou resetovány.
 Twoje punkty rangi w tym sezonie: %d	Tvé body hodnosti v této sezóně: %d
@@ -6843,6 +7048,8 @@ Tworzenie sklepu	Vytvoření obchodu
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Tvůj útok je rychlý jako střela.|Posiluje: Síla (++), Obratnost (+), Vitalita (+).
 Twój drop	Tvůj drop
 Twój drop - trzyma go dla ciebie	Tvůj drop - drží ho pro tebe
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Tvůj klient je zastaralý (klient %s, server vyžaduje %s) - spusť patcher Yohary.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Tvůj klient je pro tuto verzi serveru příliš nový (klient %s, server %s) - aktualizuj server (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	Tvůj kůň dosáhl úrovně %(a)d!
 Twój koń osiągnął najwyższy poziom.	Tvůj kůň dosáhl nejvyšší úrovně.
 Twój koń osiągnął najwyższy, 40 poziom.	Tvůj kůň dosáhl nejvyšší, 40. úrovně.
@@ -6892,6 +7099,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	Titul: %s  -  vítězové předchoz�
 Tytuły	Tituly
 Tytuły rankingu:	Tituly žebříčku:
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Tuto démonickou rodinnou památku obklopuje zlověstná aura, před kterou se třesou nejen nepřátelé. Zbraň pro mladé hrdiny: zmizí 15 dní po obdržení (i nasazená). Nelze ji vylepšovat, měnit ani přidávat bonusy, vkládat kameny duší, obchodovat, prodávat ani ukládat do skladu.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Tuto truhlu upustil Sněhulák a obsahuje různé odměny. S předmětem nelze obchodovat. Událost Sněhové vločky.
 Ubr. Krwaw. Księżyca	Oděv krvavého měsíce
 Ubr. Śmiertelnej Nocy	Oděv smrtelné noci
 Ubranie Morfa	Oděv Morfa
@@ -6946,6 +7154,7 @@ Ukończone księgi misji	Dokončené knihy úkolů
 Ukończone lochy	Dokončené dungeony
 Ukończone wyprawy	Dokončené výpravy
 Ukończone: %d / %d	Dokončeno: %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	Skrýt Buffi (vlastní i cizí; buffy dál fungují)
 Ukryj aury umiejętności	Skrýt aury dovedností
 Ukryj budynki i obiekty	Skrýt budovy a objekty
 Ukryj cudze	Skrýt cizí
@@ -7108,12 +7317,14 @@ Vargulf	Vargulf
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	V třpytivé zlaté schránce se mohou nacházet živelné talismany, zbraň nebo šerpy zvěrokruhu.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	V dávných dobách našeho světa lovci štvali zvěř k smrti. Spotřebovává body staminy (žlutý pruh). Zvyšuje rychlost pohybu až na 150 bodů (pěšky), na koni bez omezení.
 W dół	Dolů
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Ve složce hry chybí soubor dbdata_stamp.txt - rozbalil se zip jinam?
 W górę	Nahoru
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	V jasně zelené schránce se může nacházet zbraň, šerpy nebo odznaky zvěrokruhu.
 W klatce: %s	V kleci: %s
 W magazynie nie ma stosów do połączenia.	Ve skladu nejsou stohy ke spojení.
 W magazynie: %s szt.	Ve skladu: %s ks
 W pobliżu jest zakryta [5].	V blízkosti je zakrytá [5].
+W przypadku oddania uszkodzonego przedmiotu do analizy Biologa, będziesz mógł oddać następny bez potrzeby odczekania czasu.	Pokud odevzdáš poškozený předmět k analýze Biologovi, budeš moci odevzdat další bez čekání.
 W przypadku użycia Burzy Szponów z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Burzy Szponów o 5 sekund.	Při použití Bouře drápů s pravděpodobností od %d%% zkracuje další dobu obnovy Bouře drápů o 5 sekund.
 W przypadku użycia Fali Śmierci z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Fali Śmierci o 5 sekund.	Při použití Vlny smrti s pravděpodobností od %d%% zkracuje další dobu obnovy Vlny smrti o 5 sekund.
 W przypadku użycia Meteoru z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Meteoru o 5 sekund.	Při použití Meteoru s pravděpodobností od %d%% zkracuje další dobu obnovy Meteoru o 5 sekund.
@@ -7127,6 +7338,7 @@ W skrzyni był Bilet Skarbów!	V bedně byl Lístek na Ostrov pokladů!
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	V truhle je pro tebe cenná odměna. Odměna za poskládání rybářského puzzle na 10 nebo méně pokusů. Lze otevřít třikrát.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	V truhle je pro tebe cenná odměna. Odměna za poskládání rybářského puzzle na 11-24 pokusů. Lze otevřít dvakrát.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	V truhle je pro tebe cenná odměna. Odměna za poskládání rybářského puzzle na 25 nebo více pokusů. Lze otevřít jednou.
+W slocie	Zůstane
 W sprzedaży są cenne przedmioty (%d), kontynuować?	V prodeji jsou cenné předměty (%d), pokračovat?
 W stacku jest: %d szt.	Ve stohu je: %d ks
 W stosie: %d szt. za %s	Ve stohu: %d ks za %s
@@ -7215,6 +7427,7 @@ Wartość bonusu taka albo wyższa	Hodnota bonusu taková nebo vyšší
 Wartość sklepu przekracza 2 miliardy Yang.	Hodnota obchodu přesahuje 2 miliardy Yangů.
 Warunek: bonus o co najmniej podanej wartości	Podmínka: bonus alespoň o zadané hodnotě
 Warunki	Podmínky
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Požadavky na proměnu (bludiště, mapa události, chybná úroveň příšery, žádné příšery v okolí)
 Warunki Użytkowania	Podmínky používání
 WawozPlnW 1106 15997	SoutSevV 1106 15997
 Waz Kerberos	Had Kerberos
@@ -7521,9 +7734,14 @@ Wymagany poziom do zakupu: %d	Požadovaná úroveň k nákupu: %d
 Wymagany poziom postaci: 75	Požadovaná úroveň postavy: 75
 Wymagany poziom: %d	Požadovaná úroveň: %d
 Wymiana ksiąg umiejętności	Výměna knih dovedností
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Směnit za 1x Hůlka Sněhové vločky
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Směna není možná. Znovu můžeš měnit za:
 Wymiana u: %s	Výměna u: %s
 Wymiana: %s	Výměna: %s
 Wymiany	Výměny
+Wymiany możesz dokonać 3x podczas eventu.	Během události můžeš směnit 3x.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Během 24 hodin můžeš směnit 5x. Zbývající čas do resetu:
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Během 24 hodin můžeš směnit 5x. Zbývající čas do resetu: -
 Wymienić %d ksiąg na %d nowych za %s Yang?	Vyměnit %d knih za %d nových za %s Yang?
 Wyniki odświeżają się co minutę.	Výsledky se obnovují každou minutu.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	Padá z Hlubinné mušle v Ruinách Atlantidy. Odevzdej ho příslušnému Mušlovému sloupu.
@@ -7578,11 +7796,13 @@ Wyzeruj	Vynulovat
 Wyzwiska	Nadávky
 Wyłowione ryby	Ulovené ryby
 Wyłączone	Vypnuto
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Vypnuto - Buffi nebude sesílat toto posílení.
 Wyłączone - decydują tylko warunki poniżej	Vypnuto - rozhodují jen podmínky níže
 Wyłączono tryb edycji sklepu.	Režim úpravy obchodu byl vypnut.
 Wyłączony	Vypnuto
 Wyślij boty	Vyslat boty
 Wzgórze Wukonga	Vrch Wukonga
+Wziąć udział mogą tylko postaci od poziomu 60.	Účastnit se mohou jen postavy od úrovně 60.
 Wzmacnia losową wolę SungMa.	Posílí náhodnou vůli SungMa.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	Posílí náhodnou vůli SungMa. Při přidání je šance na dvojitý bonus.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	Posiluje sílu partnera.|Posiluje: Inteligence (++), úroveň postavy.
@@ -7592,6 +7812,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	Posílí tvou vůli SungMa 
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	Posílí tvou vůli SungMa (VIT) o +5 na 30 min.
 Wzmacniające	Posilující
 Wzmocnienie (max. 5)	Posílení (max. 5)
+Wzmocnienie Echa	Posílení ozvěny
 Wzmocnienie Obrony +%d%%	Posílení obrany +%d%%
 Wzmocnienie obrony	Posílení obrany
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	Posil svou čepel mocným duchem.|Posiluje: Inteligence (++), úroveň postavy.
@@ -7647,11 +7868,13 @@ Włóż oba przedmioty.	Vlož oba předměty.
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	Zapnout / vypnout filtr (vypnuto: sbíráš vše)
 Włącza je właściciel serwera w launcherze.	Zapíná je majitel serveru v launcheru.
 Włącza tryb nocy na większości map.	Zapne noční režim na většině map.
+Włączone - Buffi rzuca to wzmocnienie.	Zapnuto - Buffi sesílá toto posílení.
 Włączono tryb edycji sklepu.	Režim úpravy obchodu byl zapnut.
 Włączony	Zapnuto
 Wściekły Cierń	Zuřivý trn
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Zuřivý, ostnatý a nelítostný. Zbraň pro mladé hrdiny: zmizí 15 dní po obdržení (i nasazená). Nelze ji vylepšovat, měnit ani přidávat bonusy, vkládat kameny duší, obchodovat, prodávat ani ukládat do skladu.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	X/Y v globálních metrech. Ctrl + klik na mapě = teleport.
+YOHARA+ i misje	YOHARA+ a mise
 Ya-Sang-Gab	Ya-Sang-Gab
 Yang na zabójstwo	Yang za zabití
 Yang z potworów +%d%%	Yang z příšer +%d%%
@@ -7697,6 +7920,7 @@ Z jaja: %s	Z vejce: %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	Z každého slotu koupíš jednu věc na nabídku.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	S odpovídajícím kostýmem: +800 HP, +15 hodnoty útoku
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	S odpovídajícím účesem: +800 HP, +15 hodnoty útoku
+Z poziomem Czempiona: +50%, +10%, +5%	S úrovní Šampiona: +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	Se šancí %d%% resetuje čas obnovy tvých dovedností
 Z łukiem	S lukem
 Z. Eliksir Mocy Płn. W.	Zl. elixír moci sev. větru
@@ -7816,6 +8040,7 @@ Zamarznięty Wódz Wojenny	Zmrzlý válečný pán
 Zamarznięty Zwiadowca	Zmrzlý zvěd
 Zamarznięty Łowca	Zmrzlý lovec
 Zamek Przeznaczenia	Zámek osudu
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Zavři hru a spusť ji přes MT2009-Yohara-Patcher.exe - stáhne soubory sám.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	Zavři obchod nebo okno zřízení krámu, než předměty spojíš nebo seřadíš.
 Zamknij liste	Zavřít seznam
 Zamknij najpierw handel, sklep i magazyn.	Nejprve zavři obchod, výměnu a sklad.
@@ -7876,6 +8101,7 @@ Zawiera losowy przedmiot.	Obsahuje náhodný předmět.
 Zawiera losowy przedmiot. Może zawierać księgę do nauki 9. umiejętności.	Obsahuje náhodný předmět. Může obsahovat knihu k naučení 9. dovednosti.
 Zawiera losowy rzadki przedmiot. Nagroda za pokonanie Bossa Świata.	Obsahuje náhodný vzácný předmět. Odměna za porážku Světového bosse.
 Zawiera losową księgę umiejętności konia.	Obsahuje náhodnou knihu jezdeckých schopností.
+Zawiera losową księgę umiejętności peta.	Obsahuje náhodnou knihu schopností mazlíčka.
 Zawiera misję w Wąwozie Północnego Wiatru, za którą otrzymasz nagrodę, jeśli ją pomyślnie ukończysz. Od poziomu: 120.	Obsahuje úkol v Soutěsce severního větru, za který dostaneš odměnu, pokud ho úspěšně dokončíš. Od úrovně: 120.
 Zawiera nagrody dla dzielnych wojowników służących w Dolinie Seungryong.	Obsahuje odměny pro statečné válečníky sloužící v Údolí Seungryong.
 Zawiodłeś.	Nezdařilo se.
@@ -7886,6 +8112,8 @@ Zaznacz wszystkie	Označit vše
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	Označené mise zmizí ze seznamu, jako by nikdy neexistovaly.
 Zaznaczone: %d z %d	Označeno: %d z %d
 Zaznaczony/Losowy cel	Označený/Náhodný cíl
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	Nabij své Animasféry o 30 životů, abys díky nim získal přístup do Chrámu Zvěrokruhu.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	Nabij své Animasféry o 30 životů, abys díky nim získal přístup do Chrámu Zvěrokruhu. S předmětem lze obchodovat.
 Założone części zestawu: %d/%d	Nasazené části sady: %d/%d
 Założone części zestawu: %d/2	Nasazené části sady: %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	Nasazeno tebou - společník to nesundá
@@ -7899,6 +8127,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	Sbírej odznaky, abys je vyměnil za truhly nebo materiál k vylepšování.
 Zbieranie dla Biologa zamiast bicia poziomow.	Sběr pro Biologa místo nabírání úrovní.
 Zbierz %(n)s ziół	Sesbírej %(n)s bylin
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Nasbírej 12 Sněhových koulí a 12 Sněhulákových větviček a vyměň je za Hůlku Sněhové vločky.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
 Zbierz yang	Sbírej yangy
 Zbierz zioła	Sbírej byliny
 Zbir Piekielnej Wieży	Surovec Pekelné věže
@@ -7964,6 +8194,8 @@ Zespawnowano bossow: %s/%s.	Spawnuto bossů: %s/%s.
 Zestaw %d	Sada %d
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	Sada 24 karet Okey. Klikni pravým tlačítkem, abys ji přidal - jedna hra Okey stojí 1 sadu karet a 30 000 Yangů.
 Zestaw Opieki nad Koniem	Sada péče o koně
+Zestaw Płatków Śniegu (Kometa i Bambi)	Sada Sněhové vločky (Kometa a Bambi)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Sada Sněhové vločky (Kometa a Bambi);Zkušenosti +50%, silný proti Metinům +3%
 Zestaw kostiumów	Sada kostýmů
 Zestaw kostiumów:	Sada kostýmů: 
 Zestaw:	Sada: 
@@ -7996,6 +8228,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	Země cechů: obnovuje in
 Ziemie neutralne	Neutrální země
 Ziemiopust 3069 10174	Zemopust 3069 10174
 Ziemne Pnącze	Zemní popínavka
+Zimowe Czary	Zimní kouzlo
+Zimowe Czary (cząstki czaru):	Zimní kouzlo (části kouzla):
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
 Zioła	Byliny
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Bylina změněná mocí Sunga Mahi. Nezbytná k přípravě elixírů severního větru. Elixíry připravuje bylinkář Huahn-So (Bokjung, Bakra, Jayang).
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Bylina změněná mocí Sunga Mahi. Nezbytná k přípravě elixírů země. Elixíry připravuje bylinkář Huahn-So (Bokjung, Bakra, Jayang).
@@ -8035,6 +8285,7 @@ Zmien poziom konia	Změnit úroveň koně
 Zmien range	Změnit hodnost
 Zmien skille	Změnit dovednosti
 Zmienia bonusy mitycznego Smoczego Kamienia w oknie Smoczej Alchemii (zakładka zmiany bonusów).	Změní bonusy mýtického Dračího kamene v okně Dračí alchymie (záložka změny bonusů).
+Zmienia imię aktywnego peta (dodatkowo 100.000 yang).	Změní jméno aktivního mazlíčka (navíc 100.000 yangů).
 Zmienia imię zwierzaka domowego (100.000 Yang).	Změní jméno domácího mazlíčka (100.000 Yangů).
 Zmienia z niewielkim prawdopodobieństwem 6. i 7. bonus. Przeciągnij na przedmiot: ma 12% szansy na zmianę 6. i 7. bonusu, pierwsze 5 bonusów pozostaje bez zmian. Przy niepowodzeniu przedmiot się zużywa, a bonusy zostają takie jak były.	S malou pravděpodobností změní 6. a 7. bonus. Přetáhni na předmět: má 12% šanci změnit 6. a 7. bonus, prvních 5 bonusů zůstane beze změny. Při nezdaru se předmět spotřebuje a bonusy zůstanou takové, jaké byly.
 Zmienic ceny wszystkich przedmiotow na: %s?	Změnit ceny všech předmětů na: %s?
@@ -8135,6 +8386,7 @@ Zrzutka yang	Sbírka yangů
 Zrób miejsce w ekwipunku.	Uvolni místo v inventáři.
 Zręczność	Obratnost
 Zsiadam po buffy	Sesedám kvůli buffům
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Sesednutí sundá pečeť jezdeckého zvířete do inventáře
 Zsiądź z konia, aby go rozwijać.	Sesedni z koně, abys ho mohl rozvíjet.
 Zung-Seon	Zung-Seon
 Zupa Grzybowa	Houbová polévka
@@ -8167,6 +8419,7 @@ Zwiększa Obronę	Zvyšuje obranu
 Zwiększa Obronę i pomaga wygrać.|Wzmacnia: Witalność (++), Siła (+).	Zvyšuje obranu a pomáhá vyhrát.|Posiluje: Vitalita (++), Síla (+).
 Zwiększa Szybkośc Ruchu	Zvyšuje rychlost pohybu
 Zwiększa Szybkość Ruchu o 30 na 30 minut. Efekt utrzymuje się po śmierci.	Zvyšuje rychlost pohybu o 30 na 30 minut. Účinek zůstává i po smrti.
+Zwiększa Twoją Szybkość Ataku o 10% na okres 30 minut. Niezdatna do handlu.	Zvyšuje tvou rychlost útoku o 10% na dobu 30 minut. S předmětem nelze obchodovat.
 Zwiększa efektywność mikstur regeneracyjnych.	Zvyšuje účinnost regeneračních lektvarů.
 Zwiększa ilość Punktów Energii o 20% przez 30 min.	Zvyšuje počet bodů energie o 20% na 30 min.
 Zwiększa ilość Punktów Życia o 20% na okres 30 minut.	Zvyšuje počet životů o 20% na dobu 30 minut.
@@ -8301,6 +8554,7 @@ Zwykły sklep	Běžný obchod
 Zwykły sklep | %s	Běžný obchod | %s
 Zwój Błyskawicy	Svitek blesku
 Zwój Imienia Buffi	Svitek jména Buffi
+Zwój Imienia Peta	Svitek jména mazlíčka
 Zwój Inkarnacji	Svitek inkarnace
 Zwój Klątwy	Svitek kletby
 Zwój Lodu	Svitek ledu
@@ -8368,7 +8622,11 @@ Złów ryby	Nalov ryby
 [NIE]	[NE]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[Soubory klienta] Nebo spusť hru přes MT2009-Patcher.exe - stáhne je sám z panelu serveru.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[Soubory klienta] Máš zastaralé soubory klienta - nové předměty nemusí fungovat a popisy nemusí odpovídat.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Soubory klienta] Soubory pack\\dbdata nejsou ze zipu - rozbaleno při spuštěné hře?
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[Soubory klienta] Stáhni aktuální soubory klienta v panelu: Editor databáze -> Použít -> Stáhnout aktuální soubory klienta (zip) a rozbal je do složky hry.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Soubory klienta] Tvoje soubory jsou z jiného zipu než současné změny serveru.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Soubory klienta] Ve složce hry chybí soubor dbdata_stamp.txt - rozbalil se zip jinam?
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Soubory klienta] Zavři hru a spusť ji přes MT2009-Yohara-Patcher.exe, nebo rozbal zip z panelu (při zavřené hře) přímo do složky s metin2client.exe.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[Hledání pokladů] Dosaženo nového kola!
 [Sklep]	[Obchod]
 [TAK]	[ANO]
@@ -8383,8 +8641,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Útočíš na nepřátele přímo.|Posiluje: Síla (++), Obratnost (+), Vitalita (+).
 autotarget: no Kolejny cel row in the game options	autotarget: v nastavení hry není řádek Další cíl
 bez bonusu	bez bonusu
+bez limitu czasu	bez časového omezení
 bije wszystko w pobliżu	bije vše v okolí
 bonusów 1-5 spoza warunków	bonusů 1-5 mimo podmínky
+brak	chybí
 brak bonusu	žádný bonus
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8416,6 +8676,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	každých (hodin)
 czas trwania wraca do 100%, bonusy i umiejętności	doba trvání se vrátí na 100%, bonusy a dovednosti
+czeka w miejscu	čeká na místě
 czekamy na kolejnego bossa	čekáme na dalšího bosse
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	dává až 4 bonusy - každý se v boji zapne sám, se šancí
 dni	dny
@@ -8444,6 +8705,7 @@ i zmień na GPU TNL.	a přepni na GPU TNL.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	požadované poškození. Opuštění mapy nebo odhlášení
 informacje o niej oraz przedmioty,	informace o ní a předměty,
 inna mapa	jiná mapa
+jest	máš
 jeśli wyprawa jest dostępna.	pokud je výprava dostupná.
 kodu Captcha. Proszę o jego poprawne	kódu Captcha. Zadej ho prosím správně,
 księga Twojej klasy i drogi. Stos liczy się cały.	kniha tvé třídy a cesty. Stoh se počítá celý.
@@ -8513,6 +8775,7 @@ rodzaj bez filtra	druh bez filtru
 rodzaj wyłączony	druh vypnut
 rozbijają kamień i wchodzą do wieży.	kámen rozbijí a vstoupí do věže.
 rozdanie kończy się bez punktów.	rozdání končí bez bodů.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	rozbal ho při zavřené hře přímo do složky s metin2client.exe (nahraď soubory).
 ryby i zapasowe narzędzia.	ryby a náhradní nástroje.
 ręcznie	ručně
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	server neodpovídá (chybí oprava autohunttest) - nespuštěno.
@@ -8567,6 +8830,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	zastaveno - spustil se běžný Auto lov.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	zbroje a kostýmy mezi sebou, vzhled zbraně se zbraní stejného druhu.
 zeruje Twoje obrażenia.	vynuluje tvé poškození.
+zmiany nie zostały spełnione.	nebyly splněny.
 zmieniła się cena albo ilość	změnila se cena nebo množství
 zostają, a zwierzak zachowuje 80% swojego wieku.	zůstanou a mazlíček si zachová 80% svého věku.
 zostanie zresetowany.	bude vynulováno.
@@ -8639,6 +8903,8 @@ zwykłe Auto Łowy zatrzymane.	běžný Auto lov zastaven.
 Łowca Snów	Lapač snů
 Łowienie i kopanie	Rybaření a těžba
 Łowienie ryb	Rybaření
+Łucznicy	Lučištníci
+Łucznicy: najpierw moby bijące z daleka	Lučištníci: nejdřív monstra útočící z dálky
 Łucznik	Lučištník
 Łucznik Gong	Lučištník Gong
 Łucznik P. Wieży	Lučištník Pek. věže
@@ -8689,6 +8955,9 @@ zwykłe Auto Łowy zatrzymane.	běžný Auto lov zastaven.
 Śnieżna Czapa Leoparda+	Sněžná leopardí čepice+
 Śnieżna Czapa Zajęcza	Sněžná zaječí čepice
 Śnieżna Czapa Zajęcza+	Sněžná zaječí čepice+
+Śnieżna Czar. Różdżka	Hůlka Sněhové vločky
+Śnieżna Kometa	Sněhová vločka Kometa
+Śnieżna kula	Sněhová koule
 Śnieżny Bambi	Sněžný Bambi
 Śnieżny Kwiat	Sněžný květ\r\n
 Śnieżny Leonidas	Sněžný Leonidas
@@ -8735,6 +9004,7 @@ zwykłe Auto Łowy zatrzymane.	běžný Auto lov zastaven.
 Święty Kowal Zestawu	Svatý kovář sad
 Święty Miecz Bogów+	Svatý meč bohů+
 Święty Mikołaj	Svatý Mikuláš
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Svatý Mikuláš v hlavních městech dává Kouzlo Sněhové vločky (od úrovně 60). S kouzlem padají z příšer Sněhové koule a Sněhulákovy větvičky - vyměň je za Hůlku Sněhové vločky, která mění příšery ve Sněhuláky. Poražený Sněhulák zanechá Strongbox Sněhové vločky.
 Święty Odłamek	Svatý úlomek
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	Svatý květ ze zahrady Dračího boha. Slouží k vylepšování výbavy.
 Śś	Śś
@@ -8779,138 +9049,3 @@ zwykłe Auto Łowy zatrzymane.	běžný Auto lov zastaven.
 Żądza Krwi +%.0f	Touha po krvi +%.0f
 Żż	Żż
 żadne	žádné
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Zkušenosti lze cechu věnovat jen do úrovně 119 včetně (od úrovně 120 ne).
-Najemnicy	Žoldnéři
-Koloseum	Koloseum
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	Skrýt Buffi (vlastní i cizí; buffy dál fungují)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Tvůj klient je zastaralý (klient %s, server vyžaduje %s) - spusť patcher Yohary.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Tvůj klient je pro tuto verzi serveru příliš nový (klient %s, server %s) - aktualizuj server (launcher/VPS).
-Poz. / CL	Úr. / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Tvé místo: %d   (Úroveň šampiona: %d, zkuš.: %s)
-Łucznicy	Lučištníci
-Łucznicy: najpierw moby bijące z daleka	Lučištníci: nejdřív monstra útočící z dálky
-Echo Siły	Ozvěna síly
-Echo Umiejętności	Ozvěna dovednosti
-Wzmocnienie Echa	Posílení ozvěny
-Przebudzenie Echa	Probuzení ozvěny
-Echa Mocy	Ozvěny moci
-Czas gry	Herní čas
-Włączone - Buffi rzuca to wzmocnienie.	Zapnuto - Buffi sesílá toto posílení.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Vypnuto - Buffi nebude sesílat toto posílení.
-Kliknij, aby włączyć lub wyłączyć.	Kliknutím zapneš nebo vypneš.
-YOHARA+ i misje	YOHARA+ a mise
-Do EQ	Do inv.
-W slocie	Zůstane
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Sesednutí sundá pečeť jezdeckého zvířete do inventáře
-Księga Lidera+	Kniha náčelníka+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Dokud má vůdce skupiny tuto knihu nasazenou, získává skupina o 100% více zkušenostních bodů. (Nelze předat!)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); cz machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	Událost Sněhové vločky
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Směnit za 1x Hůlka Sněhové vločky
-Wymiany możesz dokonać 3x podczas eventu.	Během události můžeš směnit 3x.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Během 24 hodin můžeš směnit 5x. Zbývající čas do resetu:
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Během 24 hodin můžeš směnit 5x. Zbývající čas do resetu: -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Nasbírej 12 Sněhových koulí a 12 Sněhulákových větviček a vyměň je za Hůlku Sněhové vločky.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Lze získat za 15 Hůlek Sněhové vločky.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Sněhové koule můžeš získat zabíjením příšer, pokud je aktivní Kouzlo Sněhové vločky.
-Śnieżna kula	Sněhová koule
-Gałązka bałwana	Sněhulákova větvička
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Sněhulákovy větvičky můžeš získat zabíjením příšer, pokud je aktivní Kouzlo Sněhové vločky.
-Otrzymujesz 1 śnieżkę.	Získal jsi 1 Sněhovou kouli.
-Otrzymujesz 1 gałązkę bałwana.	Získal jsi 1 Sněhulákovu větvičku.
-Spróbuj ponownie za %d min.	Prosím, zkus to znovu za %d minut.
-Event Płatków Śniegu dobiegł końca.	Událost Sněhové vločky skončila.
-Rozpoczął się Event Płatków Śniegu.	Událost Sněhové vločky byla zahájena!
-Nie możesz już tego zrobić, ponieważ event skończył się.	Událost je u konce. Toto již nemůžeš dělat.
-Nie możesz już tego wymienić.	Více již vyměnit nemůžeš.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Ještě potřebuješ 15 Hůlek Sněhové vločky.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Směna není možná. Znovu můžeš měnit za:
-Masz za mało śnieżek lub gałązek bałwana.	Nemáš dostatek Sněhových koulí nebo Sněhulákových větviček.
-Wziąć udział mogą tylko postaci od poziomu 60.	Účastnit se mohou jen postavy od úrovně 60.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Událost Sněhové vločky: Získáváš Kouzlo Sněhové vločky
-Nie możesz posiadać jeszcze większej liczby śnieżek.	Více Sněhových koulí již nemůžeš vlastnit.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Více Sněhulákových větviček již nemůžeš vlastnit.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Požadavky na proměnu (bludiště, mapa události, chybná úroveň příšery, žádné příšery v okolí)
-zmiany nie zostały spełnione.	nebyly splněny.
-Czar Płatków Śniegu	Kouzlo Sněhové vločky
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Sněhové koule a Sněhulákovy větvičky získáš zabíjením příšer.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Událost Sněhové vločky: okno události přijde s aktualizací klienta. Směny provedeš u Svatého Mikuláše v hlavním městě.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Získáváš Hůlku Sněhové vločky.
-Otrzymujesz Śnieżnego Bambi.	Získáváš Sněhovou vločku Bambi.
-Otrzymujesz Śnieżną Kometę.	Získáváš Sněhovou vločku Kometu.
-bez limitu czasu	bez časového omezení
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Kouzlo Sněhové vločky;Sněhové koule a Sněhulákovy větvičky získáš zabíjením příšer.;Zkušenosti +30%, šance na předměty +5%, silný proti příšerám +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Svatý Mikuláš v hlavních městech dává Kouzlo Sněhové vločky (od úrovně 60). S kouzlem padají z příšer Sněhové koule a Sněhulákovy větvičky - vyměň je za Hůlku Sněhové vločky, která mění příšery ve Sněhuláky. Poražený Sněhulák zanechá Strongbox Sněhové vločky.
-Śnieżna Czar. Różdżka	Hůlka Sněhové vločky
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Použij to pro přeměnu příšer v okolí z tvého rozsahu úrovní na Sněhuláky (až 8 příšer). Bossy a kameny Metin nelze přeměnit a v bludištích hůlka nefunguje. Čas obnovení: 30 minut. Upozornění! Hůlka se při použití spotřebuje, i když v okolí nejsou žádné příšery vhodné pro proměnu! Událost Sněhové vločky.
-Skrzynia Płatków Śniegu	Strongbox Sněhové vločky
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Tuto truhlu upustil Sněhulák a obsahuje různé odměny. S předmětem nelze obchodovat. Událost Sněhové vločky.
-Śnieżna Kometa	Sněhová vločka Kometa
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; cz machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	Stupeň 2.
-Stopień 3.	Stupeň 3.
-Stopień 4.	Stupeň 4.
-Kamień Metin	Kámen Metin
-Zimowe Czary	Zimní kouzlo
-Zimowe Czary (cząstki czaru):	Zimní kouzlo (části kouzla):
-jest	máš
-brak	chybí
-Otrzymano	Obdrženo
-Nie otrzymano	Neobdrženo
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Kouzlo Sněhové vločky;Sněhové koule a Sněhulákovy větvičky získáš zabíjením příšer.;Zkušenosti +30%, šance na předměty +5%, silný proti příšerám +3%;S úrovní Šampiona: +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Zkušenosti +30%, šance na předměty +5%, silný proti příšerám +3%
-Z poziomem Czempiona: +50%, +10%, +5%	S úrovní Šampiona: +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Sada Sněhové vločky (Kometa a Bambi);Zkušenosti +50%, silný proti Metinům +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	Sada Sněhové vločky (Kometa a Bambi)
-Doświadczenie +50%, silny przeciwko Metinom +3%	Zkušenosti +50%, silný proti Metinům +3%
-Stopień 2.: Otrzymano	Stupeň 2.: Obdrženo
-Stopień 2.: Nie otrzymano	Stupeň 2.: Neobdrženo
-Stopień 3.: Otrzymano	Stupeň 3.: Obdrženo
-Stopień 3.: Nie otrzymano	Stupeň 3.: Neobdrženo
-Stopień 4.: Otrzymano	Stupeň 4.: Obdrženo
-Stopień 4.: Nie otrzymano	Stupeň 4.: Neobdrženo
-Kamień Metin: Otrzymano	Kámen Metin: Obdrženo
-Kamień Metin: Nie otrzymano	Kámen Metin: Neobdrženo
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Neobdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin chybí
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin máš
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. chybí, Kámen Metin máš
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin máš
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Neobdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. chybí, Kámen Metin máš
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin máš
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Neobdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. chybí, Stupeň 4. máš, Kámen Metin máš
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Neobdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Stupeň 2. chybí, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin máš
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Zimní kouzlo;Stupeň 2.: Obdrženo;Stupeň 3.: Obdrženo;Stupeň 4.: Obdrženo;Kámen Metin: Obdrženo;Získej všechny čtyři a obdržíš Kouzlo Sněhové vločky.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Stupeň 2. máš, Stupeň 3. máš, Stupeň 4. máš, Kámen Metin máš
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Ve složce hry chybí soubor dbdata_stamp.txt - rozbalil se zip jinam?
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Soubory pack\\dbdata nejsou ze zipu - rozbaleno při spuštěné hře?
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	Tvoje soubory jsou z jiného zipu než současné změny serveru.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Zavři hru a spusť ji přes MT2009-Yohara-Patcher.exe - stáhne soubory sám.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Nebo v panelu: Editor databáze -> Použít -> Stáhnout aktuální soubory klienta (zip),
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	rozbal ho při zavřené hře přímo do složky s metin2client.exe (nahraď soubory).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Soubory klienta] Zavři hru a spusť ji přes MT2009-Yohara-Patcher.exe, nebo rozbal zip z panelu (při zavřené hře) přímo do složky s metin2client.exe.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Soubory klienta] Ve složce hry chybí soubor dbdata_stamp.txt - rozbalil se zip jinam?
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Soubory klienta] Soubory pack\\dbdata nejsou ze zipu - rozbaleno při spuštěné hře?
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Soubory klienta] Tvoje soubory jsou z jiného zipu než současné změny serveru.

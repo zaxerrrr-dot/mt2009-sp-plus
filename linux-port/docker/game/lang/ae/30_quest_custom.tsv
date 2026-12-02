@@ -29,6 +29,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(مرّر المؤشر على العتاد). إن فشلت العملية تضيع المواد.
 (PB) od każdego z was.	(ا.ح) من كل واحد منكم.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(ا.ح). عد عندما تُنجز المهمة.
+(poziom trudnosci swiata).	(مستوى صعوبة العالم).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(انقر بالزر الأيمن على الأثر) وأضف له مكافآت بالأرواح.
 (SZC) od każdego z was.	(ف.ز) من كل واحد منكم.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(ف.ز). عد عندما تُنجز المهمة.
@@ -38,6 +39,9 @@
 +120 Obrony	+120 دفاع
 +140 Obrony	+140 دفاع
 +5% albo +10%. Każda maska jest inna. 	+5% أو +10%. كل قناع مختلف. 
++5% p. Bossom, +5% p. Metinom.	+5% ضد الزعماء، +5% ضد أحجار ماتين.
++5% p. Metinom - na stałe.	+5% ضد أحجار ماتين - بشكل دائم.
++5% Silny p. Potworom, +5% p. Bossom,	+5% قوي ضد الوحوش، +5% ضد الزعماء،
 +51 Wartości Ataku	+51 قيمة الهجوم
 +60 Wartości Ataku	+60 قيمة الهجوم
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- حذاء الخفة +5..+9 - سأصنع منه حذاء المحيط.
@@ -58,7 +62,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 يشم ظلامي، وللسلاح 5 سنادين رياح الشمال
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 سنادين، 5 مخططات أسلحة، 5 كاشطات،
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 يانغ أو خبرة،
+12 + 12 na Różdżkę 	12 + 12 مقابل عصا 
 120 i Championem 4, 600 pkt rankingu gildii	120 ومستوى البطل 4، 600 نقطة من ترتيب الرابطة
+15 Różdżek na Bambi 	15 عصا مقابل بامبي 
+15 Różdżek na Kometę 	15 عصا مقابل كوميت 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	قطعتان: +500 ن.ح، +1% قوة ضد الوحوش؛ 3 قطع: +1500 ن.ح، +5% قوة ضد الوحوش
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	قطعتان: +500 ن.ح، +3% سرعة الحركة؛ 3 قطع: +1500 ن.ح، +7% سرعة الحركة
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	قطعتان: +500 ن.ح، +5% خبرة؛ 3 قطع: +1500 ن.ح، +15% خبرة
@@ -71,13 +78,20 @@
 300 - 399 punktow - srebrna	300 - 399 نقطة - فضية
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	المركز 4 - 10: 1x كأس يوتنوري الذهبي
 400 punktow i wiecej - zlota	400 نقطة فأكثر - ذهبية
+5 Skarpetek 	5 جوارب 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 فولاذ، حجر الإحياء و2 500 000 يانغ.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 يانغ، خبرة أو
+50% more drops, and you drop items when you die, as the	نسبة إسقاط أكثر بـ 50%، وتسقط عتادك عند موتك، كما
 550 punktów i więcej	550 نقطة فأكثر
+6 Grzańców 	6 شراب خولنجان 
 6. i 7. bonus (Seon-Hae)	المكافأة السادسة والسابعة (سيون-هاي)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	مستوى العتاد 75 وتطوير +7 على الأقل.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 أو 16000 نقطة - حسب نوعها.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[الرابطة] تم دفع %d يانغ من خزانة الرابطة، و%d يانغ من حقيبتك.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Risk] مخاطرة عالية: +50% خبرة، +50% إسقاط. قد يقتلك الآخرون في المخاطرة العالية في أي مكان، حتى في مملكتك، وتسقط عتادك عندما يفعلون. لا يستطيع لاعبو وضع بلا مخاطرة قتالك، ولا تستطيع قتالهم.
+[Risk] No Risk: the ordinary rules apply.	[Risk] بلا مخاطرة: تسري القواعد المعتادة.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Risk] أنت في المخاطرة العالية: +50% خبرة، +50% إسقاط، ويمكن لأي شخص قتلك. أي حارس أو حارس مدينة يستطيع تغيير ذلك.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	وستحصل على سحر ندفة الثلج. هو هو هو! 
 a kto polegnie, wraca do portu.	ومن يسقط يعود إلى الميناء.
 a nie każdy nadaje się do badań.	وليس كل أحد يصلح للأبحاث.
 a obecne bonusy celu zostana nadpisane.	وستُستبدل مكافآت الهدف الحالية.
@@ -99,6 +113,7 @@ albo trzy kolejne liczby daja punkty - seria	أو ثلاثة أرقام متتا
 albo u Statuy Wojownika (z odłamków I).	أو عند تمثال المحارب (من الشظايا I).
 Alchemia to nieobliczalna nauka i każdy kolejny	الكيمياء علم لا يمكن التنبؤ به وكل
 Alchemik w Dongan potrzebuje pomocy.	يحتاج الكيميائي في دونغان إلى المساعدة.
+and it shows. Any Guardian or City Guard will take	وهذا ظاهر عليك. أي حارس أو حارس مدينة سيسحب
 Appaloosa bedzie z toba o 7 dni dluzej.	ستبقى أبالوزا معك 7 أيام أطول.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	حقيبة إسعاف! أُعجب بشجاعتك - كيف نجحت
 Apteczka! W ostatniej chwili - dziękuję.	حقيبة إسعاف! في اللحظة الأخيرة - شكراً.
@@ -130,10 +145,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	بالاثور، التنين ا�
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	تم هزيمة بارونة العناكب في %d:%02d! اكتملت الزنزانة.
 Baronówny zagnieździły się między regałami i nikt	عششت البارونات بين الرفوف ولا أحد
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	الصباغ والألواح حسب الدرع المختار، 10 000 000 يانغ
+bałwan zostawia Skrzynię Płatków Śniegu.	يترك صندوق ندفة الثلج.
 Beran-Setaou (PB) został pokonany!	تم هزيمة بيران-سيتاو (ا.ح)!
 Beran-Setaou (SZC) został pokonany!	تم هزيمة بيران-سيتاو (ف.ز)!
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	بيران-سيتاو ميت. قريباً ستعودون جميعاً
 Beran-Setaou został pokonany!	تم هزيمة بيران-سيتاو!
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	بيران-سيتاو: تحصل على حراشف التنين ومخلب التنين.
 BETA: czas skrocony do 10s	تجريبي: تم تقصير الوقت إلى 10 ثوانٍ
 BETA: DT jest dostepne od 2 etapu.	تجريبي: DT متاح من المرحلة 2.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	بدون تذكرة أتلانتس لن تصمد في الأعماق. اشترها من ساحر أتلانتس.
@@ -219,6 +236,7 @@ Błyskawicy	البرق
 błyskawicę, lód, wiatr, ziemię albo mrok.	البرق أو الجليد أو الرياح أو الأرض أو الظلام.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	لامعة - 10x حجر فوضى عادي و5 000 000 يانغ،
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	الخطأ من طبيعة البشر - اختر بحكمة.
+cannot touch them. In exchange, 50% more experience and	لا يستطيعون المساس بهم. وفي المقابل، خبرة أكثر بـ 50% و
 całą drużynę stojącą obok.	الفريق كله الواقف بجانبك.
 Cel (otrzyma bonusy zrodla):	الهدف (سيحصل على مكافآت المصدر):
 Chaegirab ciągle jeszcze zajęty jest swoimi	لا يزال تشيغيراب مشغولاً بـ
@@ -226,12 +244,15 @@ Chaegirab w Dongan potrzebuje pomocy.	تشيغيراب في دونغان يحت�
 Chaos w Zaklętym Lesie	الفوضى في الغابة المسحورة
 Chcesz opuścić Kryptę Balathora?	هل تريد مغادرة سرداب بالاثور؟
 Chcesz teraz wymienić Kartę Maski Dyni	هل تريد الآن استبدال بطاقة أقنعة الهالوين
+Chcę Czar Płatków Śniegu 	أريد سحر ندفة الثلج 
 Chcę zabić tego smoka!	أريد قتل هذا التنين!
+cheat?	تغش؟
 choć jeden, żaden cios go nie zrani.	ولو واحداً، فلن تجرحه أي ضربة.
 Cialo (Body)	الجسد (Body)
 ciebie ekwipunek Smoka Mroku.	عتاد تنين الظلام لك.
 cię wieczne potępienie.	لعنة أبدية.
 Co mam zrobic?	ماذا يجب أن أفعل؟
+Co mi przynosisz? 	ماذا أحضرت لي؟ 
 co najmniej jednego towarzysza z grupy.	رفيق واحد على الأقل من المجموعة.
 Co się dzieje?! Morze się wzburzyło... Czyżby	ما الذي يحدث؟! البحر هائج... هل
 Codzienna misja Świat Iluzji: Nemere pokonany.	المهمة اليومية عالم الأوهام: تم هزيمة نمير.
@@ -239,11 +260,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	المهمة اليومية ع�
 Codzienna misja: Świat Iluzji	المهمة اليومية: عالم الأوهام
 Cor Draconis (zwyczajne, szlachetne), perły,	كور دراكونيس (عادي، نبيل)، لآلئ،
 Cos poszlo nie tak.	حدث خطأ ما.
+cruellest do.	أقسى الناس.
+Czar Płatków Śniegu. 	سحر ندفة الثلج. 
 Czarna Magia	السحر الأسود
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	الوقت - من 10 إلى 60 دقيقة. غبار الأفعى يضيف دقيقة.
 Czas minął - Alastor wypędza was z Głębi.	انتهى الوقت - آلاستور يطردكم من الأعماق.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	انتهى الوقت! سونغ ماهي يطردك من البرج.
 Czas minął. Możesz spróbować jeszcze raz.	انتهى الوقت. يمكنك المحاولة مرة أخرى.
+Czas minął. Wróć do Stajennego.	انتهى الوقت. عد إلى صبي الإسطبل.
 Czas oczekiwania został skrócony.	تم تقصير وقت الانتظار.
 Czas odbioru nagrod juz minal.	انتهى وقت استلام الجوائز.
 czeka Morkhot, władca głębin.	يتربص مورخوت، سيد الأعماق.
@@ -280,6 +304,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	هل أنتم مستعدون �
 Czy jesteście gotowi stanąć przed Nemere (SZC),	هل أنتم مستعدون للوقوف أمام نمير (ف.ز)،
 Czy na pewno chcesz zregenerować wszystkie portale?	هل أنت متأكد أنك تريد تجديد كل البوابات؟
 Czy na pewno chcesz zregenerować?	هل أنت متأكد أنك تريد التجديد؟
+Czy przyniosles ze soba odpowiednie przedmioty,	هل أحضرت معك العتاد المطلوب،
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	هل تتذكر كهوف الغنيز
 Czy znasz legendę o Świątyni Zodiaku?	هل تعرف أسطورة معبد زودياك؟
 czyste egzemplarze.	نسخ نقية.
@@ -347,10 +372,13 @@ Dopalacz: Wir Miecza	دفعة: دوامة السيف
 Dopalacz: Zasadzka	دفعة: الكمين
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	ستتعلم الدفعة عندما تطوّر أي صدّ إلى المستوى P.
 dopiero początek. Teraz potrzebuję Klejnotów	مجرد بداية. الآن أحتاج إلى جواهر
+Dopóki działa czar, pokonane potwory dają 	طالما السحر نشط، تعطي الوحوش المهزومة 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	ما دام واحد منهم قائماً، لا يمكن جرح التنين.
 Doskonały okaz! Dziękuję.	عينة ممتازة! شكراً.
 dostajesz jeden taki Łup za każdą postawioną talię.	تحصل على غنيمة واحدة كهذه عن كل رزمة أوراق توضع.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	ستحصل على دوبلون واحد، وعندما نجد الصحيح
+dostaniesz magiczną nagrodę. 	وستحصل على مكافأة سحرية. 
+dostaniesz nagrodę. Wesołych Świąt! 	وستحصل على مكافأة. عيد ميلاد مجيد! 
 dostaniesz ode mnie maski! He he! 	ستحصل مني على الأقنعة! هي هي! 
 Dostarcz apteczkę Zwiadowcy	سلّم حقيبة إسعاف الكشاف
 doszedł na szczyt i obronił statek przed Hydrą.	بلغ القمة وحمى السفينة من هيدرا.
@@ -391,6 +419,8 @@ Dziekuje! Oto twoje szkatulki.	شكراً! هذه صناديقك الصغيرة.
 Dziekuje, ze mnie tu odprowadziles.	شكراً لأنك رافقتني إلى هنا.
 Dziesieciu graczy z najwieksza suma punktow	عشرة لاعبين بأكبر مجموع نقاط
 Dziesięciu graczy z najwyższym łącznym wynikiem	عشرة لاعبين بأعلى نتيجة إجمالية
+Dzisiaj już dostałeś ode mnie Grzaniec.	لقد حصلت مني اليوم على شراب خولنجان.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	لقد استبدلت اليوم 5 عصي بالفعل. عد لاحقاً. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	بفضل قوتي ستدخل زنازين البعث.
 Dzięki temu skróci się czas oczekiwania. Wybierz	بذلك سيقصر وقت الانتظار. اختر
 Dzięki tobie moje badania są ukończone.	بفضلك اكتملت أبحاثي.
@@ -418,6 +448,7 @@ En-Tai, bo zachowują się co najmniej dziwnie.	الإنتاي، لأنهم يت
 Encyklopedia otwarta: 25 instrukcji umiejetnosci jest w ekwipunku.	الموسوعة مفتوحة: 25 تعليمات مهارة في حقيبتك.
 Encyklopedia: potrzebujesz %d wolnych miejsc w ekwipunku.	الموسوعة: تحتاج إلى %d أماكن فارغة في الحقيبة.
 energii przy pasku zadań pokaże, ile ci zostało.	الطاقة عند شريط المهام ستُظهر كم بقي لك.
+Erebu	إريبو
 Erebu (PB): Bagjanamu (PB) strzeże drogi do Jotuna Thryma!	إريبو (ا.ح): باغجانمو (ا.ح) يحرس الطريق إلى جاتون تيرم!
 Erebu (SZC): Bagjanamu (SZC) strzeże drogi do Jotuna Thryma!	إريبو (ف.ز): باغجانمو (ف.ز) يحرس الطريق إلى جاتون تيرم!
 Erebu jest dziś zamknięte. Wróć później.	إريبو مغلق اليوم. عد لاحقاً.
@@ -435,6 +466,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	ا
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	المرحلة 2: دمّر حجر الماتين الصحيح! لديك فرصة واحدة.
 Etap ukończony - przejdź przez portal	اكتملت المرحلة - اعبر البوابة
 Event jeszcze trwa - nagrody za ranking	الحدث لا يزال مستمراً - جوائز الترتيب
+Event Płatków Śniegu - co to jest? 	احتفالية ندفة الثلج - ما هي؟ 
+Event się skończył, ale wymiany są jeszcze	انتهت الاحتفالية، لكن التبادلات لا تزال
+Event się skończył. 	انتهت الاحتفالية. 
+Event teraz nie trwa. 	الاحتفالية غير جارية الآن. 
+Event właśnie trwa. Wesołych Świąt! 	الاحتفالية جارية الآن. عيد ميلاد مجيد! 
 eventu odbiera tu po jego końcu (przez 7 dni):	الحدث يُستلم هنا بعد انتهائه (لمدة 7 أيام):
 Ewolucja zawsze się udaje i daje +1 poziom,	التطور ينجح دائماً ويمنح +1 مستوى،
 Fabuła	القصة
@@ -445,6 +481,7 @@ Gardziel Am-heha	مضيق آم-هيه
 Gaya biorę sam z twojego licznika Gaya.	آخذ الغايا بنفسي من عدّاد الغايا لديك.
 Gaya biorę z twojego licznika Gaya.	آخذ الغايا من عدّاد الغايا لديك.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	آخذ الغايا من عدّاد الغايا لديك. انقر على الوصفة،
+gałązek dostaniesz Śnieżną Czarodziejską 	غصن ثلج تحصل على عصا 
 gdy się nie uda, hełm i materiały przepadają.	إن فشلت العملية تضيع الخوذة والمواد.
 gdy skończę.	عندما أنتهي.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	عندما تبحر السفينة لن يكون هناك رجوع - هيدرا
@@ -492,6 +529,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	كهف المنفي
 Grota Wygnańców 2 (zablokowane)	كهف المنفيين 2 (مقفل)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	كهف المنفيين 2 متاح فقط من كهف المنفيين.
 Grrr, to nie jest kryształ Metin, lecz kawałek	غررر، هذه ليست بلورة ماتين، بل قطعة
+Grzaniec dostaną postaci od %d poziomu.	تحصل الشخصيات من المستوى %d على شراب خولنجان.
+Grzańce daję ci sam raz na 24 godziny, a	أعطيك شراب خولنجان بنفسي مرة كل 24 ساعة،
 Głębie (silny)	الأعماق (قوي)
 Głębie (słaby)	الأعماق (ضعيف)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	الأعماق لن تستقبلكم الآن. حاول بعد قليل.
@@ -508,8 +547,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	مهلاً! أعرف أنهم حو
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	هي، أنت! نعم، أنت! تبدو كمن يعرف
 hełm 120. poziomu dla każdej klasy. Połóż materiały	خوذة المستوى 120 لكل فئة. ضع المواد
 Hełmy na 100 poziom	خوذ للمستوى 100
+High Risk	مخاطرة عالية
+High Risk: others who chose it may kill you, anywhere,	مخاطرة عالية: قد يقتلك الآخرون ممن اختاروها، في أي مكان،
 Hmm... Nie mam maski, która pasowałaby	همم... ليس لدي قناع يناسب
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	هممم، هذه السرخسية تالفة للأسف. لا
+Ho ho ho! W czasie Eventu Płatków Śniegu	هو هو هو! خلال احتفالية ندفة الثلج
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	هو هو هو، لقد جمعت ما يكفي من الجوارب. همم،
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	الهواتشا ليست جاهزة بعد (تلزم سهام نارية).
 Hydra pokonana! Statek może teraz dopłynąć do	تم هزيمة هيدرا! يمكن للسفينة الآن الوصول إلى
 i 400 000 Yang. Szansa zależy od plusa butów:	و400 000 يانغ. الفرصة تعتمد على زيادة الحذاء:
@@ -523,6 +566,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	والمواد - سترى �
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	وقد يعمل بشكل خاطئ. يشغّله صاحب
 i Podziemnych Lodowych Golemów w Grocie.	وتماثيل الجليد الجوفية في الكهف.
 i Starożytna Dżungla (wiatr). Odporność	والأدغال القديمة (الرياح). المقاومة
+i stały bonus konia: +5% Silny p. Potworom,	ومكافأة دائمة للحصان: +5% قوي ضد الوحوش،
 i te dodane. Im wyższy poziom szaty, tym większa	وتلك المضافة. كلما ارتفع مستوى الرداء زاد
 i wrócić do Portu Nowego Kontynentu?	والعودة إلى ميناء القارة الجديدة؟
 i Zaczarowanego Lasu (wiatr) oraz lochy:	والغابة المسحورة (الرياح) وكذلك الزنازين:
@@ -544,7 +588,9 @@ innym... Czegoś takiego na pewno jeszcze nie	آخرين... شيئاً كهذا 
 Inteligencja %d.	الذكاء %d.
 Inteligencja - trucizna, ogień i krwawienie	الذكاء - السم والنار والنزيف
 Inteligencja Sung Ma	ذكاء سونغ ماهي
+it back.	ذلك منك.
 ja wyrzucasz. Trzy karty o tej samej liczbie	ترميها. ثلاث أوراق بالرقم نفسه
+Jack Pumpkin:	مهووس القرع:
 Jak grac w Okey?	كيف تلعب Okey؟
 Jak ma sie nazywac?	ماذا سيكون اسمه؟
 Jak ma walczyc?	كيف سيقاتل؟
@@ -616,6 +662,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	إن كانت الحمل
 Jotun Thrym (PB) przybył do Erebu!	وصل جاتون تيرم (ا.ح) إلى إريبو!
 Jotun Thrym (SZC) przybył do Erebu!	وصل جاتون تيرم (ف.ز) إلى إريبو!
 Jotun Thrym przybył do Erebu!	وصل جاتون تيرم إلى إريبو!
+Juki: odblokowano kolejny rząd.	جوكي: تم فتح صف آخر.
 Juz mam to blogoslawienstwo.	لدي هذه البركة بالفعل.
 ją pokonali.	هزموها.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	الأحجار سأصنع تعويذة غامضة. في نافذة الصنع
@@ -637,6 +684,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	حجر م�
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	حجر ماتين من يوهارا يتطلب المستوى الأول للبطل.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	حجر الإحياء و2 500 000 يانغ. الحجر يحدد
 Kamień użyty na złej steli się rozpadnie.	الحجر المستخدم على النصب الخطأ سيتفتت.
+Karta Wedkarska	بطاقة الصيد
+Karte Wedkarska sprzedaje od 30 poziomu.	يبيع بطاقة الصيد من المستوى 30.
 karty Okey. 24 karty tworza zestaw kart.	أوراق Okey. 24 ورقة تشكل مجموعة أوراق.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	سراديب الشيطان: ستخرج من الزنزانة بعد ثانية واحدة.
 Każda klasa i droga ma swój dopalacz - twój to:	لكل فئة ولكل طريق دفعتها - دفعتك هي:
@@ -645,6 +694,7 @@ Każde pełne 10% Siły daje też +1% do	كل 10% كاملة من القوة ت�
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	كل يوم يُفتح دائماً معبدان[ENTER]مختلفان.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	على كل واحد أن يكون بالمستوى %d، والبطل 4، وفي الرابطة منذ 24 ساعة. لا يستوفي الشروط:
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	يمكن لكل محارب اختيار جائزته من صندوق التنين الذهبي - أمامكم دقيقة.
+kieszenie na mikstury - im wyżej go	جيوب للجرعات - كلما حسّنته
 Klejnoty dla Seona-Pyeonga	جواهر لسيون-بيونغ
 Klejnoty Zawiści wypadają z Podziemnych Lod.	تسقط جواهر الخبث من تماثيل الجليد الجوفية.
 Klejnoty Zawiści zdradziły mi wiele, ale to	جواهر الخبث كشفت لي الكثير، لكن هذا
@@ -762,6 +812,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	وكر التنين: الم
 Leże Smoka: przejście się otwiera...	وكر التنين: الممر يُفتح...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	في معارك عديدة. اعثر على سيد الإنتاي (ف.ز) و
 Liczy się łączna liczba punktów ze wszystkich gier	يُحتسب مجموع النقاط من كل الألعاب
+Limit odnowi się za %d godz. %d min.	سيُعاد تعيين الحد بعد %d ساعة %d دقيقة.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	الزنزانة لن تستقبلكم الآن. حاول بعد قليل.
 Loch Pająków 1 (Kuahklo Dong)	زنزانة العناكب 1 (كواهكلو دونغ)
 Lochy Przebudzenia	زنازين البعث
@@ -800,8 +851,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	معك دواء. أوصله إل
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	معك دواء. أوصله إلى: بائع الأسلحة (دونغان).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	معك دواء. أوصله إلى: بائع الدروع (دونغان).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	معك دواء. أوصله إلى: أوريل (دونغان).
+Masz za mało miejsca w ekwipunku. 	لا يوجد مكان كافٍ في قائمة الجرد. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	نقاط رتبتك قليلة جداً - ستنخفض الرتبة إلى ما دون الصفر.
 Masz za mało Yang.	ليس لديك يانغ كافٍ.
+Masz za mało śnieżek lub gałązek bałwana. 	ليس لديك ما يكفي من كرات الثلج أو أغصان الثلج. 
 Masz za niski poziom.	مستواك منخفض جداً.
 materialy, Yang i szanse (najedz na przedmiot).	المواد واليانغ والفرص (مرّر المؤشر على العتاد).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	المواد واليانغ والفرص - في النافذة (مرّر المؤشر على العتاد).
@@ -868,6 +921,7 @@ mozesz wybrac od razu.	يمكنك الاختيار فوراً.
 Mozesz zabrac w droge stalego towarzysza: postac,	يمكنك أن تأخذ معك في الطريق رفيقاً دائماً: شخصية،
 Może później	ربما لاحقاً
 może się nie udać.	قد لا ينجح الأمر.
+możesz ode mnie dostać Czar Płatków Śniegu.	يمكنك الحصول مني على سحر ندفة الثلج.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	يمكنك الدخول وحدك أو مع فريق؛ الرفاق الآليون في الفريق يدخلون دون تذكرة.
 możesz znaleźć Kartę Maski Dyni. 	قد تجد بطاقة أقنعة الهالوين. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	يمكن امتلاك صدّ واحد فقط. لفيفة تحويل التدريب
@@ -884,6 +938,7 @@ mu apteczkę.	منه حقيبة الإسعاف.
 musi najpierw osiągnąć stopień G1 (księgami).	عليه أولاً بلوغ الدرجة G1 (بالكتب).
 Musisz dalej szukać.	عليك مواصلة البحث.
 Musisz jeszcze trochę potrenować! Wróć, gdy	عليك أن تتدرب قليلاً بعد! عد عندما
+Musisz mieć %d poziom, aby otrzymać 	يجب أن تكون في المستوى %d لتحصل على 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	يجب أن تحمّل 12 كرة حياة على الأقل[ENTER]لتدخل.
 Mój przyjaciel Chaegirab bada teraz nowy	صديقي تشيغيراب يدرس الآن
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	يقال إن التنين الحديدي شيّد المعبد[ENTER]بنفَس ناري واحد تكريماً للحراس الاثني عشر[ENTER]لزودياك. الشجعان الذين يعودون من غرف الحراس[ENTER]المقدسة ينتظرهم المجد والشرف[ENTER]وثروات لا تُحصى.
@@ -903,6 +958,7 @@ Na nagrodę jest jeszcze za wcześnie.	لا يزال الوقت مبكراً ل�
 na niej już żadnych zarodników. Przynieś mi inną.	لا توجد عليها أي بذور بعد. أحضر لي واحدة أخرى.
 na nowym kontynencie.	في القارة الجديدة.
 Na pewno poddać wyprawę?	هل أنت متأكد من التخلي عن الحملة؟
+na pewno te właściwe! Wesołych Świąt! 	هي الجوارب الصحيحة! عيد ميلاد مجيد! 
 Na pewno? Towarzysz odejdzie, a jego postac	متأكد؟ سيرحل الرفيق وشخصيته
 Na pokład!	إلى السطح!
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	عند المستوى 10 و20 و30 و40 و50 و60 و70 - دائماً
@@ -937,6 +993,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	الجائزة: 5 825 000 خبرة �
 Nagroda: 7 766 000 PD i 10 Wód Young.	الجائزة: 7 766 000 خبرة و10 مياه يونغ.
 Nagroda: 7 766 000 PD.	الجائزة: 7 766 000 خبرة.
 Nagroda: 776 600 PD.	الجائزة: 776 600 خبرة.
+Nagroda: Czarny Rumak (30 poziom)	المكافأة: الحصان الأسود (المستوى 30)
 Nagroda: Książka Przebudzenia. Misję można	الجائزة: كتاب الإحياء. يمكن إنجاز المهمة
 Nagrody dla najlepszych	جوائز الأفضل
 Nagrody w Łupach Królewskich	جوائز في الغنائم الملكية
@@ -990,6 +1047,7 @@ Nemere: Klucz Mrozu otworzył przejście.	نمير: مفتاح الصقيع فت
 Nemere: Lodowy Klucz otworzył przejście.	نمير: مفتاح الجليد فتح الممر.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	نمير: تحدث إلى الأسد الحجري لبدء الحملة.
 Nic	لا شيء
+Nic, dziękuję 	لا شيء، شكراً 
 Nie atakuje pierwszy	لا يهاجم أولاً
 nie bedzie mi szkodzic.	لن يضرني.
 Nie będziesz żałować, że zostałem przez ciebie	لن تندم على أنني بسببك
@@ -1061,6 +1119,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	خطير. إن كنت
 Niebieskie Pudło Zodiaku	صندوق زودياك الأزرق
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	دع %s يشرح لك كيف تصنع منشور[ENTER]الإحياء.
 Niech moje błogosławieństwo ci w tym pomoże.	لتساعدك بركتي في ذلك.
+niech no zobaczę. Fuj, co za zapach! Ale to	دعني أرى. يا للرائحة! لكن هذه بالتأكيد
 niedopracowana. Tak to już bywa z alchemią.	غير مكتمل. هذا هو حال الكيمياء.
 Niedziela (WSZYSTKIE)	الأحد (الجميع)
 niego wrócić?	العودة إليه؟
@@ -1084,11 +1143,14 @@ nieudana: od -%d do -%d punktów rangi.	فاشلة: من -%d إلى -%d نقطة
 Nikogo nie wpuszczam lekkomyślnie - tam jest	لا أُدخل أحداً باستهتار - هناك
 Nikt jeszcze nie zagral w tym sezonie.	لم يلعب أحد بعد في هذا الموسم.
 Nikt jeszcze nie zagrał w tym evencie.	لم يلعب أحد بعد في هذا الحدث.
+Ninja	نينجا
 niosą Książkę Przebudzenia. Udowodnij swoją siłę:	يحملون كتاب الإحياء. أثبت قوتك:
 Niszczyciele En-Tai noszą Rosę En-Tai - z niej	مدمّرو الإنتاي يحملون ندى الإنتاي - منه
 Niszczycieli En-Tai.	مدمّري الإنتاي.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	بها آلية ألواح الزفت (ا.ح) الخفية. العجلة يحملها الشياطين.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	بها آلية ألواح الزفت (ف.ز) الخفية. العجلة يحملها الشياطين.
+No Risk	بلا مخاطرة
+No Risk: the ordinary rules.	بلا مخاطرة: القواعد المعتادة.
 Nowa wyprawa	حملة جديدة
 Nowego Kontynentu.	القارة الجديدة.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	الخوذة الجديدة +0، ومكافآت وأحجار القديمة تضيع.
@@ -1169,6 +1231,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	زرني غداً، بعد أن �
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	الشظية تتفتت - ورأس الأفعى لا يتحرك.
 Odłamek Smoczego Kamienia?!	شظية حجر التنين؟!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	للشظية أحتاج إلى 10 رماد أخرى. اجمعها
+Odłamki Energii wydobywa Alchemik	شظايا الطاقة يستخرجها الكيميائي
 Ogień i wiatr (mapa 2)	النار والرياح (الخريطة 2)
 Ognia	النار
 Ognioszczyt	قمة-النار
@@ -1183,6 +1246,7 @@ Opusc Swiatynie	غادر المعبد
 Opuszczona Twierdza	الحصن المهجور
 Opuść Leże Smoka	غادر وكر التنين
 Opuść Schronienie	غادر الملجأ
+oraz zbroje w legendarny, potezniejszy ekwipunek.	وكذلك الدروع إلى عتاد أسطوري وأقوى.
 Ornament i drugi Talizman +0 tego	حِلي منقوش وتعويذة ثانية +0 من هذا
 osiągniesz co najmniej poziom 35.	ستبلغ المستوى 35 على الأقل.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	سقط آخر ماتين - فقد بيران-سيتاو (ا.ح) درعه!
@@ -1201,6 +1265,7 @@ Otrzymujesz kwiaty żywiołu: %d	تحصل على زهور العناصر: %d
 Otrzymujesz niebieskie pudła Zodiaku: %d	تحصل على صناديق زودياك الزرقاء: %d
 Otrzymujesz Złotą Księgę Konia!	تحصل على كتاب الحصان الذهبي!
 Otrzymujesz: %dx Złote Trofeum Yutnori	تحصل على: %dx كأس يوتنوري الذهبي
+otwarte. 	مفتوحة. 
 Otworz okno ulepszania	افتح نافذة التطوير
 Otworz okno wytwarzania	افتح نافذة الصنع
 Otworz skrzynie	افتح الصندوق
@@ -1218,6 +1283,7 @@ Otwórz przejście	افتح الممر
 Otwórz przejście do Lodowej Krainy	افتح الممر إلى أرض الجليد
 Otwórz sklep	افتح المتجر
 ożyły - wojownicy En-Tai napadają na strażników lasu.	دبّت فيها الحياة - محاربو الإنتاي يهاجمون حراس الغابة.
+palców. Na zdrowie! Wesołych Świąt! 	أصابعك. في صحتك! عيد ميلاد مجيد! 
 Panel wypraw pokaże ci ranking każdego lochu.	ستُظهر لك لوحة الحملات ترتيب كل زنزانة.
 Pasza dla konia	علف الحصان
 Pasza dla konia: 30/30 - wróć do Stajennego.	علف الحصان: 30/30 - عد إلى صبي الإسطبل.
@@ -1263,6 +1329,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	واحدة تلو الأخرى. ت
 po jednym. Wypadają z Łuczników i Komendantów	واحدة تلو الأخرى. تسقط من الرماة والقادة
 po prostu mój kostium. Jestem nieco rozkojarzony,	مجرد زيّي. أنا مشتت قليلاً،
 po prostu przeciagnac na mnie.	فقط اسحبه إليّ.
+pobliżu, z twojego przedziału poziomu. Pokonany	مستواك إلى رجال ثلج. رجل الثلج المهزوم
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	انتظر قليلاً بعد التبادل أو الحديث وحاول مرة أخرى.
 Poczekaj chwilę po handlu lub rozmowie.	انتظر قليلاً بعد التبادل أو الحديث.
 Poczekaj tu na niego - zabierze całą drużynę.	انتظر هنا - سيأخذ الفريق كله.
@@ -1336,6 +1403,7 @@ ponownie 2 godziny po zakończeniu.	مجدداً بعد ساعتين من الا
 ponownie jutro.	مجدداً غداً.
 Popioły	الرماد
 Popiół: %d / 10	الرماد: %d / 10
+Poproszę Grzaniec 	شراب خولنجان من فضلك 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	توقفت سمكة الخبرة السابقة عن العمل - حلّت محلها أفضل منها.
 Poprzednia strona	الصفحة السابقة
 poprzedniej próbki. Wróć do mnie trochę później!	العينة السابقة. عد إليّ بعد قليل!
@@ -1362,6 +1430,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	المطلوب: قطعة (�
 potrzebny 75. poziom	مطلوب المستوى 75
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	يحتاج إلى ساعة جيب من تاجرة الأوهام.
 Potrzebujesz %d poziomu i Championa 4.	تحتاج إلى المستوى %d والبطل 4.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	أنت بحاجة إلى 15 عصا
 Potrzebujesz 300 PE.	تحتاج إلى 300 ن.م.
 potrzebujesz przedmiotu:	تحتاج إلى عتاد:
 Potrzebujesz Przepustki.	تحتاج إلى بطاقة مرور.
@@ -1386,8 +1455,10 @@ Powodzenia!	بالتوفيق!
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	قواك تخور تدريجياً، أليس كذلك؟ لا تعمل بجهد كبير،
 powtarzać co 24 godziny.	كرّر كل 24 ساعة.
 Poziom	المستوى
+poziom 30 - Czarny Rumak	المستوى 30 - الحصان الأسود
 Poziom Czempiona	مستوى البطل
 Poziom Czempiona: %d, doświadczenie %d / %d.	مستوى البطل: %d، الخبرة %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	مستوى رابطتك: %d. المستوى المطلوب: %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	المستوى): 10 جلود عادية، 5 مخططات، 5 رقيقة
 Pozniej	لاحقاً
 pozwala zapomnieć ją i wybrać nową.	يسمح بنسيانها واختيار جديدة.
@@ -1402,8 +1473,10 @@ proba zaliczona	نجحت المحاولة
 Projekty Zestawu i odłamki I wypadają w Królestwie	مخططات الأطقم والشظايا I تسقط في مملكة
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	مشعّة - 20x حجر فوضى عظيم و10 000 000 يانغ.
 Prosta - 10x Agat i 5 000 000 Yang,	بسيطة - 10x آغات و5 000 000 يانغ،
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	تفضل، هذه 6 شراب خولنجان. أعدها لي
 Proszę, oto ona. Załóż ją w oknie kostiumów -	تفضل، ها هي. ارتدها في نافذة الأزياء -
 Proszę, oto twój Kryształ Energii. Pamiętaj	تفضل، هذا بلور الطاقة خاصتك. تذكّر
+Proszę, to dla ciebie. Wesołych Świąt! 	تفضل، هذا لك. عيد ميلاد مجيد! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	تفضل. لتكن الأعماق رحيمة بك.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	تؤدي إليه بوابة حارس الإنتاي في معبد الآشاو.
 prowadzić badania. Pracuję nad czymś zupełnie	إجراء الأبحاث. أعمل على شيء مختلف تماماً
@@ -1463,6 +1536,9 @@ Przynieś mi 10 fragmentów duszy światła.	أحضر لي 10 شظايا من ر
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	أحضر لي 10 جواهر خبث. أحضرها
 Przynieś mi 10 popiołów z potworów w Dongan,	أحضر لي 10 رماد من الوحوش في دونغان،
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	أحضر لي 20 جوهرة حكمة، واحدة تلو الأخرى.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	أحضر لي 5 جوارب أو 6 شراب خولنجان.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	أحضر لي 6 شراب خولنجان أو 5 جوارب
+Przynieś mi co najmniej 5 Skarpetek, a	أحضر لي 5 جوارب على الأقل
 przynieś mi jego szlachetne drewno.	أحضر لي خشبه الرفيع.
 Przynieś mi jeszcze %d szt.	أحضر لي %d قطعة أخرى.
 Przynieś mi kryształy Metin - małe odłamki	أحضر لي بلورات ماتين - شظايا صغيرة
@@ -1472,12 +1548,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	أحضر لسيون-بيون�
 Przywolaj do mnie	استدعِه إليّ
 Przywołaj konia, aby go nakarmić.	استدعِ الحصان لإطعامه.
 Przywołaj konia, aby go szkolić.	استدعِ الحصان لتدريبه.
+Przywołaj konia, aby odebrać nagrodę.	استدعِ حصانك لاستلام المكافأة.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	قائد حراس الغابة (ا.ح) سيرافقك إلى هناك.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	قائد حراس الغابة (ا.ح) سيرافقكم إلى إريبو.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	قائد حراس الغابة (ف.ز) سيرافقك إلى هناك.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	قائد حراس الغابة (ف.ز) سيرافقكم إلى إريبو.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	خيوط، 5 شارات مجد (للدرع) أو 5 فولاذ (للخوذة)،
 Próba Czarnego Rumaka	اختبار الجواد الأسود
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	اجتزت اختبار الحصان الأسود! عد إلى صبي الإسطبل.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	اختبار الحصان الأسود: انتهى الوقت. حاول مجددًا لدى صبي الإسطبل.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	الاختبار: اهزم 50 من رماة سيتاو خلال 30 دقيقة (كهف اللعنة).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	لم يعد اختبار الجواد الأسود موجوداً - تحدث إليّ عن تطوير الحصان.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	التيار سيأخذك إلى حيث يقاتل فريقك.
 Punkty jednej statystyki odda Nowa Wola.	نقاط إحصاء واحد ستعيدها الإرادة الجديدة.
@@ -1490,9 +1570,11 @@ Płaskowyż Iluzji	هضبة الأوهام
 Płaskowyż Iluzji otwiera się przed wojownikami od	تنفتح هضبة الأوهام أمام المحاربين من
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	هضبة قوى الطبيعة: ستتناقص ن.ح لديك باستمرار. ميدالية القوى البدائية تحمي لمدة 10 دقائق.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	هضبة قوى الطبيعة: استخدم خاتم القوى
+Płomienia znajdziesz w skrzyniach	ستجد اللهب في الصناديق
 Płyń do portu	أبحر إلى الميناء
 Płyń na Przylądek	أبحر إلى الرأس
 Raczej nie	على الأرجح لا
+Ranking	الترتيب
 Ranking lochów	ترتيب الزنازين
 Ranking nie jest jeszcze zamknięty.	الترتيب لم يُغلق بعد.
 Ranking Okey	ترتيب أوكي
@@ -1508,6 +1590,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	رازادور: 
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	رازادور: تحطمت كل الأختام. عد إلى تمثال آم-هيه لإيقاظ المضيق.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	رازادور: مضيق آم-هيه يستيقظ! بعد قليل ستقفون أمام رازادور.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	رازادور: أُنجزت المهمة. عد إلى تمثال آم-هيه للحصول على التالية.
+Razadora i Nemere.	رازادور ونمير.
 Regeneracja PE +30%	تجدد ن.م +30%
 Regeneracja PE -30%	تجدد ن.م -30%
 Regeneracja PŻ +30%	تجدد ن.ح +30%
@@ -1527,6 +1610,7 @@ Riposta: Strzelający Smok	صدّ: التنين الرامي
 Riposta: Uderzenie Palcem	صدّ: ضربة الإصبع
 Riposta: Wir Miecza	صدّ: دوامة السيف
 Riposta: Zasadzka	صدّ: الكمين
+Risk mode	وضع المخاطرة
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	أصنع العصائر وكتب الخبير ودواء الأوهام ورداء الهالة.
 Robie soki, wody i rosy.	أصنع العصائر والمياه والندى.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	أصنع العصائر والمياه والأحزمة وأحجار الصقل (من حجرين - حجر أعلى بنجمة).
@@ -1534,6 +1618,7 @@ Rosy En-Tai	ندى الإنتاي
 Rosy En-Tai (PB)	ندى الإنتاي (ا.ح)
 Rosy En-Tai (SZC)	ندى الإنتاي (ف.ز)
 Rozpocznij obronę masztu	ابدأ الدفاع عن الصاري
+Rozpocznij próbę 	ابدأ الاختبار 
 Rozpocznij walkę!	ابدأ القتال!
 Rozpocznij wyprawę na Nemere	ابدأ حملة نمير
 Rozpocznij zadanie	ابدأ المهمة
@@ -1578,7 +1663,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	أطلال ا�
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	أحجار الهالة ترفع مستوى الرداء: حجر هالة الجليد
 Ruszajmy w droge!	هيا بنا ننطلق!
 Rycerski	فارسي
+Różdżek. 	ندفة الثلج. 
+Różdżka zamienia w bałwany do 8 potworów w	تحوّل العصا حتى 8 وحوش قريبة من نطاق
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	عصي من أحجار ماتين. المس القرع بالعصا،
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	العصي من التبادل خلال 24 ساعة: %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	ندفة الثلج - بحد أقصى 5 خلال 24 ساعة. 
 rękawic Sung Ma.	قفازات سونغ ما.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	قفازات بلا محسّنات... لكنني لا أرى عندك
 Sala tronowa Nemere	قاعة عرش نمير
@@ -1621,6 +1710,7 @@ Siły żywiołowe	القوى العنصرية
 Skarb Królowej Meley należy do tych, którzy	كنز الملكة ميلي لمن
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	الكنز مفتوح! كل عضو في الرابطة موجود في السرداب
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	يجب أن يكون في خزانة الرابطة 500 000 يانغ على الأقل.
+Skarpetki zostawiają potwory. 	أما الجوارب فتُسقطها الوحوش. 
 Sklep	المتجر
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	تفتح متجر الغايا عند تمثال المحارب في ميناء القارة الجديدة.
 Skrytobojca (sztylety)	القاتل الخفي (خناجر)
@@ -1643,11 +1733,13 @@ Spirala Czasu (20%)	مسرع (20%)
 Spirala Czasu (30%)	مسرع (30%)
 Spirala Czasu może skrócić czas oczekiwania.	المسرع يمكنه تقصير وقت الانتظار.
 Spróbuj ponownie później.	حاول مرة أخرى لاحقاً.
+Spróbuj za chwilę. 	حاول مرة أخرى بعد قليل. 
 Spytaj go o nią w pierwszej wiosce.	اسأله عنها في القرية الأولى.
 Srebrna skrzynia (300 - 399 punktow)	صندوق فضي (300 - 399 نقطة)
 Srebrne Trofeum Yutnori	كأس يوتنوري الفضي
 Stajenny	صبي الإسطبل
 Stajenny - pasza dla konia	صبي الإسطبل - علف الحصان
+Stajenny - Próba Czarnego Rumaka	صبي الإسطبل - اختبار الحصان الأسود
 Stajenny - rozwój konia	صبي الإسطبل - تطوير الحصان
 Stajenny - szkolenie konia	صبي الإسطبل - تدريب الحصان
 Stajenny - umiejętności konia	صبي الإسطبل - مهارات الحصان
@@ -1714,6 +1806,7 @@ Stół do Yutnori	طاولة يوتنوري
 Suma punktow	مجموع النقاط
 Sung Ma. Co ćwierć paska dostajesz punkt	سونغ ما. عند كل ربع شريط تحصل على نقطة
 Sunga Mahi. Każda wspinaczka (portal w hali wieży	سونغ ماهي. كل تسلق (بوابة في قاعة البرج
+Sura	سورا
 Swiatynia Ochao	معبد الآشاو
 Swoją nagrodę już wybrałeś.	لقد اخترت جائزتك بالفعل.
 System towarzysza nie jest dalej rozwijany	نظام الرفيق لم يعد قيد التطوير
@@ -1796,12 +1889,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	تعويذة العنصر تمن�
 Talizmany wypadają z bossów swojego	التعويذات تسقط من زعماء
 Tamta wyprawa już się skończyła.	تلك الحملة انتهت بالفعل.
 Tarcza Eteru	جناح الأثير
+Tego nie wymienisz już w tym evencie. 	لا يمكنك استبدال هذا مرة أخرى في هذه الاحتفالية. 
 Tego przedmiotu może użyć tylko Czempion.	هذا العتاد لا يستخدمه إلا البطل.
 Tego przedmiotu teraz nie przekuje.	لن أعيد صياغة هذا العتاد الآن.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	هذه الخريطة ليست في المواضع المحفوظة (الزنازين والأحداث والخرائط الخاصة معطّلة).
 Tej umiejętności nie możesz się nauczyć.	لا يمكنك تعلّم هذه المهارة.
 Tej umiejętności nie można się nauczyć.	لا يمكن تعلّم هذه المهارة.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	فشل الانتقال الفوري - عادت اللفيفة إلى الحقيبة.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	يتطلب الانتقال لفيفة مكان نظيفة (متجر البنود) في الجرد.
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	يتطلب الانتقال الفوري لفيفة المكان نقية في الحقيبة.
 Teleportacja: %s (zużyto 1 zwój).	الانتقال الفوري: %s (استُهلكت لفيفة واحدة).
 Teleportuj do portu	انتقل فورياً إلى الميناء
@@ -1812,9 +1907,14 @@ Ten list zostaje: to menu twojego towarzysza.	تبقى هذه الرسالة: إ
 Ten loch został już ukończony.	اكتملت هذه الزنزانة بالفعل.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	هذا الخاتم يستريح - ستستخدم آخر جاهزاً.
 Ten pierścień upuściła Hydra, konając.	أسقطت هيدرا هذا الخاتم وهي تحتضر.
+Ten pyszny napój rozgrzeje cię aż po czubki	هذا المشروب اللذيذ سيدفئك حتى أطراف
 Ten slot już kupiono - poczekaj na nową ofertę.	هذه الخانة اشتُريت بالفعل - انتظر العرض الجديد.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	هذه العملية تكلف %d يانغ. هل ستدفع؟
 Teraz nie ma nagród do odebrania.	لا توجد الآن جوائز للاستلام.
+That is a choice for grown men and women. Come back	هذا خيار للرجال والنساء الناضجين. عد
+The ordinary rules, then. Come back if you change	إذن القواعد المعتادة. عد إن غيّرت
+Then you are free game to the others who chose it,	إذن أنت صيد مباح للآخرين ممن اختاروه،
+Those who did not choose it cannot touch you -- and you	من لم يختره لا يستطيعون المساس بك -- وأنت
 To był zły klucz. Znajdź właściwy!	كان هذا مفتاحاً خاطئاً. اعثر على الصحيح!
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	كهنة الإنتاي وراء هذا. خذ منهم حقيبة الإسعاف.
 To dziwna kreatura jest wszystkiemu winna - Druid	هذا المخلوق الغريب هو المسؤول عن كل شيء - كاهن
@@ -1879,10 +1979,13 @@ Twój bonus potrwa jeszcze: %s	ستستمر مكافأتك: %s
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	روحك يجب أن ترتاح بعد آخر تدريب.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	حصانك جاهز لمحاولة الترقية. تحدث إليّ عن ترقية الحصان.
 Twój koń jest już przywołany.	حصانك مستدعى بالفعل.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	يمكن أن يصبح حصانك الحصان الأسود - أسرع حصان في المملكة.
+Twój koń nie jest gotów do awansu.	حصانك غير جاهز للترقية.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	حصانك ليس لديه خانة فارغة (واحدة من المستوى 21، واثنتان من 31). صبي الإسطبل سيساعد على النسيان.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	حصانك لا يعرف أي مهارة. اقرأ كتاب مهارة الفروسية (واحدة من مستوى الحصان 21، واثنتان من 31).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	حصانك ميت - ستُحييه العشبة النبيلة.
 Twój koń osiągnął najwyższy, 40 poziom.	حصانك بلغ أعلى مستوى، المستوى 40.
+Twój koń stał się Czarnym Rumakiem!	أصبح حصانك الحصان الأسود!
 Twój koń wrócił do życia. Przywołaj go ponownie.	عاد حصانك إلى الحياة. استدعِه مجدداً.
 Twój koń zapomniał tę umiejętność.	نسي حصانك هذه المهارة.
 Twój koń zna już tę umiejętność.	حصانك يعرف هذه المهارة بالفعل.
@@ -1929,9 +2032,11 @@ Udało się! Weź tę duszę.	نجحت! خذ هذه الروح.
 Ulepsz rękawice	طوّر القفازات
 Ulepsz wędkę za darmo	طوّر الصنارة مجاناً
 ulepsza je do +200: 10 Kwiatów Żywiołu,	يطوّرها حتى +200: 10 زهور عناصر،
+ulepszacze oraz wystarczajaca ilosc Yang?	ومواد التحسين وما يكفي من اليانغ؟
 Ulepszenie przedmiotu usuwa transmutację.	تطوير العتاد يزيل التشكيل.
 ulepszona: SIŁA, ODP, WIT lub INT.	مطوّرة: قوة أو مقاومة أو حيوية أو ذكاء.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	ستطوّرها في نافذة تطوير الحصان (1000 غايا و20 000 000 يانغ لكل مستوى). النسيان مجاني.
+ulepszysz u Kowala, tym więcej kieszeni.	عند الحداد، زاد عدد الجيوب.
 Umiejętności konia	مهارات الحصان
 Umiejętności konne zna dopiero koń od 21 poziomu.	مهارات الفروسية يعرفها فقط حصان من المستوى 21.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	مهارة الخصم. يمكنك معرفة صدّ واحد فقط -
@@ -2030,6 +2135,7 @@ Wejść do Krypty Balathora?	هل تدخل سرداب بالاثور؟
 wejść do środka?	الدخول إلى الداخل؟
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	الدخول ممكن ضمن مجموعة فقط: التمثال ينقل[ENTER]كل أعضائها الموجودين في هذا المستوى.
 wezwany! Chętnie zaoferuję ci swoje usługi.	استُدعيت! يسعدني أن أعرض عليك خدماتي.
+when you have reached level 15.	عندما تبلغ المستوى 15.
 Wiatru	الرياح
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	الرياح - الرياح، محلاق الأرض - الأرض،
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	الرياح. أستطيع فتح الطريق لكم - الأضعف أو
@@ -2059,6 +2165,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	برج 
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	برج سونغ ماهي: انتهى هذا التسلق بالفعل.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	برج سونغ ماهي: المطايا لا تدخل البرج.
 WIT	حيوية
+Witaj! Potrafie przekuc na wyzsze poziomy bron	مرحبًا! أستطيع صقل الأسلحة إلى مستويات أعلى
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	مرحباً أيها المسافر! من الأحذية الجيدة أستطيع أن أخيط
 Witaj, wojowniku! Z dobrze ulepszonej broni	مرحباً أيها المحارب! من سلاح مطوّر جيداً
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	مرحباً. كما أرى لم تكن هناك[ENTER]مشاكل مع المستوى الأول.
@@ -2067,6 +2174,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	مرحباً! من الجيد أنك هنا.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	مرحباً! لدي هدية لك، لكن عليّ أولاً أن[ENTER]أطلب منك معروفاً. في معبد زودياك[ENTER]ارتفعت قوة الطاقة المظلمة بشدة.[ENTER]لحسن الحظ يمكن امتصاصها بواسطة[ENTER]كرات الحياة. اذهب إلى المعبد واستخدم 24[ENTER]كرة حياة لخفض مستوى الطاقة من جديد.[ENTER]تنبيه: لا يمكنك إنهاء المهمة إن كانت[ENTER]علامة الحارس مفعّلة.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	مظهر السلاح، والدرع والزي - مظهر الدرع أو
+Wlacza je wlasciciel serwera w launcherze	يفعّله مالك الخادم في المشغّل
 Wojownicy En-Tai	محاربو الإنتاي
 Wojownicy En-Tai (PB)	محاربو الإنتاي (ا.ح)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	محاربو الإنتاي (ا.ح) لا يزالون يجوبون الغابة. اهزم
@@ -2103,6 +2211,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	عُد غداً عندما �
 Wróć na 1. poziom Świątyni	عُد إلى الطابق الأول من المعبد
 Wróć na Przełęcz Yilad	عُد إلى ممر ييلاد
 Wróć na Przylądek Smoczego Ognia	عُد إلى رأس نار التنين
+Wróć za %d godz. %d min. 	عد بعد %d ساعة %d دقيقة. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	عُد عندما يكون لديك 24 كرة أنيما على الأقل.
 Wróć, gdy osiągniesz 75 poziom.	عُد عندما تبلغ المستوى 75.
 Wróć, gdy osiągniesz najwyższy poziom.	عُد عندما تبلغ أعلى مستوى.
@@ -2150,6 +2259,7 @@ wyjdź z lochu.	اخرج من الزنزانة.
 Wyjdź z wieży	اخرج من البرج
 wyjścia nie ma.	لا يوجد مخرج.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	سأصنع لك سلاح التنين المظلم (من المستوى 96):
+wykuję dla ciebie pas. Każdy pas ma	سأصنع لك حزامًا. لكل حزام
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	سأصنع لك درع تنين أو خوذة (من المستوى 96
 Wylogowanie albo zmiana mapy w trakcie gry	تسجيل الخروج أو تغيير الخريطة أثناء اللعب
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	يلزم مستوى البطل 1 وتذكرة غامضة.
@@ -2157,6 +2267,8 @@ Wymagany jest co najmniej 5. poziom postaci.	يلزم أن يكون مستوى �
 Wymagany Poziom Czempiona: 1	مستوى البطل المطلوب: 1
 Wymagany poziom postaci: 75	مستوى الشخصية المطلوب: 75
 Wymiana ksiąg umiejętności	استبدال كتب المهارات
+Wymiana od %d poziomu. 	التبادل من المستوى %d. 
+Wymiana Śnieżnych Różdżek 	استبدال عصي ندفة الثلج 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	بدّل الأوسمة بكنوز أوريولين وأفنتورين[ENTER]وكنز نجمي تحت 'تحقيق الصندوق'.[ENTER]اسحب الأوسمة مباشرة إليّ، وسأبدل كل[ENTER]10 أوسمة من نوع واحد بصندوق زودياك[ENTER]أحمر أو زهرة عنصر (أوسمة زودياك أيضاً[ENTER]بصندوق زودياك أزرق). بزهور العناصر[ENTER]يمكنك تحسين تعويذات العناصر! مقابل 10[ENTER]أوسمة أعطيك زهرة واحدة.
 Wynagrodzę cię za pomoc.	سأكافئك على مساعدتك.
 Wynik badań 	نتيجة البحث 
@@ -2175,10 +2287,12 @@ Wyspowiatr	جزيرة-الرياح
 Wystapil blad (fishing_drop_success).	حدث خطأ (fishing_drop_success).
 Wystapil blad (kod bledu: fish_no_pool_found)	حدث خطأ (رمز الخطأ: fish_no_pool_found)
 Wystapil blad (kod: fishing_predict).	حدث خطأ (الرمز: fishing_predict).
+Wytwarzanie	الصناعة
 Wytwarzanie broni	صناعة الأسلحة
 Wytwarzanie Butow	صناعة الأحذية
 Wytwarzanie Ekwipunku	صناعة العتاد
 Wytwarzanie mikstur	صناعة الجرعات
+Wytwarzanie pasów	صناعة الأحزمة
 Wytwarzanie wężowego ekwipunku	صناعة عتاد الأفعى
 Wytwarzanie zbroi i hełmów	صناعة الدروع والخوذات
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	رائع - 10x حجر فوضى عظيم و8 000 000 يانغ،
@@ -2196,6 +2310,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	تل ووكونغ: اكتملت هذه الزنزانة بالفعل.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	تل ووكونغ: مرحباً بكم. ستهاجم القرود بعد 5 ثوانٍ.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	تل ووكونغ: مدافع السحاب المفقود يعود إلى مكانه.
+Wziąć udział mogą postaci od %d poziomu.	يمكن للشخصيات من المستوى %d المشاركة.
 Wzmocnij goblina	قوِّ العفريت
 wzrosna o 20% (do 225 000).	سترتفع بنسبة 20% (إلى 225 000).
 wzrosnie o 50.	سترتفع بمقدار 50.
@@ -2220,6 +2335,11 @@ Władcę En-Tai jeszcze raz.	حاكم الإنتاي مرة أخرى.
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	المفتاح الصحيح! ستُنقلون إلى الطابق الثالث بعد قليل.
 Wśród potworów czeka Ignitor. Pokonaj go.	بين الوحوش ينتظر إغنيتور. اهزمه.
 Wśród ziół znaleziono Złote Zioło!	وُجدت عشبة ذهبية بين الأعشاب!
+Yonah:	يوناه:
+You are living in High Risk.	أنت تعيش في المخاطرة العالية.
+You are living in No Risk.	أنت تعيش في وضع بلا مخاطرة.
+your mind.	رأيك.
+your own empire included, and they pay no price for it.	حتى في مملكتك، ولا يدفعون ثمنًا لذلك.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	من 10 ملكية - مهيب (5 000 000 يانغ).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	من الطابق الثاني لا عودة إلى الطابق الأول.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	من 20 ورقة حياة سأحضّر لك دواء الأوهام -
@@ -2231,8 +2351,10 @@ z Beran-Setaou i Generała Huashin.	من بيران-سيتاو والجنرال 
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	من تعويذات الإرادة الأربع (القوة، الحيوية، الدفاع، الذكاء)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	من الأجزاء المصنوعة سأطرق سلاحاً أو درعاً ثعبانياً (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	من عظام النمر والتنين، جرعة الحكمة
+Z kruszców, pereł i Odłamków Energii	من الخامات واللآلئ وشظايا الطاقة
 Z kwiatow i ziol zrobie ci soki.	من الزهور والأعشاب سأصنع لك عصائر.
 z potworów w Dongan.	من الوحوش في دونج_جوانج.
+z rozebranych przedmiotów, a Kamienie	من العتاد المفكّك، أما الأحجار
 Z tego miejsca nie mozna sie teleportowac.	لا يمكن الانتقال الفوري من هذا المكان.
 Z tego miejsca nie można się teleportować.	لا يمكن الانتقال الفوري من هذا المكان.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	من هذه الشظية يمكنني تنقية أثر الروح
@@ -2248,6 +2370,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	بعد ثانية و
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	بعد ثانية واحدة ستُنقل فوراً إلى معبد الآشاو.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	بعد ثانية واحدة ستُنقل فوراً إلى جبل_سوهان.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	بعد ثانية واحدة ستُنقل فوراً إلى أرض النار.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	مقابل 15 عصا سأعطيك بامبي ندفة الثلج أو
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	بعد 3 دقائق سيعود الجميع إلى الغابة المسحورة.
 Za chwile odesle cie z wyspy. Do zobaczenia!	بعد قليل سأرسلك من الجزيرة. إلى اللقاء!
 Za chwilę zaczyna się walka	بعد قليل يبدأ القتال
@@ -2278,6 +2401,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	خلف هذه البوابة �
 Za Świątynią Ochao rośnie Starożytna Dżungla.	خلف معبد الآشاو تنمو الأدغال القديمة.
 Zabierz mnie	خذني
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	خذ هذا مكافأة على أفعالك.[ENTER]آمل أن يفيدك حقاً.
+Zabij 20 potworów w otwartej komnacie.	اقتل 20 وحشًا في القاعة المفتوحة.
+Zabij 20 potworów.	اقتل 20 وحشًا.
 Zabij władcę En-Tai	اقتل حاكم الإنتاي
 zachowują się co najmniej dziwnie.	يتصرفون بغرابة على الأقل.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	سحر الشيء وتقويته، حذاء الريح،
@@ -2349,6 +2474,7 @@ Zamień Kartę Maski Dyni 	بدّل بطاقة قناع القرع
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	أغلق التجارة والمتجر والمخزن، انتظر قليلاً وحاول مرة أخرى.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	أغلق التجارة والمتجر والمخزن؛ انتظر قليلاً.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	أغلق التجارة والمتجر والمخزن ونوافذ التحسين، ثم اختر مرة أخرى.
+Zamknij inne okna (handel, sklep, magazyn). 	أغلق النوافذ الأخرى (التجارة، المتجر، المخزن). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	فوضى! لا تتحكم بشخصيتك للحظة.
 zanieczyszczonych. Przynieś mi tylko całkowicie	الملوثة. أحضر لي فقط النقي تماماً
 zaniesiesz ją moim braciom.	ستأخذها إلى إخوتي.
@@ -2363,6 +2489,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	خذ شبح الأرض هذ�
 Zanieś Szlachetne Drewno Badaczowi Lasu.	خذ الخشب الرفيع إلى كشّاف الغابة.
 zanim któryś z nich powstanie na nowo.	قبل أن ينهض أحدهم من جديد.
 Zanim ruszymy, mozesz mnie poblogoslawic.	قبل أن ننطلق، يمكنك أن تباركني.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	تعمل المواضع المحفوظة فقط مع لفيفة مكان نظيفة (متجر البنود) في الجرد.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	المواضع المحفوظة تعمل فقط مع لفيفة مكان نظيفة في الحقيبة.
 Zapisane pozycje są teraz wyłączone.	المواضع المحفوظة معطلة الآن.
 Zapisano pozycję %d: %s.	تم حفظ الموضع %d: %s.
@@ -2390,6 +2517,7 @@ Zbroja 105 > Cyjanit: to samo co bron 87	درع 105 > كيانيت: نفس سل�
 Zbroja nie lezy juz tam, gdzie byla.	الدرع لم يعد حيث كان.
 Zbroje 66. poziomu ulepszone na +9 przekuje	الدروع من المستوى 66 المحسنة إلى +9 سأعيد صياغتها
 Zdejmij pieczęcie Kamieniem Pieczęci we właściwej kolejności	أزل الأختام بحجر الختم بالترتيب الصحيح
+Zdobyłeś Kamień Duchowy Lasu. 	لقد حصلت على حجر روحي لشبح الغابة. 
 Zdobądź 5 Ros En-Tai od Niszczycieli En-Tai.	احصل على 5 ندى الإنتاي من مدمّري الإنتاي.
 Zdobądź Kamień Dusz Beran-Setaou: wypada	احصل على حجر روح بيران-سيتاو: يسقط
 Zdobądź Klucz Mrozu z potworów i użyj go.	احصل على مفتاح الصقيع من الوحوش واستخدمه.
@@ -2426,11 +2554,13 @@ Znajdź i pokonaj Szela (SZC), władcę lodu i zimna - trzy z czterech to sobowt
 Znajdź odpowiedni Zagadkowy Klucz	جد المفتاح الغامض المناسب
 Znajdź prawdziwą.	جد الحقيقية.
 Znak żywiołu widać przy pasku życia celu.	تظهر علامة العنصر بجانب شريط حياة الهدف.
+Znalazłeś Konar Zelkova. 	لقد وجدت غصن زلكوفا. 
 Znalazłeś Lekarstwo. Wróć do: Alchemik.	وجدت الدواء. عُد إلى: الكيميائي.
 Znalazłeś Lekarstwo. Wróć do: Chaegirab.	وجدت الدواء. عُد إلى: شايغراب.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Bronią.	وجدت الدواء. عُد إلى: تاجر أسلحة.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Zbrojami.	وجدت الدواء. عُد إلى: بائع الدروع.
 Znalazłeś Lekarstwo. Wróć do: Uriel.	وجدت الدواء. عُد إلى: أوريل.
+Znalazłeś Notatkę Przywódcy. 	لقد وجدت مذكرات الزعماء. 
 Znasz już dopalacz: %s (%s).	أنت تعرف الدفع بالفعل: %s (%s).
 Znasz już ripostę: %s (%s).	أنت تعرف الصد بالفعل: %s (%s).
 Znasz już tę umiejętność - wystarczy ją rozwijać.	أنت تعرف هذه المهارة بالفعل - يكفي أن تطورها.
@@ -2477,6 +2607,7 @@ Zrodlo (zostanie zniszczone):	المصدر (سيتم تدميره):
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	المصدر وتحويل علاوة واحد تم استهلاكهما.
 Zrób miejsce w ekwipunku i wróć.	أخلِ مكاناً في الحقيبة وعُد.
 Zrób miejsce w ekwipunku.	أخلِ مكاناً في الحقيبة.
+Zrób miejsce w ekwipunku. 	أفرغ مكاناً في قائمة الجرد. 
 Zsiądź z wierzchowca, by wejść.	انزل عن الحصان لتدخل.
 Zuzyjesz 1x Transfer bonusow.	ستستهلك 1x تحويل علاوة الزّي.
 Zużyto %d punktów rangi.	تم استهلاك %d نقطة رتبة.
@@ -2511,6 +2642,10 @@ Złóż Kryształ Energii	ركّب بلورة الطاقة
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	واصل الصيد - عندما تجمع كل النقاط، سأحسّنها مجاناً.
 Łączna liczba punktów	إجمالي النقاط
 Łączny wynik	النتيجة الإجمالية
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	كرات الثلج وأغصان الثلج. مقابل 12 كرة ثلج و 12
+Śnieżki: %d, gałązki bałwana: %d.	كرات الثلج: %d، أغصان الثلج: %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	بامبي ندفة الثلج: %d / 3، كوميت ندفة الثلج: %d / 3.
+Śnieżną Kometę (każde 3 razy w evencie). 	كوميت ندفة الثلج (كل منهما 3 مرات في الاحتفالية). 
 Środa (Chen-Si)	الأربعاء (تشن-سي)
 Świat Iluzji otwiera się przed wojownikami od	عالم الوهم ينفتح أمام المحاربين من
 Światło Gwiazd	ضوء النجوم
@@ -2537,6 +2672,7 @@ Złóż Kryształ Energii	ركّب بلورة الطاقة
 Świątynia Zodiaku	معبد زودياك
 świętować Halloween! 	للاحتفال بالهالوين! 
 Święty	مقدّس
+Święty Mikołaj:	مُوزع الهدايا:
 że się uda.	أنه سينجح.
 żołnierzy, a Statua Węży prowadzi głębiej.	الجنود، وتمثال الأفعى يقود إلى أعمق.
 Żywioł mają bossowie, potwory Groty	العنصر لدى الزعماء، وحوش الكهف
@@ -2544,72 +2680,3 @@ Złóż Kryształ Energii	ركّب بلورة الطاقة
 żywiołu, a Talizman Ognia i Lodu także	العنصر، وتعويذة النار والجليد أيضاً
 Żywioły i talizmany	العناصر والتعويذات
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	العناصر، شظايا II في هضبة قوى الطبيعة
-# MT2009_PLUS_LANGUAGE_QUESTINFO_V1: the collect quests' letters (titles) the stock texts lack
-Zdobyłeś Kamień Duchowy Lasu. 	لقد حصلت على حجر روحي لشبح الغابة. 
-Znalazłeś Konar Zelkova. 	لقد وجدت غصن زلكوفا. 
-Znalazłeś Notatkę Przywódcy. 	لقد وجدت مذكرات الزعماء. 
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	مستوى رابطتك: %d. المستوى المطلوب: %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); ae machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	احتفالية ندفة الثلج - ما هي؟ 
-Święty Mikołaj:	مُوزع الهدايا:
-Ho ho ho! W czasie Eventu Płatków Śniegu	هو هو هو! خلال احتفالية ندفة الثلج
-możesz ode mnie dostać Czar Płatków Śniegu.	يمكنك الحصول مني على سحر ندفة الثلج.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	أحضر لي 5 جوارب أو 6 شراب خولنجان.
-Grzańce daję ci sam raz na 24 godziny, a	أعطيك شراب خولنجان بنفسي مرة كل 24 ساعة،
-Skarpetki zostawiają potwory. 	أما الجوارب فتُسقطها الوحوش. 
-Dopóki działa czar, pokonane potwory dają 	طالما السحر نشط، تعطي الوحوش المهزومة 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	كرات الثلج وأغصان الثلج. مقابل 12 كرة ثلج و 12
-gałązek dostaniesz Śnieżną Czarodziejską 	غصن ثلج تحصل على عصا 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	ندفة الثلج - بحد أقصى 5 خلال 24 ساعة. 
-Różdżka zamienia w bałwany do 8 potworów w	تحوّل العصا حتى 8 وحوش قريبة من نطاق
-pobliżu, z twojego przedziału poziomu. Pokonany	مستواك إلى رجال ثلج. رجل الثلج المهزوم
-bałwan zostawia Skrzynię Płatków Śniegu.	يترك صندوق ندفة الثلج.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	مقابل 15 عصا سأعطيك بامبي ندفة الثلج أو
-Śnieżną Kometę (każde 3 razy w evencie). 	كوميت ندفة الثلج (كل منهما 3 مرات في الاحتفالية). 
-Wziąć udział mogą postaci od %d poziomu.	يمكن للشخصيات من المستوى %d المشاركة.
-Event właśnie trwa. Wesołych Świąt! 	الاحتفالية جارية الآن. عيد ميلاد مجيد! 
-Event się skończył, ale wymiany są jeszcze	انتهت الاحتفالية، لكن التبادلات لا تزال
-Event teraz nie trwa. 	الاحتفالية غير جارية الآن. 
-Chcę Czar Płatków Śniegu 	أريد سحر ندفة الثلج 
-Musisz mieć %d poziom, aby otrzymać 	يجب أن تكون في المستوى %d لتحصل على 
-Czar Płatków Śniegu. 	سحر ندفة الثلج. 
-Co mi przynosisz? 	ماذا أحضرت لي؟ 
-5 Skarpetek 	5 جوارب 
-6 Grzańców 	6 شراب خولنجان 
-Nic, dziękuję 	لا شيء، شكراً 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	هو هو هو، لقد جمعت ما يكفي من الجوارب. همم،
-niech no zobaczę. Fuj, co za zapach! Ale to	دعني أرى. يا للرائحة! لكن هذه بالتأكيد
-na pewno te właściwe! Wesołych Świąt! 	هي الجوارب الصحيحة! عيد ميلاد مجيد! 
-Przynieś mi co najmniej 5 Skarpetek, a	أحضر لي 5 جوارب على الأقل
-dostaniesz nagrodę. Wesołych Świąt! 	وستحصل على مكافأة. عيد ميلاد مجيد! 
-Ten pyszny napój rozgrzeje cię aż po czubki	هذا المشروب اللذيذ سيدفئك حتى أطراف
-palców. Na zdrowie! Wesołych Świąt! 	أصابعك. في صحتك! عيد ميلاد مجيد! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	أحضر لي 6 شراب خولنجان أو 5 جوارب
-dostaniesz magiczną nagrodę. 	وستحصل على مكافأة سحرية. 
-Poproszę Grzaniec 	شراب خولنجان من فضلك 
-Grzaniec dostaną postaci od %d poziomu.	تحصل الشخصيات من المستوى %d على شراب خولنجان.
-Dzisiaj już dostałeś ode mnie Grzaniec.	لقد حصلت مني اليوم على شراب خولنجان.
-Wróć za %d godz. %d min. 	عد بعد %d ساعة %d دقيقة. 
-Zrób miejsce w ekwipunku. 	أفرغ مكاناً في قائمة الجرد. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	تفضل، هذه 6 شراب خولنجان. أعدها لي
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	وستحصل على سحر ندفة الثلج. هو هو هو! 
-Wymiana Śnieżnych Różdżek 	استبدال عصي ندفة الثلج 
-Śnieżki: %d, gałązki bałwana: %d.	كرات الثلج: %d، أغصان الثلج: %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	العصي من التبادل خلال 24 ساعة: %d / 5.
-Limit odnowi się za %d godz. %d min.	سيُعاد تعيين الحد بعد %d ساعة %d دقيقة.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	بامبي ندفة الثلج: %d / 3، كوميت ندفة الثلج: %d / 3.
-12 + 12 na Różdżkę 	12 + 12 مقابل عصا 
-15 Różdżek na Bambi 	15 عصا مقابل بامبي 
-15 Różdżek na Kometę 	15 عصا مقابل كوميت 
-Proszę, to dla ciebie. Wesołych Świąt! 	تفضل، هذا لك. عيد ميلاد مجيد! 
-Event się skończył. 	انتهت الاحتفالية. 
-Masz za mało śnieżek lub gałązek bałwana. 	ليس لديك ما يكفي من كرات الثلج أو أغصان الثلج. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	أنت بحاجة إلى 15 عصا
-Różdżek. 	ندفة الثلج. 
-Tego nie wymienisz już w tym evencie. 	لا يمكنك استبدال هذا مرة أخرى في هذه الاحتفالية. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	لقد استبدلت اليوم 5 عصي بالفعل. عد لاحقاً. 
-Masz za mało miejsca w ekwipunku. 	لا يوجد مكان كافٍ في قائمة الجرد. 
-Wymiana od %d poziomu. 	التبادل من المستوى %d. 
-Zamknij inne okna (handel, sklep, magazyn). 	أغلق النوافذ الأخرى (التجارة، المتجر، المخزن). 
-Spróbuj za chwilę. 	حاول مرة أخرى بعد قليل. 
-otwarte. 	مفتوحة. 

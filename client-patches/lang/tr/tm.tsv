@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (25'li Paket)
 %s (obecnie %s/%s):	%s (şu an %s/%s):
 %s (poz. %d)	%s (sv. %d)
 %s - %s. LPM: tak / nie%s	%s - %s. SolTık: evet / hayır%s
+%s - bonusy działają dalej.	%s - bonuslar etkili olmaya devam ediyor.
 %s - odwołana.	%s - geri gönderildi.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - seviye %d (tıkla: hayvan penceresi)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - seviye %d, şampiyon %d (tıkla: hayvan penceresi)
@@ -417,6 +418,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	Saldırıya uğradığında etkinleşi
 Alastor	Alastor
 Albo inne	Veya diğerleri
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	Ya da oyunu MT2009-Patcher.exe ile başlat - dosyaları kendisi indirir.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ya da panelde: Veritabanı düzenleyici -> Uygula -> Güncel istemci dosyalarını indir (zip),
 Alchemia	Simya
 Alchemia antyczna	Antik Simya
 Alchemia jest wyłączona na tym serwerze.	Simya bu sunucuda kapalı.
@@ -689,6 +691,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	Şans Çarkını (F12) bir kez çevirmek için bilet. Nesne Market'te Ejderha Parası ile satın alabilirsin.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	Bu bilet Örümcek Zindanı'nın ve Kırmızı Ejderha Kalesi'nin yeni bir katına girmeni sağlar. İlgili muhafıza göstermen yeterli. Bu eşya takas edilemez.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	Bu bilet Örümcek Zindanı'nın yeni bir katına girmeni sağlar.
+Bilety: %d | Koszt obrotu: %d x %s	Biletler: %d   |   Çevirme bedeli: %d x %s
 Biolog	Biyolog
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	Biyolog kalıcı bonuslar verir ve silinen adım geri alınamaz.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	Biyolog, kalitesiz bir örneği incelemek için süre harcamaz.
@@ -823,6 +826,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	Simya'da yer
 Brak miejsca w EQ.	Envanterde yer yok.
 Brak miejsca w ekwipunku.	Envanterde yer yok.
 Brak misji. Zleć zbieranie poniżej.	Görev yok. Aşağıdan toplama görevi ver.
+Brak nagród.	Ödül yok.
 Brak odpowiedzi serwera	Sunucudan yanıt yok
 Brak odpowiedzi serwera - otworz karte ponownie.	Sunucudan yanıt yok - sekmeyi yeniden aç.
 Brak odpowiedzi serwera, sprobuj ponownie.	Sunucudan yanıt yok, tekrar dene.
@@ -955,6 +959,7 @@ Chegal, Goliat Cienia	Chegal, Gölge Devi
 Chodząca Legenda	Yürüyen Efsane
 Chrobry Moa (pieczęć)	Cesur Moa (Mühür)
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	Suya, basınca ve derinliklerin karanlığına karşı korur. Bir kişinin Atlantis Kalıntıları'na girmesini sağlar (seviye 75+). Ork Vadisi'ndeki Atlantis Büyücüsü'nden satın alınabilir, bazen Sürgünler Mağarası'nın komutanlarından ve generallerinden düşer.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	Bedenini karanlık bir zırhla koru.|Güçlendiren: Zeka (++).
 Chryzantema: szansa na cios krytyczny +%d%%	Kasımpatı: kritik vuruş şansı +%%%d
 Chung-Hee, Opiekun Hwang	Chung-Hee, Hwang Koruyucusu
 Chung-Zin	Chung-Zin
@@ -1030,6 +1035,9 @@ Czapka Jokera (m)	Hokkabaz Şapkası (e)
 Czapka z Pomp. (czerw.)	Ponponlu Bere (kırmızı)
 Czapka z Pomp.+ (biała)	Ponponlu Bere+ (beyaz)
 Czapka z Pomp.+ (czerw.)	Ponponlu Bere+ (kırmızı)
+Czar Płatków Śniegu	Kar Tanesi Sihri
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Kar Tanesi Sihri;Yenilen canavarlardan Kartopu ve Kardan Adam Dalı toplayabilirsin.;Tecrübe +30%, eşya düşürme şansı +5%, canavarlara karşı güçlü +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Kar Tanesi Sihri;Yenilen canavarlardan Kartopu ve Kardan Adam Dalı toplayabilirsin.;Tecrübe +30%, eşya düşürme şansı +5%, canavarlara karşı güçlü +3%;Şampiyon Seviyesi ile: +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	Bu mührün büyüsü bineğini, görkemli Bengal Kaplanını (beyaz) çağırır.
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	Bu mührün büyüsü bineğini, görkemli Bengal Kaplanını (kırmızı) çağırır.
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	Bu mührün büyüsü bineğini, görkemli Bengal Kaplanını (mavi) çağırır.
@@ -1055,6 +1063,7 @@ Czarownik Sch. Płn. W.	K. Rüzgârı Sığınak Büyücüsü
 Czas blokady	Yasak süresi
 Czas działania: %.0f s	Etki süresi: %.0f sn
 Czas działania: %s s	Etki süresi: %s sn
+Czas gry	Oyun Süresi
 Czas gry (min):	Oyun süresi (dk):
 Czas minal.	Süre doldu.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	Süre doldu - botlar borçlarını kapatıyor.   Yatıran bot: %d
@@ -1242,6 +1251,7 @@ Dni	Gün
 Dni (tylko blokada tymczasowa):	Gün (yalnızca geçici yasak):
 Dni:	Gün:
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	Aynı anda en fazla 5 bonus, her biri asgari eşikle:
+Do EQ	Envantere
 Do G1: Księga Umiejętności - %s (szaman).	G1'e kadar: Yetenek Kitabı - %s (şaman).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	M1'e kadar: yetenek puanları veya kitaplar (garanti yok).
 Do czego	Ne işe yarar
@@ -1346,8 +1356,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	Başkası tar
 Dośw.	EXP
 Doświadczenie +%(v)s%% podczas jazdy	Binerken tecrübe +%%%(v)s
 Doświadczenie +%d%%	Tecrübe +%%%d
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Tecrübe +30%, eşya düşürme şansı +5%, canavarlara karşı güçlü +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	Tecrübe +50%, Metinlere karşı güçlü +3%
 Doświadczenie Czempiona : %.2f%%	Şampiyon tecrübesi : %%%.2f
 Doświadczenie Czempiona: %s / %s	Şampiyon tecrübesi: %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Loncaya tecrübe yalnızca 119. seviye dahil olmak üzere bağışlanabilir (120. seviyeden itibaren bağışlanamaz).
 Doświadczenie łącznie	Toplam deneyim
 Doświadczenie: %d%%	Tecrübe: %%%d
 Doświadczenie: %d%% (%d / %d)	Tecrübe: %%%d (%d / %d)
@@ -1413,6 +1426,7 @@ Dwuklik: załóż	Çift tık: kuşan
 Dwuręczne	Çift El
 Dwutlenek Tytanu	Titanyum Dioksit
 Dykta+	Kontrplak+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	Bu balkabağı HP veya SP yeniler. Büyü Asası ile dokunursan Hayalet Sandığa dönüşür. Cadılar Bayramı sırasında canavarlardan düşer.
 Dyniowa Maska Zombie	Zombi Balkabağı Maskesi
 Dyniowa Maska Zombie+	Zombi Balkabağı Maskesi+
 Dystans: nie	Menzil: hayır
@@ -1440,6 +1454,7 @@ Dziki Sluga	Vahşi Hizmetkar
 Dziki Sluga Zodiaku	Zodyak Vahşi Hizmetkârı
 Dziki Z. Piech. Zodiaku	Zodyak Vahşi Piyadesi
 Dziki Zolnierz Piechoty	Vahşi Piyade Askeri
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Bununla seviye aralığındaki yakın canavarları kardan adamlara dönüştürebilirsin (en fazla 8 canavar). Patron canavarlar ve Metin taşları dönüştürülemez, değnek zindanlarda çalışmaz. Soğuma süresi 30 dakikadır. Dikkat! Yakında dönüştürülebilir canavar olmasa bile değnek kullanıldığında harcanır! Kar Tanesi Etkinliği.
 Dzięki tej miksturze w ciągu 3 godz. gry zbierzesz 150% więcej doświadczenia. Niezdatna do handlu.	Bu iksir sayesinde 3 saatlik oyun süresi boyunca %150 daha fazla tecrübe toplarsın. Takas edilemez.
 Dzięki tej pieczęci możesz przywołać jednorożca.	Bu mühür sayesinde tek boynuzlu atı çağırabilirsin.
 Dzięki tej pieczęci możesz przywołać marę senną.	Bu mühür sayesinde kâbus atını çağırabilirsin.
@@ -1493,7 +1508,10 @@ Dźwięk	Ses
 Dźwięk Honoru	Onur Sesi
 Dźwięki zabójstw (boss, metin, gracz)	Öldürme sesleri (boss, Metin, oyuncu)
 Earrings	Küpe
+Echa Mocy	Kuvvet Yankıları
 Echo Grzmotu	Gök Gürültüsü Yankısı
+Echo Siły	Güç Yankısı
+Echo Umiejętności	Beceri Yankısı
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	Veritabanı Düzenleyici -> Uygula -> Güncel istemci dosyalarını indir (zip)
 Edytowanie sklepu	Dükkân Düzenleme
 Edytuj	Düzenle
@@ -1556,6 +1574,7 @@ Eliksir Witalności (M)	Canlılık Özütü (M)
 Eliksir Witalności (S)	Canlılık Özütü (S)
 Eliksir Witalności (XL)	Canlılık Özütü (XL)
 Eliksir jest pusty,|udaj się do Alchemika.	Özüt boş,|Simyacıya git.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	İksir, araştırma için ayrılmış eşyaların kalitesini artırır ve kabul edilme şansını yükseltir. Bu eşya ticarete uygundur.
 Elit. Ogn. Krol Zodiaku	Zodyak Seçkin Ateş Kralı
 Elit. Ork Czar. Zodiaku	Zodyak Seçkin Ork Büyücüsü
 Elit. Ork Gen. Zodiaku	Zodyak Seçkin Ork Generali
@@ -1595,6 +1614,10 @@ Esencja Wody	Su Özü
 Eskorta nie powiodła się.	Eskort başarısız oldu.
 Eun-Jung Zodiaku	Zodyak Eun-Jung
 Event Boss Świata jest teraz wyłączony.	Dünya Bossu etkinliği şu anda kapalı.
+Event Płatków Śniegu	Kar Tanesi Etkinliği
+Event Płatków Śniegu dobiegł końca.	Kar Tanesi Etkinliği sona erdi.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Kar Tanesi Etkinliği: Kar Tanesi Sihri kazandın.
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Kar Tanesi Etkinliği: etkinlik penceresi bir istemci güncellemesiyle gelecek. Takasları başkentteki Noel Baba'da yapabilirsin.
 Event doświadczenia: +%d%%	Tecrübe etkinliği: +%%%d
 Event dropu przedmiotów: +%d%%	Eşya düşme etkinliği: +%%%d
 Event dropu yang: +%d%%	Yang düşme etkinliği: +%%%d
@@ -1604,6 +1627,8 @@ Event wyłączony	Etkinlik kapalı
 Eventy (bonus imperium)	Etkinlikler (krallık bonusu)
 Eventy w dniu %s:	%s günündeki etkinlikler:
 Eventy wylaczone	Etkinlikler kapalı
+Ewolucja	Evrim
+Ewolucja: %s	Evrim: %s
 Ewoluować szatę za %s Yang i materiał?	Kıyafet %s Yang ve malzeme karşılığında evrimleştirilsin mi?
 Expimy razem	Birlikte EXP Kasalım
 Expimy: polują wokół ciebie.	Birlikte EXP Kasalım: etrafında avlanırlar.
@@ -1666,6 +1691,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	Katmanl�
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	At kuyruğuna benzeyen bir saç modeli. Karakterinin saç modelini kalıcı olarak değiştirir.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Uzun at kuyruklu bir saç modeli. Karakterinin saç modelini kalıcı olarak değiştirir.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	At kuyruklu bir saç modeli. Karakterinin saç modelini kalıcı olarak değiştirir.
+Fryzura znowu widoczna.	Saç stili yine görünür.
 Fryzury +	Saç Modelleri +
 Funkcja	İşlev
 Funkcja będzie dostępna za: %s.	Bu özellik şu süre sonra kullanılabilir olacak: %s.
@@ -1682,6 +1708,7 @@ Gatunek: %s	Tür: %s
 Gaya	Gaya
 Gaya za ponowną próbę	Tekrar deneme için Gaya
 Gaya: %d (masz %d)	Gaya: %d (sende %d var)
+Gałązka bałwana	Kardan Adam Dalı
 Gałąź wciąż bijąca życiem, tętniąca energią.	Hâlâ hayatla atan, enerjiyle dolu bir dal.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	Mühür %%100'e kadar zayıfladığında Balathor ölümcül bakışını size çevirecek. (Mühür Zayıflaması: %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	Kullandığında karakterinin Hareket Hızı 30 artar. Süre oyundan çıkmış olsan bile işler.
@@ -1813,6 +1840,7 @@ Gwiazda Nocy	Gece Yıldızı\r\n
 Gwiazda Północy (PB)	Kutup Yıldızı (TS)
 Gwiazda Północy (SZC)	Kutup Yıldızı (ZÇ)
 Gwiezdny Skarb	Yıldız Hazinesi
+Góra Grzmotów	Gök Gürültüsü Dağları
 Górnik	Madenci
 Górski Behemot	Dağ Behemotu
 Góry Gromu	Gök Gürültüsü Dağları
@@ -2014,10 +2042,12 @@ Jadeit Słońca	Güneş Yeşimi
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	Diğer hayvanların yumurtaları ve mühürleri süreyi yeniler.
 Jajko wielkanocne	Paskalya Yumurtası
 Jajo Aamona	Aamon Yumurtası
+Jajo Czerwonego Smoczka	Kırmızı Ejderha Yavrusu Yumurtası
 Jajo Feniksa	Anka Yumurtası
 Jajo Grubego Mini Kata	Şişman Mini Cellat Yumurtası
 Jajo Hydry	Hydra Yumurtası
 Jajo Mini Azraela	Mini Azrail Yumurtası
+Jajo Smoczka	Ejderha Yavrusu Yumurtası
 Jajo Smoka	Ejderha Yumurtası
 Jajo Smoka Balathora wraca na swoje miejsce.	Balathor'un Ejderha Yumurtası yerine geri dönüyor.
 Jajo Strażnika	Muhafız Yumurtası
@@ -2084,6 +2114,7 @@ Jedyni w swoim rodzaju	Eşsiz Olanlar
 Jedzenie (max. 2)	Yiyecek (en fazla 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Hikâyesi çoktan unutuldu, ama adı hâlâ bir efsane. Genç Kahramanlar silahı: aldıktan 15 gün sonra kaybolur (takılı olsa bile). Geliştirilemez, bonusları değiştirilemez veya eklenemez, zihin taşı takılamaz, takas edilemez, satılamaz ve depoya konamaz.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	Gizemli içerikli bir lolipop. Verir: +%50 EXP, +%20 saldırı hızı, +%20 büyü hızı, +%30 saldırı, +%10 maks. HP, +%10 maks. SP.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	Üzerinde ürkütücü bir balkabağı yüzü oyulmuş bir sandık. Değerli içeriğini görmek için aç - biraz şansla içinden Balkabağı Maskesi Kartı çıkabilir.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	Projeyi düzenli olarak desteklemenin bir yolu ve aynı zamanda oyuncu için en iyi pakettir;[ENTER]premium oyunculara katıldığında aldıkların için en iyi fiyat/değer oranını sunar.
 Jestem pewny, że nie mogę podejść bliżej.	Daha fazla yaklaşamayacağımdan eminim.
 Jesteś połączony z kanałem specjalnym.	Özel kanala bağlısın.
@@ -2104,6 +2135,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	Sen veya Hazine Goblini ölürseniz sefer başarısız olur.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	Grafiklerde sorun varsa 'Sistem Seçenekleri' veya 'CONFIG.exe' seç
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	Kapalı [5], açık bir kartla bitişikse,
+Ji Jin	Ji Jin
 Jin Bing (lód)	Jin Bing (buz)
 Jin Bing (mrok)	Jin Bing (karanlık)
 Jin-Hee Zodiaku	Zodyak Jin-Hee
@@ -2150,7 +2182,10 @@ Kamień Duszy Antymagii	Anti-Büyü Zihin Taşı
 Kamień Księżycowy	Ay Taşı
 Kamień Maat (PB)	Maat Taşı (TS)
 Kamień Maat (SZC)	Maat Taşı (ZÇ)
+Kamień Metin	Metin taşı
 Kamień Metin z Yohara	Yohara Metin Taşı
+Kamień Metin: Nie otrzymano	Metin taşı: Alınmadı
+Kamień Metin: Otrzymano	Metin taşı: Alındı
 Kamień Mocy Demonów	Şeytan Güç Taşı
 Kamień Mocy Żywiołów	Element Güç Taşı
 Kamień Ochrony Żywiołów	Element Koruma Taşı
@@ -2217,6 +2252,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	Kentauros
 Kerberos	Kerberos
 Kiedy	Ne zaman
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Grup lideri bu kitabı kuşandığı sürece grup %100 daha fazla deneyim puanı kazanır. (Takas edilemez!)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Bu kahverengi bağlı saç modeli bir zamanlar savaşçıların geleneksel saç şekliydi. Karakterinin saç modelini kalıcı olarak değiştirir.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Bu kırmızı bağlı saç modeli bir zamanlar savaşçıların geleneksel saç şekliydi. Karakterinin saç modelini kalıcı olarak değiştirir.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Bu mor bağlı saç modeli bir zamanlar savaşçıların geleneksel saç şekliydi. Karakterinin saç modelini kalıcı olarak değiştirir.
@@ -2261,10 +2297,12 @@ Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	Ödül olarak
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	Ödül olarak Aventurin Hazinesi'ni almak için buraya tıkla.
 Kliknij umiejętność powyżej.	Yukarıdan bir yeteneğe tıkla.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	Eşyaya gitmek için bir satıra tıkla. Şans: tarif, yükseltme, sandık.
+Kliknij środek koła, aby zakręcić.	Çevirmek için çarkın ortasına tıkla.
 Kliknij, aby go wyjąć.	Çıkarmak için tıkla.
 Kliknij, aby pokazać.	Göstermek için tıkla.
 Kliknij, aby ukryć.	Gizlemek için tıkla.
 Kliknij, aby wybrać ten przepis.	Bu tarifi seçmek için tıkla.
+Kliknij, aby włączyć lub wyłączyć.	Açmak veya kapatmak için tıkla.
 Kliknij, aby zapomnieć (Pet Revertus)	Unutmak için tıkla (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	Kalan bekleme süresini görmek için tıkla.
 Kliknij: następny pet (%d/%d)	Tıkla: sonraki evcil hayvan (%d/%d)
@@ -2309,6 +2347,7 @@ Kolor umiejętności %s został zapisany.	%s yeteneğinin rengi kaydedildi.
 Kolor ustawisz od poziomu P tej umiejętności.	Rengi bu yeteneğin P seviyesinden itibaren ayarlayabilirsin.
 Kolorowe jajko wielkanocne	Renkli bir Paskalya yumurtası
 Kolory	Renkler
+Koloseum	Kolezyum
 Kolumna Węży	Yılan Sütunu
 Kolumna z Muszli	Deniz Kabuğu Sütunu
 Komandor z Yohara	Yohara Komutanı
@@ -2432,6 +2471,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	Arezzo koleksiyonundan kostüm (Viking Seti). Takıldıktan sonra 30 gün etkilidir.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	Arezzo koleksiyonundan kostüm (Yaldızlı Set). Takıldıktan sonra 30 gün etkilidir.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	Arezzo koleksiyonundan kostüm (Altın Ejderha Seti). Takıldıktan sonra 30 gün etkilidir.
+Kostium znowu widoczny.	Kostüm yine görünür.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	Yoldaşın kostümü, saç modeli, silah görünümü, bineği ve kuşağı.
 Kostium: %s, dopóki brakuje bonusów, potem %s	Kostüm: bonuslar eksik olduğu sürece %s, sonra %s
 Kostiumy Buffi nie dają bonusów.	Buffi kostümleri bonus vermez.
@@ -2592,6 +2632,8 @@ Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce s
 Koło Cor Daemonis	Cor Daemonis Çarkı
 Koło Dyniowych Płomieni	Balkabağı Alevleri Çarkı
 Koło Fortuny	Kader Çarkı
+Koło Fortuny jest teraz wyłączone.	Kader Çarkı şu an devre dışı.
+Koło Fortuny: otrzymujesz %s.	Kader Çarkı: %s kazandın.
 Koło Księżycowego Ognia	Ay Ateşi Çarkı
 Koło Księżycowego Wilka	Ay Kurdu Çarkı
 Koło Losu	Kader Çarkı
@@ -2676,6 +2718,7 @@ Księga Dzielnego Zwierza	Cesur Evcil Hayvan Kitabı
 Księga Dzikiego Zwierza	Vahşi Evcil Hayvan Kitabı
 Księga Erudyty	Âlimin Kitabı
 Księga Lekkie jak Piórko	Tüy Kadar Hafif Kitabı
+Księga Lidera+	Liderin Kitabı+
 Księga Misji (W.Płn.W.)	Görev Kitabı (K.Rüzgârı V.)
 Księga Młodego Zwierza	Genç Evcil Hayvan Kitabı
 Księga Nieśmiertelności	Ölümsüzlük Kitabı
@@ -2979,6 +3022,7 @@ Mapy	Haritalar
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	Doğma dosyalarındaki haritalar ve bosslarından gelen zindanlar (seferler).
 Marmur Błogosławieństwa	Kutsama Mermeri
 Marmur Poli:	Biçim Bilyesi:
+Marmur Rybaka	Balıkçı Mermeri
 Marmur Rybaka jest aktywny	Balıkçılık Küresi etkin
 Marmur Zielarza	Şifacı Mermeri
 Marmur dodany do EQ.	Bilye envantere eklendi.
@@ -2995,6 +3039,14 @@ Maska Dziadka Mroza	Noel Baba Maskesi
 Maska Dziadka Mroza+	Noel Baba Maskesi+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	Ezoterik Maskesi, yüzyıllardır Kaplan Tanrı Sabah kültüne bağlı gizli sanatların ustaları tarafından takılan mistik bir eserdir. Ezoteriklerin ruhani vizyonlarından esinlenen el boyaması desenler, ruhlar dünyasıyla bağı ve mistik güçlerin kavranışını simgeler.
 Maska Sabaha	Sabah'ın Maskesi
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Erkek Şaman için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Kadın Şaman için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Kadın Savaşçı için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Savaşçı için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Kadın Ninja için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Kadın Sura için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Erkek Ninja için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Erkek Sura için maske. 7 gün geçerlidir, özellik rastgele belirlenir. Mevcut saç stilinin yerini alır.
 Masywna Lodowa Ściana	Kocaman Buz Duvarı
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	%d Dublonun var. Tekrar girmeden önce harca.
 Masz już cele misji.	Zaten görev hedeflerin var.
@@ -3013,6 +3065,7 @@ Masz za mało Yang na to uszlachetnianie.	Bu yüceltme için yeterli Yang'ın yo
 Masz za mało Yang na tę rozbudowę.	Bu genişletme için yeterli Yang'ın yok.
 Masz za mało Yang.	Yeterli Yang'ın yok.
 Masz za mało latorośli tego kwiatu.	Bu çiçeğin yeterli filizi sende yok.
+Masz za mało śnieżek lub gałązek bałwana.	Yeterli Kartopu veya Kardan Adam Dalına sahip değilsin.
 Masz za niski poziom na tę rozbudowę.	Bu genişletme için seviyen çok düşük.
 Masz: %d / %d	Sende var: %d / %d
 Maszt	Direk
@@ -3094,13 +3147,17 @@ Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu
 Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu u Seon-Hae - do przedmiotów na 30. poziom. Jeden odłamek daje 2% szansy, najwyżej 10 naraz (20%).	Seon-Hae'de 6. veya 7. bonusun belli bir olasılıkla eklenmesini sağlayan malzeme - 30. seviye eşyalar için. Bir kırıntı %2 şans verir, aynı anda en fazla 10 tane (%20).
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 0-29.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 0-29.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 105-119.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 105-119.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 106-119. 105. seviye eşyalar: Sarı Parlak Parça.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 120 i wyżej.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 120 ve üzeri.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 30-39.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 30-39.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 31-39. 30. seviye eşyalar: Gri Parlak Parça.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 40-49.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 40-49.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 50-59.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 50-59.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 60-74.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 60-74.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 75-89.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 75-89.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 76-89. 75. seviye eşyalar (ör. Kin Kılıcı): Yeşil Parlak Parça.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 90-104.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 90-104. 96. seviye silah, zırh ve kasklar: Sarı Parlak Parça.
 Materiały	Malzemeler
 Materiały Rzemieślnicze	Zanaat Malzemeleri
 Materiały ulepszeń	Yükseltme malzemeleri
@@ -3380,6 +3437,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	Şu kartları yakalayabilir: [1],
 Może schwytać karty: [K]	Şu kartları yakalayabilir: [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Bazı hayalperestleri yere indirebilir. Genç Kahramanlar silahı: aldıktan 15 gün sonra kaybolur (takılı olsa bile). Geliştirilemez, bonusları değiştirilemez veya eklenemez, zihin taşı takılamaz, takas edilemez, satılamaz ve depoya konamaz.
 Możesz mieć najwyżej %d własnych kategorii.	En fazla %d özel kategorin olabilir.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Kar Tanesi Sihri aktifken canavarları yenerek Kardan Adam Dalı elde edebilirsin.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Kar Tanesi Sihri aktifken canavarları yenerek Kartopu elde edebilirsin.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	Theowahdan'da takıların (bileklik, kolye, küpe) ve kalkanın özelliklerini belirli bir emilim oranıyla aura kıyafetine aktarabilirsin. En yüksek seviye: 250 (%25 emilim). Ticareti yapılabilir.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	Theowahdan'da takıların (bileklik, kolye, küpe) ve kalkanın özelliklerini belirli bir emilim oranıyla aura kıyafetine aktarabilirsin. Aura runleriyle aura kıyafetini geliştirebilirsin. 49. seviyeye kadar geliştirilebilir ve 49. seviyeden itibaren evrimleştirilebilir.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	Theowahdan'da takıların (bileklik, kolye, küpe) ve kalkanın özelliklerini belirli bir emilim oranıyla aura kıyafetine aktarabilirsin. Aura runleriyle aura kıyafetini geliştirebilirsin. 99. seviyeden itibaren evrimleştirilebilir.
@@ -3405,6 +3464,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	Lonca bölgesinde güne
 Można przywołać Enasira.	Enasir çağrılabilir.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Yayın kirişini gerip oku saldığında uğursuz sözler duyulabilir. Genç Kahramanlar silahı: aldıktan 15 gün sonra kaybolur (takılı olsa bile). Geliştirilemez, bonusları değiştirilemez veya eklenemez, zihin taşı takılamaz, takas edilemez, satılamaz ve depoya konamaz.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	Yalnızca Sung Mahi'nin Cehennem Kulesi'nde kullanılabilir.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	15 Kar Tanesi Değneği ile takas edilebilir.
 Można znać tylko jedną ripostę.	Yalnızca bir karşı saldırı bilinebilir.
 Mroczna Paproć	Karanlık Eğrelti
 Mroczna Wieża	Karanlık Kule
@@ -3495,7 +3555,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	%d. konum (%s) mevcut yerinle değiştirilsin mi?
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	Fazlalık %d (her 100'de bayılma ve yavaşlatma +%%1)
 Nadwyżka %d (prędkość ruchu +1 co 100)	Fazlalık %d (her 100'de hareket hızı +1)
+Nagroda jest w ekwipunku.	Ödül envanterinde.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	Sung Mahi'nin Cehennem Kulesi'nde bir seviyeyi 1. bitiren kahramanlar için sıralama ödülü.
+Nagroda specjalna	Özel ödül
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	Kralı Yakala oyununda 550 veya daha fazla puan ve sıralamada ilk on içinde yer almanın ödülü. Açmak için sağ tıkla.
 Nagroda za grę Złap Króla z wynikiem od 10 do 399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Kralı Yakala oyununda 10 ile 399 arası puanın ödülü. Açmak için sağ tıkla.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Kralı Yakala oyununda 400 ile 549 arası puanın ödülü. Açmak için sağ tıkla.
@@ -3508,6 +3570,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	Akrep Harabeleri'nde Kral Akrep'i yenmenin ödülü. Açmak için sağ tıkla.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	Kadim Orman'da Orman Kraliçesi'ni yenmenin ödülü. Açmak için sağ tıkla.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	Wukong Tepesi'nde WuKong'u yenmenin ödülü. Açmak için sağ tıkla.
+Nagrody (losowań: %d)	Ödüller (çekiliş: %d)
 Nagrody do odebrania: %d	Alınacak ödüller: %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	Ödülleri yalnızca en az birini aldıktan sonra sıfırlayabilirsin.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	Ödül verilmez. Yeni görevler bir sonraki seviyede görünecek.
@@ -3519,6 +3582,7 @@ Najbliższy	En yakın
 Najczęściej zabijani	En sık öldürülenler
 Najdłuższa sesja	En uzun oturum
 Najedź myszką na przedmiot, aby zobaczyć opis.	Açıklamasını görmek için fareyi bir eşyanın üzerine getir.
+Najemnicy	Paralı Askerler
 Najlepsza sesja (yang)	En iyi oturum (yang)
 Najlepszy czas: %s	En iyi süre: %s
 Najpierw dezaktywuj Relikt Duszy.	Önce Ruh Kalıntısını devre dışı bırak.
@@ -3785,10 +3849,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	Bu kuşaktan emilen efsunlar
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	Bir loncaya üye değilken Lonca Modunu etkinleştiremezsin.
 Nie możesz dodać tego przedmiotu.	Bu eşyayı ekleyemezsin.
 Nie możesz dodać więcej przedmiotów.	Daha fazla eşya ekleyemezsin.
+Nie możesz już tego wymienić.	Bunu artık takas edemezsin.
+Nie możesz już tego zrobić, ponieważ event skończył się.	Etkinlik sona erdiği için artık bunu yapamazsın.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	Daha fazla Dublon tutamazsın. Ödülleri görmek için bir kısmını harca.
 Nie możesz nakarmić zwierzaka nim samym.	Hayvanı kendisiyle besleyemezsin.
 Nie możesz porządkować ekwipunku po śmierci.	Öldükten sonra envanteri düzenleyemezsin.
 Nie możesz porządkować magazynu po śmierci.	Ölüyken depoyu düzenleyemezsin.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Daha fazla Kardan Adam Dalına sahip olamazsın.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	Daha fazla Kartopuna sahip olamazsın.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	Dükkânda bu yuvaya eşya koyamazsın.
 Nie możesz położyć przedmiotu na innym przedmiocie.	Bir eşyayı başka bir eşyanın üzerine koyamazsın.
 Nie możesz się teleportować do NPC wrogiego królestwa.	Düşman krallığın bir NPC'sine ışınlanamazsın.
@@ -3817,6 +3885,7 @@ Nie można teraz kupić.	Şu anda satın alınamıyor.
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	Envanter şu an düzenlenemez - ticareti, dükkanı veya başka bir pencereyi kapat.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	Depo şu anda düzenlenemiyor - ticareti, dükkânı veya diğer pencereyi kapat.
 Nie należysz do żadnej gildii.	Hiçbir loncaya üye değilsin.
+Nie otrzymano	Alınmadı
 Nie otrzymujesz doświadczenia.	Tecrübe puanı kazanmazsın.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	Eşya toplamaz (Z / ~ her zamanki gibi).
 Nie podnoszę	Toplamıyorum
@@ -4075,6 +4144,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	At seviye 30'dan itibaren: 1. �
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	G1'den P'ye: Buffi Ruh Taşı (kullan).
 Od G1 do P: Kamień Duchowy+.	G1'den P'ye: Ruh Taşı+.
 Od M1 do G1: księgi.	M1'den G1'e: kitaplar.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Yenilen canavarlardan Kartopu ve Kardan Adam Dalı toplayabilirsin.
 Od:	Başlangıç:
 Od: %s Do: %s	Başlangıç: %s Bitiş: %s
 Odbicie Ataku Fizycznego: %.1f%%	Fiziksel Saldırı Yansıtma: %.1f%%
@@ -4395,11 +4465,15 @@ Ostrze Złotego Smoka	Altın Ejderha Palası
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Ruhu bedenden kesip alabilecek kadar keskin bir bıçak. Genç Kahramanlar silahı: aldıktan 15 gün sonra kaybolur (takılı olsa bile). Geliştirilemez, bonusları değiştirilemez veya eklenemez, zihin taşı takılamaz, takas edilemez, satılamaz ve depoya konamaz.
 Ostrze wypełnione mocą mrocznego smoka.	Karanlık ejderhanın gücüyle dolu bir bıçak.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	Seni enerjiyle dolu bir aura çevreliyor. Ejderha ateşinden dövülmüş bu yüzük, Meley'in İni'ndeki heykelleri göz açıp kapayıncaya kadar yok eder - heykeller maviyle parladığında bir heykelin yanında dur ve yüzüğe sağ tıkla. İn'den çıkınca kaybolur.
+Otrzymano	Alındı
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	Okuduğunda 1 Binicilik Beceri Puanı kazanırsın. Okunduktan sonra kaybolur.
 Otrzymałeś %s.	%s aldın.
+Otrzymujesz	Aldığın ödül
 Otrzymujesz %d Kluczy Goblina.	%d Goblin Anahtarı alıyorsun.
 Otrzymujesz %s Gaya.	%s Gaya alıyorsun.
 Otrzymujesz 1 Doblona.	1 Dublon alıyorsun.
+Otrzymujesz 1 gałązkę bałwana.	1 Kardan Adam Dalı aldın.
+Otrzymujesz 1 śnieżkę.	1 Kartopu aldın.
 Otrzymujesz 100 Doblonów.	100 Dublon alıyorsun.
 Otrzymujesz jedną z wymienionych nagród.	Sayılan ödüllerden birini alırsın.
 Otrzymujesz kartę królewską.	Bir kral kartı alıyorsun.
@@ -4422,6 +4496,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	Savaşta %d sn. boyunca rüz
 Otrzymujesz odporność na ziemię na %d sek. w walce	Savaşta %d sn. boyunca toprak direnci kazanırsın
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	%s unvanını aldın. Onu unvan penceresinde kuşan (karakter penceresindeki portre).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	Savaşta %50 daha fazla tecrübe puanı kazanırsın.
+Otrzymujesz Śnieżnego Bambi.	Bir Kar Tanesi Bambi aldın.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Bir Kar Tanesi Değneği aldın.
+Otrzymujesz Śnieżną Kometę.	Bir Kar Tanesi Yıldızı aldın.
 Otrzymujesz: %s.	Alıyorsun: %s.
 Otrzymywane Obrażenia +%d%%	Alınan Hasar +%%%d
 Otrzymywane obrażenia +%.0f%%	Alınan Hasar +%.0f%%
@@ -4751,6 +4828,7 @@ Platynowa Woda	Platin Su
 Platynowe Pudełko Kart Potwora	Platin Canavar Kartı Kutusu
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	Platin kutu her zaman tüm kartlar arasından rastgele bir Canavar Kartı içerir - 18 görev seviyesinin her birinden, Yohara canavarları dahil. Kartı koleksiyonuna eklemek için kullan (Canavar Kartları penceresi, J tuşu). Ticareti yapılamaz ve depoda saklanamaz.
 Platynowy Sok	Platin Meyve Suyu
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	pack\\dbdata dosyaları zipten değil - oyun açıkken mi çıkarıldı?
 Po ewolucji:	Evrimden sonra:
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	Bu bileti Seyis'e gösterdiğinde belirli bir süre ata binebileceksin.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	Şampiyon seviyesine ulaştıktan sonra bu parşömenle gizli bir yere ışınlanabilirsin. Enigma Tapınağı'na vardığında turun başlangıcına hazırlanmak için 1 dk. zamanın olduğunu unutma. Ardından tapınaktan ışınlanmadan önce savaşı başlatmak için 4 dk. zamanın var. (Şimdilik kullanımı yok - Yohara'nın bir sonraki güncellemesiyle gelecek.)
@@ -4806,6 +4884,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	Savaş sırasında ver
 Podczas walki otrzymasz efekt eliksiru księżyca	Savaşta ay iksirinin etkisini alırsın
 Podczas walki otrzymasz efekt eliksiru słońca	Savaşta güneş iksirinin etkisini alırsın
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Düşmana arkadan yaklaş ve ölümcül bir darbe indir.|Güçlendiren: Güç (++), Çeviklik (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Düşmana hızla yaklaş ve ölümcül bir darbe indir.|Güçlendiren: Güç (++), Çeviklik (++).
 Podglad EQ	EQ önizleme
 Podgląd niedostępny.	Önizleme mevcut değil.
 Podgląd skrzynki	Sandık önizlemesi
@@ -4918,6 +4997,7 @@ Polowanie na metiny zamiast na zwykle potwory.	Sıradan canavarlar yerine Metin 
 Pomarańczowa Woda	Turuncu Su
 Pomarańczowy Sok	Turuncu Meyve Suyu
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	Seçilen mod için fiyatı bulunmayan %d eşya atlandı.
+Pomiń animację	Animasyonu atla
 Pomoc Smoka Buffi	Buffi'nin Ejderha Yardımı
 Pomocy!	Yardım!
 Pomocy: walczą z tym, co cię atakuje.	Yardım: sana saldıranla savaşırlar.
@@ -4936,6 +5016,7 @@ Poniedziałek	Pazartesi
 Poniżej %d godz.	%d sa. altı
 Ponowne użycie po %s	%s sonra tekrar kullanılabilir
 Ponowne użycie za: %d min %d s	Tekrar kullanım: %d dk %d sn sonra
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	Araştırma için ayrılmış eşyaların kalitesini artırır ve kabul edilme şansını yükseltir.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	Araştırma için hazırlanan eşyaların kalitesini artırır ve kabul edilme şanslarını yükseltir. Biyolog Chaegirab'a veya Seon-Pyeong'a araştırma için verilen bir sonraki eşya, %60 yerine %90 kabul edilme şansına sahip olur. Yohara görevleri için geçerli değildir.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	Araştırma için hazırlanan eşyaların kalitesini artırır ve kabul edilme şanslarını yükseltir. Biyolog Chaegirab'a veya Seon-Pyeong'a araştırma için verilen bir sonraki eşya, %60 yerine %90 kabul edilme şansına sahip olur. Yohara görevleri için geçerli değildir. Bu eşyanın ticareti yapılamaz.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	Araştırma için hazırlanan eşyaların kalitesini artırır ve kabul edilme şanslarını yükseltir. Biyolog Chaegirab'a veya Seon-Pyeong'a araştırma için verilen bir sonraki eşya, %60 yerine %90 kabul edilme şansına sahip olur. Yohara görevleri için geçerli değildir. Bu eşyanın ticareti yapılabilir.
@@ -4997,6 +5078,7 @@ Potrzebujesz %d Kart Nowego Początku.	%d Yeni Başlangıç Kartı gerekiyor.
 Potrzebujesz Resetu Sklepu Gaya.	Bir Gaya Dükkânı Sıfırlamasına ihtiyacın var.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	Bir Hayvan Kader Küresi gerekiyor (Çeşitli Eşya Satıcısı).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	PvP Modunu kullanabilmek için en az %d. seviyede olmalısın.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Daha 15 Kar Tanesi Değneğine ihtiyacın var.
 Potrzebujesz pieczęci Buffi.	Bir Buffi mührüne ihtiyacın var.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	Kılıç, Koruma, Süs ve Işık Ruhundan birer tane gerekir.
 Potrzebuję Wędki.	Bir Oltaya ihtiyacım var.
@@ -5038,6 +5120,7 @@ Powszechne mięso, cenione za smak.	Lezzeti nedeniyle değer verilen yaygın bir
 Powód	Sebep
 Powód zgłoszenia:	Bildirim sebebi:
 Poz.	Sv. 
+Poz. / CL	Sv. / CL
 Poz. czempiona	Şampiyon sv.
 Poziom %d	Seviye %d
 Poziom %d (%s), absorpcja %.1f%%	Seviye %d (%s), emilim %%%.1f
@@ -5187,6 +5270,7 @@ Przeb. Księga Zwierza	Uyanmış Evcil Hayvan Kitabı
 Przebicie	Delme
 Przebicie bloku	Blok delme
 Przebicie odpornosci na omdlenie	Bayılma direncini delme
+Przebudzenie Echa	Yankı Uyanışı
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	Hayvanlar hakkında bilgiyle dolu uyanmış bir kitap. Rastgele bir Hayvan Kitabı almak için aç (Evcil Hayvan Kitap Sandığı'ndaki gibi).
 Przebudzony	Uyanmış
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	Bir silahı, zırhı veya kostümü üstteki yuvalardan birine sürükle.
@@ -5583,6 +5667,7 @@ Rozmiar okna:	Pencere boyutu:
 Rozpadlina Dusz	Ruh Yarığı
 RozpadlinaD. 1830 15794	AlçakYarık 1830 15794
 Rozpocznij	Başlat
+Rozpoczął się Event Płatków Śniegu.	Kar Tanesi Etkinliği başladı!
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	Büyü Dağıtma'nın rakibi sersemletme şansı %%%d
 Rozszerzenie	Genişletme
 Rozszerzenie Sklepu Gaya	Gaya Dükkânı Genişletme
@@ -6104,6 +6189,7 @@ Skrzynia Nemere (PB)	Nemere Sandığı (TS)
 Skrzynia Nimfy Wodnej	Su Perisi Sandığı
 Skrzynia Piasków	Kumlar Sandığı
 Skrzynia Przebudzenia	Uyanış Sandığı
+Skrzynia Płatków Śniegu	Kar Tanesi Sandığı
 Skrzynia Rankingu Wieży	Cehennem K. sıralama snd
 Skrzynia Razadora (PB)	Razador Sandığı (TS)
 Skrzynia Sierpu	Hilal Sandığı
@@ -6136,6 +6222,7 @@ Skróty klawiszowe	Kısayol Tuşları
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	Donmuş Ejderha Yumurtası %d sn. içinde kaybolmadan önce saldırılarını ona yoğunlaştır.
 Skóra Przeklętego Niedźwiedzia	Lanetli Ayı Postu
 Skóra Przeklętego Tygrysa	Lanetli Kaplan Postu
+Skórka broni znowu widoczna.	Silah görünümü yine görünür.
 Skąd	Kaynak
 Składnik do produkcji lekarstwa iluzji.	Yanılsama ilacı yapmak için bir bileşen.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	Demircide Ruh Taşı yükseltme malzemesi (+4'ten itibaren): Büyülü Toz ile birlikte sonraki kademeler için 1, 1, 2, 2, 3 adet gerekir. Güçlü Buz Cadısı (Sürgün Mağarası), Beran-Setaou (Ejderha İni) ve Orman Kraliçesi (Kadim Orman) düşürür.
@@ -6220,6 +6307,7 @@ Sprzedaż: bez powiadomienia	Satış: bildirim yok
 Sprzedaż: tylko linijka na czacie (bez szeptu)	Satış: yalnızca sohbet satırı (fısıltı yok)
 Spróbować awansu konia na %d poziom?	Atı %d. seviyeye terfi ettirmeyi dene?
 Spróbuj awansu	Terfi dene
+Spróbuj ponownie za %d min.	Lütfen %d dakika sonra tekrar dene.
 Spróbuj ponownie za chwilę.	Biraz sonra tekrar dene.
 Spróbuj później.	Daha sonra tekrar dene.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Çanları düşmanının üzerine indir ve yankılanan ses kafatasını parçalasın. Genç Kahramanlar silahı: aldıktan 15 gün sonra kaybolur (takılı olsa bile). Geliştirilemez, bonusları değiştirilemez veya eklenemez, zihin taşı takılamaz, takas edilemez, satılamaz ve depoya konamaz.
@@ -6300,6 +6388,31 @@ Stone	Taş
 Stop: główna nagroda	Dur: ana ödül
 Stopien absorpcji: %d%%	Emilim oranı: %%%d
 Stopien absorpcji: %d%% - %d%%	Emilim oranı: %%%d - %%%d
+Stopień 2.	2.Seviye
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2.Seviye yok, 3.Seviye yok, 4.Seviye yok, Metin taşı yok
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2.Seviye yok, 3.Seviye yok, 4.Seviye yok, Metin taşı var
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2.Seviye yok, 3.Seviye yok, 4.Seviye var, Metin taşı yok
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2.Seviye yok, 3.Seviye yok, 4.Seviye var, Metin taşı var
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2.Seviye yok, 3.Seviye var, 4.Seviye yok, Metin taşı yok
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2.Seviye yok, 3.Seviye var, 4.Seviye yok, Metin taşı var
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2.Seviye yok, 3.Seviye var, 4.Seviye var, Metin taşı yok
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2.Seviye yok, 3.Seviye var, 4.Seviye var, Metin taşı var
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2.Seviye var, 3.Seviye yok, 4.Seviye yok, Metin taşı yok
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2.Seviye var, 3.Seviye yok, 4.Seviye yok, Metin taşı var
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2.Seviye var, 3.Seviye yok, 4.Seviye var, Metin taşı yok
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2.Seviye var, 3.Seviye yok, 4.Seviye var, Metin taşı var
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2.Seviye var, 3.Seviye var, 4.Seviye yok, Metin taşı yok
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2.Seviye var, 3.Seviye var, 4.Seviye yok, Metin taşı var
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2.Seviye var, 3.Seviye var, 4.Seviye var, Metin taşı yok
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2.Seviye var, 3.Seviye var, 4.Seviye var, Metin taşı var
+Stopień 2.: Nie otrzymano	2.Seviye: Alınmadı
+Stopień 2.: Otrzymano	2.Seviye: Alındı
+Stopień 3.	3.Seviye
+Stopień 3.: Nie otrzymano	3.Seviye: Alınmadı
+Stopień 3.: Otrzymano	3.Seviye: Alındı
+Stopień 4.	4.Seviye
+Stopień 4.: Nie otrzymano	4.Seviye: Alınmadı
+Stopień 4.: Otrzymano	4.Seviye: Alındı
 Stopień absorpcji: %.1f%%	Emilim oranı: %%%.1f
 Stopień: %s	Kademe: %s
 Straszydlo Zodiaku	Zodyak Hortlak
@@ -6403,6 +6516,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	Dükkânın top
 Sun Herb	Güneş Otu
 Super Kamienie Metin (+%d)	Süper Metin Taşları (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	Katkı (en fazla 5 adet): Küçük +%1, Orta +%2, Büyük +%4, Güçlü +%10 (adet başına).
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	Eklemeler (en fazla 5) şansı artırır - Parçacık ne kadar çoksa o kadar artar.
 Sura (Broń)	Sura (Silah)
 Sura (Czarna Magia)	Sura (Kara Büyü)
 Sura Armor	Sura Zırhı
@@ -6503,6 +6617,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	Şans: %%%d
 Szansa: %s%%	Şans: %%%s
 Szansa: %s%% (+%d%%)	Şans: %%%s (+%%%d)
+Szanse na nagrody	Ödül şansları
 Szara Mikstura	Gri İksir
 Szara Woda	Gri Su
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	Birleştirme başarısız olursa Kuşak 2 yok olacak.
@@ -6865,6 +6980,7 @@ The store is closed. You cannot sell items.	Dükkân kapalı. Eşya satamazsın.
 Theowahdan	Theowahdan
 This item is not available for sale at this time.	Bu eşya şu anda satışa uygun değil.
 Tigris Zodiaku	Zodyak Tigris
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	Düşmanını inanılmaz bir hızla kes.|Güçlendiren: Güç (++).
 To jajo straciło ważność.	Bu yumurtanın süresi doldu.
 To nie jest Suplement albo nie można go teraz użyć.	Bu bir Katkı değil veya şu anda kullanılamaz.
 To nie jest księga umiejętności.	Bu bir yetenek kitabı değil.
@@ -6901,6 +7017,7 @@ Trafienia	İsabetler
 Transfer bonusów	Efsun Aktarımı
 Transfer obrazen do PM	Hasarı SP'ye Aktarma
 Transformuj kostium	Kostümü Dönüştür
+Transporter Peta	Pet Taşıyıcısı
 Transporter jest pusty.	Taşıyıcı boş.
 Transporter z Petem	Nakliye Kutusu (Petli)
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	Zihin Taşı'nın normal yeteneklere yaptığı gibi, bir Buffi yeteneğini G1 derecesinden P'ye kadar eğitir (rütbe puanı, sonraki deneme 12 saat sonra, Kötü Ruh Kovma Kağıdı ile hemen). Büyülü Orman'dan itibaren Metinlerden ve patronlardan düşer.
@@ -6959,8 +7076,10 @@ Twoje buffy: %d	Güçlendirmelerin: %d
 Twoje konto jest zablokowane.	Hesabın engellendi.
 Twoje konto nie może być użyte.	Hesabın kullanılamıyor.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	Son bossta sıran: %d (ganimet seviyesi %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Sıran: %d   (Şampiyon Seviyesi: %d, tcr.: %s)
 Twoje miejsce: %d (wynik: %s)	Sıran: %d   (skor: %s)
 Twoje obrażenia: %s	Hasarın: %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	Dosyaların, sunucunun şu anki değişikliklerinden farklı bir zipten.
 Twoje podarki	Hediyelerin
 Twoje punkty i pozostałe karty zostaną zresetowane.	Puanların ve kalan kartların sıfırlanacak.
 Twoje punkty rangi w tym sezonie: %d	Bu sezondaki rütbe puanların: %d
@@ -6971,6 +7090,8 @@ Tworzenie sklepu	Dükkân Oluşturma
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Saldırın bir mermi kadar hızlı!|Güçlendiren: Güç (++), Çeviklik (+), Dayanıklılık (+).
 Twój drop	Düşenlerin
 Twój drop - trzyma go dla ciebie	Senin düşenin - senin için saklıyor
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	İstemcin güncel değil (istemci %s, sunucu %s istiyor) - Yohara yamalayıcısını çalıştır.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	İstemcin bu sunucu sürümü için fazla yeni (istemci %s, sunucu %s) - sunucuyu güncelle (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	Atın %(a)d. seviyeye ulaştı!
 Twój koń osiągnął najwyższy poziom.	Atın en yüksek seviyeye ulaştı.
 Twój koń osiągnął najwyższy, 40 poziom.	Atın en yüksek seviye olan 40'a ulaştı.
@@ -7020,6 +7141,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	Unvan: %s  -  önceki sezonun kazana
 Tytuły	Unvanlar
 Tytuły rankingu:	Sıralama unvanları:
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Bu şeytani aile yadigârını, yalnızca düşmanları değil herkesi titreten uğursuz bir aura sarar. Genç Kahramanlar silahı: aldıktan 15 gün sonra kaybolur (takılı olsa bile). Geliştirilemez, bonusları değiştirilemez veya eklenemez, zihin taşı takılamaz, takas edilemez, satılamaz ve depoya konamaz.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Bu sandık bir kardan adam tarafından bırakıldı ve çeşitli ödüller içeriyor. Ticareti yapılamaz. Kar Tanesi Etkinliği.
 Ubr. Krwaw. Księżyca	Kanlı Ay Giysisi
 Ubr. Śmiertelnej Nocy	Ölüm Gecesi Giysisi
 Ubranie Morfa	Morf Giysisi
@@ -7074,6 +7196,7 @@ Ukończone księgi misji	Tamamlanan görev kitapları
 Ukończone lochy	Tamamlanan zindanlar
 Ukończone wyprawy	Tamamlanan Seferler
 Ukończone: %d / %d	Tamamlanan: %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	Buffi'leri gizle (kendi ve diğerlerinin; bufflar çalışmaya devam eder)
 Ukryj aury umiejętności	Yetenek auralarını gizle
 Ukryj budynki i obiekty	Binaları ve nesneleri gizle
 Ukryj cudze	Başkalarınınkini gizle
@@ -7236,6 +7359,7 @@ Vargulf	Vargulf
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	Parlayan altın kutuda element tılsımları, Zodyak silahları veya kuşakları bulunabilir.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	Dünyamızın eski zamanlarında insanlar avlarını ölene dek kovalardı. Dayanıklılık puanlarını (sarı çubuk) harcar. Hareket hızını 150 puana kadar artırır (yaya), bindeyken sınırsız.
 W dół	Aşağı
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Oyun klasöründe dbdata_stamp.txt yok - zip başka bir yere mi çıkarıldı?
 W górę	Yukarı
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	Parlak yeşil kutuda Zodyak silahları, kuşakları veya nişanları bulunabilir.
 W klatce: %s	Kafeste: %s
@@ -7256,6 +7380,7 @@ W skrzyni był Bilet Skarbów!	Sandıktan bir Hazine Bileti çıktı!
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	Sandıkta senin için değerli bir ödül var. Balıkçılık bulmacasını 10 veya daha az denemede tamamlamanın ödülü. Üç kez açılabilir.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	Sandıkta senin için değerli bir ödül var. Balıkçılık bulmacasını 11-24 denemede tamamlamanın ödülü. İki kez açılabilir.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	Sandıkta senin için değerli bir ödül var. Balıkçılık bulmacasını 25 veya daha fazla denemede tamamlamanın ödülü. Bir kez açılabilir.
+W slocie	Kalsın
 W sprzedaży są cenne przedmioty (%d), kontynuować?	Satışta değerli eşyalar var (%d), devam edilsin mi?
 W stacku jest: %d szt.	Yığında: %d adet
 W stosie: %d szt. za %s	Yığında: %d adet, %s karşılığında
@@ -7344,6 +7469,7 @@ Wartość bonusu taka albo wyższa	Bonus değeri bu veya daha yüksek
 Wartość sklepu przekracza 2 miliardy Yang.	Dükkânın değeri 2 milyar Yang'ı aşıyor.
 Warunek: bonus o co najmniej podanej wartości	Koşul: verilen değerde veya daha yüksek bonus
 Warunki	Koşullar
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Dönüşüm koşulları (zindan, etkinlik haritası, uygun olmayan canavar seviyesi, yakında canavar yok)
 Warunki Użytkowania	Kullanım Koşulları
 WawozPlnW 1106 15997	KRüzgârıVadisi 1106 15997
 Waz Kerberos	Kerberos Yılanı
@@ -7649,9 +7775,14 @@ Wymagany poziom do zakupu: %d	Satın almak için gereken seviye: %d
 Wymagany poziom postaci: 75	Gereken karakter seviyesi: 75
 Wymagany poziom: %d	Gereken seviye: %d
 Wymiana ksiąg umiejętności	Yetenek Kitabı Takası
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	1 Kar Tanesi Değneği ile takas et
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Takas mümkün değil. Tekrar takas edebilmen için kalan süre:
 Wymiana u: %s	Takas yeri: %s
 Wymiana: %s	Takas: %s
 Wymiany	Takaslar
+Wymiany możesz dokonać 3x podczas eventu.	Etkinlik sırasında 3x takas edebilirsin.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	24 saat içinde 5x takas edebilirsin. Sıfırlanana kadar kalan süre:
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	24 saat içinde 5x takas edebilirsin. Sıfırlanana kadar kalan süre: -
 Wymienić %d ksiąg na %d nowych za %s Yang?	%d kitap, %s Yang karşılığında %d yeni kitapla takas edilsin mi?
 Wyniki odświeżają się co minutę.	Sonuçlar her dakika yenilenir.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	Atlantis Kalıntıları'ndaki Derin Deniz Kabuğu'ndan düşer. Doğru Kabuk Sütunu'na teslim et.
@@ -7706,11 +7837,13 @@ Wyzeruj	Sıfırla
 Wyzwiska	Hakaret
 Wyłowione ryby	Yakalanan balıklar
 Wyłączone	Kapalı
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Kapalı - Buffi bu güçlendirmeyi yapmayacak.
 Wyłączone - decydują tylko warunki poniżej	Kapalı - yalnızca aşağıdaki koşullar belirler
 Wyłączono tryb edycji sklepu.	Dükkân düzenleme modu kapatıldı.
 Wyłączony	Kapalı
 Wyślij boty	Botları Gönder
 Wzgórze Wukonga	Wukong Tepesi
+Wziąć udział mogą tylko postaci od poziomu 60.	Sadece 60. seviye ve üstündeki karakterler katılabilir.
 Wzmacnia losową wolę SungMa.	SungMa'nın rastgele bir iradesini güçlendirir.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	SungMa'nın rastgele bir iradesini güçlendirir. Eklenirken çifte bonus şansı vardır.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	Partnerin gücünü artırır.|Güçlendiren: Zeka (++), karakter seviyesi.
@@ -7720,6 +7853,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	SungMa İradeni (GÜÇ) 30 
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	SungMa İradeni (WIT) 30 dk. boyunca +5 güçlendirir.
 Wzmacniające	Güçlendirici
 Wzmocnienie (max. 5)	Güçlendirme (en fazla 5)
+Wzmocnienie Echa	Yankı Takviyesi
 Wzmocnienie Obrony +%d%%	Savunma Güçlendirmesi +%%%d
 Wzmocnienie obrony	Savunma artışı
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	Bıçağını güçlü bir ruhla güçlendir.|Güçlendiren: Zeka (++), karakter seviyesi.
@@ -7775,11 +7909,13 @@ Włóż oba przedmioty.	Her iki eşyayı da yerleştir.
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	Filtreyi aç / kapat (kapalıyken her şeyi toplarsın)
 Włącza je właściciel serwera w launcherze.	Sunucu sahibi bunları launcher'da etkinleştirir.
 Włącza tryb nocy na większości map.	Çoğu haritada gece modunu etkinleştirir.
+Włączone - Buffi rzuca to wzmocnienie.	Açık - Buffi bu güçlendirmeyi yapar.
 Włączono tryb edycji sklepu.	Dükkân düzenleme modu açıldı.
 Włączony	Açık
 Wściekły Cierń	Öfkeli Diken
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Öfkeli, dikenli ve acımasız. Genç Kahramanlar silahı: aldıktan 15 gün sonra kaybolur (takılı olsa bile). Geliştirilemez, bonusları değiştirilemez veya eklenemez, zihin taşı takılamaz, takas edilemez, satılamaz ve depoya konamaz.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	Küresel metre cinsinden X/Y. Ctrl + haritaya tıkla = ışınlan.
+YOHARA+ i misje	YOHARA+ ve görevler
 Ya-Sang-Gab	Ya-Sang-Gab
 Yang na zabójstwo	Öldürme başına Yang
 Yang z potworów +%d%%	Canavarlardan Yang +%%%d
@@ -7825,6 +7961,7 @@ Z jaja: %s	Yumurtadan: %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	Her yuvadan teklif başına bir şey satın alabilirsin.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	Uyumlu kostümle: +800 HP, +15 Saldırı Değeri
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	Uyumlu saç modeliyle: +800 HP, +15 Saldırı Değeri
+Z poziomem Czempiona: +50%, +10%, +5%	Şampiyon Seviyesi ile: +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	%%%d şansla yeteneklerinin bekleme süresini sıfırlar
 Z łukiem	Yay ile
 Z. Eliksir Mocy Płn. W.	Altın K. Rüzgârı Gücü İksiri
@@ -7945,6 +8082,7 @@ Zamarznięty Wódz Wojenny	Donmuş Savaş Şefi
 Zamarznięty Zwiadowca	Donmuş Gözcü
 Zamarznięty Łowca	Donmuş Avcı
 Zamek Przeznaczenia	Kader Kalesi
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Oyunu kapat ve MT2009-Yohara-Patcher.exe ile başlat - dosyaları kendisi indirir.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	Eşyaları birleştirmeden veya sıralamadan önce ticareti ya da dükkân kurma penceresini kapat.
 Zamknij liste	Listeyi kapat
 Zamknij najpierw handel, sklep i magazyn.	Önce ticareti, dükkanı ve depoyu kapat.
@@ -8015,6 +8153,8 @@ Zaznacz wszystkie	Tümünü Seç
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	Seçilen görevler hiç var olmamış gibi listeden kaybolacak.
 Zaznaczone: %d z %d	Seçilen: %d / %d
 Zaznaczony/Losowy cel	İşaretli/Rastgele Hedef
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	Zodyak Tapınağı'na erişmek için Animasferlerini 30 can ile doldur.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	Zodyak Tapınağı'na erişmek için Animasferlerini 30 can ile doldur. Bu eşya ticarete uygundur.
 Założone części zestawu: %d/%d	Takılı set parçaları: %d/%d
 Założone części zestawu: %d/2	Takılı set parçaları: %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	Sen kuşandın - yoldaş bunu çıkarmaz
@@ -8028,6 +8168,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	Sandıklarla veya geliştirme malzemeleriyle takas etmek için nişanları topla.
 Zbieranie dla Biologa zamiast bicia poziomow.	Seviye basmak yerine Biyolog için toplama.
 Zbierz %(n)s ziół	%(n)s ot topla
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	12 Kartopu ve 12 Kardan Adam Dalı topla ve bir Kar Tanesi Değneği ile takas et.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Dördünü de topla, Kar Tanesi Sihri'ni kazan.
 Zbierz yang	Yang topla
 Zbierz zioła	Ot topla
 Zbir Piekielnej Wieży	Cehennem Kulesi Haydudu
@@ -8094,6 +8236,8 @@ Zespawnowano bossow: %s/%s.	Doğan boss sayısı: %s/%s.
 Zestaw %d	Set %d
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	24 Okey kartından oluşan set. Eklemek için sağ tıkla - bir Okey oyunu 1 kart seti ve 30 000 Yang tutar.
 Zestaw Opieki nad Koniem	At Bakım Seti
+Zestaw Płatków Śniegu (Kometa i Bambi)	Kar Tanesi Seti (Yıldız ve Bambi)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Kar Tanesi Seti (Yıldız ve Bambi);Tecrübe +50%, Metinlere karşı güçlü +3%
 Zestaw kostiumów	Kostüm Seti
 Zestaw kostiumów:	Kostüm seti: 
 Zestaw:	Set: 
@@ -8126,6 +8270,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	Lonca diyarları: bilgile
 Ziemie neutralne	Tarafsız diyarlar
 Ziemiopust 3069 10174	ToprakÇölü 3069 10174
 Ziemne Pnącze	Toprak Sarmaşığı
+Zimowe Czary	Kış Sihri
+Zimowe Czary (cząstki czaru):	Kış Sihri (sihrin parçaları):
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
 Zioła	Otlar
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Sung Mahi'nin gücüyle değişmiş bir ot. Kuzey rüzgarı iksirleri yapmak için gereklidir. İksirleri otçu Huahn-So (Bokjung, Bakra, Jayang) hazırlar.
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Sung Mahi'nin gücüyle değişmiş bir ot. Toprak iksirleri yapmak için gereklidir. İksirleri otçu Huahn-So (Bokjung, Bakra, Jayang) hazırlar.
@@ -8266,6 +8428,7 @@ Zrzutka yang	Yang bağışı
 Zrób miejsce w ekwipunku.	Envanterde yer aç.
 Zręczność	Çeviklik
 Zsiadam po buffy	Buff için iniyorum
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	İnince binek mührü envantere geri döner
 Zsiądź z konia, aby go rozwijać.	Atı geliştirmek için attan in.
 Zung-Seon	Zung-Seon
 Zupa Grzybowa	Mantar Çorbası
@@ -8348,6 +8511,7 @@ Zwiększa szanse na przeszywający cios.	Delici vuruş şansını artırır.
 Zwiększa szansę na blok ciosów.	Darbeleri engelleme şansını artırır.
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +12% przy 5 Suplementach i 10 Odłamkach).	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artırır (5 Ek ve 10 Parça ile %12'ye kadar).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +24% przy 5 Suplementach i 10 Odłamkach).	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artırır (5 Ek ve 10 Parça ile %24'e kadar).
+Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +5% przy 5 Suplementach i 10 Odłamkach).	Seon-Hae'de 6. veya 7. bonusun eklenme şansını artırır (5 Eklemede ve 10 Parçacıkta en fazla +5%).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +6% przy 5 Suplementach i 10 Odłamkach).	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artırır (5 Ek ve 10 Parça ile %6'ya kadar).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +60% przy 5 Suplementach i 10 Odłamkach).	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artırır (5 Ek ve 10 Parça ile %60'a kadar).
 Zwiększa szansę na drop Yang.	Yang düşürme şansını artırır.
@@ -8508,7 +8672,11 @@ Złów ryby	Balık tut
 [NIE]	[HAYIR]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[İstemci dosyaları] Ya da oyunu MT2009-Patcher.exe ile başlat - dosyaları sunucu panelinden kendisi indirir.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[İstemci dosyaları] İstemci dosyaların güncel değil - yeni eşyalar çalışmayabilir ve açıklamalar uyuşmayabilir.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[İstemci dosyaları] pack\\dbdata dosyaları zipten değil - oyun açıkken mi çıkarıldı?
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[İstemci dosyaları] Güncel istemci dosyalarını panelden indir: Veritabanı Düzenleyici -> Uygula -> Güncel istemci dosyalarını indir (zip) ve oyun klasörüne çıkar.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[İstemci dosyaları] Dosyaların, sunucunun şu anki değişikliklerinden farklı bir zipten.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[İstemci dosyaları] Oyun klasöründe dbdata_stamp.txt yok - zip başka bir yere mi çıkarıldı?
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[İstemci dosyaları] Oyunu kapat ve MT2009-Yohara-Patcher.exe ile başlat ya da paneldeki zipi (oyun kapalıyken) doğrudan metin2client.exe klasörüne çıkar.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[Hazine Arayışı] Yeni tura ulaşıldı!
 [Sklep]	[Dükkan]
 [TAK]	[EVET]
@@ -8523,8 +8691,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Düşmanlara doğrudan saldırırsın.|Güçlendiren: Güç (++), Çeviklik (+), Dayanıklılık (+).
 autotarget: no Kolejny cel row in the game options	autotarget: oyun seçeneklerinde Sonraki Hedef satırı yok
 bez bonusu	bonus yok
+bez limitu czasu	süre sınırı yok
 bije wszystko w pobliżu	yakındaki her şeye vurur
 bonusów 1-5 spoza warunków	koşullar dışındaki bonus 1-5
+brak	yok
 brak bonusu	bonus yok
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8556,6 +8726,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	her (saat)
 czas trwania wraca do 100%, bonusy i umiejętności	süre %100'e döner, bonuslar ve yetenekler
+czeka w miejscu	olduğu yerde bekler
 czekamy na kolejnego bossa	bir sonraki boss bekleniyor
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	4 bonusa kadar verir - her biri savaşta şansla ve
 dni	gün
@@ -8584,6 +8755,7 @@ i zmień na GPU TNL.	ve GPU TNL olarak değiştir.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	alırsın. Haritadan ayrılmak veya oyundan çıkmak
 informacje o niej oraz przedmioty,	bilgileri ve son patrondan
 inna mapa	başka harita
+jest	var
 jeśli wyprawa jest dostępna.	girişe de ışınlanabilirsin.
 kodu Captcha. Proszę o jego poprawne	Captcha kodunun girilmesini istiyor. Oynamaya devam
 księga Twojej klasy i drogi. Stos liczy się cały.	rastgele bir kitap. Yığının tamamı sayılır.
@@ -8653,6 +8825,7 @@ rodzaj bez filtra	tür filtresiz
 rodzaj wyłączony	tür kapalı
 rozbijają kamień i wchodzą do wieży.	taşı kırıp kuleye girerler.
 rozdanie kończy się bez punktów.	el puansız biter.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	oyun kapalıyken doğrudan metin2client.exe klasörüne çıkar (dosyaları değiştir).
 ryby i zapasowe narzędzia.	balıkları ve yedek aletleri.
 ręcznie	elle
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	sunucu yanıt vermiyor (autohunttest yaması yok) - başlatılmadı.
@@ -8707,6 +8880,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	durduruldu - normal Oto Av başladı.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	zırhlar ve kostümler kendi aralarında, silah görünümü o türden silahlarla.
 zeruje Twoje obrażenia.	hasarını sıfırlar.
+zmiany nie zostały spełnione.	karşılanmadı.
 zmieniła się cena albo ilość	fiyat veya miktar değişti
 zostają, a zwierzak zachowuje 80% swojego wieku.	korunur, evcil hayvan yaşının %80'ini muhafaza eder.
 zostanie zresetowany.	sıfırlanır.
@@ -8781,6 +8955,8 @@ zwykłe Auto Łowy zatrzymane.	normal Oto Av durduruldu.
 Łowca Snów	Rüya Avcısı
 Łowienie i kopanie	Balık tutma ve kazma
 Łowienie ryb	Balık tutma
+Łucznicy	Okçular
+Łucznicy: najpierw moby bijące z daleka	Okçular: önce menzilli canavarlar
 Łucznik	Okçu
 Łucznik Gong	Okçu Gong
 Łucznik P. Wieży	Cehennem Kulesi Okçusu
@@ -8831,6 +9007,9 @@ zwykłe Auto Łowy zatrzymane.	normal Oto Av durduruldu.
 Śnieżna Czapa Leoparda+	Karlı Leopar Şapkası+
 Śnieżna Czapa Zajęcza	Karlı Tavşan Şapkası
 Śnieżna Czapa Zajęcza+	Karlı Tavşan Şapkası+
+Śnieżna Czar. Różdżka	Kar Tanesi Değneği
+Śnieżna Kometa	Kar Tanesi Yıldızı
+Śnieżna kula	Kartopu
 Śnieżny Bambi	Kar Bambi
 Śnieżny Kwiat	Kar Çiçeği\r\n
 Śnieżny Leonidas	Karlı Leonidas
@@ -8876,6 +9055,7 @@ zwykłe Auto Łowy zatrzymane.	normal Oto Av durduruldu.
 Święty Efekt Zestawu	Kutsal Set Etkisi
 Święty Kowal Zestawu	Kutsal Set Demircisi
 Święty Miecz Bogów+	Tanrıların Kutsal Kılıcı+
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Başkentlerdeki Noel Baba Kar Tanesi Sihrini verir (60. seviyeden itibaren). Sihir aktifken canavarlar Kartopu ve Kardan Adam Dalı düşürür - bunları, canavarları kardan adama dönüştüren bir Kar Tanesi Değneği ile takas et. Yenilen kardan adam bir Kar Tanesi Sandığı bırakır.
 Święty Odłamek	Kutsal Güç Parçası
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	Ejderha Tanrısı'nın bahçesinden kutsal bir çiçek. Ekipmanı geliştirmek için kullanılır.
 Śś	Śś
@@ -8920,142 +9100,3 @@ zwykłe Auto Łowy zatrzymane.	normal Oto Av durduruldu.
 Żądza Krwi +%.0f	Kan Sarhoşluğu +%.0f
 Żż	Żż
 żadne	hiçbiri
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 31-39. 30. seviye eşyalar: Gri Parlak Parça.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 76-89. 75. seviye eşyalar (ör. Kin Kılıcı): Yeşil Parlak Parça.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 90-104. 96. seviye silah, zırh ve kasklar: Sarı Parlak Parça.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Seon-Hae'de 6. veya 7. efsunu ekleme şansını artıran malzeme. Eşya seviyesi: 106-119. 105. seviye eşyalar: Sarı Parlak Parça.
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Loncaya tecrübe yalnızca 119. seviye dahil olmak üzere bağışlanabilir (120. seviyeden itibaren bağışlanamaz).
-Najemnicy	Paralı Askerler
-Koloseum	Kolezyum
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	Buffi'leri gizle (kendi ve diğerlerinin; bufflar çalışmaya devam eder)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	İstemcin güncel değil (istemci %s, sunucu %s istiyor) - Yohara yamalayıcısını çalıştır.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	İstemcin bu sunucu sürümü için fazla yeni (istemci %s, sunucu %s) - sunucuyu güncelle (launcher/VPS).
-Poz. / CL	Sv. / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Sıran: %d   (Şampiyon Seviyesi: %d, tcr.: %s)
-Łucznicy	Okçular
-Łucznicy: najpierw moby bijące z daleka	Okçular: önce menzilli canavarlar
-Echo Siły	Güç Yankısı
-Echo Umiejętności	Beceri Yankısı
-Wzmocnienie Echa	Yankı Takviyesi
-Przebudzenie Echa	Yankı Uyanışı
-Echa Mocy	Kuvvet Yankıları
-Czas gry	Oyun Süresi
-Włączone - Buffi rzuca to wzmocnienie.	Açık - Buffi bu güçlendirmeyi yapar.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Kapalı - Buffi bu güçlendirmeyi yapmayacak.
-Kliknij, aby włączyć lub wyłączyć.	Açmak veya kapatmak için tıkla.
-YOHARA+ i misje	YOHARA+ ve görevler
-Do EQ	Envantere
-W slocie	Kalsın
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	İnince binek mührü envantere geri döner
-Księga Lidera+	Liderin Kitabı+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Grup lideri bu kitabı kuşandığı sürece grup %100 daha fazla deneyim puanı kazanır. (Takas edilemez!)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); tr machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	Kar Tanesi Etkinliği
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	1 Kar Tanesi Değneği ile takas et
-Wymiany możesz dokonać 3x podczas eventu.	Etkinlik sırasında 3x takas edebilirsin.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	24 saat içinde 5x takas edebilirsin. Sıfırlanana kadar kalan süre:
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	24 saat içinde 5x takas edebilirsin. Sıfırlanana kadar kalan süre: -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	12 Kartopu ve 12 Kardan Adam Dalı topla ve bir Kar Tanesi Değneği ile takas et.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	15 Kar Tanesi Değneği ile takas edilebilir.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Kar Tanesi Sihri aktifken canavarları yenerek Kartopu elde edebilirsin.
-Śnieżna kula	Kartopu
-Gałązka bałwana	Kardan Adam Dalı
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Kar Tanesi Sihri aktifken canavarları yenerek Kardan Adam Dalı elde edebilirsin.
-Otrzymujesz 1 śnieżkę.	1 Kartopu aldın.
-Otrzymujesz 1 gałązkę bałwana.	1 Kardan Adam Dalı aldın.
-Spróbuj ponownie za %d min.	Lütfen %d dakika sonra tekrar dene.
-Event Płatków Śniegu dobiegł końca.	Kar Tanesi Etkinliği sona erdi.
-Rozpoczął się Event Płatków Śniegu.	Kar Tanesi Etkinliği başladı!
-Nie możesz już tego zrobić, ponieważ event skończył się.	Etkinlik sona erdiği için artık bunu yapamazsın.
-Nie możesz już tego wymienić.	Bunu artık takas edemezsin.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Daha 15 Kar Tanesi Değneğine ihtiyacın var.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Takas mümkün değil. Tekrar takas edebilmen için kalan süre:
-Masz za mało śnieżek lub gałązek bałwana.	Yeterli Kartopu veya Kardan Adam Dalına sahip değilsin.
-Wziąć udział mogą tylko postaci od poziomu 60.	Sadece 60. seviye ve üstündeki karakterler katılabilir.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Kar Tanesi Etkinliği: Kar Tanesi Sihri kazandın.
-Nie możesz posiadać jeszcze większej liczby śnieżek.	Daha fazla Kartopuna sahip olamazsın.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Daha fazla Kardan Adam Dalına sahip olamazsın.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Dönüşüm koşulları (zindan, etkinlik haritası, uygun olmayan canavar seviyesi, yakında canavar yok)
-zmiany nie zostały spełnione.	karşılanmadı.
-Czar Płatków Śniegu	Kar Tanesi Sihri
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Yenilen canavarlardan Kartopu ve Kardan Adam Dalı toplayabilirsin.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Kar Tanesi Etkinliği: etkinlik penceresi bir istemci güncellemesiyle gelecek. Takasları başkentteki Noel Baba'da yapabilirsin.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Bir Kar Tanesi Değneği aldın.
-Otrzymujesz Śnieżnego Bambi.	Bir Kar Tanesi Bambi aldın.
-Otrzymujesz Śnieżną Kometę.	Bir Kar Tanesi Yıldızı aldın.
-bez limitu czasu	süre sınırı yok
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Kar Tanesi Sihri;Yenilen canavarlardan Kartopu ve Kardan Adam Dalı toplayabilirsin.;Tecrübe +30%, eşya düşürme şansı +5%, canavarlara karşı güçlü +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Başkentlerdeki Noel Baba Kar Tanesi Sihrini verir (60. seviyeden itibaren). Sihir aktifken canavarlar Kartopu ve Kardan Adam Dalı düşürür - bunları, canavarları kardan adama dönüştüren bir Kar Tanesi Değneği ile takas et. Yenilen kardan adam bir Kar Tanesi Sandığı bırakır.
-Śnieżna Czar. Różdżka	Kar Tanesi Değneği
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Bununla seviye aralığındaki yakın canavarları kardan adamlara dönüştürebilirsin (en fazla 8 canavar). Patron canavarlar ve Metin taşları dönüştürülemez, değnek zindanlarda çalışmaz. Soğuma süresi 30 dakikadır. Dikkat! Yakında dönüştürülebilir canavar olmasa bile değnek kullanıldığında harcanır! Kar Tanesi Etkinliği.
-Skrzynia Płatków Śniegu	Kar Tanesi Sandığı
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Bu sandık bir kardan adam tarafından bırakıldı ve çeşitli ödüller içeriyor. Ticareti yapılamaz. Kar Tanesi Etkinliği.
-Śnieżna Kometa	Kar Tanesi Yıldızı
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; tr machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	2.Seviye
-Stopień 3.	3.Seviye
-Stopień 4.	4.Seviye
-Kamień Metin	Metin taşı
-Zimowe Czary	Kış Sihri
-Zimowe Czary (cząstki czaru):	Kış Sihri (sihrin parçaları):
-jest	var
-brak	yok
-Otrzymano	Alındı
-Nie otrzymano	Alınmadı
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Kar Tanesi Sihri;Yenilen canavarlardan Kartopu ve Kardan Adam Dalı toplayabilirsin.;Tecrübe +30%, eşya düşürme şansı +5%, canavarlara karşı güçlü +3%;Şampiyon Seviyesi ile: +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Tecrübe +30%, eşya düşürme şansı +5%, canavarlara karşı güçlü +3%
-Z poziomem Czempiona: +50%, +10%, +5%	Şampiyon Seviyesi ile: +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Kar Tanesi Seti (Yıldız ve Bambi);Tecrübe +50%, Metinlere karşı güçlü +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	Kar Tanesi Seti (Yıldız ve Bambi)
-Doświadczenie +50%, silny przeciwko Metinom +3%	Tecrübe +50%, Metinlere karşı güçlü +3%
-Stopień 2.: Otrzymano	2.Seviye: Alındı
-Stopień 2.: Nie otrzymano	2.Seviye: Alınmadı
-Stopień 3.: Otrzymano	3.Seviye: Alındı
-Stopień 3.: Nie otrzymano	3.Seviye: Alınmadı
-Stopień 4.: Otrzymano	4.Seviye: Alındı
-Stopień 4.: Nie otrzymano	4.Seviye: Alınmadı
-Kamień Metin: Otrzymano	Metin taşı: Alındı
-Kamień Metin: Nie otrzymano	Metin taşı: Alınmadı
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2.Seviye yok, 3.Seviye yok, 4.Seviye yok, Metin taşı yok
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2.Seviye var, 3.Seviye yok, 4.Seviye yok, Metin taşı yok
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2.Seviye yok, 3.Seviye var, 4.Seviye yok, Metin taşı yok
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2.Seviye var, 3.Seviye var, 4.Seviye yok, Metin taşı yok
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2.Seviye yok, 3.Seviye yok, 4.Seviye var, Metin taşı yok
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2.Seviye var, 3.Seviye yok, 4.Seviye var, Metin taşı yok
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2.Seviye yok, 3.Seviye var, 4.Seviye var, Metin taşı yok
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alınmadı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2.Seviye var, 3.Seviye var, 4.Seviye var, Metin taşı yok
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2.Seviye yok, 3.Seviye yok, 4.Seviye yok, Metin taşı var
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2.Seviye var, 3.Seviye yok, 4.Seviye yok, Metin taşı var
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2.Seviye yok, 3.Seviye var, 4.Seviye yok, Metin taşı var
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alınmadı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2.Seviye var, 3.Seviye var, 4.Seviye yok, Metin taşı var
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2.Seviye yok, 3.Seviye yok, 4.Seviye var, Metin taşı var
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alınmadı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2.Seviye var, 3.Seviye yok, 4.Seviye var, Metin taşı var
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alınmadı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2.Seviye yok, 3.Seviye var, 4.Seviye var, Metin taşı var
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Kış Sihri;2.Seviye: Alındı;3.Seviye: Alındı;4.Seviye: Alındı;Metin taşı: Alındı;Dördünü de topla, Kar Tanesi Sihri'ni kazan.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2.Seviye var, 3.Seviye var, 4.Seviye var, Metin taşı var
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Oyun klasöründe dbdata_stamp.txt yok - zip başka bir yere mi çıkarıldı?
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	pack\\dbdata dosyaları zipten değil - oyun açıkken mi çıkarıldı?
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	Dosyaların, sunucunun şu anki değişikliklerinden farklı bir zipten.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Oyunu kapat ve MT2009-Yohara-Patcher.exe ile başlat - dosyaları kendisi indirir.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ya da panelde: Veritabanı düzenleyici -> Uygula -> Güncel istemci dosyalarını indir (zip),
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	oyun kapalıyken doğrudan metin2client.exe klasörüne çıkar (dosyaları değiştir).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[İstemci dosyaları] Oyunu kapat ve MT2009-Yohara-Patcher.exe ile başlat ya da paneldeki zipi (oyun kapalıyken) doğrudan metin2client.exe klasörüne çıkar.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[İstemci dosyaları] Oyun klasöründe dbdata_stamp.txt yok - zip başka bir yere mi çıkarıldı?
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[İstemci dosyaları] pack\\dbdata dosyaları zipten değil - oyun açıkken mi çıkarıldı?
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[İstemci dosyaları] Dosyaların, sunucunun şu anki değişikliklerinden farklı bir zipten.

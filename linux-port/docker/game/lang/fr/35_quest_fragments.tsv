@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - pieces our quests glue to values (tools/i18n/data/quest_fragments_pl.tsv) - replaced inside a line
-# Polish<TAB>fr (by hand; UTF-8). tools/i18n/extract_server_texts.py --check fr lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>fr (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (Czyściec Ognia)	 (Purgatoire du Feu)
  (dzisiejsze wejścia)	 (entrées du jour)
  (Kamień Driad)	 (Pierre des dryades)
@@ -46,6 +45,7 @@
  PD.	 EXP.
  potworów głębin.	 monstres des profondeurs.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 renaît - Beran-Setaou est de nouveau invulnérable !
+ poziom konia.	 de cheval.
  Ros En-Tai (PB).	 Rosées En-Tai (ÉV).
  Ros En-Tai (SZC).	 Rosées En-Tai (ST).
  s wracacie do Upiornego Strażnika po nagrodę.	 s vous retournez voir le Gardien fantôme pour la récompense.
@@ -77,6 +77,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 Guerriers En-Tai (ÉV) et revenez me voir.
  Wojowników En-Tai (SZC) i wróć do mnie.	 Guerriers En-Tai (ST) et revenez me voir.
  wypraw dziennie (dziś: 	 expéditions par jour (aujourd'hui : 
+ wyszkolił(a) Czarnego Rumaka!	 a entraîné un Coursier noir !
  Yang - nie masz tyle przy sobie.	 Yang - vous n'en avez pas autant sur vous.
  Yang - za mało przy sobie:	 Yang - pas assez sur vous :
  Yang oraz	 Yang et
@@ -96,7 +97,10 @@
  śmiałków - ma 	 aventuriers - a 
 ! Pokonaj ich, by zdobyć piętro.	! Battez-les pour prendre l'étage.
 ! Schody prowadzą na następne piętro.	! L'escalier mène à l'étage suivant.
+% p. Bossom, +	% contre les boss, +
+% p. Metinom.	% contre les Metin.
 % PŻ). Antidotum SungMa ją zdejmuje.	% PV). L'Antidote SungMa la retire.
+% Silny p. Potworom, +	% Fort contre les monstres, +
 % więcej życia.	% de vie en plus.
 %. Kontynuować?	%. Continuer ?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Vous pouvez aussi glisser les Gemmes précieuses sur moi.
@@ -115,6 +119,7 @@
 . Bez czekania między wyprawami.	. Sans attente entre les expéditions.
 . Broń zniknie za 15 dni (także założona).	. L'arme disparaît après 15 jours (même équipée).
 . Doświadczenie z tamtych	. L'expérience de ces
+. Limit 	. Limite : 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	e étage n'a pas pu être enregistrée - vous l'aurez la prochaine fois que vous terminerez cet étage.
 . piętro ukończone w 	e étage terminé en 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	e étage de cette saison vous attend dans l'Entrepôt de l'ItemShop.
@@ -156,6 +161,7 @@ Biblioteka Wiedzy: Pozostało 	Bibliothèque du Savoir : il reste
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Bibliothèque du Savoir : pas de coffre cette fois (partage du butin : 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Bibliothèque du Savoir : les cibles disparues de l'étape réapparaissent (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Ticket pour l'Atlantide utilisé. L'expédition du jour 
+Bonus konia: +	Bonus du cheval : +
 Bron 65 > 80: 2x 	Arme 65 > 80 : 2x 
 Bron 80 > 87: 3x 	Arme 80 > 87 : 3x 
 Bron 87 > Cyjanit: 3x 	Arme 87 > Kyanite : 3x 
@@ -185,6 +191,8 @@ Hełm Dragona (obrona): 5x 	Casque Dragon (défense) : 5x
 Hełm Smoków (atak): 5x 	Casque des Dragons (attaque) : 5x 
 ich: 	d'entre eux : 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Vous êtes trop faible. Revenez quand vous aurez le niveau 
+Juki: potrzeba 	Juki : il faut 
+Juki: potrzebny 	Juki : il faut le niveau 
 Kamienie smoka: 	Pierres de dragon : 
 Kamień Duszy 	Pierre d'âme 
 Katakumby Diabła: Wyjdziesz z lochu za 	Catacombes du Diable : vous quitterez le donjon dans 
@@ -217,6 +225,8 @@ Mój wynik: 	Mon score :
 Nadciąga grupa żywiołu 	Un groupe élémentaire approche : 
 Najpierw ukończ 	Terminez d'abord 
 Najwyżej 	Au maximum 
+Nemere: 	Nemere : 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere : vous recevez des Coffres de Nemere : 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere : sceau brisé. Il reste : 
 Nemere: Pozostało 	Nemere : il reste 
 Nemere: Szel pokonany (	Nemere : Szel vaincu (
@@ -241,6 +251,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Battez 4
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Battez 60 singes, puis utilisez le Sceau de la Colline (
 Pokonane potwory: 	Monstres vaincus : 
 Pokonane: 	Vaincus : 
+Pokonani Łucznicy Setaou: 	Archers Setaou vaincus : 
 Pokonani: 	Vaincus : 
 Port Nowego Kontynentu jest dostępny od poziomu 	Le Port du Nouveau Continent est accessible à partir du niveau 
 Portowy Sklep Gaya - kupiono: 	Boutique Gaya du port - acheté : 
@@ -255,6 +266,8 @@ Pozostało: 	Il reste :
 Przy Strazniku zostaja: 	Restent avec le Gardien : 
 Pył Wężowy: +1 minuta. Zostało 	Poussière de serpent : +1 minute. Il reste 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	Le Plateau de l'Illusion accueille les guerriers à partir du niveau 
+Razador: 	Razador : 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador : vous recevez des Coffres de Razador : 
 Razador: Pozostało 	Razador : il reste 
 Razador: Stela zgaszona. Pozostało: 	Razador : stèle éteinte. Il reste : 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador : les cibles disparues de l'étape réapparaissent (
@@ -341,7 +354,9 @@ Wzgórze Wukonga: Pozostało: 	Colline de Wukong : il reste :
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Colline de Wukong : pas de coffre cette fois (partage du butin : 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Colline de Wukong : les cibles disparues de l'étape réapparaissent (
 x Materiały Rzemieślnicze 	x Matériaux d'artisan 
+x Materiały Rzemieślnicze.	x Matériaux d'artisanat.
 x Medal Konny	x Médaille équestre
+x Medal Konny i 	x Médaille équestre et 
 Z tej zbroi zrobie: 	Avec cette armure je ferai : 
 Z łusek i rogów Balathora zrobię 	Avec les écailles et les cornes de Balathor, je ferai 
 Za 	Pour 
@@ -368,6 +383,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Metins détruits : 
 Zniszczone: 	Détruits : 
 Złota Księga Konia: 	Livre chevalin d'or : 
+Łucznicy Setaou: 	Archers Setaou : 
 Śmiertelny Chłód Alastora skuwa ziemię (	Le Froid mortel d'Alastor gèle le sol (
 Świetnie! Oto twoja pasza: 	Parfait ! Voici votre avoine : 
 Świątynia Węży: walka się zaczęła! Czas: 	Temple des Serpents : le combat a commencé ! Temps : 

@@ -4,6 +4,7 @@
   %u %s - na stałe	  %u %s - tartósan
  (bot, także odpoczynek)	 (bot, a pihenővel együtt)
  i premie do dropu	 és dropbónuszok
+ Nagroda trafila do ekwipunku.	 A jutalom a készletedbe került.
 %s (offline): zapis do player.quest się nie udał.	%s (offline): a player.quest-be írás nem sikerült.
 %s idzie do kogos, kto go zawolal, i nie przyjmie teraz pojedynku.	%s elmegy ahhoz, aki hívta, ezért most nem fogad el párbajt.
 %s idzie z rajdem i nie przyjmie teraz pojedynku.	%s portyán van, ezért most nem fogad el párbajt.
@@ -21,6 +22,7 @@
 %s posiada teraz żywioł: %s!	%s új eleme: %s!
 %s przyjmuje zaproszenie do gildii %s.	%s elfogadja a(z) %s céhbe szóló meghívást.
 %s Sung Ma ma juz najwyzsza wartosc (%d).	A(z) %s Sung Ma már a legmagasabb értéken van (%d).
+%s wzywa swoich sluzacych!	%s hívja a szolgáit!
 %s: %d/3 części - efekt zestawu aktywny	%s: %d/3 alkatrész - szetthatás aktív
 %s: %s nie ma dziennego limitu (odpoczynek jest tylko botom w grze).	%s: %s-nak nincs napi korlátja (a pihenő csak a játékbeli botokra vonatkozik).
 %s: %s, koniec za %ld min, nagrody jeszcze %ld min, wartosc %d, flaga %s = %d	%s: %s, vége %ld perc múlva, jutalmak még %ld percig, érték %d, jelző %s = %d
@@ -31,6 +33,7 @@
 %s: tytułów %u, założony %u	%s: címek: %u, felvett: %u
 /dungeon_reset <nick> [loch|all] (/resetdungi) - zeruje dzisiejszy limit wypraw postaci.	/dungeon_reset <nick> [loch|all] (/resetdungi) - nullázza a karakter mai kazamata-expedíciós korlátját.
 /dw create | start | info | wave <1-4> | end   (Obrona Statku, map %ld; ships here: %u)	/dw create | start | info | wave <1-4> | end   (Hajóvédelem, térkép: %ld; hajók itt: %u)
+[224]Mission complete. As soon as the group leader hits the button, you will be teleported directly to level %u.	[224]Küldetés teljesítve. Amint a csoportvezető megnyomja a gombot, egyenesen a(z) %u. szintre teleportálnak.
 [Buffi] Buffi dostępna od %d poziomu.	[Buffi] A Buffi a(z) %d. szinttől érhető el.
 [Buffi] To miejsce Buffi przyjmuje tylko: %s.	[Buffi] Ez a Buffi-hely csak ezt fogadja: %s.
 [Buffi] Tę umiejętność trenuje Księga Umiejętności: %s (szaman).	[Buffi] Ezt a készséget a Készségkönyv képzi: %s (sámán).
@@ -38,10 +41,12 @@
 [Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta.	[Céh] A botok csak építőanyagot gyűjtenek: Törzs, Szénkő, Furnérlemez.
 [Gildia] Brak miejsca w ekwipunku.	[Céh] Nincs elég hely a tárhelyeden.
 [Gildia] Budynek nie miesci sie na terenie gildii. Przesun go blizej srodka terenu.	[Céh] Az épület nem fér el a céh területén. Told közelebb a terület közepéhez.
+[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Céh] Tapasztalatot a céhnek csak a 119. szintig bezárólag adományozhatsz (a 120. szinttől nem).
 [Gildia] Ilosc: od 1 do %d sztuk.	[Céh] Mennyiség: 1-től %d darabig.
 [Gildia] Jedna misja na przedmioty juz trwa - anuluj ja, zeby zlecic nowa.	[Céh] Már folyik egy tárgymisszió - töröld, ha újat akarsz kiadni.
 [Gildia] Jedna zrzutka juz trwa - poczekaj, az sie skonczy, albo ja anuluj.	[Céh] Már folyik egy gyűjtés - várd meg, amíg véget ér, vagy töröld.
 [Gildia] Misja anulowana - przedmioty z banku wracaja do botow, ktore je przyniosly.	[Céh] Misszió törölve - a bankból a tárgyak visszakerülnek a botokhoz, amelyek hozták őket.
+[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Céh] Bajnok szinten nem adományozhatsz tapasztalatot a céhnek.
 [Gildia] Nie ma trwajacej misji na przedmioty.	[Céh] Nincs folyamatban lévő tárgymisszió.
 [Gildia] Nie ma trwajacej zrzutki.	[Céh] Nincs folyamatban lévő gyűjtés.
 [Gildia] Nie ma wyprawy do odwolania (w wiezy nie da sie juz jej odwolac).	[Céh] Nincs lemondható expedíció (a toronyban már nem lehet lemondani).
@@ -59,6 +64,7 @@
 [Gildia] Ze skarbca gildii zaplacono %lld Yang, z Twojego ekwipunku %lld Yang.	[Céh] A céh kincstárából %lld Yangot, a te tárhelyedről %lld Yangot fizettek.
 [Gildia] Zrzutka zakonczona. Wplacone yang zostaje w skarbcu gildii.	[Céh] Gyűjtés lezárva. A befizetett Yang a céh kincstárában marad.
 [Gildia] Zrzutka: od %s do %s yang.	[Céh] Gyűjtés: %s és %s Yang között.
+[Pet] %s	[Kisállat] %s
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Fegyverszünet] Megtámadtak egy botot - a botokkal kötött fegyverszünet megszakadt.
 [Towarzysz] %s	[Társ] %s
 [Wojna] Arena tej wojny jeszcze sie przygotowuje - sprobuj za kilka sekund.	[Háború] A háború arénája még készül - próbáld újra néhány másodperc múlva.
@@ -85,11 +91,28 @@
 [Zlap Krola] Tego mozna uzyc tylko w czasie eventu.	[Fogd el a királyt] Ezt csak az esemény ideje alatt lehet használni.
 [Zlap Krola] Zrob miejsce w ekwipunku, zeby odebrac nagrode.	[Fogd el a királyt] Csinálj helyet a tárhelyeden, hogy átvehesd a jutalmat.
 Auto-obnizka: od 1 do %d%% co 1-%d godzin.	Automatikus árcsökkentés: 1-től %d%%-ig, 1-%d óránként.
+Azrael (BŚ)	Azrael (Világboss)
+Bagjanamu (BŚ)	Bagjanamu (Világboss)
 Balathor pokonany! Zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor legyőzve! Hátrahagyta a kincsét - vegyétek át a jutalmat. A kriptát %s múlva hagyjátok el.
 balathor skip: nie ma etapu do pominiecia (tylko w Krypcie, w trakcie rajdu)	balathor skip: nincs kihagyható szakasz (csak a Kriptában, portya közben)
 Balathor uciekł, ale zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor elmenekült, de hátrahagyta a kincsét - vegyétek át a jutalmat. A kriptát %s múlva hagyjátok el.
 Balathor zwyciężył - wyprawa nieudana, bez nagrody. Opuszczenie krypty za %s.	Balathor győzött - az expedíció sikertelen, jutalom nélkül. A kriptát %s múlva hagyjátok el.
+Battle Pass: dane wczytane ponownie.	Battle Pass: adatok újratöltve.
+Battle Pass: misja powtarzalna ukonczona (%u. raz)!%s	Battle Pass: ismételhető küldetés teljesítve (%u. alkalom)!%s
+Battle Pass: misja ukonczona!%s	Battle Pass: küldetés teljesítve!%s
+Battle Pass: misje wczytane ponownie (%u).	Battle Pass: küldetések újratöltve (%u).
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: a szezon végső jutalmát már átvetted.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: előbb teljesítsd a szezon összes küldetését.
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: a szezon összes küldetése teljesítve - vedd át a végső jutalmat!
+Before you open the Cor Draconis, you have to complete the Dragon Stone quest and activate the Dragon Stone Alchemy.	A Cor Draconis megnyitása előtt teljesítened kell a Sárkánykő küldetést, és aktiválnod kell a Sárkánykő alkímiát.
+Bonus level: Destroy a Metin stone.	Bónusz szint: Pusztíts el egy Metinkövet.
+Bonus level: Destroy Metin stones.	Bónusz szint: Pusztíts el Metinköveket.
+Bonus level: You have 5 minutes to trade with the merchant and stock up on supplies.	Bónusz szint: 5 perced van, hogy kereskedj a kereskedővel és feltöltsd a készleteidet.
 Bonus zestawu kostiumow (%s): %ld czesci.	Jelmezszett bónusz (%s): %ld alkatrész.
+Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Világboss: %s rettegésben tartja: %s (%d. csatorna)! Győzzétek le %d percen belül - jutalom a sebzési rangsorért.
+Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Világboss: %s elmenekült! A sebzésszámláló lenullázódott - senki sem kap jutalmat.
+Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Világboss: %s még mindig rettegésben tartja: %s (%d. csatorna) - %d%% élete van, %d perc múlva elmenekül.
+Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Világboss: %s legyőzve! A jutalmak (%d karakter a rangsorban) a Világboss ablakában várnak - vegyétek át őket, mielőtt megjelenik a következő boss.
 Boss Swiata jest chwilowo niedostepny.	A Világboss átmenetileg nem elérhető.
 Boss Swiata: %d. miejsce, poziom lupu %s (%lld obrazen, +%d pkt rangi). Odbierz nagrode w oknie Bossa Swiata, zanim pojawi sie kolejny boss.	Világboss: %d. hely, zsákmányfokozat: %s (%lld sebzés, +%d rangpont). Vedd át a jutalmat a Világboss ablakban, mielőtt a következő boss megjelenik.
 Boss Swiata: brak miejsca w ekwipunku (potrzeba %d wolnych pol) - zwolnij miejsce i kliknij ponownie.	Világboss: nincs elég hely a tárhelyeden (%d szabad hely kell) - szabadíts fel helyet, és kattints újra.
@@ -113,11 +136,27 @@ champion: nieznana komenda lub zle argumenty (%s) - nic nie zmieniono	champion: 
 Czas minął - Balathor zwyciężył. Opuszczenie krypty za %s.	Az idő lejárt - Balathor győzött. A kriptát %s múlva hagyjátok el.
 Czas przejecia bota minal - postac wraca do bota.	A bot átvételének ideje lejárt - a karakter visszatér a bothoz.
 Dawny system petów zastąpił System Zwierząt Domowych - okno zwierzaka otwiera klawisz U.	A régi pet rendszert a Háziállat-rendszer váltotta fel - a háziállat ablakot a U billentyű nyitja.
+Defeat all monsters without dying.	Győzd le az összes szörnyet halál nélkül.
+Defeat all monsters.	Győzd le az összes szörnyet.
+Defeat all Zodiac bosses.	Győzd le az összes Zodiákus főnököt.
+Defeat monsters.	Győzd le a szörnyeket.
+Defeat the Zodiac boss without dying.	Győzd le a Zodiákus főnököt halál nélkül.
+Defeat the Zodiac boss.	Győzd le a Zodiákus főnököt.
+Destroy a Metin stone. If you are successful, you'll receive a bonus buff.	Pusztíts el egy Metinkövet. Ha sikerrel jársz, bónusz buffot kapsz.
+Destroy all Metin stones.	Pusztítsd el az összes Metinkövet.
+Destroy Metin stones.	Pusztíts el Metinköveket.
 Do ewolucji tej szaty potrzeba: %s x%d.	Ennek az öltözéknek az evolúciójához szükséges: %s x%d.
 Do rekawic pasuja tylko Kamienie Demonow.	A kesztyűbe csak Démon kövek illenek.
+Dolina Seungryong (północno-zachodnia część)	Seungryong-völgy (északnyugati rész)
+Dolina Seungryong (wschodnia część)	Seungryong-völgy (keleti rész)
+Dolina Seungryong (środkowa część)	Seungryong-völgy (középső rész)
 Dom Aukcyjny jest dostepny tylko w M1.	Az Aukciósház csak az M1-ben érhető el.
 Dom Aukcyjny jest wylaczony na tym swiecie.	Az Aukciósház ezen a világon ki van kapcsolva.
 Doskonale! Kamien Mocy Demonow dal podwojna wartosc.	Kiváló! A Mágikus démon kő dupla értéket adott.
+Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (délkeleti rész)
+Doyyumhwan (północna część)	Doyyumhwan (északi rész)
+Doyyumhwan (północno-wschodnia część)	Doyyumhwan (északkeleti rész)
+Doyyumhwan (zachodnia część)	Doyyumhwan (nyugati rész)
 Drop wiki: %u przedmiotów, %u potworów.	Drop wiki: %u tárgy, %u szörny.
 Dzieci Kwiaty: event i czas na wymiane juz sie skonczyly.	Virággyerekek: az esemény és a csereidő véget ért.
 Dzieci Kwiaty: nagroda jest chwilowo niedostepna - zglos to administracji.	Virággyerekek: a jutalom átmenetileg nem elérhető - jelezd az adminisztrációnak.
@@ -126,6 +165,7 @@ Dzieci Kwiaty: zdobywasz Nasiona Kwiatow (masz %d).	Virággyerekek: Virágmagot 
 dziś nie było wypraw	ma nem voltak expedíciók
 Efekt zestawu nadany: %s.	Szetthatás alkalmazva: %s.
 Ekwipunek jest pelny - kupiona czesc stosu lezy pod Twoimi stopami.	A tárhelyed tele van - a megvásárolt köteg egy része a lábad előtt fekszik.
+Eliksir zostal wyczerpany i zniknal.	Az elixír elfogyott és eltűnt.
 Eliminados! Vuestro tiempo en la mazmorra concluye si nadie revive en el plazo de un minuto.	Kiestetek! A kazamatában töltött időtök véget ér, ha egy percen belül senki sem éleszt fel valakit.
 Enasir będzie przy tobie przez 3 minuty. Zniknie, jeśli się oddalisz albo zmienisz mapę.	Enasir 3 percig melletted marad. Eltűnik, ha eltávolodsz, vagy pályát váltasz.
 Enasir odszedł.	Enasir elment.
@@ -134,7 +174,15 @@ Enasir: %s - pozostały czas %s.	Enasir: %s - hátralévő idő: %s.
 Enasir: Magazyn %s, Sklep %s, przywołany: %s, tu wolno: %s.	Enasir: Raktár %s, Bolt %s, megidézve: %s, itt engedélyezett: %s.
 Enasir: usługi zabrane.	Enasir: a szolgáltatások elvonva.
 Event Dzieci Kwiaty sie skonczyl - tego kwiatu nie mozna juz uzyc.	A Virággyerekek esemény véget ért - ez a virág már nem használható.
+Event Platkow Sniegu	Hópehely rendezvény
+Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Hópehely rendezvény - a fővárosokban a Télapó adja a Hópehely varázslatot (60. szinttől)
+Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	A Hópehely rendezvény véget ért - a pálca már nem használható.
+Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Hópehely rendezvény: kaptál 1 Hóember kart (van %d).
+Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Hópehely rendezvény: kaptál 1 Hógolyót (van %d).
+Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Hópehely rendezvény: Megkapod a Hópehely varázslatot.
+Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Hópehely rendezvény: megszerzed a Téli varázslat egy részét (%s) - %d/4.
 Event Rybacki - Puzzle nie trwa teraz - pudełka otworzysz podczas następnego eventu.	Horgász esemény - Kirakós most nem tart - a dobozokat a következő eseménykor nyithatod ki.
+Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Rendezvény vége: Hópehely rendezvény. A Télapó még 7 napig marad - váltsd be nála a pálcáidat Bambira és Üstökösre.
 Ewolucja jest możliwa dopiero na poziomie %d ze 100%% doświadczenia.	Az evolúció csak a(z) %d. szinten lehetséges, 100%% tapasztalattal.
 Ewolucja udana: %s, poziom %d.	Sikeres evolúció: %s, %d. szint.
 Gaya jest teraz walutą: %d Gaya trafiło na twój licznik Gaya (obok Yang w ekwipunku).	A Gaya mostantól fizetőeszköz: %d Gaya került a Gaya számlálódra (a Yang mellett a tárhelyen).
@@ -146,10 +194,16 @@ GM zresetował Twój limit dziennych dungeonów.	Egy GM nullázta a napi kazamat
 Gracz %s nie ma tytułu %s.	A(z) %s játékosnak nincs %s címe.
 Gracza %s nie ma na tym kanale (albo to bot).	A(z) %s játékos nincs ezen a csatornán (vagy bot).
 Gratulacje - %d. poziom!	Gratulálunk - %d. szint!
+Góra Sohan (południowo-wschodnia część)	Sohan-hegy (délkeleti rész)
+Góra Sohan (południowo-zachodnia część)	Sohan-hegy (délnyugati rész)
+Góra Sohan (północna część)	Sohan-hegy (északi rész)
+Góra Sohan (środkowa część)	Sohan-hegy (középső rész)
+Item price edited successfully.	A tárgy ára sikeresen módosítva.
 Jedno z Jaj Smoka przywołuje lodowe zimno! Skupcie na nim ataki, by je powstrzymać.	Az egyik Sárkánytojás jeges hideget idéz! Összpontosítsatok rá támadásokat, hogy megállítsátok.
 Kamien Demonow osadzony.	Démon kő beillesztve.
 Kamien Demonow pasuje tylko do rekawic.	A Démon kő csak kesztyűbe illik.
 Kamien Demonow pekl przy osadzaniu.	A Démon kő beillesztéskor megrepedt.
+Kamien Metin	Metinkő
 Kamienie Smierci strzega siodmego pietra. Rozbijcie wszystkie cztery!	A Halál kövei őrzik a hetedik emeletet. Törjétek szét mind a négyet!
 Kamień Rytualny działa tylko na przedmioty powyżej 80. poziomu.	A Rituális kő csak a 80. szint feletti tárgyakon működik.
 karty: konto %u, poziom %d, cele %u/%u/%u, zabite %d, potwory %d, zestawy zalozone %d	kártyák: fiók %u, szint %d, célok %u/%u/%u, megölt %d, szörnyek %d, felvett szettek %d
@@ -160,6 +214,7 @@ Kod zrealizowany: %s.	Kód beváltva: %s.
 Kolo Fortuny (stare): otrzymujesz %ux %s.	Szerencsekerék (régi): kapsz %ux %s.
 Kolo Fortuny: %s	Szerencsekerék: %s
 Kolo Fortuny: brak miejsca - %u nagrod czeka. Zrob miejsce i otworz kolo ponownie.	Szerencsekerék: nincs hely - %u jutalom vár. Csinálj helyet, és nyisd meg újra a kereket.
+Kolo Fortuny: nagrody wczytane ponownie (%u).	Szerencsekerék: a jutalmak újratöltve (%u).
 Kolo Fortuny: zrob miejsce w ekwipunku - nagroda czeka.	Szerencsekerék: csinálj helyet a tárhelyeden - jutalom vár.
 Kolo Losu: %s	Sorskerék: %s
 Kolo Losu: dane wczytane ponownie (%u kol, %u przedmiotow), aktywne kolo %d.	Sorskerék: adatok újratöltve (%u kerék, %u tárgy), aktív kerék: %d.
@@ -174,6 +229,7 @@ Krwawisz! (%d sek.)	Vérzel! (%d mp)
 Krypty Balathora nie można otworzyć na tym rdzeniu.	Balathor kriptája nem nyitható meg ezen a magon.
 Ksiege Precyzji przeczytasz od 1. Poziomu Czempiona.	A Pontosság könyvét az 1. Bajnok szinttől olvashatod.
 Księgi się zmieniły - ułóż je od nowa.	A könyvek megváltoztak - rendezd el őket újra.
+List of the available colors:	Az elérhető színek listája:
 Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Kazamaták: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (csak bot pihenő); kazamata nélkül vagy all - mindegyik.
 Lokalizator NPC jest włączony dla każdej postaci - ten przedmiot nie jest już potrzebny.	Az NPC-kereső minden karakternél be van kapcsolva - erre a tárgyra már nincs szükség.
 Male Blogoslawienstwo nie zadzialalo - 6. i 7. bonus bez zmian.	A Kis áhítat nem hatott - a 6. és 7. bónusz változatlan.
@@ -182,12 +238,15 @@ Masz już odblokowane wszystkie 4 strony ekwipunku.	Már mind a 4 tárhelyoldalt
 Masz już ten tytuł.	Ez a címed már megvan.
 Masz nowy punkt statystyk Sung Ma (wolne: %d).	Új Sung Ma statisztikapontod van (szabad: %d).
 Masz przy sobie wiecej Yang, niz pozwala limit (100 mld). Nie mozesz handlowac.	Több Yang van nálad, mint a korlát engedi (100 mrd). Nem kereskedhetsz.
+Masz za malo miejsca w ekwipunku.	Nincs elég hely a leltáradban.
+Masz za malo sniezek lub galazek balwana.	Nincs nálad elég Hógolyó vagy Hóember kar.
 Masz za mało Gaya (potrzeba %d).	Nincs elég Gayad (szükséges: %d).
 Masz za mało materiału (potrzeba %d).	Nincs elég anyagod (szükséges: %d).
 Masz za mało Yang (potrzeba %d).	Nincs elég Yangod (szükséges: %d).
 Masz za mało Yang.	Nincs elég Yangod.
 Miejsca Arezzo są wyłączone na tym serwerze - wracasz do miasta.	Az Arezzo helyszínek ezen a szerveren ki vannak kapcsolva - visszatérsz a városba.
 Misja "Pokonaj Bossa Swiata" wykonana - premia +%d%% wartosci ataku na %d h czeka w oknie Bossa Swiata.	A "Győzd le a Világbosst" misszió teljesítve - +%d%% támadóérték bónusz %d órára vár a Világboss ablakban.
+Missing data. Please, contact an administrator.	Hiányzó adatok. Kérjük, lépj kapcsolatba egy adminisztrátorral.
 Możesz nosić tylko jeden Kamień Żywiołów naraz (Ochrony albo Mocy). Najpierw zdejmij ten, który nosisz.	Egyszerre csak egy Elementáris követ viselhetsz (Védelem vagy Erő). Előbb vedd le a jelenlegit.
 Możesz łowić ryby od 30 poziomu.	A 30. szinttől horgászhatsz.
 Musisz stać spokojnie, aby zmienić stronę ekwipunku.	Nyugodtan kell állnod a tárhelyoldal váltásához.
@@ -214,6 +273,8 @@ Nie ma postaci %s.	Nincs ilyen karakter: %s.
 Nie ma takiego tytułu (/tytul lista).	Nincs ilyen cím (/tytul lista).
 Nie masz w ekwipunku broni, zbroi ani hełmu od 75. poziomu ulepszonych co najmniej do +7 (bez efektu zestawu tego kowala). Połóż przedmiot w oknie razem z odłamkami i Projektem Zestawu.	Nincs a tárhelyeden 75. szinttől legalább +7-re fejlesztett fegyver, páncél vagy sisak (ennek a kovácsnak a szetthatása nélkül). Tedd a tárgyat az ablakba a szilánkokkal és a Szett tervvel.
 Nie masz wolnych punktow Sung Ma.	Nincs szabad Sung Ma pontod.
+Nie mozesz juz tego wymienic w tym evencie.	Ezt ebben a rendezvényben már nem válthatod be.
+Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	A rendezvénynek vége. Ezt már nem tudod megtenni.
 Nie mozesz przywolac kamienia Metin w lochu.	Kazamatában nem idézhetsz meg Metinkövet.
 Nie mozesz przywolac zyly w lochu.	Kazamatában nem idézhetsz meg érclelőhelyet.
 Nie mozesz sprzedac - przekroczylbys limit 100 mld Yang przy sobie.	Nem adhatsz el - túllépnéd a 100 mrd Yang nálad lévő korlátot.
@@ -238,9 +299,14 @@ Od 1 do %d wymian naraz.	Egyszerre 1-től %d cseréig.
 Od stopnia G1 do P riposte i dopalacz rozwija Kamien Duchowy+.	A G1-től P fokozatig az elhárítót és a fokozót a Lélekkő+ fejleszti.
 Odblokowano stronę ekwipunku %s (stron: %d/4). Przełączasz je zakładkami w oknie ekwipunku albo umiejętnością "Zmiana strony ekwipunku" (umiejętności pomocnicze).	A(z) %s tárhelyoldal feloldva (oldalak: %d/4). Az oldalak között a tárhely ablak füleivel vagy a "Tárhelyoldal váltása" készséggel (támogató készségek) válthatsz.
 Ogniste Strzały załadowane do Hwachy: %u.	Tűznyilak betöltve a Hwachába: %u.
+Ogr Maximus (BŚ)	Ogre Maximus (Világboss)
+Only GM have access to this command	Ezt a parancsot csak GM használhatja
 Osiagnieto limit zakupu tego przedmiotu.	Elérted ennek a tárgynak a vásárlási korlátját.
 Otrzymujesz %d Gaya.	Kapsz %d Gayát.
 Otrzymujesz kartę Okey (%d/%d).	Kapsz egy Okey kártyát (%d/%d).
+Otrzymujesz Sniezna Czarodziejska Rozdzke.	Megkapod a Hópehely pálcát.
+Otrzymujesz Sniezna Komete.	Megkapod a Hópehely Üstököst.
+Otrzymujesz Snieznego Bambi.	Megkapod a Hópehely Bambit.
 Otrzymujesz zestaw kart Okey (masz %d).	Kapsz egy Okey kártyapaklit (van %d).
 Otworzyłeś Skarb Balathora - nagroda trafiła do twojego ekwipunku.	Kinyitottad Balathor Kincsét - a jutalom bekerült a tárhelyedre.
 Parametry można przenieść tylko z bransolety, naszyjnika, kolczyków albo tarczy.	A paramétereket csak karkötőről, nyakláncról, fülbevalóról vagy pajzsról lehet átvinni.
@@ -255,12 +321,14 @@ Podaj gracza.	Add meg a játékost.
 Podejdź do Seon-Hae.	Menj Seon-Haehoz.
 Pojawiło się Ogniste Jajo Smoka.	Megjelent egy Tüzes sárkánytojás.
 Pokonajcie wszystkie pobliskie potwory.	Győzzetek le minden közeli szörnyet.
+Polifem (BŚ)	Polüphémosz (Világboss)
 Polimorfia działa tylko na wierzchowcach.	A polimorf csak hátasokon működik.
 Polimorfia wierzchowca zakończona.	A hátas polimorf véget ért.
 Porazka! Efekt %s sie nie wlaczyl - kwiat zwiedl.	Kudarc! A(z) %s hatás nem lépett működésbe - a virág elhervadt.
 Porazka! Nie udalo sie podniesc efektu %s do poziomu %d - kwiat zwiedl.	Kudarc! A(z) %s hatást nem sikerült a(z) %d. szintre emelni - a virág elhervadt.
 Porazka! Nie udalo sie zamienic efektu na %s - kwiat zwiedl, poprzedni efekt zostaje.	Kudarc! A hatást nem sikerült erre cserélni: %s - a virág elhervadt, az előző hatás megmarad.
 Potrzeba %lld ksiąg (w oknie: %lld).	%lld könyv szükséges (az ablakban: %lld).
+Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	15 Hópehely pálcára van szükséged.
 Potężny Koń Wojskowy je tylko Czer. Żeń-szeń (premium).	Az Erős katonai ló csak Vörös ginzenget (prémium) eszik.
 Poziom Czempiona: %d.	Bajnok szint: %d.
 Połóż w oknie broń, zbroję albo hełm od 75. poziomu, ulepszony co najmniej do +7.	Tegyél az ablakba 75. szinttől legalább +7-re fejlesztett fegyvert, páncélt vagy sisakot.
@@ -278,6 +346,11 @@ Przy następnym ataku potrzeba będzie więcej obrażeń.	A következő támadá
 Przycisk przywołania Enasira wymaga nowej wersji klienta - zaktualizuj grę.	Az Enasir megidéző gomb új kliensverziót igényel - frissítsd a játékot.
 Przywolana zyla zniknie po 15 minutach.	A megidézett érclelőhely 15 perc múlva eltűnik.
 Przywolany kamien Metin zniknie po 15 minutach, jesli go nie zniszczysz.	A megidézett Metinkő 15 perc múlva eltűnik, ha nem pusztítod el.
+Pustynia Yongbi (południowa część)	Yongbi sivatag (déli rész)
+Pustynia Yongbi (południowo-wschodnia część)	Yongbi sivatag (délkeleti rész)
+Pustynia Yongbi (północna część)	Yongbi sivatag (északi rész)
+Pustynia Yongbi (zachodnia część)	Yongbi sivatag (nyugati rész)
+Pustynia Yongbi (środkowa część)	Yongbi sivatag (középső rész)
 Pytanie wygasło - spróbuj zdjąć przedmiot jeszcze raz.	A kérdés lejárt - próbáld meg újra levenni a tárgyat.
 Ranking: sezon %u konczy sie teraz (podsumowanie za ok. 2 minuty).	Ranglista: a(z) %u. szezon most ér véget (összegzés kb. 2 perc múlva).
 Ranking: sezon %u, %s, posiadaczy tytulow: %u.	Ranglista: %u. szezon, %s, címbirtokosok: %u.
@@ -289,24 +362,32 @@ Relikt debug: okienko %s, %s (%u), flagi %ld, czas %ld / %ld s, działa: %s, tik
 Relikt debug: PŻ %d / %d, PE %d / %d, wierzchowiec: %s	Ereklye debug: TP %d / %d, MP %d / %d, hátas: %s
 Relikt Duszy: nowy bonus - %s (%d).	Lélek ereklye: új bónusz - %s (%d).
 Riposty i dopalacza od stopnia M1 nie mozna cofnac.	Az elhárító és a fokozó az M1 fokozattól nem vonható vissza.
+Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	A pálca nem használható kazamatában és rendezvény térképen.
 Rozwój udany. Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Fejlesztés sikeres. Az öltözék most már evolválhat (Aura öltözék: evolúció).
 Rozwój udany: poziom %d.	Fejlesztés sikeres: %d. szint.
 Ryba się zerwała z haczyka.	A hal leszakadt a horogról.
 Seon-Hae nie ma ksiąg dla Twojej drogi.	Seon-Haenél nincsenek könyvek az utadhoz.
 Seon-Hae: %s, czas %d min, trzymany przedmiot %d, wynik %d, szansa %d%%. /seonhae gm now	Seon-Hae: %s, idő %d perc, tartott tárgy %d, eredmény %d, esély %d%%. /seonhae gm now
 Seon-Hae: czas ustawiony na zero.	Seon-Hae: az idő nullára állítva.
+Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	A Világboss %u. szezonja véget ért! A rangsor jutalmai (%d) a Világboss ablakában várnak. Kezdődik a(z) %u. szezon.
 Silniejszy efekt tego rodzaju już działa.	Már hat egy erősebb ilyen hatás.
 Sklep jest zamkniety - otworz go ponownie zamiast przedluzac.	A bolt zárva van - nyisd meg újra a meghosszabbítás helyett.
 Sklep ma juz maksymalny czas (%d dni).	A bolt elérte a maximális időt (%d nap).
 Sklep przedluzony o %u h (zostalo ok. %u h %u min).	A bolt meghosszabbítva %u órával (kb. %u óra %u perc van hátra).
 Skupcie się na Zamrożonym Jaju Smoka, zanim zniknie (%d s).	Összpontosítsatok a Megfagyott sárkánytojásra, mielőtt eltűnik (%d mp).
+Sm. Strażnik Idall (BŚ)	Sárk. őr Idall (Világboss)
 Sortowac mozna raz na 3 sekundy.	Rendezni 3 másodpercenként egyszer lehet.
+Sprobuj ponownie za %d min.	Kérjük, próbáld újra %d perc múlva.
 Statystyki Sung Ma ma tylko Czempion.	Sung Ma statisztikái csak Bajnoknak vannak.
+Stopien 2.	2. szint
+Stopien 3.	3. szint
+Stopien 4.	4. szint
 Strona ekwipunku %s jest jeszcze zablokowana - odblokowuje ją kolejny przedmiot "Strona ekwipunku II".	A(z) %s tárhelyoldal még zárolva van - a következő "Tárhelyoldal II" tárgy oldja fel.
 Strona ekwipunku: %s.	Tárhelyoldal: %s.
 Stronę ekwipunku można zmieniać raz na 5 sekund.	A tárhelyoldalt 5 másodpercenként egyszer lehet váltani.
 Sukces! Efekt %s jest aktywny (poziom 1).	Siker! A(z) %s hatás aktív (1. szint).
 Sukces! Efekt %s wzrosl do poziomu %d.	Siker! A(z) %s hatás a(z) %d. szintre emelkedett.
+Summon your horse to get access to horse inventory.	Idézd meg a lovadat, hogy hozzáférj a lóraktárhoz.
 Switchbot zatrzymany. Brak przedmiotu Zaczaruj kostium.	Switchbot leállítva. Nincs Öltözékbűvölő tárgy.
 Switchbot zatrzymany. Brak Zaczarowan Przedmiotu.	Switchbot leállítva. Nincs Megbűvölő tárgy.
 Switchbot: nie udalo sie zmienic bonusow tego kostiumu.	Switchbot: nem sikerült megváltoztatni ennek a jelmeznek a bónuszait.
@@ -332,6 +413,7 @@ Ten certyfikat nie nadaje żadnego tytułu.	Ez a tanúsítvány nem ad semmilyen
 Ten dopalacz nie jest dla twojej klasy i drogi umiejetnosci.	Ez a fokozó nem a te kasztodnak és készségutadnak való.
 Ten efekt już działa i potrwa dłużej niż nowy.	Ez a hatás már aktív, és tovább tart, mint az új.
 Ten element nie pasuje w tym miejscu.	Ez az elem itt nem illik.
+Ten eliksir byl pusty i zniknal.	Ez az elixír üres volt és eltűnt.
 Ten gracz nie zmiesci tylu Yang (limit 100 mld przy sobie).	Ez a játékos nem fér el ennyi Yangot (korlát: 100 mrd nála).
 Ten loch jest dla poziomów %d - %d.	Ez a kazamata a %d - %d. szintűeknek való.
 Ten Metin moze zranic tylko Szaman.	Ezt a Metint csak Sámán sebezheti meg.
@@ -346,6 +428,16 @@ Ten przedmiot nie pasuje do tej kategorii dodatkowego ekwipunku.	Ez a tárgy nem
 Ten przedmiot nie zwiększa szansy wytwarzania.	Ez a tárgy nem növeli a készítés esélyét.
 Ten wygląd nie pasuje do tego przedmiotu.	Ez a megjelenés nem illik ehhez a tárgyhoz.
 Ten zwój sprzedaję tylko członkom gildii co najmniej na %d. poziomie.	Ezt a tekercset csak legalább %d. szintű céhek tagjainak adom el.
+The effect is already active.	A hatás már aktív.
+The mission was unsuccessful.	A küldetés sikertelen volt.
+The person you are trying to revive is not human.	A személy, akit fel akarsz éleszteni, nem ember.
+The war is already over.	A háború már véget ért.
+There is no one to resuscitate.	Nincs senki, akit fel lehetne éleszteni.
+There isn't enough space in your inventory.	Nincs elég hely a készletedben.
+This action can only be done in the Zodiac Temple.	Ez a művelet csak a Zodiákus templomban végezhető el.
+This item cannot be advanced this way.	Ez a tárgy nem fejleszthető így.
+This item cannot be improved.	Ez a tárgy nem fejleszthető.
+Time's up.	Lejárt az idő.
 To nie jest bilet do tej przemiany.	Ez nem ennek az átváltozásnak a jegye.
 To ziemia Sung Ma: bez Poziomu Czempiona nie zranisz tutejszych potworow.	Ez Sung Ma földje: Bajnok szint nélkül nem sebezheted az itteni szörnyeket.
 Transmutacja usunięta - przedmiot ma znowu swój wygląd.	Az átalakítás eltávolítva - a tárgy ismét a saját megjelenését viseli.
@@ -361,6 +453,7 @@ Twój Poziom Czempiona jest za niski, aby założyć ten przedmiot (wymagany: %l
 Tytuły wymagają nowej wersji klienta - zaktualizuj grę.	A címekhez újabb kliens kell - frissítsd a játékot.
 Tę księgę może przeczytać tylko lider gildii.	Ezt a könyvet csak a céhvezér olvashatja el.
 Udało się odeprzeć lodowe zimno.	Sikerült visszaverni a jeges hideget.
+Unfortunately you don't have enough space in your inventory.	Sajnos nincs elég hely a készletedben.
 Użycie: /kod MT2009-PLUS-XXXX	Használat: /kod MT2009-PLUS-XXXX
 W ekwipunku nie ma przedmiotów do dodatkowego ekwipunku.	A tárhelyeden nincsenek kiegészítő tárhelyre való tárgyak.
 W jednym handlu mozna dac najwyzej 10 mld Yang.	Egy kereskedésben legfeljebb 10 mrd Yangot adhatsz.
@@ -368,14 +461,33 @@ W Piekielnej Wiezy Sunga Mahi dzialaja tylko mikstury wiezowe (W) od Handlarki.	
 W tych rekawicach nie ma wolnego miejsca na kamien.	Ezekben a kesztyűkben nincs szabad hely kőnek.
 W tym stosie nie ma juz tylu sztuk.	Ebben a kötegben már nincs ennyi darab.
 Wartosc sklepu i Twoje Yang przekroczylyby limit 100 mld Yang.	A bolt értéke és a Yangod meghaladná a 100 mrd Yang korlátot.
+Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Az átváltoztatás feltételei (kazamata, rendezvény térkép, nem megfelelő szörny szint, nincsenek szörnyek a közelben) nem teljesültek.
+Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Céhháború: %s (%s) - %s (%s)! Csatatér: háborús aréna, %d perc.
+Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Céhháború: %s a(z) %s botcéh ellen! Csatatér: háborús aréna, 30 perc.
+Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Céhháború: a(z) %s elsőként öl meg %d ellenséget, és legyőzi a(z) %s céhet (%d:%d)!
+Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Céhháború: a(z) %s legyőzi a(z) %s céhet (%d:%d) - a napi jutalmat már megkapta, céhtapasztalatot kap.
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Céhháború: a(z) %s legyőzi a(z) %s céhet (%d:%d), és %d Holdfény kincsesládát kap!
 Wygląd tego przedmiotu nie pasuje do Twojej klasy.	Ennek a tárgynak a megjelenése nem illik a kasztodhoz.
 Wygląd tego przedmiotu nie pasuje do Twojej płci.	Ennek a tárgynak a megjelenése nem illik a nemedhez.
+Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	A beváltás nem lehetséges: 5 pálca 24 óra alatt. Próbáld újra később.
 Wyprawa przerwana - Ukryty Balathor uciekł, ale zostawił swój skarb. Opuszczenie krypty za %s.	Az expedíció megszakadt - a Rejtett Balathor elmenekült, de hátrahagyta a kincsét. A kriptát %s múlva hagyjátok el.
 Wyprawa przerwana. Opuszczenie krypty za %s.	Az expedíció megszakadt. A kriptát %s múlva hagyjátok el.
 Wyspa Skarbow: %s (flaga %s).	Kincses-sziget: %s (jelző %s).
+Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Szigetek ezen a magon: %u, esemény %s, generáció %d, sziget %s.
+Wziac udzial moga tylko postaci od %d poziomu.	Csak a legalább %d. szintű karakterek vehetnek részt.
+Wziac udzial moga tylko postaci od wymaganego poziomu.	Csak a szükséges szintet elért karakterek vehetnek részt.
 Wędkarskie Puzzle wymagaj± nowej wersji klienta - zaktualizuj grę.	A Horgász kirakósnak újabb kliens kell - frissítsd a játékot.
 Włóż bilet w okno transmutacji u Teowadena.	Tedd a jegyet Teowaden átalakító ablakába.
 Włóż oba przedmioty.	Tedd be mindkét tárgyat.
+You can not resurrect someone who is alive.	Nem támaszthatsz fel valakit, aki életben van.
+You can not use this while you have an open window.	Ezt nem használhatod, amíg nyitva van egy ablak.
+You cannot erect a building at this place.	Ezen a helyen nem emelhetsz épületet.
+You do not have enough Yang.	Nincs elég Yangod.
+You don't have enough insignia.	Nincs elég jelvényed.
+You haven't enough animasphere.	Nincs elég animagömböd.
+You just missed the bonus level.	Lemaradtál a bónusz szintről.
+You need room for atleast 3 slot item to open the box.	A doboz kinyitásához legalább 3 mezőnyi hely kell.
+Your guild does not have enough Yang to erect this building.	A céhednek nincs elég Yangja az épület felhúzásához.
 Yut Nori: event %s, sezon %u (zamkniety %d), gry na tym rdzeniu %u, plansze %d, pnie %d, nagroda czeka %d	Yut Nori: esemény %s, %u. szezon (lezárva %d), játékok ezen a magon: %u, táblák: %d, törzsek: %d, jutalom vár: %d
 Yut Nori: event sie nie odbywa.	Yut Nori: az esemény nem zajlik.
 Yut Nori: event wlasnie sie zaczyna, sprobuj za chwile.	Yut Nori: az esemény éppen kezdődik, próbáld újra egy pillanat múlva.
@@ -383,10 +495,12 @@ Yut Nori: pnie brzozy mozna dodac tylko w czasie eventu.	Yut Nori: nyírfatörzs
 Yut Nori: potrzebujesz %d x plansza do Yut Nori i %d yang.	Yut Nori: szükséged van %d x Yut Nori táblára és %d Yangra.
 Yut Nori: zwolnij miejsce w ekwipunku, aby odebrac nagrode.	Yut Nori: szabadíts fel helyet a tárhelyeden a jutalom átvételéhez.
 Za 10 sekund pojawi się Zamrożone Jajo Smoka - wtedy uderzcie w nie wspólnie.	10 másodperc múlva megjelenik a Megfagyott sárkánytojás - akkor együtt üssétek meg.
+Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Hamarosan botcéhek háborúja: %s (%s) - %s (%s). Csatatér: háborús aréna.
 Za mało Yang (potrzeba %lld).	Nincs elég Yang (szükséges: %lld).
 Zabrano tytuł %s graczowi %s.	A(z) %s cím elvéve a(z) %s játékostól.
 Zaczarowanie żywiołu nie powiodło się! Broń pozostała bez zmian.	Az elem megbűvölése nem sikerült! A fegyver változatlan maradt.
 Zaczarowanie żywiołu powiodło się! %s.	Az elem megbűvölése sikerült! %s.
+Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Beváltás előtt zárd be a többi ablakot (kereskedés, bolt, raktár).
 Zamknij inne okna (handel, sklep, magazyn).	Zárd be a többi ablakot (csere, bolt, raktár).
 Zamknij inne okna (handel, sklep, magazyn, kostkę) i spróbuj jeszcze raz.	Zárd be a többi ablakot (csere, bolt, raktár, kocka), és próbáld újra.
 Zamknij inne okna, aby posortowac dodatkowy ekwipunek.	Zárd be a többi ablakot a kiegészítő tárhely rendezéséhez.
@@ -401,6 +515,7 @@ Zdejmij szatę i weź ją do ekwipunku.	Vedd le az öltözéket, és tedd a tár
 Zestaw kostiumow niepelny - bonus zestawu zniknal.	A jelmezszett hiányos - a szettbónusz megszűnt.
 Zestaw kostiumow: +%ld PZ i +%ld wartosci ataku.	Jelmezszett: +%ld TP és +%ld támadóérték.
 Ziemia Sung Ma wymaga: Sila %d, Witalnosc %d, Odpornosc %d, Inteligencja %d - przy brakach Twoja sila slabnie o polowe.	Sung Ma földje megköveteli: Erő %d, Vitalitás %d, Ellenállás %d, Intelligencia %d - hiány esetén az erőd a felére csökken.
+Zjawa Żółt. Tygrysa (BŚ)	Sárga tigris kísértet (Világboss)
 Znasz juz inna riposte - mozna miec tylko jedna. Ta ksiega jej nie rozwija.	Már ismersz egy másik elhárítót - csak egyet lehet birtokolni. Ez a könyv nem fejleszti.
 Zniszczcie Masywną Lodową Ścianę, która chroni[ENTER]Zamrożone Jaja Smoka!	Pusztítsátok el a Masszív jégfalat, amely védi[ENTER]a Megfagyott sárkánytojásokat!
 Zniszczono: %s.	Elpusztítva: %s.
@@ -413,73 +528,3 @@ Zrób miejsce w ekwipunku (potrzeba %d wolnych pól).	Csinálj helyet a tárhely
 Zrób miejsce w ekwipunku - przedmiot z magazynu stron ekwipunku czeka na wolne pole.	Csinálj helyet a tárhelyeden - egy tárgy a tárhelyoldalak raktárából szabad helyre vár.
 Zwój albo broń nie leży już w ekwipunku.	A tekercs vagy a fegyver már nincs a tárhelyeden.
 Łączyć stosy można raz na 3 sekundy.	Kötegeket 3 másodpercenként egyszer lehet egyesíteni.
-[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Céh] Bajnok szinten nem adományozhatsz tapasztalatot a céhnek.
-Eliksir zostal wyczerpany i zniknal.	Az elixír elfogyott és eltűnt.
-Ten eliksir byl pusty i zniknal.	Ez az elixír üres volt és eltűnt.
-# MT2009_PLUS_WORLDBOSS_TLUM_V1 (report #39): the world boss's and the bots' guild war notices, the bosses' names and the
-# areas they stand in (playerbot_worldboss.h, playerbot_guild_war.h; names as the client's lang/hu/tm.tsv)
-Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Világboss: %s rettegésben tartja: %s (%d. csatorna)! Győzzétek le %d percen belül - jutalom a sebzési rangsorért.
-%s wzywa swoich sluzacych!	%s hívja a szolgáit!
-Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Világboss: %s elmenekült! A sebzésszámláló lenullázódott - senki sem kap jutalmat.
-Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Világboss: %s legyőzve! A jutalmak (%d karakter a rangsorban) a Világboss ablakában várnak - vegyétek át őket, mielőtt megjelenik a következő boss.
-Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	A Világboss %u. szezonja véget ért! A rangsor jutalmai (%d) a Világboss ablakában várnak. Kezdődik a(z) %u. szezon.
-Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Világboss: %s még mindig rettegésben tartja: %s (%d. csatorna) - %d%% élete van, %d perc múlva elmenekül.
-Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Céhháború: a(z) %s elsőként öl meg %d ellenséget, és legyőzi a(z) %s céhet (%d:%d)!
-Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Céhháború: %s a(z) %s botcéh ellen! Csatatér: háborús aréna, 30 perc.
-Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Céhháború: %s (%s) - %s (%s)! Csatatér: háborús aréna, %d perc.
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Céhháború: a(z) %s legyőzi a(z) %s céhet (%d:%d), és %d Holdfény kincsesládát kap!
-Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Céhháború: a(z) %s legyőzi a(z) %s céhet (%d:%d) - a napi jutalmat már megkapta, céhtapasztalatot kap.
-Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Hamarosan botcéhek háborúja: %s (%s) - %s (%s). Csatatér: háborús aréna.
-Azrael (BŚ)	Azrael (Világboss)
-Bagjanamu (BŚ)	Bagjanamu (Világboss)
-Ogr Maximus (BŚ)	Ogre Maximus (Világboss)
-Polifem (BŚ)	Polüphémosz (Világboss)
-Sm. Strażnik Idall (BŚ)	Sárk. őr Idall (Világboss)
-Zjawa Żółt. Tygrysa (BŚ)	Sárga tigris kísértet (Világboss)
-Dolina Seungryong (środkowa część)	Seungryong-völgy (középső rész)
-Dolina Seungryong (północno-zachodnia część)	Seungryong-völgy (északnyugati rész)
-Dolina Seungryong (wschodnia część)	Seungryong-völgy (keleti rész)
-Pustynia Yongbi (środkowa część)	Yongbi sivatag (középső rész)
-Pustynia Yongbi (południowo-wschodnia część)	Yongbi sivatag (délkeleti rész)
-Pustynia Yongbi (północna część)	Yongbi sivatag (északi rész)
-Pustynia Yongbi (zachodnia część)	Yongbi sivatag (nyugati rész)
-Pustynia Yongbi (południowa część)	Yongbi sivatag (déli rész)
-Doyyumhwan (północna część)	Doyyumhwan (északi rész)
-Doyyumhwan (zachodnia część)	Doyyumhwan (nyugati rész)
-Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (délkeleti rész)
-Doyyumhwan (północno-wschodnia część)	Doyyumhwan (északkeleti rész)
-Góra Sohan (północna część)	Sohan-hegy (északi rész)
-Góra Sohan (południowo-zachodnia część)	Sohan-hegy (délnyugati rész)
-Góra Sohan (południowo-wschodnia część)	Sohan-hegy (délkeleti rész)
-Góra Sohan (środkowa część)	Sohan-hegy (középső rész)
-[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Céh] Tapasztalatot a céhnek csak a 119. szintig bezárólag adományozhatsz (a 120. szinttől nem).
-Battle Pass: dane wczytane ponownie.	Battle Pass: adatok újratöltve.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); hu machine translation (snowflake_event.cpp, playerbot_events.h)
-Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Hópehely rendezvény: Megkapod a Hópehely varázslatot.
-Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Hópehely rendezvény: kaptál 1 Hógolyót (van %d).
-Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Hópehely rendezvény: kaptál 1 Hóember kart (van %d).
-Otrzymujesz Sniezna Czarodziejska Rozdzke.	Megkapod a Hópehely pálcát.
-Otrzymujesz Snieznego Bambi.	Megkapod a Hópehely Bambit.
-Otrzymujesz Sniezna Komete.	Megkapod a Hópehely Üstököst.
-Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	A rendezvénynek vége. Ezt már nem tudod megtenni.
-Masz za malo sniezek lub galazek balwana.	Nincs nálad elég Hógolyó vagy Hóember kar.
-Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	15 Hópehely pálcára van szükséged.
-Nie mozesz juz tego wymienic w tym evencie.	Ezt ebben a rendezvényben már nem válthatod be.
-Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	A beváltás nem lehetséges: 5 pálca 24 óra alatt. Próbáld újra később.
-Masz za malo miejsca w ekwipunku.	Nincs elég hely a leltáradban.
-Wziac udzial moga tylko postaci od wymaganego poziomu.	Csak a szükséges szintet elért karakterek vehetnek részt.
-Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Beváltás előtt zárd be a többi ablakot (kereskedés, bolt, raktár).
-Sprobuj ponownie za %d min.	Kérjük, próbáld újra %d perc múlva.
-Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Az átváltoztatás feltételei (kazamata, rendezvény térkép, nem megfelelő szörny szint, nincsenek szörnyek a közelben) nem teljesültek.
-Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	A Hópehely rendezvény véget ért - a pálca már nem használható.
-Wziac udzial moga tylko postaci od %d poziomu.	Csak a legalább %d. szintű karakterek vehetnek részt.
-Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	A pálca nem használható kazamatában és rendezvény térképen.
-Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Hópehely rendezvény - a fővárosokban a Télapó adja a Hópehely varázslatot (60. szinttől)
-Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Rendezvény vége: Hópehely rendezvény. A Télapó még 7 napig marad - váltsd be nála a pálcáidat Bambira és Üstökösre.
-Event Platkow Sniegu	Hópehely rendezvény
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; hu machine translation (snowflake_event.cpp)
-Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Hópehely rendezvény: megszerzed a Téli varázslat egy részét (%s) - %d/4.
-Stopien 2.	2. szint
-Stopien 3.	3. szint
-Stopien 4.	4. szint
-Kamien Metin	Metinkő

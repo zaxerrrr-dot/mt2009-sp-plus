@@ -32,6 +32,7 @@
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 έχει το Κλειδί της Ατλαντίδας. Δώστε το στη σωστή Κολώνα από Κοχύλι!
  Metiny Drzewnych Stworzeń (PB).	 Metin των Πλασμάτων του Δάσους (ΑΦ).
  Metinów Drzewnych Stworzeń (SZC).	 Metin των Πλασμάτων του Δάσους (ΡΧ).
+ min)	 λεπτά)
  min. Po czasie grupa wróci do Zaklętego Lasu.	 λεπ. Μετά το πέρας του χρόνου η ομάδα επιστρέφει στο Μαγεμένο Δάσος.
  min. Po czasie grupa wróci na Płaskowyż Iluzji.	 λεπ. Μετά το πέρας του χρόνου η ομάδα επιστρέφει στο Οροπέδιο της Ψευδαίσθησης.
  min. Zapamiętajcie żywioły pierwszych czterech grup.	 λεπ. Θυμηθείτε τα στοιχεία των πρώτων τεσσάρων ομάδων.
@@ -45,6 +46,7 @@
  PD.	 πόντοι EXP.
  potworów głębin.	 τέρατα των βυθών.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 αναγεννιέται - ο Beran-Setaou είναι πάλι άτρωτος!
+ poziom konia.	 επίπεδο αλόγου.
  Ros En-Tai (PB).	 Δροσιές Εν Τάι (ΑΦ).
  Ros En-Tai (SZC).	 Δροσιές Εν Τάι (ΡΧ).
  s wracacie do Upiornego Strażnika po nagrodę.	 δευτ. επιστρέφετε στον Φασματικό Φύλακα για την ανταμοιβή.
@@ -76,6 +78,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 Πολεμιστές Εν Τάι (ΑΦ) και γύρνα σε μένα.
  Wojowników En-Tai (SZC) i wróć do mnie.	 Πολεμιστές Εν Τάι (ΡΧ) και γύρνα σε μένα.
  wypraw dziennie (dziś: 	 εκστρατείες την ημέρα (σήμερα: 
+ wyszkolił(a) Czarnego Rumaka!	 εκπαίδευσε ένα Μαύρο Άτι!
  Yang - nie masz tyle przy sobie.	 Yang - δεν έχεις τόσα μαζί σου.
  Yang - za mało przy sobie:	 Yang - δεν έχεις αρκετά μαζί σου:
  Yang oraz	 Yang και
@@ -95,7 +98,10 @@
  śmiałków - ma 	 τολμηρούς - έχει 
 ! Pokonaj ich, by zdobyć piętro.	! Νίκησέ τους για να καταλάβεις τον όροφο.
 ! Schody prowadzą na następne piętro.	! Οι σκάλες οδηγούν στον επόμενο όροφο.
+% p. Bossom, +	% ενάντια σε Αρχηγούς, +
+% p. Metinom.	% ενάντια σε Metin.
 % PŻ). Antidotum SungMa ją zdejmuje.	% ΖΩΗ). Το Αντίδοτο Sung Ma την αφαιρεί.
+% Silny p. Potworom, +	% Δυνατό ενάντια σε Τέρατα, +
 % więcej życia.	% περισσότερη ζωή.
 %. Kontynuować?	%. Να συνεχίσω;
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Μπορείς επίσης να σύρεις τους Πολύτιμους Λίθους πάνω μου.
@@ -114,6 +120,7 @@
 . Bez czekania między wyprawami.	. Χωρίς αναμονή ανάμεσα στις εκστρατείες.
 . Broń zniknie za 15 dni (także założona).	. Το όπλο εξαφανίζεται σε 15 ημέρες (ακόμα και φορεμένο).
 . Doświadczenie z tamtych	. Η εμπειρία από εκείνους
+. Limit 	. Όριο 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	. ο όροφος δεν μπόρεσε να αποθηκευτεί τώρα - θα την πάρεις την επόμενη φορά που θα ολοκληρώσεις αυτόν τον όροφο.
 . piętro ukończone w 	. όροφος ολοκληρώθηκε σε 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	. όροφος αυτής της σεζόν περιμένει στην Αποθήκη του ItemShop.
@@ -155,6 +162,7 @@ Biblioteka Wiedzy: Pozostało 	Βιβλιοθήκη της Γνώσης: Απο�
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Βιβλιοθήκη της Γνώσης: αυτή τη φορά χωρίς σεντούκι (μοιρασιά λείας: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Βιβλιοθήκη της Γνώσης: Οι χαμένοι στόχοι του σταδίου εμφανίζονται ξανά (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Το Εισιτήριο της Ατλαντίδας χρησιμοποιήθηκε. Η σημερινή εκστρατεία 
+Bonus konia: +	Μπόνους αλόγου: +
 Bron 65 > 80: 2x 	Όπλο 65 > 80: 2x 
 Bron 80 > 87: 3x 	Όπλο 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Όπλο 87 > Κυανίτης: 3x 
@@ -184,6 +192,8 @@ Hełm Dragona (obrona): 5x 	Κράνος Dragon (άμυνα): 5x
 Hełm Smoków (atak): 5x 	Κράνος των Δράκων (επίθεση): 5x 
 ich: 	αυτών: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Είσαι πολύ αδύναμος. Γύρνα όταν φτάσεις στο επίπεδο 
+Juki: potrzeba 	Juki: χρειάζεσαι 
+Juki: potrzebny 	Juki: χρειάζεται 
 Kamienie smoka: 	Πέτρες δράκου: 
 Kamień Duszy 	Πέτρα Ψυχής 
 Katakumby Diabła: Wyjdziesz z lochu za 	Κατακόμβες του Διαβόλου: Θα βγεις από τη δοκιμασία σε 
@@ -216,6 +226,7 @@ Mój wynik: 	Το αποτέλεσμά μου:
 Nadciąga grupa żywiołu 	Πλησιάζει ομάδα στοιχείου 
 Najpierw ukończ 	Πρώτα ολοκλήρωσε 
 Najwyżej 	Το πολύ 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: λαμβάνεις Σεντούκια Nemere: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Η σφραγίδα έσπασε. Απομένουν: 
 Nemere: Pozostało 	Nemere: Απομένουν 
 Nemere: Szel pokonany (	Nemere: Ο Szel νικήθηκε (
@@ -240,6 +251,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Νική
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Νικήστε 60 πιθήκους, και μετά χρησιμοποιήστε τη Σφραγίδα του Λόφου (
 Pokonane potwory: 	Τέρατα που νικήθηκαν: 
 Pokonane: 	Νικημένα: 
+Pokonani Łucznicy Setaou: 	Νικημένοι Τοξότες Setaou: 
 Pokonani: 	Νικημένοι: 
 Port Nowego Kontynentu jest dostępny od poziomu 	Το Λιμάνι της Νέας Ηπείρου είναι διαθέσιμο από το επίπεδο 
 Portowy Sklep Gaya - kupiono: 	Κατάστημα Gaya του Λιμανιού - αγοράστηκε: 
@@ -254,6 +266,8 @@ Pozostało: 	Απομένουν:
 Przy Strazniku zostaja: 	Μένουν στον Φύλακα: 
 Pył Wężowy: +1 minuta. Zostało 	Σκόνη Φιδιού: +1 λεπτό. Απομένουν 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	Το Οροπέδιο της Ψευδαίσθησης δέχεται πολεμιστές από το επίπεδο 
+Razador: 	Ραζαδόρ: 
+Razador: otrzymujesz Skrzynie Razadora: 	Ραζαδόρ: λαμβάνεις Σεντούκια Ραζαδόρ: 
 Razador: Pozostało 	Razador: Απομένουν 
 Razador: Stela zgaszona. Pozostało: 	Razador: Η Στήλη έσβησε. Απομένουν: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Οι χαμένοι στόχοι του σταδίου εμφανίζονται ξανά (
@@ -340,7 +354,9 @@ Wzgórze Wukonga: Pozostało: 	Λόφος του Wukong: Απομένουν:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Λόφος του Wukong: αυτή τη φορά χωρίς σεντούκι (μοιρασιά λείας: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Λόφος του Wukong: Οι χαμένοι στόχοι του σταδίου εμφανίζονται ξανά (
 x Materiały Rzemieślnicze 	x Υλικά Χειροτεχνίας 
+x Materiały Rzemieślnicze.	x Υλικά Χειροτεχνίας.
 x Medal Konny	x Μετάλλιο Αλόγου
+x Medal Konny i 	x Μετάλλιο Αλόγου και 
 Z tej zbroi zrobie: 	Από αυτή την πανοπλία θα φτιάξω: 
 Z łusek i rogów Balathora zrobię 	Από τα λέπια και τα κέρατα του Balathor θα φτιάξω 
 Za 	Για 
@@ -367,6 +383,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Καταστραμμένα Metin: 
 Zniszczone: 	Καταστράφηκαν: 
 Złota Księga Konia: 	Χρυσό Βιβλίο Αλόγου: 
+Łucznicy Setaou: 	Τοξότες Setaou: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Το Θανατηφόρο Ψύχος του Alastor παγώνει το έδαφος (
 Świetnie! Oto twoja pasza: 	Υπέροχα! Να η τροφή σου: 
 Świątynia Węży: walka się zaczęła! Czas: 	Ναός των Φιδιών: η μάχη ξεκίνησε! Χρόνος: 

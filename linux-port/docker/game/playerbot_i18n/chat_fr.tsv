@@ -3,7 +3,7 @@
 # "-" = not text. Slots $NAME / {n} as in the Polish. Merged by tools/playerbot_i18n/staging.py import.
 #@codepage	1252
 an arrival radius below the navigation's own strands the bot short of it	un rayon d'arrivée sous celui de la navigation laisse le bot bloqué avant
-FAIL (-10% points)	ÉCHEC (-10% de points)
+REMOVE (REFINE FISH_ROD)	REMOVE (REFINE FISH_ROD)
 threw away	jeté
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Trêve] Un bot a été attaqué - trêve avec les bots rompue.
 [Rozejm] Boty odpuszczaja ci na {1} minut. Rozejm skonczy sie, jesli zaatakujesz ktoregos z nich.	[Trêve] Les bots te laissent tranquille pendant {1} minutes. La trêve prend fin si tu attaques l'un d'eux.
@@ -20,12 +20,34 @@ Starozytna Dzungla	Jungle Ancienne
 {1}({2},{3})	{1}({2},{3})
 {1}{2}@({3},{4})hp{5}	{1}{2}@({3},{4})hp{5}
 mt2009_dgbot	-
+{1} AND pid IN (	{1} AND pid IN (
+CASE mission	CASE mission
+WHEN {1} THEN {2}	WHEN {1} THEN {2}
+Battle Pass: misja powtarzalna ukonczona ({1}. raz)!{2}	Battle Pass : mission répétable terminée ({1}e fois) !{2}
+Nagroda trafila do ekwipunku.	La récompense a été ajoutée à votre inventaire.
+Battle Pass: misja ukonczona!{1}	Battle Pass : mission terminée !{1}
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass : toutes les missions de la saison sont terminées - récupérez la récompense finale !
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass : la récompense finale de cette saison a déjà été récupérée.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass : terminez d'abord toutes les missions de la saison.
+Battle Pass: misje wczytane ponownie ({1}).	Battle Pass : missions rechargées ({1}).
 an add stone	une pierre d'ajout
 a change stone	une pierre de changement
+msg {1} {2}	-
+attrs {1} {2}	attrs {1} {2}
+{1}:{2} {3}:{4}	{1}:{2} {3}:{4}
+{1}:{2}	{1}:{2}
+items {1} {2} {3} {4}	items {1} {2} {3} {4}
+reagent {1} id {2} vnum {3}	reagent {1} id {2} vnum {3}
+progress {1} {2}	progress {1} {2}
+done {1} {2} {3} {4} {5}	done {1} {2} {3} {4} {5}
+state {1} 0	state {1} 0
+state {1} {2}	state {1} {2}
+state {1} 1	state {1} 1
+changed {1}	changed {1}
 {1}:away	{1}:absent
-{1} stoi! Zbieramy sie na niego.	{1} est là ! On se regroupe dessus.
 {1} stoi! Chodzcie {2}, zbieramy sie na niego - potrzebuje pomocy!	{1} est là ! Venez {2}, on se regroupe dessus - j'ai besoin d'aide !
 {1} stoi! Zbieramy sie na niego - potrzebuje pomocy!	{1} est là ! On se regroupe dessus - j'ai besoin d'aide !
+{1} stoi! Zbieramy sie na niego.	{1} est là ! On se regroupe dessus.
 Boty trzech krolestw pokonaly: {1} ({2} min).	Les bots des trois royaumes ont vaincu : {1} ({2} min).
 Boty z krolestwa {1} pokonaly: {2} ({3} min).	Les bots du royaume {1} ont vaincu : {2} ({3} min).
 Jasne, dodaje cie do znajomych!	Bien sûr, je t'ajoute en ami !
@@ -37,7 +59,6 @@ Mam juz pelna liste znajomych, sorki.	Ma liste d'amis est déjà pleine, désol�
 {1} odrzuca zaproszenie do znajomych.	{1} refuse la demande d'ami.
 Dolinie Orkow	Vallée des Orcs
 Lochu Pajakow	Donjon des Araignées
-Lochu Pajakow 3	Donjon des Araignées 3
 Lesie Duchow	Forêt des Fantômes
 Czerwonym Lesie	Forêt Rouge
 Wiezy Demonow	Tour des Démons
@@ -100,6 +121,8 @@ gdzie sa metki na {1}?	où sont les metins pour {1} ?
 ktos wie gdzie metiny {1} lvl?	quelqu'un sait où sont les metins {1} lvl ?
 zwoj blogoslawienstwa	parchemin de bénédiction
 kamien duszy	pierre d'âme
+ile teraz stoja {1}?	ça coûte combien là {1} ?
+po ile {1} na straganach?	c'est à combien {1} dans les boutiques ?
 kto jeszcze nie spi? xd	qui dort pas encore ? xd
 nocna zmiana melduje sie	l'équipe de nuit au rapport
 dobranoc wszystkim, jeszcze jeden lvl i ide	bonne nuit tout le monde, encore un lvl et j'y vais
@@ -182,15 +205,6 @@ przegralem w karty, znowu xd	j'ai encore perdu aux cartes xd
 halloween trwa, dynie leca z mobow	halloween en cours, les citrouilles tombent des mobs
 ktos juz ma maske dyni?	quelqu'un a déjà le masque citrouille ?
 Jack Pumpkin stoi w miescie, widzieliscie?	Jack Pumpkin est en ville, vous l'avez vu ?
-super kamienie trwaja, metiny stoja po kilka naraz	super pierres en cours, les metins pop par plusieurs
-bije metina a obok jeszcze trzy xd	je tape un metin et y en a trois autres à côté xd
-event na kamienie, kto idzie bic?	event pierres, qui vient taper ?
-event rybacki trwa, ktos lowi?	event pêche en cours, quelqu'un pêche ?
-ile prob wam wyszlo w puzzlach?	vous avez eu combien d'essais pour le puzzle ?
-z wedka nad wode, puzzle same sie nie ulozo xd	canne en main au bord de l'eau, le puzzle va pas se faire tout seul xd
-bylem u Uriela, bonus PD wziety	j'étais chez Uriel, bonus xp pris
-potega madrosci trwa, idzcie do Uriela	pouvoir de la sagesse en cours, allez voir Uriel
-z bonusem od Uriela leci szybciej xd	avec le bonus d'Uriel ça va plus vite xd
 event trwa, zbieram co sie da	event en cours, je ramasse ce que je peux
 kwiaty dzis wszedzie xd	des fleurs partout aujourd'hui xd
 kto robi event? ile macie?	qui fait l'event ? vous en avez combien ?
@@ -213,9 +227,6 @@ Dzieci Kwiaty	Enfants Fleurs
 event wielkanocny	event de Pâques
 skrzynki z mobow	coffres des mobs
 Halloween (dynie z mobow)	Halloween (citrouilles des mobs)
-super kamienie	super pierres
-potega madrosci u Uriela	pouvoir de la sagesse chez Uriel
-puzzle rybackie	puzzle de pêche
 a summon's walk must end inside the distance that counts as beside the person	la marche d'une invocation doit se terminer dans la distance qui compte comme à côté de la personne
 the walk resumes past the stop distance, or it starts and stops on one step	la marche reprend au-delà de la distance d'arrêt, sinon elle démarre et s'arrête en un pas
 [Gildia] {1} nie moze do ciebie dojsc.	[Guilde] {1} ne peut pas te rejoindre.
@@ -309,6 +320,8 @@ kto ma	qui a
 kto kupi	qui achète
 ktos kupi	quelqu'un achète
 kupi ktos	achète quelqu'un
+Mam {1} x{2} na straganie w {3}, {4} yang za calosc	J'ai {1} x{2} en boutique à {3}, {4} yang le lot
+Mam {1} na straganie w {2}, {3} yang	J'ai {1} en boutique à {2}, {3} yang
 Kupie KU {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Achète LC {1} - mets-le en boutique à Joan ou Bokjung, les bots achètent là-bas
 Kupie {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Achète {1} - mets-le en boutique à Joan ou Bokjung, les bots achètent là-bas
 Nie luruje dla ciebie	Je lure pas pour toi
@@ -398,6 +411,9 @@ ktos ma {1}? dam {2}/szt	quelqu'un a {1} ? je donne {2}/pc
 {1} na {2} najlepiej {3}	{1} pour {2} le mieux c'est {3}
 {1}, ja na {2} expilem {3}	{1}, moi au {2} j'ai xp {3}
 {1} {2} lvl? {3}	{1} {2} lvl ? {3}
+{1} {2} chodzi ok {3}	{1} {2} se vend à peu près {3}
+{1}, {2} stoi teraz po {3}	{1}, {2} est à {3} en ce moment
+{1} na straganach {2} jest po {3}	{1} dans les boutiques {2} est à {3}
 siema {1}	slt {1}
 elo {1}	cc {1}
 hej {1} :)	salut {1} :)
@@ -413,7 +429,6 @@ the client	le client
 {1}Hired the mercenary {2} ({3} min left)	{1}J'ai engagé le mercenaire {2} (encore {3} min)
 {1}Ide zaoferowac pomoc {2} ({3} yang za godzine)	{1}Je vais proposer mon aide à {2} ({3} yangs de l'heure)
 {1}Going to offer {2} my help ({3} yang an hour)	{1}Je vais proposer mon aide à {2} ({3} yangs de l'heure)
-{1}:{2}	{1}:{2}
 przychodzi gracz do kowala: +9 prosze. kowal: a mial pan kiedys +9? gracz: nie. kowal: no i nie bedzie xd	un joueur va chez le forgeron : +9 svp. le forgeron : vous avez déjà eu un +9 ? le joueur : non. le forgeron : et ça va pas changer xd
 czemu metin nie chodzi na imprezy? bo i tak wszyscy go tam bija :D	pourquoi le metin va jamais en soirée ? parce que tout le monde le tape là-bas aussi :D
 ilu ninja trzeba, zeby wkrecic zarowke? nie wiadomo, nikt ich nigdy nie widzial :P	combien de ninjas pour changer une ampoule ? on sait pas, personne les a jamais vus :P
@@ -1605,7 +1620,12 @@ Ale czego cena?	Mais le prix de quoi ?
 U mnie na straganie	Dans ma boutique
 stoi za	est à
 U mnie	Chez moi
+Na targu widzialem $ITEM po $PRICE.	J'ai vu $ITEM à $PRICE au marché.
+$ITEM chodzi teraz po jakies $PRICE.	$ITEM se vend à environ $PRICE en ce moment.
+Najtaniej widzialem $ITEM za $PRICE.	Le moins cher que j'ai vu pour $ITEM, c'était $PRICE.
+Ceny sie jednak zmieniaja.	Les prix changent quand même.
 Nie wiem, dawno nie widzialem tego na targu.	Je sais pas, ça fait longtemps que je l'ai pas vu au marché.
+Ciezko powiedziec, nikt tego ostatnio nie wystawial.	Dur à dire, personne n'en a mis en vente récemment.
 Wlasnie ide na targ, zobacze co jest.	Je vais justement au marché, je vais voir ce qu'il y a.
 Ceny ostatnio skacza, trzeba uwazac.	Les prix sautent ces derniers temps, faut faire gaffe.
 Handel to moja dzialka. Kupuje tanio, sprzedaje drozej.	Le commerce c'est mon truc. J'achète pas cher, je revends plus cher.
@@ -2456,6 +2476,9 @@ O, dzieki! Zajrze tam.	Oh, merci ! Je vais y jeter un œil.
 No, szukam metek	Ouais, je cherche des metins
 No, szukam spota na exp	Ouais, je cherche un spot d'xp
 . Wiesz gdzie?	. Tu sais où ?
+Dzieki, czyli	Merci, donc
+. Dobrze wiedziec.	. Bon à savoir.
+Pytalem ile stoi	Je demandais combien coûte
 Zbieramy ekipe na bossa, wbijasz?	On monte une équipe pour le boss, tu viens ?
 Tak, dalej sprzedaje	Oui, je vends toujours
 . Chcesz kupic?	. Tu veux acheter ?
@@ -2620,9 +2643,9 @@ Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Aucun bot
 Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za {1} minut rozbijamy go razem.	Tour des Démons ! Rassemblement au rez-de-chaussée de la tour près du Metin de la Dureté - dans {1} minutes on le casse ensemble.
 Gildia {1} ({2}) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za {3} minut. Kto stoi na parterze, wchodzi razem z nimi.	La guilde {1} ({2}) part à la Tour des Démons : rassemblement au rez-de-chaussée, départ dans {3} minutes. Ceux qui sont au rez-de-chaussée entrent avec eux.
 Rozbijamy Metin Twardosci!	On casse le Metin de la Dureté !
-{1}{2}({3}{4},{5},c{6},hp{7})	{1}{2}({3}{4},{5},c{6},hp{7})
-{1}{2}(offline)	{1}{2}(offline)
-PLAYERBOT_EREBU: parties {1} of {2} - the free bots of 95+ (a healing Shaman each, {3} a party) are {4}/{5}/{6}	-
+farm:{1}/{2}	farm:{1}/{2}
+{1}{2}{3}	{1}{2}{3}
+{1}{2}(lv{3}):{4}%@{5}	{1}{2}(lv{3}):{4}%@{5}
 challenged side gave up	le camp défié a abandonné
 despawn preparation	préparation du despawn
 despawn duel	despawn du duel
@@ -2643,8 +2666,6 @@ ruin skorpiona	ruines du scorpion
 lodowej krainy	terre de glace
 ruiny atlantydy	ruines d'atlantide
 ruin atlantydy	ruines d'atlantide
-schronienie meley	repaire de meley
-schronienia meley	repaire de meley
 wieza demonow	tour des démons
 jak najbardziej	absolument
 pewnie ze	bien sûr
@@ -2770,8 +2791,6 @@ ok jestem w pt, idziemy	ok je suis dans le grp, on y va
 git, idziemy	nickel, on y va
 ok, wchodzimy?	ok, on entre ?
 mt2009_dgrun	-
-(no cap)	(sans limite)
-(no scaling)	(sans mise à l'échelle)
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	grp pour $NA, cherche encore $NEED, lvl $MIN+
 lf $NEED na $NA ($MIN-$MAX lvl)	lf $NEED pour $NA ($MIN-$MAX lvl)
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - je monte un grp, ceux qui sont $MIN-$MAX écrivez
@@ -2795,27 +2814,16 @@ jest ekipa, lecimy	l'équipe est prête, on fonce
 gg wp, $NA za nami ($TIME min)	gg wp, $NA terminé ($TIME min)
 gg, $TIME minut na $NA	gg, $TIME minutes pour $NA
 gg ez, $NA w $TIME min	gg ez, $NA en $TIME min
-key2_used	-
-key8_used	-
-{1}:{2}:{3}s:st{4}	{1}:{2}:{3}s:st{4}
 stone dagger	dague de pierre
 backup weapon	arme de secours
 backup armor	armure de secours
-talisman:{1}	talisman:{1}
-{1}{2}:none	{1}{2}:none
-{1}{2}:{3}	{1}{2}:{3}
-{1}:none	{1}:none
-mt2009_ss.e2	-
-mt2009_ss.map	-
-mt2009_ss.amap	-
-mt2009_ss.worn	-
-mt2009_ss.{1}{2}	-
 ({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})	-
 ({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})	-
 ({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})	-
 recording the bots' decisions	enregistrement des décisions des bots
 off, nothing recorded	désactivé, rien d'enregistré
 level30_anvil	-
+{1}{2}:{3}	{1}{2}:{3}
 m2_bestials	-
 m3_waryong	-
 m2_sworn	-
@@ -2873,8 +2881,6 @@ goblin.rety	-
 goblin.phase	-
 goblin.req	-
 goblin.buffs	-
-msg {1} {2}	-
-goblin.earned	-
 event {1} {2}	-
 info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}	-
 slots {1}	-
@@ -3027,9 +3033,7 @@ a herb arrival inside the walk's own stopping distance strands the bot	une arriv
 konie.nm	-
 konie.nb	-
 konie.ns	-
-playerbot.ishop3_chest	-
 item:{1}:{2}:{3}:{4}:{5}	-
-juki.reviewed	-
 {1}, wychodzic! Przyszlismy po was!	{1}, sortez ! On est venus pour vous !
 Najazd na {1}! Bierzemy ta wioske!	Raid sur {1} ! On prend ce village !
 Hej {1}, wasza wioska jest teraz nasza!	Hé {1}, votre village est à nous maintenant !
@@ -3088,8 +3092,6 @@ Sorki, musze juz wracac do siebie.	Désolé, je dois rentrer chez moi.
 Ekipa z {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	L'équipe de {1} au rapport à {2}. Qui est le premier à tomber ?
 Gildia {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	La guilde {1} au rapport à {2}. Qui est le premier à tomber ?
 playerbot.l30_dropper	-
-labirynth.__status	-
-labirynth.complete	-
 Wallander4ever	Wallander4ever
 Wyrozniajacy sie	Remarquable
 Chodzaca Legenda	Légende Vivante
@@ -3211,6 +3213,7 @@ Mlodszy Hazardzista	Petit Parieur
 Starszy Hazardzista	Grand Parieur
 Naczelny Hazardzista	Parieur en Chef
 Szalony Hazardzista	Parieur Fou
+from PLAYERBOT_LOCK_TIMEOUT_MIN	from PLAYERBOT_LOCK_TIMEOUT_MIN
 {1} lv{2}+{3} (ma lv{4}+{5})	{1} lv{2}+{3} (a lv{4}+{5})
 {1} lv{2}+{3} (brak)	{1} lv{2}+{3} (manquant)
 caly ekwipunek lv{1}+{2} ({3} lv{4}+{5})	tout l'équipement lv{1}+{2} ({3} lv{4}+{5})
@@ -3228,16 +3231,10 @@ nothing to sell	rien à vendre
 offline shop visible	boutique hors ligne visible
 sold out	épuisé
 time is up	temps écoulé
+the Stajenny	le Palefrenier
+the Dozorca	le Surveillant
 (the statement failed)	(la requête a échoué)
 NOW() + INTERVAL {1} SECOND	-
-playerbot.g67_glove	-
-playerbot.g67_rolls	-
-glove67_refused	-
-playerbot.r67_id_{1}	-
-playerbot.r67_n_{1}	-
-rare67_refused	-
-bonus_67add	-
-bonus_67change	-
 do PŻ	aux PV
 odp strzaly	rés. flèches
 odp sztylety	rés. dagues
@@ -3432,8 +3429,10 @@ Najpierw musze wstac.	D'abord je dois me relever.
 Juz lowie ryby. Zawolaj mnie (Przywolaj), jesli mam wrocic wczesniej.	Je pêche déjà. Appelle-moi (Rappeler) si je dois revenir plus tôt.
 Jestem na zakupach - najpierw mnie zawolaj.	Je suis en courses - appelle-moi d'abord.
 Na ryby potrzebuje {1} poziomu.	Pour pêcher il me faut le niveau {1}.
+Daj mi Karte Wedkarska (w oknie mojej torby) - bez niej nie moge lowic.	Donne-moi la Carte de pêche (dans la fenêtre de mon sac) - sans elle je ne peux pas pêcher.
 Stad nie dojde nad wode - zabierz mnie do pierwszej wioski, tam jest lowisko.	D'ici j'arriverai pas à l'eau - emmène-moi au premier village, y a un coin de pêche.
-Ide na ryby. Lowie, dopoki mnie nie zawolasz (Przywolaj).	Je vais pêcher. Je pêche jusqu'à ce que tu m'appelles (Rappeler).
+Ide na ryby. Lowie, dopoki Karta Wedkarska nie wygasnie - zawolaj mnie (Przywolaj), jesli bede potrzebny.	Je vais pêcher. Je pêche jusqu'à ce que la Carte de pêche expire - appelle-moi (Invoquer) si tu as besoin de moi.
+Karta Wedkarska sie skonczyla - wracam do ciebie.	La Carte de pêche est épuisée - je reviens vers toi.
 Jestem na zakupach. Zawolaj mnie, jesli mam wrocic wczesniej.	Je suis en courses. Appelle-moi si je dois revenir plus tôt.
 Czekam tutaj. Zawolaj mnie, kiedy bede potrzebny.	J'attends ici. Appelle-moi quand t'auras besoin de moi.
 Od ciebie zostawiam {1} rzeczy:	De toi je garde {1} objets :
@@ -3515,7 +3514,6 @@ Ten stos jest juz pelny.	Ce stack est déjà plein.
 Polaczone.	Fusionné.
 Przeniesione.	Déplacé.
 Kamieni smoka nie da sie tu przekazac.	Les pierres de dragon ne peuvent pas être transférées ici.
-Broni Mlodych Bohaterow nie da sie przekazac.	Les armes des Jeunes Héros ne peuvent pas être transférées.
 Nie ma tego w twojej torbie.	Ce n'est pas dans ton sac.
 Dolozone do stosu towarzysza: {1} z {2}.	Ajouté au stack du compagnon : {1} sur {2}.
 Dane towarzyszowi:	Donné au compagnon :
@@ -3982,14 +3980,6 @@ Zuo event: fighting a boss	Event Zuo : je combats un boss
 walks to the portal	marche vers le portail
 goes for the guardian	va sur le gardien
 hunts while the guardian is away	chasse pendant que le gardien est absent
-mt2009_g0.banked	-
-mt2009_g0.given	-
-mt2009_g0.given2	-
-mt2009_g0.given2_at	-
-an element a Loch spot	un élément un spot de Loch
-fastBossSpawn{1}	-
-{1}{2}:{3}:{4}k	{1}{2}:{3}:{4}k
-a census slot a map	un emplacement de recensement une map
 revive {1}	revive {1}
 {1}{2}/lv{3}/{4}%{5}	{1}{2}/lv{3}/{4}%{5}
 zbieram pt do swiatyni zodiaku ({1}), jeszcze {2} osob, idziemy na {3} pietro	je monte un grp pour le temple du zodiaque ({1}), encore {2} personnes, on va à l'étage {3}
@@ -3997,7 +3987,6 @@ zodiak {1}, {2} wolnych miejsc, kto ma animosfery?	zodiaque {1}, {2} places libr
 pt na zodiaka {1}, wbijac pod portal na dziedzincu	grp pour le zodiaque {1}, venez au portail dans la cour
 zrun_{1}	-
 do Lochu Pajakow 2	au Donjon des Araignées 2
-do Lochu Pajakow 3	au Donjon des Araignées 3
 do Lasu	à la Forêt des Fantômes
 do Doyyumhwaji	à Doyyumhwaji
 do Groty Wygnancow	à la Grotte de l'Exil
@@ -4005,24 +3994,13 @@ do Groty Wygnancow 2	à la Grotte de l'Exil 2
 do Swiatyni Ochao	au Temple d'Ochao
 do Doliny Cyklopow	à la Vallée des Cyclopes
 na Pustkowie Faraona	aux Terres du Pharaon
-na Wezowe Pole	au Champ des Serpents
-do Krainy Gigantow	au Pays des Géants
 do Zakletego Lasu	à la Forêt Enchantée
-do Szczeliny Czasu	à la Faille du Temps
-na Hydre	à l'Hydre
 na Przyladek Smoczej Glowy	au Cap de la Tête de Dragon
 na Zbocze Gautama	au Versant de l'Aube
 do Nefrytowej Zatoki	à la Baie du Sable Noir
 w Gromiste Gory	dans les Monts du Tonnerre
-do Opuszczonej Twierdzy	à la Forteresse Abandonnée
-do Dongan	à Dongan
-do Seoganland	à Seoganland
-do Namgan	à Namgan
-na Przelecz Yilad	au Col de Yilad
-do Wawozu Polnocnego Wiatru	aux Gorges du Vent du Nord
-do Rozpadliny Dusz	à la Faille des Âmes
-do Schronienia Polnocnego Wiatru	au Refuge du Vent du Nord
-do Zejscia Polnocnego Wiatru	à la Descente du Vent du Nord
+na Wezowe Pole	au Champ des Serpents
+do Krainy Gigantow	au Pays des Géants
 $X na CH$N	$X sur CH$N
 $A albo $B	$A ou $B
 $A lub $B	$A ou $B

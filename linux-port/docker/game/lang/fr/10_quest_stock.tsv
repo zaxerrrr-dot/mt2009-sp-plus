@@ -229,7 +229,7 @@ Admirał Angmur pragnie ci podziękować. Udaj się[ENTER]do niego. 	L'amiral so
 Admirał Angmur prosi cię o pomoc. Dowiedz się,[ENTER]czego on chce. 	L'amiral Angmur demande votre aide. Allez voir ce[ENTER]qu'il souhaite.
 Admirał Angmur prosi cię o pomoc. Idź do niego. 	Amiral Angmur a besoin de votre aide. Allez le[ENTER]voir.
 Admirał Angmur znów potrzebuje twojej pomocy. Idź[ENTER]do niego. 	L'amiral Angmur a encore une fois besoin de votre[ENTER]aide. Allez le voir.
-Agent Lądowy: 	Le PrÃ©fet:
+Agent Lądowy: 	Le Préfet:
 Agwi nie można tak po prostu zgładzić jak[ENTER]zwykłych demonów. My, Wojownicy Mroku,[ENTER]wypróbowaliśmy już wszystkiego, ale bez[ENTER]powodzenia. 	Au contraire des autres démons, il n'est pas[ENTER]facile de venir à bout de l'Agwi. Nous,[ENTER]combattants de l'ombre, avons tout essayé, sans[ENTER]succès.
 Ah! To jest to! 	Ah ! C'est ça.
 Ah! To wspaniałe uczucie! 	Ah, cette sensation, je ne m'en lasserai jamais!
@@ -1382,8 +1382,7 @@ Giganci są bardzo potężnymi przeciwnikami.[ENTER]Ale nie mamy innego wyjścia
 Gigantyczne Niedźwiedzie 	Ours noir géant
 Gildia 	Guilde
 Gildia %s mam dobra szansę wygrania z gildią %s[ENTER]%d pkt.[ENTER]Na która gildię chcesz postawić? 	Il y a de fortes chances pour que la guilde %s[ENTER]gagne contre la guilde %s en marquant %d points.[ENTER]Sur quelle guilde voulez-vous parier ?
-Gildia nabyła teren! 	La guilde a achetÃ© le terrainÂ !
-Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Une guilde qui possÃ¨de dÃ©jÃ  un terrain ne peut[ENTER]pas en acheter un autre.
+Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Une guilde qui possède déjà un terrain ne peut[ENTER]pas en acheter un autre.
 Gilotynowe Ostrze 	Lame guillotine
 Giń!	Meurs!
 Giń! 	Meurs!
@@ -1804,13 +1803,13 @@ Jestem taki głodny... walcz ze mną! 	Mon estomac décidera de l'issue de ce co
 Jestem taki silny! Potrafię udźwignąć wielki ciężar! 	Regarde comme je suis fort : je peux balancer cette énorme batte !
 Jestem taki zajęty! 	Je suis si occupé!
 Jestem Thorr Sarch! Czego ode mnie chcesz?[ENTER]Nie umarłem, wrócę do żywych. Będą mnie wspierać[ENTER]legiony wojowników![ENTER][ENTER]Zakończyłeś Wojnę Królestw.[ENTER]Wszyscy uczestnicy zostaną przeniesieni do miasta. 	Je suis Thorr Sarch! Ahhhhh! Que pouvez-vous[ENTER]contre moi ?[ENTER]Je ne suis pas mort, je reviendrai à la vie ! Des[ENTER]légions entières de guerriers me suivront ![ENTER]Vous avez terminé la bataille des empires.[ENTER]Tout le monde est transporté au village.
-Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Je ne suis que le gÃ©rant, je ne peux pas baisser[ENTER]le prix. Amenez-moi plus de Yangs.
+Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Je ne suis que le gérant, je ne peux pas baisser[ENTER]le prix. Amenez-moi plus de Yangs.
 Jestem w dużej jaskini gdzie żyją małpy, ale[ENTER]nawet tu ilość złej energii jest[ENTER]niewystarczająca. Czas ucieka... Nie ma[ENTER]specjalnych metod. Każdy jest wstrząśnięty z[ENTER]powodu strachu. Nie chcę myśleć co się może stać[ENTER]gdy zawiodę. Czy uda nam się znaleźć miejsce[ENTER]zanim nadciągnie kawaleria Lee Seop? 	Je suis dans la grand caverne ou vivent les[ENTER]singes, mais même ici l'énergie négative n'est[ENTER]pas suffisante. Le temps passe... Il n'y a pas de[ENTER]méthode spéciale. Tout le monde tremble de peur.[ENTER]Pourrons-nous trouver le bon endroit avant que la[ENTER]cavalerie de Lee Seop n'arrive dans l'empire de[ENTER]Taejo? Ahh, il faut que j'arrête de penser à ces[ENTER]horreurs.
 Jestem Wonda-Rim, bratanek Chaegiraba. Mój wujek[ENTER]jest bardzo sławnym biologiem! Znasz go? Zajmuje[ENTER]się sporządzaniem mikstur z przeróżnych ziół.[ENTER]Odkrył, że jeśli zmiesza się 100 Wód Bo z Morwą,[ENTER]to można otrzymać bardzo silną ochronę przed[ENTER]magią. Z tego co wiem, Huahn-So jest w stanie[ENTER]przygotować taką miksturę. Wystarczy, że dasz mu[ENTER]odpowiednie składniki. 	Je suis Wonda-Rim, le neveu de Chaegirab. Mon[ENTER]oncle est célèbre ! Le connaissez-vous ? Il fait[ENTER]beaucoup d'expériences sur les breuvages magiques[ENTER]avec des herbes. Au cours ses recherches, il a[ENTER]découvert que vous pouvez obtenir une bonne[ENTER]protection contre la magie si vous mélangez 100[ENTER]Eau de Bo avec une baie. Il me semble que[ENTER]Huahn-So peut vous préparer ce genre de potions[ENTER]si vous lui apportez les ingrédients.
 Jestem Yaholo, Strażnik Ołtarza Mocy.[ENTER]Budynek ten umożliwia posiadanie większej ilości[ENTER]członków w gildii.[ENTER]Wraz ze wzrostem potęgi gildii, możesz[ENTER]rozbudowywać Ołtarz Mocy i w ten sposób przyjąć[ENTER]więcej członków do gildii. 	Je suis Yaholo, gardien de l'autel du pouvoir.[ENTER]L'autel du Pouvoir est un monument qui permet à[ENTER]une guilde d'accueillir plus de membres.[ENTER]Lorsque la force de votre guilde augmente, vous[ENTER]pouvez construire un autel des forces plus grand.[ENTER]Vous pouvez ainsi accueillir plus de membres.
 Jestem zajęta tutaj w sklepie i nie mogę sama jej[ENTER]zdobyć. Jeśli przyniesiesz mi Butelkę,[ENTER]odpowiednio Cię wynagrodzę. 	Je suis très occupée dans mon magasin et je ne[ENTER]peux pas me la procurer moi-même. Si vous me[ENTER]l'apportez, je vous récompenserai.
 Jestem zajęty. 	Je suis occupé.
-Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Je gÃ¨re diffÃ©rents terrains et je m'occupe de la[ENTER]vente de terres ici. Avant que les monstres[ENTER]n'occupent le pays au milieu du continent, nous[ENTER]ne manquions pas de terres et tout allait bien.[ENTER]Maintenant, je ne peux vendre qu'aux chefs de[ENTER]guildes qui utilisent ces terrains comme terrains[ENTER]de guilde. Voulez-vous acheter un terrain?
+Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Je gère différents terrains et je m'occupe de la[ENTER]vente de terres ici. Avant que les monstres[ENTER]n'occupent le pays au milieu du continent, nous[ENTER]ne manquions pas de terres et tout allait bien.[ENTER]Maintenant, je ne peux vendre qu'aux chefs de[ENTER]guildes qui utilisent ces terrains comme terrains[ENTER]de guilde. Voulez-vous acheter un terrain?
 Jesteś bardzo dzielny. Życzę ci powodzenia w[ENTER]głębi tego przerażającego miejsca... 	Vous êtes très courageux. Bonne chance dans les[ENTER]profondeurs de ces horribles lieux ...
 Jesteś bardzo odważny.[ENTER]Myślę, że możesz pokonać ten Gang. 	Vous êtes vraiment courageux! Je pense que vous[ENTER]pouvez battre le Gang du Vent Noir !
 Jesteś dokuczliwy![ENTER]Co powiesz na służenie Królestwu? Tam gdzieś jest[ENTER]Tajemna Sekta wyznająca mroczną religię. Złap 100[ENTER]członków tej sekty i przynieś ich tu. Masz 30[ENTER]minut. 	Vous êtes fatigant![ENTER][ENTER]Que diriez-vous de servir l'empire une fois[ENTER]encore? Il existe une secte mystérieuse adepte de[ENTER]croyances obscures. Capturez 100 membres de cette[ENTER]secte et ramenez-les ici. Vous avez 30 minutes.
@@ -1967,7 +1966,7 @@ Joan 	Joan
 Jubiler: 	Le joaillier :
 Jungrang 	Jungrang
 Już Ci ją dałem![ENTER]Zapomniałeś o tym?! 	Je vous l'ai déjà donné. Vous ne vous en rappelez[ENTER]pas?
-Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Je vous ai dÃ©jÃ  dit, je ne peux pas vendre de[ENTER]terrains Ã  tout le monde. J'espÃ¨re que vous[ENTER]comprendrez.
+Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Je vous ai déjà dit, je ne peux pas vendre de[ENTER]terrains à tout le monde. J'espère que vous[ENTER]comprendrez.
 Już inna grupa próbuje zabić Smoka. Musisz[ENTER]poczekać chwilę, aby wkroczyć do Świątyni Smoka. 	Un autre groupe essaye actuellement de terrasser[ENTER]le dragon. Vous devez attendre quelques temps[ENTER]avant de pouvoir pénétrer dans le temple du[ENTER]dragon.
 Już jesteś z powrotem? Ale po okolicy kręci się[ENTER]jeszcze parę Ogrów. Załatw je wszystkie! 	Vous êtes déjà de retour ? Une partie des ogres[ENTER]est pourtant encore debout. Je vous en prie,[ENTER]tuez-les tous !
 Już jesteś z powrotem? Co... co się stało? Mów! 	Vous êtes déjà de retour ? Comment...[ENTER]quelque chose a mal tourné ? Racontez !
@@ -4956,7 +4955,7 @@ Ten przeklęty niedźwiedź zniszczył moją Wędkę! 	Ce satané ours a détrui
 Ten Skrypt Karapaks jest niestety uszkodzony i[ENTER]nie mogę go użyć. Przynieś mi inny. 	Cette tablette carapax a malheureusement été[ENTER]endommagée et je ne peux pas l'utiliser. Apportez[ENTER]m'en une autre.
 Ten szalony Dozorca zawsze przysyła mi dzieci![ENTER]Jesteś zbyt młody, wróć kiedy podrośniesz. 	Ce fou de gardien continue à m'envoyer des[ENTER]débutants. Vous n'êtes pas encore prêt! Revenez[ENTER]quand vous serez plus expérimenté!
 Ten tam jest fajnie tłuściutki. Jest mój! 	Celui-là est bien gras. Il est pour moi !
-Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Ce terrain a dÃ©jÃ  Ã©tÃ© vendu Ã  une autre guilde,[ENTER]je suis dÃ©solÃ©.
+Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Ce terrain a déjà été vendu à une autre guilde,[ENTER]je suis désolé.
 Ten topór służy mi od ponad 20 lat. 	Cette hache m'a toujours bien servi pendant ces 20 dernières années.
 Ten zwiędnięty Kwiat nie jest zbyt dekoracyjny.[ENTER]Tyle prac na nic! 	Cette fleur fanée n'est pas très décorative.[ENTER]Tout ce travail pour ne rien avoir à exposer !
 Ten... pierścień... to moja Obrączka! Teraz mój[ENTER]mąż może spoczywać w pokoju... Schowam tą[ENTER]Obrączkę razem z listem ode mnie. Od teraz będę[ENTER]żyła samotnie. Odzyskałam chociaż Obrączkę. To[ENTER]miłe uczucie. Jestem Ci bardzo wdzięczna. 	Cet anneau...c'est son alliance! Maintenant mon[ENTER]mari peut reposer en paix... Je vais enterrer[ENTER]cette alliance avec une lettre que j'ai écrite.[ENTER]Maintenant je vivrai seule. Au moins vous m'avez[ENTER]rapporté l'alliance. C'est un grand soulagement.[ENTER]Je ne pourrai jamais assez vous remercier.
@@ -5206,7 +5205,7 @@ Tutaj, za niewielką ilość pieniędzy będą twoje. 	Ici, contre une petite so
 Twierdza Czerwonego Smoka 	Forteresse du dragon rouge
 Twoja broń przybrała kolor czarny. Udaj się z[ENTER]powrotem do Yon-I-Walker. 	Votre arme s'est teinte en noir. Retournez voir[ENTER]Yon-I-Walker.
 Twoja fryzura należy jeszcze do starego systemu.[ENTER]Wymienię ją na przedmiot z fryzurą nowego systemu[ENTER]kostiumów, aby nie przepadła. Jest to bardzo[ENTER]prosta sprawa. Mam wymienić teraz twoją fryzurę? 	Votre coiffure fait partie de l'ancien système.[ENTER]Pour qu'elle ne soit pas perdue, je vais vous[ENTER]l'échanger contre une autre correspondant au[ENTER]nouveau système. C'est très simple. Dois-je[ENTER]modifier votre coiffure maintenant ?
-Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	Votre guilde n'a pas encore atteint le niveau[ENTER]requis. Je suis dÃ©solÃ©.
+Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	Votre guilde n'a pas encore atteint le niveau[ENTER]requis. Je suis désolé.
 Twoja grupa wkroczyła już do lochów. 	Votre groupe est déjà entré dans le donjon.
 Twoja Inteligencja 	Votre intelligence
 Twoja mama jest taka szczęśliwa, że jesteś zdrowy. 	Maman est si contente que tu sois en bonne santé.
@@ -5804,7 +5803,7 @@ Wróć na 1. Poziom 	Retour au premier étage
 Wróć później. 	Revenez plus tard.
 Wróć szybko do Handlarki Różności. 	Retournez vite chez la marchande!
 Wróć z %s x Olejek Piżmowy. 	Revenez avec %s x Huile de Musc!
-Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Revenez quand vous serez dÃ©cidÃ©. Premier arrivÃ©,[ENTER]premier servi.
+Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Revenez quand vous serez décidé. Premier arrivé,[ENTER]premier servi.
 Wschodnia plaża 	Rivage Oriental
 Wskazana postać nie posiada wymaganego[ENTER]doświadczenia do zarządzania Gildią.[ENTER](minimum 40 poziom) 	Le personnage choisi ne possède pas suffisamment[ENTER]d'expérience pour pouvoir devenir chef de guilde.[ENTER](niveau 40 minimum nécessaire)
 Wskazówka 	L'indice
@@ -5955,7 +5954,7 @@ Wyruszam niezwłocznie! 	Je pars immédiatement !
 Wyrzut 	Insertion
 Wysonduj Gromiste Góry i zdaj raport Admirałowi[ENTER]Angmurowi. 	Explorez les montagnes fulgurantes et revenez[ENTER]ensuite faire un rapport à l'amiral Angmur.
 Wyspa, na której śpią złe smoki... Hm, chyba miał[ENTER]na myśli Skałę Mrocznego Smoka, niezbadaną wyspę,[ENTER]leżącą daleko stąd. Nie martw się, nawet jeśli[ENTER]nie osiągnęliśmy tego, co zamierzaliśmy, jesteśmy[ENTER]ci bardzo wdzięczni. Bez ciebie nigdy nie[ENTER]odkrylibyśmy przyczyny tego całego Zła, które[ENTER]czaiło się w Diabelskich Katakumbach. 	L'île sur laquelle dorment les mauvais dragons...[ENTER]Hum, il doit être question du rocher du Dragon[ENTER]Sombre, une île inexplorée très loin d'ici. Même[ENTER]si nous n'avons pas atteint notre but, nous vous[ENTER]devons beaucoup. Sans vous, nous n'aurions jamais[ENTER]connu la source du malheur qui rôde dans les[ENTER]profondeurs des Catacombes du diable.
-Wystąpił błąd podczas operacji. 	Une erreur est survenue durant l'exÃ©cution de cet[ENTER]ordre.
+Wystąpił błąd podczas operacji. 	Une erreur est survenue durant l'exécution de cet[ENTER]ordre.
 Wysyłać wiadomość na czacie gildii 	Messages internes de guilde
 Wysłaliśmy już tam naszego zwiadowcę. Jednak,[ENTER]niedawno straciliśmy kontakt z nim, co mnie[ENTER]bardzo niepokoi. Czy mógłbyś po drodze zajrzeć do[ENTER]Ognistej Ziemi i poszukać go? 	Nous y avons déjà envoyé un éclaireur.[ENTER]Malheureusement, nous n'avons plus de nouvelles[ENTER]de lui et cela m'inquiète fortement.[ENTER]Pourriez-vous essayer de le dénicher, lors de[ENTER]votre périple vers la Terre de Feu ?
 Wytropienie tych skarpetek to nie taka prosta[ENTER]sprawa. Potrzebujesz Reniferka, aby tego dokonać. 	Les chaussettes ne sont pas faciles à trouver.[ENTER]Vous aurez besoin d'un faon pour les repérer.

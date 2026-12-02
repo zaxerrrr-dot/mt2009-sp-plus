@@ -22,6 +22,7 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s chystá mocný útok v přímce - uhni stranou!
 %s tys. Yang	%s tis. Yangů
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s v okně = Dragonova helma, bez nich - Dračí helma.
+%s wyszkolił(a) Czarnego Rumaka!	%s vycvičil(a) Černého oře!
 %s znalazł odpowiedni klucz!	%s našel správný klíč!
 %s, %s albo %s)	%s, %s nebo %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	%s. patro dobyto za %s! Schody vedou do dalšího patra.
@@ -56,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Knihovna vědomostí: Zbývá %s min.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Knihovna vědomostí: tentokrát bez truhly (rozdělení kořisti: %s na %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Knihovna vědomostí: Ztracené cíle etapy se objeví znovu (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Vstupenka do Atlantidy spotřebována. Dnešní výprava %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Bonus koně: +%s%% Silný proti příšerám, +%s%% proti bossům, +%s%% proti Metinům.
 Bron 65 > 80: 2x %s,	Zbraň 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Zbraň 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Zbraň 87 > Kyanit: 3x %s,
@@ -85,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Dragonova helma (obrana): 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Dračí helma (útok): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	a %s Yangů obrousím %s vzácné Gaya.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	Jsi příliš slabý. Vrať se, až dosáhneš úrovně %s.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: potřeba %sx Koňská medaile a %sx Řemeslné materiály.
+Juki: potrzebny %s poziom konia.	Juki: potřebný kůň úrovně %s a vyšší.
 Kamienie smoka: %s / %s	Dračí kameny: %s / %s
 Kamień Duszy %s	Kámen duše %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Ďáblovy katakomby: Z dungeonu odejdeš za %s sekund.
@@ -124,6 +128,7 @@ Nagroda: %s PD.	Odměna: %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	Nejdřív dokonči %s. patro v této sezóně.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	Nejvýše %s vstupů denně (dnes: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	Nejvýše %s výprav denně (dnes: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: získáváš Nemerovy truhly: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: Pečeť prolomena. Zbývá: %s
 Nemere: Pozostało %s min.	Nemere: Zbývá %s min.
 Nemere: Szel pokonany (%s/4).	Nemere: Szel poražen (%s/4).
@@ -164,6 +169,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	P
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Poražte 60 opic a poté použijte Pečeť vrchu (%s/%s).
 Pokonane potwory: %s/100	Poražená monstra: %s/100
 Pokonane: %s / %s	Poraženo: %s / %s
+Pokonane: %s / 20	Poraženo: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Poraženi lučištníci Setaou: %s/50
 Pokonani: %s / 50	Poraženo: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	Přístav nového kontinentu je přístupný od úrovně %s. Loď tě odveze zpět na Mys.
 Portowy Sklep Gaya - kupiono: %s.	Přístavní Gaya tržiště - zakoupeno: %s.
@@ -182,6 +189,7 @@ Pozostały czas: %s min.	Zbývající čas: %s min.
 Przy Strazniku zostaja: %s	U Strážce zůstává: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Hadí prach: +1 minuta. Zbývá %s min.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	Plošina iluzí přijímá bojovníky od úrovně %s.
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razador: získáváš Razadorovy truhly: %s.
 Razador: Pozostało %s min.	Razador: Zbývá %s min.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Náhrobek zhasnut. Zbývá: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: Ztracené cíle etapy se objeví znovu (%s).
@@ -325,6 +333,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Zničené Metiny: %s / %s.
 Zniszczone: %s / 5	Zničeno: %s / 5
 Złota Księga Konia: %s/100	Zlatá kniha koní: %s/100
+Łucznicy Setaou: %s/50	Lučištníci Setaou: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Smrtelný chlad Alastora svazuje zem (%s/12) - vyhýbejte se bílým kruhům!
 Świetnie! Oto twoja pasza: %s sztuk.	Skvělé! Tady je tvé krmivo: %s kusů.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Hadí chrám: boj začal! Čas: %s min. Zapamatujte si elementy prvních čtyř skupin.

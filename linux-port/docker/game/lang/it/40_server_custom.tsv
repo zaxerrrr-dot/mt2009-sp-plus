@@ -1,10 +1,10 @@
-# MT2009_PLUS_LANGUAGE_V1 - our engine code's lines (tools/i18n/data/server_custom_pl.tsv)
-# Polish<TAB>it (by hand; UTF-8). tools/i18n/extract_server_texts.py --check it lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>it (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   #%d %s = %d, odnowienie %d s: %s	  #%d %s = %d, ricarica %d s: %s
   %u %s - jeszcze %u min	  %u %s - ancora %u min
   %u %s - na stałe	  %u %s - permanente
  (bot, także odpoczynek)	 (bot, riposo incluso)
  i premie do dropu	 e bonus al drop
+ Nagroda trafila do ekwipunku.	 La ricompensa è finita nell'inventario.
 %s (offline): zapis do player.quest się nie udał.	%s (offline): salvataggio in player.quest non riuscito.
 %s idzie do kogos, kto go zawolal, i nie przyjmie teraz pojedynku.	%s sta andando da chi l'ha chiamato e ora non accetta duelli.
 %s idzie z rajdem i nie przyjmie teraz pojedynku.	%s è in un raid e ora non accetta duelli.
@@ -22,6 +22,7 @@
 %s posiada teraz żywioł: %s!	%s ora ha l'elemento: %s!
 %s przyjmuje zaproszenie do gildii %s.	%s accetta l'invito nella gilda %s.
 %s Sung Ma ma juz najwyzsza wartosc (%d).	%s Sung Ma ha già il valore massimo (%d).
+%s wzywa swoich sluzacych!	%s chiama i suoi servitori!
 %s: %d/3 części - efekt zestawu aktywny	%s: %d/3 parti - effetto set attivo
 %s: %s nie ma dziennego limitu (odpoczynek jest tylko botom w grze).	%s: %s non ha un limite giornaliero (il riposo vale solo per i bot nel gioco).
 %s: %s, koniec za %ld min, nagrody jeszcze %ld min, wartosc %d, flaga %s = %d	%s: %s, fine tra %ld min, ricompense ancora per %ld min, valore %d, flag %s = %d
@@ -31,6 +32,7 @@
 %s: ten gracz nie przyjmuje od Ciebie zaproszeń.	%s: questo giocatore non accetta i tuoi inviti.
 %s: tytułów %u, założony %u	%s: titoli %u, indossato %u
 /dungeon_reset <nick> [loch|all] (/resetdungi) - zeruje dzisiejszy limit wypraw postaci.	/dungeon_reset <nick> [loch|all] (/resetdungi) - azzera il limite giornaliero di spedizioni del personaggio.
+[224]Mission complete. As soon as the group leader hits the button, you will be teleported directly to level %u.	[224]Missione completata. Appena il capogruppo preme il pulsante, verrai teletrasportato direttamente al livello %u.
 [Buffi] Buffi dostępna od %d poziomu.	[Buffi] Buffi è disponibile dal livello %d.
 [Buffi] To miejsce Buffi przyjmuje tylko: %s.	[Buffi] Questo slot di Buffi accetta solo: %s.
 [Buffi] Tę umiejętność trenuje Księga Umiejętności: %s (szaman).	[Buffi] Questa abilità si allena con il Libro delle Abilità: %s (shamano).
@@ -38,10 +40,12 @@
 [Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta.	[Gilda] I bot raccolgono solo materiali da costruzione: Tronco, Pietra Fondamenta, Compensato.
 [Gildia] Brak miejsca w ekwipunku.	[Gilda] Spazio insufficiente nell'inventario.
 [Gildia] Budynek nie miesci sie na terenie gildii. Przesun go blizej srodka terenu.	[Gilda] L'edificio non entra nel terreno della gilda. Spostalo più vicino al centro del terreno.
+[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Gilda] Puoi donare esperienza alla gilda solo fino al livello 119 incluso (dal livello 120 no).
 [Gildia] Ilosc: od 1 do %d sztuk.	[Gilda] Quantità: da 1 a %d pezzi.
 [Gildia] Jedna misja na przedmioty juz trwa - anuluj ja, zeby zlecic nowa.	[Gilda] Una missione oggetti è già in corso - annullala per assegnarne una nuova.
 [Gildia] Jedna zrzutka juz trwa - poczekaj, az sie skonczy, albo ja anuluj.	[Gilda] Una colletta è già in corso - aspetta che finisca o annullala.
 [Gildia] Misja anulowana - przedmioty z banku wracaja do botow, ktore je przyniosly.	[Gilda] Missione annullata - gli oggetti della banca tornano ai bot che li hanno portati.
+[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Gilda] Con un Livello Campione non puoi donare esperienza alla gilda.
 [Gildia] Nie ma trwajacej misji na przedmioty.	[Gilda] Nessuna missione oggetti in corso.
 [Gildia] Nie ma trwajacej zrzutki.	[Gilda] Nessuna colletta in corso.
 [Gildia] Nie ma wyprawy do odwolania (w wiezy nie da sie juz jej odwolac).	[Gilda] Nessuna spedizione da annullare (nella torre non si può più annullare).
@@ -85,11 +89,28 @@
 [Zlap Krola] Tego mozna uzyc tylko w czasie eventu.	[Cattura il Re] Si può usare solo durante l'evento.
 [Zlap Krola] Zrob miejsce w ekwipunku, zeby odebrac nagrode.	[Cattura il Re] Fai spazio nell'inventario per ritirare la ricompensa.
 Auto-obnizka: od 1 do %d%% co 1-%d godzin.	Ribasso automatico: dall'1 al %d%% ogni 1-%d ore.
+Azrael (BŚ)	Azrael (BM)
+Bagjanamu (BŚ)	Bagjanamu (BM)
 Balathor pokonany! Zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor sconfitto! Ha lasciato il suo tesoro - ritirate la ricompensa. Uscita dalla cripta tra %s.
 balathor skip: nie ma etapu do pominiecia (tylko w Krypcie, w trakcie rajdu)	balathor skip: nessuna fase da saltare (solo nella Cripta, durante un raid)
 Balathor uciekł, ale zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor è fuggito, ma ha lasciato il suo tesoro - ritirate la ricompensa. Uscita dalla cripta tra %s.
 Balathor zwyciężył - wyprawa nieudana, bez nagrody. Opuszczenie krypty za %s.	Balathor ha vinto - spedizione fallita, nessuna ricompensa. Uscita dalla cripta tra %s.
+Battle Pass: dane wczytane ponownie.	Battle Pass: dati ricaricati.
+Battle Pass: misja powtarzalna ukonczona (%u. raz)!%s	Battle Pass: missione ripetibile completata (volta %u)!%s
+Battle Pass: misja ukonczona!%s	Battle Pass: missione completata!%s
+Battle Pass: misje wczytane ponownie (%u).	Battle Pass: missioni ricaricate (%u).
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: la ricompensa finale di questa stagione è già stata ritirata.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: prima completa tutte le missioni della stagione.
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: tutte le missioni della stagione completate - ritira la ricompensa finale!
+Before you open the Cor Draconis, you have to complete the Dragon Stone quest and activate the Dragon Stone Alchemy.	Prima di aprire il Cor Draconis devi completare la missione della Pietra del Drago e attivare l'Alchimia delle Pietre del Drago.
+Bonus level: Destroy a Metin stone.	Livello bonus: distruggi una Roccia Metin.
+Bonus level: Destroy Metin stones.	Livello bonus: distruggi le Rocce Metin.
+Bonus level: You have 5 minutes to trade with the merchant and stock up on supplies.	Livello bonus: hai 5 minuti per commerciare con il mercante e fare scorta di provviste.
 Bonus zestawu kostiumow (%s): %ld czesci.	Bonus set costumi (%s): %ld parti.
+Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Il Boss del Mondo %s terrorizza: %s (canale %d)! Sconfiggetelo entro %d min - ricompense per la classifica dei danni.
+Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Il Boss del Mondo %s è fuggito! Il contatore dei danni è stato azzerato - nessuno riceverà ricompense.
+Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Il Boss del Mondo %s terrorizza ancora: %s (canale %d) - ha il %d%% di vita, fuggirà tra %d min.
+Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Il Boss del Mondo %s è stato sconfitto! Le ricompense (%d personaggi in classifica) attendono nella finestra del Boss del Mondo - ritiratele prima che compaia il prossimo boss.
 Boss Swiata jest chwilowo niedostepny.	Il Boss del Mondo è momentaneamente non disponibile.
 Boss Swiata: %d. miejsce, poziom lupu %s (%lld obrazen, +%d pkt rangi). Odbierz nagrode w oknie Bossa Swiata, zanim pojawi sie kolejny boss.	Boss del Mondo: %d° posto, livello bottino %s (%lld danni, +%d pt grado). Ritira la ricompensa nella finestra del Boss del Mondo prima che compaia il prossimo boss.
 Boss Swiata: brak miejsca w ekwipunku (potrzeba %d wolnych pol) - zwolnij miejsce i kliknij ponownie.	Boss del Mondo: spazio insufficiente nell'inventario (servono %d slot liberi) - libera spazio e clicca di nuovo.
@@ -113,11 +134,27 @@ champion: nieznana komenda lub zle argumenty (%s) - nic nie zmieniono	champion: 
 Czas minął - Balathor zwyciężył. Opuszczenie krypty za %s.	Tempo scaduto - Balathor ha vinto. Uscita dalla cripta tra %s.
 Czas przejecia bota minal - postac wraca do bota.	Il tempo di controllo del bot è scaduto - il personaggio torna al bot.
 Dawny system petów zastąpił System Zwierząt Domowych - okno zwierzaka otwiera klawisz U.	Il vecchio sistema dei pet è stato sostituito dal Sistema Animali Domestici - il tasto U apre la finestra dell'animale.
+Defeat all monsters without dying.	Sconfiggi tutti i mostri senza morire.
+Defeat all monsters.	Sconfiggi tutti i mostri.
+Defeat all Zodiac bosses.	Sconfiggi tutti i boss dello Zodiaco.
+Defeat monsters.	Sconfiggi i mostri.
+Defeat the Zodiac boss without dying.	Sconfiggi il boss dello Zodiaco senza morire.
+Defeat the Zodiac boss.	Sconfiggi il boss dello Zodiaco.
+Destroy a Metin stone. If you are successful, you'll receive a bonus buff.	Distruggi una Roccia Metin. Se ci riesci, riceverai un buff bonus.
+Destroy all Metin stones.	Distruggi tutte le Rocce Metin.
+Destroy Metin stones.	Distruggi le Rocce Metin.
 Do ewolucji tej szaty potrzeba: %s x%d.	Per evolvere questo abito serve: %s x%d.
 Do rekawic pasuja tylko Kamienie Demonow.	Nei guanti entrano solo le Pietre Demoni.
+Dolina Seungryong (północno-zachodnia część)	Valle di Seungryong (parte nord-occidentale)
+Dolina Seungryong (wschodnia część)	Valle di Seungryong (parte orientale)
+Dolina Seungryong (środkowa część)	Valle di Seungryong (parte centrale)
 Dom Aukcyjny jest dostepny tylko w M1.	La Casa d'Aste è disponibile solo in M1.
 Dom Aukcyjny jest wylaczony na tym swiecie.	La Casa d'Aste è disattivata in questo mondo.
 Doskonale! Kamien Mocy Demonow dal podwojna wartosc.	Eccellente! La Pietra potente Demoni ha dato un valore doppio.
+Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (parte sud-orientale)
+Doyyumhwan (północna część)	Doyyumhwan (parte settentrionale)
+Doyyumhwan (północno-wschodnia część)	Doyyumhwan (parte nord-orientale)
+Doyyumhwan (zachodnia część)	Doyyumhwan (parte occidentale)
 Drop wiki: %u przedmiotów, %u potworów.	Drop wiki: %u oggetti, %u mostri.
 Dzieci Kwiaty: event i czas na wymiane juz sie skonczyly.	Figli dei Fiori: l'evento e il tempo per lo scambio sono terminati.
 Dzieci Kwiaty: nagroda jest chwilowo niedostepna - zglos to administracji.	Figli dei Fiori: la ricompensa è momentaneamente non disponibile - segnalalo allo staff.
@@ -126,6 +163,7 @@ Dzieci Kwiaty: zdobywasz Nasiona Kwiatow (masz %d).	Figli dei Fiori: ottieni Sem
 dziś nie było wypraw	oggi nessuna spedizione
 Efekt zestawu nadany: %s.	Effetto set applicato: %s.
 Ekwipunek jest pelny - kupiona czesc stosu lezy pod Twoimi stopami.	L'inventario è pieno - la parte acquistata della pila è ai tuoi piedi.
+Eliksir zostal wyczerpany i zniknal.	L'elisir si è esaurito ed è scomparso.
 Eliminados! Vuestro tiempo en la mazmorra concluye si nadie revive en el plazo de un minuto.	Eliminati! Il vostro tempo nel dungeon finisce se nessuno si rianima entro un minuto.
 Enasir będzie przy tobie przez 3 minuty. Zniknie, jeśli się oddalisz albo zmienisz mapę.	Enasir resterà con te per 3 minuti. Sparirà se ti allontani o cambi mappa.
 Enasir odszedł.	Enasir se n'è andato.
@@ -134,7 +172,15 @@ Enasir: %s - pozostały czas %s.	Enasir: %s - tempo rimasto %s.
 Enasir: Magazyn %s, Sklep %s, przywołany: %s, tu wolno: %s.	Enasir: Magazzino %s, Negozio %s, evocato: %s, consentito qui: %s.
 Enasir: usługi zabrane.	Enasir: servizi rimossi.
 Event Dzieci Kwiaty sie skonczyl - tego kwiatu nie mozna juz uzyc.	L'evento Figli dei Fiori è terminato - questo fiore non si può più usare.
+Event Platkow Sniegu	Evento Fiocchi di neve
+Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Evento Fiocchi di neve - Babbo Natale nelle capitali dà l'Incantesimo Fiocco di neve (dal liv. 60)
+Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	L'Evento Fiocchi di neve è terminato - la bacchetta non si può più usare.
+Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Evento Fiocchi di neve: ricevi 1 Ramo Pupazzo di neve (ne hai %d).
+Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Evento Fiocchi di neve: ricevi 1 Palla di neve (ne hai %d).
+Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Evento Fiocchi di neve: ottieni l'Incantesimo Fiocco di neve.
+Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Evento Fiocchi di neve: ottieni un frammento dell'Incantesimo invernale (%s) - %d/4.
 Event Rybacki - Puzzle nie trwa teraz - pudełka otworzysz podczas następnego eventu.	L'Evento di Pesca - Puzzle non è in corso - aprirai le scatole durante il prossimo evento.
+Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Evento terminato: Evento Fiocchi di neve. Babbo Natale resta ancora 7 giorni - scambia da lui le bacchette per il Bambi e la Cometa.
 Ewolucja jest możliwa dopiero na poziomie %d ze 100%% doświadczenia.	L'evoluzione è possibile solo al livello %d con il 100%% di esperienza.
 Ewolucja udana: %s, poziom %d.	Evoluzione riuscita: %s, livello %d.
 Gaya jest teraz walutą: %d Gaya trafiło na twój licznik Gaya (obok Yang w ekwipunku).	Gaya ora è una valuta: %d Gaya sono finiti nel tuo contatore Gaya (accanto agli Yang nell'inventario).
@@ -146,12 +192,19 @@ GM zresetował Twój limit dziennych dungeonów.	Un GM ha azzerato il tuo limite
 Gracz %s nie ma tytułu %s.	Il giocatore %s non ha il titolo %s.
 Gracza %s nie ma na tym kanale (albo to bot).	Il giocatore %s non è su questo canale (oppure è un bot).
 Gratulacje - %d. poziom!	Congratulazioni - livello %d!
+Góra Sohan (południowo-wschodnia część)	Monte Sohan (parte sud-orientale)
+Góra Sohan (południowo-zachodnia część)	Monte Sohan (parte sud-occidentale)
+Góra Sohan (północna część)	Monte Sohan (parte settentrionale)
+Góra Sohan (środkowa część)	Monte Sohan (parte centrale)
+Item price edited successfully.	Prezzo dell'oggetto modificato con successo.
 Jedno z Jaj Smoka przywołuje lodowe zimno! Skupcie na nim ataki, by je powstrzymać.	Una delle Uova di drago evoca un freddo glaciale! Concentrate gli attacchi su di essa per fermarla.
 Kamien Demonow osadzony.	Pietra Demoni incastonata.
 Kamien Demonow pasuje tylko do rekawic.	La Pietra Demoni entra solo nei guanti.
 Kamien Demonow pekl przy osadzaniu.	La Pietra Demoni si è spezzata durante l'incastonatura.
+Kamien Metin	Roccia Metin
 Kamienie Smierci strzega siodmego pietra. Rozbijcie wszystkie cztery!	Le Pietre della Morte custodiscono il settimo piano. Distruggetele tutte e quattro!
 Kamień Rytualny działa tylko na przedmioty powyżej 80. poziomu.	La Pietra rituale funziona solo su oggetti oltre il livello 80.
+karty: konto %u, poziom %d, cele %u/%u/%u, zabite %d, potwory %d, zestawy zalozone %d	carte: account %u, livello %d, obiettivi %u/%u/%u, uccisi %d, mostri %d, set indossati %d
 Kazda proba czytania tej ksiegi kosztuje %u PD Czempiona - masz za malo.	Ogni tentativo di leggere questo libro costa %u EXP Campione - non ne hai abbastanza.
 Klatwa Sunga Mahi blokuje twoje umiejetnosci.	La maledizione di Sung Mahi blocca le tue abilità.
 Klienci z lista eventow na tym rdzeniu: %u, lider: %s.	Client con la lista eventi su questo core: %u, leader: %s.
@@ -159,6 +212,7 @@ Kod zrealizowany: %s.	Codice riscattato: %s.
 Kolo Fortuny (stare): otrzymujesz %ux %s.	Ruota della Fortuna (vecchia): ricevi %ux %s.
 Kolo Fortuny: %s	Ruota della Fortuna: %s
 Kolo Fortuny: brak miejsca - %u nagrod czeka. Zrob miejsce i otworz kolo ponownie.	Ruota della Fortuna: spazio esaurito - %u ricompense in attesa. Fai spazio e riapri la ruota.
+Kolo Fortuny: nagrody wczytane ponownie (%u).	Ruota della Fortuna: premi ricaricati (%u).
 Kolo Fortuny: zrob miejsce w ekwipunku - nagroda czeka.	Ruota della Fortuna: fai spazio nell'inventario - una ricompensa ti aspetta.
 Kolo Losu: %s	Ruota del Destino: %s
 Kolo Losu: dane wczytane ponownie (%u kol, %u przedmiotow), aktywne kolo %d.	Ruota del Destino: dati ricaricati (%u ruote, %u oggetti), ruota attiva %d.
@@ -173,6 +227,7 @@ Krwawisz! (%d sek.)	Stai sanguinando! (%d sec.)
 Krypty Balathora nie można otworzyć na tym rdzeniu.	La Cripta di Balathor non si può aprire su questo core.
 Ksiege Precyzji przeczytasz od 1. Poziomu Czempiona.	Puoi leggere il Libro Precisione dal Livello Campione 1.
 Księgi się zmieniły - ułóż je od nowa.	I libri sono cambiati - disponili di nuovo.
+List of the available colors:	Elenco dei colori disponibili:
 Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Dungeon: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (solo riposo bot); senza dungeon o all - tutti.
 Lokalizator NPC jest włączony dla każdej postaci - ten przedmiot nie jest już potrzebny.	Il Localizzatore PNG è attivo per ogni personaggio - questo oggetto non serve più.
 Male Blogoslawienstwo nie zadzialalo - 6. i 7. bonus bez zmian.	La Benedizione piccola non ha funzionato - 6° e 7° bonus invariati.
@@ -181,12 +236,15 @@ Masz już odblokowane wszystkie 4 strony ekwipunku.	Hai già sbloccato tutte e 4
 Masz już ten tytuł.	Hai già questo titolo.
 Masz nowy punkt statystyk Sung Ma (wolne: %d).	Hai un nuovo punto statistica Sung Ma (liberi: %d).
 Masz przy sobie wiecej Yang, niz pozwala limit (100 mld). Nie mozesz handlowac.	Hai con te più Yang di quanto consenta il limite (100 mld). Non puoi commerciare.
+Masz za malo miejsca w ekwipunku.	Non hai abbastanza spazio nell'inventario.
+Masz za malo sniezek lub galazek balwana.	Non hai abbastanza Palle di neve o Rami Pupazzo di neve.
 Masz za mało Gaya (potrzeba %d).	Non hai abbastanza Gaya (ne servono %d).
 Masz za mało materiału (potrzeba %d).	Non hai abbastanza materiale (ne serve %d).
 Masz za mało Yang (potrzeba %d).	Non hai abbastanza Yang (ne servono %d).
 Masz za mało Yang.	Non hai abbastanza Yang.
 Miejsca Arezzo są wyłączone na tym serwerze - wracasz do miasta.	I luoghi di Arezzo sono disattivati su questo server - torni in città.
 Misja "Pokonaj Bossa Swiata" wykonana - premia +%d%% wartosci ataku na %d h czeka w oknie Bossa Swiata.	Missione "Sconfiggi il Boss del Mondo" completata - un bonus di +%d%% al valore d'attacco per %d h ti aspetta nella finestra del Boss del Mondo.
+Missing data. Please, contact an administrator.	Dati mancanti. Contatta un amministratore.
 Możesz nosić tylko jeden Kamień Żywiołów naraz (Ochrony albo Mocy). Najpierw zdejmij ten, który nosisz.	Puoi indossare solo una Pietra degli Elementi alla volta (Protezione o Potere). Togli prima quella che indossi.
 Możesz łowić ryby od 30 poziomu.	Puoi pescare dal livello 30.
 Musisz stać spokojnie, aby zmienić stronę ekwipunku.	Devi stare fermo per cambiare pagina dell'inventario.
@@ -213,6 +271,8 @@ Nie ma postaci %s.	Non esiste il personaggio %s.
 Nie ma takiego tytułu (/tytul lista).	Titolo inesistente (/tytul lista).
 Nie masz w ekwipunku broni, zbroi ani hełmu od 75. poziomu ulepszonych co najmniej do +7 (bez efektu zestawu tego kowala). Połóż przedmiot w oknie razem z odłamkami i Projektem Zestawu.	Nel tuo inventario non hai armi, armature o elmi dal livello 75 migliorati almeno a +7 (senza l'effetto set di questo fabbro). Metti l'oggetto nella finestra insieme ai frammenti e al Progetto Set.
 Nie masz wolnych punktow Sung Ma.	Non hai punti Sung Ma liberi.
+Nie mozesz juz tego wymienic w tym evencie.	Non puoi più scambiarlo in questo evento.
+Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Non puoi più farlo. L'evento è terminato.
 Nie mozesz przywolac kamienia Metin w lochu.	Non puoi evocare una Roccia Metin in un dungeon.
 Nie mozesz przywolac zyly w lochu.	Non puoi evocare una vena in un dungeon.
 Nie mozesz sprzedac - przekroczylbys limit 100 mld Yang przy sobie.	Non puoi vendere - supereresti il limite di 100 mld di Yang con te.
@@ -237,9 +297,14 @@ Od 1 do %d wymian naraz.	Da 1 a %d scambi alla volta.
 Od stopnia G1 do P riposte i dopalacz rozwija Kamien Duchowy+.	Dal grado G1 a P il contrattacco e il boost si sviluppano con la Pietra delle anime+.
 Odblokowano stronę ekwipunku %s (stron: %d/4). Przełączasz je zakładkami w oknie ekwipunku albo umiejętnością "Zmiana strony ekwipunku" (umiejętności pomocnicze).	Pagina inventario %s sbloccata (pagine: %d/4). Puoi passare dall'una all'altra con le schede della finestra inventario o con l'abilità "Cambio pagina inventario" (abilità di supporto).
 Ogniste Strzały załadowane do Hwachy: %u.	Frecce di Fuoco caricate nella Hwacha: %u.
+Ogr Maximus (BŚ)	Grande Ogre (BM)
+Only GM have access to this command	Solo i GM hanno accesso a questo comando
 Osiagnieto limit zakupu tego przedmiotu.	Limite d'acquisto di questo oggetto raggiunto.
 Otrzymujesz %d Gaya.	Ricevi %d Gaya.
 Otrzymujesz kartę Okey (%d/%d).	Ricevi una carta Okey (%d/%d).
+Otrzymujesz Sniezna Czarodziejska Rozdzke.	Hai ricevuto una Bacchetta magica Fiocco di neve.
+Otrzymujesz Sniezna Komete.	Hai ricevuto una Cometa Fiocco di neve.
+Otrzymujesz Snieznego Bambi.	Hai ricevuto un Bambi Fiocco di neve.
 Otrzymujesz zestaw kart Okey (masz %d).	Ricevi un Set di carte Okey (ne hai %d).
 Otworzyłeś Skarb Balathora - nagroda trafiła do twojego ekwipunku.	Hai aperto il Tesoro di Balathor - la ricompensa è finita nel tuo inventario.
 Parametry można przenieść tylko z bransolety, naszyjnika, kolczyków albo tarczy.	I bonus si possono trasferire solo da bracciale, collana, orecchini o scudo.
@@ -254,12 +319,14 @@ Podaj gracza.	Indica un giocatore.
 Podejdź do Seon-Hae.	Vai da Seon-Hae.
 Pojawiło się Ogniste Jajo Smoka.	È comparso un Uovo di drago infuocato.
 Pokonajcie wszystkie pobliskie potwory.	Sconfiggete tutti i mostri nei dintorni.
+Polifem (BŚ)	Polifemo (BM)
 Polimorfia działa tylko na wierzchowcach.	La polimorfia funziona solo sulle cavalcature.
 Polimorfia wierzchowca zakończona.	Polimorfia della cavalcatura terminata.
 Porazka! Efekt %s sie nie wlaczyl - kwiat zwiedl.	Fallimento! L'effetto %s non si è attivato - il fiore è appassito.
 Porazka! Nie udalo sie podniesc efektu %s do poziomu %d - kwiat zwiedl.	Fallimento! Impossibile portare l'effetto %s al livello %d - il fiore è appassito.
 Porazka! Nie udalo sie zamienic efektu na %s - kwiat zwiedl, poprzedni efekt zostaje.	Fallimento! Impossibile cambiare l'effetto in %s - il fiore è appassito, resta l'effetto precedente.
 Potrzeba %lld ksiąg (w oknie: %lld).	Servono %lld libri (nella finestra: %lld).
+Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Ti servono 15 Bacchette magiche Fiocco di neve.
 Potężny Koń Wojskowy je tylko Czer. Żeń-szeń (premium).	Il Cavallo Guerra potente mangia solo Ginseng rosso (premium).
 Poziom Czempiona: %d.	Livello Campione: %d.
 Połóż w oknie broń, zbroję albo hełm od 75. poziomu, ulepszony co najmniej do +7.	Metti nella finestra un'arma, un'armatura o un elmo dal livello 75, migliorato almeno a +7.
@@ -277,6 +344,11 @@ Przy następnym ataku potrzeba będzie więcej obrażeń.	Al prossimo attacco se
 Przycisk przywołania Enasira wymaga nowej wersji klienta - zaktualizuj grę.	Il pulsante di evocazione di Enasir richiede una nuova versione del client - aggiorna il gioco.
 Przywolana zyla zniknie po 15 minutach.	La vena evocata sparirà dopo 15 minuti.
 Przywolany kamien Metin zniknie po 15 minutach, jesli go nie zniszczysz.	La Roccia Metin evocata sparirà dopo 15 minuti se non la distruggi.
+Pustynia Yongbi (południowa część)	Deserto Yongbi (parte meridionale)
+Pustynia Yongbi (południowo-wschodnia część)	Deserto Yongbi (parte sud-orientale)
+Pustynia Yongbi (północna część)	Deserto Yongbi (parte settentrionale)
+Pustynia Yongbi (zachodnia część)	Deserto Yongbi (parte occidentale)
+Pustynia Yongbi (środkowa część)	Deserto Yongbi (parte centrale)
 Pytanie wygasło - spróbuj zdjąć przedmiot jeszcze raz.	La domanda è scaduta - prova di nuovo a togliere l'oggetto.
 Ranking: sezon %u konczy sie teraz (podsumowanie za ok. 2 minuty).	Classifica: la stagione %u termina ora (riepilogo tra circa 2 minuti).
 Ranking: sezon %u, %s, posiadaczy tytulow: %u.	Classifica: stagione %u, %s, detentori di titoli: %u.
@@ -288,24 +360,32 @@ Relikt debug: okienko %s, %s (%u), flagi %ld, czas %ld / %ld s, działa: %s, tik
 Relikt debug: PŻ %d / %d, PE %d / %d, wierzchowiec: %s	Relikt debug: PV %d / %d, PM %d / %d, cavalcatura: %s
 Relikt Duszy: nowy bonus - %s (%d).	Reliquia dell'Anima: nuovo bonus - %s (%d).
 Riposty i dopalacza od stopnia M1 nie mozna cofnac.	Il contrattacco e il boost dal grado M1 non si possono annullare.
+Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	La bacchetta non si può usare in un dungeon o su una mappa dell'evento.
 Rozwój udany. Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Sviluppo riuscito. Ora l'abito può evolvere (Abito aura: evoluzione).
 Rozwój udany: poziom %d.	Sviluppo riuscito: livello %d.
 Ryba się zerwała z haczyka.	Il pesce si è staccato dall'amo.
 Seon-Hae nie ma ksiąg dla Twojej drogi.	Seon-Hae non ha libri per il tuo percorso.
 Seon-Hae: %s, czas %d min, trzymany przedmiot %d, wynik %d, szansa %d%%. /seonhae gm now	Seon-Hae: %s, tempo %d min, oggetto tenuto %d, risultato %d, probabilità %d%%. /seonhae gm now
 Seon-Hae: czas ustawiony na zero.	Seon-Hae: tempo impostato a zero.
+Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Stagione %u del Boss del Mondo conclusa! Le ricompense della classifica (%d) attendono nella finestra del Boss del Mondo. Inizia la stagione %u.
 Silniejszy efekt tego rodzaju już działa.	Un effetto più forte di questo tipo è già attivo.
 Sklep jest zamkniety - otworz go ponownie zamiast przedluzac.	Il negozio è chiuso - riaprilo invece di prolungarlo.
 Sklep ma juz maksymalny czas (%d dni).	Il negozio ha già la durata massima (%d giorni).
 Sklep przedluzony o %u h (zostalo ok. %u h %u min).	Negozio prolungato di %u h (restano circa %u h %u min).
 Skupcie się na Zamrożonym Jaju Smoka, zanim zniknie (%d s).	Concentratevi sull'Uovo di drago congelato prima che sparisca (%d s).
+Sm. Strażnik Idall (BŚ)	Guardiano del Drago Idall (BM)
 Sortowac mozna raz na 3 sekundy.	Puoi ordinare una volta ogni 3 secondi.
+Sprobuj ponownie za %d min.	Riprova tra %d minuti.
 Statystyki Sung Ma ma tylko Czempion.	Solo un Campione ha le statistiche Sung Ma.
+Stopien 2.	Grado 2
+Stopien 3.	Grado 3
+Stopien 4.	Grado 4
 Strona ekwipunku %s jest jeszcze zablokowana - odblokowuje ją kolejny przedmiot "Strona ekwipunku II".	La pagina d'inventario %s è ancora bloccata - la sblocca un altro oggetto "Pagina inventario II".
 Strona ekwipunku: %s.	Pagina inventario: %s.
 Stronę ekwipunku można zmieniać raz na 5 sekund.	La pagina dell'inventario si può cambiare una volta ogni 5 secondi.
 Sukces! Efekt %s jest aktywny (poziom 1).	Successo! L'effetto %s è attivo (livello 1).
 Sukces! Efekt %s wzrosl do poziomu %d.	Successo! L'effetto %s è salito al livello %d.
+Summon your horse to get access to horse inventory.	Evoca il tuo cavallo per accedere all'inventario del cavallo.
 Switchbot zatrzymany. Brak przedmiotu Zaczaruj kostium.	Switchbot fermato. Manca l'oggetto Incanta costume.
 Switchbot zatrzymany. Brak Zaczarowan Przedmiotu.	Switchbot fermato. Manca Incanta oggetto.
 Switchbot: nie udalo sie zmienic bonusow tego kostiumu.	Switchbot: impossibile cambiare i bonus di questo costume.
@@ -331,6 +411,7 @@ Ten certyfikat nie nadaje żadnego tytułu.	Questo certificato non conferisce al
 Ten dopalacz nie jest dla twojej klasy i drogi umiejetnosci.	Questo boost non è per la tua classe e il tuo percorso di abilità.
 Ten efekt już działa i potrwa dłużej niż nowy.	Questo effetto è già attivo e durerà più a lungo del nuovo.
 Ten element nie pasuje w tym miejscu.	Questo pezzo non va bene in questo punto.
+Ten eliksir byl pusty i zniknal.	Questo elisir era vuoto ed è scomparso.
 Ten gracz nie zmiesci tylu Yang (limit 100 mld przy sobie).	Questo giocatore non può tenere così tanti Yang (limite 100 mld con sé).
 Ten loch jest dla poziomów %d - %d.	Questo dungeon è per i livelli %d - %d.
 Ten Metin moze zranic tylko Szaman.	Questo Metin può essere ferito solo da uno Shamano.
@@ -345,6 +426,16 @@ Ten przedmiot nie pasuje do tej kategorii dodatkowego ekwipunku.	Questo oggetto 
 Ten przedmiot nie zwiększa szansy wytwarzania.	Questo oggetto non aumenta la probabilità di creazione.
 Ten wygląd nie pasuje do tego przedmiotu.	Questo aspetto non è adatto a questo oggetto.
 Ten zwój sprzedaję tylko członkom gildii co najmniej na %d. poziomie.	Vendo questa pergamena solo ai membri di gilde almeno di livello %d.
+The effect is already active.	L'effetto è già attivo.
+The mission was unsuccessful.	La missione è fallita.
+The person you are trying to revive is not human.	La persona che stai cercando di rianimare non è umana.
+The war is already over.	La guerra è già finita.
+There is no one to resuscitate.	Non c'è nessuno da rianimare.
+There isn't enough space in your inventory.	Non c'è abbastanza spazio nell'inventario.
+This action can only be done in the Zodiac Temple.	Questa azione si può eseguire solo nel Tempio dello Zodiaco.
+This item cannot be advanced this way.	Questo oggetto non può essere potenziato in questo modo.
+This item cannot be improved.	Questo oggetto non può essere migliorato.
+Time's up.	Tempo scaduto.
 To nie jest bilet do tej przemiany.	Questo non è il biglietto per questa trasformazione.
 To ziemia Sung Ma: bez Poziomu Czempiona nie zranisz tutejszych potworow.	Questa è la terra di Sung Ma: senza Livello Campione non ferirai i mostri di qui.
 Transmutacja usunięta - przedmiot ma znowu swój wygląd.	Trasmutazione rimossa - l'oggetto ha di nuovo il suo aspetto.
@@ -360,6 +451,8 @@ Twój Poziom Czempiona jest za niski, aby założyć ten przedmiot (wymagany: %l
 Tytuły wymagają nowej wersji klienta - zaktualizuj grę.	I titoli richiedono una nuova versione del client - aggiorna il gioco.
 Tę księgę może przeczytać tylko lider gildii.	Solo il capogilda può leggere questo libro.
 Udało się odeprzeć lodowe zimno.	Siete riusciti a respingere il freddo glaciale.
+Unfortunately you don't have enough space in your inventory.	Purtroppo non hai abbastanza spazio nell'inventario.
+Usage: cz_complete_reward <color>	Uso: cz_complete_reward <colore>
 Użycie: /kod MT2009-PLUS-XXXX	Uso: /kod MT2009-PLUS-XXXX
 W ekwipunku nie ma przedmiotów do dodatkowego ekwipunku.	Nell'inventario non ci sono oggetti per l'inventario aggiuntivo.
 W jednym handlu mozna dac najwyzej 10 mld Yang.	In uno scambio puoi dare al massimo 10 mld di Yang.
@@ -367,14 +460,33 @@ W Piekielnej Wiezy Sunga Mahi dzialaja tylko mikstury wiezowe (W) od Handlarki.	
 W tych rekawicach nie ma wolnego miejsca na kamien.	In questi guanti non c'è uno slot libero per la pietra.
 W tym stosie nie ma juz tylu sztuk.	In questa pila non ci sono più così tanti pezzi.
 Wartosc sklepu i Twoje Yang przekroczylyby limit 100 mld Yang.	Il valore del negozio e i tuoi Yang supererebbero il limite di 100 mld di Yang.
+Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Le condizioni per la trasformazione (dungeon, mappa dell'evento, livello mostro non adeguato, non ci sono mostri nelle vicinanze) non sono state soddisfatte.
+Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Guerra tra gilde: %s (%s) contro %s (%s)! Campo di battaglia: arena delle guerre, %d minuti.
+Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Guerra tra gilde: %s contro la gilda di bot %s! Campo di battaglia: arena delle guerre, 30 minuti.
+Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Guerra tra gilde: %s uccide per prima %d nemici e batte %s (%d:%d)!
+Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Guerra tra gilde: %s batte %s (%d:%d) - ha già la ricompensa del giorno, riceve esperienza di gilda.
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Guerra tra gilde: %s batte %s (%d:%d) e riceve %d Forzieri Luce di Luna!
 Wygląd tego przedmiotu nie pasuje do Twojej klasy.	L'aspetto di questo oggetto non è adatto alla tua classe.
 Wygląd tego przedmiotu nie pasuje do Twojej płci.	L'aspetto di questo oggetto non è adatto al tuo sesso.
+Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Scambio non possibile: 5 bacchette in 24 ore. Riprova più tardi.
 Wyprawa przerwana - Ukryty Balathor uciekł, ale zostawił swój skarb. Opuszczenie krypty za %s.	Spedizione interrotta - il Balathor Nascosto è fuggito, ma ha lasciato il suo tesoro. Uscita dalla cripta tra %s.
 Wyprawa przerwana. Opuszczenie krypty za %s.	Spedizione interrotta. Uscita dalla cripta tra %s.
 Wyspa Skarbow: %s (flaga %s).	Isola del Tesoro: %s (flag %s).
+Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Isole su questo core: %u, evento %s, generazione %d, isola %s.
+Wziac udzial moga tylko postaci od %d poziomu.	Possono partecipare solo i personaggi a partire dal livello %d.
+Wziac udzial moga tylko postaci od wymaganego poziomu.	Possono partecipare solo i personaggi del livello richiesto.
 Wędkarskie Puzzle wymagaj± nowej wersji klienta - zaktualizuj grę.	Il Puzzle di Pesca richiede una nuova versione del client - aggiorna il gioco.
 Włóż bilet w okno transmutacji u Teowadena.	Metti il biglietto nella finestra di trasmutazione di Teowaden.
 Włóż oba przedmioty.	Inserisci entrambi gli oggetti.
+You can not resurrect someone who is alive.	Non puoi resuscitare qualcuno che è vivo.
+You can not use this while you have an open window.	Non puoi usarlo mentre hai una finestra aperta.
+You cannot erect a building at this place.	Non puoi costruire un edificio in questo punto.
+You do not have enough Yang.	Non hai abbastanza Yang.
+You don't have enough insignia.	Non hai abbastanza insegne.
+You haven't enough animasphere.	Non hai abbastanza animasfere.
+You just missed the bonus level.	Hai appena mancato il livello bonus.
+You need room for atleast 3 slot item to open the box.	Ti serve spazio per almeno un oggetto da 3 slot per aprire la scatola.
+Your guild does not have enough Yang to erect this building.	La tua gilda non ha abbastanza Yang per costruire questo edificio.
 Yut Nori: event %s, sezon %u (zamkniety %d), gry na tym rdzeniu %u, plansze %d, pnie %d, nagroda czeka %d	Yut Nori: evento %s, stagione %u (chiusa %d), partite su questo core %u, tavole %d, tronchi %d, ricompensa in attesa %d
 Yut Nori: event sie nie odbywa.	Yut Nori: l'evento non è in corso.
 Yut Nori: event wlasnie sie zaczyna, sprobuj za chwile.	Yut Nori: l'evento sta iniziando proprio ora, riprova tra un attimo.
@@ -382,10 +494,12 @@ Yut Nori: pnie brzozy mozna dodac tylko w czasie eventu.	Yut Nori: i tronchi di 
 Yut Nori: potrzebujesz %d x plansza do Yut Nori i %d yang.	Yut Nori: ti servono %d x tavola di Yut Nori e %d Yang.
 Yut Nori: zwolnij miejsce w ekwipunku, aby odebrac nagrode.	Yut Nori: libera spazio nell'inventario per ritirare la ricompensa.
 Za 10 sekund pojawi się Zamrożone Jajo Smoka - wtedy uderzcie w nie wspólnie.	Tra 10 secondi comparirà l'Uovo di drago congelato - allora colpitelo insieme.
+Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Tra poco guerra tra gilde di bot: %s (%s) contro %s (%s). Campo di battaglia: arena delle guerre.
 Za mało Yang (potrzeba %lld).	Yang insufficienti (ne servono %lld).
 Zabrano tytuł %s graczowi %s.	Titolo %s tolto al giocatore %s.
 Zaczarowanie żywiołu nie powiodło się! Broń pozostała bez zmian.	L'incantamento elementale è fallito! L'arma è rimasta invariata.
 Zaczarowanie żywiołu powiodło się! %s.	L'incantamento elementale è riuscito! %s.
+Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Chiudi le altre finestre (scambio, negozio, magazzino) prima di scambiare.
 Zamknij inne okna (handel, sklep, magazyn).	Chiudi le altre finestre (scambio, negozio, magazzino).
 Zamknij inne okna (handel, sklep, magazyn, kostkę) i spróbuj jeszcze raz.	Chiudi le altre finestre (scambio, negozio, magazzino, dado) e riprova.
 Zamknij inne okna, aby posortowac dodatkowy ekwipunek.	Chiudi le altre finestre per ordinare l'inventario aggiuntivo.
@@ -400,6 +514,7 @@ Zdejmij szatę i weź ją do ekwipunku.	Togli l'abito e mettilo nell'inventario.
 Zestaw kostiumow niepelny - bonus zestawu zniknal.	Set costumi incompleto - il bonus set è sparito.
 Zestaw kostiumow: +%ld PZ i +%ld wartosci ataku.	Set costumi: +%ld PV e +%ld valore d'attacco.
 Ziemia Sung Ma wymaga: Sila %d, Witalnosc %d, Odpornosc %d, Inteligencja %d - przy brakach Twoja sila slabnie o polowe.	La terra di Sung Ma richiede: Forza %d, Vitalità %d, Resistenza %d, Intelligenza %d - se ti mancano, la tua forza si dimezza.
+Zjawa Żółt. Tygrysa (BŚ)	Spettro Tigre Gialla (BM)
 Znasz juz inna riposte - mozna miec tylko jedna. Ta ksiega jej nie rozwija.	Conosci già un altro contrattacco - se ne può avere solo uno. Questo libro non lo sviluppa.
 Zniszczcie Masywną Lodową Ścianę, która chroni[ENTER]Zamrożone Jaja Smoka!	Distruggete il Massiccio Muro di Ghiaccio che protegge[ENTER]le Uova di drago congelate!
 Zniszczono: %s.	Distrutto: %s.
@@ -412,73 +527,3 @@ Zrób miejsce w ekwipunku (potrzeba %d wolnych pól).	Fai spazio nell'inventario
 Zrób miejsce w ekwipunku - przedmiot z magazynu stron ekwipunku czeka na wolne pole.	Fai spazio nell'inventario - un oggetto dal magazzino delle pagine d'inventario aspetta uno slot libero.
 Zwój albo broń nie leży już w ekwipunku.	La pergamena o l'arma non è più nell'inventario.
 Łączyć stosy można raz na 3 sekundy.	Puoi unire le pile una volta ogni 3 secondi.
-[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Gilda] Con un Livello Campione non puoi donare esperienza alla gilda.
-Eliksir zostal wyczerpany i zniknal.	L'elisir si è esaurito ed è scomparso.
-Ten eliksir byl pusty i zniknal.	Questo elisir era vuoto ed è scomparso.
-# MT2009_PLUS_WORLDBOSS_TLUM_V1 (report #39): the world boss's and the bots' guild war notices, the bosses' names and the
-# areas they stand in (playerbot_worldboss.h, playerbot_guild_war.h; names as the client's lang/it/tm.tsv)
-Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Il Boss del Mondo %s terrorizza: %s (canale %d)! Sconfiggetelo entro %d min - ricompense per la classifica dei danni.
-%s wzywa swoich sluzacych!	%s chiama i suoi servitori!
-Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Il Boss del Mondo %s è fuggito! Il contatore dei danni è stato azzerato - nessuno riceverà ricompense.
-Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Il Boss del Mondo %s è stato sconfitto! Le ricompense (%d personaggi in classifica) attendono nella finestra del Boss del Mondo - ritiratele prima che compaia il prossimo boss.
-Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Stagione %u del Boss del Mondo conclusa! Le ricompense della classifica (%d) attendono nella finestra del Boss del Mondo. Inizia la stagione %u.
-Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Il Boss del Mondo %s terrorizza ancora: %s (canale %d) - ha il %d%% di vita, fuggirà tra %d min.
-Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Guerra tra gilde: %s uccide per prima %d nemici e batte %s (%d:%d)!
-Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Guerra tra gilde: %s contro la gilda di bot %s! Campo di battaglia: arena delle guerre, 30 minuti.
-Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Guerra tra gilde: %s (%s) contro %s (%s)! Campo di battaglia: arena delle guerre, %d minuti.
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Guerra tra gilde: %s batte %s (%d:%d) e riceve %d Forzieri Luce di Luna!
-Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Guerra tra gilde: %s batte %s (%d:%d) - ha già la ricompensa del giorno, riceve esperienza di gilda.
-Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	Tra poco guerra tra gilde di bot: %s (%s) contro %s (%s). Campo di battaglia: arena delle guerre.
-Azrael (BŚ)	Azrael (BM)
-Bagjanamu (BŚ)	Bagjanamu (BM)
-Ogr Maximus (BŚ)	Grande Ogre (BM)
-Polifem (BŚ)	Polifemo (BM)
-Sm. Strażnik Idall (BŚ)	Guardiano del Drago Idall (BM)
-Zjawa Żółt. Tygrysa (BŚ)	Spettro Tigre Gialla (BM)
-Dolina Seungryong (środkowa część)	Valle di Seungryong (parte centrale)
-Dolina Seungryong (północno-zachodnia część)	Valle di Seungryong (parte nord-occidentale)
-Dolina Seungryong (wschodnia część)	Valle di Seungryong (parte orientale)
-Pustynia Yongbi (środkowa część)	Deserto Yongbi (parte centrale)
-Pustynia Yongbi (południowo-wschodnia część)	Deserto Yongbi (parte sud-orientale)
-Pustynia Yongbi (północna część)	Deserto Yongbi (parte settentrionale)
-Pustynia Yongbi (zachodnia część)	Deserto Yongbi (parte occidentale)
-Pustynia Yongbi (południowa część)	Deserto Yongbi (parte meridionale)
-Doyyumhwan (północna część)	Doyyumhwan (parte settentrionale)
-Doyyumhwan (zachodnia część)	Doyyumhwan (parte occidentale)
-Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (parte sud-orientale)
-Doyyumhwan (północno-wschodnia część)	Doyyumhwan (parte nord-orientale)
-Góra Sohan (północna część)	Monte Sohan (parte settentrionale)
-Góra Sohan (południowo-zachodnia część)	Monte Sohan (parte sud-occidentale)
-Góra Sohan (południowo-wschodnia część)	Monte Sohan (parte sud-orientale)
-Góra Sohan (środkowa część)	Monte Sohan (parte centrale)
-[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Gilda] Puoi donare esperienza alla gilda solo fino al livello 119 incluso (dal livello 120 no).
-Battle Pass: dane wczytane ponownie.	Battle Pass: dati ricaricati.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); it machine translation (snowflake_event.cpp, playerbot_events.h)
-Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Evento Fiocchi di neve: ottieni l'Incantesimo Fiocco di neve.
-Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Evento Fiocchi di neve: ricevi 1 Palla di neve (ne hai %d).
-Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Evento Fiocchi di neve: ricevi 1 Ramo Pupazzo di neve (ne hai %d).
-Otrzymujesz Sniezna Czarodziejska Rozdzke.	Hai ricevuto una Bacchetta magica Fiocco di neve.
-Otrzymujesz Snieznego Bambi.	Hai ricevuto un Bambi Fiocco di neve.
-Otrzymujesz Sniezna Komete.	Hai ricevuto una Cometa Fiocco di neve.
-Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Non puoi più farlo. L'evento è terminato.
-Masz za malo sniezek lub galazek balwana.	Non hai abbastanza Palle di neve o Rami Pupazzo di neve.
-Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Ti servono 15 Bacchette magiche Fiocco di neve.
-Nie mozesz juz tego wymienic w tym evencie.	Non puoi più scambiarlo in questo evento.
-Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Scambio non possibile: 5 bacchette in 24 ore. Riprova più tardi.
-Masz za malo miejsca w ekwipunku.	Non hai abbastanza spazio nell'inventario.
-Wziac udzial moga tylko postaci od wymaganego poziomu.	Possono partecipare solo i personaggi del livello richiesto.
-Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Chiudi le altre finestre (scambio, negozio, magazzino) prima di scambiare.
-Sprobuj ponownie za %d min.	Riprova tra %d minuti.
-Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Le condizioni per la trasformazione (dungeon, mappa dell'evento, livello mostro non adeguato, non ci sono mostri nelle vicinanze) non sono state soddisfatte.
-Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	L'Evento Fiocchi di neve è terminato - la bacchetta non si può più usare.
-Wziac udzial moga tylko postaci od %d poziomu.	Possono partecipare solo i personaggi a partire dal livello %d.
-Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	La bacchetta non si può usare in un dungeon o su una mappa dell'evento.
-Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Evento Fiocchi di neve - Babbo Natale nelle capitali dà l'Incantesimo Fiocco di neve (dal liv. 60)
-Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Evento terminato: Evento Fiocchi di neve. Babbo Natale resta ancora 7 giorni - scambia da lui le bacchette per il Bambi e la Cometa.
-Event Platkow Sniegu	Evento Fiocchi di neve
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; it machine translation (snowflake_event.cpp)
-Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Evento Fiocchi di neve: ottieni un frammento dell'Incantesimo invernale (%s) - %d/4.
-Stopien 2.	Grado 2
-Stopien 3.	Grado 3
-Stopien 4.	Grado 4
-Kamien Metin	Roccia Metin

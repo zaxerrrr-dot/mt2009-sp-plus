@@ -28,6 +28,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(najeď na předmět). Když se to nepovede, materiály propadnou.
 (PB) od każdego z was.	(BO) od každého z vás.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(BO). Vrať se, až bude úkol splněn.
+(poziom trudnosci swiata).	(úroveň obtížnosti světa).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(klikni pravým na relikvii) a přidej jí bonusy dušemi.
 (SZC) od każdego z was.	(ČT) od každého z vás.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(ČT). Vrať se, až bude úkol splněn.
@@ -37,6 +38,9 @@
 +120 Obrony	+120 Obrany
 +140 Obrony	+140 Obrany
 +5% albo +10%. Każda maska jest inna. 	+5 % nebo +10 %. Každá maska je jiná. 
++5% p. Bossom, +5% p. Metinom.	+5% proti bossům, +5% proti Metinům.
++5% p. Metinom - na stałe.	+5% proti Metinům - trvale.
++5% Silny p. Potworom, +5% p. Bossom,	+5% Silný proti příšerám, +5% proti bossům,
 +51 Wartości Ataku	+51 Hodnoty útoku
 +60 Wartości Ataku	+60 Hodnoty útoku
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- Boty eufórie +5..+9 - udělám z nich Boty oceánu.
@@ -57,7 +61,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 Nefritů noci a na zbraně 5 Kovadlin Northwindu
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 Kovadlin, 5 návrhů zbraní, 5 Brusiv,
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 Yang nebo zkušenosti,
+12 + 12 na Różdżkę 	12 + 12 za Hůlku 
 120 i Championem 4, 600 pkt rankingu gildii	120 a Šampionem 4, 600 bodů cechovního žebříčku
+15 Różdżek na Bambi 	15 Hůlek za Bambi 
+15 Różdżek na Kometę 	15 Hůlek za Kometu 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	2 části: +500 ZB, +1 % síly proti příšerám; 3 části: +1500 ZB, +5 % síly proti příšerám
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	2 části: +500 ZB, +3 % rychlosti pohybu; 3 části: +1500 ZB, +7 % rychlosti pohybu
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	2 části: +500 ZB, +5 % EXP; 3 části: +1500 ZB, +15 % EXP
@@ -70,13 +77,20 @@
 300 - 399 punktow - srebrna	300 - 399 bodů - stříbrná
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	4. - 10. místo: 1x Zlatá cena Yutnori
 400 punktow i wiecej - zlota	400 bodů a více - zlatá
+5 Skarpetek 	5 Ponožek 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 Oceli, kámen probuzení a 2 500 000 Yang.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 Yang, zkušenosti nebo
+50% more drops, and you drop items when you die, as the	o 50% víc dropu a po smrti ti padají předměty, jako to
 550 punktów i więcej	550 bodů a více
+6 Grzańców 	6 Svařáků 
 6. i 7. bonus (Seon-Hae)	6. a 7. bonus (Seon-Hae)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	75. úroveň předmětu a vylepšení alespoň +7.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 nebo 16000 bodů - podle jejího druhu.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[Cech] Z pokladny cechu bylo zaplaceno %d Yang, z tvého vybavení %d Yang.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Riziko] Vysoké riziko: +50% zkušeností, +50% dropu. Ostatní ve Vysokém riziku tě mohou zabít kdekoli, i ve tvém vlastním království, a když tě porazí, padají ti předměty. Hráči bez rizika s tebou nemohou bojovat a ty s nimi také ne.
+[Risk] No Risk: the ordinary rules apply.	[Riziko] Bez rizika: platí běžná pravidla.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Riziko] Jsi ve Vysokém riziku: +50% zkušeností, +50% dropu a kdokoli tě může zabít. Změní to každý Strážce nebo Městská stráž.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	a dostaneš Kouzlo Sněhové vločky. Ho ho ho! 
 a kto polegnie, wraca do portu.	a kdo padne, vrátí se do přístavu.
 a nie każdy nadaje się do badań.	a ne každý se hodí k výzkumu.
 a obecne bonusy celu zostana nadpisane.	a současné bonusy cíle budou přepsány.
@@ -98,6 +112,7 @@ albo trzy kolejne liczby daja punkty - seria	nebo tři po sobě jdoucí čísla 
 albo u Statuy Wojownika (z odłamków I).	nebo u Sochy bojovníka (z úlomků I).
 Alchemia to nieobliczalna nauka i każdy kolejny	Alchymie je nevyzpytatelná věda a každý další
 Alchemik w Dongan potrzebuje pomocy.	Alchymista v Dongan potřebuje pomoc.
+and it shows. Any Guardian or City Guard will take	a je to na tobě vidět. Každý Strážce nebo Městská stráž ti ho
 Appaloosa bedzie z toba o 7 dni dluzej.	Appaloosa bude s tebou o 7 dní déle.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	Lékárnička! Obdivuji tvou odvahu - jak se ti povedlo
 Apteczka! W ostatniej chwili - dziękuję.	Lékárnička! V poslední chvíli - děkuji.
@@ -129,10 +144,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	Balathor, Bílý drak, spí v led
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	Pavoučí baronka poražena za %d:%02d! Dungeon je dokončen.
 Baronówny zagnieździły się między regałami i nikt	Baronky se usadily mezi regály a nikdo
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	barvivo a desky podle vybraného brnění, 10 000 000 Yang
+bałwan zostawia Skrzynię Płatków Śniegu.	Sněhulák zanechá Strongbox Sněhové vločky.
 Beran-Setaou (PB) został pokonany!	Beran-Setaou (BO) byl poražen!
 Beran-Setaou (SZC) został pokonany!	Beran-Setaou (ČT) byl poražen!
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	Beran-Setaou je mrtvý. Brzy se všichni vrátíte
 Beran-Setaou został pokonany!	Beran-Setaou byl poražen!
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	Beran-Setaou: získáváš Dračí šupiny a Dračí dráp.
 BETA: czas skrocony do 10s	BETA: čas zkrácen na 10 s
 BETA: DT jest dostepne od 2 etapu.	BETA: DT je dostupný od 2. etapy.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	Bez Lístku do Atlantidy v hlubinách nepřežiješ. Kup si ho u Maga Atlantidy.
@@ -217,6 +234,7 @@ Błyskawicy	Blesku
 błyskawicę, lód, wiatr, ziemię albo mrok.	blesk, led, vítr, zemi nebo temnotu.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	Zářící - 10x Průměrný Kámen chaosu a 5 000 000 Yang,
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	Chybovat je lidské - vybírej uvážlivě.
+cannot touch them. In exchange, 50% more experience and	se tě nemohou dotknout. Výměnou máš o 50% víc zkušeností a
 całą drużynę stojącą obok.	celou družinu stojící vedle tebe.
 Cel (otrzyma bonusy zrodla):	Cíl (získá bonusy zdroje):
 Chaegirab ciągle jeszcze zajęty jest swoimi	Chaegirab je pořád ještě zaneprázdněn svými
@@ -224,12 +242,15 @@ Chaegirab w Dongan potrzebuje pomocy.	Chaegirab v Dongan potřebuje pomoc.
 Chaos w Zaklętym Lesie	Chaos v Zakletém lese
 Chcesz opuścić Kryptę Balathora?	Chceš opustit Balathorovu kryptu?
 Chcesz teraz wymienić Kartę Maski Dyni	Chceš teď vyměnit Kartu Halloweenské masky
+Chcę Czar Płatków Śniegu 	Chci Kouzlo Sněhové vločky 
 Chcę zabić tego smoka!	Chci zabít toho draka!
+cheat?	podvádět?
 choć jeden, żaden cios go nie zrani.	alespoň jeden, žádná rána ho nezraní.
 Cialo (Body)	Tělo (Body)
 ciebie ekwipunek Smoka Mroku.	tobě vybavení Draka temnoty.
 cię wieczne potępienie.	tě věčné zatracení.
 Co mam zrobic?	Co mám dělat?
+Co mi przynosisz? 	Co mi neseš? 
 co najmniej jednego towarzysza z grupy.	alespoň jednoho společníka ze skupiny.
 Co się dzieje?! Morze się wzburzyło... Czyżby	Co se děje?! Moře se rozbouřilo... Že by
 Codzienna misja Świat Iluzji: Nemere pokonany.	Denní mise Svět iluzí: Nemere poražen.
@@ -237,11 +258,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	Denní mise Svět iluzí: Razad
 Codzienna misja: Świat Iluzji	Denní mise: Svět iluzí
 Cor Draconis (zwyczajne, szlachetne), perły,	Cor Draconis (obyčejné, vznešené), perly,
 Cos poszlo nie tak.	Něco se pokazilo.
+cruellest do.	jako ti nejkrutější.
+Czar Płatków Śniegu. 	Kouzlo Sněhové vločky. 
 Czarna Magia	Černá magie
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	čas - od 10 do 60 minut. Hadí prach přidá minutu.
 Czas minął - Alastor wypędza was z Głębi.	Čas vypršel - Alastor vás vyhání z Hlubin.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	Čas vypršel! Sung Mahi tě vyhazuje z věže.
 Czas minął. Możesz spróbować jeszcze raz.	Čas vypršel. Můžeš to zkusit znovu.
+Czas minął. Wróć do Stajennego.	Čas vypršel. Vrať se k Pacholkovi.
 Czas oczekiwania został skrócony.	Čekací doba byla zkrácena.
 Czas odbioru nagrod juz minal.	Doba pro vyzvednutí odměn už vypršela.
 czeka Morkhot, władca głębin.	čeká Morkhot, vládce hlubin.
@@ -278,6 +302,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	Jste připraveni postavit se N
 Czy jesteście gotowi stanąć przed Nemere (SZC),	Jste připraveni postavit se Nemere (ČT),
 Czy na pewno chcesz zregenerować wszystkie portale?	Opravdu chceš regenerovat všechny portály?
 Czy na pewno chcesz zregenerować?	Opravdu chceš regenerovat?
+Czy przyniosles ze soba odpowiednie przedmioty,	Přinesl jsi s sebou správné předměty,
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	Pamatuješ si ještě Jeskyně gnollů
 Czy znasz legendę o Świątyni Zodiaku?	Znáš legendu o Chrámu Zvěrokruhu?
 czyste egzemplarze.	čisté exempláře.
@@ -345,10 +370,13 @@ Dopalacz: Wir Miecza	Posilovač: Víření meče
 Dopalacz: Zasadzka	Posilovač: Zálusk
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	Posilovač se naučíš, když rozvineš libovolnou ripostu na úroveň P.
 dopiero początek. Teraz potrzebuję Klejnotów	teprve začátek. Teď potřebuji Drahokamy
+Dopóki działa czar, pokonane potwory dają 	Dokud kouzlo působí, poražené příšery dávají 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	Dokud stojí byť jen jeden z nich, draka nelze zranit.
 Doskonały okaz! Dziękuję.	Dokonalý exemplář! Děkuji.
 dostajesz jeden taki Łup za każdą postawioną talię.	dostaneš jednu takovou Kořist za každou vsazenou talii.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	dostaneš 1 Dublon, a až najdeme správnou
+dostaniesz magiczną nagrodę. 	dostaneš kouzelnou odměnu. 
+dostaniesz nagrodę. Wesołych Świąt! 	dostaneš odměnu. Veselé Vánoce! 
 dostaniesz ode mnie maski! He he! 	dostaneš ode mě masky! Hehe! 
 Dostarcz apteczkę Zwiadowcy	Doruč lékárničku Zvědovi
 doszedł na szczyt i obronił statek przed Hydrą.	došel na vrchol a ubránil loď před Hydrou.
@@ -389,6 +417,8 @@ Dziekuje! Oto twoje szkatulki.	Děkuji! Tady jsou tvé šperkovnice.
 Dziekuje, ze mnie tu odprowadziles.	Děkuji, že jsi mě sem doprovodil.
 Dziesieciu graczy z najwieksza suma punktow	Deset hráčů s nejvyšším součtem bodů
 Dziesięciu graczy z najwyższym łącznym wynikiem	Deset hráčů s nejvyšším celkovým skóre
+Dzisiaj już dostałeś ode mnie Grzaniec.	Dnes už jsi ode mě Svařák dostal.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Dnes jsi už vyměnil 5 hůlek. Vrať se později. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	Díky mé moci vstoupíš do Dungeonů probuzení.
 Dzięki temu skróci się czas oczekiwania. Wybierz	Tím se zkrátí čekací doba. Vyber
 Dzięki tobie moje badania są ukończone.	Díky tobě je můj výzkum dokončen.
@@ -433,6 +463,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	Et
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	Etapa 2: znič správný kámen Metin! Máš jednu šanci.
 Etap ukończony - przejdź przez portal	Etapa dokončena - projdi portálem
 Event jeszcze trwa - nagrody za ranking	Event ještě trvá - odměny za žebříček
+Event Płatków Śniegu - co to jest? 	Událost Sněhové vločky - co to je? 
+Event się skończył, ale wymiany są jeszcze	Událost skončila, ale směny jsou stále
+Event się skończył. 	Událost skončila. 
+Event teraz nie trwa. 	Událost teď neprobíhá. 
+Event właśnie trwa. Wesołych Świąt! 	Událost právě probíhá. Veselé Vánoce! 
 eventu odbiera tu po jego końcu (przez 7 dni):	eventu se tu vyzvedávají po jeho skončení (po dobu 7 dní):
 Ewolucja zawsze się udaje i daje +1 poziom,	Vývoj se vždy povede a dá +1 úroveň,
 Fabuła	Příběh
@@ -443,6 +478,7 @@ Gardziel Am-heha	Soutěska Am-heha
 Gaya biorę sam z twojego licznika Gaya.	Gaye si beru sám z tvého počítadla Gayů.
 Gaya biorę z twojego licznika Gaya.	Gaye si beru z tvého počítadla Gayů.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	Gaye si beru z tvého počítadla Gayů. Klikni na recept,
+gałązek dostaniesz Śnieżną Czarodziejską 	a 12 větviček dostaneš Hůlku Sněhové 
 gdy się nie uda, hełm i materiały przepadają.	když se to nepovede, helma a materiály propadnou.
 gdy skończę.	až skončím.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	Až loď vypluje, nebude cesty zpět - Hydra
@@ -490,6 +526,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	Jeskyně vyhnanců 
 Grota Wygnańców 2 (zablokowane)	Jeskyně vyhnanců 2 (zamčeno)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	Jeskyně vyhnanců 2 je dostupná jen z Jeskyně vyhnanců.
 Grrr, to nie jest kryształ Metin, lecz kawałek	Grrr, to není krystal Metin, ale kus
+Grzaniec dostaną postaci od %d poziomu.	Svařák dostanou postavy od úrovně %d.
+Grzańce daję ci sam raz na 24 godziny, a	Svařák ti dávám sám jednou za 24 hodin a
 Głębie (silny)	Hlubiny (silný)
 Głębie (słaby)	Hlubiny (slabý)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	Hlubiny vás teď nepřijmou. Zkuste to za chvíli.
@@ -506,8 +544,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	Hej! Vím, že mě proměnili v k�
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	Hej, ty! Ano, ty! Vypadáš jako někdo, kdo umí
 hełm 120. poziomu dla każdej klasy. Połóż materiały	helma 120. úrovně pro každou třídu. Polož materiály
 Hełmy na 100 poziom	Helmy na 100. úroveň
+High Risk	Vysoké riziko
+High Risk: others who chose it may kill you, anywhere,	Vysoké riziko: ostatní, kdo si ho zvolili, tě mohou zabít kdekoli,
 Hmm... Nie mam maski, która pasowałaby	Hmm... Nemám masku, která by se hodila
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	Hmmm, tato kapradina je bohužel poškozená. Není
+Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho! Během Události Sněhové vločky
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, nasbíral jsi dost Ponožek. Hmm,
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	Hwacha ještě není připravena (potřebuje Ohnivé šípy).
 Hydra pokonana! Statek może teraz dopłynąć do	Hydra poražena! Loď teď může doplout do
 i 400 000 Yang. Szansa zależy od plusa butów:	a 400 000 Yang. Šance závisí na plusu bot:
@@ -521,6 +563,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	a materiály - všechny rec
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	a může fungovat nesprávně. Zapíná ho majitel
 i Podziemnych Lodowych Golemów w Grocie.	a Podzemních ledových golemů v Jeskyni.
 i Starożytna Dżungla (wiatr). Odporność	a Starověká džungle (vítr). Odolnost
+i stały bonus konia: +5% Silny p. Potworom,	a získáš bonus koně: +5% Silný proti příšerám,
 i te dodane. Im wyższy poziom szaty, tym większa	a ty přidané. Čím vyšší úroveň roucha, tím větší
 i wrócić do Portu Nowego Kontynentu?	a vrátit se do Přístavu Nového kontinentu?
 i Zaczarowanego Lasu (wiatr) oraz lochy:	a Zakletého lesa (vítr) a dungeony:
@@ -542,6 +585,7 @@ innym... Czegoś takiego na pewno jeszcze nie	jiným... Něco takového jsi urč
 Inteligencja %d.	Inteligence %d.
 Inteligencja - trucizna, ogień i krwawienie	Inteligence - jed, oheň a krvácení
 Inteligencja Sung Ma	Inteligence Sung Ma
+it back.	to vezme zpět.
 ja wyrzucasz. Trzy karty o tej samej liczbie	ji zahodíš. Tři karty se stejným číslem
 Jak grac w Okey?	Jak se hraje Okey?
 Jak ma sie nazywac?	Jak se má jmenovat?
@@ -614,6 +658,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	Pokud výprava stále tr
 Jotun Thrym (PB) przybył do Erebu!	Jotun Thrym (BO) dorazil do Erebu!
 Jotun Thrym (SZC) przybył do Erebu!	Jotun Thrym (ČT) dorazil do Erebu!
 Jotun Thrym przybył do Erebu!	Jotun Thrym dorazil do Erebu!
+Juki: odblokowano kolejny rząd.	Juki: odemčena další řada.
 Juz mam to blogoslawienstwo.	Toto požehnání už mám.
 ją pokonali.	ji porazili.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	Kamenů vytvořím Tajemný talisman. V okně výroby
@@ -635,6 +680,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	Kámen Met
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	Kámen Metin z Yohary vyžaduje 1. úroveň Šampiona.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	kámen oživení a 2 500 000 Yang. Kámen rozhoduje
 Kamień użyty na złej steli się rozpadnie.	Kámen použitý na špatné steli se rozpadne.
+Karta Wedkarska	Rybářská karta
+Karte Wedkarska sprzedaje od 30 poziomu.	Rybářskou kartu prodává od úrovně 30.
 karty Okey. 24 karty tworza zestaw kart.	karty Okey. 24 karet tvoří sadu karet.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	Ďáblovy katakomby: Z dungeonu odejdeš za 1 sekundu.
 Każda klasa i droga ma swój dopalacz - twój to:	Každá třída a cesta má svůj posilovač - tvůj je:
@@ -643,6 +690,7 @@ Każde pełne 10% Siły daje też +1% do	Každých plných 10 % Síly dává tak
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	Každý den jsou vždy otevřeny dva různé[ENTER]chrámy.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	Každý musí mít %d. úroveň, Šampiona 4 a být v cechu 24 hodin. Nesplňují:
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	Každý válečník si může vybrat odměnu u Zlaté dračí truhly - máte na to minutu.
+kieszenie na mikstury - im wyżej go	kapsy na lektvary - čím výš ho
 Klejnoty dla Seona-Pyeonga	Drahokamy pro Seon-Pyeonga
 Klejnoty Zawiści wypadają z Podziemnych Lod.	Drahokamy závisti padají z Podzemních ledových
 Klejnoty Zawiści zdradziły mi wiele, ale to	Drahokamy závisti mi prozradily mnoho, ale to
@@ -760,6 +808,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	Dračí doupě: průchod ve
 Leże Smoka: przejście się otwiera...	Dračí doupě: průchod se otevírá...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	četných bojích. Najdi Vládce En-Tai (ČT) a
 Liczy się łączna liczba punktów ze wszystkich gier	Počítá se celkový počet bodů ze všech her
+Limit odnowi się za %d godz. %d min.	Limit se obnoví za %d h %d min.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	Dungeon vás teď nepřijme. Zkuste to za chvíli.
 Loch Pająków 1 (Kuahklo Dong)	Pavoučí dungeon 1 (Kuahklo Dong)
 Lochy Przebudzenia	Dungeony probuzení
@@ -798,8 +847,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	Máš Lék. Odnes ho: Chaegirab 
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	Máš Lék. Odnes ho: Obchodník se zbraněmi (Dongan).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	Máš Lék. Odnes ho: Obchodník s brněním (Dongan).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	Máš Lék. Odnes ho: Uriel (Dongan).
+Masz za mało miejsca w ekwipunku. 	Nemáš dostatek místa v inventáři. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	Máš příliš málo bodů hodnosti - hodnost by klesla pod nulu.
 Masz za mało Yang.	Nemáš dost Yang.
+Masz za mało śnieżek lub gałązek bałwana. 	Nemáš dostatek Sněhových koulí nebo Sněhulákových větviček. 
 Masz za niski poziom.	Máš příliš nízkou úroveň.
 materialy, Yang i szanse (najedz na przedmiot).	materiály, Yang a šance (najeď na předmět).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	Materiály, Yang a šance - v okně (najeď na předmět).
@@ -866,6 +917,7 @@ mozesz wybrac od razu.	můžeš vybrat hned.
 Mozesz zabrac w droge stalego towarzysza: postac,	Na cestu si můžeš vzít stálého společníka: postavu,
 Może później	Možná později
 może się nie udać.	může se nepodařit.
+możesz ode mnie dostać Czar Płatków Śniegu.	ode mě můžeš dostat Kouzlo Sněhové vločky.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	Můžeš vstoupit sám nebo s družinou; boti z družiny vstupují bez lístku.
 możesz znaleźć Kartę Maski Dyni. 	můžeš najít Kartu Halloweenské masky. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	Můžeš mít jen jednu ripostu. Svitek změny tréninku
@@ -882,6 +934,7 @@ mu apteczkę.	mu lékárničku.
 musi najpierw osiągnąć stopień G1 (księgami).	musí nejprve dosáhnout stupně G1 (knihami).
 Musisz dalej szukać.	Musíš hledat dál.
 Musisz jeszcze trochę potrenować! Wróć, gdy	Ještě musíš trochu potrénovat! Vrať se, až
+Musisz mieć %d poziom, aby otrzymać 	Musíš mít úroveň %d, abys dostal 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	Musíš vložit alespoň 12 Animosfér, abys[ENTER]mohl vstoupit.
 Mój przyjaciel Chaegirab bada teraz nowy	Můj přítel Chaegirab nyní zkoumá nový
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	Říká se, že Železný drak vztyčil chrám[ENTER]jediným ohnivým dechem na počest 12 strážců[ENTER]Zvěrokruhu. Odvážlivce, kteří se vrátí ze svatých[ENTER]komnat strážců, čeká sláva, čest a[ENTER]nezměrné bohatství.
@@ -901,6 +954,7 @@ Na nagrodę jest jeszcze za wcześnie.	Na odměnu je ještě příliš brzy.
 na niej już żadnych zarodników. Przynieś mi inną.	na ní už žádné spory. Přines mi jinou.
 na nowym kontynencie.	na novém kontinentu.
 Na pewno poddać wyprawę?	Opravdu vzdát výpravu?
+na pewno te właściwe! Wesołych Świąt! 	určitě jsou to ty pravé! Veselé Vánoce! 
 Na pewno? Towarzysz odejdzie, a jego postac	Opravdu? Společník odejde a jeho postava
 Na pokład!	Na palubu!
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	na úrovni 10, 20, 30, 40, 50, 60 a 70 - vždy
@@ -935,6 +989,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	Odměna: 5 825 000 EXP a 5 Alpských
 Nagroda: 7 766 000 PD i 10 Wód Young.	Odměna: 7 766 000 EXP a 10 Vod Young.
 Nagroda: 7 766 000 PD.	Odměna: 7 766 000 EXP.
 Nagroda: 776 600 PD.	Odměna: 776 600 EXP.
+Nagroda: Czarny Rumak (30 poziom)	Odměna: Černý oř (úroveň 30)
 Nagroda: Książka Przebudzenia. Misję można	Odměna: Kniha oživení. Misi lze
 Nagrody dla najlepszych	Odměny pro nejlepší
 Nagrody w Łupach Królewskich	Odměny v Královské kořisti
@@ -987,6 +1042,7 @@ Nemere: Etap zaliczony. Za 5 sekund przejdziecie dalej.	Nemere: Etapa splněna. 
 Nemere: Klucz Mrozu otworzył przejście.	Nemere: Klíč mrazu otevřel průchod.
 Nemere: Lodowy Klucz otworzył przejście.	Nemere: Ledový klíč otevřel průchod.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	Nemere: Promluv si s Kamenným lvem, abys zahájil výpravu.
+Nic, dziękuję 	Nic, děkuji 
 Nie atakuje pierwszy	Neútočí první
 nie bedzie mi szkodzic.	mi neublíží.
 Nie będziesz żałować, że zostałem przez ciebie	Nebudeš litovat, že jsem se kvůli tobě stal
@@ -1058,6 +1114,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	nebezpečné. Jestli 
 Niebieskie Pudło Zodiaku	Modrá bedna Zvěrokruhu
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	Nech si od %s vysvětlit, jak vytvořit hranol[ENTER]oživení.
 Niech moje błogosławieństwo ci w tym pomoże.	Ať ti v tom pomůže mé požehnání.
+niech no zobaczę. Fuj, co za zapach! Ale to	ukaž, ať se podívám. Fuj, to je zápach! Ale
 niedopracowana. Tak to już bywa z alchemią.	nedopracovaný. Tak už to s alchymií bývá.
 Niedziela (WSZYSTKIE)	Neděle (VŠECHNY)
 niego wrócić?	se do něj vrátit?
@@ -1086,6 +1143,8 @@ Niszczyciele En-Tai noszą Rosę En-Tai - z niej	Ničitelé En-Tai nosí Rosu En
 Niszczycieli En-Tai.	Ničitelů En-Tai.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	jí skrytý mechanismus Stély Isfet (BO). Ozubené kolo nosí démoni.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	jí skrytý mechanismus Stély Isfet (ČT). Ozubené kolo nosí démoni.
+No Risk	Bez rizika
+No Risk: the ordinary rules.	Bez rizika: platí běžná pravidla.
 Nowa wyprawa	Nová výprava
 Nowego Kontynentu.	Nového kontinentu.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	Nová helma je +0, bonusy a kameny staré propadnou.
@@ -1166,6 +1225,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	Navštiv mě zítra poté, co zni
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	Úlomek se rozpadá - Hadí hlava ani nehne.
 Odłamek Smoczego Kamienia?!	Úlomek Dračího kamene?!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	úlomku potřebuji ještě 10 popelů. Sbírej je
+Odłamki Energii wydobywa Alchemik	Fragmenty energie získává Alchymista
 Ogień i wiatr (mapa 2)	Oheň a vítr (mapa 2)
 Ognia	Ohně
 Ognioszczyt	Ohnivý vrchol
@@ -1180,6 +1240,7 @@ Opusc Swiatynie	Opustit Chrám
 Opuszczona Twierdza	Opuštěná pevnost
 Opuść Leże Smoka	Opustit Dračí doupě
 Opuść Schronienie	Opustit Úkryt
+oraz zbroje w legendarny, potezniejszy ekwipunek.	a zbroje na legendární, mocnější výbavu.
 Ornament i drugi Talizman +0 tego	Ornament a druhý Talisman +0
 osiągniesz co najmniej poziom 35.	dosáhneš alespoň 35. úrovně.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	Poslední Metin padl - Beran-Setaou (BO) ztratil svůj štít!
@@ -1198,6 +1259,7 @@ Otrzymujesz kwiaty żywiołu: %d	Získáváš květy živlu: %d
 Otrzymujesz niebieskie pudła Zodiaku: %d	Získáváš modré bedny Zvěrokruhu: %d
 Otrzymujesz Złotą Księgę Konia!	Získáváš Zlatou knihu koně!
 Otrzymujesz: %dx Złote Trofeum Yutnori	Získáváš: %dx Zlatá cena Yutnori
+otwarte. 	otevřené. 
 Otworz okno ulepszania	Otevřít okno vylepšování
 Otworz okno wytwarzania	Otevřít okno výroby
 Otworz skrzynie	Otevřít truhly
@@ -1215,6 +1277,7 @@ Otwórz przejście	Otevřít průchod
 Otwórz przejście do Lodowej Krainy	Otevřít průchod do Ledové země
 Otwórz sklep	Otevřít obchod
 ożyły - wojownicy En-Tai napadają na strażników lasu.	ožily - válečníci En-Tai napadají strážce lesa.
+palców. Na zdrowie! Wesołych Świąt! 	konečků prstů. Na zdraví! Veselé Vánoce! 
 Panel wypraw pokaże ci ranking każdego lochu.	Panel výprav ti ukáže žebříček každého dungeonu.
 Pasza dla konia	Krmivo pro koně
 Pasza dla konia: 30/30 - wróć do Stajennego.	Krmivo pro koně: 30/30 - vrať se ke Stájníkovi.
@@ -1260,6 +1323,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	po jednom. Padají z Podzemních l
 po jednym. Wypadają z Łuczników i Komendantów	po jednom. Padají z Lučištníků a Velitelů
 po prostu mój kostium. Jestem nieco rozkojarzony,	prostě můj kostým. Jsem trochu roztržitý,
 po prostu przeciagnac na mnie.	prostě přetáhnout na mě.
+pobliżu, z twojego przedziału poziomu. Pokonany	okolí z tvého rozsahu úrovní. Poražený
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	Chvíli počkej po obchodování nebo rozhovoru a zkus to znovu.
 Poczekaj chwilę po handlu lub rozmowie.	Chvíli počkej po obchodování nebo rozhovoru.
 Poczekaj tu na niego - zabierze całą drużynę.	Počkej tu na něj - vezme celou skupinu.
@@ -1333,6 +1397,7 @@ ponownie 2 godziny po zakończeniu.	znovu 2 hodiny po skončení.
 ponownie jutro.	znovu zítra.
 Popioły	Popel
 Popiół: %d / 10	Popel: %d / 10
+Poproszę Grzaniec 	Prosím Svařák 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	Předchozí ryba na zkušenosti přestala fungovat - nahradila ji lepší.
 Poprzednia strona	Předchozí strana
 poprzedniej próbki. Wróć do mnie trochę później!	předchozího vzorku. Vrať se ke mně o něco později!
@@ -1359,6 +1424,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	Potřeba: díl (vyrobený),
 potrzebny 75. poziom	vyžadována 75. úroveň
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	potřebuje Kapesní hodinky od Obchodnice iluzí.
 Potrzebujesz %d poziomu i Championa 4.	Potřebuješ %d. úroveň a Šampiona 4.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	Potřebuješ 15 Hůlek Sněhové
 Potrzebujesz 300 PE.	Potřebuješ 300 SP.
 potrzebujesz przedmiotu:	potřebuješ předmět:
 Potrzebujesz Przepustki.	Potřebuješ Propustku.
@@ -1383,8 +1449,10 @@ Powodzenia!	Hodně štěstí!
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	Pomalu ti docházejí síly, co? Nepracuj tak tvrdě,
 powtarzać co 24 godziny.	opakovat každých 24 hodin.
 Poziom	Úroveň
+poziom 30 - Czarny Rumak	úroveň 30 - Černý oř
 Poziom Czempiona	Úroveň Šampiona
 Poziom Czempiona: %d, doświadczenie %d / %d.	Úroveň Šampiona: %d, zkušenosti %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	Úroveň tvého cechu: %d. Požadovaná úroveň: %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	úrovně): 10 Obyčejných kůží, 5 návrhů, 5 Tenkých
 Pozniej	Později
 pozwala zapomnieć ją i wybrać nową.	umožňuje ji zapomenout a vybrat novou.
@@ -1399,8 +1467,10 @@ proba zaliczona	zkouška splněna
 Projekty Zestawu i odłamki I wypadają w Królestwie	Návrhy sady a úlomky I padají v Království
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	Zářivá - 20x Epický Kámen chaosu a 10 000 000 Yang.
 Prosta - 10x Agat i 5 000 000 Yang,	Jednoduchá - 10x Achát a 5 000 000 Yang,
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Tady máš 6 Svařáků. Vrať mi je zpátky
 Proszę, oto ona. Załóż ją w oknie kostiumów -	Tady ji máš. Nasaď si ji v okně kostýmů -
 Proszę, oto twój Kryształ Energii. Pamiętaj	Tady je tvůj Energetický krystal. Pamatuj
+Proszę, to dla ciebie. Wesołych Świąt! 	Tady máš, to je pro tebe. Veselé Vánoce! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	Tady máš. Ať jsou ti hlubiny milostivé.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	vede portál Strážce En-Tai v Chrámu Ochao.
 prowadzić badania. Pracuję nad czymś zupełnie	provádět výzkum. Pracuji na něčem úplně
@@ -1460,6 +1530,9 @@ Przynieś mi 10 fragmentów duszy światła.	Přines mi 10 úlomků duše světl
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	Přines mi 10 Drahokamů závisti. Nos je
 Przynieś mi 10 popiołów z potworów w Dongan,	Přines mi 10 popelů z příšer v Dongan,
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	Přines mi 20 Drahokamů moudrosti, po jednom.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	Přines mi 5 Ponožek nebo 6 Svařáků.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Přines mi 6 Svařáků nebo 5 Ponožek a
+Przynieś mi co najmniej 5 Skarpetek, a	Přines mi aspoň 5 Ponožek a
 przynieś mi jego szlachetne drewno.	přines mi jeho vznešené dřevo.
 Przynieś mi jeszcze %d szt.	Přines mi ještě %d ks.
 Przynieś mi kryształy Metin - małe odłamki	Přines mi krystaly Metin - malé úlomky
@@ -1469,12 +1542,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	Přines Seon-Pyeongovi 20 Dra
 Przywolaj do mnie	Přivolat ke mně
 Przywołaj konia, aby go nakarmić.	Přivolej koně, abys ho nakrmil.
 Przywołaj konia, aby go szkolić.	Přivolej koně, abys ho vycvičil.
+Przywołaj konia, aby odebrać nagrodę.	Přivolej koně, abys vyzvedl odměnu.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	Vůdce Lesní stráže (BO) tě tam zavede.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	Vůdce Lesní stráže (BO) vás zavede do Erebu.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	Vůdce Lesní stráže (ČT) tě tam zavede.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	Vůdce Lesní stráže (ČT) vás zavede do Erebu.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	Příze, 5 Odznaků slávy (brnění) nebo 5 Oceli (helma),
 Próba Czarnego Rumaka	Zkouška Černého hřebce
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	Zkouška Černého oře splněna! Vrať se k Pacholkovi.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	Zkouška Černého oře: čas vypršel. Zkus to znovu u Pacholka.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	Zkouška: poraz 50 lučištníků Setaou během 30 minut (Jeskyně vyhnanství).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	Zkouška Černého hřebce už není - promluv si se mnou o vývoji koně.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	Proud tě zanese tam, kde bojuje tvá družina.
 Punkty jednej statystyki odda Nowa Wola.	Body jedné statistiky vrátí Nová vůle.
@@ -1487,9 +1564,11 @@ Płaskowyż Iluzji	Plošina iluzí
 Płaskowyż Iluzji otwiera się przed wojownikami od	Plošina iluzí se otevírá válečníkům od
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	Plošina Sil přírody: tvé ZB budou neustále klesat. Medaile Síly přírody chrání po dobu 10 minut.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	Plošina Sil přírody: použij Prsten Síly
+Płomienia znajdziesz w skrzyniach	Plameny najdeš v truhlách
 Płyń do portu	Plout do přístavu
 Płyń na Przylądek	Plout na Mys
 Raczej nie	Spíš ne
+Ranking	Žebříček
 Ranking lochów	Žebříček dungeonů
 Ranking nie jest jeszcze zamknięty.	Žebříček ještě není uzavřen.
 Ranking Okey	Žebříček Okey
@@ -1505,6 +1584,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	Razador: Promluv
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	Razador: Všechny pečetě zlomeny. Vrať se k soše Am-heh a probuď soutěsku.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	Razador: Soutěska Am-heh se probouzí! Za chvíli se postavíte Razadorovi.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	Razador: Úkol splněn. Vrať se k soše Am-heh pro další.
+Razadora i Nemere.	Razadora a Nemere.
 Regeneracja PE +30%	Regenerace SP +30 %
 Regeneracja PE -30%	Regenerace SP -30 %
 Regeneracja PŻ +30%	Regenerace ZB +30 %
@@ -1524,12 +1604,15 @@ Riposta: Strzelający Smok	Riposta: Střílející drak
 Riposta: Uderzenie Palcem	Riposta: Úder prstem
 Riposta: Wir Miecza	Riposta: Víření meče
 Riposta: Zasadzka	Riposta: Zálusk
+Risk mode	Režim rizika
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	Vyrábím šťávy, knihy Experta, Lék iluzí a Roucho aury.
 Robie soki, wody i rosy.	Vyrábím šťávy, vody a rosy.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	Vyrábím šťávy, vody, pásy a Runy kování (ze dvou run - runa o hvězdičku vyšší).
+Rosy En-Tai	Rosa En-Tai
 Rosy En-Tai (PB)	Rosy En-Tai (BO)
 Rosy En-Tai (SZC)	Rosy En-Tai (ČT)
 Rozpocznij obronę masztu	Zahájit obranu stěžně
+Rozpocznij próbę 	Zahaj zkoušku 
 Rozpocznij walkę!	Zahájit boj!
 Rozpocznij wyprawę na Nemere	Zahájit výpravu na Nemere
 Rozpocznij zadanie	Zahájit úkol
@@ -1574,7 +1657,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	Škorpióní r
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	Runy aury zvyšují úroveň roucha: Ledová runa aury
 Ruszajmy w droge!	Vyrazme na cestu!
 Rycerski	Rytířský
+Różdżek. 	vločky. 
+Różdżka zamienia w bałwany do 8 potworów w	Hůlka promění ve Sněhuláky až 8 příšer v
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	Hůlky z kamenů Metin. Dotkni se dýně hůlkou,
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Hůlky ze směny během 24 hodin: %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	vločky - nejvýše 5 během 24 hodin. 
 rękawic Sung Ma.	rukavic Sung Ma.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	rukavice bez vylepšovačů... ale u tebe nevidím
 Sala tronowa Nemere	Trůnní sál Nemere
@@ -1617,6 +1704,7 @@ Siły żywiołowe	Živlové síly
 Skarb Królowej Meley należy do tych, którzy	Poklad Královny Meley patří těm, kdo
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	Poklad otevřen! Každý člen cechu přítomný v Kryptě
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	Pokladna cechu musí obsahovat alespoň 500 000 Yang.
+Skarpetki zostawiają potwory. 	Ponožky padají z příšer. 
 Sklep	Obchod
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	Obchod Gaye otevřeš u Sochy bojovníka v Přístavu Nového kontinentu.
 Skrytobojca (sztylety)	Zabiják (dýky)
@@ -1638,11 +1726,13 @@ Spirala Czasu (20%)	Časová spirála (20 %)
 Spirala Czasu (30%)	Časová spirála (30 %)
 Spirala Czasu może skrócić czas oczekiwania.	Časová spirála může zkrátit čekací dobu.
 Spróbuj ponownie później.	Zkus to znovu později.
+Spróbuj za chwilę. 	Zkus to za chvíli. 
 Spytaj go o nią w pierwszej wiosce.	Zeptej se ho na ni v první vesnici.
 Srebrna skrzynia (300 - 399 punktow)	Stříbrná truhla (300 - 399 bodů)
 Srebrne Trofeum Yutnori	Stříbrná cena Yutnori
 Stajenny	Stájník
 Stajenny - pasza dla konia	Stájník - krmivo pro koně
+Stajenny - Próba Czarnego Rumaka	Pacholek - Zkouška Černého oře
 Stajenny - rozwój konia	Stájník - vývoj koně
 Stajenny - szkolenie konia	Stájník - výcvik koně
 Stajenny - umiejętności konia	Stájník - dovednosti koně
@@ -1791,12 +1881,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	Talisman živlu dává Sílu toho
 Talizmany wypadają z bossów swojego	Talismany padají z bossů svého
 Tamta wyprawa już się skończyła.	Ta výprava už skončila.
 Tarcza Eteru	Štít éteru
+Tego nie wymienisz już w tym evencie. 	Tohle už v této události nevyměníš. 
 Tego przedmiotu może użyć tylko Czempion.	Tento předmět může použít jen Šampion.
 Tego przedmiotu teraz nie przekuje.	Tento předmět teď nepřekovu.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	Tato mapa není v uložených pozicích (dungeony, eventy a speciální mapy jsou vyloučeny).
 Tej umiejętności nie możesz się nauczyć.	Tuto dovednost se nemůžeš naučit.
 Tej umiejętności nie można się nauczyć.	Tuto dovednost se nelze naučit.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	Teleportace se nezdařila - svitek se vrátil do vybavení.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	Teleportace vyžaduje čistý Pergamen lokality (ItemShop) v inventáři.
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	Teleportace vyžaduje čistý Svitek návratu ve vybavení.
 Teleportacja: %s (zużyto 1 zwój).	Teleportace: %s (spotřebován 1 svitek).
 Teleportuj do portu	Teleportovat do přístavu
@@ -1807,9 +1899,14 @@ Ten list zostaje: to menu twojego towarzysza.	Tento dopis zůstává: je to menu
 Ten loch został już ukończony.	Tento dungeon už byl dokončen.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	Tento prsten odpočívá - použiješ jiný, připravený.
 Ten pierścień upuściła Hydra, konając.	Tento prsten upustila Hydra při smrti.
+Ten pyszny napój rozgrzeje cię aż po czubki	Tenhle lahodný nápoj tě zahřeje až do
 Ten slot już kupiono - poczekaj na nową ofertę.	Tento slot už byl koupen - počkej na novou nabídku.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	Tento zákrok stojí %d Yang. Zaplatíš?
 Teraz nie ma nagród do odebrania.	Teď nejsou k vyzvednutí žádné odměny.
+That is a choice for grown men and women. Come back	To je volba pro dospělé muže a ženy. Vrať se,
+The ordinary rules, then. Come back if you change	Tak tedy běžná pravidla. Vrať se, pokud změníš
+Then you are free game to the others who chose it,	Pak jsi volná kořist pro ostatní, kdo si ho zvolili,
+Those who did not choose it cannot touch you -- and you	Ti, kdo si ho nezvolili, se tě nemohou dotknout - a ty
 To był zły klucz. Znajdź właściwy!	To byl špatný klíč. Najdi ten správný!
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	Stojí za tím Druidi En-Tai. Vezmi jim lékárničku.
 To dziwna kreatura jest wszystkiemu winna - Druid	Za všechno může tohle podivné stvoření - Druid
@@ -1874,10 +1971,13 @@ Twój bonus potrwa jeszcze: %s	Tvůj bonus potrvá ještě: %s
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	Tvůj duch si ještě musí odpočinout po posledním tréninku.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	Tvůj kůň je připraven na zkoušku postupu. Promluv si se mnou o postupu koně.
 Twój koń jest już przywołany.	Tvůj kůň je už přivolán.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	Tvůj kůň se může stát Černým ořem - nejrychlejším koněm království.
+Twój koń nie jest gotów do awansu.	Tvůj kůň není připraven na povýšení.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	Tvůj kůň nemá volné místo (od 21. úrovně jedno, od 31. dvě). Stájník ti pomůže zapomenout.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	Tvůj kůň nezná žádnou dovednost. Přečti knihu jezdecké dovednosti (od 21. úrovně koně jedna, od 31. dvě).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	Tvůj kůň je mrtvý - oživí ho Vznešená tráva.
 Twój koń osiągnął najwyższy, 40 poziom.	Tvůj kůň dosáhl nejvyšší, 40. úrovně.
+Twój koń stał się Czarnym Rumakiem!	Tvůj kůň se stal Černým ořem!
 Twój koń wrócił do życia. Przywołaj go ponownie.	Tvůj kůň se vrátil k životu. Přivolej ho znovu.
 Twój koń zapomniał tę umiejętność.	Tvůj kůň zapomněl tuto dovednost.
 Twój koń zna już tę umiejętność.	Tvůj kůň už tuto dovednost zná.
@@ -1924,9 +2024,11 @@ Udało się! Weź tę duszę.	Povedlo se! Vezmi si tuto duši.
 Ulepsz rękawice	Vylepšit rukavice
 Ulepsz wędkę za darmo	Vylepšit prut zdarma
 ulepsza je do +200: 10 Kwiatów Żywiołu,	vylepší je na +200: 10 Květů živlu,
+ulepszacze oraz wystarczajaca ilosc Yang?	vylepšovače a dostatek Yangů?
 Ulepszenie przedmiotu usuwa transmutację.	Vylepšení předmětu odstraní proměnu.
 ulepszona: SIŁA, ODP, WIT lub INT.	vylepšena: SIL, ODO, VIT nebo INT.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	Vylepšíš je v okně vývoje koně (1000 Gayů a 20 000 000 Yang za úroveň). Zapomenutí je zdarma.
+ulepszysz u Kowala, tym więcej kieszeni.	vylepšíš u Kováře, tím víc kapes.
 Umiejętności konia	Dovednosti koně
 Umiejętności konne zna dopiero koń od 21 poziomu.	Jezdecké dovednosti zná až kůň od 21. úrovně.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	dovednosti protivníka. Můžeš znát jen jednu ripostu -
@@ -2024,6 +2126,7 @@ Wejść do Krypty Balathora?	Vstoupit do Balathorovy krypty?
 wejść do środka?	vejít dovnitř?
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	Vstoupit lze jen ve skupině: socha přenese[ENTER]všechny její členy, kteří jsou na této úrovni.
 wezwany! Chętnie zaoferuję ci swoje usługi.	přivolán! Rád ti nabídnu své služby.
+when you have reached level 15.	až dosáhneš úrovně 15.
 Wiatru	Větru
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	Větru - vítr, Zemní liána - země,
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	Větru. Mohu vám otevřít cestu - slabší nebo
@@ -2053,6 +2156,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	Věž S
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	Věž Sung Mahi: tento výstup už skončil.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	Věž Sung Mahi: jezdecká zvířata do věže nevstupují.
 WIT	VIT
+Witaj! Potrafie przekuc na wyzsze poziomy bron	Vítej! Umím překovat na vyšší úrovně zbraně
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	Buď zdráv, poutníku! Z dobrých bot dokážu ušít
 Witaj, wojowniku! Z dobrze ulepszonej broni	Buď zdráv, válečníku! Z dobře vylepšené zbraně
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	Vítej. Jak vidím, s první úrovní nebyly[ENTER]problémy.
@@ -2061,6 +2165,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	Zdravím! Dobře, že jsi tady.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	Zdravím! Mám pro tebe dárek, ale nejdřív tě musím[ENTER]poprosit o laskavost. V Chrámu Zvěrokruhu[ENTER]prudce vzrostla moc temné energie. Naštěstí[ENTER]ji lze pohlcovat pomocí[ENTER]Animosfér. Jdi do chrámu a použij 24[ENTER]Animosfér, abys úroveň energie znovu snížil.[ENTER]Pozor: misi nemůžeš dokončit, pokud máš[ENTER]aktivovaný znak strážce.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	vzhledu zbraně, u brnění a kostýmu - vzhled brnění nebo
+Wlacza je wlasciciel serwera w launcherze	Zapíná je majitel serveru v launcheru
 Wojownicy En-Tai	Válečníci En-Tai
 Wojownicy En-Tai (PB)	Válečníci En-Tai (BO)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	Válečníci En-Tai (BO) stále bloudí lesem. Poraz
@@ -2097,6 +2202,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	Vrať se zítra, až znovu n
 Wróć na 1. poziom Świątyni	Vrať se do 1. patra Chrámu
 Wróć na Przełęcz Yilad	Vrať se do Průsmyku Yilad
 Wróć na Przylądek Smoczego Ognia	Vrať se na Mys dračího ohně
+Wróć za %d godz. %d min. 	Vrať se za %d h %d min. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	Vrať se, až budeš mít alespoň 24 Animosfér.
 Wróć, gdy osiągniesz 75 poziom.	Vrať se, až dosáhneš úrovně 75.
 Wróć, gdy osiągniesz najwyższy poziom.	Vrať se, až dosáhneš nejvyšší úrovně.
@@ -2144,6 +2250,7 @@ wyjdź z lochu.	odejdi z dungeonu.
 Wyjdź z wieży	Odejít z věže
 wyjścia nie ma.	cesta ven není.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	Ukuji pro tebe zbraň Temného draka (od úrovně 96):
+wykuję dla ciebie pas. Każdy pas ma	ukuji ti opasek. Každý opasek má
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	Ukuji pro tebe dračí zbroj nebo helmu (od 96
 Wylogowanie albo zmiana mapy w trakcie gry	Odhlášení nebo změna mapy během hry
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	Vyžadována 1. úroveň Šampiona a Tajemná propustka.
@@ -2151,6 +2258,8 @@ Wymagany jest co najmniej 5. poziom postaci.	Je vyžadována postava alespoň 5.
 Wymagany Poziom Czempiona: 1	Požadovaná úroveň Šampiona: 1
 Wymagany poziom postaci: 75	Požadovaná úroveň postavy: 75
 Wymiana ksiąg umiejętności	Výměna knih schopností
+Wymiana od %d poziomu. 	Směna od úrovně %d. 
+Wymiana Śnieżnych Różdżek 	Směna Hůlek Sněhové vločky 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	Vyměň insignie za poklady Aureolin, Aventurin[ENTER]a Astrální poklad pod 'Uplatnit truhlu'.[ENTER]Přetáhni insignie přímo na mě a[ENTER]vyměním každých 10 insignií jednoho druhu za[ENTER]červenou bednu Zvěrokruhu nebo květ elementu (insignie[ENTER]Zvěrokruhu také za modrou bednu Zvěrokruhu). Pomocí[ENTER]květů elementu můžeš vylepšovat[ENTER]elementární talismany! Za 10 insignií ti dám jeden květ.
 Wynagrodzę cię za pomoc.	Odměním tě za pomoc.
 Wynik badań 	Výsledek výzkumu 
@@ -2169,10 +2278,12 @@ Wyspowiatr	Ostrovítr
 Wystapil blad (fishing_drop_success).	Nastala chyba (fishing_drop_success).
 Wystapil blad (kod bledu: fish_no_pool_found)	Nastala chyba (kód chyby: fish_no_pool_found)
 Wystapil blad (kod: fishing_predict).	Nastala chyba (kód: fishing_predict).
+Wytwarzanie	Výroba
 Wytwarzanie broni	Výroba zbraní
 Wytwarzanie Butow	Výroba bot
 Wytwarzanie Ekwipunku	Výroba výbavy
 Wytwarzanie mikstur	Výroba lektvarů
+Wytwarzanie pasów	Výroba opasků
 Wytwarzanie wężowego ekwipunku	Výroba hadí výbavy
 Wytwarzanie zbroi i hełmów	Výroba zbrojí a helem
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	Jemná - 10x Epický Kámen chaosu a 8 000 000 Yangů,
@@ -2190,6 +2301,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	Wukongův vrch: Tento dungeon již byl dokončen.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	Wukongův vrch: Vítejte. Za 5 sekund opice zaútočí.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	Wukongův vrch: Ztracený Obránce mraků se vrací na své místo.
+Wziąć udział mogą postaci od %d poziomu.	Účastnit se mohou postavy od úrovně %d.
 Wzmocnij goblina	Posil goblina
 wzrosna o 20% (do 225 000).	vzrostou o 20 % (na 225 000).
 wzrosnie o 50.	vzroste o 50.
@@ -2214,6 +2326,10 @@ Władcę En-Tai jeszcze raz.	Vládce En-Tai ještě jednou.
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	Správný klíč! Za chvíli budete přeneseni do 3. patra.
 Wśród potworów czeka Ignitor. Pokonaj go.	Mezi monstry čeká Ignitor. Poraz ho.
 Wśród ziół znaleziono Złote Zioło!	Mezi bylinami byla nalezena Zlatá bylina!
+You are living in High Risk.	Žiješ ve Vysokém riziku.
+You are living in No Risk.	Žiješ bez rizika.
+your mind.	názor.
+your own empire included, and they pay no price for it.	i ve tvém vlastním království, a oni za to nic neplatí.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	z 10 Královských - Majestátní (5 000 000 Yangů).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	Ze 2. úrovně už není návratu na 1. úroveň.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	Z 20 Listů života ti připravím Lék iluzí -
@@ -2225,8 +2341,10 @@ z Beran-Setaou i Generała Huashin.	z Beran-Setaou a Generála Huashina.
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	Ze čtyř Talismanů vůle (SIL, VIT, ODO, INT)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	Z dílů k výrobě ukuji hadí zbraň nebo zbroj (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	z tygří a dračí kosti, Lektvar vědomostí
+Z kruszców, pereł i Odłamków Energii	Z rud, perel a Fragmentů energie
 Z kwiatow i ziol zrobie ci soki.	Z květin a bylin ti připravím šťávy.
 z potworów w Dongan.	z monster v Dongan.
+z rozebranych przedmiotów, a Kamienie	z rozebraných předmětů, a Kameny
 Z tego miejsca nie mozna sie teleportowac.	Z tohoto místa se nelze teleportovat.
 Z tego miejsca nie można się teleportować.	Z tohoto místa se nelze teleportovat.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	Z tohoto střepu mohu zušlechtit Relikvii duše
@@ -2242,6 +2360,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	Za 1 sekundu budeš 
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	Za 1 sekundu budeš teleportován do Chrámu Ochao.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	Za 1 sekundu budeš teleportován na Horu Sohan.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	Za 1 sekundu budeš teleportován do Ohnivé země.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	Za 15 hůlek ti dám Sněhovou vločku Bambi nebo
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	Za 3 minuty se všichni vrátí do Začarovaného lesa.
 Za chwile odesle cie z wyspy. Do zobaczenia!	Za chvíli tě odešlu z ostrova. Brzy na shledanou!
 Za chwilę zaczyna się walka	Za chvíli začíná boj
@@ -2272,6 +2391,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	Za touto bránou spí Dračí 
 Za Świątynią Ochao rośnie Starożytna Dżungla.	Za Chrámem Ochao roste Prastarý prales.
 Zabierz mnie	Vezmi mě tam
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	Vezmi si to jako odměnu za své činy.[ENTER]Doufám, že se ti to opravdu bude hodit.
+Zabij 20 potworów w otwartej komnacie.	Zabij 20 příšer v otevřené komnatě.
+Zabij 20 potworów.	Zabij 20 příšer.
 Zabij władcę En-Tai	Zab vládce En-Tai
 zachowują się co najmniej dziwnie.	chovají se přinejmenším divně.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	Zaklínání a vylepšení předmětu, Boty větru,
@@ -2343,6 +2464,7 @@ Zamień Kartę Maski Dyni 	Vyměň Kartu Halloweenské masky
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	Zavři obchod, krám i sklad, chvíli počkej a zkus to znovu.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	Zavři obchod, krám i sklad; chvíli počkej.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	Zavři obchod, krám, sklad a okna vylepšování a pak vyber znovu.
+Zamknij inne okna (handel, sklep, magazyn). 	Zavři ostatní okna (obchodování, obchod, sklad). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	Zmatek! Na chvíli nemáš postavu pod kontrolou.
 zanieczyszczonych. Przynieś mi tylko całkowicie	znečištěných. Přines mi jen zcela
 zaniesiesz ją moim braciom.	odneseš ji mým bratrům.
@@ -2357,6 +2479,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	Odnes tuto Duši Země Strá
 Zanieś Szlachetne Drewno Badaczowi Lasu.	Odnes Jemné dřevo Ochránci lesa.
 zanim któryś z nich powstanie na nowo.	než některý z nich povstane znovu.
 Zanim ruszymy, mozesz mnie poblogoslawic.	Než vyrazíme, můžeš mi požehnat.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	Uložené pozice fungují jen s čistým Pergamenem lokality (ItemShop) v inventáři.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	Uložené pozice fungují jen s čistým Pergamenem lokality ve výbavě.
 Zapisane pozycje są teraz wyłączone.	Uložené pozice jsou nyní vypnuty.
 Zapisano pozycję %d: %s.	Pozice %d uložena: %s.
@@ -2384,6 +2507,7 @@ Zbroja 105 > Cyjanit: to samo co bron 87	Zbroj 105 > Kyanit: totéž co zbraň 8
 Zbroja nie lezy juz tam, gdzie byla.	Zbroj už neleží tam, kde byla.
 Zbroje 66. poziomu ulepszone na +9 przekuje	Zbroje 66. úrovně vylepšené na +9 překuji
 Zdejmij pieczęcie Kamieniem Pieczęci we właściwej kolejności	Sejmi pečetě Kamenem pečeti ve správném pořadí
+Zdobyłeś Kamień Duchowy Lasu. 	Získal jsi Kámen duše lesa. 
 Zdobądź 5 Ros En-Tai od Niszczycieli En-Tai.	Získej 5 Ros En-Tai od Ničitelů En-Tai.
 Zdobądź Kamień Dusz Beran-Setaou: wypada	Získej Kámen duší Beran-Setaou: padá
 Zdobądź Klucz Mrozu z potworów i użyj go.	Získej Klíč mrazu z monster a použij ho.
@@ -2420,11 +2544,13 @@ Znajdź i pokonaj Szela (SZC), władcę lodu i zimna - trzy z czterech to sobowt
 Znajdź odpowiedni Zagadkowy Klucz	Najdi správný Tajemný klíč
 Znajdź prawdziwą.	Najdi tu pravou.
 Znak żywiołu widać przy pasku życia celu.	Znak elementu je vidět u ukazatele života cíle.
+Znalazłeś Konar Zelkova. 	Našel jsi Zelkova větev. 
 Znalazłeś Lekarstwo. Wróć do: Alchemik.	Našel jsi Lék. Vrať se k: Alchymista.
 Znalazłeś Lekarstwo. Wróć do: Chaegirab.	Našel jsi Lék. Vrať se k: Chaegirab.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Bronią.	Našel jsi Lék. Vrať se k: Obchodník se zbraněmi.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Zbrojami.	Našel jsi Lék. Vrať se k: Obchodník se zbrojemi.
 Znalazłeś Lekarstwo. Wróć do: Uriel.	Našel jsi Lék. Vrať se k: Uriel.
+Znalazłeś Notatkę Przywódcy. 	Našel jsi Poznámku vůdce. 
 Znasz już dopalacz: %s (%s).	Už znáš posilovač: %s (%s).
 Znasz już ripostę: %s (%s).	Už znáš ripostu: %s (%s).
 Znasz już tę umiejętność - wystarczy ją rozwijać.	Tuto schopnost už znáš - stačí ji rozvíjet.
@@ -2471,6 +2597,7 @@ Zrodlo (zostanie zniszczone):	Zdroj (bude zničen):
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	zdrojový a jeden Převod bonusů byly spotřebovány.
 Zrób miejsce w ekwipunku i wróć.	Udělej místo ve výbavě a vrať se.
 Zrób miejsce w ekwipunku.	Udělej místo ve výbavě.
+Zrób miejsce w ekwipunku. 	Udělej si místo v inventáři. 
 Zsiądź z wierzchowca, by wejść.	Slez z koně, abys mohl vstoupit.
 Zuzyjesz 1x Transfer bonusow.	Spotřebuješ 1x Převod bonusů.
 Zużyto %d punktów rangi.	Spotřebováno %d bodů hodnosti.
@@ -2505,6 +2632,10 @@ Złóż Kryształ Energii	Složit Energetický krystal
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	Rybař dál - až nasbíráš všechny body, vylepším ho zdarma.
 Łączna liczba punktów	Celkový počet bodů
 Łączny wynik	Celkový výsledek
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	Sněhové koule a Sněhulákovy větvičky. Za 12 koulí
+Śnieżki: %d, gałązki bałwana: %d.	Sněhové koule: %d, Sněhulákovy větvičky: %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Sněhová vločka Bambi: %d / 3, Kometa: %d / 3.
+Śnieżną Kometę (każde 3 razy w evencie). 	Sněhovou vločku Kometu (každé 3x za událost). 
 Środa (Chen-Si)	Středa (Chen-Si)
 Świat Iluzji otwiera się przed wojownikami od	Svět iluzí se před bojovníky otevírá od
 Światło Gwiazd	Světlo hvězd
@@ -2531,6 +2662,7 @@ Złóż Kryształ Energii	Složit Energetický krystal
 Świątynia Zodiaku	Chrám Zvěrokruhu
 świętować Halloween! 	oslavit Halloween! 
 Święty	Svatý
+Święty Mikołaj:	Svatý Mikuláš:
 że się uda.	že se to podaří.
 żołnierzy, a Statua Węży prowadzi głębiej.	vojáků a Hadí socha vede hlouběji.
 Żywioł mają bossowie, potwory Groty	Element mají bossové, monstra Jeskyně
@@ -2538,73 +2670,3 @@ Złóż Kryształ Energii	Složit Energetický krystal
 żywiołu, a Talizman Ognia i Lodu także	elementu, a Talisman ohně a ledu také
 Żywioły i talizmany	Elementy a talismany
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	Elementů, střepy II na Plošině sil přírody
-# MT2009_PLUS_LANGUAGE_QUESTINFO_V1: the collect quests' letters (titles) the stock texts lack
-Zdobyłeś Kamień Duchowy Lasu. 	Získal jsi Kámen duše lesa. 
-Znalazłeś Konar Zelkova. 	Našel jsi Zelkova větev. 
-Znalazłeś Notatkę Przywódcy. 	Našel jsi Poznámku vůdce. 
-Rosy En-Tai	Rosa En-Tai
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	Úroveň tvého cechu: %d. Požadovaná úroveň: %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); cz machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	Událost Sněhové vločky - co to je? 
-Święty Mikołaj:	Svatý Mikuláš:
-Ho ho ho! W czasie Eventu Płatków Śniegu	Ho ho ho! Během Události Sněhové vločky
-możesz ode mnie dostać Czar Płatków Śniegu.	ode mě můžeš dostat Kouzlo Sněhové vločky.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	Přines mi 5 Ponožek nebo 6 Svařáků.
-Grzańce daję ci sam raz na 24 godziny, a	Svařák ti dávám sám jednou za 24 hodin a
-Skarpetki zostawiają potwory. 	Ponožky padají z příšer. 
-Dopóki działa czar, pokonane potwory dają 	Dokud kouzlo působí, poražené příšery dávají 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	Sněhové koule a Sněhulákovy větvičky. Za 12 koulí
-gałązek dostaniesz Śnieżną Czarodziejską 	a 12 větviček dostaneš Hůlku Sněhové 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	vločky - nejvýše 5 během 24 hodin. 
-Różdżka zamienia w bałwany do 8 potworów w	Hůlka promění ve Sněhuláky až 8 příšer v
-pobliżu, z twojego przedziału poziomu. Pokonany	okolí z tvého rozsahu úrovní. Poražený
-bałwan zostawia Skrzynię Płatków Śniegu.	Sněhulák zanechá Strongbox Sněhové vločky.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	Za 15 hůlek ti dám Sněhovou vločku Bambi nebo
-Śnieżną Kometę (każde 3 razy w evencie). 	Sněhovou vločku Kometu (každé 3x za událost). 
-Wziąć udział mogą postaci od %d poziomu.	Účastnit se mohou postavy od úrovně %d.
-Event właśnie trwa. Wesołych Świąt! 	Událost právě probíhá. Veselé Vánoce! 
-Event się skończył, ale wymiany są jeszcze	Událost skončila, ale směny jsou stále
-Event teraz nie trwa. 	Událost teď neprobíhá. 
-Chcę Czar Płatków Śniegu 	Chci Kouzlo Sněhové vločky 
-Musisz mieć %d poziom, aby otrzymać 	Musíš mít úroveň %d, abys dostal 
-Czar Płatków Śniegu. 	Kouzlo Sněhové vločky. 
-Co mi przynosisz? 	Co mi neseš? 
-5 Skarpetek 	5 Ponožek 
-6 Grzańców 	6 Svařáků 
-Nic, dziękuję 	Nic, děkuji 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Ho ho ho, nasbíral jsi dost Ponožek. Hmm,
-niech no zobaczę. Fuj, co za zapach! Ale to	ukaž, ať se podívám. Fuj, to je zápach! Ale
-na pewno te właściwe! Wesołych Świąt! 	určitě jsou to ty pravé! Veselé Vánoce! 
-Przynieś mi co najmniej 5 Skarpetek, a	Přines mi aspoň 5 Ponožek a
-dostaniesz nagrodę. Wesołych Świąt! 	dostaneš odměnu. Veselé Vánoce! 
-Ten pyszny napój rozgrzeje cię aż po czubki	Tenhle lahodný nápoj tě zahřeje až do
-palców. Na zdrowie! Wesołych Świąt! 	konečků prstů. Na zdraví! Veselé Vánoce! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Přines mi 6 Svařáků nebo 5 Ponožek a
-dostaniesz magiczną nagrodę. 	dostaneš kouzelnou odměnu. 
-Poproszę Grzaniec 	Prosím Svařák 
-Grzaniec dostaną postaci od %d poziomu.	Svařák dostanou postavy od úrovně %d.
-Dzisiaj już dostałeś ode mnie Grzaniec.	Dnes už jsi ode mě Svařák dostal.
-Wróć za %d godz. %d min. 	Vrať se za %d h %d min. 
-Zrób miejsce w ekwipunku. 	Udělej si místo v inventáři. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Tady máš 6 Svařáků. Vrať mi je zpátky
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	a dostaneš Kouzlo Sněhové vločky. Ho ho ho! 
-Wymiana Śnieżnych Różdżek 	Směna Hůlek Sněhové vločky 
-Śnieżki: %d, gałązki bałwana: %d.	Sněhové koule: %d, Sněhulákovy větvičky: %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Hůlky ze směny během 24 hodin: %d / 5.
-Limit odnowi się za %d godz. %d min.	Limit se obnoví za %d h %d min.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Sněhová vločka Bambi: %d / 3, Kometa: %d / 3.
-12 + 12 na Różdżkę 	12 + 12 za Hůlku 
-15 Różdżek na Bambi 	15 Hůlek za Bambi 
-15 Różdżek na Kometę 	15 Hůlek za Kometu 
-Proszę, to dla ciebie. Wesołych Świąt! 	Tady máš, to je pro tebe. Veselé Vánoce! 
-Event się skończył. 	Událost skončila. 
-Masz za mało śnieżek lub gałązek bałwana. 	Nemáš dostatek Sněhových koulí nebo Sněhulákových větviček. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	Potřebuješ 15 Hůlek Sněhové
-Różdżek. 	vločky. 
-Tego nie wymienisz już w tym evencie. 	Tohle už v této události nevyměníš. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Dnes jsi už vyměnil 5 hůlek. Vrať se později. 
-Masz za mało miejsca w ekwipunku. 	Nemáš dostatek místa v inventáři. 
-Wymiana od %d poziomu. 	Směna od úrovně %d. 
-Zamknij inne okna (handel, sklep, magazyn). 	Zavři ostatní okna (obchodování, obchod, sklad). 
-Spróbuj za chwilę. 	Zkus to za chvíli. 
-otwarte. 	otevřené. 

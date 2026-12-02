@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - the lines our quests glue together, as formats (tools/i18n/data/quest_templates_pl.tsv)
-# Polish<TAB>tr (by hand; UTF-8). tools/i18n/extract_server_texts.py --check tr lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>tr (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   %sx Materiały Rzemieślnicze 	  %sx Zanaat Malzemesi 
   %sx Medal Konny	  %sx At Madalyası
 %s (Czyściec Ognia)	%s (Araf Ateşi)
@@ -23,6 +22,7 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s hat boyunca güçlü bir saldırı hazırlıyor - yana kaç!
 %s tys. Yang	%s bin Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s pencerede = Dragon kaskı, onlarsız - Ejderha kaskı.
+%s wyszkolił(a) Czarnego Rumaka!	%s Kara At'ı eğitti!
 %s znalazł odpowiedni klucz!	%s doğru anahtarı buldu!
 %s, %s albo %s)	%s, %s ya da %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	%s. kat %s içinde alındı! Merdivenler sonraki kata çıkıyor.
@@ -57,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Bilgi Kütüphanesi: Kalan %s dk.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Bilgi Kütüphanesi: bu sefer sandık yok (ganimet paylaşımı: %s / %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Bilgi Kütüphanesi: Aşamanın kayıp hedefleri yeniden beliriyor (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Atlantis Bileti kullanıldı. Bugünkü sefer %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	At bonusu: +%s%% Canavarlara karşı güçlü, +%s%% Boss'lara karşı, +%s%% Metin'lere karşı.
 Bron 65 > 80: 2x %s,	Silah 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Silah 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Silah 87 > Siyanit: 3x %s,
@@ -86,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Dragon Kaskı (savunma): 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Ejderha Kaskı (saldırı): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	ve %s Yang karşılığında %s değerli Gaya cilalarım.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	Çok zayıfsın. %s. seviyeye ulaşınca gel.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: %sx At Madalyonu ve %sx Zanaat Malzemeleri gerekli.
+Juki: potrzebny %s poziom konia.	Juki: %s seviyeli at gerekli.
 Kamienie smoka: %s / %s	Ejderha taşları: %s / %s
 Kamień Duszy %s	Ruh Taşı %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Şeytan Katakombu: %s saniye sonra zindandan çıkacaksın.
@@ -125,6 +128,7 @@ Nagroda: %s PD.	Ödül: %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	Önce bu sezon %s. katı tamamla.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	Günde en fazla %s giriş (bugün: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	Günde en fazla %s sefer (bugün: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: Nemere Sandıkları alırsın: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: Mühür kırıldı. Kalan: %s
 Nemere: Pozostało %s min.	Nemere: %s dk kaldı.
 Nemere: Szel pokonany (%s/4).	Nemere: Szel yenildi (%s/4).
@@ -165,6 +169,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	4
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	60 maymunu yenin, sonra Tepe Mührü'nü kullanın (%s/%s).
 Pokonane potwory: %s/100	Yenilen canavarlar: %s/100
 Pokonane: %s / %s	Yenilen: %s / %s
+Pokonane: %s / 20	Yenilen: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Yenilen Setaou Okçuları: %s/50
 Pokonani: %s / 50	Yenilenler: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	Yeni Kıta Limanı %s. seviyeden itibaren açık. Tekne seni Burun'a geri götürüyor.
 Portowy Sklep Gaya - kupiono: %s.	Liman Gaya Dükkanı - satın alındı: %s.
@@ -183,6 +189,8 @@ Pozostały czas: %s min.	Kalan süre: %s dk.
 Przy Strazniku zostaja: %s	Bekçide kalanlar: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Yılan tozu: +1 dakika. %s dk kaldı.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	İllüzyon Platosu savaşçıları %s. seviyeden itibaren kabul eder.
+Razador: %s	Razadör: %s
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razadör: Razadör Sandıkları alırsın: %s.
 Razador: Pozostało %s min.	Razador: %s dk kaldı.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Stel söndü. Kalan: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: Aşamanın kayıp hedefleri yeniden beliriyor (%s).
@@ -326,6 +334,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Yok edilen Metinler: %s / %s.
 Zniszczone: %s / 5	Yok edilen: %s / 5
 Złota Księga Konia: %s/100	Altın at kitabı: %s/100
+Łucznicy Setaou: %s/50	Setaou Okçuları: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Alastor'un Ölümcül Ayazı toprağı donduruyor (%s/12) - beyaz çemberlerden kaçının!
 Świetnie! Oto twoja pasza: %s sztuk.	Harika! İşte yemin: %s adet.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Yılan Tapınağı: savaş başladı! Süre: %s dk. İlk dört grubun elementlerini aklınızda tutun.

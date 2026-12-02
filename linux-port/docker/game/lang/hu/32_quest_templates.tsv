@@ -22,6 +22,7 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s hatalmas vonalas támadásra készül - ugorj oldalra!
 %s tys. Yang	%s ezer Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s az ablakban = Dragon sisak, nélkülük - Sárkányok sisakja.
+%s wyszkolił(a) Czarnego Rumaka!	%s kiképezte a Fekete Mént!
 %s znalazł odpowiedni klucz!	%s megtalálta a megfelelő kulcsot!
 %s, %s albo %s)	%s, %s vagy %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	A(z) %s. emelet meghódítva %s alatt! A lépcső a következő emeletre vezet.
@@ -56,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Tudás könyvtára: %s perc van hátra.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Tudás könyvtára: ezúttal nincs láda (zsákmányelosztás: %s elosztva %s fő között).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Tudás könyvtára: Az eltűnt szakaszcélok újra megjelennek (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Az Atlantisz jegy felhasználva. A mai expedíció: %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Lóbónusz: +%s%% erős a szörnyek ellen, +%s%% a főnökök ellen, +%s%% a Metinek ellen.
 Bron 65 > 80: 2x %s,	Fegyver 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Fegyver 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Fegyver 87 > Kianit: 3x %s,
@@ -85,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Dragon sisak (védelem): 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Sárkányok sisakja (támadás): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	és %s Yangért megcsiszolok %s értékes Gayát.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	Túl gyenge vagy. Gyere vissza, ha eléred a(z) %s. szintet.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: szükséges: %sx Ló medál és %sx Kézműves anyag.
+Juki: potrzebny %s poziom konia.	Juki: %s szintű ló szükséges.
 Kamienie smoka: %s / %s	Sárkánykövek: %s / %s
 Kamień Duszy %s	Lélekkő %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Ördög katakombái: %s másodperc múlva kilépsz a kazamatából.
@@ -124,6 +128,7 @@ Nagroda: %s PD.	Jutalom: %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	Előbb teljesítsd a(z) %s. emeletet ebben a szezonban.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	Naponta legfeljebb %s belépés (ma: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	Naponta legfeljebb %s expedíció (ma: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: Nemere ládákat kapsz: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: A pecsét megtört. Hátravan: %s
 Nemere: Pozostało %s min.	Nemere: %s perc van hátra.
 Nemere: Szel pokonany (%s/4).	Nemere: Szel legyőzve (%s/4).
@@ -164,6 +169,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	G
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Győzzetek le 60 majmot, majd használjátok a Domb pecsétjét (%s/%s).
 Pokonane potwory: %s/100	Legyőzött szörnyek: %s/100
 Pokonane: %s / %s	Legyőzve: %s / %s
+Pokonane: %s / 20	Legyőzve: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Legyőzött Setaou íjászok: %s/50
 Pokonani: %s / 50	Legyőzöttek: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	Az Új Kontinens kikötője a(z) %s. szinttől érhető el. A hajó visszavisz a Fokra.
 Portowy Sklep Gaya - kupiono: %s.	Kikötői Gaya bolt - megvásárolva: %s.
@@ -182,6 +189,7 @@ Pozostały czas: %s min.	Hátralévő idő: %s perc.
 Przy Strazniku zostaja: %s	Az Őrnél maradnak: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Szerpent por: +1 perc. %s perc van hátra.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	Az Illúzió-fennsík a(z) %s. szinttől fogad harcosokat.
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razador: Razador ládákat kapsz: %s.
 Razador: Pozostało %s min.	Razador: %s perc van hátra.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Az emlékkő kialudt. Hátravan: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: Az eltűnt szakaszcélok újra megjelennek (%s).
@@ -325,6 +333,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Elpusztított metinek: %s / %s.
 Zniszczone: %s / 5	Elpusztítva: %s / 5
 Złota Księga Konia: %s/100	Arany ló könyv: %s/100
+Łucznicy Setaou: %s/50	Setaou íjászok: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Alasztór Halálos hidege lefagyasztja a földet (%s/12) - kerüljétek a fehér köröket!
 Świetnie! Oto twoja pasza: %s sztuk.	Remek! Itt a takarmányod: %s darab.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Szerpent templom: a csata megkezdődött! Idő: %s perc. Jegyezzétek meg az első négy csoport elemeit.

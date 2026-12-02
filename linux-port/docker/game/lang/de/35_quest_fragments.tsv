@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - pieces our quests glue to values (tools/i18n/data/quest_fragments_pl.tsv) - replaced inside a line
-# Polish<TAB>de (by hand; UTF-8). tools/i18n/extract_server_texts.py --check de lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>de (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (Czyściec Ognia)	 (Fegefeuer)
  (dzisiejsze wejścia)	 (heutige Eintritte)
  (Kamień Driad)	 (Stein der Dryaden)
@@ -46,6 +45,7 @@
  PD.	 EXP.
  potworów głębin.	 Monster der Tiefe.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 ersteht neu - Beran-Setaou ist wieder unverwundbar!
+ poziom konia.	 erforderlich.
  Ros En-Tai (PB).	 Tau der En-Tai (EW).
  Ros En-Tai (SZC).	 Tau der En-Tai (ZR).
  s wracacie do Upiornego Strażnika po nagrodę.	 s kehrt ihr für die Belohnung zum Geisterhaften Wächter zurück.
@@ -77,6 +77,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 En-Tai-Krieger (EW) und komm zu mir zurück.
  Wojowników En-Tai (SZC) i wróć do mnie.	 En-Tai-Krieger (ZR) und komm zu mir zurück.
  wypraw dziennie (dziś: 	 Expeditionen täglich (heute: 
+ wyszkolił(a) Czarnego Rumaka!	 hat das Schwarze Ross ausgebildet!
  Yang - nie masz tyle przy sobie.	 Yang - so viel hast du nicht dabei.
  Yang - za mało przy sobie:	 Yang - zu wenig dabei:
  Yang oraz	 Yang und
@@ -96,11 +97,15 @@
  śmiałków - ma 	 Wagemutige - hat 
 ! Pokonaj ich, by zdobyć piętro.	! Besiege sie, um die Etage zu erobern.
 ! Schody prowadzą na następne piętro.	! Die Treppe führt in die nächste Etage.
+% p. Bossom, +	% gg. Bosse, +
+% p. Metinom.	% gg. Metinsteine.
 % PŻ). Antidotum SungMa ją zdejmuje.	% TP). Das SungMa-Gegengift hebt es auf.
+% Silny p. Potworom, +	% Stark gg. Monster, +
 % więcej życia.	% mehr Leben.
 %. Kontynuować?	%. Fortfahren?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Du kannst die Kiesel auch auf mich ziehen.
 (stojących obok). Teraz: 	(daneben stehend). Jetzt: 
+(stojących obok, z najemnikami). Teraz: 	(in der Nähe stehend, mit Söldnern). Jetzt: 
 ) chronią statuy. Zniszczcie je.	) schützen die Statuen. Zerstört sie.
 ), Beran-Setaou jest nietykalny. Zniszczcie kamienie!	), Beran-Setaou ist unverwundbar. Zerstört die Steine!
 ), etap 1: pokonaj wszystkie potwory w limicie czasu!	), Etappe 1: Besiege alle Monster innerhalb des Zeitlimits!
@@ -110,6 +115,7 @@
 , 200 Gaya i 20 000 000 Yang.	, 200 Gaya und 20 000 000 Yang.
 , etap 3: pokonaj fale potworów, aż pojawią się bossowie!	, Etappe 3: Besiege die Monsterwellen, bis die Bosse erscheinen!
 , grupa od 	, Gruppe ab 
+, sam albo w grupie. Po ukończeniu lub	, allein oder in einer Gruppe. Nach Abschluss oder
 , tylko w grupie. Każdy musi	, nur in der Gruppe. Jeder muss
 , tylko w grupie. Po ukończeniu lub	, nur in der Gruppe. Nach Abschluss oder
 . Bez czekania między wyprawami.	. Ohne Wartezeit zwischen den Expeditionen.
@@ -149,6 +155,7 @@ Biblioteka Wiedzy: 	Bibliothek des Wissens:
 Biblioteka Wiedzy: Baronówna wyczuwa 	Bibliothek des Wissens: Die Baronin spürt 
 Biblioteka Wiedzy: Otrzymujesz: Skrzynia Biblioteki x	Bibliothek des Wissens: Du erhältst: Bibliothekstruhe x
 Biblioteka Wiedzy: Pieczęć 	Bibliothek des Wissens: Siegel 
+Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za 	Bibliothek des Wissens: Das Siegel ist in deinem Inventar - ohne es kommt die nächste Welle von selbst in 
 Biblioteka Wiedzy: Pokonane pająki: 	Bibliothek des Wissens: Besiegte Spinnen: 
 Biblioteka Wiedzy: Pozostałe królowe: 	Bibliothek des Wissens: Verbleibende Königinnen: 
 Biblioteka Wiedzy: Pozostałe Metiny: 	Bibliothek des Wissens: Verbleibende Metins: 
@@ -156,6 +163,7 @@ Biblioteka Wiedzy: Pozostało 	Bibliothek des Wissens: Verbleibend
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Bibliothek des Wissens: diesmal ohne Truhe (Beuteteilung: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Bibliothek des Wissens: Die vermissten Ziele der Etappe erscheinen wieder (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Ticket nach Atlantis verbraucht. Heutige Expedition 
+Bonus konia: +	Pferdebonus: +
 Bron 65 > 80: 2x 	Waffe 65 > 80: 2x 
 Bron 80 > 87: 3x 	Waffe 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Waffe 87 > Cyanit: 3x 
@@ -163,6 +171,7 @@ Cena: 	Preis:
 Do Erebu wchodzi najwyżej 	Nach Erebu dürfen höchstens 
 Do Erebu wejdzie tylko grupa co najmniej 	Nach Erebu kommt nur eine Gruppe von mindestens 
 Do Głębi wchodzi drużyna od 	In die Tiefen geht eine Gruppe ab 
+Dopalacz: 	Boost: 
 dopiero od poziomu 	erst ab Level 
 Doświadczenie: 	Erfahrung: 
 Drużyna od 	Gruppe ab 
@@ -185,6 +194,8 @@ Hełm Dragona (obrona): 5x 	Dragon-Helm (Verteidigung): 5x
 Hełm Smoków (atak): 5x 	Drachenhelm (Angriff): 5x 
 ich: 	davon: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Du bist zu schwach. Komm wieder, wenn du Level 
+Juki: potrzeba 	Juki: Du brauchst 
+Juki: potrzebny 	Juki: Pferdestufe 
 Kamienie smoka: 	Drachensteine: 
 Kamień Duszy 	Seelenstein 
 Katakumby Diabła: Wyjdziesz z lochu za 	Teufelskatakombe: Du verlässt den Dungeon in 
@@ -217,6 +228,7 @@ Mój wynik: 	Mein Ergebnis:
 Nadciąga grupa żywiołu 	Es naht die Elementgruppe 
 Najpierw ukończ 	Schließe zuerst ab: 
 Najwyżej 	Höchstens 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: Du erhältst Truhen des Nemere: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Siegel gebrochen. Übrig: 
 Nemere: Pozostało 	Nemere: Übrig 
 Nemere: Szel pokonany (	Nemere: Szel besiegt (
@@ -241,6 +253,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Besiegt 
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Besiegt 60 Affen, dann benutzt das Siegel des Hügels (
 Pokonane potwory: 	Besiegte Monster: 
 Pokonane: 	Besiegt: 
+Pokonani Łucznicy Setaou: 	Besiegte Setaou-Bogenschützen: 
 Pokonani: 	Besiegte: 
 Port Nowego Kontynentu jest dostępny od poziomu 	Der Hafen des Neuen Kontinents ist ab Level 
 Portowy Sklep Gaya - kupiono: 	Gaya-Hafenladen - gekauft: 
@@ -249,15 +262,23 @@ Potrzebujesz przedmiotu: 	Du brauchst den Gegenstand:
 Potrzebuję 	Ich brauche 
 Poziom konia: 	Pferdelevel: 
 Pozostalo podrozy: 	Verbleibende Reisen: 
+Pozostała Skażona Skóra : 	Verbleibende Verderbte Haut : 
+Pozostałe Potwory : 	Verbleibende Monster : 
+Pozostałe skażone kamienie duchowe : 	Verbleibende verderbte Seelensteine : 
+Pozostałe Skażone Kwiaty : 	Verbleibende Verderbte Blumen : 
+Pozostałe Skażone Rdzenie : 	Verbleibende Verderbte Kerne : 
+Pozostałe Skażone Rogi : 	Verbleibende Verderbte Hörner : 
 Pozostałe stele: 	Verbleibende Stelen: 
 Pozostałe teleporty: 	Verbleibende Teleports: 
 Pozostało: 	Übrig: 
 Przy Strazniku zostaja: 	Beim Wächter bleiben: 
 Pył Wężowy: +1 minuta. Zostało 	Schlangenstaub: +1 Minute. Übrig 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	Das Plateau der Illusionen nimmt Krieger ab Level 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador: Du erhältst Truhen des Razador: 
 Razador: Pozostało 	Razador: Übrig 
 Razador: Stela zgaszona. Pozostało: 	Razador: Stele erloschen. Übrig: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Die vermissten Ziele der Etappe erscheinen wieder (
+Riposta: 	Riposte: 
 Rosy En-Tai (PB): 	Tau der En-Tai (EW): 
 Rosy En-Tai (SZC): 	Tau der En-Tai (ZR): 
 Ruiny Atlantydy (	Ruinen von Atlantis (
@@ -341,7 +362,9 @@ Wzgórze Wukonga: Pozostało: 	Wukongs Hügel: Übrig:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Wukongs Hügel: diesmal ohne Truhe (Beuteteilung: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Wukongs Hügel: Die vermissten Ziele der Etappe erscheinen wieder (
 x Materiały Rzemieślnicze 	x Handwerksmaterialien 
+x Materiały Rzemieślnicze.	x Handwerksmaterialien.
 x Medal Konny	x Reitmedaille
+x Medal Konny i 	x Pferdemedaille und 
 Z tej zbroi zrobie: 	Aus dieser Rüstung mache ich: 
 Z łusek i rogów Balathora zrobię 	Aus Balathors Schuppen und Hörnern mache ich 
 Za 	In 
@@ -351,6 +374,7 @@ Za słabi na głębiny (poziom 	Zu schwach für die Tiefen (Level
 Za słabi, by wejść (poziom 	Zu schwach zum Eintreten (Level 
 Za słabi, by wejść na pokład (poziom 	Zu schwach, um an Bord zu gehen (Level 
 Zabij 	Töte 
+Zadanie wykonane. Wróć do 	Aufgabe erledigt. Kehre zurück zu 
 Zaginione Metiny pojawiają się ponownie (	Die vermissten Metins erscheinen wieder (
 Zaklęty Las (PB): zostało 	Verzauberter Wald (EW): übrig 
 Zaklęty Las (SZC): zostało 	Verzauberter Wald (ZR): übrig 
@@ -368,21 +392,9 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Zerstörte Metins: 
 Zniszczone: 	Zerstört: 
 Złota Księga Konia: 	Goldenes Pferdebuch: 
+Łucznicy Setaou: 	Setaou-Bogenschützen: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Alastors Tödliche Kälte fesselt den Boden (
 Świetnie! Oto twoja pasza: 	Prima! Hier ist dein Futter: 
 Świątynia Węży: walka się zaczęła! Czas: 	Schlangentempel: Der Kampf hat begonnen! Zeit: 
 Świątynia Węży: zostało 	Schlangentempel: übrig 
 żywioł 	Element 
-# MT2009_PLUS_TL_FIX_20261120_V1 - translations for the players' reports of 20 November 2026 (Discord "Translation issues")
-Biblioteka Wiedzy: Pieczęć jest w ekwipunku - bez niej następna fala nadejdzie sama za 	Bibliothek des Wissens: Das Siegel ist in deinem Inventar - ohne es kommt die nächste Welle von selbst in 
-Zadanie wykonane. Wróć do 	Aufgabe erledigt. Kehre zurück zu 
-Pozostałe Potwory : 	Verbleibende Monster : 
-Pozostałe Skażone Kwiaty : 	Verbleibende Verderbte Blumen : 
-Pozostałe Skażone Rdzenie : 	Verbleibende Verderbte Kerne : 
-Pozostałe Skażone Rogi : 	Verbleibende Verderbte Hörner : 
-Pozostała Skażona Skóra : 	Verbleibende Verderbte Haut : 
-Pozostałe skażone kamienie duchowe : 	Verbleibende verderbte Seelensteine : 
-Dopalacz: 	Boost: 
-Riposta: 	Riposte: 
-, sam albo w grupie. Po ukończeniu lub	, allein oder in einer Gruppe. Nach Abschluss oder
-(stojących obok, z najemnikami). Teraz: 	(in der Nähe stehend, mit Söldnern). Jetzt: 

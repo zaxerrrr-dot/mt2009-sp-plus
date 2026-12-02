@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (25-ös csomag)
 %s (obecnie %s/%s):	%s (jelenleg %s/%s):
 %s (poz. %d)	%s (szint %d)
 %s - %s. LPM: tak / nie%s	%s - %s. BEG: igen / nem%s
+%s - bonusy działają dalej.	%s - a bónuszok továbbra is érvényesek.
 %s - odwołana.	%s - visszahívva.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - %d. szint (kattints: kisállat ablak)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - %d. szint, bajnok %d (kattints: kisállat ablak)
@@ -391,6 +392,7 @@ Aktywne Umiejętności	Aktív képességek
 Aktywne boty	Aktív botok
 Aktywne boty: %s	Aktív botok: %s
 Aktywne boty: -	Aktív botok: -
+Aktywny pet zapomina wszystkie umiejętności (miejsca zostają otwarte).	Az aktív pet elfelejti az összes készségét (a helyek nyitva maradnak).
 Aktywowane tylko wtedy, gdy zostaniesz trafiony	Csak akkor aktiválódik, ha eltalálnak
 Aktywuje Smoczy Gniew	Aktiválja a Sárkány Haragját
 Aktywuje na krótki czas „Bezszelestny chód”.	Rövid időre aktiválja a „Zajtalan lépés” hatást.
@@ -410,6 +412,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	Aktiválódik, ha megtámadnak
 Alastor	Alastor
 Albo inne	Vagy egyéb
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	Vagy indítsd a játékot az MT2009-Patcher.exe-vel - magától letölti őket.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Vagy a panelen: Adatbázis-szerkesztő -> Alkalmaz -> Aktuális kliensfájlok letöltése (zip),
 Alchemia	Alkímia
 Alchemia antyczna	Antik alkímia
 Alchemia jest wyłączona na tym serwerze.	Az alkímia ki van kapcsolva ezen a szerveren.
@@ -677,6 +680,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	Jegy egy Szerencsekerék-pörgetésre (F12). Az ItemShopban vásárolható Sárkány érméért.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	Ez a jegy lehetővé teszi a belépést a Póktömlöc új szintjére, valamint a Vörös Sárkány Fellegvárába. Elég megmutatni a megfelelő őrnek. Ez a tárgy nem kereskedhető.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	Ez a jegy lehetővé teszi a belépést a Póktömlöc új szintjére.
+Bilety: %d | Koszt obrotu: %d x %s	Jegyek: %d   |   Pörgetés ára: %d x %s
 Biolog	Biológus
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	A Biológus állandó bónuszokat ad, a törölt lépés pedig nem állítható vissza.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	A Biológusnak nincs szüksége időre egy rossz minőségű minta elemzéséhez.
@@ -812,6 +816,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	Nincs hely a
 Brak miejsca w EQ.	Nincs hely az EQ-ban.
 Brak miejsca w ekwipunku.	Nincs hely az eszköztárban.
 Brak misji. Zleć zbieranie poniżej.	Nincs küldetés. Rendelj gyűjtést lent.
+Brak nagród.	Nincs jutalom.
 Brak odpowiedzi serwera	A szerver nem válaszol
 Brak odpowiedzi serwera - otworz karte ponownie.	Nincs válasz a szervertől - nyisd meg újra a lapot.
 Brak odpowiedzi serwera, sprobuj ponownie.	Nincs válasz a szervertől, próbáld újra.
@@ -944,6 +949,7 @@ Chegal, Goliat Cienia	Chegal, árnyék góliát
 Chodząca Legenda	Járó Legenda
 Chrobry Moa (pieczęć)	Szelídített Moa pecsét
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	Véd a víztől, a nyomástól és a mélység sötétjétől. Egy személyt enged be az Atlantisz romjaiba (75+ szint). Megvásárolható az Atlantisz mágusánál az Ork völgyben, olykor a Száműzöttek barlangjának parancsnokai és tábornokai ejtik.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	Védd a tested sötét páncéllal.|Erősíti: Intelligencia (++).
 Chryzantema: szansa na cios krytyczny +%d%%	Krizantém: kritikus találat esélye +%d%%
 Chung-Hee, Opiekun Hwang	Chung-Hee, Hwang védelmezője
 Chung-Zin	Chung-Zin
@@ -1019,6 +1025,9 @@ Czapka Jokera (m)	Joker sapka (f)
 Czapka z Pomp. (czerw.)	Bojtos sapka (piros)
 Czapka z Pomp.+ (biała)	Bojtos sapka+ (fehér)
 Czapka z Pomp.+ (czerw.)	Bojtos sapka+ (piros)
+Czar Płatków Śniegu	Hópehely varázslat
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Hópehely varázslat;Hógolyókat és Hóember karokat a legyőzött szörnyektől szerezhetsz.;Tapasztalat +30%, tárgyesési esély +5%, erős a szörnyek ellen +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Hópehely varázslat;Hógolyókat és Hóember karokat a legyőzött szörnyektől szerezhetsz.;Tapasztalat +30%, tárgyesési esély +5%, erős a szörnyek ellen +3%;Bajnok szinttel: +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	A pecsét varázsa megidézi hátasodat, a fenséges bengáli tigrist (fehér).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	A pecsét varázsa megidézi hátasodat, a fenséges bengáli tigrist (piros).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	A pecsét varázsa megidézi hátasodat, a fenséges bengáli tigrist (kék).
@@ -1044,6 +1053,7 @@ Czarownik Sch. Płn. W.	Menedék varázsló (Északi szél)
 Czas blokady	Tiltás időtartama
 Czas działania: %.0f s	Hatásidő: %.0f mp
 Czas działania: %s s	Hatásidő: %s mp
+Czas gry	Játékidő
 Czas gry (min):	Játékidő (perc):
 Czas minal.	Az idő lejárt.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	Az idő lejárt - a botok kiegyenlítik a hátralékot.   Befizető botok: %d
@@ -1194,6 +1204,8 @@ Daj przedmiot (vnum / ilosc):	Tárgy adása (vnum / mennyiség):
 Daj to Yu-Hwan'owi	Add ezt Yu-Hwannak
 Daje Szamance 1% bonusowych PE. Zastępuje obecną fryzurę (czas trwania: 7 dni).	1% bónusz Mp-t ad a Sámánnőnek. Lecseréli a jelenlegi frizurát (időtartam: 7 nap).
 Daje Szamance 1% bonusowych PŻ. Zastępuje obecną fryzurę (czas trwania: 7 dni).	1% bónusz TP-t ad a Sámánnőnek. Lecseréli a jelenlegi frizurát (időtartam: 7 nap).
+Daje aktywnemu petowi 5% doświadczenia potrzebnego na następny poziom.	Az aktív petnek megadja a következő szinthez szükséges tapasztalat 5%-át.
+Daje aktywnemu petowi 800.000 punktów doświadczenia.	Az aktív petnek 800.000 tapasztalati pontot ad.
 Daje członkom gildii obok odporność na odrzucenie i powalenie.	Ellenállást ad a közelben lévő céhtagoknak a hátralökéssel és a ledöntéssel szemben.
 Daje członkom gildii obok odporność na ogłuszenie, kajdany i zamrożenie.	Ellenállást ad a közelben lévő céhtagoknak a kábítással, béklyóval és fagyasztással szemben.
 Daje członkom gildii obok odporność na omdlenie i spowolnienie.	Ellenállást ad a közelben lévő céhtagoknak az ájulással és a lassítással szemben.
@@ -1245,6 +1257,7 @@ Dni	Nap
 Dni (tylko blokada tymczasowa):	Napok (csak ideiglenes tiltásnál):
 Dni:	Napok:
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	Egyszerre legfeljebb 5 bónusz, mindegyik minimális küszöbbel:
+Do EQ	Leltárba
 Do G1: Księga Umiejętności - %s (szaman).	G1-ig: Készségkönyv - %s (sámán).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	M1-ig: képességpontok vagy könyvek (garancia nélkül).
 Do czego	Mire jó
@@ -1271,6 +1284,7 @@ Dodaj przedmioty do sklepu.	Adj tárgyakat a bolthoz.
 Dodaj punkt Sung Ma	Sung Ma pont hozzáadása
 Dodaj ulepszacz do wymiany.	Adj hozzá egy fejlesztőanyagot a cseréhez.
 Dodaj znajomego	Barát hozzáadása
+Dodaje aktywnemu petowi 7 dni energii życiowej (najwyżej 84). Pet bez energii nie może zostać przywołany.	Az aktív petnek 7 napnyi életenergiát ad (legfeljebb 84). Energia nélküli pet nem idézhető meg.
 Dodano ksiąg: %d.	Hozzáadott könyvek: %d.
 Dodatkowa szansa na pomyślne wyłowienie ryby.	Nagyobb esély a hal sikeres kifogására.
 Dodatkowe	Egyéb
@@ -1348,8 +1362,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	Csatlakozik a
 Dośw.	EXP
 Doświadczenie +%(v)s%% podczas jazdy	Tapasztalat +%(v)s%% lovaglás közben
 Doświadczenie +%d%%	Tapasztalat +%d%%
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Tapasztalat +30%, tárgyesési esély +5%, erős a szörnyek ellen +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	Tapasztalat +50%, erős a Metinek ellen +3%
 Doświadczenie Czempiona : %.2f%%	Bajnok tapasztalat : %.2f%%
 Doświadczenie Czempiona: %s / %s	Bajnok tapasztalat: %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Tapasztalatot a céhnek csak a 119. szintig bezárólag adományozhatsz (a 120. szinttől nem).
 Doświadczenie łącznie	Összes tapasztalat
 Doświadczenie: %d%%	Tapasztalat: %d%%
 Doświadczenie: %d%% (%d / %d)	Tapasztalat: %d%% (%d / %d)
@@ -1415,6 +1432,7 @@ Dwuklik: załóż	Dupla kattintás: felvétel
 Dwuręczne	Kétkezes
 Dwutlenek Tytanu	Titán-dioxid
 Dykta+	Farostlemez+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	Ez a tök TP-t vagy Mp-t regenerál. Ha megérinted egy Varázspálcával, Kísérteties ládává változik. Halloween idején esik a szörnyekből.
 Dyniowa Maska Zombie	Tökmaszk zombi
 Dyniowa Maska Zombie+	Tökmaszk zombi+
 Dystans: nie	Távolság: nem
@@ -1442,6 +1460,7 @@ Dziki Sluga	Vad Szolga
 Dziki Sluga Zodiaku	Zodiákus vad szolga
 Dziki Z. Piech. Zodiaku	Zodiákus vad gyalogos
 Dziki Zolnierz Piechoty	Vad Gyalogos Katona
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Használatával a közeli, szintednek megfelelő szörnyeket Hóemberré változtatod (legfeljebb 8 szörnyet). Főszörnyek és Metinkövek nem változtathatók át, és kazamatákban a pálca nem működik. Újratöltés: 30 perc. Figyelem! A pálca a használatakor elhasználódik, akkor is, ha nem volt átváltoztatható szörny a közelben! Hópehely rendezvény.
 Dzięki tej miksturze w ciągu 3 godz. gry zbierzesz 150% więcej doświadczenia. Niezdatna do handlu.	Ezzel a főzettel 3 játékóra alatt 150%-kal több tapasztalatot gyűjtesz. Nem kereskedhető.
 Dzięki tej pieczęci możesz przywołać jednorożca.	Ezzel a pecséttel megidézheted az egyszarvút.
 Dzięki tej pieczęci możesz przywołać marę senną.	Ezzel a pecséttel megidézheted a lidércet.
@@ -1495,7 +1514,10 @@ Dźwięk	Hang
 Dźwięk Honoru	A Becsület Hangja
 Dźwięki zabójstw (boss, metin, gracz)	Leölési hangok (főnök, metin, játékos)
 Earrings	Fülbevaló
+Echa Mocy	Az Erő visszhangjai
 Echo Grzmotu	Mennydörgés Visszhangja
+Echo Siły	Az erő visszhangja
+Echo Umiejętności	A képesség visszhangja
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	Adatbázis-szerkesztő -> Alkalmaz -> Aktuális kliensfájlok letöltése (zip)
 Edytowanie sklepu	Bolt szerkesztése
 Edytuj	Szerkesztés
@@ -1529,6 +1551,10 @@ Elegancka, gładka fryzura. Na stałe zmienia fryzurę Twojej postaci.	Elegáns,
 Elektryczna Wieża	Elektromos Torony
 Elfie Łowy	Elf Vadászat
 Eliksir Bogów	Az Istenek Elixírje
+Eliksir Mocy (L)	Erő elixír (L)
+Eliksir Mocy (M)	Erő elixír (M)
+Eliksir Mocy (S)	Erő elixír (S)
+Eliksir Mocy (XL)	Erő elixír (XL)
 Eliksir Mocy Płn. Wiatru	Északi Szél Erő Elixír
 Eliksir Mocy Ziemi	Földerő Elixír
 Eliksir Mrocznej Mocy	Sötét Erő Elixír
@@ -1545,7 +1571,16 @@ Eliksir W. SungMa (INT)	SungMa Akarat Elixír (INT)
 Eliksir W. SungMa (ODP)	SungMa Akarat Elixír (ELL)
 Eliksir W. SungMa (SIŁA)	SungMa Akarat Elixír (ERŐ)
 Eliksir W. SungMa (WIT)	SungMa Akarat Elixír (VIT)
+Eliksir Walki (L)	Harc elixír (L)
+Eliksir Walki (M)	Harc elixír (M)
+Eliksir Walki (S)	Harc elixír (S)
+Eliksir Walki (XL)	Harc elixír (XL)
+Eliksir Witalności (L)	Életerő elixír (L)
+Eliksir Witalności (M)	Életerő elixír (M)
+Eliksir Witalności (S)	Életerő elixír (S)
+Eliksir Witalności (XL)	Életerő elixír (XL)
 Eliksir jest pusty,|udaj się do Alchemika.	Az elixír üres,|keresd fel az Alkimistát.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	Az elixír javítja a vizsgálatra szánt tárgyak minőségét, ezáltal nő az elfogadásuk esélye. Ez a tárgy kereskedhető.
 Elit. Ogn. Krol Zodiaku	Zodiákus elit tűzkirály
 Elit. Ork Czar. Zodiaku	Zodiákus elit ork varázsló
 Elit. Ork Gen. Zodiaku	Zodiákus elit ork tábornok
@@ -1586,6 +1621,10 @@ Esencja Wody	A Víz Esszenciája
 Eskorta nie powiodła się.	A kíséret nem sikerült.
 Eun-Jung Zodiaku	Zodiákus Eun-Jung
 Event Boss Świata jest teraz wyłączony.	A Világfőnök esemény jelenleg ki van kapcsolva.
+Event Płatków Śniegu	Hópehely rendezvény
+Event Płatków Śniegu dobiegł końca.	A Hópehely rendezvény véget ért.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Hópehely rendezvény: Megkapod a Hópehely varázslatot
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Hópehely rendezvény: a rendezvény ablaka egy kliensfrissítéssel érkezik. A beváltásokat a fővárosban, a Télapónál intézheted.
 Event doświadczenia: +%d%%	Tapasztalat esemény: +%d%%
 Event dropu przedmiotów: +%d%%	Tárgydobás esemény: +%d%%
 Event dropu yang: +%d%%	Yang dobás esemény: +%d%%
@@ -1595,6 +1634,8 @@ Event wyłączony	Esemény kikapcsolva
 Eventy (bonus imperium)	Események (királyság bónusz)
 Eventy w dniu %s:	Események %s napon:
 Eventy wylaczone	Események kikapcsolva
+Ewolucja	Fejlődés
+Ewolucja: %s	Fejlődés: %s
 Ewoluować szatę za %s Yang i materiał?	Fejleszted a ruhát %s Yang és az anyag ellenében?
 Expimy razem	Együtt szintezünk
 Expimy: polują wokół ciebie.	Együtt szintezünk: körülötted vadásznak.
@@ -1653,6 +1694,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	Réteges
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	Lófarokra emlékeztető frizura. Véglegesen megváltoztatja a karaktered frizuráját.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Hosszú lófarkas frizura. Véglegesen megváltoztatja a karaktered frizuráját.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Lófarkas frizura. Véglegesen megváltoztatja a karaktered frizuráját.
+Fryzura znowu widoczna.	A frizura ismét látható.
 Fryzury +	Frizurák +
 Funkcja	Funkció
 Funkcja będzie dostępna za: %s.	A funkció elérhető lesz: %s múlva.
@@ -1669,6 +1711,7 @@ Gatunek: %s	Faj: %s
 Gaya	Gaya
 Gaya za ponowną próbę	Gaya az ismételt kísérlethez
 Gaya: %d (masz %d)	Gaya: %d (van: %d)
+Gałązka bałwana	Hóember kar
 Gałąź wciąż bijąca życiem, tętniąca energią.	Még élettől duzzadó, energiával teli ág.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	Amikor a Pecsét 100%%-ra gyengül, Balathor halálos tekintetét rátok veti. (Pecsét gyengülése: %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	Használatukkor a karaktered Mozgási sebessége 30-cal megnő. Az idő kijelentkezve is telik.
@@ -1796,6 +1839,7 @@ Gwiazda Nocy	Éj Csillaga\r\n
 Gwiazda Północy (PB)	Sarkcsillag (MV)
 Gwiazda Północy (SZC)	Sarkcsillag (IH)
 Gwiezdny Skarb	Csillagkincs
+Góra Grzmotów	Mennydörgés-hegység
 Górnik	Bányász
 Górski Behemot	Hegyi behemót
 Góry Gromu	Mennydörgés-hegység
@@ -1998,10 +2042,12 @@ Jadeit Słońca	Nap Jáde
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	Más kisállatok tojásai és pecsétjei megújítják az időtartamot.
 Jajko wielkanocne	Húsvéti Tojás
 Jajo Aamona	Aamon Tojása
+Jajo Czerwonego Smoczka	Vörös sárkánykölyök tojás
 Jajo Feniksa	Főnixtojás
 Jajo Grubego Mini Kata	Kövér Mini Hóhér Tojása
 Jajo Hydry	Hydra tojás
 Jajo Mini Azraela	Mini Azrael Tojása
+Jajo Smoczka	Sárkánykölyök tojás
 Jajo Smoka	Sárkánytojás
 Jajo Smoka Balathora wraca na swoje miejsce.	Balathor Sárkánytojása visszatér a helyére.
 Jajo Strażnika	Őrző Tojása
@@ -2068,6 +2114,7 @@ Jedyni w swoim rodzaju	Egyedülállók
 Jedzenie (max. 2)	Étel (max. 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	A története rég feledésbe merült, de a neve még ma is legenda. Fegyver Fiatal Hősöknek: 15 nappal a megszerzés után eltűnik (felvéve is). Nem fejleszthető, nem módosítható, bónuszok nem adhatók hozzá, szellemkő nem helyezhető bele, nem cserélhető, nem adható el, és nem tehető a raktárba.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	Ez egy titokzatos összetételű nyalóka. Ad: +50% TP, +20% támadási sebesség, +20% varázslási sebesség, +30% támadás, +10% max. TP, +10% max. Mp.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	Ez egy kísérteties tökarcot ábrázoló vésetű láda. Nyisd ki, hogy megismerd az értékes tartalmát - egy kis szerencsével Tökfej maszk kártyát találsz benne.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	Ez a projekt rendszeres támogatásának egyik módja, egyben a legjobb csomag a játékosnak,[ENTER]a prémium játékosokhoz csatlakozva a legjobb ár-érték arányt kapod.
 Jestem pewny, że nie mogę podejść bliżej.	Biztos vagyok benne, hogy közelebb nem mehetek.
 Jesteś połączony z kanałem specjalnym.	Csatlakoztál a különleges csatornához.
@@ -2088,6 +2135,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	Ha te meghalsz, vagy a Kincs Goblin elpusztul, az expedíció kudarcot vall.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	Ha grafikai problémád van, válaszd a 'Rendszerbeállítások' vagy a 'CONFIG.exe' lehetőséget
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	Ha a fedett [5] szomszédos egy felfedett kártyával,
+Ji Jin	Ji Jin
 Jin Bing (lód)	Jin Bing (jég)
 Jin Bing (mrok)	Jin Bing (sötét)
 Jin-Hee Zodiaku	Zodiákus Jin-Hee
@@ -2134,7 +2182,10 @@ Kamień Duszy Antymagii	Anti-mágia Lélekkő
 Kamień Księżycowy	Holdkő
 Kamień Maat (PB)	Maat Kő (MV)
 Kamień Maat (SZC)	Maat Kő (IH)
+Kamień Metin	Metinkő
 Kamień Metin z Yohara	Yohara Metin Kő
+Kamień Metin: Nie otrzymano	Metinkő: Nincs megszerezve
+Kamień Metin: Otrzymano	Metinkő: Megszerezve
 Kamień Mocy Demonów	Démon Erő Kő
 Kamień Mocy Żywiołów	Elemi Erő Kő
 Kamień Ochrony Żywiołów	Elemi Védelem Kő
@@ -2179,6 +2230,8 @@ Karmazynowa Mikstura	Karmazsin Ital
 Karmazynowa Rosa	Karmazsin Harmat
 Karmazynowa Woda	Karmazsin Víz
 Karmazynowy Sok	Karmazsin Lé
+Karta Nowego Początku	Újrakezdés kártya
+Karta Nowego Układu	Új elrendezés kártya
 Karta Przetasowania	Keverő Kártya
 Karta Resetu	Nullázó Kártya
 Karta Wędkarska	Horgászengedély
@@ -2200,6 +2253,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	Kentauros
 Kerberos	Kerberos
 Kiedy	Mikor
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Amíg a csapat vezetője viseli ezt a könyvet, a csapat 100%-kal több tapasztalati pontot kap. (Nem átadható!)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Ez a barna, összekötött frizura egykor a harcosok hagyományos hajviselete volt. Véglegesen megváltoztatja a karaktered frizuráját.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Ez a vörös, összekötött frizura egykor a harcosok hagyományos hajviselete volt. Véglegesen megváltoztatja a karaktered frizuráját.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Ez a lila, összekötött frizura egykor a harcosok hagyományos hajviselete volt. Véglegesen megváltoztatja a karaktered frizuráját.
@@ -2229,15 +2283,27 @@ Kliknij komende, zeby wypisac ja na czacie	Kattints egy parancsra, hogy kiírd a
 Kliknij ołówek, aby ustawić opis.	Kattints a ceruzára a leírás beállításához.
 Kliknij prawym przyciskiem, aby dodać pień do gry Yutnori. 28 pni łączy się w planszę do Yutnori. Działa tylko w czasie eventu.	Kattints jobb gombbal, hogy hozzáadd a törzset a Yutnori játékhoz. 28 törzs áll össze Yutnori játéktáblává. Csak az esemény alatt működik.
 Kliknij prawym przyciskiem, aby dodać planszę do gry Yutnori (okno wydarzeń lub Stół do Yutnori). Jedna gra kosztuje planszę i 30 000 Yang.	Kattints jobb gombbal, hogy hozzáadd a játéktáblát a Yutnori játékhoz (eseményablak vagy Yutnori asztal). Egy játék egy játéktáblába és 30 000 Yangba kerül.
+Kliknij prawym przyciskiem, aby przyjąć peta z transportera (najwyżej 3 pety na postać). Nie sprzedawaj go w sklepie NPC - pet by przepadł.	Kattints jobb gombbal, hogy kivedd a petet a szállítóból (karakterenként legfeljebb 3 pet). Ne add el NPC boltban - a pet elveszne.
+Kliknij prawym przyciskiem, aby wykluć peta (Czerwony Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Vörös sárkányka, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Małpka, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Majom, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Mały Baashido, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Kis Baashido, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Nemere, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Mini Nemere, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Razador, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Mini Razador, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Nessie, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Nessie, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Pajączek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Pókocska, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Pisklę Exedyara, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Exedyar fióka, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
+Kliknij prawym przyciskiem, aby wykluć peta (Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Kattints jobb gombbal a pet kikeltéséhez (Sárkányka, 100.000 yang). Az ItemShop-os pet mellé megidézett pet veled együtt szerez tapasztalatot, fejlődik és bónuszokat ad. Pet ablak: /newpet vagy a gombsor gombja.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Gwiezdny Skarb.	Kattints ide, hogy jutalomként átvedd a Csillagkincsedet.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	Kattints ide, hogy jutalomként átvedd az Aureolin Kincsedet.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	Kattints ide, hogy jutalomként átvedd az Aventurin Kincsedet.
 Kliknij umiejętność powyżej.	Kattints egy fenti képességre.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	Kattints egy sorra, hogy a tárgyra ugorj. Esély: recept, fejlesztés, láda.
+Kliknij środek koła, aby zakręcić.	Kattints a kerék közepére a pörgetéshez.
 Kliknij, aby go wyjąć.	Kattints a kivételéhez.
 Kliknij, aby pokazać.	Kattints a megjelenítéshez.
 Kliknij, aby ukryć.	Kattints az elrejtéshez.
 Kliknij, aby wybrać ten przepis.	Kattints a recept kiválasztásához.
+Kliknij, aby włączyć lub wyłączyć.	Kattints a be- vagy kikapcsoláshoz.
 Kliknij, aby zapomnieć (Pet Revertus)	Kattints az elfelejtéshez (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	Kattints a hátralévő újratöltési idő megtekintéséhez.
 Kliknij: następny pet (%d/%d)	Kattints: következő kisállat (%d/%d)
@@ -2248,6 +2314,7 @@ Klipsy Jadeitu Słońca	Nap Jáde Fülklipsz
 Klucz Atlantydy	Atlantisz Kulcs
 Klucz Lod. Kwiatu (PB)	Jégvirág Kulcs (MV)
 Klucz Lod. Kwiatu (SZC)	Jégvirág Kulcs (IH)
+Klucz Miejsca Umiejętności	Készséghely kulcs
 Klucz Mrozu	Fagy Kulcs
 Klucz Nimfy Wodnej	Vízi Nimfa Kulcs
 Klucz Wężowy	Kígyó Kulcs
@@ -2281,6 +2348,7 @@ Kolor umiejętności %s został zapisany.	A(z) %s képesség színe elmentve.
 Kolor ustawisz od poziomu P tej umiejętności.	A színt e képesség P szintjétől állíthatod be.
 Kolorowe jajko wielkanocne	Színes húsvéti tojás
 Kolory	Színek
+Koloseum	Colosseum
 Kolumna Węży	Kígyóoszlop
 Kolumna z Muszli	Kagylóoszlop
 Komandor z Yohara	Yohara parancsnok
@@ -2404,6 +2472,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	Jelmez az Arezzo szettből (Viking szett). A felvételtől számított 30 napig hat.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	Jelmez az Arezzo szettből (Aranyló szett). A felvételtől számított 30 napig hat.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	Jelmez az Arezzo-gyűjteményből (Arany Sárkány Készlet). Felvételtől számítva 30 napig érvényes.
+Kostium znowu widoczny.	Az öltözék ismét látható.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	A társ jelmeze, frizurája, fegyverbőre, hátasa és szárnya.
 Kostium: %s, dopóki brakuje bonusów, potem %s	Jelmez: %s, amíg hiányoznak bónuszok, utána %s
 Kostiumy Buffi nie dają bonusów.	A Buffi jelmezek nem adnak bónuszt.
@@ -2558,11 +2627,14 @@ Koszyk napełniony jajkami wielkanocnymi.	Húsvéti tojásokkal teli kosár.
 Kowadło	Üllő
 Kowadło Płn. Wiatru	Északi Szél Üllő
 Kowal Świątyni Węży	Kígyótemplom kovácsa
+Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał (obrażenia jak ze Srebrnej Strzały). Działa 14 dni od zakupu.	Nyilakkal teli tegez, amely sosem fogy ki. Vedd fel a nyilak helyett: a nindzsa íja a nyilak elhasználása nélkül lő (sebzés, mint az Ezüst nyílnál). A vásárlástól számított 14 napig hatásos.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 1 dzień od zakupu.	Soha el nem fogyó nyilakkal teli tegez. Vedd fel a nyilak helyett: a nindzsa íja nyílfogyasztás nélkül lő, a sebzés pedig nem csökken a távolsággal. A vásárlástól számítva 1 napig működik.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 14 dni od zakupu.	Nyílvesszőkkel teli tegez, amely sosem fogy ki. Vedd fel a nyílvesszők helyére: a nindzsa íja nyílvesszők fogyasztása nélkül lő, és a sebzés nem csökken a távolsággal. A vásárlástól számított 14 napig hat.
 Koło Cor Daemonis	Cor Daemonis Kereke
 Koło Dyniowych Płomieni	Tökláng Kereke
 Koło Fortuny	Szerencsekerék
+Koło Fortuny jest teraz wyłączone.	A Szerencsekerék jelenleg ki van kapcsolva.
+Koło Fortuny: otrzymujesz %s.	Szerencsekerék: kapsz %s.
 Koło Księżycowego Ognia	Holdtűz Kereke
 Koło Księżycowego Wilka	Holdfarkas Kereke
 Koło Losu	Szerencsekerék
@@ -2647,6 +2719,7 @@ Księga Dzielnego Zwierza	Bátor Kedvenc Könyve
 Księga Dzikiego Zwierza	Vad Kedvenc Könyve
 Księga Erudyty	Tudós Könyve
 Księga Lekkie jak Piórko	Könnyű mint a Toll Könyv
+Księga Lidera+	Vezér könyve+
 Księga Misji (W.Płn.W.)	Küldetéskönyv (Északi Szél-szoros)
 Księga Młodego Zwierza	Fiatal Kedvenc Könyve
 Księga Nieśmiertelności	Halhatatlanság Könyv
@@ -2681,6 +2754,27 @@ Księga ta uczy cię umiejętności wzmacniającej Uderzenie Palcem.	Ez a könyv
 Księga ta uczy cię umiejętności wzmacniającej Wir Miecza.	Ez a könyv megtanít egy képességet, amely erősíti a Kardforgatagot.
 Księga ta uczy cię umiejętności wzmacniającej Zasadzkę.	Ez a könyv megtanít egy képességet, amely erősíti a Leselkedést.
 Księga ta umożliwia ci wybór jednej z ośmiu ripost i naukę jej 1. poziomu. Można znać tylko jedną ripostę - wybieraj mądrze! Wymaga 5. poziomu i wybranej drogi umiejętności.	Ez a könyv lehetővé teszi, hogy kiválaszd a nyolc viszontcsapás egyikét, és megtanuld az 1. szintjét. Csak egy viszontcsapást ismerhetsz - válassz bölcsen! 5. szintet és kiválasztott képességutat igényel.
+Księga umiejętności peta: blok do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: blokk legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: inteligencja do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: intelligencia legfeljebb 10. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: obrażenia umiejętności do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: készségkár legfeljebb 5%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: obrona przed umiejętnościami do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: készségek elleni védelem legfeljebb 5%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: obrona przed średnimi obrażeniami do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: átlagos kár elleni védelem legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: odporność na krytyczne do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: kritikus találat elleni ellenállás legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: odporność na lód, ziemię i ciemność do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: jég-, föld- és sötétség-ellenállás legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: odporność na przeszywające do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: átütő találat elleni ellenállás legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: odporność na półludzi do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: félemberek elleni ellenállás legfeljebb 5%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: odporność na truciznę do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: méreg-ellenállás legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: podwójne doświadczenie i przedmioty do 10%, yang do 20%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: dupla tapasztalat és tárgyak legfeljebb 10%, yang legfeljebb 20%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: silny przeciwko bossom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: főnökök elleni erő legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: silny przeciwko kamieniom Metin do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: Metinkő elleni erő legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: silny przeciwko nieumarłym i diabłom do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: élőholtak és ördögök elleni erő legfeljebb 15%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: silny przeciwko potworom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: szörnyek elleni erő legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: silny przeciwko półludziom do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: félemberek elleni erő legfeljebb 5%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: siła do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: erő legfeljebb 10. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: szybkość czarowania do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: varázslási sebesség legfeljebb 15%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: witalność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: életerő legfeljebb 10. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: zręczność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: ügyesség legfeljebb 10. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
+Księga umiejętności peta: średnie obrażenia do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Pet készségkönyv: átlagos kár legfeljebb 10%. Az első könyv megtanítja a készséget (1. szint), minden további könyv emeli a szintjét (legfeljebb 20). Új készséghelyeket a pet fejlődése nyit meg.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Błogosławieństwo" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	A könyvet kivonták a forgalomból - már nem szerezhető meg. Megtanítja Buffi "Áldás" képességét M1 fokozattól G1-ig. Mostantól G1-ig a sámán hagyományos Képességkönyvei szolgálnak, a Buffi ablakban (P gomb) a képességére húzva.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Pomoc Smoka" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	A könyvet kivonták a forgalomból - már nem szerezhető meg. Megtanítja Buffi "Sárkány Segítsége" képességét M1 fokozattól G1-ig. Mostantól G1-ig a sámán hagyományos Képességkönyvei szolgálnak, a Buffi ablakban (P gomb) a képességére húzva.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Szybkość" od stopnia M1 do G1. Działa, gdy Buffi ma imię. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	A könyvet kivonták a forgalomból - már nem szerezhető meg. Megtanítja Buffi "Sebesség" képességét M1 fokozattól G1-ig. Akkor hat, ha Buffinak van neve. Mostantól G1-ig a sámán hagyományos Képességkönyvei szolgálnak, a Buffi ablakban (P gomb) a képességére húzva.
@@ -2926,6 +3020,7 @@ Mapy	Térképek
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	Térképek a megjelenési fájlokból és börtönök (expedíciók) a főnökeikből.
 Marmur Błogosławieństwa	Áldás Márvány
 Marmur Poli:	Polimorfia márvány:
+Marmur Rybaka	Horgász márvány
 Marmur Rybaka jest aktywny	A Horgász Márvány aktív
 Marmur Zielarza	Gyógynövénygyűjtő Márvány
 Marmur dodany do EQ.	Márvány hozzáadva az EQ-hoz.
@@ -2942,6 +3037,14 @@ Maska Dziadka Mroza	Télapó álarc
 Maska Dziadka Mroza+	Télapó álarc+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	Az Ezoterikus álarca misztikus artefaktum, amelyet évszázadok óta viselnek a Sabah Tigris Isten kultuszához kötődő titkos művészetek tanítványai. A kézzel festett minták az ezoterikusok szellemi látomásaiból merítenek ihletet, és a szellemvilággal való kapcsolatot, valamint a misztikus erők megértését jelképezik.
 Maska Sabaha	Sabah álarca
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk férfi sámánnak. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk női sámánnak. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk női harcosnak. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk férfi harcosnak. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk női nindzsának. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk női Surának. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk férfi nindzsának. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Maszk férfi Surának. 7 napig hatásos, a tulajdonság véletlenszerűen dől el. Lecseréli a jelenlegi frizurádat.
 Masywna Lodowa Ściana	Hatalmas jégfal
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	Van %d Dublonod. Használd fel őket, mielőtt újra belépsz.
 Masz już cele misji.	Már vannak küldetéscéljaid.
@@ -2960,6 +3063,7 @@ Masz za mało Yang na to uszlachetnianie.	Nincs elég Yangod ehhez a finomítás
 Masz za mało Yang na tę rozbudowę.	Nincs elég Yangod ehhez a bővítéshez.
 Masz za mało Yang.	Nincs elég Yangod.
 Masz za mało latorośli tego kwiatu.	Nincs elég hajtásod ebből a virágból.
+Masz za mało śnieżek lub gałązek bałwana.	Nincs nálad elég Hógolyó vagy Hóember kar.
 Masz za niski poziom na tę rozbudowę.	Túl alacsony a szinted ehhez a bővítéshez.
 Masz: %d / %d	Nálad van: %d / %d
 Maszt	Árbóc
@@ -3319,6 +3423,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	Elfoghatja a kártyákat: [1], [2
 Może schwytać karty: [K]	Elfoghatja a kártyákat: [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Néhány álmodozót leránthat a földre. Fegyver Fiatal Hősöknek: 15 nappal a megszerzés után eltűnik (felvéve is). Nem fejleszthető, nem módosítható, bónuszok nem adhatók hozzá, szellemkő nem helyezhető bele, nem cserélhető, nem adható el, és nem tehető a raktárba.
 Możesz mieć najwyżej %d własnych kategorii.	Legfeljebb %d saját kategóriád lehet.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Hóember karokat szörnyek legyőzésével szerezhetsz, ha közben a Hópehely varázslat aktív.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Hógolyókat szörnyek legyőzésével szerezhetsz, ha közben a Hópehely varázslat aktív.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	Az ékszerek (karkötő, nyaklánc, fülbevaló) és a pajzs paramétereit átviheted az aura köntösre bizonyos elnyelési fokkal - Theowahdannál. Legmagasabb szint: 250 (25% elnyelés). Kereskedhető vele.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	Az ékszerek (karkötő, nyaklánc, fülbevaló) és a pajzs paramétereit átviheted az aura köntösre bizonyos elnyelési fokkal - Theowahdannál. Az aura rúnákkal fejlesztheted az aura köntöst. 49. szintig fejleszthető, és 49. szinttől tovább fejleszthető.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	Az ékszerek (karkötő, nyaklánc, fülbevaló) és a pajzs paramétereit átviheted az aura köntösre bizonyos elnyelési fokkal - Theowahdannál. Az aura rúnákkal fejlesztheted az aura köntöst. A 99. szinttől tovább fejleszthető.
@@ -3344,6 +3450,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	A klán területén nap
 Można przywołać Enasira.	Enasir megidézhető.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Baljós szavak hallatszanak, ahogy megfeszíted az idegét és kilövöd a nyilat. Fegyver Fiatal Hősöknek: 15 nappal a megszerzés után eltűnik (felvéve is). Nem fejleszthető, nem módosítható, bónuszok nem adhatók hozzá, szellemkő nem helyezhető bele, nem cserélhető, nem adható el, és nem tehető a raktárba.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	Csak Sung Mahi Pokoltornyában használható.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	15 Hópehely pálcáért szerezhető meg.
 Można znać tylko jedną ripostę.	Csak egy riposztot ismerhetsz.
 Mroczna Paproć	Sötét Páfrány
 Mroczna Wieża	Sötét Torony
@@ -3434,7 +3541,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	Felülírod a(z) %d. pozíciót (%s) a jelenlegi hellyel?
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	Többlet %d (ájulás és lassítás +1 százalék minden 100 után)
 Nadwyżka %d (prędkość ruchu +1 co 100)	Többlet %d (mozgási sebesség +1 minden 100 után)
+Nagroda jest w ekwipunku.	A jutalom a készletedben van.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	A helyezésért járó jutalom azoknak a hősöknek, akik 1. helyezést értek el egy szinten Sung Mahi tornyában.
+Nagroda specjalna	Különleges jutalom
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	Jutalom a Fogd el a királyt játékért 550 pontos vagy magasabb eredménnyel és a ranglista első tízébe kerülésért. Kattints jobb gombbal a kinyitáshoz.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Jutalom a Fogd el a királyt játékért 400 és 549 pont közötti eredménnyel. Kattints jobb gombbal a kinyitáshoz.
 Nagroda za grę w Okey zakończoną z wynikiem 300-399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Jutalom a 300-399 pontos eredménnyel zárult Okey játékért. Kattints jobb gombbal a kinyitáshoz.
@@ -3446,6 +3555,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	Jutalom a Skorpiókirály legyőzéséért a Skorpió romokban. Kattints jobb gombbal a kinyitáshoz.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	Jutalom a Dzsungel királynője legyőzéséért az Ősi dzsungelben. Kattints jobb gombbal a kinyitáshoz.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	Jutalom WuKong legyőzéséért a Wukong-dombon. Kattints jobb gombbal a kinyitáshoz.
+Nagrody (losowań: %d)	Jutalmak (sorsolások: %d)
 Nagrody do odebrania: %d	Átvehető jutalmak: %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	A jutalmakat csak legalább egy átvétele után állíthatod vissza.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	Jutalom nem jár. Az új küldetések a következő szinttel jelennek meg.
@@ -3457,6 +3567,7 @@ Najbliższy	Legközelebbi
 Najczęściej zabijani	Leggyakrabban leölt
 Najdłuższa sesja	Leghosszabb munkamenet
 Najedź myszką na przedmiot, aby zobaczyć opis.	Vidd az egeret egy tárgy fölé a leírás megtekintéséhez.
+Najemnicy	Zsoldosok
 Najlepsza sesja (yang)	Legjobb munkamenet (yang)
 Najlepszy czas: %s	Legjobb idő: %s
 Najpierw dezaktywuj Relikt Duszy.	Előbb deaktiváld a Lélekereklyét.
@@ -3723,10 +3834,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	A felszívott bónuszok nem 
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	Nem aktiválhatod a Céh módot, ha nem tartozol egyetlen céhhez sem.
 Nie możesz dodać tego przedmiotu.	Ezt a tárgyat nem adhatod hozzá.
 Nie możesz dodać więcej przedmiotów.	Nem adhatsz hozzá több tárgyat.
+Nie możesz już tego wymienić.	Ezt már nem tudod beváltani.
+Nie możesz już tego zrobić, ponieważ event skończył się.	A rendezvénynek vége. Ezt már nem tudod megtenni.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	Nem lehet több Dublonod. Költs el párat a jutalmak megtekintéséhez.
 Nie możesz nakarmić zwierzaka nim samym.	A kisállatot nem etetheted saját magával.
 Nie możesz porządkować ekwipunku po śmierci.	Halál után nem rendezheted az eszköztárat.
 Nie możesz porządkować magazynu po śmierci.	Halottként nem rendezhetsz raktárat.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Nem lehet nálad több Hóember kar.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	Nem lehet nálad több Hógolyó.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	Ezen a boltpozíción nem helyezhetsz el tárgyat.
 Nie możesz położyć przedmiotu na innym przedmiocie.	Tárgyat nem helyezhetsz egy másik tárgyra.
 Nie możesz się teleportować do NPC wrogiego królestwa.	Nem teleportálhatsz ellenséges királyság NPC-jéhez.
@@ -3755,6 +3870,7 @@ Nie można teraz kupić.	Most nem lehet vásárolni.
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	Az eszköztár most nem rendezhető - zárd be a kereskedést, a boltot vagy másik ablakot.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	A raktárat most nem lehet rendezni - zárd be a cserét, a boltot vagy a másik ablakot.
 Nie należysz do żadnej gildii.	Nem tartozol egyetlen céhhez sem.
+Nie otrzymano	Nincs megszerezve
 Nie otrzymujesz doświadczenia.	Nem kapsz tapasztalatot.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	Nem veszi fel a tárgyakat (Z / ~ a szokásos módon).
 Nie podnoszę	Nem veszem fel
@@ -4013,6 +4129,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	A ló 30. szintjétől: 1. Bajn
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	G1-től P-ig: Buffi Lélekkő (használd).
 Od G1 do P: Kamień Duchowy+.	G1-től P-ig: Szellemkő+.
 Od M1 do G1: księgi.	M1-től G1-ig: könyvek.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Hógolyókat és Hóember karokat a legyőzött szörnyektől szerezhetsz.
 Od:	Ettől:
 Od: %s Do: %s	Ettől: %s Eddig: %s
 Odbicie Ataku Fizycznego: %.1f%%	Fizikai támadás visszaverése: %.1f%%
@@ -4333,11 +4450,15 @@ Ostrze Złotego Smoka	Arany sárkány penge
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Olyan éles penge, hogy a lelket is kivághatja a testből. Fegyver Fiatal Hősöknek: 15 nappal a megszerzés után eltűnik (felvéve is). Nem fejleszthető, nem módosítható, bónuszok nem adhatók hozzá, szellemkő nem helyezhető bele, nem cserélhető, nem adható el, és nem tehető a raktárba.
 Ostrze wypełnione mocą mrocznego smoka.	Sötét sárkány erejével átitatott penge.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	Energiával teli aura vesz körül. A sárkánytűzből kovácsolt gyűrű egy pillanat alatt lerombolja a szobrokat Meley Menedékében - amint a szobrok kéken felragyognak, állj a szobor mellé, és kattints jobb egérgombbal a gyűrűre. A Menedékből kilépve eltűnik.
+Otrzymano	Megszerezve
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	Elolvasásakor 1 Lovaglás képességpontot kapsz. Az olvasás után eltűnik.
 Otrzymałeś %s.	Megkaptad: %s.
+Otrzymujesz	Kapsz
 Otrzymujesz %d Kluczy Goblina.	Kapsz %d Goblin Kulcsot.
 Otrzymujesz %s Gaya.	Kapsz %s Gayát.
 Otrzymujesz 1 Doblona.	Kapsz 1 Dublont.
+Otrzymujesz 1 gałązkę bałwana.	Szereztél 1 Hóember kart.
+Otrzymujesz 1 śnieżkę.	Szereztél 1 Hógolyót.
 Otrzymujesz 100 Doblonów.	Kapsz 100 Dublont.
 Otrzymujesz jedną z wymienionych nagród.	A felsorolt jutalmak egyikét kapod.
 Otrzymujesz kartę królewską.	Kapsz egy királykártyát.
@@ -4360,6 +4481,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	Szélállóságot kapsz %d m
 Otrzymujesz odporność na ziemię na %d sek. w walce	Földállóságot kapsz %d mp-re harc közben
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	Megkaptad a(z) %s címet. Vedd fel a címek ablakában (portré a karakterablakban).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	Harcban 50%-kal több Tapasztalati pontot kapsz.
+Otrzymujesz Śnieżnego Bambi.	Megkapod a Hópehely Bambit.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Megkapod a Hópehely pálcát.
+Otrzymujesz Śnieżną Kometę.	Megkapod a Hópehely Üstököst.
 Otrzymujesz: %s.	Kapsz: %s.
 Otrzymywane Obrażenia +%d%%	Kapott sebzés +%d%%
 Otrzymywane obrażenia +%.0f%%	Kapott sebzés +%.0f%%
@@ -4369,6 +4493,7 @@ Otwarto: %d szt.	Kinyitva: %d db
 Otwiera drzwi do chwały i mocy. Nadaje wszystkie benefity Konta Premium na okres 30 dni.|Przedmiot jest zdatny do handlu.	Megnyitja az utat a dicsőséghez és az erőhöz. 30 napra megadja a Prémium fiók összes előnyét.|A tárgy kereskedhető.
 Otwiera je ewolucja peta	A kisállat fejlődése nyitja meg
 Otwiera nawet najtrudniejsze zamki z lekkością.	A legnehezebb zárakat is könnyedén kinyitja.
+Otwiera nowe miejsce na umiejętność heroicznego peta od 100 poziomu.	Új készséghelyet nyit a hősi petnek a 100. szinttől.
 Otwiera odnośnik do strony www.	Megnyit egy weboldalra mutató hivatkozást.
 Otwiera okno Kolekcjonera z dowolnego miejsca.	Bárhonnan megnyitja a Gyűjtő ablakot.
 Otwieranie przerwane, otwarto skrzynek: %d.	A nyitás megszakadt, kinyitott ládák: %d.
@@ -4506,6 +4631,7 @@ Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Ciała.	25 véletlenszerűen kiválasztott képesség-útmutató könyvet tartalmazó csomag Testi Harcosoknak.
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Duchowej.	25 véletlenszerűen kiválasztott képesség-útmutató könyvet tartalmazó csomag Szellemi Harcosoknak.
 Pakt Krwi	Vérpaktum
+Pakuje wybranego peta (okno peta, klawisz U) do transportera, który można sprzedać, oddać w handlu albo schować do magazynu. Kto użyje pełnego transportera, dostaje peta z jego poziomem, ewolucją, bonusami i umiejętnościami.	A kiválasztott petet (pet ablak, U billentyű) szállítóba csomagolja, amit el lehet adni, kereskedni vele vagy raktárba tenni. Aki a teli szállítót használja, megkapja a petet a szintjével, fejlődésével, bónuszaival és készségeivel.
 Palący Gniew	Égő Harag
 Pamiątka po bracie	A Testvér Emléke
 Pamiętaj jednak, że Boss Świata nie może Ci umknąć.	Ne feledd azonban, hogy a Világfőnök nem menekülhet el előled.
@@ -4543,6 +4669,8 @@ Pergamin Więzi	Kötés pergamen
 Perłowe Wiechy	Gyöngy Bugák
 Perły	Gyöngyök
 Pet	Kedvenc
+Pet Reverti	Pet Reverti
+Pet Revertus	Pet Revertus
 Pety	Kedvencek
 Pewne zmiany wymagają restartu gry, kontynuować?	Egyes módosítások a játék újraindítását igénylik, folytatod?
 Pełen werwy	Életerős
@@ -4683,6 +4811,7 @@ Platynowa Woda	Platina Víz
 Platynowe Pudełko Kart Potwora	Platina szörnykártya doboz
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	A platina doboz mindig egy véletlenszerű Szörnykártyát tartalmaz az összes kártya közül - mind a 18 küldetésszintről, Yohara szörnyeit is beleértve. Használd a kártyát, hogy hozzáadd a gyűjteményedhez (Szörnykártyák ablak, J gomb). Nem kereskedhető és nem tehető a raktárba.
 Platynowy Sok	Platina Lé
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	A pack\\dbdata fájlok nem a zipből valók - futó játék mellett lett kicsomagolva?
 Po ewolucji:	Fejlődés után:
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	Ha megmutatod ezt a jegyet az Istállómesternek, meghatározott ideig lovagolhatsz.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	A bajnok szint elérése után ezzel a tekerccsel egy titkos helyre teleportálhatsz. Ne feledd, hogy az Enigma templomba érkezve 1 perced van a kör kezdetére való felkészülésre. Ezután 4 perced van a harc megkezdésére, mielőtt kiteleportálnak a templomból. (Egyelőre nincs haszna - a Yohara következő frissítésével érkezik.)
@@ -4738,6 +4867,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	A harc során a te oko
 Podczas walki otrzymasz efekt eliksiru księżyca	Harc közben megkapod a hold elixír hatását
 Podczas walki otrzymasz efekt eliksiru słońca	Harc közben megkapod a nap elixír hatását
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Settenkedj az ellenség mögé, és mérj rá halálos csapást.|Erősíti: Erő (++), Ügyesség (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Közelítsd meg gyorsan az ellenséget és mérj rá halálos csapást.|Erősíti: Erő (++), Ügyesség (++).
 Podglad EQ	Felszerelés előnézet
 Podgląd niedostępny.	Az előnézet nem érhető el.
 Podgląd skrzynki	Láda előnézet
@@ -4754,9 +4884,13 @@ Podnosi PE i magiczny atak.	Növeli az SP-t és a mágikus támadást.
 Podnosi PŻ i obronę.	Növeli a HP-t és a védelmet.
 Podnosi atak i uniki.	Növeli a támadást és a kitérést.
 Podnosi atak.	Növeli a támadást.
+Podnosi bonus peta: maks. PŻ (do 4000) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Emeli a pet bónuszát: Max. TP (legfeljebb 4000) egy szinttel (0-5. szint, pet az 1. szinttől).
+Podnosi bonus peta: silny przeciwko potworom (do 20%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Emeli a pet bónuszát: szörnyek elleni erő (legfeljebb 20%) egy szinttel (0-5. szint, pet az 1. szinttől).
+Podnosi bonus peta: szansa na krytyczne uderzenie (do 10%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Emeli a pet bónuszát: kritikus találat esélye (legfeljebb 10%) egy szinttel (0-5. szint, pet az 1. szinttől).
 Podnosi szansę na pomyślne przeczytanie następnej Księgi Umiejętności (lub Kamienia Duchowego). Niezdatna do handlu.	Növeli a következő Képességkönyv (vagy Szellemkő) sikeres elolvasásának esélyét. Nem kereskedhető.
 Podnosi szansę na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.	10 percre 20%-kal megnöveli a kritikus találat esélyét harc közben.
 Podnosi szansę na zadanie przeszywającego uderzenia podczas walki o 20% przez 10 minut.	10 percre 20%-kal megnöveli az átütő találat esélyét harc közben.
+Podnosi szansę pomyślnej nauki o mnożnik 1,75.	A sikeres tanulás esélyét 1,75-szörösére növeli.
 Podnosi szansę pomyślnej nauki umiejętności w następnej książce o mnożnik 2,5.	A következő könyvben a képesség sikeres megtanulásának esélyét 2,5-szeresére növeli.
 Podnoszenie (filtr jak pod Ctrl+Z)	Felvétel (a Ctrl+Z szűrő szerint)
 Podnoszenie przedmiotów z ziemii szybsze o 500%.	A tárgyak földről való felvétele 500%-kal gyorsabb.
@@ -4837,6 +4971,7 @@ Polowanie na metiny zamiast na zwykle potwory.	Metin-vadászat a hagyományos sz
 Pomarańczowa Woda	Narancs Víz
 Pomarańczowy Sok	Narancs Lé
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	Kihagyva %d tárgy, amelyhez a kiválasztott módban nincs elérhető ár.
+Pomiń animację	Animáció kihagyása
 Pomoc Smoka Buffi	Buffi Sárkány Segítsége
 Pomocy!	Segítség!
 Pomocy: walczą z tym, co cię atakuje.	Segítség: azzal harcolnak, ami téged támad.
@@ -4855,9 +4990,11 @@ Poniedziałek	Hétfő
 Poniżej %d godz.	%d óránál kevesebb
 Ponowne użycie po %s	Újra használható: %s múlva
 Ponowne użycie za: %d min %d s	Újrahasználható: %d p %d mp múlva
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	Javítja a vizsgálatra szánt tárgyak minőségét, ezáltal nő az elfogadásuk esélye.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	Javítja a kutatásra szánt tárgyak minőségét, ezzel megnöveli az elfogadásuk esélyét. A következő, Chaegirab biológusnak vagy Seon-Pyeongnak kutatásra leadott tárgy elfogadásának esélye 60% helyett 90%. Nem vonatkozik a Yohara küldetésekre.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	Javítja a kutatásra szánt tárgyak minőségét, ezzel megnöveli az elfogadásuk esélyét. A következő, Chaegirab biológusnak vagy Seon-Pyeongnak kutatásra leadott tárgy elfogadásának esélye 60% helyett 90%. Nem vonatkozik a Yohara küldetésekre. Ez a tárgy nem kereskedhető.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	Javítja a kutatásra szánt tárgyak minőségét, ezzel megnöveli az elfogadásuk esélyét. A következő, Chaegirab biológusnak vagy Seon-Pyeongnak kutatásra leadott tárgy elfogadásának esélye 60% helyett 90%. Nem vonatkozik a Yohara küldetésekre. Ez a tárgy kereskedhető.
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest niezdatny do handlu.	Javítja a vizsgálatra szánt tárgyak minőségét, ezáltal nő az elfogadásuk esélye. Ez a tárgy nem kereskedhető.
 Poproś o nowy kod (max 2 razy)	Új kód kérése (legfeljebb 2-szer)
 Poprzednia	Előző
 Poprzednia próba nieudana - ta kosztuje też Gaya i się uda.	Az előző próbálkozás sikertelen volt - ez Gayába is kerül, és sikerülni fog.
@@ -4915,6 +5052,7 @@ Potrzebujesz %d Kart Nowego Początku.	%d Új Kezdet Kártya szükséges.
 Potrzebujesz Resetu Sklepu Gaya.	Gaya Bolt Visszaállításra van szükséged.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	Kisállat Sorsgömb szükséges (Vegyeskereskedő).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	Legalább %d. szintre van szükséged a PvP mód használatához.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Még szükséged van 15 Hópehely pálcára.
 Potrzebujesz pieczęci Buffi.	Szükséged van egy Buffi pecsétre.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	Szükséged van egy-egy Kard, Védelem, Dísz és Fény Lélekre.
 Potrzebuję Wędki.	Szükségem van egy horgászbotra.
@@ -4956,6 +5094,7 @@ Powszechne mięso, cenione za smak.	Közönséges hús, ízéért becsülik.
 Powód	Indok
 Powód zgłoszenia:	A jelentés oka:
 Poz.	Szint
+Poz. / CL	Szint / CL
 Poz. czempiona	Bajnok szint
 Poziom %d	%d. szint
 Poziom %d (%s), absorpcja %.1f%%	%d. szint (%s), elnyelés %.1f%%
@@ -5001,8 +5140,10 @@ Pozostały Czas Używania	Hátralévő használati idő
 Pozostały czas: %d	Hátralévő idő: %d
 Pozostały czas: %d s	Hátralévő idő: %d mp
 Pozwala Ci na pokazanie przedmiotu z twojego ekwipunku na czacie.	Lehetővé teszi, hogy a felszerelésedből egy tárgyat megmutass a csevegésben.
+Pozwala na przeczytanie następnej księgi w przypadku niepomyślnej nauki.	Sikertelen tanulás esetén lehetővé teszi a következő könyv elolvasását.
 Pozwala przedłużyć Pierścień Wielkanocny o dodatkowy 1 dzień. Istnieje szansa na niepowodzenie.	Lehetővé teszi a Húsvéti gyűrű meghosszabbítását további 1 nappal. Van esély a sikertelenségre.
 Pozwala wylosować nowe cele misji Kart Potworów.	Lehetővé teszi a Szörnykártyák küldetés új célpontjainak kisorsolását.
+Pozwala zapomnieć jedną umiejętność peta: kliknij ją prawym przyciskiem w oknie peta.	Lehetővé teszi egy pet készség elfelejtését: kattints rá jobb gombbal a pet ablakban.
 Pozwala zresetować misję Kart Potworów ponad darmowy reset (raz na 24 godziny).	Lehetővé teszi a Szörnykártyák küldetés visszaállítását az ingyenes visszaállításon felül (24 óránként egyszer).
 Pozwolenie na Wzmocn. Przedmiotu	Tárgyerősítési Engedély
 Pozwolenie na Zaczar. Przedmiotu	Tárgybűvölési Engedély
@@ -5092,6 +5233,7 @@ Prosty filtr (zaawansowany: Opcje Gry -> Dodatkowe).	Egyszerű szűrő (speciál
 Prosty rozpryskowy atak	Egyszerű területi támadás
 Proszę wpisać nazwę sklepu	Kérlek, add meg a bolt nevét
 Proszę wybrać czas trwania sklepu	Kérlek, válaszd ki a bolt időtartamát
+Proteinowa Przekąska	Fehérjeszelet
 Prowadza stragan: %s	Árust: %s
 Prowadza stragan: -	Árust: -
 Prywatność	Adatvédelem
@@ -5102,6 +5244,7 @@ Przeb. Księga Zwierza	Felébredt Kedvenc Könyv
 Przebicie	Átütés
 Przebicie bloku	Blokk áttörése
 Przebicie odpornosci na omdlenie	Ájulás-ellenállás áttörése
+Przebudzenie Echa	Visszhang-ébresztés
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	Állatokról szóló tudással teli, felébresztett könyv. Nyisd ki, hogy véletlenszerű Állatkönyvet kapj (mint a Kisállat-könyvek ládájából).
 Przebudzony	Felébredt
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	Húzz egy fegyvert, páncélt vagy jelmezt a felső mezők egyikébe.
@@ -5498,6 +5641,7 @@ Rozmiar okna:	Ablakméret:
 Rozpadlina Dusz	Lelkek Hasadéka
 RozpadlinaD. 1830 15794	Alsó hasadék 1830 15794
 Rozpocznij	Indítás
+Rozpoczął się Event Płatków Śniegu.	A Hópehely rendezvény elkezdődött!
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	Az oszlatásnak %d%% esélye van az ellenfél kábítására
 Rozszerzenie	Bővítés
 Rozszerzenie Sklepu Gaya	Gaya Bolt Bővítés
@@ -5575,6 +5719,7 @@ Rynek dla takiego stosu: %s - %s	Piac ehhez a halomhoz: %s - %s
 Rynek: brak porownywalnych ofert.	Piac: nincsenek összehasonlítható ajánlatok.
 Rytualny składnik, symbol siły i odwagi.	Rituális összetevő, az erő és a bátorság jelképe.
 Ryzykujesz utratą przedmiotu!	Tárgyvesztés kockázatát vállalod!
+Rzadki kamień z bossów. U Kowala przemienia broń 75. poziomu +9 w broń przebudzoną +0, zachowując bonusy i kamienie (koszt: 200 000 000 Yang).	Ritka kő a főnököktől. A Kovácsnál a 75. szintű +9 fegyvert felébresztett +0 fegyverré alakítja, megtartva a bónuszait és köveit (költség: 200 000 000 Yang).
 Rzadki metal, wchłaniający energię magiczną, idealny do potężnych broni i pancerzy.	Ritka fém, amely elnyeli a mágikus energiát, ideális erős fegyverekhez és páncélokhoz.
 Rzadki minerał o ogromnej mocy, niezbędny do tworzenia potężnych przedmiotów alchemicznych.	Hatalmas erejű ritka ásvány, nélkülözhetetlen az erős alkímiai tárgyak készítéséhez.
 Rzadkie drewno, pulsujące magiczną energią.	Ritka fa, amely mágikus energiától lüktet.
@@ -6016,6 +6161,7 @@ Skrzynia Nemere (PB)	Nemere Láda (MV)
 Skrzynia Nimfy Wodnej	Vízi Nimfa Láda
 Skrzynia Piasków	Homok Láda
 Skrzynia Przebudzenia	Felébredés Láda
+Skrzynia Płatków Śniegu	Hópehely doboz
 Skrzynia Rankingu Wieży	Torony-helyezésláda
 Skrzynia Razadora (PB)	Razador Láda (MV)
 Skrzynia Sierpu	Sarló láda
@@ -6048,6 +6194,7 @@ Skróty klawiszowe	Gyorsbillentyűk
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	Összpontosítsd a támadásaidat a Fagyott Sárkánytojásra, mielőtt %d mp múlva eltűnik.
 Skóra Przeklętego Niedźwiedzia	Elátkozott Medve Bőr
 Skóra Przeklętego Tygrysa	Elátkozott Tigris Bőr
+Skórka broni znowu widoczna.	A fegyver skinje ismét látható.
 Skąd	Forrás
 Składnik do produkcji lekarstwa iluzji.	Az illúzió-gyógyszer előállításának összetevője.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	A Lélekkövek kovácsnál történő fejlesztésének összetevője (+4-től): a következő fokozatokhoz 1, 1, 2, 2, 3 darab kell a Mágikus Por mellett. Az Erős Jégboszorkány (Száműzöttek barlangja), Beran-Setaou (Sárkány odú) és a Dzsungel királynője (Ősi dzsungel) ejti.
@@ -6131,6 +6278,7 @@ Sprzedaż: bez powiadomienia	Eladás: értesítés nélkül
 Sprzedaż: tylko linijka na czacie (bez szeptu)	Eladás: csak egy sor a csevegésben (suttogás nélkül)
 Spróbować awansu konia na %d poziom?	Megpróbálod a lovat a(z) %d. szintre előléptetni?
 Spróbuj awansu	Előléptetés megkísérlése
+Spróbuj ponownie za %d min.	Kérjük, próbáld újra %d perc múlva.
 Spróbuj ponownie za chwilę.	Próbáld újra egy pillanat múlva.
 Spróbuj później.	Próbáld újra később.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Zúdítsd a csengőket ellenfeledre, és hagyd, hogy a visszhang szétzúzza a koponyáját. Fegyver Fiatal Hősöknek: 15 nappal a megszerzés után eltűnik (felvéve is). Nem fejleszthető, nem módosítható, bónuszok nem adhatók hozzá, szellemkő nem helyezhető bele, nem cserélhető, nem adható el, és nem tehető a raktárba.
@@ -6211,6 +6359,31 @@ Stone	Kő
 Stop: główna nagroda	Megállás: fő jutalom
 Stopien absorpcji: %d%%	Felszívási arány: %d%%
 Stopien absorpcji: %d%% - %d%%	Felszívási arány: %d%% - %d%%
+Stopień 2.	2. szint
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2. szint hiányzik, 3. szint hiányzik, 4. szint hiányzik, Metinkő hiányzik
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2. szint hiányzik, 3. szint hiányzik, 4. szint hiányzik, Metinkő megvan
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2. szint hiányzik, 3. szint hiányzik, 4. szint megvan, Metinkő hiányzik
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2. szint hiányzik, 3. szint hiányzik, 4. szint megvan, Metinkő megvan
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2. szint hiányzik, 3. szint megvan, 4. szint hiányzik, Metinkő hiányzik
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2. szint hiányzik, 3. szint megvan, 4. szint hiányzik, Metinkő megvan
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2. szint hiányzik, 3. szint megvan, 4. szint megvan, Metinkő hiányzik
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2. szint hiányzik, 3. szint megvan, 4. szint megvan, Metinkő megvan
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2. szint megvan, 3. szint hiányzik, 4. szint hiányzik, Metinkő hiányzik
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2. szint megvan, 3. szint hiányzik, 4. szint hiányzik, Metinkő megvan
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2. szint megvan, 3. szint hiányzik, 4. szint megvan, Metinkő hiányzik
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2. szint megvan, 3. szint hiányzik, 4. szint megvan, Metinkő megvan
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2. szint megvan, 3. szint megvan, 4. szint hiányzik, Metinkő hiányzik
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2. szint megvan, 3. szint megvan, 4. szint hiányzik, Metinkő megvan
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2. szint megvan, 3. szint megvan, 4. szint megvan, Metinkő hiányzik
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2. szint megvan, 3. szint megvan, 4. szint megvan, Metinkő megvan
+Stopień 2.: Nie otrzymano	2. szint: Nincs megszerezve
+Stopień 2.: Otrzymano	2. szint: Megszerezve
+Stopień 3.	3. szint
+Stopień 3.: Nie otrzymano	3. szint: Nincs megszerezve
+Stopień 3.: Otrzymano	3. szint: Megszerezve
+Stopień 4.	4. szint
+Stopień 4.: Nie otrzymano	4. szint: Nincs megszerezve
+Stopień 4.: Otrzymano	4. szint: Megszerezve
 Stopień absorpcji: %.1f%%	Elnyelési arány: %.1f%%
 Stopień: %s	Fokozat: %s
 Straszydlo Zodiaku	Zodiákus rémalak
@@ -6314,6 +6487,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	A bolt összbev
 Sun Herb	Napfű
 Super Kamienie Metin (+%d)	Szuper Metin Kövek (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	Kiegészítő (legfeljebb 5 db): Kicsi +1%, Közepes +2%, Nagy +4%, Erős +10% darabonként.
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	A kiegészítők (legfeljebb 5) növelik az esélyt - minél több Töredék, annál inkább.
 Sura (Broń)	Sura (Fegyver)
 Sura (Czarna Magia)	Sura (Fekete Mágia)
 Sura Armor	Sura páncél
@@ -6415,6 +6589,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	Esély: %d%%
 Szansa: %s%%	Esély: %s%%
 Szansa: %s%% (+%d%%)	Esély: %s%% (+%d%%)
+Szanse na nagrody	Jutalom esélyek
 Szara Mikstura	Szürke Ital
 Szara Woda	Szürke Víz
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	A 2. pánt megsemmisül, ha az egyesítés nem sikerül.
@@ -6496,6 +6671,28 @@ Sztandar Czaszki	Koponya Zászló
 Sztuk: %d	Darab: %d
 Sztuk: %d |	Darab: %d | 
 Sztuk: %s	Darab: %s
+Sztuka Bogobójcy	Az Istengyilkos művészete
+Sztuka Bożego Błogosławieństwa	Az Isteni Áldás művészete
+Sztuka Cienia	Az Árnyék művészete
+Sztuka Mistrza Bossów	A Főnökmester művészete
+Sztuka Mistrza Broni	A Fegyvermester művészete
+Sztuka Mistrza Magii	A Mágiamester művészete
+Sztuka Mistrza Łowów	A Vadászmester művészete
+Sztuka Najwyższego Mędrca	A Legfőbb Bölcs művészete
+Sztuka Najwyższego Wojownika	A Legfőbb Harcos művészete
+Sztuka Siły	Az Erő művészete
+Sztuka Wiedzy	A Tudás művészete
+Sztuka Łowcy Bossów	A Főnökvadász művészete
+Sztuka Łowcy Broni	A Fegyvervadász művészete
+Sztuka Łowcy Magii	A Mágiavadász művészete
+Sztuka Łowcy Metinów	A Metinvadász művészete
+Sztuka Łowcy Nieumarłych	Az Élőholtvadász művészete
+Sztuka Łowcy Potworów	A Szörnyvadász művészete
+Sztuka Świętego Żywiołu	A Szent Elem művészete
+Sztuka Świętej Ochrony	A Szent Védelem művészete
+Sztuka Świętej Wody	A Szent Víz művészete
+Sztuka Świętej Zbroi	A Szent Páncél művészete
+Sztuka Życia	Az Élet művészete
 Szturmowy Okrzyk	Rohamkiáltás
 Sztylet Anielski	Angyal tőr
 Sztylet Arkt. Króla	Sarki király tőr
@@ -6583,9 +6780,11 @@ Ta mocno zamknięta skrzynia zawiera naszyjnik. Aby ją otworzyć, potrzebny jes
 Ta mocno zamknięta skrzynia zawiera talizman. Aby ją otworzyć, potrzebny jest idealny klucz.	Ez az erősen lezárt láda egy talizmánt rejt. Kinyitásához a tökéletes kulcs szükséges.
 Ta opcja jest dostępna od 2. gwiazdki.	Ez a lehetőség a 2. csillagtól érhető el.
 Ta pieczęć przywołuje uroczego Feniksa Jadeitu.	Ez a pecsét megidézi a bájos Jáde főnixet.
+Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb.	Ezt a ládát a Tűz Purgatóriumából hozták fel, Razador tanyájáról. Valódi királyi kincs van benne.
 Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Ezt a ládát Razador lakhelyéről, a Tűz Purgatóriumból hozták fel. Valódi királyi kincs van benne. 3-szor nyitható ki - minden alkalommal ad valamit.
 Ta skrzynia została wydobyta z Erebu. Znajduje się w niej prawdziwy królewski skarb.	Ezt a ládát Erebuszból hozták felszínre. Valódi királyi kincs van benne.
 Ta skrzynia została wydobyta z Groty Wygnańców. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 2 razy - za każdym razem coś daje.	Ezt a ládát a Száműzöttek barlangjából hozták fel. Valódi királyi kincs van benne. 2-szer nyitható ki - minden alkalommal ad valamit.
+Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb.	Ezt a ládát a Fagyott Földről hozták fel, Nemere tanyájáról. Valódi királyi kincs van benne.
 Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Ezt a ládát Nemere lakhelyéről, a Jégbirodalomból hozták fel. Valódi királyi kincs van benne. 3-szor nyitható ki - minden alkalommal ad valamit.
 Ta skrzynia została wydobyta ze Schronienia Królowej Smoków Meley. Znajduje się w niej prawdziwy królewski skarb. Przedmiot ten jest zdatny do handlu.	Ezt a ládát Meley Sárkánykirálynő Menedékéből hozták felszínre. Valódi királyi kincs van benne. Ez a tárgy kereskedhető.
 Ta skrzynka nic nie wydaje.	Ez a láda nem ad semmit.
@@ -6670,6 +6869,7 @@ Ten legendarny kamień służy do ulepszenia mistrzowskich umiejętności dopala
 Ten magiczny klucz aktywuje portal do Świątyni Smoka (SZC). Zostawia go Generał Yonghan (SZC), który pojawia się po Kapitanie Yonghanie (SZC-110). Duch Sura (SZC) chce trzech od każdego.	Ez a mágikus kulcs aktiválja a Sárkánytemplom (IH) portálját. Yonghan Tábornok (IH) hagyja el, aki Yonghan Kapitány (IH-110) után jelenik meg. A Sura Szellem (IH) mindegyikből hármat kér.
 Ten magiczny marmur daje szansę na zerwanie dodatkowych kwiatów na 1 godzinę.	Ez a mágikus golyó 1 órán át esélyt ad további virágok szedésére.
 Ten magiczny marmur pokazuje informacje o złowionej rybie i zwiększa szansę na udany połów o 2%.	Ez a mágikus golyó információt mutat a kifogott halról, és 2%-kal növeli a sikeres horgászat esélyét.
+Ten magiczny marmur pokazuje informacje o złowionej rybie. Zwiększa szansę na pomyślne wyłowienie ryby o 2%.	Ez a mágikus márvány információt mutat a kifogott halról. 2%-kal növeli a hal sikeres kifogásának esélyét.
 Ten materiał jest potrzebny do ulepszania Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora+.	Ez az alapanyag a Kígyósüveg fejlesztéséhez szükséges. Megtalálod Balathor+ Fagyos Ládájában.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora.	Ez az alapanyag a Kígyósüveg elkészítéséhez szükséges. Megtalálod Balathor Fagyos Ládájában.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz otrzymać go w Sklepie Gaya.	Ez az alapanyag a Kígyósüveg elkészítéséhez szükséges. Megkaphatod a Gaya Boltban.
@@ -6753,6 +6953,7 @@ The store is closed. You cannot sell items.	A bolt zárva van. Nem adhatsz el t�
 Theowahdan	Theowahdan
 This item is not available for sale at this time.	Ez a tárgy jelenleg nem vásárolható meg.
 Tigris Zodiaku	Zodiákus Tigris
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	Vágd az ellenséget hihetetlen sebességgel.|Erősíti: Erő (++).
 To jajo straciło ważność.	Ez a tojás érvényét vesztette.
 To nie jest Suplement albo nie można go teraz użyć.	Ez nem Kiegészítő, vagy most nem használható.
 To nie jest księga umiejętności.	Ez nem képességkönyv.
@@ -6789,7 +6990,9 @@ Trafienia	Találatok
 Transfer bonusów	Bónuszok átvitele
 Transfer obrazen do PM	Sebzés átvitele SP-be
 Transformuj kostium	Jelmez átalakítása
+Transporter Peta	Pet szállító
 Transporter jest pusty.	A szállító üres.
+Transporter z Petem	Szállító petettel
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	Buffi képességét edzi G1 fokozattól P-ig, mint a Szellemkő a hagyományos képességeket (rangpontok, következő próba 12 óra múlva, Egzorcizmus Tekercs azonnal). Az Elvarázsolt Erdőtől felfelé Metinekből és bossokból esik.
 Trio z Jaskiń	Barlangi Trió
 Troll Strzelec (mrok)	Troll lövész (sötét)
@@ -6846,8 +7049,10 @@ Twoje buffy: %d	Buffjaid: %d
 Twoje konto jest zablokowane.	A fiókod le van tiltva.
 Twoje konto nie może być użyte.	A fiókod nem használható.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	Helyezésed az utolsó főnöknél: %d (zsákmányszint: %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	A helyed: %d   (Bajnoki szint: %d, tp.: %s)
 Twoje miejsce: %d (wynik: %s)	Helyezésed: %d   (eredmény: %s)
 Twoje obrażenia: %s	Sebzésed: %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	A fájljaid más zipből származnak, mint a szerver jelenlegi módosításai.
 Twoje podarki	Ajándékaid
 Twoje punkty i pozostałe karty zostaną zresetowane.	A pontjaid és a megmaradt kártyáid vissza lesznek állítva.
 Twoje punkty rangi w tym sezonie: %d	Rangpontjaid ebben a szezonban: %d
@@ -6858,6 +7063,8 @@ Tworzenie sklepu	Bolt létrehozása
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	A támadásod gyors, mint a lövedék.|Erősíti: Erő (++), Ügyesség (+), Életerő (+).
 Twój drop	Dobásod
 Twój drop - trzyma go dla ciebie	A te dobásod - megtartja neked
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	A kliensed elavult (kliens %s, a szerver ezt kéri: %s) - indítsd el a Yohara patchert.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	A kliensed túl új ehhez a szerververzióhoz (kliens %s, szerver %s) - frissítsd a szervert (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	A lovad elérte a(z) %(a)d. szintet!
 Twój koń osiągnął najwyższy poziom.	A lovad elérte a legmagasabb szintet.
 Twój koń osiągnął najwyższy, 40 poziom.	A lovad elérte a legmagasabb, 40. szintet.
@@ -6907,6 +7114,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	Cím: %s  -  az előző évad győzt
 Tytuły	Címek
 Tytuły rankingu:	Rangsor címek:
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Ezt a démoni családi ereklyét baljós aura övezi, amitől nemcsak az ellenségek remegnek. Fegyver Fiatal Hősöknek: 15 nappal a megszerzés után eltűnik (felvéve is). Nem fejleszthető, nem módosítható, bónuszok nem adhatók hozzá, szellemkő nem helyezhető bele, nem cserélhető, nem adható el, és nem tehető a raktárba.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	A ládát egy Hóember dobta, és különféle jutalmakat tartalmaz. Nem adható át. Hópehely rendezvény.
 Ubr. Krwaw. Księżyca	Vérhold Ruha
 Ubr. Śmiertelnej Nocy	Halálos Éj Ruha
 Ubranie Morfa	Morf Ruha
@@ -6961,6 +7169,7 @@ Ukończone księgi misji	Teljesített küldetéskönyvek
 Ukończone lochy	Teljesített barlangok
 Ukończone wyprawy	Teljesített expedíciók
 Ukończone: %d / %d	Teljesítve: %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	Buffi elrejtése (saját és másoké; a buffok továbbra is működnek)
 Ukryj aury umiejętności	Képességaurák elrejtése
 Ukryj budynki i obiekty	Épületek és objektumok elrejtése
 Ukryj cudze	Mások elrejtése
@@ -7123,12 +7332,14 @@ Vargulf	Vargulf
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	A csillogó arany ládikában elemi talizmánok, fegyver vagy Zodiákus pántok lehetnek.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	Világunk ősi idejében az emberek halálra hajszolták a vadat. Felhasználja az állóképesség pontokat (sárga sáv). Gyalog 150 pontig növeli a mozgási sebességet, lóháton korlátlanul.
 W dół	Le
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	A játék mappájában nincs dbdata_stamp.txt - máshová lett kicsomagolva a zip?
 W górę	Fel
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	A világoszöld ládikában fegyver, pántok vagy Zodiákus jelvények lehetnek.
 W klatce: %s	A ketrecben: %s
 W magazynie nie ma stosów do połączenia.	A raktárban nincsenek összevonható kötegek.
 W magazynie: %s szt.	A raktárban: %s db
 W pobliżu jest zakryta [5].	A közelben egy lefordított [5] van.
+W przypadku oddania uszkodzonego przedmiotu do analizy Biologa, będziesz mógł oddać następny bez potrzeby odczekania czasu.	Ha sérült tárgyat adsz le a Biológusnak elemzésre, a következőt várakozás nélkül leadhatod.
 W przypadku użycia Burzy Szponów z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Burzy Szponów o 5 sekund.	A Karomvihar használatakor %d%% eséllyel 5 másodperccel lerövidíti a Karomvihar következő újratöltési idejét.
 W przypadku użycia Fali Śmierci z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Fali Śmierci o 5 sekund.	A Halálhullám használatakor %d%% eséllyel 5 másodperccel lerövidíti a Halálhullám következő újratöltési idejét.
 W przypadku użycia Meteoru z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Meteoru o 5 sekund.	A Meteor használatakor %d%% eséllyel 5 másodperccel lerövidíti a Meteor következő újratöltési idejét.
@@ -7142,6 +7353,7 @@ W skrzyni był Bilet Skarbów!	A ládában egy Kincsjegy volt!
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	A ládában értékes jutalom vár rád. Jutalom a horgász-kirakó 10 vagy kevesebb próbálkozásból való kirakásáért. Háromszor nyitható ki.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	A ládában értékes jutalom vár rád. Jutalom a horgász-kirakó 11-24 próbálkozásból való kirakásáért. Kétszer nyitható ki.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	A ládában értékes jutalom vár rád. Jutalom a horgász-kirakó 25 vagy több próbálkozásból való kirakásáért. Egyszer nyitható ki.
+W slocie	Marad
 W sprzedaży są cenne przedmioty (%d), kontynuować?	Értékes tárgyak vannak eladásra (%d), folytatod?
 W stacku jest: %d szt.	A halomban van: %d db
 W stosie: %d szt. za %s	A halomban: %d db, ára %s
@@ -7230,6 +7442,7 @@ Wartość bonusu taka albo wyższa	A bónusz értéke ennyi vagy magasabb
 Wartość sklepu przekracza 2 miliardy Yang.	A bolt értéke meghaladja a 2 milliárd Yangot.
 Warunek: bonus o co najmniej podanej wartości	Feltétel: legalább a megadott értékű bónusz
 Warunki	Feltételek
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Az átváltoztatás feltételei (kazamata, rendezvény térkép, nem megfelelő szörny szint, nincsenek szörnyek a közelben)
 Warunki Użytkowania	Felhasználási feltételek
 WawozPlnW 1106 15997	ÉSzél szurdok 1106 15997
 Waz Kerberos	Kerberos kígyó
@@ -7536,9 +7749,14 @@ Wymagany poziom do zakupu: %d	A vásárláshoz szükséges szint: %d
 Wymagany poziom postaci: 75	Szükséges karakterszint: 75
 Wymagany poziom: %d	Szükséges szint: %d
 Wymiana ksiąg umiejętności	Képességkönyvek cseréje
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Beváltás 1 Hópehely pálcára
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	A beváltás nem lehetséges. Újra beválthatsz ennyi idő múlva:
 Wymiana u: %s	Csere itt: %s
 Wymiana: %s	Csere: %s
 Wymiany	Cserék
+Wymiany możesz dokonać 3x podczas eventu.	A rendezvény ideje alatt 3x válthatod be.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	24 óránként 5x tudsz beváltani. Hátralevő idő az új lehetőségig:
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	24 óránként 5x tudsz beváltani. Hátralevő idő az új lehetőségig: -
 Wymienić %d ksiąg na %d nowych za %s Yang?	Becserélsz %d könyvet %d újra %s Yangért?
 Wyniki odświeżają się co minutę.	Az eredmények percenként frissülnek.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	Az Atlantisz romjaiban lévő Mélységi kagylóból esik. Add át a megfelelő Kagylóoszlopnak.
@@ -7593,11 +7811,13 @@ Wyzeruj	Nullázás
 Wyzwiska	Sértegetés
 Wyłowione ryby	Kifogott halak
 Wyłączone	Kikapcsolva
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Ki - Buffi nem fogja használni ezt az erősítést.
 Wyłączone - decydują tylko warunki poniżej	Kikapcsolva - csak az alábbi feltételek döntenek
 Wyłączono tryb edycji sklepu.	A boltszerkesztő mód kikapcsolva.
 Wyłączony	Kikapcsolva
 Wyślij boty	Botok küldése
 Wzgórze Wukonga	Wukong-domb
+Wziąć udział mogą tylko postaci od poziomu 60.	Csak a legalább 60. szintű karakterek vehetnek részt.
 Wzmacnia losową wolę SungMa.	Megerősít egy véletlenszerű SungMa akaratot.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	Megerősít egy véletlenszerű SungMa-akaratot. Hozzáadáskor esély van dupla bónuszra.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	Erősíti a társ erejét.|Erősíti: Intelligencia (++), karakterszint.
@@ -7607,6 +7827,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	Megerősíti a SungMa akara
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	Megerősíti a SungMa akaratodat (ÉLE) +5-tel 30 percre.
 Wzmacniające	Erősítő
 Wzmocnienie (max. 5)	Erősítés (max. 5)
+Wzmocnienie Echa	Visszhang-erősítés
 Wzmocnienie Obrony +%d%%	Védelemerősítés +%d%%
 Wzmocnienie obrony	Védelem erősítése
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	Erősítsd meg a pengédet hatalmas szellemmel.|Erősíti: Intelligencia (++), karakterszint.
@@ -7662,11 +7883,13 @@ Włóż oba przedmioty.	Helyezd be mindkét tárgyat.
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	Szűrő be / ki (kikapcsolva: mindent felveszel)
 Włącza je właściciel serwera w launcherze.	A szerver tulajdonosa kapcsolja be az indítóban.
 Włącza tryb nocy na większości map.	A legtöbb térképen bekapcsolja az éjszakai módot.
+Włączone - Buffi rzuca to wzmocnienie.	Be - Buffi használja ezt az erősítést.
 Włączono tryb edycji sklepu.	A boltszerkesztő mód bekapcsolva.
 Włączony	Bekapcsolva
 Wściekły Cierń	Dühöngő Tüske
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Dühös, tüskés és kíméletlen. Fegyver Fiatal Hősöknek: 15 nappal a megszerzés után eltűnik (felvéve is). Nem fejleszthető, nem módosítható, bónuszok nem adhatók hozzá, szellemkő nem helyezhető bele, nem cserélhető, nem adható el, és nem tehető a raktárba.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	X/Y globális méterben. Ctrl + kattintás a térképen = teleport.
+YOHARA+ i misje	YOHARA+ és küldetések
 Ya-Sang-Gab	Ya-Sang-Gab
 Yang na zabójstwo	Yang gyilkosságonként
 Yang z potworów +%d%%	Yang a szörnyektől +%d%%
@@ -7712,6 +7935,7 @@ Z jaja: %s	Tojásból: %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	Minden helyről ajánlatonként egy dolgot vásárolhatsz.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	Illő jelmezzel: +800 HP, +15 támadóérték
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	Illő frizurával: +800 HP, +15 támadóérték
+Z poziomem Czempiona: +50%, +10%, +5%	Bajnok szinttel: +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	%d%% eséllyel visszaállítja a képességeid várakozási idejét
 Z łukiem	Íjjal
 Z. Eliksir Mocy Płn. W.	Arany Északi Szél Erő Elixír
@@ -7831,6 +8055,7 @@ Zamarznięty Wódz Wojenny	Fagyott hadúr
 Zamarznięty Zwiadowca	Fagyott felderítő
 Zamarznięty Łowca	Fagyott vadász
 Zamek Przeznaczenia	Végzet kastélya
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Zárd be a játékot, és indítsd a MT2009-Yohara-Patcher.exe-vel - magától letölti a fájlokat.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	Zárd be a cserét vagy a bolt felállító ablakot, mielőtt egyesítesz vagy rendezel.
 Zamknij liste	Lista bezárása
 Zamknij najpierw handel, sklep i magazyn.	Előbb zárd be a kereskedést, a boltot és a raktárat.
@@ -7890,6 +8115,7 @@ Zawiera losowy przedmiot.	Egy véletlenszerű tárgyat tartalmaz.
 Zawiera losowy przedmiot. Może zawierać księgę do nauki 9. umiejętności.	Egy véletlenszerű tárgyat tartalmaz. Tartalmazhat könyvet a 9. képesség megtanulásához.
 Zawiera losowy rzadki przedmiot. Nagroda za pokonanie Bossa Świata.	Véletlenszerű ritka tárgyat tartalmaz. Jutalom a Világboss legyőzéséért.
 Zawiera losową księgę umiejętności konia.	Egy véletlenszerű ló készségkönyvet tartalmaz.
+Zawiera losową księgę umiejętności peta.	Egy véletlenszerű pet készségkönyvet tartalmaz.
 Zawiera misję w Wąwozie Północnego Wiatru, za którą otrzymasz nagrodę, jeśli ją pomyślnie ukończysz. Od poziomu: 120.	Küldetést tartalmaz az Északi szél szurdokában, amelyért jutalmat kapsz, ha sikeresen teljesíted. Szinttől: 120.
 Zawiera nagrody dla dzielnych wojowników służących w Dolinie Seungryong.	A Seungryong völgyében szolgáló bátor harcosok jutalmait tartalmazza.
 Zawiodłeś.	Kudarcot vallottál.
@@ -7900,6 +8126,8 @@ Zaznacz wszystkie	Összes kijelölése
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	A kijelölt küldetések eltűnnek a listáról, mintha soha nem is léteztek volna.
 Zaznaczone: %d z %d	Kijelölve: %d / %d
 Zaznaczony/Losowy cel	Kijelölt/Véletlenszerű célpont
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	Töltsd fel az Anima-gömbjeidet 30 élettel, hogy hozzáférj a Zodiákus templomhoz.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	Töltsd fel az Anima-gömbjeidet 30 élettel, hogy hozzáférj a Zodiákus templomhoz. A tárgy kereskedhető.
 Założone części zestawu: %d/%d	Felvett készletdarabok: %d/%d
 Założone części zestawu: %d/2	Felvett készletdarabok: %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	Te vetted fel - a társ nem veszi le
@@ -7913,6 +8141,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	Gyűjts jelvényeket, hogy ládákra vagy fejlesztő anyagra cseréld őket.
 Zbieranie dla Biologa zamiast bicia poziomow.	Gyűjtés a Biológusnak szintlépés helyett.
 Zbierz %(n)s ziół	Gyűjts %(n)s gyógynövényt
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Gyűjts 12 Hógolyót és 12 Hóember kart, és váltsd be őket egy Hópehely pálcára.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
 Zbierz yang	Gyűjts Yangot
 Zbierz zioła	Gyűjts gyógynövényeket
 Zbir Piekielnej Wieży	Pokoli torony martaléka
@@ -7978,6 +8208,8 @@ Zespawnowano bossow: %s/%s.	Megidézett bossok: %s/%s.
 Zestaw %d	%d. szett
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	24 Okey kártyából álló készlet. Kattints jobb gombbal a hozzáadáshoz - egy Okey játék 1 kártyakészletbe és 30 000 Yangba kerül.
 Zestaw Opieki nad Koniem	Lóápolási készlet
+Zestaw Płatków Śniegu (Kometa i Bambi)	Hópehely szett (Üstökös és Bambi)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Hópehely szett (Üstökös és Bambi);Tapasztalat +50%, erős a Metinek ellen +3%
 Zestaw kostiumów	Jelmezszett
 Zestaw kostiumów:	Jelmezszett:
 Zestaw:	Szett: 
@@ -8010,6 +8242,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	Céhföldek: frissíti az
 Ziemie neutralne	Semleges földek
 Ziemiopust 3069 10174	Földpuszta 3069 10174
 Ziemne Pnącze	Földi Kúszónövény
+Zimowe Czary	Téli varázslat
+Zimowe Czary (cząstki czaru):	Téli varázslat (a varázslat részei):
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
 Zioła	Gyógynövények
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Sung Mahi ereje által átalakított fű. Az északi szél elixírek elkészítéséhez szükséges. Az elixíreket Huahn-So füvesember készíti (Bokjung, Bakra, Jayang).
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Sung Mahi ereje által átalakított fű. A föld elixírek elkészítéséhez szükséges. Az elixíreket Huahn-So füvesember készíti (Bokjung, Bakra, Jayang).
@@ -8049,6 +8299,7 @@ Zmien poziom konia	Ló szintjének módosítása
 Zmien range	Rang módosítása
 Zmien skille	Képességek módosítása
 Zmienia bonusy mitycznego Smoczego Kamienia w oknie Smoczej Alchemii (zakładka zmiany bonusów).	Megváltoztatja a mitikus Sárkánykő bónuszait a Sárkányalkímia ablakban (bónuszváltás fül).
+Zmienia imię aktywnego peta (dodatkowo 100.000 yang).	Megváltoztatja az aktív pet nevét (további 100.000 yang).
 Zmienia imię zwierzaka domowego (100.000 Yang).	Megváltoztatja a kedvenc nevét (100.000 Yang).
 Zmienia z niewielkim prawdopodobieństwem 6. i 7. bonus. Przeciągnij na przedmiot: ma 12% szansy na zmianę 6. i 7. bonusu, pierwsze 5 bonusów pozostaje bez zmian. Przy niepowodzeniu przedmiot się zużywa, a bonusy zostają takie jak były.	Kis valószínűséggel megváltoztatja a 6. és 7. bónuszt. Húzd egy tárgyra: 12% esélye van a 6. és 7. bónusz megváltoztatására, az első 5 bónusz változatlan marad. Kudarc esetén a tárgy elhasználódik, a bónuszok pedig olyanok maradnak, mint voltak.
 Zmienic ceny wszystkich przedmiotow na: %s?	Módosítod az összes tárgy árát erre: %s?
@@ -8149,6 +8400,7 @@ Zrzutka yang	Yang-gyűjtés
 Zrób miejsce w ekwipunku.	Csinálj helyet a leltáradban.
 Zręczność	Ügyesség
 Zsiadam po buffy	Leszállok buffokért
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Leszálláskor a hátas pecsétje a leltárba kerül
 Zsiądź z konia, aby go rozwijać.	Szállj le a lóról a tanításhoz.
 Zung-Seon	Zung-Seon
 Zupa Grzybowa	Gombaleves
@@ -8181,6 +8433,7 @@ Zwiększa Obronę	Növeli a Védelmet
 Zwiększa Obronę i pomaga wygrać.|Wzmacnia: Witalność (++), Siła (+).	Növeli a Védelmet és segít nyerni.|Erősíti: Életerő (++), Erő (+).
 Zwiększa Szybkośc Ruchu	Növeli a mozgási sebességet
 Zwiększa Szybkość Ruchu o 30 na 30 minut. Efekt utrzymuje się po śmierci.	30 percre 30-cal megnöveli a Mozgási sebességet. A hatás a halál után is megmarad.
+Zwiększa Twoją Szybkość Ataku o 10% na okres 30 minut. Niezdatna do handlu.	Megnöveli a Támadósebességedet 10%-kal 30 percre. Nem kereskedhető.
 Zwiększa efektywność mikstur regeneracyjnych.	Növeli a regeneráló italok hatékonyságát.
 Zwiększa ilość Punktów Energii o 20% przez 30 min.	30 percre 20%-kal megnöveli az Energiapontjaid számát.
 Zwiększa ilość Punktów Życia o 20% na okres 30 minut.	30 percre 20%-kal megnöveli az Életpontjaid számát.
@@ -8316,6 +8569,7 @@ Zwykły sklep	Sima bolt
 Zwykły sklep | %s	Sima bolt | %s
 Zwój Błyskawicy	Villám Tekercs
 Zwój Imienia Buffi	Buffi Névtekercs
+Zwój Imienia Peta	Pet névtekercs
 Zwój Inkarnacji	Megtestesülés Tekercs
 Zwój Klątwy	Átok Tekercs
 Zwój Lodu	Jég Tekercs
@@ -8383,7 +8637,11 @@ Złów ryby	Fogj halat
 [NIE]	[NEM]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[Kliensfájlok] Vagy indítsd a játékot az MT2009-Patcher.exe-vel - magától letölti őket a szerver paneljéről.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[Kliensfájlok] Elavult kliensfájljaid vannak - az új tárgyak nem biztos, hogy működnek, a leírások pedig eltérhetnek.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Kliensfájlok] A pack\\dbdata fájlok nem a zipből valók - futó játék mellett lett kicsomagolva?
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[Kliensfájlok] Töltsd le az aktuális kliensfájlokat a panelen: Adatbázis-szerkesztő -> Alkalmaz -> Aktuális kliensfájlok letöltése (zip), és csomagold ki őket a játék mappájába.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Kliensfájlok] A fájljaid más zipből származnak, mint a szerver jelenlegi módosításai.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Kliensfájlok] A játék mappájában nincs dbdata_stamp.txt - máshová lett kicsomagolva a zip?
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Kliensfájlok] Zárd be a játékot, és indítsd a MT2009-Yohara-Patcher.exe-vel, vagy csomagold ki a panel zipjét (bezárt játék mellett) közvetlenül a metin2client.exe mappájába.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[Kincskeresés] Új fordulót értél el!
 [Sklep]	[Bolt]
 [TAK]	[IGEN]
@@ -8398,8 +8656,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Közvetlenül támadod az ellenséget.|Erősíti: Erő (++), Ügyesség (+), Életerő (+).
 autotarget: no Kolejny cel row in the game options	autotarget: nincs Következő cél sor a játékbeállításokban
 bez bonusu	bónusz nélkül
+bez limitu czasu	időkorlát nélkül
 bije wszystko w pobliżu	mindent megüt a közelben
 bonusów 1-5 spoza warunków	a feltételeken kívüli 1-5. bónuszok
+brak	hiányzik
 brak bonusu	nincs bónusz
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8431,6 +8691,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	ennyi óránként
 czas trwania wraca do 100%, bonusy i umiejętności	az időtartam visszaáll 100 százalékra, a bónuszok és a képességek
+czeka w miejscu	egy helyben vár
 czekamy na kolejnego bossa	várjuk a következő főnököt
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	legfeljebb 4 bónuszt ad - mindegyik magától bekapcsol harcban, esélyre
 dni	nap
@@ -8459,6 +8720,7 @@ i zmień na GPU TNL.	és válts GPU TNL-re.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	szükséges sebzést okozod. A térkép elhagyása vagy a kijelentkezés
 informacje o niej oraz przedmioty,	a róla szóló információkat, valamint azokat a tárgyakat,
 inna mapa	másik térkép
+jest	megvan
 jeśli wyprawa jest dostępna.	ha az expedíció elérhető.
 kodu Captcha. Proszę o jego poprawne	Captcha kód beírásával. Kérlek, add meg
 księga Twojej klasy i drogi. Stos liczy się cały.	könyv a te kasztodhoz és utadhoz. A teljes köteg számít.
@@ -8528,6 +8790,7 @@ rodzaj bez filtra	típus szűrő nélkül
 rodzaj wyłączony	típus kikapcsolva
 rozbijają kamień i wchodzą do wieży.	összetörik a követ és belépnek a toronyba.
 rozdanie kończy się bez punktów.	a kör pontok nélkül ér véget.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	csomagold ki bezárt játék mellett közvetlenül a metin2client.exe mappájába (fájlok cseréje).
 ryby i zapasowe narzędzia.	a halakat és a tartalék szerszámokat.
 ręcznie	kézzel
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	a szerver nem válaszol (hiányzik az autohunttest javítás) - nem indult el.
@@ -8582,6 +8845,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	leállt - elindult a normál Auto Vadászat.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	páncélok és jelmezek egymással, fegyverkinézet az ilyen típusú fegyverrel.
 zeruje Twoje obrażenia.	nullázza a sebzésed.
+zmiany nie zostały spełnione.	nem teljesültek.
 zmieniła się cena albo ilość	az ár vagy a mennyiség megváltozott
 zostają, a zwierzak zachowuje 80% swojego wieku.	megmaradnak, a kisállat pedig megtartja életkorának 80%-át.
 zostanie zresetowany.	nullázódik.
@@ -8654,6 +8918,8 @@ zwykłe Auto Łowy zatrzymane.	a normál Auto Vadászat leállt.
 Łowca Snów	Álomfogó
 Łowienie i kopanie	Horgászat és bányászat
 Łowienie ryb	Horgászat
+Łucznicy	Íjászok
+Łucznicy: najpierw moby bijące z daleka	Íjászok: előbb a távolsági szörnyek
 Łucznik	Íjász
 Łucznik Gong	Gong íjász
 Łucznik P. Wieży	Pokoli torony íjásza
@@ -8704,6 +8970,9 @@ zwykłe Auto Łowy zatrzymane.	a normál Auto Vadászat leállt.
 Śnieżna Czapa Leoparda+	Havas leopárd sapka+
 Śnieżna Czapa Zajęcza	Havas nyuszi sapka
 Śnieżna Czapa Zajęcza+	Havas nyuszi sapka+
+Śnieżna Czar. Różdżka	Hópehely pálca
+Śnieżna Kometa	Hópehely Üstökös
+Śnieżna kula	Hógolyó
 Śnieżny Bambi	Havas Bambi
 Śnieżny Kwiat	Hóvirág\r\n
 Śnieżny Leonidas	Havas Leonidas
@@ -8749,6 +9018,7 @@ zwykłe Auto Łowy zatrzymane.	a normál Auto Vadászat leállt.
 Święty Efekt Zestawu	Szent szetthatás
 Święty Kowal Zestawu	Szent szettkovács
 Święty Miecz Bogów+	Az istenek szent kardja+
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	A fővárosokban a Télapó adja a Hópehely varázslatot (a 60. szinttől). A varázslattal a szörnyek Hógolyókat és Hóember karokat dobnak - váltsd be őket egy Hópehely pálcára, amely Hóemberré változtatja a szörnyeket. A legyőzött Hóember egy Hópehely dobozt hagy hátra.
 Święty Odłamek	Szent Erőszilánk
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	Szent virág a Sárkányisten kertjéből. Felszerelés fejlesztésére szolgál.
 Śś	Śś
@@ -8793,138 +9063,3 @@ zwykłe Auto Łowy zatrzymane.	a normál Auto Vadászat leállt.
 Żądza Krwi +%.0f	Vérszomj +%.0f
 Żż	Żż
 żadne	nincs
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Tapasztalatot a céhnek csak a 119. szintig bezárólag adományozhatsz (a 120. szinttől nem).
-Najemnicy	Zsoldosok
-Koloseum	Colosseum
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	Buffi elrejtése (saját és másoké; a buffok továbbra is működnek)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	A kliensed elavult (kliens %s, a szerver ezt kéri: %s) - indítsd el a Yohara patchert.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	A kliensed túl új ehhez a szerververzióhoz (kliens %s, szerver %s) - frissítsd a szervert (launcher/VPS).
-Poz. / CL	Szint / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	A helyed: %d   (Bajnoki szint: %d, tp.: %s)
-Łucznicy	Íjászok
-Łucznicy: najpierw moby bijące z daleka	Íjászok: előbb a távolsági szörnyek
-Echo Siły	Az erő visszhangja
-Echo Umiejętności	A képesség visszhangja
-Wzmocnienie Echa	Visszhang-erősítés
-Przebudzenie Echa	Visszhang-ébresztés
-Echa Mocy	Az Erő visszhangjai
-Czas gry	Játékidő
-Włączone - Buffi rzuca to wzmocnienie.	Be - Buffi használja ezt az erősítést.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Ki - Buffi nem fogja használni ezt az erősítést.
-Kliknij, aby włączyć lub wyłączyć.	Kattints a be- vagy kikapcsoláshoz.
-YOHARA+ i misje	YOHARA+ és küldetések
-Do EQ	Leltárba
-W slocie	Marad
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Leszálláskor a hátas pecsétje a leltárba kerül
-Księga Lidera+	Vezér könyve+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Amíg a csapat vezetője viseli ezt a könyvet, a csapat 100%-kal több tapasztalati pontot kap. (Nem átadható!)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); hu machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	Hópehely rendezvény
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Beváltás 1 Hópehely pálcára
-Wymiany możesz dokonać 3x podczas eventu.	A rendezvény ideje alatt 3x válthatod be.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	24 óránként 5x tudsz beváltani. Hátralevő idő az új lehetőségig:
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	24 óránként 5x tudsz beváltani. Hátralevő idő az új lehetőségig: -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Gyűjts 12 Hógolyót és 12 Hóember kart, és váltsd be őket egy Hópehely pálcára.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	15 Hópehely pálcáért szerezhető meg.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Hógolyókat szörnyek legyőzésével szerezhetsz, ha közben a Hópehely varázslat aktív.
-Śnieżna kula	Hógolyó
-Gałązka bałwana	Hóember kar
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Hóember karokat szörnyek legyőzésével szerezhetsz, ha közben a Hópehely varázslat aktív.
-Otrzymujesz 1 śnieżkę.	Szereztél 1 Hógolyót.
-Otrzymujesz 1 gałązkę bałwana.	Szereztél 1 Hóember kart.
-Spróbuj ponownie za %d min.	Kérjük, próbáld újra %d perc múlva.
-Event Płatków Śniegu dobiegł końca.	A Hópehely rendezvény véget ért.
-Rozpoczął się Event Płatków Śniegu.	A Hópehely rendezvény elkezdődött!
-Nie możesz już tego zrobić, ponieważ event skończył się.	A rendezvénynek vége. Ezt már nem tudod megtenni.
-Nie możesz już tego wymienić.	Ezt már nem tudod beváltani.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Még szükséged van 15 Hópehely pálcára.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	A beváltás nem lehetséges. Újra beválthatsz ennyi idő múlva:
-Masz za mało śnieżek lub gałązek bałwana.	Nincs nálad elég Hógolyó vagy Hóember kar.
-Wziąć udział mogą tylko postaci od poziomu 60.	Csak a legalább 60. szintű karakterek vehetnek részt.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Hópehely rendezvény: Megkapod a Hópehely varázslatot
-Nie możesz posiadać jeszcze większej liczby śnieżek.	Nem lehet nálad több Hógolyó.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Nem lehet nálad több Hóember kar.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Az átváltoztatás feltételei (kazamata, rendezvény térkép, nem megfelelő szörny szint, nincsenek szörnyek a közelben)
-zmiany nie zostały spełnione.	nem teljesültek.
-Czar Płatków Śniegu	Hópehely varázslat
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Hógolyókat és Hóember karokat a legyőzött szörnyektől szerezhetsz.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Hópehely rendezvény: a rendezvény ablaka egy kliensfrissítéssel érkezik. A beváltásokat a fővárosban, a Télapónál intézheted.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Megkapod a Hópehely pálcát.
-Otrzymujesz Śnieżnego Bambi.	Megkapod a Hópehely Bambit.
-Otrzymujesz Śnieżną Kometę.	Megkapod a Hópehely Üstököst.
-bez limitu czasu	időkorlát nélkül
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Hópehely varázslat;Hógolyókat és Hóember karokat a legyőzött szörnyektől szerezhetsz.;Tapasztalat +30%, tárgyesési esély +5%, erős a szörnyek ellen +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	A fővárosokban a Télapó adja a Hópehely varázslatot (a 60. szinttől). A varázslattal a szörnyek Hógolyókat és Hóember karokat dobnak - váltsd be őket egy Hópehely pálcára, amely Hóemberré változtatja a szörnyeket. A legyőzött Hóember egy Hópehely dobozt hagy hátra.
-Śnieżna Czar. Różdżka	Hópehely pálca
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Használatával a közeli, szintednek megfelelő szörnyeket Hóemberré változtatod (legfeljebb 8 szörnyet). Főszörnyek és Metinkövek nem változtathatók át, és kazamatákban a pálca nem működik. Újratöltés: 30 perc. Figyelem! A pálca a használatakor elhasználódik, akkor is, ha nem volt átváltoztatható szörny a közelben! Hópehely rendezvény.
-Skrzynia Płatków Śniegu	Hópehely doboz
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	A ládát egy Hóember dobta, és különféle jutalmakat tartalmaz. Nem adható át. Hópehely rendezvény.
-Śnieżna Kometa	Hópehely Üstökös
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; hu machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	2. szint
-Stopień 3.	3. szint
-Stopień 4.	4. szint
-Kamień Metin	Metinkő
-Zimowe Czary	Téli varázslat
-Zimowe Czary (cząstki czaru):	Téli varázslat (a varázslat részei):
-jest	megvan
-brak	hiányzik
-Otrzymano	Megszerezve
-Nie otrzymano	Nincs megszerezve
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Hópehely varázslat;Hógolyókat és Hóember karokat a legyőzött szörnyektől szerezhetsz.;Tapasztalat +30%, tárgyesési esély +5%, erős a szörnyek ellen +3%;Bajnok szinttel: +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Tapasztalat +30%, tárgyesési esély +5%, erős a szörnyek ellen +3%
-Z poziomem Czempiona: +50%, +10%, +5%	Bajnok szinttel: +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Hópehely szett (Üstökös és Bambi);Tapasztalat +50%, erős a Metinek ellen +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	Hópehely szett (Üstökös és Bambi)
-Doświadczenie +50%, silny przeciwko Metinom +3%	Tapasztalat +50%, erős a Metinek ellen +3%
-Stopień 2.: Otrzymano	2. szint: Megszerezve
-Stopień 2.: Nie otrzymano	2. szint: Nincs megszerezve
-Stopień 3.: Otrzymano	3. szint: Megszerezve
-Stopień 3.: Nie otrzymano	3. szint: Nincs megszerezve
-Stopień 4.: Otrzymano	4. szint: Megszerezve
-Stopień 4.: Nie otrzymano	4. szint: Nincs megszerezve
-Kamień Metin: Otrzymano	Metinkő: Megszerezve
-Kamień Metin: Nie otrzymano	Metinkő: Nincs megszerezve
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2. szint hiányzik, 3. szint hiányzik, 4. szint hiányzik, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	2. szint megvan, 3. szint hiányzik, 4. szint hiányzik, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2. szint hiányzik, 3. szint megvan, 4. szint hiányzik, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	2. szint megvan, 3. szint megvan, 4. szint hiányzik, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2. szint hiányzik, 3. szint hiányzik, 4. szint megvan, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	2. szint megvan, 3. szint hiányzik, 4. szint megvan, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2. szint hiányzik, 3. szint megvan, 4. szint megvan, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Nincs megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	2. szint megvan, 3. szint megvan, 4. szint megvan, Metinkő hiányzik
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2. szint hiányzik, 3. szint hiányzik, 4. szint hiányzik, Metinkő megvan
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	2. szint megvan, 3. szint hiányzik, 4. szint hiányzik, Metinkő megvan
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2. szint hiányzik, 3. szint megvan, 4. szint hiányzik, Metinkő megvan
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Nincs megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	2. szint megvan, 3. szint megvan, 4. szint hiányzik, Metinkő megvan
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2. szint hiányzik, 3. szint hiányzik, 4. szint megvan, Metinkő megvan
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Nincs megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	2. szint megvan, 3. szint hiányzik, 4. szint megvan, Metinkő megvan
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Nincs megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2. szint hiányzik, 3. szint megvan, 4. szint megvan, Metinkő megvan
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Téli varázslat;2. szint: Megszerezve;3. szint: Megszerezve;4. szint: Megszerezve;Metinkő: Megszerezve;Gyűjtsd össze mind a négyet, és megkapod a Hópehely varázslatot.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	2. szint megvan, 3. szint megvan, 4. szint megvan, Metinkő megvan
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	A játék mappájában nincs dbdata_stamp.txt - máshová lett kicsomagolva a zip?
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	A pack\\dbdata fájlok nem a zipből valók - futó játék mellett lett kicsomagolva?
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	A fájljaid más zipből származnak, mint a szerver jelenlegi módosításai.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Zárd be a játékot, és indítsd a MT2009-Yohara-Patcher.exe-vel - magától letölti a fájlokat.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Vagy a panelen: Adatbázis-szerkesztő -> Alkalmaz -> Aktuális kliensfájlok letöltése (zip),
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	csomagold ki bezárt játék mellett közvetlenül a metin2client.exe mappájába (fájlok cseréje).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Kliensfájlok] Zárd be a játékot, és indítsd a MT2009-Yohara-Patcher.exe-vel, vagy csomagold ki a panel zipjét (bezárt játék mellett) közvetlenül a metin2client.exe mappájába.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Kliensfájlok] A játék mappájában nincs dbdata_stamp.txt - máshová lett kicsomagolva a zip?
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Kliensfájlok] A pack\\dbdata fájlok nem a zipből valók - futó játék mellett lett kicsomagolva?
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Kliensfájlok] A fájljaid más zipből származnak, mint a szerver jelenlegi módosításai.

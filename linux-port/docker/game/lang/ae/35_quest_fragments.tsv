@@ -29,9 +29,11 @@
  Kamyków i 	 أحجار كريمة و 
  Kamyków, 	 أحجار كريمة، 
  Kamyków, Kamienia Duszy (+0 do +3)	 أحجار كريمة، حجر روح (+0 إلى +3)
+ kk Yang	 مليون يانغ
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 يحمل مفتاح أتلانتس. سلّموه إلى عمود الأصداف الصحيح!
  Metiny Drzewnych Stworzeń (PB).	 ماتين مخلوقات الأشجار (ا.ح).
  Metinów Drzewnych Stworzeń (SZC).	 ماتين مخلوقات الأشجار (ف.ز).
+ min)	 دقيقة)
  min. Po czasie grupa wróci do Zaklętego Lasu.	 دقيقة. بعد انتهاء الوقت تعود المجموعة إلى الغابة المسحورة.
  min. Po czasie grupa wróci na Płaskowyż Iluzji.	 دقيقة. بعد انتهاء الوقت تعود المجموعة إلى هضبة الوهم.
  min. Zapamiętajcie żywioły pierwszych czterech grup.	 دقيقة. تذكروا عناصر المجموعات الأربع الأولى.
@@ -45,6 +47,7 @@
  PD.	 خبرة.
  potworów głębin.	 وحوش الأعماق.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 يُبعث من جديد - بيران-سيتاو منيع مرة أخرى!
+ poziom konia.	 للحصان.
  Ros En-Tai (PB).	 ندى الإنتاي (ا.ح).
  Ros En-Tai (SZC).	 ندى الإنتاي (ف.ز).
  s wracacie do Upiornego Strażnika po nagrodę.	 ث تعودون إلى الحارس الشبح لتنالوا المكافأة.
@@ -76,11 +79,14 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 محاربي الإنتاي (ا.ح) وعُد إليّ.
  Wojowników En-Tai (SZC) i wróć do mnie.	 محاربي الإنتاي (ف.ز) وعُد إليّ.
  wypraw dziennie (dziś: 	 رحلات يومياً (اليوم: 
+ wyszkolił(a) Czarnego Rumaka!	 قام(ت) بتدريب الحصان الأسود!
  Yang - nie masz tyle przy sobie.	 يانغ - ليس معك هذا المبلغ.
  Yang - za mało przy sobie:	 يانغ - معك أقل من المطلوب:
  Yang oraz	 يانغ و
  Yang oszlifuję 	 يانغ سأصقل 
  Yang za bilet.	 يانغ ثمن التذكرة.
+ Yang).	 يانغ).
+ Yang.	 يانغ.
  Yang. Dzisiejsza wyprawa 	 يانغ. رحلة اليوم 
  Yang. Najwyżej 	 يانغ. على الأكثر 
  Zamarznięte Klucze.	 المفاتيح المتجمدة.
@@ -95,7 +101,10 @@
  śmiałków - ma 	 مغامرين - لديه 
 ! Pokonaj ich, by zdobyć piętro.	! اهزمهم لتنال الطابق.
 ! Schody prowadzą na następne piętro.	! الدرج يقود إلى الطابق التالي.
+% p. Bossom, +	% ضد الزعماء، +
+% p. Metinom.	% ضد أحجار ماتين.
 % PŻ). Antidotum SungMa ją zdejmuje.	% نقاط حياة). ترياق سونغ ماهي يزيله.
+% Silny p. Potworom, +	% قوي ضد الوحوش، +
 % więcej życia.	% حياة إضافية.
 %. Kontynuować?	%. هل تريد المتابعة؟
 %. Możesz też przeciągnąć Kamyki na mnie.	%. يمكنك أيضاً سحب الأحجار الكريمة إليّ.
@@ -114,6 +123,7 @@
 . Bez czekania między wyprawami.	. دون انتظار بين الرحلات.
 . Broń zniknie za 15 dni (także założona).	. السلاح سيختفي بعد 15 يوماً (حتى وهو مرتدى).
 . Doświadczenie z tamtych	. الخبرة من تلك
+. Limit 	. الحد الأقصى 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	. تعذر حفظ الطابق الآن - ستحصل عليه عند إكمال هذا الطابق في المرة القادمة.
 . piętro ukończone w 	. تم إكمال الطابق في 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	. طابق هذا الموسم ينتظر في مخزن متجر العناصر.
@@ -155,6 +165,7 @@ Biblioteka Wiedzy: Pozostało 	مكتبة المعرفة: المتبقي
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	مكتبة المعرفة: هذه المرة بدون صندوق (توزيع الغنائم: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	مكتبة المعرفة: أهداف المرحلة المفقودة تظهر مرة أخرى (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	تم استهلاك تذكرة أتلانتس. رحلة اليوم 
+Bonus konia: +	علاوة الحصان: +
 Bron 65 > 80: 2x 	سلاح 65 > 80: 2x 
 Bron 80 > 87: 3x 	سلاح 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	سلاح 87 > كيانيت: 3x 
@@ -184,6 +195,8 @@ Hełm Dragona (obrona): 5x 	خوذة دراجون (دفاع): 5x
 Hełm Smoków (atak): 5x 	خوذة التنانين (هجوم): 5x 
 ich: 	منها: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	أنت ضعيف جداً. عُد عندما تبلغ المستوى 
+Juki: potrzeba 	جوكي: مطلوب 
+Juki: potrzebny 	جوكي: مطلوب المستوى 
 Kamienie smoka: 	أحجار التنين: 
 Kamień Duszy 	حجر الروح 
 Katakumby Diabła: Wyjdziesz z lochu za 	سراديب الشيطان: ستخرج من الزنزانة بعد 
@@ -216,6 +229,8 @@ Mój wynik: 	نتيجتي:
 Nadciąga grupa żywiołu 	تقترب مجموعة العنصر 
 Najpierw ukończ 	أكمل أولاً 
 Najwyżej 	على الأكثر 
+Nemere: 	نمير: 
+Nemere: otrzymujesz Skrzynie Nemere: 	نمير: تحصل على صناديق النمير: 
 Nemere: Pieczęć złamana. Pozostało: 	النمير: الختم محطّم. المتبقي: 
 Nemere: Pozostało 	النمير: المتبقي 
 Nemere: Szel pokonany (	النمير: تم هزيمة شيل (
@@ -240,6 +255,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	اهزم
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	اهزموا 60 قرداً، ثم استخدموا ختم التل (
 Pokonane potwory: 	الوحوش المهزومة: 
 Pokonane: 	المهزومون: 
+Pokonani Łucznicy Setaou: 	رماة سيتاو المهزومون: 
 Pokonani: 	المهزومون: 
 Port Nowego Kontynentu jest dostępny od poziomu 	ميناء القارة الجديدة متاح من المستوى 
 Portowy Sklep Gaya - kupiono: 	متجر غايا في الميناء - تم شراء: 
@@ -254,6 +270,8 @@ Pozostało: 	المتبقي:
 Przy Strazniku zostaja: 	تبقى عند الحارس: 
 Pył Wężowy: +1 minuta. Zostało 	غبار الأفعى: +1 دقيقة. المتبقي 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	هضبة الوهم تستقبل المحاربين من المستوى 
+Razador: 	رازادور: 
+Razador: otrzymujesz Skrzynie Razadora: 	رازادور: تحصل على صناديق رازادور: 
 Razador: Pozostało 	رازادور: المتبقي 
 Razador: Stela zgaszona. Pozostało: 	رازادور: انطفأ اللوح. المتبقي: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	رازادور: أهداف المرحلة المفقودة تظهر مرة أخرى (
@@ -340,7 +358,10 @@ Wzgórze Wukonga: Pozostało: 	تل ووكونغ: المتبقي:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	تل ووكونغ: هذه المرة بدون صندوق (توزيع الغنائم: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	تل ووكونغ: أهداف المرحلة المفقودة تظهر مرة أخرى (
 x Materiały Rzemieślnicze 	x مواد حرفية 
+x Materiały Rzemieślnicze.	x مواد حرفية.
 x Medal Konny	x وسام الحصان
+x Medal Konny i 	x ميدالية الحصان و 
+Yang: 	يانغ: 
 Z tej zbroi zrobie: 	من هذا الدرع سأصنع: 
 Z łusek i rogów Balathora zrobię 	من حراشف بالاتور وقرونه سأصنع 
 Za 	مقابل 
@@ -367,6 +388,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	الماتين المدمّرة: 
 Zniszczone: 	المدمَّر: 
 Złota Księga Konia: 	كتاب الحصان الذهبي: 
+Łucznicy Setaou: 	رماة سيتاو: 
 Śmiertelny Chłód Alastora skuwa ziemię (	برد آلاستور القاتل يجمّد الأرض (
 Świetnie! Oto twoja pasza: 	رائع! هذا علفك: 
 Świątynia Węży: walka się zaczęła! Czas: 	معبد الأفاعي: بدأت المعركة! الوقت: 

@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (Pacote de 25)
 %s (obecnie %s/%s):	%s (atualmente %s/%s):
 %s (poz. %d)	%s (nível %d)
 %s - %s. LPM: tak / nie%s	%s - %s. BER: sim / não%s
+%s - bonusy działają dalej.	%s - os bônus continuam ativos.
 %s - odwołana.	%s - dispensada.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - nível %d (clica: janela do animal)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - nível %d, campeão %d (clica: janela do animal)
@@ -391,6 +392,7 @@ Aktywne Umiejętności	Habilidades Ativas
 Aktywne boty	Bots ativos
 Aktywne boty: %s	Bots ativos: %s
 Aktywne boty: -	Bots ativos: -
+Aktywny pet zapomina wszystkie umiejętności (miejsca zostają otwarte).	O pet ativo esquece todas as habilidades (os slots continuam abertos).
 Aktywowane tylko wtedy, gdy zostaniesz trafiony	Ativado apenas quando fores atingido
 Aktywuje Smoczy Gniew	Ativa a Fúria do Dragão
 Aktywuje na krótki czas „Bezszelestny chód”.	Ativa por breves instantes o "Andar Silencioso".
@@ -410,6 +412,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	Ativa-se quando fores atacado
 Alastor	Alastor
 Albo inne	Ou outros
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	Ou inicia o jogo através do MT2009-Patcher.exe - ele descarrega-os sozinho.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ou no painel: Editor da base de dados -> Aplicar -> Descarregar ficheiros atuais do cliente (zip),
 Alchemia	Alquimia
 Alchemia antyczna	Alquimia antiga
 Alchemia jest wyłączona na tym serwerze.	A Alquimia está desativada neste servidor.
@@ -677,6 +680,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	Bilhete para uma rotação da Roda da Fortuna (F12). Compra-se na ItemShop com Moedas do Dragão.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	Este bilhete permite aceder a um novo nível na Masmorra das Aranhas, bem como na Fortaleza do Dragão Vermelho. Basta mostrá-lo ao guarda adequado. Este item não é negociável.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	Este bilhete permite aceder a um novo nível na Masmorra das Aranhas.
+Bilety: %d | Koszt obrotu: %d x %s	Bilhetes: %d   |   Custo do giro: %d x %s
 Biolog	Biólogo
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	O Biólogo dá bónus permanentes e um passo eliminado não pode ser desfeito.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	O Biólogo não precisa de tempo para analisar uma amostra de má qualidade.
@@ -812,6 +816,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	Sem espaço 
 Brak miejsca w EQ.	Sem espaço no EQ.
 Brak miejsca w ekwipunku.	Sem espaço no inventário.
 Brak misji. Zleć zbieranie poniżej.	Sem missão. Encomenda uma recolha abaixo.
+Brak nagród.	Sem recompensas.
 Brak odpowiedzi serwera	Sem resposta do servidor
 Brak odpowiedzi serwera - otworz karte ponownie.	Sem resposta do servidor - abre o separador novamente.
 Brak odpowiedzi serwera, sprobuj ponownie.	Sem resposta do servidor, tenta novamente.
@@ -944,6 +949,7 @@ Chegal, Goliat Cienia	Chegal, Golias da Sombra
 Chodząca Legenda	Lenda Ambulante
 Chrobry Moa (pieczęć)	Moa Corajoso (selo)
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	Protege da água, da pressão e da escuridão das profundezas. Dá entrada a uma pessoa nas Ruínas de Atlântida (nível 75+). Pode ser comprada ao Mago de Atlântida no Vale dos Orcs e, por vezes, cai dos comandantes e generais da Gruta dos Exilados.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	Proteja seu corpo com uma armadura sombria.|Reforça: Inteligência (++).
 Chryzantema: szansa na cios krytyczny +%d%%	Crisântemo: probabilidade de golpe crítico +%d%%
 Chung-Hee, Opiekun Hwang	Chung-Hee, Guardião de Hwang
 Chung-Zin	Chung-Zin
@@ -1033,6 +1039,9 @@ Czapka Jokera (m)	Barrete de Bobo da Corte (M)
 Czapka z Pomp. (czerw.)	Gorro de Pompom (verm.)
 Czapka z Pomp.+ (biała)	Gorro de Pompom+ (branco)
 Czapka z Pomp.+ (czerw.)	Gorro de Pompom+ (verm.)
+Czar Płatków Śniegu	Feitiço Floco de Neve
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Feitiço Floco de Neve;Podes recolher Bolas de Neve e Ramos de Homem de Neve dos monstros derrotados.;Experiência +30%, probabilidade de itens +5%, forte contra monstros +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Feitiço Floco de Neve;Podes recolher Bolas de Neve e Ramos de Homem de Neve dos monstros derrotados.;Experiência +30%, probabilidade de itens +5%, forte contra monstros +3%;Com Nível de Campeão: +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	O feitiço deste selo invoca a tua montada, o majestoso Tigre de Bengala (branco).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	O feitiço deste selo invoca a tua montada, o majestoso Tigre de Bengala (vermelho).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	O feitiço deste selo invoca a tua montada, o majestoso Tigre de Bengala (azul).
@@ -1058,6 +1067,7 @@ Czarownik Sch. Płn. W.	Feiticeiro do Abrigo V. Norte
 Czas blokady	Duração do bloqueio
 Czas działania: %.0f s	Duração: %.0f s
 Czas działania: %s s	Duração: %s s
+Czas gry	Tempo de Jogo
 Czas gry (min):	Tempo de jogo (min):
 Czas minal.	O tempo acabou.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	O tempo acabou - os bots estão a pagar o que devem.   Bots a contribuir: %d
@@ -1207,6 +1217,8 @@ Daj mu przedmiot z torby.	Dá-lhe um item da bolsa.
 Daj przedmiot	Dar item
 Daj przedmiot (vnum / ilosc):	Dar item (vnum / quantidade):
 Daj to Yu-Hwan'owi	Dá isto ao Yu-Hwan
+Daje aktywnemu petowi 5% doświadczenia potrzebnego na następny poziom.	Dá ao pet ativo 5% da experiência necessária para o próximo nível.
+Daje aktywnemu petowi 800.000 punktów doświadczenia.	Dá ao pet ativo 800.000 pontos de experiência.
 Daje członkom gildii obok odporność na odrzucenie i powalenie.	Concede aos membros da guild próximos resistência a repulsão e derrube.
 Daje członkom gildii obok odporność na ogłuszenie, kajdany i zamrożenie.	Concede aos membros da guild próximos resistência a atordoamento, grilhões e congelamento.
 Daje członkom gildii obok odporność na omdlenie i spowolnienie.	Concede aos membros da guild próximos resistência a desmaio e lentidão.
@@ -1244,6 +1256,7 @@ Dni	Dias
 Dni (tylko blokada tymczasowa):	Dias (apenas bloqueio temporário):
 Dni:	Dias:
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	Até 5 bónus em simultâneo, cada um com um limite mínimo:
+Do EQ	Ao inv.
 Do G1: Księga Umiejętności - %s (szaman).	Até G1: Livro de Habilidades - %s (xamã).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	Até M1: pontos de habilidade ou livros (sem garantia).
 Do czego	Para quê
@@ -1270,6 +1283,7 @@ Dodaj przedmioty do sklepu.	Adiciona itens à loja.
 Dodaj punkt Sung Ma	Adicionar ponto de Sung Ma
 Dodaj ulepszacz do wymiany.	Adiciona um item de melhoria para trocar.
 Dodaj znajomego	Adicionar amigo
+Dodaje aktywnemu petowi 7 dni energii życiowej (najwyżej 84). Pet bez energii nie może zostać przywołany.	Dá ao pet ativo 7 dias de energia vital (máx. 84). Um pet sem energia não pode ser invocado.
 Dodano ksiąg: %d.	Livros adicionados: %d.
 Dodatkowa szansa na pomyślne wyłowienie ryby.	Probabilidade extra de pescar um peixe com sucesso.
 Dodatkowe	Adicionais
@@ -1347,8 +1361,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	Junta-se ao t
 Dośw.	EXP
 Doświadczenie +%(v)s%% podczas jazdy	Experiência +%(v)s%% ao montar
 Doświadczenie +%d%%	Experiência +%d%%
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Experiência +30%, probabilidade de itens +5%, forte contra monstros +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	Experiência +50%, forte contra Metins +3%
 Doświadczenie Czempiona : %.2f%%	Experiência de Campeão : %.2f%%
 Doświadczenie Czempiona: %s / %s	Experiência de Campeão: %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Só podes doar experiência à guilda até ao nível 119 inclusive (a partir do nível 120 não).
 Doświadczenie łącznie	Experiência total
 Doświadczenie: %d%%	Experiência: %d%%
 Doświadczenie: %d%% (%d / %d)	Experiência: %d%% (%d / %d)
@@ -1414,6 +1431,7 @@ Dwuklik: załóż	Duplo clique: equipar
 Dwuręczne	Duas Mãos
 Dwutlenek Tytanu	Dióxido de Titânio
 Dykta+	Contraplacado+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	Esta abóbora restaura HP ou SP. Se você tocá-la com uma Varinha Mágica, ela se transforma em um Cofre Assustador. Cai de monstros durante o Halloween.
 Dyniowa Maska Zombie	Máscara de Abóbora Zombie
 Dyniowa Maska Zombie+	Máscara de Abóbora Zombie+
 Dystans: nie	À distância: não
@@ -1441,6 +1459,7 @@ Dziki Sluga	Servo Selvagem
 Dziki Sluga Zodiaku	Servo Selvagem do Zodíaco
 Dziki Z. Piech. Zodiaku	Infante Selvagem do Zodíaco
 Dziki Zolnierz Piechoty	Soldado de Infantaria Selvagem
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Usa este item para transformares os monstros nas proximidades e no teu patamar de níveis em Homens de Neve (até 8 monstros). Os Bosses e Pedras Metin não podem ser transformados e a Varinha não funciona em masmorras. Tempo de Carregamento: 30 min. Atenção! A Varinha é consumida quando é usada, mesmo se não existirem monstros nas proximidades que possam ser transformados! Evento Floco de Neve.
 Dzięki tej miksturze w ciągu 3 godz. gry zbierzesz 150% więcej doświadczenia. Niezdatna do handlu.	Com esta poção, em 3 h de jogo ganharás 150% mais experiência. Não negociável.
 Dzięki tej pieczęci możesz przywołać jednorożca.	Com este selo podes invocar o unicórnio.
 Dzięki tej pieczęci możesz przywołać marę senną.	Com este selo podes invocar o pesadelo.
@@ -1494,7 +1513,10 @@ Dźwięk	Som
 Dźwięk Honoru	Som da Honra
 Dźwięki zabójstw (boss, metin, gracz)	Sons de abate (chefe, Metin, jogador)
 Earrings	Brincos
+Echa Mocy	Ecos do Poder
 Echo Grzmotu	Eco do Trovão
+Echo Siły	Eco da Força
+Echo Umiejętności	Eco da Habilidade
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	Editor da base de dados -> Aplicar -> Descarregar ficheiros atuais do cliente (zip)
 Edytowanie sklepu	A editar a loja
 Edytuj	Editar
@@ -1528,6 +1550,10 @@ Elegancka, gładka fryzura. Na stałe zmienia fryzurę Twojej postaci.	Penteado 
 Elektryczna Wieża	Torre Elétrica
 Elfie Łowy	Caça Élfica
 Eliksir Bogów	Elixir dos Deuses
+Eliksir Mocy (L)	Elixir de Poder (G)
+Eliksir Mocy (M)	Elixir de Poder (M)
+Eliksir Mocy (S)	Elixir de Poder (P)
+Eliksir Mocy (XL)	Elixir de Poder (XG)
 Eliksir Mocy Płn. Wiatru	Elixir do Poder do Vento Norte
 Eliksir Mocy Ziemi	Elixir do Poder da Terra
 Eliksir Mrocznej Mocy	Elixir do Poder Sombrio
@@ -1544,7 +1570,16 @@ Eliksir W. SungMa (INT)	Elixir da V. SungMa (INT)
 Eliksir W. SungMa (ODP)	Elixir da V. SungMa (RES)
 Eliksir W. SungMa (SIŁA)	Elixir da V. SungMa (FOR)
 Eliksir W. SungMa (WIT)	Elixir da V. SungMa (VIT)
+Eliksir Walki (L)	Elixir de Combate (G)
+Eliksir Walki (M)	Elixir de Combate (M)
+Eliksir Walki (S)	Elixir de Combate (P)
+Eliksir Walki (XL)	Elixir de Combate (XG)
+Eliksir Witalności (L)	Elixir da Vitalidade (G)
+Eliksir Witalności (M)	Elixir da Vitalidade (M)
+Eliksir Witalności (S)	Elixir da Vitalidade (P)
+Eliksir Witalności (XL)	Elixir da Vitalidade (XG)
 Eliksir jest pusty,|udaj się do Alchemika.	O elixir está vazio,|vai ter com o Alquimista.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	O elixir melhora a qualidade dos itens destinados à pesquisa, aumentando a chance de aceitação. Este item pode ser negociado.
 Elit. Ogn. Krol Zodiaku	Rei Flam. de Elite do Zodíaco
 Elit. Ork Czar. Zodiaku	Orc Feiticeiro de Elite do Zodíaco
 Elit. Ork Gen. Zodiaku	Orc General de Elite do Zodíaco
@@ -1584,6 +1619,10 @@ Esencja Wody	Essência da Água
 Eskorta nie powiodła się.	A escolta falhou.
 Eun-Jung Zodiaku	Eun-Jung do Zodíaco
 Event Boss Świata jest teraz wyłączony.	O evento do Chefe Mundial está desativado neste momento.
+Event Płatków Śniegu	Evento Floco de Neve
+Event Płatków Śniegu dobiegł końca.	O Evento Floco de Neve terminou.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Evento Floco de Neve: recebeste o Feitiço Floco de Neve.
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Evento Floco de Neve: a janela do evento chega com uma atualização do cliente. Faz as trocas com o Pai Natal na capital.
 Event doświadczenia: +%d%%	Evento de experiência: +%d%%
 Event dropu przedmiotów: +%d%%	Evento de drop de itens: +%d%%
 Event dropu yang: +%d%%	Evento de drop de Yang: +%d%%
@@ -1593,6 +1632,8 @@ Event wyłączony	Evento desativado
 Eventy (bonus imperium)	Eventos (bónus do reino)
 Eventy w dniu %s:	Eventos em %s:
 Eventy wylaczone	Eventos desativados
+Ewolucja	Evolução
+Ewolucja: %s	Evolução: %s
 Ewoluować szatę za %s Yang i materiał?	Evoluir o traje por %s Yang e material?
 Expimy razem	Subimos de nível juntos
 Expimy: polują wokół ciebie.	Subir de nível juntos: caçam à tua volta.
@@ -1651,6 +1692,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	Penteado
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	Penteado que parece um rabo de cavalo. Altera permanentemente o penteado da tua personagem.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Penteado com um rabo de cavalo comprido. Altera permanentemente o penteado da tua personagem.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Penteado com rabo de cavalo. Altera permanentemente o penteado da tua personagem.
+Fryzura znowu widoczna.	Penteado visível novamente.
 Fryzury +	Penteados +
 Funkcja	Função
 Funkcja będzie dostępna za: %s.	A função estará disponível em: %s.
@@ -1667,6 +1709,7 @@ Gatunek: %s	Espécie: %s
 Gaya	Gaya
 Gaya za ponowną próbę	Gaya por nova tentativa
 Gaya: %d (masz %d)	Gaya: %d (tens %d)
+Gałązka bałwana	Ramo de Homem de Neve
 Gałąź wciąż bijąca życiem, tętniąca energią.	Ramo que ainda pulsa de vida, vibrando de energia.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	Quando o Selo enfraquecer até 100%%, Balathor lançará sobre vocês o seu olhar mortífero. (Enfraquecimento do Selo: %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	Quando as usas, a Rapidez de Movimento da tua personagem aumenta em 30. O tempo passa mesmo quando estás desligado.
@@ -1801,6 +1844,7 @@ Gwiazda Nocy	Estrela da Noite\r\n
 Gwiazda Północy (PB)	Estrela do Norte (DT)
 Gwiazda Północy (SZC)	Estrela do Norte (FT)
 Gwiezdny Skarb	Tesouro Estelar
+Góra Grzmotów	Montanhas do Trovão
 Górnik	Mineiro
 Górski Behemot	Beemote da Montanha
 Góry Gromu	Montanhas do Trovão
@@ -2003,10 +2047,12 @@ Jadeit Słońca	Jade do Sol
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	Ovos e selos de outros animais renovam a duração.
 Jajko wielkanocne	Ovo de Páscoa
 Jajo Aamona	Ovo de Aamon
+Jajo Czerwonego Smoczka	Ovo de Dragãozinho Vermelho
 Jajo Feniksa	Ovo de Fénix
 Jajo Grubego Mini Kata	Ovo do Mini-Carrasco Gordo
 Jajo Hydry	Ovo de Hidra
 Jajo Mini Azraela	Ovo do Mini Azrael
+Jajo Smoczka	Ovo de Dragãozinho
 Jajo Smoka	Ovo de Dragão
 Jajo Smoka Balathora wraca na swoje miejsce.	O Ovo de Dragão de Balathor regressa ao seu lugar.
 Jajo Strażnika	Ovo do Guardião
@@ -2073,6 +2119,7 @@ Jedyni w swoim rodzaju	Únicos no seu género
 Jedzenie (max. 2)	Comida (máx. 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	A sua história está esquecida há muito, mas o seu nome continua a ser uma lenda. Arma para Jovens Heróis: desaparece 15 dias após ser recebida (mesmo se equipada). Não pode ser melhorada, alterada, receber bónus, receber pedras espíritas, ser trocada, vendida nem guardada no armazém.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	É um chupa-chupa de composição misteriosa. Dá: +50% EXP, +20% rapidez de ataque, +20% rapidez de feitiços, +30% ataque, +10% VD máx., +10% MN máx.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	Este cofre tem gravado o rosto assustador de uma abóbora. Abra-o para descobrir o conteúdo valioso - com um pouco de sorte você encontra nele uma Carta de Máscara de Abóbora.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	É uma forma de apoiar o projeto com regularidade e também o melhor pacote para o jogador,[ENTER]com a melhor relação preço/valor que obténs ao juntares-te aos jogadores premium.
 Jestem pewny, że nie mogę podejść bliżej.	Tenho a certeza de que não consigo chegar mais perto.
 Jesteś połączony z kanałem specjalnym.	Estás ligado ao canal especial.
@@ -2093,6 +2140,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	Se tu ou o Goblin do Tesouro morrerem, a expedição falha.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	Se tiveres problemas com os gráficos, escolhe 'Opções do Sistema' ou 'CONFIG.exe'
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	Se a [5] tapada estiver junto a uma carta revelada,
+Ji Jin	Ji Jin
 Jin Bing (lód)	Jin Bing (gelo)
 Jin Bing (mrok)	Jin Bing (trevas)
 Jin-Hee Zodiaku	Jin-Hee do Zodíaco
@@ -2139,7 +2187,10 @@ Kamień Duszy Antymagii	Pedra da Alma Antimagia
 Kamień Księżycowy	Pedra da Lua
 Kamień Maat (PB)	Pedra de Maat (DT)
 Kamień Maat (SZC)	Pedra de Maat (FT)
+Kamień Metin	Pedra Metin
 Kamień Metin z Yohara	Pedra Metin de Yohara
+Kamień Metin: Nie otrzymano	Pedra Metin: não obtido
+Kamień Metin: Otrzymano	Pedra Metin: obtido
 Kamień Mocy Demonów	Pedra do Poder dos Demónios
 Kamień Mocy Żywiołów	Pedra do Poder dos Elementos
 Kamień Ochrony Żywiołów	Pedra de Proteção dos Elementos
@@ -2184,6 +2235,8 @@ Karmazynowa Mikstura	Poção Carmesim
 Karmazynowa Rosa	Orvalho Carmesim
 Karmazynowa Woda	Água Carmesim
 Karmazynowy Sok	Sumo Carmesim
+Karta Nowego Początku	Carta de Novo Começo
+Karta Nowego Układu	Carta de Novo Arranjo
 Karta Przetasowania	Cartão de Embaralhamento
 Karta Resetu	Cartão de Reposição
 Karta Wędkarska	Licença de Pesca
@@ -2204,6 +2257,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	Centauro
 Kerberos	Cérbero
 Kiedy	Quando
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Enquanto o líder do grupo usar este livro, o grupo recebe 100% mais pontos de experiência. (Não pode ser trocado!)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Outrora, este penteado castanho atado era o penteado tradicional dos guerreiros. Altera permanentemente o penteado da tua personagem.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Outrora, este penteado vermelho atado era o penteado tradicional dos guerreiros. Altera permanentemente o penteado da tua personagem.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Outrora, este penteado roxo atado era o penteado tradicional dos guerreiros. Altera permanentemente o penteado da tua personagem.
@@ -2233,15 +2287,27 @@ Kliknij komende, zeby wypisac ja na czacie	Clica num comando para o escrever no 
 Kliknij ołówek, aby ustawić opis.	Clica no lápis para definir uma descrição.
 Kliknij prawym przyciskiem, aby dodać pień do gry Yutnori. 28 pni łączy się w planszę do Yutnori. Działa tylko w czasie eventu.	Clica com o botão direito para adicionares um tronco ao jogo Yutnori. 28 troncos juntam-se num tabuleiro de Yutnori. Funciona apenas durante o evento.
 Kliknij prawym przyciskiem, aby dodać planszę do gry Yutnori (okno wydarzeń lub Stół do Yutnori). Jedna gra kosztuje planszę i 30 000 Yang.	Clica com o botão direito para adicionares um tabuleiro ao jogo Yutnori (janela de eventos ou Mesa de Yutnori). Um jogo custa um tabuleiro e 30 000 Yang.
+Kliknij prawym przyciskiem, aby przyjąć peta z transportera (najwyżej 3 pety na postać). Nie sprzedawaj go w sklepie NPC - pet by przepadł.	Clique com o botão direito para tirar o pet do transportador (máx. 3 pets por personagem). Não venda o transportador em uma loja de NPC - o pet seria perdido.
+Kliknij prawym przyciskiem, aby wykluć peta (Czerwony Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Dragãozinho Vermelho, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Małpka, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Macaquinho, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Mały Baashido, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Baashido Bebê, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Nemere, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Mini Nemere, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Razador, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Mini Razador, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Nessie, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Nessie, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Pajączek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Aranhinha, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Pisklę Exedyara, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Filhote de Exedyar, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
+Kliknij prawym przyciskiem, aby wykluć peta (Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clique com o botão direito para chocar o pet (Dragãozinho, 100.000 yang). Um pet invocado junto ao pet do ItemShop ganha experiência com você, evolui e dá bônus. Janela do pet: /newpet ou o botão na barra.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Gwiezdny Skarb.	Clica aqui para resgatares o teu Tesouro Estelar como recompensa.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	Clica aqui para resgatares o teu Tesouro de Aureolina como recompensa.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	Clica aqui para resgatares o teu Tesouro de Aventurina como recompensa.
 Kliknij umiejętność powyżej.	Clica numa habilidade acima.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	Clica numa linha para ir ao item. Probabilidade: receita, melhoria, baú.
+Kliknij środek koła, aby zakręcić.	Clique no centro da roda para girar.
 Kliknij, aby go wyjąć.	Clica para o retirar.
 Kliknij, aby pokazać.	Clica para mostrar.
 Kliknij, aby ukryć.	Clica para ocultar.
 Kliknij, aby wybrać ten przepis.	Clica para selecionar esta receita.
+Kliknij, aby włączyć lub wyłączyć.	Clica para ligar ou desligar.
 Kliknij, aby zapomnieć (Pet Revertus)	Clica para esquecer (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	Clica para ver o tempo de recarga restante.
 Kliknij: następny pet (%d/%d)	Clica: próximo mascote (%d/%d)
@@ -2252,6 +2318,7 @@ Klipsy Jadeitu Słońca	Brincos de Jade do Sol
 Klucz Atlantydy	Chave de Atlântida
 Klucz Lod. Kwiatu (PB)	Chave da Flor de Gelo (DT)
 Klucz Lod. Kwiatu (SZC)	Chave da Flor de Gelo (FT)
+Klucz Miejsca Umiejętności	Chave de Slot de Habilidade
 Klucz Mrozu	Chave da Geada
 Klucz Nimfy Wodnej	Chave da Ninfa Aquática
 Klucz Wężowy	Chave Serpentina
@@ -2285,6 +2352,7 @@ Kolor umiejętności %s został zapisany.	A cor da habilidade %s foi guardada.
 Kolor ustawisz od poziomu P tej umiejętności.	Podes definir a cor a partir do nível P desta habilidade.
 Kolorowe jajko wielkanocne	Ovo de Páscoa colorido
 Kolory	Cores
+Koloseum	Coliseu
 Kolumna Węży	Coluna das Serpentes
 Kolumna z Muszli	Coluna de Conchas
 Komandor z Yohara	Comandante de Yohara
@@ -2409,6 +2477,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	Traje do conjunto Arezzo (Conjunto de Viking). Funciona durante 30 dias desde que é equipado.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	Traje do conjunto Arezzo (Conjunto Dourado). Funciona durante 30 dias desde que é equipado.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	Disfarce do conjunto Arezzo (Conjunto Dragão Dourado). Dura 30 dias a partir do momento em que é equipado.
+Kostium znowu widoczny.	Traje visível novamente.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	Traje, penteado, aspeto de arma, montada e faixa do companheiro.
 Kostium: %s, dopóki brakuje bonusów, potem %s	Traje: %s enquanto faltarem bónus, depois %s
 Kostiumy Buffi nie dają bonusów.	Os trajes do Buffi não dão bónus.
@@ -2563,11 +2632,14 @@ Koszyk napełniony jajkami wielkanocnymi.	Cesto cheio de ovos de Páscoa.
 Kowadło	Bigorna
 Kowadło Płn. Wiatru	Bigorna do Vento Norte
 Kowal Świątyni Węży	Ferreiro do Templo das Serpentes
+Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał (obrażenia jak ze Srebrnej Strzały). Działa 14 dni od zakupu.	Aljava cheia de flechas que nunca acabam. Equipe-a no lugar das flechas: o arco do ninja dispara sem gastar flechas (dano como com a Flecha de Prata). Dura 14 dias a partir da compra.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 1 dzień od zakupu.	Uma aljava cheia de flechas que nunca acabam. Equipa-a no lugar das flechas: o arco de ninja dispara sem gastar flechas e o dano não diminui com a distância. Dura 1 dia a partir da compra.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 14 dni od zakupu.	Aljava cheia de flechas que nunca acabam. Equipa-a no lugar das flechas: o arco de ninja dispara sem gastar flechas e o dano não diminui com a distância. Funciona durante 14 dias desde a compra.
 Koło Cor Daemonis	Roda do Cor Daemonis
 Koło Dyniowych Płomieni	Roda das Chamas de Abóbora
 Koło Fortuny	Roda da Fortuna
+Koło Fortuny jest teraz wyłączone.	A Roda da Fortuna está desativada no momento.
+Koło Fortuny: otrzymujesz %s.	Roda da Fortuna: você recebe %s.
 Koło Księżycowego Ognia	Roda do Fogo Lunar
 Koło Księżycowego Wilka	Roda do Lobo Lunar
 Koło Losu	Roda da Sorte
@@ -2652,6 +2724,7 @@ Księga Dzielnego Zwierza	Livro do Animal Valente
 Księga Dzikiego Zwierza	Livro do Animal Selvagem
 Księga Erudyty	Tomo do Erudito
 Księga Lekkie jak Piórko	Livro Leve como uma Pena
+Księga Lidera+	Livro do Líder+
 Księga Misji (W.Płn.W.)	Livro de Missão (Gar. V. Norte)
 Księga Młodego Zwierza	Livro do Animal Jovem
 Księga Nieśmiertelności	Livro da Imortalidade
@@ -2686,6 +2759,27 @@ Księga ta uczy cię umiejętności wzmacniającej Uderzenie Palcem.	Este livro 
 Księga ta uczy cię umiejętności wzmacniającej Wir Miecza.	Este livro ensina-te uma habilidade que reforça o Redemoinho de Espadas.
 Księga ta uczy cię umiejętności wzmacniającej Zasadzkę.	Este livro ensina-te uma habilidade que reforça a Emboscada.
 Księga ta umożliwia ci wybór jednej z ośmiu ripost i naukę jej 1. poziomu. Można znać tylko jedną ripostę - wybieraj mądrze! Wymaga 5. poziomu i wybranej drogi umiejętności.	Este livro permite-te escolher um dos oito contra-ataques e aprender o seu nível 1. Só se pode conhecer um contra-ataque - escolhe com sensatez! Requer o nível 5 e um caminho de habilidades escolhido.
+Księga umiejętności peta: blok do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: bloqueio até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: inteligencja do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: Inteligência até 10. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: obrażenia umiejętności do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: dano de habilidade até 5%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: obrona przed umiejętnościami do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: defesa contra habilidades até 5%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: obrona przed średnimi obrażeniami do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: defesa contra dano médio até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: odporność na krytyczne do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: resistência a golpes críticos até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: odporność na lód, ziemię i ciemność do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: resistência a gelo, terra e escuridão até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: odporność na przeszywające do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: resistência a golpes perfurantes até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: odporność na półludzi do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: resistência a semi-humanos até 5%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: odporność na truciznę do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: resistência a veneno até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: podwójne doświadczenie i przedmioty do 10%, yang do 20%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: experiência e itens em dobro até 10%, yang até 20%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: silny przeciwko bossom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: forte contra Chefes até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: silny przeciwko kamieniom Metin do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: forte contra Pedras Metin até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: silny przeciwko nieumarłym i diabłom do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: forte contra Mortos-Vivos e demônios até 15%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: silny przeciwko potworom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: forte contra Monstros até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: silny przeciwko półludziom do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: forte contra semi-humanos até 5%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: siła do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: Força até 10. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: szybkość czarowania do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: velocidade de conjuração até 15%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: witalność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: Vitalidade até 10. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: zręczność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: Destreza até 10. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
+Księga umiejętności peta: średnie obrażenia do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livro de habilidade de pet: dano médio até 10%. O primeiro livro ensina a habilidade (nível 1), cada seguinte aumenta seu nível (máx. 20). Novos slots de habilidade são abertos pela evolução do pet.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Błogosławieństwo" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Livro retirado - já não pode ser obtido. Ensina a habilidade "Bênção" da Buffi do grau M1 até G1. Agora, até G1, usam-se os Livros de Habilidades de xamã normais arrastados, na janela da Buffi (tecla P), para a sua habilidade.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Pomoc Smoka" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Livro retirado - já não pode ser obtido. Ensina a habilidade "Ajuda do Dragão" da Buffi do grau M1 até G1. Agora, até G1, usam-se os Livros de Habilidades de xamã normais arrastados, na janela da Buffi (tecla P), para a sua habilidade.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Szybkość" od stopnia M1 do G1. Działa, gdy Buffi ma imię. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Livro retirado - já não pode ser obtido. Ensina a habilidade "Velocidade" da Buffi do grau M1 até G1. Funciona quando a Buffi tem nome. Agora, até G1, usam-se os Livros de Habilidades de xamã normais arrastados, na janela da Buffi (tecla P), para a sua habilidade.
@@ -2931,6 +3025,7 @@ Mapy	Mapas
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	Mapas dos ficheiros de aparecimento e masmorras (expedições) a partir dos seus chefes.
 Marmur Błogosławieństwa	Mármore da Bênção
 Marmur Poli:	Esfera de Polimorfia:
+Marmur Rybaka	Mármore de Pesca
 Marmur Rybaka jest aktywny	O Mármore do Pescador está ativo
 Marmur Zielarza	Mármore do Herbanário
 Marmur dodany do EQ.	Esfera adicionada ao EQ.
@@ -2947,6 +3042,14 @@ Maska Dziadka Mroza	Máscara de Pai Natal
 Maska Dziadka Mroza+	Máscara de Pai Natal+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	A Máscara do Esotérico é um artefacto místico que, durante séculos, foi usado por adeptos das artes secretas ligadas ao culto do Deus Tigre Sabah. Os padrões pintados à mão, inspirados nas visões espirituais dos esotéricos, simbolizam a ligação ao mundo dos espíritos e a compreensão das forças místicas.
 Maska Sabaha	Máscara de Sabah
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para o Xamã. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para a Xamã. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para a Guerreira. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para Guerreiro. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para a guerreira Ninja. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para a guerreira Sura. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para o guerreiro Ninja. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Máscara para o guerreiro Sura. Dura 7 dias, o atributo é sorteado. Substitui o penteado atual.
 Masywna Lodowa Ściana	Maciça Parede de Gelo
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	Tens %d Dobrões. Gasta-os antes de voltares a entrar.
 Masz już cele misji.	Já tens objetivos de missão.
@@ -2965,6 +3068,7 @@ Masz za mało Yang na to uszlachetnianie.	Não tens Yang suficiente para este re
 Masz za mało Yang na tę rozbudowę.	Não tens Yang suficiente para esta expansão.
 Masz za mało Yang.	Não tens Yang suficiente.
 Masz za mało latorośli tego kwiatu.	Não tens rebentos suficientes desta flor.
+Masz za mało śnieżek lub gałązek bałwana.	Não tens Bolas de Neve ou Ramos de Homem de Neve suficientes.
 Masz za niski poziom na tę rozbudowę.	O teu nível é demasiado baixo para esta expansão.
 Masz: %d / %d	Tens: %d / %d
 Maszt	Mastro
@@ -3325,6 +3429,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	Pode capturar as cartas: [1], [2]
 Może schwytać karty: [K]	Pode capturar cartas: [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Pode trazer à terra alguns sonhadores. Arma para Jovens Heróis: desaparece 15 dias após ser recebida (mesmo se equipada). Não pode ser melhorada, alterada, receber bónus, receber pedras espíritas, ser trocada, vendida nem guardada no armazém.
 Możesz mieć najwyżej %d własnych kategorii.	Podes ter no máximo %d categorias próprias.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Podes receber Ramos de Homem de Neve ao derrotar monstros com o Feitiço Floco de Neve ativo.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Podes receber Bolas de Neve ao derrotar monstros com o Feitiço Floco de Neve ativo.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	Podes transferir parâmetros de joias (bracelete, colar, brincos) e do escudo para a veste de aura com um certo grau de absorção - em Theowahdan. Nível máximo: 250 (25% de absorção). Pode ser negociada.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	Podes transferir parâmetros de joias (bracelete, colar, brincos) e do escudo para a veste de aura com um certo grau de absorção - em Theowahdan. Com runas de aura podes melhorar a veste de aura. Pode ser melhorada até ao nível 49 e desenvolvida a partir do nível 49.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	Podes transferir parâmetros de joias (bracelete, colar, brincos) e do escudo para a veste de aura com um certo grau de absorção - em Theowahdan. Com runas de aura podes melhorar a veste de aura. A partir do nível 99 pode ser desenvolvida.
@@ -3350,6 +3456,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	Pode ser transformado e
 Można przywołać Enasira.	Podes invocar o Enasir.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Ouvem-se palavras sinistras quando esticas a corda e disparas a flecha. Arma para Jovens Heróis: desaparece 15 dias após ser recebida (mesmo se equipada). Não pode ser melhorada, alterada, receber bónus, receber pedras espíritas, ser trocada, vendida nem guardada no armazém.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	Só pode ser usado na Torre Infernal de Sung Mahi.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Pode ser trocado por 15 Varinhas Floco de Neve.
 Można znać tylko jedną ripostę.	Só se pode conhecer uma réplica.
 Mroczna Paproć	Feto Sombrio
 Mroczna Wieża	Torre Sombria
@@ -3440,7 +3547,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	Substituir a posição %d (%s) pelo local atual?
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	Excedente %d (desmaio e lentidão +1 por cento por cada 100)
 Nadwyżka %d (prędkość ruchu +1 co 100)	Excedente %d (velocidade de movimento +1 por cada 100)
+Nagroda jest w ekwipunku.	A recompensa está no inventário.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	Uma recompensa para os heróis que conseguiram classificar-se em 1.º lugar num nível da Torre de Sung Mahi.
+Nagroda specjalna	Recompensa especial
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	Recompensa por um jogo de Apanha o Rei com 550 pontos ou mais e por um lugar entre os dez primeiros do ranking. Clica com o botão direito para abrir.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Recompensa por um jogo de Apanha o Rei com 400 a 549 pontos. Clica com o botão direito para abrir.
 Nagroda za grę w Okey zakończoną z wynikiem 300-399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Recompensa por um jogo de Okey terminado com 300-399 pontos. Clica com o botão direito para abrir.
@@ -3452,6 +3561,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	Recompensa por derrotar o Rei dos Escorpiões nas Ruínas do Escorpião. Clica com o botão direito para abrir.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	Recompensa por derrotar a Rainha da Selva na Selva Ancestral. Clica com o botão direito para abrir.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	Recompensa por derrotar WuKong na Colina de Wukong. Clica com o botão direito para abrir.
+Nagrody (losowań: %d)	Recompensas (sorteios: %d)
 Nagrody do odebrania: %d	Recompensas por reclamar: %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	Só podes repor as recompensas depois de reclamares pelo menos uma.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	Não são dadas recompensas. Novas missões aparecerão com o teu próximo nível.
@@ -3463,6 +3573,7 @@ Najbliższy	Mais próximo
 Najczęściej zabijani	Mais abatidos
 Najdłuższa sesja	Sessão mais longa
 Najedź myszką na przedmiot, aby zobaczyć opis.	Passa o rato sobre um item para ver a descrição.
+Najemnicy	Mercenários
 Najlepsza sesja (yang)	Melhor sessão (yang)
 Najlepszy czas: %s	Melhor tempo: %s
 Najpierw dezaktywuj Relikt Duszy.	Primeiro desativa a Relíquia da Alma.
@@ -3730,10 +3841,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	Não é possível remover os
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	Não podes ativar o Modo Guild sem pertenceres a uma Guild.
 Nie możesz dodać tego przedmiotu.	Não podes adicionar este item.
 Nie możesz dodać więcej przedmiotów.	Não podes adicionar mais itens.
+Nie możesz już tego wymienić.	Já não podes trocar isso.
+Nie możesz już tego zrobić, ponieważ event skończył się.	O evento terminou. Já não podes fazer isso.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	Não podes ter mais Dobrões. Gasta alguns para ver as recompensas.
 Nie możesz nakarmić zwierzaka nim samym.	Não podes alimentar o animal com ele próprio.
 Nie możesz porządkować ekwipunku po śmierci.	Não podes organizar o equipamento depois de morrer.
 Nie możesz porządkować magazynu po śmierci.	Não podes organizar o armazém estando morto.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Não podes ter mais Ramos de Homem de Neve.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	Não podes ter mais Bolas de Neve.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	Não podes colocar um item neste lugar da loja.
 Nie możesz położyć przedmiotu na innym przedmiocie.	Não podes pôr um item em cima de outro item.
 Nie możesz się teleportować do NPC wrogiego królestwa.	Não podes teletransportar-te para um NPC de um reino inimigo.
@@ -3762,6 +3877,7 @@ Nie można teraz kupić.	Não é possível comprar agora.
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	Não é possível organizar o equipamento agora - fecha a troca, a loja ou outra janela.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	Não é possível organizar o armazém agora - fecha a troca, a loja ou outra janela.
 Nie należysz do żadnej gildii.	Não pertences a nenhuma guilda.
+Nie otrzymano	não obtido
 Nie otrzymujesz doświadczenia.	Não recebes experiência.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	Não recolhe itens (Z / ~ como sempre).
 Nie podnoszę	Não recolho
@@ -4020,6 +4136,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	A partir do nível 30 do cavalo
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	De G1 a P: Pedra da Alma do Buffi (usa-a).
 Od G1 do P: Kamień Duchowy+.	De G1 a P: Pedra Espiritual+.
 Od M1 do G1: księgi.	De M1 a G1: livros.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Podes recolher Bolas de Neve e Ramos de Homem de Neve dos monstros derrotados.
 Od:	De:
 Od: %s Do: %s	De: %s Até: %s
 Odbicie Ataku Fizycznego: %.1f%%	Reflexão de Ataque Físico: %.1f%%
@@ -4342,11 +4459,15 @@ Ostrze Złotego Smoka	Lâmina do Dragão Dourado
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Uma lâmina tão afiada que consegue arrancar a alma do corpo. Arma para Jovens Heróis: desaparece 15 dias após ser recebida (mesmo se equipada). Não pode ser melhorada, alterada, receber bónus, receber pedras espíritas, ser trocada, vendida nem guardada no armazém.
 Ostrze wypełnione mocą mrocznego smoka.	Uma lâmina repleta do poder do dragão negro.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	Uma aura carregada de energia envolve-te. Um anel forjado com fogo de dragão destrói num instante as estátuas no Refúgio de Meley - quando as estátuas brilharem a azul, aproxima-te de uma estátua e clica com o botão direito no anel. Desaparece ao sair do Refúgio.
+Otrzymano	obtido
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	Recebes 1 Ponto de Habilidade de Equitação quando o leres. Desaparece depois de lido.
 Otrzymałeś %s.	Recebeste %s.
+Otrzymujesz	Você recebe
 Otrzymujesz %d Kluczy Goblina.	Recebes %d Chaves do Goblin.
 Otrzymujesz %s Gaya.	Recebes %s Gaya.
 Otrzymujesz 1 Doblona.	Recebes 1 Dobrão.
+Otrzymujesz 1 gałązkę bałwana.	Recebeste 1 Ramo de Homem de Neve.
+Otrzymujesz 1 śnieżkę.	Recebeste 1 Bola de Neve.
 Otrzymujesz 100 Doblonów.	Recebes 100 Dobrões.
 Otrzymujesz jedną z wymienionych nagród.	Recebes uma das recompensas listadas.
 Otrzymujesz kartę królewską.	Recebes uma carta real.
@@ -4369,6 +4490,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	Recebes resistência ao vent
 Otrzymujesz odporność na ziemię na %d sek. w walce	Recebes resistência à terra durante %d s em combate
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	Recebeste o título %s. Equipa-o na janela de títulos (retrato na janela da personagem).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	Recebes 50% mais Pontos de Experiência em combate.
+Otrzymujesz Śnieżnego Bambi.	Recebeste um Bambi Floco de Neve.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Recebeste uma Varinha Floco de Neve.
+Otrzymujesz Śnieżną Kometę.	Recebeste um Cometa Floco de Neve.
 Otrzymujesz: %s.	Recebes: %s.
 Otrzymywane Obrażenia +%d%%	Dano Recebido +%d%%
 Otrzymywane obrażenia +%.0f%%	Dano recebido +%.0f%%
@@ -4378,6 +4502,7 @@ Otwarto: %d szt.	Abertos: %d un.
 Otwiera drzwi do chwały i mocy. Nadaje wszystkie benefity Konta Premium na okres 30 dni.|Przedmiot jest zdatny do handlu.	Abre a porta para a glória e o poder. Concede todos os benefícios da Conta Premium durante 30 dias.|O item pode ser negociado.
 Otwiera je ewolucja peta	Desbloqueado pela evolução do mascote
 Otwiera nawet najtrudniejsze zamki z lekkością.	Abre até as fechaduras mais difíceis com facilidade.
+Otwiera nowe miejsce na umiejętność heroicznego peta od 100 poziomu.	Abre um novo slot de habilidade para um pet heroico a partir do nível 100.
 Otwiera odnośnik do strony www.	Abre uma ligação para um site.
 Otwiera okno Kolekcjonera z dowolnego miejsca.	Abre a janela do Colecionador a partir de qualquer lugar.
 Otwieranie przerwane, otwarto skrzynek: %d.	Abertura interrompida, baús abertos: %d.
@@ -4516,6 +4641,7 @@ Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Ciała.	Pacote com 25 livros de instruções de habilidades escolhidos ao acaso para Guerreiros do Poder do Corpo.
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Duchowej.	Pacote com 25 livros de instruções de habilidades escolhidos ao acaso para Guerreiros do Poder Mental.
 Pakt Krwi	Pacto de Sangue
+Pakuje wybranego peta (okno peta, klawisz U) do transportera, który można sprzedać, oddać w handlu albo schować do magazynu. Kto użyje pełnego transportera, dostaje peta z jego poziomem, ewolucją, bonusami i umiejętnościami.	Guarda o pet selecionado (janela do pet, tecla U) em um transportador, que pode ser vendido, trocado ou guardado no armazém. Quem usar o transportador cheio recebe o pet com seu nível, evolução, bônus e habilidades.
 Palący Gniew	Ira Ardente
 Pamiątka po bracie	Recordação do Irmão
 Pamiętaj jednak, że Boss Świata nie może Ci umknąć.	Lembra-te, porém, de que o Chefe Mundial não te pode escapar.
@@ -4553,6 +4679,8 @@ Pergamin Więzi	Pergaminho do Vínculo
 Perłowe Wiechy	Panículas de Pérola
 Perły	Pérolas
 Pet	Mascote
+Pet Reverti	Pet Reverti
+Pet Revertus	Pet Revertus
 Pety	Mascotes
 Pewne zmiany wymagają restartu gry, kontynuować?	Algumas alterações requerem reiniciar o jogo. Continuar?
 Pełen werwy	Cheio de vigor
@@ -4694,6 +4822,7 @@ Platynowa Woda	Água Platina
 Platynowe Pudełko Kart Potwora	Caixa de Platina de Cartas de Monstro
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	A caixa de platina contém sempre uma Carta de Monstro aleatória de entre todas as cartas - de cada um dos 18 níveis de missão, incluindo monstros de Yohara. Usa a carta para a adicionar à tua coleção (janela de Cartas de Monstro, tecla J). Não pode ser trocada nem guardada no armazém.
 Platynowy Sok	Sumo Platina
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Os ficheiros pack\\dbdata não são os do zip - extraído com o jogo aberto?
 Po ewolucji:	Após a evolução:
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	Ao mostrares este bilhete ao Tratador de Cavalos, poderás andar a cavalo durante um tempo limitado.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	Depois de atingires o nível de campeão, ao usares este pergaminho podes transportar-te para um local secreto. Lembra-te de que, ao chegares ao Templo Enigma, tens 1 min. para te preparares para o início da ronda. Depois tens 4 min. para iniciar o combate antes de seres teletransportado do templo. (Por enquanto sem utilização - chegará com a próxima atualização de Yohara.)
@@ -4749,6 +4878,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	Durante o combate é c
 Podczas walki otrzymasz efekt eliksiru księżyca	Durante o combate recebes o efeito do elixir da lua
 Podczas walki otrzymasz efekt eliksiru słońca	Durante o combate recebes o efeito do elixir do sol
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Aproxima-te do inimigo por trás e desfere um golpe mortal.|Reforça: Força (++), Destreza (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Aproxime-se rápido do inimigo e desfira um golpe mortal.|Reforça: Força (++), Destreza (++).
 Podglad EQ	Ver equip.
 Podgląd niedostępny.	Pré-visualização indisponível.
 Podgląd skrzynki	Pré-visualização do baú
@@ -4765,9 +4895,13 @@ Podnosi PE i magiczny atak.	Aumenta os PM e o ataque mágico.
 Podnosi PŻ i obronę.	Aumenta os PV e a defesa.
 Podnosi atak i uniki.	Aumenta o ataque e a esquiva.
 Podnosi atak.	Aumenta o ataque.
+Podnosi bonus peta: maks. PŻ (do 4000) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Aumenta o bônus do pet: HP máx. (até 4000) em um nível (níveis 0-5, pet a partir do nível 1).
+Podnosi bonus peta: silny przeciwko potworom (do 20%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Aumenta o bônus do pet: forte contra Monstros (até 20%) em um nível (níveis 0-5, pet a partir do nível 1).
+Podnosi bonus peta: szansa na krytyczne uderzenie (do 10%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Aumenta o bônus do pet: chance de Golpe Crítico (até 10%) em um nível (níveis 0-5, pet a partir do nível 1).
 Podnosi szansę na pomyślne przeczytanie następnej Księgi Umiejętności (lub Kamienia Duchowego). Niezdatna do handlu.	Aumenta a probabilidade de ler com sucesso o próximo Livro de Habilidades (ou Pedra Espiritual). Não negociável.
 Podnosi szansę na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.	Aumenta a probabilidade de acertar um golpe crítico em combate em 20% durante 10 minutos.
 Podnosi szansę na zadanie przeszywającego uderzenia podczas walki o 20% przez 10 minut.	Aumenta a probabilidade de acertar um golpe perfurante em combate em 20% durante 10 minutos.
+Podnosi szansę pomyślnej nauki o mnożnik 1,75.	Aumenta a chance de aprendizado bem-sucedido por um multiplicador de 1,75.
 Podnosi szansę pomyślnej nauki umiejętności w następnej książce o mnożnik 2,5.	Aumenta a probabilidade de aprender com sucesso uma habilidade no próximo livro com um multiplicador de 2,5.
 Podnoszenie (filtr jak pod Ctrl+Z)	Recolha (filtro igual ao do Ctrl+Z)
 Podnoszenie przedmiotów z ziemii szybsze o 500%.	Apanhar itens do chão é 500% mais rápido.
@@ -4848,6 +4982,7 @@ Polowanie na metiny zamiast na zwykle potwory.	Caça a Metins em vez de monstros
 Pomarańczowa Woda	Água Laranja
 Pomarańczowy Sok	Sumo Laranja
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	Ignorados %d itens sem preço disponível para o modo escolhido.
+Pomiń animację	Pular animação
 Pomoc Smoka Buffi	Ajuda do Dragão da Buffi
 Pomocy!	Socorro!
 Pomocy: walczą z tym, co cię atakuje.	Socorro: lutam contra o que te estiver a atacar.
@@ -4866,9 +5001,11 @@ Poniedziałek	Segunda-feira
 Poniżej %d godz.	Menos de %d h
 Ponowne użycie po %s	Pode ser usado novamente em %s
 Ponowne użycie za: %d min %d s	Reutilizável em: %d min %d s
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	Melhora a qualidade dos itens destinados à pesquisa, aumentando a chance de aceitação.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	Melhora a qualidade dos itens destinados a pesquisa, o que aumenta a probabilidade de serem aceites. O próximo item entregue ao Biólogo Chaegirab ou a Seon-Pyeong tem 90% de probabilidade de ser aceite em vez de 60%. Não se aplica às missões de Yohara.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	Melhora a qualidade dos itens destinados a pesquisa, o que aumenta a probabilidade de serem aceites. O próximo item entregue ao Biólogo Chaegirab ou a Seon-Pyeong tem 90% de probabilidade de ser aceite em vez de 60%. Não se aplica às missões de Yohara. Este item não é negociável.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	Melhora a qualidade dos itens destinados a pesquisa, o que aumenta a probabilidade de serem aceites. O próximo item entregue ao Biólogo Chaegirab ou a Seon-Pyeong tem 90% de probabilidade de ser aceite em vez de 60%. Não se aplica às missões de Yohara. Este item pode ser negociado.
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest niezdatny do handlu.	Melhora a qualidade dos itens destinados à pesquisa, aumentando a chance de aceitação. Este item não pode ser negociado.
 Poproś o nowy kod (max 2 razy)	Pede um novo código (máx. 2 vezes)
 Poprzednia	Anterior
 Poprzednia próba nieudana - ta kosztuje też Gaya i się uda.	A tentativa anterior falhou - esta custa também Gaya e vai ter sucesso.
@@ -4926,6 +5063,7 @@ Potrzebujesz %d Kart Nowego Początku.	Precisas de %d Cartas de Novo Começo.
 Potrzebujesz Resetu Sklepu Gaya.	Precisas de uma Reposição da Loja de Gaya.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	Precisas de uma Esfera do Destino do Animal (Loja Geral).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	Precisas de pelo menos o Nível %d para poderes usar o Modo PvP.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Ainda precisas de 15 Varinhas Floco de Neve.
 Potrzebujesz pieczęci Buffi.	Precisas de um selo de Buffi.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	Precisas de uma Alma da Espada, da Proteção, do Adorno e da Luz.
 Potrzebuję Wędki.	Preciso de uma Cana de Pesca.
@@ -4967,6 +5105,7 @@ Powszechne mięso, cenione za smak.	Carne comum, apreciada pelo sabor.
 Powód	Motivo
 Powód zgłoszenia:	Motivo da denúncia:
 Poz.	Nív. 
+Poz. / CL	Nív. / CL
 Poz. czempiona	Nível de campeão
 Poziom %d	Nível %d
 Poziom %d (%s), absorpcja %.1f%%	Nível %d (%s), absorção %.1f%%
@@ -5012,8 +5151,10 @@ Pozostały Czas Używania	Tempo de Utilização Restante
 Pozostały czas: %d	Tempo restante: %d
 Pozostały czas: %d s	Tempo restante: %d s
 Pozwala Ci na pokazanie przedmiotu z twojego ekwipunku na czacie.	Permite-te mostrar no chat um item do teu equipamento.
+Pozwala na przeczytanie następnej księgi w przypadku niepomyślnej nauki.	Permite ler o livro seguinte caso o aprendizado falhe.
 Pozwala przedłużyć Pierścień Wielkanocny o dodatkowy 1 dzień. Istnieje szansa na niepowodzenie.	Permite prolongar o Anel de Páscoa por mais 1 dia. Existe a possibilidade de falha.
 Pozwala wylosować nowe cele misji Kart Potworów.	Permite sortear novos objetivos da missão das Cartas de Monstro.
+Pozwala zapomnieć jedną umiejętność peta: kliknij ją prawym przyciskiem w oknie peta.	Permite esquecer uma habilidade do pet: clique nela com o botão direito na janela do pet.
 Pozwala zresetować misję Kart Potworów ponad darmowy reset (raz na 24 godziny).	Permite reiniciar a missão das Cartas de Monstro além do reinício gratuito (uma vez a cada 24 horas).
 Pozwolenie na Wzmocn. Przedmiotu	Licença de Reforço de Item
 Pozwolenie na Zaczar. Przedmiotu	Licença de Encantamento de Item
@@ -5103,6 +5244,7 @@ Prosty filtr (zaawansowany: Opcje Gry -> Dodatkowe).	Filtro simples (avançado: 
 Prosty rozpryskowy atak	Ataque em área simples
 Proszę wpisać nazwę sklepu	Introduz o nome da loja, por favor
 Proszę wybrać czas trwania sklepu	Escolhe a duração da loja, por favor
+Proteinowa Przekąska	Lanche Proteico
 Prowadza stragan: %s	Tem loja aberta: %s
 Prowadza stragan: -	Tem loja aberta: -
 Prywatność	Privacidade
@@ -5113,6 +5255,7 @@ Przeb. Księga Zwierza	Livro do Animal Despertado
 Przebicie	Perfuração
 Przebicie bloku	Perfuração de bloqueio
 Przebicie odpornosci na omdlenie	Perfuração de resist. a desmaio
+Przebudzenie Echa	Despertar do Eco
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	Um livro desperto, cheio de conhecimento sobre animais. Abre-o para receberes um Livro de Animal aleatório (como do Cofre de Livros de Pet).
 Przebudzony	Desperto
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	Arrasta uma arma, armadura ou traje para um dos espaços no topo.
@@ -5509,6 +5652,7 @@ Rozmiar okna:	Tamanho da janela:
 Rozpadlina Dusz	Fenda das Almas
 RozpadlinaD. 1830 15794	Fenda das Almas 1830 15794
 Rozpocznij	Iniciar
+Rozpoczął się Event Płatków Śniegu.	O Evento Floco de Neve começou!
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	Remover Feitiço tem %d%% de probabilidade de atordoar o adversário
 Rozszerzenie	Extensão
 Rozszerzenie Sklepu Gaya	Expansão da Loja Gaya
@@ -5586,6 +5730,7 @@ Rynek dla takiego stosu: %s - %s	Mercado para esta pilha: %s - %s
 Rynek: brak porownywalnych ofert.	Mercado: sem ofertas comparáveis.
 Rytualny składnik, symbol siły i odwagi.	Ingrediente ritual, símbolo de força e coragem.
 Ryzykujesz utratą przedmiotu!	Corres o risco de perder um item!
+Rzadki kamień z bossów. U Kowala przemienia broń 75. poziomu +9 w broń przebudzoną +0, zachowując bonusy i kamienie (koszt: 200 000 000 Yang).	Pedra rara dos chefes. Com o Ferreiro, transforma uma arma de nível 75 +9 em uma arma despertada +0, mantendo bônus e pedras (custo: 200 000 000 Yang).
 Rzadki metal, wchłaniający energię magiczną, idealny do potężnych broni i pancerzy.	Metal raro que absorve energia mágica, ideal para armas e armaduras poderosas.
 Rzadki minerał o ogromnej mocy, niezbędny do tworzenia potężnych przedmiotów alchemicznych.	Mineral raro de enorme poder, indispensável para criar poderosos itens alquímicos.
 Rzadkie drewno, pulsujące magiczną energią.	Madeira rara que pulsa com energia mágica.
@@ -6027,6 +6172,7 @@ Skrzynia Nemere (PB)	Baú de Nemere (DT)
 Skrzynia Nimfy Wodnej	Baú da Ninfa Aquática
 Skrzynia Piasków	Baú das Areias
 Skrzynia Przebudzenia	Baú do Despertar
+Skrzynia Płatków Śniegu	Caixa Forte Floco Neve
 Skrzynia Rankingu Wieży	Cofre Vencedor da Torre
 Skrzynia Razadora (PB)	Baú de Razador (DT)
 Skrzynia Sierpu	Baú da Foice
@@ -6059,6 +6205,7 @@ Skróty klawiszowe	Atalhos de teclado
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	Concentra os ataques no Ovo de Dragão Congelado antes que desapareça dentro de %d seg.
 Skóra Przeklętego Niedźwiedzia	Pele de Urso Amaldiçoado
 Skóra Przeklętego Tygrysa	Pele de Tigre Amaldiçoado
+Skórka broni znowu widoczna.	Aparência da arma visível novamente.
 Skąd	Origem
 Składnik do produkcji lekarstwa iluzji.	Ingrediente para a produção do remédio da ilusão.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	Ingrediente para melhorar Pedras Espíritas no Ferreiro (a partir de +4): são necessárias 1, 1, 2, 2 e 3 unidades para os níveis seguintes, além de Pó Mágico. Cai da Bruxa de Gelo Forte (Gruta dos Exilados), de Beran-Setaou (Covil do Dragão) e da Rainha da Selva (Selva Ancestral).
@@ -6142,6 +6289,7 @@ Sprzedaż: bez powiadomienia	Venda: sem notificação
 Sprzedaż: tylko linijka na czacie (bez szeptu)	Venda: só linha no chat (sem sussurro)
 Spróbować awansu konia na %d poziom?	Tentar promover o cavalo ao nível %d?
 Spróbuj awansu	Tentar promoção
+Spróbuj ponownie za %d min.	Tenta novamente dentro de %d minutos.
 Spróbuj ponownie za chwilę.	Tenta novamente dentro de instantes.
 Spróbuj później.	Tenta mais tarde.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Faz soar os sinos sobre o teu adversário e deixa o eco reverberante rachar-lhe o crânio. Arma para Jovens Heróis: desaparece 15 dias após ser recebida (mesmo se equipada). Não pode ser melhorada, alterada, receber bónus, receber pedras espíritas, ser trocada, vendida nem guardada no armazém.
@@ -6222,6 +6370,31 @@ Stone	Pedra
 Stop: główna nagroda	Parar: prémio principal
 Stopien absorpcji: %d%%	Taxa de absorção: %d%%
 Stopien absorpcji: %d%% - %d%%	Taxa de absorção: %d%% - %d%%
+Stopień 2.	Nível 2.
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Nível 2. em falta, Nível 3. em falta, Nível 4. em falta, Pedra Metin em falta
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Nível 2. em falta, Nível 3. em falta, Nível 4. em falta, Pedra Metin obtido
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Nível 2. em falta, Nível 3. em falta, Nível 4. obtido, Pedra Metin em falta
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Nível 2. em falta, Nível 3. em falta, Nível 4. obtido, Pedra Metin obtido
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Nível 2. em falta, Nível 3. obtido, Nível 4. em falta, Pedra Metin em falta
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Nível 2. em falta, Nível 3. obtido, Nível 4. em falta, Pedra Metin obtido
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Nível 2. em falta, Nível 3. obtido, Nível 4. obtido, Pedra Metin em falta
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Nível 2. em falta, Nível 3. obtido, Nível 4. obtido, Pedra Metin obtido
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Nível 2. obtido, Nível 3. em falta, Nível 4. em falta, Pedra Metin em falta
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Nível 2. obtido, Nível 3. em falta, Nível 4. em falta, Pedra Metin obtido
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Nível 2. obtido, Nível 3. em falta, Nível 4. obtido, Pedra Metin em falta
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Nível 2. obtido, Nível 3. em falta, Nível 4. obtido, Pedra Metin obtido
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Nível 2. obtido, Nível 3. obtido, Nível 4. em falta, Pedra Metin em falta
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Nível 2. obtido, Nível 3. obtido, Nível 4. em falta, Pedra Metin obtido
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Nível 2. obtido, Nível 3. obtido, Nível 4. obtido, Pedra Metin em falta
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Nível 2. obtido, Nível 3. obtido, Nível 4. obtido, Pedra Metin obtido
+Stopień 2.: Nie otrzymano	Nível 2.: não obtido
+Stopień 2.: Otrzymano	Nível 2.: obtido
+Stopień 3.	Nível 3.
+Stopień 3.: Nie otrzymano	Nível 3.: não obtido
+Stopień 3.: Otrzymano	Nível 3.: obtido
+Stopień 4.	Nível 4.
+Stopień 4.: Nie otrzymano	Nível 4.: não obtido
+Stopień 4.: Otrzymano	Nível 4.: obtido
 Stopień absorpcji: %.1f%%	Taxa de absorção: %.1f%%
 Stopień: %s	Grau: %s
 Straszydlo Zodiaku	Papão do Zodíaco
@@ -6325,6 +6498,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	O total de ganh
 Sun Herb	Erva do Sol
 Super Kamienie Metin (+%d)	Super Pedras Metin (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	Suplemento (até 5 un.): Pequeno +1%, Médio +2%, Grande +4%, Forte +10% por unidade.
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	Suplementos (até 5) aumentam a chance - quanto mais Lascas, maior.
 Sura (Broń)	Sura (Arma)
 Sura (Czarna Magia)	Sura (Magia Negra)
 Sura Armor	Armadura de Sura
@@ -6425,6 +6599,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	Probabilidade: %d%%
 Szansa: %s%%	Probabilidade: %s%%
 Szansa: %s%% (+%d%%)	Probabilidade: %s%% (+%d%%)
+Szanse na nagrody	Chances de recompensas
 Szara Mikstura	Poção Cinzenta
 Szara Woda	Água Cinzenta
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	A Faixa 2 será destruída se a combinação falhar.
@@ -6506,6 +6681,28 @@ Sztandar Czaszki	Estandarte da Caveira
 Sztuk: %d	Unidades: %d
 Sztuk: %d |	Unidades: %d | 
 Sztuk: %s	Unidades: %s
+Sztuka Bogobójcy	Arte do Matador de Deuses
+Sztuka Bożego Błogosławieństwa	Arte da Bênção Divina
+Sztuka Cienia	Arte da Sombra
+Sztuka Mistrza Bossów	Arte do Mestre dos Chefes
+Sztuka Mistrza Broni	Arte do Mestre das Armas
+Sztuka Mistrza Magii	Arte do Mestre da Magia
+Sztuka Mistrza Łowów	Arte do Mestre Caçador
+Sztuka Najwyższego Mędrca	Arte do Sábio Supremo
+Sztuka Najwyższego Wojownika	Arte do Guerreiro Supremo
+Sztuka Siły	Arte da Força
+Sztuka Wiedzy	Arte do Conhecimento
+Sztuka Łowcy Bossów	Arte do Caçador de Chefes
+Sztuka Łowcy Broni	Arte do Caçador de Armas
+Sztuka Łowcy Magii	Arte do Caçador de Magia
+Sztuka Łowcy Metinów	Arte do Caçador de Metins
+Sztuka Łowcy Nieumarłych	Arte do Caçador de Mortos-Vivos
+Sztuka Łowcy Potworów	Arte do Caçador de Monstros
+Sztuka Świętego Żywiołu	Arte do Elemento Sagrado
+Sztuka Świętej Ochrony	Arte da Proteção Sagrada
+Sztuka Świętej Wody	Arte da Água Sagrada
+Sztuka Świętej Zbroi	Arte da Armadura Sagrada
+Sztuka Życia	Arte da Vida
 Szturmowy Okrzyk	Grito de Guerra
 Sztylet Anielski	Adaga Angelical
 Sztylet Arkt. Króla	Adaga do Rei Ártico
@@ -6593,9 +6790,11 @@ Ta mocno zamknięta skrzynia zawiera naszyjnik. Aby ją otworzyć, potrzebny jes
 Ta mocno zamknięta skrzynia zawiera talizman. Aby ją otworzyć, potrzebny jest idealny klucz.	Este baú bem trancado contém um talismã. Para o abrir, precisas da chave perfeita.
 Ta opcja jest dostępna od 2. gwiazdki.	Esta opção está disponível a partir da 2.ª estrela.
 Ta pieczęć przywołuje uroczego Feniksa Jadeitu.	Este selo invoca a graciosa Fénix de Jade.
+Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb.	Este cofre foi retirado do Purgatório de Fogo, covil do Razador. Contém um verdadeiro tesouro real.
 Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Este baú foi extraído do Purgatório de Fogo, covil de Razador. Contém um verdadeiro tesouro real. Pode ser aberto 3 vezes - de cada vez dá algo.
 Ta skrzynia została wydobyta z Erebu. Znajduje się w niej prawdziwy królewski skarb.	Este cofre foi retirado de Erebus. Contém um verdadeiro tesouro real.
 Ta skrzynia została wydobyta z Groty Wygnańców. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 2 razy - za każdym razem coś daje.	Este baú foi extraído da Gruta dos Exilados. Contém um verdadeiro tesouro real. Pode ser aberto 2 vezes - de cada vez dá algo.
+Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb.	Este cofre foi retirado da Terra Gelada, covil do Nemere. Contém um verdadeiro tesouro real.
 Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Este baú foi extraído da Terra do Gelo, covil de Nemere. Contém um verdadeiro tesouro real. Pode ser aberto 3 vezes - de cada vez dá algo.
 Ta skrzynia została wydobyta ze Schronienia Królowej Smoków Meley. Znajduje się w niej prawdziwy królewski skarb. Przedmiot ten jest zdatny do handlu.	Este cofre foi retirado do Refúgio da Rainha Dragão Meley. Contém um verdadeiro tesouro real. Este item é negociável.
 Ta skrzynka nic nie wydaje.	Este baú não dá nada.
@@ -6680,6 +6879,7 @@ Ten legendarny kamień służy do ulepszenia mistrzowskich umiejętności dopala
 Ten magiczny klucz aktywuje portal do Świątyni Smoka (SZC). Zostawia go Generał Yonghan (SZC), który pojawia się po Kapitanie Yonghanie (SZC-110). Duch Sura (SZC) chce trzech od każdego.	Esta chave mágica ativa o portal para o Templo do Dragão (FT). É largada pelo General Yonghan (FT), que surge depois do Capitão Yonghan (FT-110). O Espírito Sura (FT) quer três de cada.
 Ten magiczny marmur daje szansę na zerwanie dodatkowych kwiatów na 1 godzinę.	Este mármore mágico dá a possibilidade de colher flores adicionais durante 1 hora.
 Ten magiczny marmur pokazuje informacje o złowionej rybie i zwiększa szansę na udany połów o 2%.	Este mármore mágico mostra informações sobre o peixe pescado e aumenta em 2% a probabilidade de uma pesca bem-sucedida.
+Ten magiczny marmur pokazuje informacje o złowionej rybie. Zwiększa szansę na pomyślne wyłowienie ryby o 2%.	Este mármore mágico mostra informações sobre o peixe fisgado. Aumenta em 2% a chance de pescar o peixe com sucesso.
 Ten materiał jest potrzebny do ulepszania Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora+.	Este material é necessário para melhorar o Gorro Serpente. Podes encontrá-lo no Cofre Gélido de Balathor+.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora.	Este material é necessário para forjar o Gorro Serpente. Podes encontrá-lo no Cofre Gélido de Balathor.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz otrzymać go w Sklepie Gaya.	Este material é necessário para forjar o Gorro Serpente. Podes obtê-lo na Loja Gaya.
@@ -6763,6 +6963,7 @@ The store is closed. You cannot sell items.	A loja está fechada. Não podes ven
 Theowahdan	Theowahdan
 This item is not available for sale at this time.	Este item não está disponível para venda neste momento.
 Tigris Zodiaku	Tigris do Zodíaco
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	Corte o inimigo com velocidade incrível.|Reforça: Força (++).
 To jajo straciło ważność.	Este ovo expirou.
 To nie jest Suplement albo nie można go teraz użyć.	Isto não é um Suplemento ou não pode ser usado neste momento.
 To nie jest księga umiejętności.	Isto não é um livro de habilidades.
@@ -6799,7 +7000,9 @@ Trafienia	Acertos
 Transfer bonusów	Transferência de Bónus
 Transfer obrazen do PM	Transferência de dano para MN
 Transformuj kostium	Transformar Traje
+Transporter Peta	Transportador de Pet
 Transporter jest pusty.	O transportador está vazio.
+Transporter z Petem	Transportador com Pet
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	Treina a habilidade da Buffi do grau G1 até P, como a Pedra Espiritual com as habilidades normais (pontos de rank, próxima tentativa após 12 horas, Pergaminho do Exorcismo de imediato). Cai de Metins e bosses a partir da Floresta Encantada.
 Trio z Jaskiń	O Trio das Cavernas
 Troll Strzelec (mrok)	Troll Atirador (trevas)
@@ -6855,8 +7058,10 @@ Twoje buffy: %d	Os teus buffs: %d
 Twoje konto jest zablokowane.	A tua conta está bloqueada.
 Twoje konto nie może być użyte.	A tua conta não pode ser utilizada.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	O teu lugar no último chefe: %d (nível de saque %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	O teu lugar: %d   (Nível de Campeão: %d, exp.: %s)
 Twoje miejsce: %d (wynik: %s)	O teu lugar: %d   (pontuação: %s)
 Twoje obrażenia: %s	O teu dano: %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	Os teus ficheiros vêm de um zip diferente das alterações atuais do servidor.
 Twoje podarki	Os teus presentes
 Twoje punkty i pozostałe karty zostaną zresetowane.	Os teus pontos e as cartas restantes serão repostos.
 Twoje punkty rangi w tym sezonie: %d	Os teus pontos de classificação nesta temporada: %d
@@ -6867,6 +7072,8 @@ Tworzenie sklepu	Criar Loja
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	O teu ataque é rápido como um projétil.|Reforça: Força (++), Destreza (+), Vitalidade (+).
 Twój drop	O teu drop
 Twój drop - trzyma go dla ciebie	O teu drop - ele guarda-o para ti
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	O teu cliente está desatualizado (cliente %s, o servidor requer %s) - executa o patcher do Yohara.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	O teu cliente é demasiado recente para esta versão do servidor (cliente %s, servidor %s) - atualiza o servidor (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	O teu cavalo atingiu o nível %(a)d!
 Twój koń osiągnął najwyższy poziom.	O teu cavalo atingiu o nível máximo.
 Twój koń osiągnął najwyższy, 40 poziom.	O teu cavalo atingiu o nível máximo, 40.
@@ -6916,6 +7123,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	Título: %s  -  vencedores da tempor
 Tytuły	Títulos
 Tytuły rankingu:	Títulos do ranking:
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Esta herança de família demoníaca é envolta por uma aura sinistra, perante a qual não são apenas os inimigos que tremem. Arma para Jovens Heróis: desaparece 15 dias após ser recebida (mesmo se equipada). Não pode ser melhorada, alterada, receber bónus, receber pedras espíritas, ser trocada, vendida nem guardada no armazém.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Um Homem de Neve deixou cair este cofre, que contém várias recompensas. Não negociável. Evento Floco de Neve.
 Ubr. Krwaw. Księżyca	Roupa da Lua de Sangue
 Ubr. Śmiertelnej Nocy	Rp. da Noite Mortal
 Ubranie Morfa	Roupa de Morfo
@@ -6970,6 +7178,7 @@ Ukończone księgi misji	Livros de missões concluídos
 Ukończone lochy	Masmorras concluídas
 Ukończone wyprawy	Expedições Concluídas
 Ukończone: %d / %d	Concluídas: %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	Ocultar Buffi (próprios e de outros; os buffs continuam a funcionar)
 Ukryj aury umiejętności	Ocultar auras de habilidades
 Ukryj budynki i obiekty	Ocultar edifícios e objetos
 Ukryj cudze	Ocultar outros
@@ -7133,12 +7342,14 @@ Vargulf	Vargulf
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	Num cofre dourado brilhante podem encontrar-se talismãs elementais, armas ou faixas do Zodíaco.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	Nos tempos antigos do nosso mundo, os humanos caçavam a presa até à morte pelo cansaço. Consome pontos de stamina (barra amarela). Aumenta a velocidade de movimento até 150 pontos (a pé), a cavalo sem limite.
 W dół	Para baixo
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Não há dbdata_stamp.txt na pasta do jogo - o zip foi extraído noutro lugar?
 W górę	Para cima
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	Num cofre verde vivo podem encontrar-se armas, faixas ou insígnias do Zodíaco.
 W klatce: %s	Na gaiola: %s
 W magazynie nie ma stosów do połączenia.	No armazém não há pilhas para juntar.
 W magazynie: %s szt.	No armazém: %s un.
 W pobliżu jest zakryta [5].	Há um [5] virado para baixo por perto.
+W przypadku oddania uszkodzonego przedmiotu do analizy Biologa, będziesz mógł oddać następny bez potrzeby odczekania czasu.	Se você entregar um item danificado para análise do Biólogo, poderá entregar o próximo sem precisar esperar.
 W przypadku użycia Burzy Szponów z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Burzy Szponów o 5 sekund.	Ao usar Tempestade de Garras, com %d%% de probabilidade reduz em 5 segundos o tempo de recarga seguinte da Tempestade de Garras.
 W przypadku użycia Fali Śmierci z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Fali Śmierci o 5 sekund.	Ao usar Onda da Morte, com %d%% de probabilidade reduz em 5 segundos o tempo de recarga seguinte da Onda da Morte.
 W przypadku użycia Meteoru z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Meteoru o 5 sekund.	Ao usar Meteoro, com %d%% de probabilidade reduz em 5 segundos o tempo de recarga seguinte do Meteoro.
@@ -7152,6 +7363,7 @@ W skrzyni był Bilet Skarbów!	O baú tinha um Bilhete do Tesouro!
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	O cofre contém uma recompensa valiosa para ti. Recompensa por completar os puzzles de pesca em 10 ou menos tentativas. Pode ser aberto três vezes.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	O cofre contém uma recompensa valiosa para ti. Recompensa por completar os puzzles de pesca em 11-24 tentativas. Pode ser aberto duas vezes.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	O cofre contém uma recompensa valiosa para ti. Recompensa por completar os puzzles de pesca em 25 ou mais tentativas. Pode ser aberto uma vez.
+W slocie	Fica
 W sprzedaży są cenne przedmioty (%d), kontynuować?	Há itens valiosos à venda (%d), continuar?
 W stacku jest: %d szt.	Na pilha há: %d un.
 W stosie: %d szt. za %s	Na pilha: %d un. por %s
@@ -7241,6 +7453,7 @@ Wartość bonusu taka albo wyższa	Valor do bónus este ou superior
 Wartość sklepu przekracza 2 miliardy Yang.	O valor da loja excede 2 mil milhões de Yang.
 Warunek: bonus o co najmniej podanej wartości	Condição: bónus com pelo menos o valor indicado
 Warunki	Condições
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Os requisitos da transformação (masmorra, mapa de evento, nível de monstro inválido, nenhum monstro nas proximidades)
 Warunki Użytkowania	Termos de Utilização
 WawozPlnW 1106 15997	Garganta V. Norte 1106 15997
 Waz Kerberos	Serpente de Cérbero
@@ -7547,9 +7760,14 @@ Wymagany poziom do zakupu: %d	Nível necessário para comprar: %d
 Wymagany poziom postaci: 75	Nível de personagem necessário: 75
 Wymagany poziom: %d	Nível necessário: %d
 Wymiana ksiąg umiejętności	Troca de livros de habilidades
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Trocar por 1 Varinha Floco de Neve
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Para poderes voltar a trocar, tens de esperar:
 Wymiana u: %s	Troca com: %s
 Wymiana: %s	Troca: %s
 Wymiany	Trocas
+Wymiany możesz dokonać 3x podczas eventu.	Podes trocar 3x durante o evento.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Podes trocar 5x num período de 24 horas. Tempo restante até à reinicialização:
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Podes trocar 5x num período de 24 horas. Tempo restante até à reinicialização: -
 Wymienić %d ksiąg na %d nowych za %s Yang?	Trocar %d livros por %d novos por %s Yang?
 Wyniki odświeżają się co minutę.	Os resultados são atualizados a cada minuto.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	Cai da Concha das Profundezas nas Ruínas de Atlântida. Entrega-o à Coluna de Conchas correta.
@@ -7606,11 +7824,13 @@ Wył	Desl
 Wyłowione ryby	Peixes pescados
 Wyłącz	Desligar
 Wyłączone	Desligado
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Desligado - Buffi não lançará este reforço.
 Wyłączone - decydują tylko warunki poniżej	Desligado - decidem apenas as condições abaixo
 Wyłączono tryb edycji sklepu.	Modo de edição da loja desativado.
 Wyłączony	Desligado
 Wyślij boty	Enviar bots
 Wzgórze Wukonga	Colina de Wukong
+Wziąć udział mogą tylko postaci od poziomu 60.	Só podem participar personagens a partir do nível 60.
 Wzmacnia losową wolę SungMa.	Reforça uma vontade SungMa aleatória.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	Reforça uma vontade SungMa aleatória. Ao adicioná-lo, há uma probabilidade de obter um bónus duplo.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	Reforça a força do parceiro.|Reforça: Inteligência (++), nível da personagem.
@@ -7620,6 +7840,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	Reforça a tua Vontade de S
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	Reforça a tua Vontade de SungMa (VIT) em +5 durante 30 min.
 Wzmacniające	De Reforço
 Wzmocnienie (max. 5)	Reforço (máx. 5)
+Wzmocnienie Echa	Reforço do Eco
 Wzmocnienie Obrony +%d%%	Reforço de Defesa +%d%%
 Wzmocnienie obrony	Reforço de defesa
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	Reforça a tua lâmina com um poderoso espírito.|Reforça: Inteligência (++), nível da personagem.
@@ -7678,11 +7899,13 @@ Włącz	Ligar
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	Ativar / desativar o filtro (desativado: recolhes tudo)
 Włącza je właściciel serwera w launcherze.	O dono do servidor ativa-os no launcher.
 Włącza tryb nocy na większości map.	Ativa o modo noite na maioria dos mapas.
+Włączone - Buffi rzuca to wzmocnienie.	Ligado - Buffi lança este reforço.
 Włączono tryb edycji sklepu.	Modo de edição da loja ativado.
 Włączony	Ligado
 Wściekły Cierń	Espinho Furioso
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Furioso, espinhoso e implacável. Arma para Jovens Heróis: desaparece 15 dias após ser recebida (mesmo se equipada). Não pode ser melhorada, alterada, receber bónus, receber pedras espíritas, ser trocada, vendida nem guardada no armazém.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	X/Y em metros globais. Ctrl + clique no mapa = teletransporte.
+YOHARA+ i misje	YOHARA+ e missões
 Ya-Sang-Gab	Ya-Sang-Gab
 Yang na zabójstwo	Yang por abate
 Yang z potworów +%d%%	Yang de monstros +%d%%
@@ -7728,6 +7951,7 @@ Z jaja: %s	Do ovo: %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	De cada espaço podes comprar uma coisa por oferta.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	Com um traje a condizer: +800 PV, +15 de Valor de Ataque
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	Com um penteado a condizer: +800 PV, +15 de Valor de Ataque
+Z poziomem Czempiona: +50%, +10%, +5%	Com Nível de Campeão: +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	Com %d%% de probabilidade reinicia o tempo de recarga das tuas habilidades
 Z łukiem	Com arco
 Z. Eliksir Mocy Płn. W.	Elixir Dourado do Poder do Vento N.
@@ -7847,6 +8071,7 @@ Zamarznięty Wódz Wojenny	Senhor da Guerra Congelado
 Zamarznięty Zwiadowca	Batedor Congelado
 Zamarznięty Łowca	Caçador Congelado
 Zamek Przeznaczenia	Fechadura do Destino
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Fecha o jogo e inicia-o pelo MT2009-Yohara-Patcher.exe - ele descarrega os ficheiros sozinho.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	Fecha a troca ou a janela de criação de loja antes de juntares ou ordenares itens.
 Zamknij liste	Fechar lista
 Zamknij najpierw handel, sklep i magazyn.	Fecha primeiro a troca, a loja e o armazém.
@@ -7906,6 +8131,7 @@ Zawiera losowy przedmiot.	Contém um item aleatório.
 Zawiera losowy przedmiot. Może zawierać księgę do nauki 9. umiejętności.	Contém um item aleatório. Pode conter um livro para aprender a 9.ª habilidade.
 Zawiera losowy rzadki przedmiot. Nagroda za pokonanie Bossa Świata.	Contém um item raro aleatório. Recompensa por derrotar um Boss Mundial.
 Zawiera losową księgę umiejętności konia.	Contém um livro de habilidade de cavalo aleatório.
+Zawiera losową księgę umiejętności peta.	Contém um livro de habilidade de pet aleatório.
 Zawiera misję w Wąwozie Północnego Wiatru, za którą otrzymasz nagrodę, jeśli ją pomyślnie ukończysz. Od poziomu: 120.	Contém uma missão na Garganta do Vento Norte, pela qual receberás uma recompensa se a concluíres com sucesso. A partir do nível 120.
 Zawiera nagrody dla dzielnych wojowników służących w Dolinie Seungryong.	Contém recompensas para os bravos guerreiros que servem no Vale de Seungryong.
 Zawiodłeś.	Falhaste.
@@ -7916,6 +8142,8 @@ Zaznacz wszystkie	Selecionar todas
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	As missões selecionadas desaparecerão da lista como se nunca tivessem existido.
 Zaznaczone: %d z %d	Selecionadas: %d de %d
 Zaznaczony/Losowy cel	Alvo marcado/aleatório
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	Carregue suas Animasferas com 30 vidas para obter acesso ao Templo do Zodíaco.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	Carregue suas Animasferas com 30 vidas para obter acesso ao Templo do Zodíaco. Item negociável.
 Założone części zestawu: %d/%d	Peças do conjunto equipadas: %d/%d
 Założone części zestawu: %d/2	Peças do conjunto equipadas: %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	Equipado por ti - o companheiro não o retirará
@@ -7929,6 +8157,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	Recolhe insígnias para as trocar por baús ou material de melhoria.
 Zbieranie dla Biologa zamiast bicia poziomow.	Recolha para o Biólogo em vez de subir de nível.
 Zbierz %(n)s ziół	Recolhe %(n)s ervas
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Recolhe 12 Bolas de Neve e 12 Ramos de Homem de Neve e troca-os por uma Varinha Floco de Neve.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Junta as quatro e recebes o Feitiço Floco de Neve.
 Zbierz yang	Recolhe Yang
 Zbierz zioła	Colher ervas
 Zbir Piekielnej Wieży	Bandido da Torre Infernal
@@ -7994,6 +8224,8 @@ Zespawnowano bossow: %s/%s.	Bosses gerados: %s/%s.
 Zestaw %d	Conjunto %d
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	Conjunto de 24 cartas Okey. Clica com o botão direito para o adicionares - um jogo de Okey custa 1 conjunto de cartas e 30 000 Yang.
 Zestaw Opieki nad Koniem	Kit de Cuidados do Cavalo
+Zestaw Płatków Śniegu (Kometa i Bambi)	Conjunto Floco de Neve (Cometa e Bambi)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Conjunto Floco de Neve (Cometa e Bambi);Experiência +50%, forte contra Metins +3%
 Zestaw kostiumów	Conjunto de Trajes
 Zestaw kostiumów:	Conjunto de trajes: 
 Zestaw:	Conjunto: 
@@ -8026,6 +8258,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	Terras da guilda: atualiz
 Ziemie neutralne	Terras neutras
 Ziemiopust 3069 10174	Terradeserta 3069 10174
 Ziemne Pnącze	Trepadeira da Terra
+Zimowe Czary	Feitiço de Inverno
+Zimowe Czary (cząstki czaru):	Feitiço de Inverno (partes do feitiço):
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
 Zioła	Ervas
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Erva alterada pelo poder de Sung Mahi. Necessária para preparar elixires do vento norte. Os elixires são preparados pelo herbanário Huahn-So (Bokjung, Bakra, Jayang).
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Erva alterada pelo poder de Sung Mahi. Necessária para preparar elixires da terra. Os elixires são preparados pelo herbanário Huahn-So (Bokjung, Bakra, Jayang).
@@ -8065,6 +8315,7 @@ Zmien poziom konia	Alterar nível do cavalo
 Zmien range	Alterar rank
 Zmien skille	Alterar skills
 Zmienia bonusy mitycznego Smoczego Kamienia w oknie Smoczej Alchemii (zakładka zmiany bonusów).	Altera os bónus da Pedra do Dragão mítica na janela da Alquimia de Pedra do Dragão (separador de alteração de bónus).
+Zmienia imię aktywnego peta (dodatkowo 100.000 yang).	Muda o nome do pet ativo (mais 100.000 yang).
 Zmienia imię zwierzaka domowego (100.000 Yang).	Altera o nome do animal de estimação (100.000 Yang).
 Zmienia z niewielkim prawdopodobieństwem 6. i 7. bonus. Przeciągnij na przedmiot: ma 12% szansy na zmianę 6. i 7. bonusu, pierwsze 5 bonusów pozostaje bez zmian. Przy niepowodzeniu przedmiot się zużywa, a bonusy zostają takie jak były.	Altera, com uma pequena probabilidade, o 6.º e o 7.º bónus. Arrasta para o item: tem 12% de probabilidade de alterar o 6.º e o 7.º bónus; os primeiros 5 bónus mantêm-se inalterados. Em caso de falha, o item é consumido e os bónus ficam como estavam.
 Zmienic ceny wszystkich przedmiotow na: %s?	Alterar os preços de todos os itens para: %s?
@@ -8165,6 +8416,7 @@ Zrzutka yang	Coleta de Yang
 Zrób miejsce w ekwipunku.	Faz espaço no inventário.
 Zręczność	Destreza
 Zsiadam po buffy	A desmontar para buffs
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Ao desmontar, o selo da montaria volta ao inventário
 Zsiądź z konia, aby go rozwijać.	Desmonta para treinar o cavalo.
 Zung-Seon	Zung-Seon
 Zupa Grzybowa	Sopa de Cogumelos
@@ -8198,6 +8450,7 @@ Zwiększa Obronę	Aumenta a Defesa
 Zwiększa Obronę i pomaga wygrać.|Wzmacnia: Witalność (++), Siła (+).	Aumenta a Defesa e ajuda a vencer.|Reforça: Vitalidade (++), Força (+).
 Zwiększa Szybkośc Ruchu	Aumenta a Velocidade de Movimento
 Zwiększa Szybkość Ruchu o 30 na 30 minut. Efekt utrzymuje się po śmierci.	Aumenta a Rapidez de Movimento em 30 durante 30 minutos. O efeito mantém-se após a morte.
+Zwiększa Twoją Szybkość Ataku o 10% na okres 30 minut. Niezdatna do handlu.	Aumenta sua Rapidez de Ataque em 10% por 30 minutos. Não pode ser negociado.
 Zwiększa efektywność mikstur regeneracyjnych.	Aumenta a eficácia das poções de regeneração.
 Zwiększa ilość Punktów Energii o 20% przez 30 min.	Aumenta os teus Pontos de Energia em 20% durante 30 min.
 Zwiększa ilość Punktów Życia o 20% na okres 30 minut.	Aumenta os teus Pontos de Vida em 20% durante 30 minutos.
@@ -8332,6 +8585,7 @@ Zwykły sklep	Loja comum
 Zwykły sklep | %s	Loja comum | %s
 Zwój Błyskawicy	Pergaminho do Relâmpago
 Zwój Imienia Buffi	Pergaminho do Nome do Buffi
+Zwój Imienia Peta	Pergaminho de Nome do Pet
 Zwój Inkarnacji	Pergaminho da Encarnação
 Zwój Klątwy	Pergaminho da Maldição
 Zwój Lodu	Pergaminho do Gelo
@@ -8399,7 +8653,11 @@ Złów ryby	Pesca peixes
 [NIE]	[NÃO]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[Ficheiros do cliente] Ou inicia o jogo através do MT2009-Patcher.exe - ele descarrega-os sozinho do painel do servidor.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[Ficheiros do cliente] Tens ficheiros do cliente desatualizados - os novos itens podem não funcionar e as descrições podem não corresponder.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Ficheiros do cliente] Os ficheiros pack\\dbdata não são os do zip - extraído com o jogo aberto?
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[Ficheiros do cliente] Descarrega os ficheiros atuais do cliente no painel: Editor da base de dados -> Aplicar -> Descarregar ficheiros atuais do cliente (zip) e extrai-os para a pasta do jogo.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Ficheiros do cliente] Os teus ficheiros vêm de um zip diferente das alterações atuais do servidor.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Ficheiros do cliente] Não há dbdata_stamp.txt na pasta do jogo - o zip foi extraído noutro lugar?
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Ficheiros do cliente] Fecha o jogo e inicia-o pelo MT2009-Yohara-Patcher.exe, ou extrai o zip do painel (com o jogo fechado) diretamente na pasta do metin2client.exe.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[Caça ao Tesouro] Nova ronda alcançada!
 [Sklep]	[Loja]
 [TAK]	[SIM]
@@ -8414,8 +8672,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Atacas os inimigos diretamente.|Reforça: Força (++), Destreza (+), Vitalidade (+).
 autotarget: no Kolejny cel row in the game options	autotarget: não há linha Próximo Alvo nas opções do jogo
 bez bonusu	sem bónus
+bez limitu czasu	sem limite de tempo
 bije wszystko w pobliżu	ataca tudo por perto
 bonusów 1-5 spoza warunków	bónus 1-5 fora das condições
+brak	em falta
 brak bonusu	sem bónus
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8447,6 +8707,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	a cada (horas)
 czas trwania wraca do 100%, bonusy i umiejętności	a duração volta a 100%, os bónus e as habilidades
+czeka w miejscu	espera no lugar
 czekamy na kolejnego bossa	a aguardar o próximo chefe
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	dá até 4 bónus - cada um ativa-se sozinho em combate, com probabilidade
 dni	dias
@@ -8475,6 +8736,7 @@ i zmień na GPU TNL.	e muda para GPU TNL.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	mínima de dano exigida. Sair do mapa ou terminar a sessão
 informacje o niej oraz przedmioty,	informações sobre ela e os itens
 inna mapa	outro mapa
+jest	obtido
 jeśli wyprawa jest dostępna.	se a expedição estiver disponível.
 kodu Captcha. Proszę o jego poprawne	de um código Captcha. Introduz-o corretamente
 księga Twojej klasy i drogi. Stos liczy się cały.	livro aleatório da tua classe e caminho. A pilha conta inteira.
@@ -8544,6 +8806,7 @@ rodzaj bez filtra	tipo sem filtro
 rodzaj wyłączony	tipo desativado
 rozbijają kamień i wchodzą do wieży.	destroem a pedra e entram na torre.
 rozdanie kończy się bez punktów.	a distribuição termina sem pontos.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	extrai-o com o jogo fechado diretamente na pasta do metin2client.exe (substitui os ficheiros).
 ryby i zapasowe narzędzia.	peixes e ferramentas sobresselentes.
 ręcznie	manualmente
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	o servidor não responde (falta a correção autohunttest) - não iniciado.
@@ -8598,6 +8861,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	parada - a Auto Caça normal arrancou.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	armaduras e trajes entre si, aspeto de arma com armas do mesmo tipo.
 zeruje Twoje obrażenia.	repõe o teu dano a zero.
+zmiany nie zostały spełnione.	não foram cumpridos.
 zmieniła się cena albo ilość	o preço ou a quantidade mudou
 zostają, a zwierzak zachowuje 80% swojego wieku.	mantêm-se e o animal conserva 80% da sua idade.
 zostanie zresetowany.	será reiniciado.
@@ -8670,6 +8934,8 @@ zwykłe Auto Łowy zatrzymane.	a Auto Caça normal foi parada.
 Łowca Snów	Apanhador de Sonhos
 Łowienie i kopanie	Pesca e mineração
 Łowienie ryb	Pesca
+Łucznicy	Arqueiros
+Łucznicy: najpierw moby bijące z daleka	Arqueiros: primeiro os monstros à distância
 Łucznik	Arqueiro
 Łucznik Gong	Arqueiro Gong
 Łucznik P. Wieży	Arqueiro da Torre Inf.
@@ -8720,6 +8986,9 @@ zwykłe Auto Łowy zatrzymane.	a Auto Caça normal foi parada.
 Śnieżna Czapa Leoparda+	Gorro de Leopardo da Neve+
 Śnieżna Czapa Zajęcza	Gorro de Coelho da Neve
 Śnieżna Czapa Zajęcza+	Gorro de Coelho da Neve+
+Śnieżna Czar. Różdżka	Varinha Floco de Neve
+Śnieżna Kometa	Cometa Floco de Neve
+Śnieżna kula	Bola de Neve
 Śnieżny Bambi	Bambi da Neve
 Śnieżny Kwiat	Flor de Neve\r\n
 Śnieżny Leonidas	Leonidas da Neve
@@ -8765,6 +9034,7 @@ zwykłe Auto Łowy zatrzymane.	a Auto Caça normal foi parada.
 Święty Efekt Zestawu	Efeito de Conjunto Sagrado
 Święty Kowal Zestawu	Ferreiro do Conjunto Sagrado
 Święty Miecz Bogów+	Espada Sagrada dos Deuses+
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	O Pai Natal nas capitais dá o Feitiço Floco de Neve (a partir do nível 60). Com o feitiço, os monstros largam Bolas de Neve e Ramos de Homem de Neve - troca-os por uma Varinha Floco de Neve, que transforma monstros em Homens de Neve. Um Homem de Neve derrotado deixa uma Caixa Forte Floco Neve.
 Święty Odłamek	Fragmento de Poder Sagrado
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	Uma flor sagrada do jardim do Deus Dragão. Serve para melhorar o equipamento.
 Śś	Śś
@@ -8809,138 +9079,3 @@ zwykłe Auto Łowy zatrzymane.	a Auto Caça normal foi parada.
 Żądza Krwi +%.0f	Sede de Sangue +%.0f
 Żż	Żż
 żadne	nenhuma
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Só podes doar experiência à guilda até ao nível 119 inclusive (a partir do nível 120 não).
-Najemnicy	Mercenários
-Koloseum	Coliseu
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	Ocultar Buffi (próprios e de outros; os buffs continuam a funcionar)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	O teu cliente está desatualizado (cliente %s, o servidor requer %s) - executa o patcher do Yohara.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	O teu cliente é demasiado recente para esta versão do servidor (cliente %s, servidor %s) - atualiza o servidor (launcher/VPS).
-Poz. / CL	Nív. / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	O teu lugar: %d   (Nível de Campeão: %d, exp.: %s)
-Łucznicy	Arqueiros
-Łucznicy: najpierw moby bijące z daleka	Arqueiros: primeiro os monstros à distância
-Echo Siły	Eco da Força
-Echo Umiejętności	Eco da Habilidade
-Wzmocnienie Echa	Reforço do Eco
-Przebudzenie Echa	Despertar do Eco
-Echa Mocy	Ecos do Poder
-Czas gry	Tempo de Jogo
-Włączone - Buffi rzuca to wzmocnienie.	Ligado - Buffi lança este reforço.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Desligado - Buffi não lançará este reforço.
-Kliknij, aby włączyć lub wyłączyć.	Clica para ligar ou desligar.
-YOHARA+ i misje	YOHARA+ e missões
-Do EQ	Ao inv.
-W slocie	Fica
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Ao desmontar, o selo da montaria volta ao inventário
-Księga Lidera+	Livro do Líder+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Enquanto o líder do grupo usar este livro, o grupo recebe 100% mais pontos de experiência. (Não pode ser trocado!)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); pt machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	Evento Floco de Neve
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Trocar por 1 Varinha Floco de Neve
-Wymiany możesz dokonać 3x podczas eventu.	Podes trocar 3x durante o evento.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Podes trocar 5x num período de 24 horas. Tempo restante até à reinicialização:
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Podes trocar 5x num período de 24 horas. Tempo restante até à reinicialização: -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Recolhe 12 Bolas de Neve e 12 Ramos de Homem de Neve e troca-os por uma Varinha Floco de Neve.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Pode ser trocado por 15 Varinhas Floco de Neve.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Podes receber Bolas de Neve ao derrotar monstros com o Feitiço Floco de Neve ativo.
-Śnieżna kula	Bola de Neve
-Gałązka bałwana	Ramo de Homem de Neve
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Podes receber Ramos de Homem de Neve ao derrotar monstros com o Feitiço Floco de Neve ativo.
-Otrzymujesz 1 śnieżkę.	Recebeste 1 Bola de Neve.
-Otrzymujesz 1 gałązkę bałwana.	Recebeste 1 Ramo de Homem de Neve.
-Spróbuj ponownie za %d min.	Tenta novamente dentro de %d minutos.
-Event Płatków Śniegu dobiegł końca.	O Evento Floco de Neve terminou.
-Rozpoczął się Event Płatków Śniegu.	O Evento Floco de Neve começou!
-Nie możesz już tego zrobić, ponieważ event skończył się.	O evento terminou. Já não podes fazer isso.
-Nie możesz już tego wymienić.	Já não podes trocar isso.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Ainda precisas de 15 Varinhas Floco de Neve.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Para poderes voltar a trocar, tens de esperar:
-Masz za mało śnieżek lub gałązek bałwana.	Não tens Bolas de Neve ou Ramos de Homem de Neve suficientes.
-Wziąć udział mogą tylko postaci od poziomu 60.	Só podem participar personagens a partir do nível 60.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Evento Floco de Neve: recebeste o Feitiço Floco de Neve.
-Nie możesz posiadać jeszcze większej liczby śnieżek.	Não podes ter mais Bolas de Neve.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Não podes ter mais Ramos de Homem de Neve.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Os requisitos da transformação (masmorra, mapa de evento, nível de monstro inválido, nenhum monstro nas proximidades)
-zmiany nie zostały spełnione.	não foram cumpridos.
-Czar Płatków Śniegu	Feitiço Floco de Neve
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Podes recolher Bolas de Neve e Ramos de Homem de Neve dos monstros derrotados.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Evento Floco de Neve: a janela do evento chega com uma atualização do cliente. Faz as trocas com o Pai Natal na capital.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Recebeste uma Varinha Floco de Neve.
-Otrzymujesz Śnieżnego Bambi.	Recebeste um Bambi Floco de Neve.
-Otrzymujesz Śnieżną Kometę.	Recebeste um Cometa Floco de Neve.
-bez limitu czasu	sem limite de tempo
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Feitiço Floco de Neve;Podes recolher Bolas de Neve e Ramos de Homem de Neve dos monstros derrotados.;Experiência +30%, probabilidade de itens +5%, forte contra monstros +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	O Pai Natal nas capitais dá o Feitiço Floco de Neve (a partir do nível 60). Com o feitiço, os monstros largam Bolas de Neve e Ramos de Homem de Neve - troca-os por uma Varinha Floco de Neve, que transforma monstros em Homens de Neve. Um Homem de Neve derrotado deixa uma Caixa Forte Floco Neve.
-Śnieżna Czar. Różdżka	Varinha Floco de Neve
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Usa este item para transformares os monstros nas proximidades e no teu patamar de níveis em Homens de Neve (até 8 monstros). Os Bosses e Pedras Metin não podem ser transformados e a Varinha não funciona em masmorras. Tempo de Carregamento: 30 min. Atenção! A Varinha é consumida quando é usada, mesmo se não existirem monstros nas proximidades que possam ser transformados! Evento Floco de Neve.
-Skrzynia Płatków Śniegu	Caixa Forte Floco Neve
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Um Homem de Neve deixou cair este cofre, que contém várias recompensas. Não negociável. Evento Floco de Neve.
-Śnieżna Kometa	Cometa Floco de Neve
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; pt machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	Nível 2.
-Stopień 3.	Nível 3.
-Stopień 4.	Nível 4.
-Kamień Metin	Pedra Metin
-Zimowe Czary	Feitiço de Inverno
-Zimowe Czary (cząstki czaru):	Feitiço de Inverno (partes do feitiço):
-jest	obtido
-brak	em falta
-Otrzymano	obtido
-Nie otrzymano	não obtido
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Junta as quatro e recebes o Feitiço Floco de Neve.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Feitiço Floco de Neve;Podes recolher Bolas de Neve e Ramos de Homem de Neve dos monstros derrotados.;Experiência +30%, probabilidade de itens +5%, forte contra monstros +3%;Com Nível de Campeão: +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Experiência +30%, probabilidade de itens +5%, forte contra monstros +3%
-Z poziomem Czempiona: +50%, +10%, +5%	Com Nível de Campeão: +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Conjunto Floco de Neve (Cometa e Bambi);Experiência +50%, forte contra Metins +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	Conjunto Floco de Neve (Cometa e Bambi)
-Doświadczenie +50%, silny przeciwko Metinom +3%	Experiência +50%, forte contra Metins +3%
-Stopień 2.: Otrzymano	Nível 2.: obtido
-Stopień 2.: Nie otrzymano	Nível 2.: não obtido
-Stopień 3.: Otrzymano	Nível 3.: obtido
-Stopień 3.: Nie otrzymano	Nível 3.: não obtido
-Stopień 4.: Otrzymano	Nível 4.: obtido
-Stopień 4.: Nie otrzymano	Nível 4.: não obtido
-Kamień Metin: Otrzymano	Pedra Metin: obtido
-Kamień Metin: Nie otrzymano	Pedra Metin: não obtido
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Nível 2. em falta, Nível 3. em falta, Nível 4. em falta, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Nível 2. obtido, Nível 3. em falta, Nível 4. em falta, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Nível 2. em falta, Nível 3. obtido, Nível 4. em falta, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Nível 2. obtido, Nível 3. obtido, Nível 4. em falta, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Nível 2. em falta, Nível 3. em falta, Nível 4. obtido, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Nível 2. obtido, Nível 3. em falta, Nível 4. obtido, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Nível 2. em falta, Nível 3. obtido, Nível 4. obtido, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: não obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Nível 2. obtido, Nível 3. obtido, Nível 4. obtido, Pedra Metin em falta
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Nível 2. em falta, Nível 3. em falta, Nível 4. em falta, Pedra Metin obtido
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Nível 2. obtido, Nível 3. em falta, Nível 4. em falta, Pedra Metin obtido
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Nível 2. em falta, Nível 3. obtido, Nível 4. em falta, Pedra Metin obtido
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: não obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Nível 2. obtido, Nível 3. obtido, Nível 4. em falta, Pedra Metin obtido
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Nível 2. em falta, Nível 3. em falta, Nível 4. obtido, Pedra Metin obtido
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: não obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Nível 2. obtido, Nível 3. em falta, Nível 4. obtido, Pedra Metin obtido
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: não obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Nível 2. em falta, Nível 3. obtido, Nível 4. obtido, Pedra Metin obtido
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Feitiço de Inverno;Nível 2.: obtido;Nível 3.: obtido;Nível 4.: obtido;Pedra Metin: obtido;Junta as quatro e recebes o Feitiço Floco de Neve.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Nível 2. obtido, Nível 3. obtido, Nível 4. obtido, Pedra Metin obtido
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Não há dbdata_stamp.txt na pasta do jogo - o zip foi extraído noutro lugar?
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Os ficheiros pack\\dbdata não são os do zip - extraído com o jogo aberto?
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	Os teus ficheiros vêm de um zip diferente das alterações atuais do servidor.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Fecha o jogo e inicia-o pelo MT2009-Yohara-Patcher.exe - ele descarrega os ficheiros sozinho.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ou no painel: Editor da base de dados -> Aplicar -> Descarregar ficheiros atuais do cliente (zip),
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	extrai-o com o jogo fechado diretamente na pasta do metin2client.exe (substitui os ficheiros).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Ficheiros do cliente] Fecha o jogo e inicia-o pelo MT2009-Yohara-Patcher.exe, ou extrai o zip do painel (com o jogo fechado) diretamente na pasta do metin2client.exe.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Ficheiros do cliente] Não há dbdata_stamp.txt na pasta do jogo - o zip foi extraído noutro lugar?
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Ficheiros do cliente] Os ficheiros pack\\dbdata não são os do zip - extraído com o jogo aberto?
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Ficheiros do cliente] Os teus ficheiros vêm de um zip diferente das alterações atuais do servidor.

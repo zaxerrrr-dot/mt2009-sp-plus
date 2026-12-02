@@ -1,10 +1,10 @@
-# MT2009_PLUS_LANGUAGE_V1 - our engine code's lines (tools/i18n/data/server_custom_pl.tsv)
-# Polish<TAB>ro (by hand; UTF-8). tools/i18n/extract_server_texts.py --check ro lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>ro (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   #%d %s = %d, odnowienie %d s: %s	  #%d %s = %d, reîncărcare %d s: %s
   %u %s - jeszcze %u min	  %u %s - încă %u min
   %u %s - na stałe	  %u %s - permanent
  (bot, także odpoczynek)	 (bot, inclusiv odihna)
  i premie do dropu	 şi bonusuri la drop
+ Nagroda trafila do ekwipunku.	 Recompensa a ajuns în inventar.
 %s (offline): zapis do player.quest się nie udał.	%s (offline): salvarea în player.quest a eşuat.
 %s idzie do kogos, kto go zawolal, i nie przyjmie teraz pojedynku.	%s merge la cineva care l-a chemat şi nu acceptă acum un duel.
 %s idzie z rajdem i nie przyjmie teraz pojedynku.	%s e într-un raid şi nu acceptă acum un duel.
@@ -22,6 +22,7 @@
 %s posiada teraz żywioł: %s!	%s are acum elementul: %s!
 %s przyjmuje zaproszenie do gildii %s.	%s acceptă invitaţia în breasla %s.
 %s Sung Ma ma juz najwyzsza wartosc (%d).	%s Sung Ma are deja cea mai mare valoare (%d).
+%s wzywa swoich sluzacych!	%s îşi cheamă servitorii!
 %s: %d/3 części - efekt zestawu aktywny	%s: %d/3 piese - efectul setului e activ
 %s: %s nie ma dziennego limitu (odpoczynek jest tylko botom w grze).	%s: %s nu are limită zilnică (odihna e doar pentru boţii din joc).
 %s: %s, koniec za %ld min, nagrody jeszcze %ld min, wartosc %d, flaga %s = %d	%s: %s, se termină în %ld min, recompense încă %ld min, valoare %d, flag %s = %d
@@ -30,6 +31,8 @@
 %s: ten gracz jest na Twojej liście zablokowanych.	%s: acest jucător e pe lista ta de blocaţi.
 %s: ten gracz nie przyjmuje od Ciebie zaproszeń.	%s: acest jucător nu acceptă invitaţii de la tine.
 %s: tytułów %u, założony %u	%s: titluri %u, purtat %u
+/dungeon_reset <nick> [loch|all] (/resetdungi) - zeruje dzisiejszy limit wypraw postaci.	/dungeon_reset <nick> [loch|all] (/resetdungi) - resetează limita zilnică de expediţii în temniţe a personajului.
+[224]Mission complete. As soon as the group leader hits the button, you will be teleported directly to level %u.	[224]Misiune îndeplinită. Imediat ce liderul grupului apasă butonul, vei fi teleportat direct la nivelul %u.
 [Buffi] Buffi dostępna od %d poziomu.	[Buffi] Buffi e disponibilă de la nivelul %d.
 [Buffi] To miejsce Buffi przyjmuje tylko: %s.	[Buffi] Acest loc Buffi acceptă doar: %s.
 [Buffi] Tę umiejętność trenuje Księga Umiejętności: %s (szaman).	[Buffi] Această abilitate se antrenează cu Cartea de Abilităţi: %s (şaman).
@@ -37,10 +40,12 @@
 [Gildia] Boty zbieraja tylko materialy na budowe: Pien, Kamien Weglowy, Dykta.	[Breaslă] Boţii adună doar materiale de construcţie: Buştean, Piatră de Cărbune, Placaj.
 [Gildia] Brak miejsca w ekwipunku.	[Breaslă] Nu e loc în inventar.
 [Gildia] Budynek nie miesci sie na terenie gildii. Przesun go blizej srodka terenu.	[Breaslă] Clădirea nu încape pe terenul breslei. Mut-o mai aproape de centrul terenului.
+[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Breaslă] Poţi dona experienţă breslei doar până la nivelul 119 inclusiv (de la nivelul 120 nu).
 [Gildia] Ilosc: od 1 do %d sztuk.	[Breaslă] Cantitate: de la 1 la %d bucăţi.
 [Gildia] Jedna misja na przedmioty juz trwa - anuluj ja, zeby zlecic nowa.	[Breaslă] O misiune pentru obiecte e deja în curs - anuleaz-o ca să dai una nouă.
 [Gildia] Jedna zrzutka juz trwa - poczekaj, az sie skonczy, albo ja anuluj.	[Breaslă] O colectă e deja în curs - aşteaptă să se termine sau anuleaz-o.
 [Gildia] Misja anulowana - przedmioty z banku wracaja do botow, ktore je przyniosly.	[Breaslă] Misiune anulată - obiectele din bancă se întorc la boţii care le-au adus.
+[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Breaslă] Cu Nivel de Campion nu poţi dona experienţă breslei.
 [Gildia] Nie ma trwajacej misji na przedmioty.	[Breaslă] Nu există nicio misiune pentru obiecte în curs.
 [Gildia] Nie ma trwajacej zrzutki.	[Breaslă] Nu există nicio colectă în curs.
 [Gildia] Nie ma wyprawy do odwolania (w wiezy nie da sie juz jej odwolac).	[Breaslă] Nu există nicio expediţie de anulat (în turn nu mai poate fi anulată).
@@ -84,11 +89,28 @@
 [Zlap Krola] Tego mozna uzyc tylko w czasie eventu.	[Prinde Regele] Asta poate fi folosit doar în timpul evenimentului.
 [Zlap Krola] Zrob miejsce w ekwipunku, zeby odebrac nagrode.	[Prinde Regele] Fă loc în inventar ca să primeşti recompensa.
 Auto-obnizka: od 1 do %d%% co 1-%d godzin.	Auto-reducere: de la 1 la %d%% la fiecare 1-%d ore.
+Azrael (BŚ)	Azrael (BM)
+Bagjanamu (BŚ)	Bagjanamu (BM)
 Balathor pokonany! Zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor învins! Şi-a lăsat comoara în urmă - luaţi-vă recompensa. Ieşirea din criptă peste %s.
 balathor skip: nie ma etapu do pominiecia (tylko w Krypcie, w trakcie rajdu)	balathor skip: nu există etapă de sărit (doar în Criptă, în timpul raidului)
 Balathor uciekł, ale zostawił po sobie swój skarb - odbierzcie nagrodę. Opuszczenie krypty za %s.	Balathor a fugit, dar şi-a lăsat comoara în urmă - luaţi-vă recompensa. Ieşirea din criptă peste %s.
 Balathor zwyciężył - wyprawa nieudana, bez nagrody. Opuszczenie krypty za %s.	Balathor a câştigat - expediţie eşuată, fără recompensă. Ieşirea din criptă peste %s.
+Battle Pass: dane wczytane ponownie.	Battle Pass: date reîncărcate.
+Battle Pass: misja powtarzalna ukonczona (%u. raz)!%s	Battle Pass: misiune repetabilă finalizată (a %u-a oară)!%s
+Battle Pass: misja ukonczona!%s	Battle Pass: misiune finalizată!%s
+Battle Pass: misje wczytane ponownie (%u).	Battle Pass: misiunile au fost reîncărcate (%u).
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: recompensa finală a acestui sezon a fost deja ridicată.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: finalizează mai întâi toate misiunile sezonului.
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: toate misiunile sezonului sunt finalizate - ridică recompensa finală!
+Before you open the Cor Draconis, you have to complete the Dragon Stone quest and activate the Dragon Stone Alchemy.	Înainte de a deschide Cor Draconis, trebuie să finalizezi misiunea Piatra Dragon şi să activezi Alchimia Pietrei Dragon.
+Bonus level: Destroy a Metin stone.	Nivel bonus: Distruge o Piatră Metin.
+Bonus level: Destroy Metin stones.	Nivel bonus: Distruge Pietre Metin.
+Bonus level: You have 5 minutes to trade with the merchant and stock up on supplies.	Nivel bonus: Ai 5 minute să faci comerţ cu negustorul şi să-ţi faci provizii.
 Bonus zestawu kostiumow (%s): %ld czesci.	Bonus set de costume (%s): %ld piese.
+Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Boss-ul Lumii %s terorizează: %s (canalul %d)! Învingeţi-l în %d min - recompense pentru clasamentul de daune.
+Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Boss-ul Lumii %s a fugit! Contorul de daune a fost resetat - nimeni nu primeşte recompensă.
+Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Boss-ul Lumii %s încă terorizează: %s (canalul %d) - are %d%% viaţă, fuge în %d min.
+Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Boss-ul Lumii %s a fost învins! Recompensele (%d personaje în clasament) aşteaptă în fereastra Boss-ului Lumii - luaţi-le înainte să apară următorul boss.
 Boss Swiata jest chwilowo niedostepny.	Boss-ul Lumii e momentan indisponibil.
 Boss Swiata: %d. miejsce, poziom lupu %s (%lld obrazen, +%d pkt rangi). Odbierz nagrode w oknie Bossa Swiata, zanim pojawi sie kolejny boss.	Boss-ul Lumii: locul %d, nivel pradă %s (%lld daune, +%d pct. rang). Ia recompensa în fereastra Boss-ului Lumii înainte să apară următorul boss.
 Boss Swiata: brak miejsca w ekwipunku (potrzeba %d wolnych pol) - zwolnij miejsce i kliknij ponownie.	Boss-ul Lumii: nu e loc în inventar (e nevoie de %d sloturi libere) - eliberează loc şi dă click din nou.
@@ -112,11 +134,27 @@ champion: nieznana komenda lub zle argumenty (%s) - nic nie zmieniono	champion: 
 Czas minął - Balathor zwyciężył. Opuszczenie krypty za %s.	Timpul a expirat - Balathor a câştigat. Ieşirea din criptă peste %s.
 Czas przejecia bota minal - postac wraca do bota.	Timpul de preluare a botului a expirat - personajul revine botului.
 Dawny system petów zastąpił System Zwierząt Domowych - okno zwierzaka otwiera klawisz U.	Vechiul sistem de animăluţe a fost înlocuit de Sistemul de Animale de Companie - fereastra animalului se deschide cu tasta U.
+Defeat all monsters without dying.	Învinge toţi monştrii fără să mori.
+Defeat all monsters.	Învinge toţi monştrii.
+Defeat all Zodiac bosses.	Învinge toţi şefii Zodiacului.
+Defeat monsters.	Învinge monştrii.
+Defeat the Zodiac boss without dying.	Învinge şeful Zodiacului fără să mori.
+Defeat the Zodiac boss.	Învinge şeful Zodiacului.
+Destroy a Metin stone. If you are successful, you'll receive a bonus buff.	Distruge o Piatră Metin. Dacă reuşeşti, vei primi un bonus temporar.
+Destroy all Metin stones.	Distruge toate Pietrele Metin.
+Destroy Metin stones.	Distruge Pietre Metin.
 Do ewolucji tej szaty potrzeba: %s x%d.	Pentru evoluţia acestui costum e nevoie de: %s x%d.
 Do rekawic pasuja tylko Kamienie Demonow.	În mănuşi se potrivesc doar Pietrele Demon.
+Dolina Seungryong (północno-zachodnia część)	Valea Seungryong (partea de nord-vest)
+Dolina Seungryong (wschodnia część)	Valea Seungryong (partea de est)
+Dolina Seungryong (środkowa część)	Valea Seungryong (partea centrală)
 Dom Aukcyjny jest dostepny tylko w M1.	Casa de Licitaţii e disponibilă doar în M1.
 Dom Aukcyjny jest wylaczony na tym swiecie.	Casa de Licitaţii e dezactivată pe această lume.
 Doskonale! Kamien Mocy Demonow dal podwojna wartosc.	Excelent! Piatra Dură Demon a dat valoare dublă.
+Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (partea de sud-est)
+Doyyumhwan (północna część)	Doyyumhwan (partea de nord)
+Doyyumhwan (północno-wschodnia część)	Doyyumhwan (partea de nord-est)
+Doyyumhwan (zachodnia część)	Doyyumhwan (partea de vest)
 Drop wiki: %u przedmiotów, %u potworów.	Drop wiki: %u obiecte, %u monştri.
 Dzieci Kwiaty: event i czas na wymiane juz sie skonczyly.	Copiii Florilor: evenimentul şi timpul de schimb s-au terminat.
 Dzieci Kwiaty: nagroda jest chwilowo niedostepna - zglos to administracji.	Copiii Florilor: recompensa e momentan indisponibilă - anunţă administraţia.
@@ -125,6 +163,7 @@ Dzieci Kwiaty: zdobywasz Nasiona Kwiatow (masz %d).	Copiii Florilor: primeşti S
 dziś nie było wypraw	azi nu au fost expediţii
 Efekt zestawu nadany: %s.	Efect de set aplicat: %s.
 Ekwipunek jest pelny - kupiona czesc stosu lezy pod Twoimi stopami.	Inventarul e plin - partea cumpărată din teanc stă la picioarele tale.
+Eliksir zostal wyczerpany i zniknal.	Elixirul s-a epuizat şi a dispărut.
 Eliminados! Vuestro tiempo en la mazmorra concluye si nadie revive en el plazo de un minuto.	Eliminaţi! Timpul vostru în temniţă se termină dacă nimeni nu reînvie într-un minut.
 Enasir będzie przy tobie przez 3 minuty. Zniknie, jeśli się oddalisz albo zmienisz mapę.	Enasir va sta cu tine 3 minute. Dispare dacă te îndepărtezi sau schimbi harta.
 Enasir odszedł.	Enasir a plecat.
@@ -133,7 +172,15 @@ Enasir: %s - pozostały czas %s.	Enasir: %s - timp rămas %s.
 Enasir: Magazyn %s, Sklep %s, przywołany: %s, tu wolno: %s.	Enasir: Depozit %s, Magazin %s, chemat: %s, permis aici: %s.
 Enasir: usługi zabrane.	Enasir: servicii retrase.
 Event Dzieci Kwiaty sie skonczyl - tego kwiatu nie mozna juz uzyc.	Evenimentul Copiii Florilor s-a terminat - această floare nu mai poate fi folosită.
+Event Platkow Sniegu	Eveniment Fulg de Nea
+Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Eveniment Fulg de Nea - Moş Crăciun din capitale oferă Vraja Fulg de Nea (de la nv. 60)
+Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	Evenimentul Fulg de Nea s-a terminat - bagheta nu mai poate fi folosită.
+Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Eveniment Fulg de Nea: primeşti 1 Crenguţă Om de Zăpadă (ai %d).
+Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Eveniment Fulg de Nea: primeşti 1 Bulgăre de Zăpadă (ai %d).
+Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Eveniment Fulg de Nea: primeşti Vrajă Fulg de Nea.
+Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Eveniment Fulg de Nea: obţii o parte din Vraja de Iarnă (%s) - %d/4.
 Event Rybacki - Puzzle nie trwa teraz - pudełka otworzysz podczas następnego eventu.	Evenimentul de Pescuit - Puzzle nu are loc acum - cutiile le deschizi la următorul eveniment.
+Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Eveniment încheiat: Eveniment Fulg de Nea. Moş Crăciun mai rămâne 7 zile - schimbă la el baghetele pe Bambi şi Comet.
 Ewolucja jest możliwa dopiero na poziomie %d ze 100%% doświadczenia.	Evoluţia e posibilă abia la nivelul %d cu 100%% experienţă.
 Ewolucja udana: %s, poziom %d.	Evoluţie reuşită: %s, nivelul %d.
 Gaya jest teraz walutą: %d Gaya trafiło na twój licznik Gaya (obok Yang w ekwipunku).	Gaya e acum o monedă: %d Gaya au ajuns în contorul tău de Gaya (lângă Yang în inventar).
@@ -145,10 +192,16 @@ GM zresetował Twój limit dziennych dungeonów.	Un GM ţi-a resetat limita ziln
 Gracz %s nie ma tytułu %s.	Jucătorul %s nu are titlul %s.
 Gracza %s nie ma na tym kanale (albo to bot).	Jucătorul %s nu e pe acest canal (sau e bot).
 Gratulacje - %d. poziom!	Felicitări - nivelul %d!
+Góra Sohan (południowo-wschodnia część)	Muntele Sohan (partea de sud-est)
+Góra Sohan (południowo-zachodnia część)	Muntele Sohan (partea de sud-vest)
+Góra Sohan (północna część)	Muntele Sohan (partea de nord)
+Góra Sohan (środkowa część)	Muntele Sohan (partea centrală)
+Item price edited successfully.	Preţul obiectului a fost modificat cu succes.
 Jedno z Jaj Smoka przywołuje lodowe zimno! Skupcie na nim ataki, by je powstrzymać.	Unul din Ouăle de Dragon cheamă un frig de gheaţă! Concentraţi atacurile pe el ca să-l opriţi.
 Kamien Demonow osadzony.	Piatră Demon încastrată.
 Kamien Demonow pasuje tylko do rekawic.	Piatra Demon se potriveşte doar în mănuşi.
 Kamien Demonow pekl przy osadzaniu.	Piatra Demon s-a crăpat la încastrare.
+Kamien Metin	Piatră Metin
 Kamienie Smierci strzega siodmego pietra. Rozbijcie wszystkie cztery!	Pietrele Morţii păzesc etajul şapte. Spargeţi-le pe toate patru!
 Kamień Rytualny działa tylko na przedmioty powyżej 80. poziomu.	Piatra Fermecată funcţionează doar pe obiecte peste nivelul 80.
 karty: konto %u, poziom %d, cele %u/%u/%u, zabite %d, potwory %d, zestawy zalozone %d	cărţi: cont %u, nivel %d, obiective %u/%u/%u, ucişi %d, monştri %d, seturi purtate %d
@@ -159,6 +212,7 @@ Kod zrealizowany: %s.	Cod folosit: %s.
 Kolo Fortuny (stare): otrzymujesz %ux %s.	Roata Norocului (veche): primeşti %ux %s.
 Kolo Fortuny: %s	Roata Norocului: %s
 Kolo Fortuny: brak miejsca - %u nagrod czeka. Zrob miejsce i otworz kolo ponownie.	Roata Norocului: nu e loc - %u recompense aşteaptă. Fă loc şi deschide roata din nou.
+Kolo Fortuny: nagrody wczytane ponownie (%u).	Roata Norocului: recompensele au fost reîncărcate (%u).
 Kolo Fortuny: zrob miejsce w ekwipunku - nagroda czeka.	Roata Norocului: fă loc în inventar - o recompensă aşteaptă.
 Kolo Losu: %s	Roata Destinului: %s
 Kolo Losu: dane wczytane ponownie (%u kol, %u przedmiotow), aktywne kolo %d.	Roata Destinului: date reîncărcate (%u roţi, %u obiecte), roata activă %d.
@@ -173,6 +227,7 @@ Krwawisz! (%d sek.)	Sângerezi! (%d sec.)
 Krypty Balathora nie można otworzyć na tym rdzeniu.	Cripta lui Balathor nu poate fi deschisă pe acest nucleu.
 Ksiege Precyzji przeczytasz od 1. Poziomu Czempiona.	Cartea Preciziei o poţi citi de la Nivelul 1 de Campion.
 Księgi się zmieniły - ułóż je od nowa.	Cărţile s-au schimbat - aranjează-le din nou.
+List of the available colors:	Lista culorilor disponibile:
 Lochy: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (tylko odpoczynek bota); bez lochu albo all - wszystkie.	Temniţe: biblioteka, wukong, razador, skorpion, nemere, smok, dzungla, atlantyda, katakumby (doar odihna botului); fără temniţă sau all - toate.
 Lokalizator NPC jest włączony dla każdej postaci - ten przedmiot nie jest już potrzebny.	Localizatorul NPC e activat pentru fiecare personaj - acest obiect nu mai e necesar.
 Male Blogoslawienstwo nie zadzialalo - 6. i 7. bonus bez zmian.	Orison Mic nu a funcţionat - bonusurile 6 şi 7 rămân neschimbate.
@@ -181,12 +236,15 @@ Masz już odblokowane wszystkie 4 strony ekwipunku.	Ai deblocat deja toate cele 
 Masz już ten tytuł.	Ai deja acest titlu.
 Masz nowy punkt statystyk Sung Ma (wolne: %d).	Ai un nou punct de statistică Sung Ma (libere: %d).
 Masz przy sobie wiecej Yang, niz pozwala limit (100 mld). Nie mozesz handlowac.	Ai la tine mai mult Yang decât permite limita (100 mld.). Nu poţi face negoţ.
+Masz za malo miejsca w ekwipunku.	Nu este destul loc în inventar.
+Masz za malo sniezek lub galazek balwana.	Nu ai destui Bulgări de Zăpadă sau Crenguţe Om de Zăpadă.
 Masz za mało Gaya (potrzeba %d).	Ai prea puţină Gaya (e nevoie de %d).
 Masz za mało materiału (potrzeba %d).	Ai prea puţin material (e nevoie de %d).
 Masz za mało Yang (potrzeba %d).	Ai prea puţin Yang (e nevoie de %d).
 Masz za mało Yang.	Ai prea puţin Yang.
 Miejsca Arezzo są wyłączone na tym serwerze - wracasz do miasta.	Locurile Arezzo sunt dezactivate pe acest server - te întorci în oraş.
 Misja "Pokonaj Bossa Swiata" wykonana - premia +%d%% wartosci ataku na %d h czeka w oknie Bossa Swiata.	Misiunea "Învinge Boss-ul Lumii" îndeplinită - un bonus de +%d%% valoare atac pentru %d h te aşteaptă în fereastra Boss-ului Lumii.
+Missing data. Please, contact an administrator.	Date lipsă. Te rugăm să contactezi un administrator.
 Możesz nosić tylko jeden Kamień Żywiołów naraz (Ochrony albo Mocy). Najpierw zdejmij ten, który nosisz.	Poţi purta doar o Piatră a Elementelor odată (Protecţie sau Putere). Mai întâi scoate-o pe cea pe care o porţi.
 Możesz łowić ryby od 30 poziomu.	Poţi pescui de la nivelul 30.
 Musisz stać spokojnie, aby zmienić stronę ekwipunku.	Trebuie să stai pe loc ca să schimbi pagina de inventar.
@@ -213,6 +271,8 @@ Nie ma postaci %s.	Nu există personajul %s.
 Nie ma takiego tytułu (/tytul lista).	Nu există un astfel de titlu (/tytul lista).
 Nie masz w ekwipunku broni, zbroi ani hełmu od 75. poziomu ulepszonych co najmniej do +7 (bez efektu zestawu tego kowala). Połóż przedmiot w oknie razem z odłamkami i Projektem Zestawu.	Nu ai în inventar armă, armură sau coif de la nivelul 75 îmbunătăţite cel puţin la +7 (fără efectul de set al acestui fierar). Pune obiectul în fereastră împreună cu cioburile şi Proiectul Setului.
 Nie masz wolnych punktow Sung Ma.	Nu ai puncte Sung Ma libere.
+Nie mozesz juz tego wymienic w tym evencie.	Nu mai poţi schimba asta în acest eveniment.
+Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Evenimentul a luat sfârşit. Nu mai poţi face asta.
 Nie mozesz przywolac kamienia Metin w lochu.	Nu poţi chema o Piatră Metin în temniţă.
 Nie mozesz przywolac zyly w lochu.	Nu poţi chema un filon în temniţă.
 Nie mozesz sprzedac - przekroczylbys limit 100 mld Yang przy sobie.	Nu poţi vinde - ai depăşi limita de 100 mld. Yang la tine.
@@ -237,9 +297,14 @@ Od 1 do %d wymian naraz.	De la 1 la %d schimburi odată.
 Od stopnia G1 do P riposte i dopalacz rozwija Kamien Duchowy+.	De la gradul G1 la P, riposta şi amplificatorul le dezvoltă Piatra Sufletului+.
 Odblokowano stronę ekwipunku %s (stron: %d/4). Przełączasz je zakładkami w oknie ekwipunku albo umiejętnością "Zmiana strony ekwipunku" (umiejętności pomocnicze).	Pagina de inventar %s deblocată (pagini: %d/4). Le schimbi cu filele din fereastra de inventar sau cu abilitatea "Schimbarea paginii de inventar" (abilităţi ajutătoare).
 Ogniste Strzały załadowane do Hwachy: %u.	Săgeţi de Foc încărcate în Hwacha: %u.
+Ogr Maximus (BŚ)	Căpcăunul Maximus (BM)
+Only GM have access to this command	Doar GM-ii au acces la această comandă
 Osiagnieto limit zakupu tego przedmiotu.	S-a atins limita de cumpărare pentru acest obiect.
 Otrzymujesz %d Gaya.	Primeşti %d Gaya.
 Otrzymujesz kartę Okey (%d/%d).	Primeşti o carte Okey (%d/%d).
+Otrzymujesz Sniezna Czarodziejska Rozdzke.	Primeşti o Baghetă Fulg de Nea.
+Otrzymujesz Sniezna Komete.	Primeşti un Comet Fulg de Nea.
+Otrzymujesz Snieznego Bambi.	Primeşti un Bambi Fulg de Nea.
 Otrzymujesz zestaw kart Okey (masz %d).	Primeşti un set de cărţi Okey (ai %d).
 Otworzyłeś Skarb Balathora - nagroda trafiła do twojego ekwipunku.	Ai deschis Comoara lui Balathor - recompensa a ajuns în inventarul tău.
 Parametry można przenieść tylko z bransolety, naszyjnika, kolczyków albo tarczy.	Parametrii pot fi transferaţi doar de la brăţară, colier, cercei sau scut.
@@ -254,12 +319,14 @@ Podaj gracza.	Specifică jucătorul.
 Podejdź do Seon-Hae.	Du-te la Seon-Hae.
 Pojawiło się Ogniste Jajo Smoka.	A apărut un Ou de Dragon de Foc.
 Pokonajcie wszystkie pobliskie potwory.	Învingeţi toţi monştrii din apropiere.
+Polifem (BŚ)	Polifem (BM)
 Polimorfia działa tylko na wierzchowcach.	Polimorfia funcţionează doar pe animalele de călărie.
 Polimorfia wierzchowca zakończona.	Polimorfia animalului de călărie s-a încheiat.
 Porazka! Efekt %s sie nie wlaczyl - kwiat zwiedl.	Eşec! Efectul %s nu s-a activat - floarea s-a ofilit.
 Porazka! Nie udalo sie podniesc efektu %s do poziomu %d - kwiat zwiedl.	Eşec! Efectul %s nu a putut fi ridicat la nivelul %d - floarea s-a ofilit.
 Porazka! Nie udalo sie zamienic efektu na %s - kwiat zwiedl, poprzedni efekt zostaje.	Eşec! Efectul nu a putut fi schimbat în %s - floarea s-a ofilit, efectul anterior rămâne.
 Potrzeba %lld ksiąg (w oknie: %lld).	E nevoie de %lld cărţi (în fereastră: %lld).
+Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Ai nevoie de 15 Baghete Fulg de Nea.
 Potężny Koń Wojskowy je tylko Czer. Żeń-szeń (premium).	Calul Militar Puternic mănâncă doar Ginseng Roşu (Premium).
 Poziom Czempiona: %d.	Nivel de Campion: %d.
 Połóż w oknie broń, zbroję albo hełm od 75. poziomu, ulepszony co najmniej do +7.	Pune în fereastră o armă, armură sau coif de la nivelul 75, îmbunătăţit cel puţin la +7.
@@ -277,6 +344,11 @@ Przy następnym ataku potrzeba będzie więcej obrażeń.	La următorul atac va 
 Przycisk przywołania Enasira wymaga nowej wersji klienta - zaktualizuj grę.	Butonul de chemare a lui Enasir necesită o versiune nouă a clientului - actualizează jocul.
 Przywolana zyla zniknie po 15 minutach.	Filonul chemat dispare după 15 minute.
 Przywolany kamien Metin zniknie po 15 minutach, jesli go nie zniszczysz.	Piatra Metin chemată dispare după 15 minute dacă nu o distrugi.
+Pustynia Yongbi (południowa część)	Deşertul Yongbi (partea de sud)
+Pustynia Yongbi (południowo-wschodnia część)	Deşertul Yongbi (partea de sud-est)
+Pustynia Yongbi (północna część)	Deşertul Yongbi (partea de nord)
+Pustynia Yongbi (zachodnia część)	Deşertul Yongbi (partea de vest)
+Pustynia Yongbi (środkowa część)	Deşertul Yongbi (partea centrală)
 Pytanie wygasło - spróbuj zdjąć przedmiot jeszcze raz.	Întrebarea a expirat - încearcă din nou să scoţi obiectul.
 Ranking: sezon %u konczy sie teraz (podsumowanie za ok. 2 minuty).	Clasament: sezonul %u se încheie acum (rezumat în aprox. 2 minute).
 Ranking: sezon %u, %s, posiadaczy tytulow: %u.	Clasament: sezonul %u, %s, deţinători de titluri: %u.
@@ -288,24 +360,32 @@ Relikt debug: okienko %s, %s (%u), flagi %ld, czas %ld / %ld s, działa: %s, tik
 Relikt debug: PŻ %d / %d, PE %d / %d, wierzchowiec: %s	Relicvă debug: PV %d / %d, PM %d / %d, animal de călărie: %s
 Relikt Duszy: nowy bonus - %s (%d).	Spirit Relicvă: bonus nou - %s (%d).
 Riposty i dopalacza od stopnia M1 nie mozna cofnac.	Riposta şi amplificatorul de la gradul M1 nu pot fi anulate.
+Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	Bagheta nu poate fi folosită într-o temniţă sau pe o hartă de eveniment.
 Rozwój udany. Teraz możliwa jest ewolucja szaty (Szata aury: ewolucja).	Dezvoltare reuşită. Acum costumul poate evolua (Costum aura: evoluţie).
 Rozwój udany: poziom %d.	Dezvoltare reuşită: nivelul %d.
 Ryba się zerwała z haczyka.	Peştele a scăpat din cârlig.
 Seon-Hae nie ma ksiąg dla Twojej drogi.	Seon-Hae nu are cărţi pentru calea ta.
 Seon-Hae: %s, czas %d min, trzymany przedmiot %d, wynik %d, szansa %d%%. /seonhae gm now	Seon-Hae: %s, timp %d min, obiect ţinut %d, rezultat %d, şansă %d%%. /seonhae gm now
 Seon-Hae: czas ustawiony na zero.	Seon-Hae: timpul setat la zero.
+Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Sezonul %u al Boss-ului Lumii s-a încheiat! Recompensele de clasament (%d) aşteaptă în fereastra Boss-ului Lumii. Începe sezonul %u.
 Silniejszy efekt tego rodzaju już działa.	Un efect mai puternic de acest fel e deja activ.
 Sklep jest zamkniety - otworz go ponownie zamiast przedluzac.	Magazinul e închis - redeschide-l în loc să-l prelungeşti.
 Sklep ma juz maksymalny czas (%d dni).	Magazinul are deja timpul maxim (%d zile).
 Sklep przedluzony o %u h (zostalo ok. %u h %u min).	Magazin prelungit cu %u h (au rămas aprox. %u h %u min).
 Skupcie się na Zamrożonym Jaju Smoka, zanim zniknie (%d s).	Concentraţi-vă pe Oul de Dragon Îngheţat înainte să dispară (%d s).
+Sm. Strażnik Idall (BŚ)	Gardianul Dragon Idall (BM)
 Sortowac mozna raz na 3 sekundy.	Poţi sorta o dată la 3 secunde.
+Sprobuj ponownie za %d min.	Încearcă din nou în %d minute.
 Statystyki Sung Ma ma tylko Czempion.	Statistici Sung Ma are doar un Campion.
+Stopien 2.	Categoria 2
+Stopien 3.	Categoria 3.
+Stopien 4.	Categoria 4
 Strona ekwipunku %s jest jeszcze zablokowana - odblokowuje ją kolejny przedmiot "Strona ekwipunku II".	Pagina de inventar %s e încă blocată - o deblochează încă un obiect "Pagină de inventar II".
 Strona ekwipunku: %s.	Pagina de inventar: %s.
 Stronę ekwipunku można zmieniać raz na 5 sekund.	Pagina de inventar poate fi schimbată o dată la 5 secunde.
 Sukces! Efekt %s jest aktywny (poziom 1).	Succes! Efectul %s e activ (nivelul 1).
 Sukces! Efekt %s wzrosl do poziomu %d.	Succes! Efectul %s a crescut la nivelul %d.
+Summon your horse to get access to horse inventory.	Cheamă-ţi calul pentru a accesa inventarul calului.
 Switchbot zatrzymany. Brak przedmiotu Zaczaruj kostium.	Switchbot oprit. Lipseşte obiectul Costum Vrăjit.
 Switchbot zatrzymany. Brak Zaczarowan Przedmiotu.	Switchbot oprit. Lipseşte Vrăjeşte Obiectul.
 Switchbot: nie udalo sie zmienic bonusow tego kostiumu.	Switchbot: bonusurile acestui costum nu au putut fi schimbate.
@@ -331,6 +411,7 @@ Ten certyfikat nie nadaje żadnego tytułu.	Acest certificat nu acordă niciun t
 Ten dopalacz nie jest dla twojej klasy i drogi umiejetnosci.	Acest amplificator nu e pentru clasa şi calea ta de abilităţi.
 Ten efekt już działa i potrwa dłużej niż nowy.	Acest efect e deja activ şi va dura mai mult decât cel nou.
 Ten element nie pasuje w tym miejscu.	Această piesă nu se potriveşte aici.
+Ten eliksir byl pusty i zniknal.	Acest elixir era gol şi a dispărut.
 Ten gracz nie zmiesci tylu Yang (limit 100 mld przy sobie).	Acest jucător nu poate ţine atâta Yang (limită 100 mld. la el).
 Ten loch jest dla poziomów %d - %d.	Această temniţă e pentru nivelurile %d - %d.
 Ten Metin moze zranic tylko Szaman.	Acest Metin îl poate răni doar un Şaman.
@@ -345,6 +426,16 @@ Ten przedmiot nie pasuje do tej kategorii dodatkowego ekwipunku.	Acest obiect nu
 Ten przedmiot nie zwiększa szansy wytwarzania.	Acest obiect nu creşte şansa de creare.
 Ten wygląd nie pasuje do tego przedmiotu.	Acest aspect nu se potriveşte cu acest obiect.
 Ten zwój sprzedaję tylko członkom gildii co najmniej na %d. poziomie.	Acest pergament îl vând doar membrilor breslelor de cel puţin nivelul %d.
+The effect is already active.	Efectul este deja activ.
+The mission was unsuccessful.	Misiunea a eşuat.
+The person you are trying to revive is not human.	Persoana pe care încerci s-o readuci la viaţă nu este om.
+The war is already over.	Războiul s-a încheiat deja.
+There is no one to resuscitate.	Nu există nimeni de reînviat.
+There isn't enough space in your inventory.	Nu ai suficient spaţiu în inventar.
+This action can only be done in the Zodiac Temple.	Această acţiune poate fi făcută doar în Templul Zodiacului.
+This item cannot be advanced this way.	Acest obiect nu poate fi avansat în acest mod.
+This item cannot be improved.	Acest obiect nu poate fi îmbunătăţit.
+Time's up.	Timpul a expirat.
 To nie jest bilet do tej przemiany.	Acesta nu e biletul pentru această transformare.
 To ziemia Sung Ma: bez Poziomu Czempiona nie zranisz tutejszych potworow.	E ţinutul Sung Ma: fără Nivel de Campion nu poţi răni monştrii de aici.
 Transmutacja usunięta - przedmiot ma znowu swój wygląd.	Transmutare înlăturată - obiectul are din nou aspectul lui.
@@ -360,6 +451,7 @@ Twój Poziom Czempiona jest za niski, aby założyć ten przedmiot (wymagany: %l
 Tytuły wymagają nowej wersji klienta - zaktualizuj grę.	Titlurile necesită o versiune nouă a clientului - actualizează jocul.
 Tę księgę może przeczytać tylko lider gildii.	Această carte o poate citi doar liderul breslei.
 Udało się odeprzeć lodowe zimno.	Aţi respins frigul de gheaţă.
+Unfortunately you don't have enough space in your inventory.	Din păcate nu ai suficient spaţiu în inventar.
 Użycie: /kod MT2009-PLUS-XXXX	Utilizare: /kod MT2009-PLUS-XXXX
 W ekwipunku nie ma przedmiotów do dodatkowego ekwipunku.	În inventar nu sunt obiecte pentru inventarul suplimentar.
 W jednym handlu mozna dac najwyzej 10 mld Yang.	Într-un negoţ poţi da cel mult 10 mld. Yang.
@@ -367,14 +459,33 @@ W Piekielnej Wiezy Sunga Mahi dzialaja tylko mikstury wiezowe (W) od Handlarki.	
 W tych rekawicach nie ma wolnego miejsca na kamien.	În aceste mănuşi nu e loc liber pentru piatră.
 W tym stosie nie ma juz tylu sztuk.	Acest teanc nu mai are atâtea bucăţi.
 Wartosc sklepu i Twoje Yang przekroczylyby limit 100 mld Yang.	Valoarea magazinului şi Yang-ul tău ar depăşi limita de 100 mld. Yang.
+Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Condiţiile de transformare (temniţă, hartă eveniment, nivel nepotrivit al monştrilor, niciun monstru în apropiere) nu au fost îndeplinite.
+Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Război de bresle: %s (%s) contra %s (%s)! Câmp de luptă: arena războaielor, %d minute.
+Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Război de bresle: %s contra breslei de boţi %s! Câmp de luptă: arena războaielor, 30 de minute.
+Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Război de bresle: %s ucide prima %d inamici şi învinge %s (%d:%d)!
+Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Război de bresle: %s învinge %s (%d:%d) - are deja recompensa zilei, primeşte experienţă de breaslă.
+Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Război de bresle: %s învinge %s (%d:%d) şi primeşte %d Cufere Lumina Lunii!
 Wygląd tego przedmiotu nie pasuje do Twojej klasy.	Aspectul acestui obiect nu se potriveşte cu clasa ta.
 Wygląd tego przedmiotu nie pasuje do Twojej płci.	Aspectul acestui obiect nu se potriveşte cu sexul tău.
+Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Schimb imposibil: 5 baghete în 24 de ore. Încearcă mai târziu.
 Wyprawa przerwana - Ukryty Balathor uciekł, ale zostawił swój skarb. Opuszczenie krypty za %s.	Expediţie întreruptă - Balathor Ascuns a fugit, dar şi-a lăsat comoara. Ieşirea din criptă peste %s.
 Wyprawa przerwana. Opuszczenie krypty za %s.	Expediţie întreruptă. Ieşirea din criptă peste %s.
 Wyspa Skarbow: %s (flaga %s).	Insula Comorilor: %s (flag %s).
+Wyspy na tym rdzeniu: %u, event %s, generacja %d, wyspa %s.	Insule pe acest nucleu: %u, eveniment %s, generaţia %d, insula %s.
+Wziac udzial moga tylko postaci od %d poziomu.	Pot participa doar caracterele de la nivelul %d.
+Wziac udzial moga tylko postaci od wymaganego poziomu.	Pot participa doar caracterele de la nivelul necesar.
 Wędkarskie Puzzle wymagaj± nowej wersji klienta - zaktualizuj grę.	Puzzle-ul de Pescuit necesită o versiune nouă a clientului - actualizează jocul.
 Włóż bilet w okno transmutacji u Teowadena.	Pune biletul în fereastra de transmutare la Teowaden.
 Włóż oba przedmioty.	Pune ambele obiecte.
+You can not resurrect someone who is alive.	Nu poţi învia pe cineva care este în viaţă.
+You can not use this while you have an open window.	Nu poţi folosi asta cât timp ai o fereastră deschisă.
+You cannot erect a building at this place.	Nu poţi construi o clădire în acest loc.
+You do not have enough Yang.	Nu ai suficienţi Yang.
+You don't have enough insignia.	Nu ai suficiente embleme.
+You haven't enough animasphere.	Nu ai suficiente animasfere.
+You just missed the bonus level.	Ai ratat nivelul bonus.
+You need room for atleast 3 slot item to open the box.	Ai nevoie de loc pentru cel puţin 3 sloturi pentru a deschide cutia.
+Your guild does not have enough Yang to erect this building.	Breasla ta nu are suficienţi Yang pentru a construi această clădire.
 Yut Nori: event %s, sezon %u (zamkniety %d), gry na tym rdzeniu %u, plansze %d, pnie %d, nagroda czeka %d	Yut Nori: eveniment %s, sezon %u (închis %d), jocuri pe acest nucleu %u, plăci %d, buşteni %d, recompensă aşteaptă %d
 Yut Nori: event sie nie odbywa.	Yut Nori: evenimentul nu are loc.
 Yut Nori: event wlasnie sie zaczyna, sprobuj za chwile.	Yut Nori: evenimentul tocmai începe, încearcă puţin mai târziu.
@@ -382,10 +493,12 @@ Yut Nori: pnie brzozy mozna dodac tylko w czasie eventu.	Yut Nori: buştenii de 
 Yut Nori: potrzebujesz %d x plansza do Yut Nori i %d yang.	Yut Nori: ai nevoie de %d x Placă Yut Nori şi %d Yang.
 Yut Nori: zwolnij miejsce w ekwipunku, aby odebrac nagrode.	Yut Nori: eliberează loc în inventar ca să iei recompensa.
 Za 10 sekund pojawi się Zamrożone Jajo Smoka - wtedy uderzcie w nie wspólnie.	Peste 10 secunde apare Oul de Dragon Îngheţat - atunci loviţi-l împreună.
+Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	În curând, război între bresle de boţi: %s (%s) contra %s (%s). Câmp de luptă: arena războaielor.
 Za mało Yang (potrzeba %lld).	Prea puţin Yang (e nevoie de %lld).
 Zabrano tytuł %s graczowi %s.	Titlul %s a fost luat de la jucătorul %s.
 Zaczarowanie żywiołu nie powiodło się! Broń pozostała bez zmian.	Vrăjirea elementului a eşuat! Arma a rămas neschimbată.
 Zaczarowanie żywiołu powiodło się! %s.	Vrăjirea elementului a reuşit! %s.
+Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Închide celelalte ferestre (negoţ, magazin, depozit) înainte de schimb.
 Zamknij inne okna (handel, sklep, magazyn).	Închide celelalte ferestre (negoţ, magazin, depozit).
 Zamknij inne okna (handel, sklep, magazyn, kostkę) i spróbuj jeszcze raz.	Închide celelalte ferestre (negoţ, magazin, depozit, zarul) şi încearcă din nou.
 Zamknij inne okna, aby posortowac dodatkowy ekwipunek.	Închide celelalte ferestre ca să sortezi inventarul suplimentar.
@@ -400,6 +513,7 @@ Zdejmij szatę i weź ją do ekwipunku.	Scoate costumul şi pune-l în inventar.
 Zestaw kostiumow niepelny - bonus zestawu zniknal.	Set de costume incomplet - bonusul setului a dispărut.
 Zestaw kostiumow: +%ld PZ i +%ld wartosci ataku.	Set de costume: +%ld PV şi +%ld valoare atac.
 Ziemia Sung Ma wymaga: Sila %d, Witalnosc %d, Odpornosc %d, Inteligencja %d - przy brakach Twoja sila slabnie o polowe.	Ţinutul Sung Ma cere: Putere %d, Vitalitate %d, Rezistenţă %d, Inteligenţă %d - dacă îţi lipseşte ceva, forţa ta scade la jumătate.
+Zjawa Żółt. Tygrysa (BŚ)	Fantoma Tigrului Galben (BM)
 Znasz juz inna riposte - mozna miec tylko jedna. Ta ksiega jej nie rozwija.	Cunoşti deja altă ripostă - poţi avea doar una. Această carte nu o dezvoltă.
 Zniszczcie Masywną Lodową Ścianę, która chroni[ENTER]Zamrożone Jaja Smoka!	Distrugeţi Zidul Masiv de Gheaţă care protejează[ENTER]Ouăle de Dragon Îngheţate!
 Zniszczono: %s.	Distrus: %s.
@@ -412,73 +526,3 @@ Zrób miejsce w ekwipunku (potrzeba %d wolnych pól).	Fă loc în inventar (e ne
 Zrób miejsce w ekwipunku - przedmiot z magazynu stron ekwipunku czeka na wolne pole.	Fă loc în inventar - un obiect din depozitul paginilor de inventar aşteaptă un slot liber.
 Zwój albo broń nie leży już w ekwipunku.	Pergamentul sau arma nu mai e în inventar.
 Łączyć stosy można raz na 3 sekundy.	Poţi uni teancurile o dată la 3 secunde.
-[Gildia] Na Poziomie Czempiona nie mozna oddawac doswiadczenia gildii.	[Breaslă] Cu Nivel de Campion nu poţi dona experienţă breslei.
-Eliksir zostal wyczerpany i zniknal.	Elixirul s-a epuizat şi a dispărut.
-Ten eliksir byl pusty i zniknal.	Acest elixir era gol şi a dispărut.
-# MT2009_PLUS_WORLDBOSS_TLUM_V1 (report #39): the world boss's and the bots' guild war notices, the bosses' names and the
-# areas they stand in (playerbot_worldboss.h, playerbot_guild_war.h; names as the client's lang/ro/tm.tsv)
-Boss Swiata %s terroryzuje: %s (kanal %d)! Pokonajcie go w ciagu %d min - nagrody za ranking obrazen.	Boss-ul Lumii %s terorizează: %s (canalul %d)! Învingeţi-l în %d min - recompense pentru clasamentul de daune.
-%s wzywa swoich sluzacych!	%s îşi cheamă servitorii!
-Boss Swiata %s uciekl! Licznik obrazen zostal zresetowany - nikt nie otrzyma nagrody.	Boss-ul Lumii %s a fugit! Contorul de daune a fost resetat - nimeni nu primeşte recompensă.
-Boss Swiata %s zostal pokonany! Nagrody (%d postaci w rankingu) czekaja w oknie Bossa Swiata - odbierzcie je przed pojawieniem sie kolejnego bossa.	Boss-ul Lumii %s a fost învins! Recompensele (%d personaje în clasament) aşteaptă în fereastra Boss-ului Lumii - luaţi-le înainte să apară următorul boss.
-Sezon Bossa Swiata %u zakonczony! Nagrody rankingowe (%d) czekaja w oknie Bossa Swiata. Zaczyna sie sezon %u.	Sezonul %u al Boss-ului Lumii s-a încheiat! Recompensele de clasament (%d) aşteaptă în fereastra Boss-ului Lumii. Începe sezonul %u.
-Boss Swiata %s wciaz terroryzuje: %s (kanal %d) - ma %d%% zycia, ucieknie za %d min.	Boss-ul Lumii %s încă terorizează: %s (canalul %d) - are %d%% viaţă, fuge în %d min.
-Wojna gildii: %s pierwsza zabija %d wrogow i wygrywa z %s (%d:%d)!	Război de bresle: %s ucide prima %d inamici şi învinge %s (%d:%d)!
-Wojna gildii: %s kontra gildia botow %s! Pole bitwy: arena wojen, 30 minut.	Război de bresle: %s contra breslei de boţi %s! Câmp de luptă: arena războaielor, 30 de minute.
-Wojna gildii: %s (%s) kontra %s (%s)! Pole bitwy: arena wojen, %d minut.	Război de bresle: %s (%s) contra %s (%s)! Câmp de luptă: arena războaielor, %d minute.
-Wojna gildii: %s wygrywa z %s (%d:%d) i dostaje %d Szkatulek Blasku Ksiezyca!	Război de bresle: %s învinge %s (%d:%d) şi primeşte %d Cufere Lumina Lunii!
-Wojna gildii: %s wygrywa z %s (%d:%d) - nagrode dnia juz ma, dostaje doswiadczenie gildii.	Război de bresle: %s învinge %s (%d:%d) - are deja recompensa zilei, primeşte experienţă de breaslă.
-Za chwile wojna gildii botow: %s (%s) kontra %s (%s). Pole bitwy: arena wojen.	În curând, război între bresle de boţi: %s (%s) contra %s (%s). Câmp de luptă: arena războaielor.
-Azrael (BŚ)	Azrael (BM)
-Bagjanamu (BŚ)	Bagjanamu (BM)
-Ogr Maximus (BŚ)	Căpcăunul Maximus (BM)
-Polifem (BŚ)	Polifem (BM)
-Sm. Strażnik Idall (BŚ)	Gardianul Dragon Idall (BM)
-Zjawa Żółt. Tygrysa (BŚ)	Fantoma Tigrului Galben (BM)
-Dolina Seungryong (środkowa część)	Valea Seungryong (partea centrală)
-Dolina Seungryong (północno-zachodnia część)	Valea Seungryong (partea de nord-vest)
-Dolina Seungryong (wschodnia część)	Valea Seungryong (partea de est)
-Pustynia Yongbi (środkowa część)	Deşertul Yongbi (partea centrală)
-Pustynia Yongbi (południowo-wschodnia część)	Deşertul Yongbi (partea de sud-est)
-Pustynia Yongbi (północna część)	Deşertul Yongbi (partea de nord)
-Pustynia Yongbi (zachodnia część)	Deşertul Yongbi (partea de vest)
-Pustynia Yongbi (południowa część)	Deşertul Yongbi (partea de sud)
-Doyyumhwan (północna część)	Doyyumhwan (partea de nord)
-Doyyumhwan (zachodnia część)	Doyyumhwan (partea de vest)
-Doyyumhwan (południowo-wschodnia część)	Doyyumhwan (partea de sud-est)
-Doyyumhwan (północno-wschodnia część)	Doyyumhwan (partea de nord-est)
-Góra Sohan (północna część)	Muntele Sohan (partea de nord)
-Góra Sohan (południowo-zachodnia część)	Muntele Sohan (partea de sud-vest)
-Góra Sohan (południowo-wschodnia część)	Muntele Sohan (partea de sud-est)
-Góra Sohan (środkowa część)	Muntele Sohan (partea centrală)
-[Gildia] Doswiadczenie gildii mozna oddawac tylko do 119 poziomu wlacznie (od 120 poziomu nie mozna).	[Breaslă] Poţi dona experienţă breslei doar până la nivelul 119 inclusiv (de la nivelul 120 nu).
-Battle Pass: dane wczytane ponownie.	Battle Pass: date reîncărcate.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); ro machine translation (snowflake_event.cpp, playerbot_events.h)
-Event Platkow Sniegu: otrzymujesz Czar Platkow Sniegu.	Eveniment Fulg de Nea: primeşti Vrajă Fulg de Nea.
-Event Platkow Sniegu: otrzymujesz 1 Sniezke (masz %d).	Eveniment Fulg de Nea: primeşti 1 Bulgăre de Zăpadă (ai %d).
-Event Platkow Sniegu: otrzymujesz 1 Galazke Balwana (masz %d).	Eveniment Fulg de Nea: primeşti 1 Crenguţă Om de Zăpadă (ai %d).
-Otrzymujesz Sniezna Czarodziejska Rozdzke.	Primeşti o Baghetă Fulg de Nea.
-Otrzymujesz Snieznego Bambi.	Primeşti un Bambi Fulg de Nea.
-Otrzymujesz Sniezna Komete.	Primeşti un Comet Fulg de Nea.
-Nie mozesz juz tego zrobic, poniewaz event sie skonczyl.	Evenimentul a luat sfârşit. Nu mai poţi face asta.
-Masz za malo sniezek lub galazek balwana.	Nu ai destui Bulgări de Zăpadă sau Crenguţe Om de Zăpadă.
-Potrzebujesz 15 Snieznych Czarodziejskich Rozdzek.	Ai nevoie de 15 Baghete Fulg de Nea.
-Nie mozesz juz tego wymienic w tym evencie.	Nu mai poţi schimba asta în acest eveniment.
-Wymiana niemozliwa: 5 rozdzek w ciagu 24 godzin. Sprobuj pozniej.	Schimb imposibil: 5 baghete în 24 de ore. Încearcă mai târziu.
-Masz za malo miejsca w ekwipunku.	Nu este destul loc în inventar.
-Wziac udzial moga tylko postaci od wymaganego poziomu.	Pot participa doar caracterele de la nivelul necesar.
-Zamknij inne okna (handel, sklep, magazyn), zanim wymienisz.	Închide celelalte ferestre (negoţ, magazin, depozit) înainte de schimb.
-Sprobuj ponownie za %d min.	Încearcă din nou în %d minute.
-Warunki zmiany (loch, mapa eventu, nieodpowiedni poziom potworow, brak potworow w poblizu) nie zostaly spelnione.	Condiţiile de transformare (temniţă, hartă eveniment, nivel nepotrivit al monştrilor, niciun monstru în apropiere) nu au fost îndeplinite.
-Event Platkow Sniegu sie skonczyl - rozdzki nie mozna juz uzyc.	Evenimentul Fulg de Nea s-a terminat - bagheta nu mai poate fi folosită.
-Wziac udzial moga tylko postaci od %d poziomu.	Pot participa doar caracterele de la nivelul %d.
-Rozdzki nie mozna uzyc w lochu ani na mapie eventu.	Bagheta nu poate fi folosită într-o temniţă sau pe o hartă de eveniment.
-Event Platkow Sniegu - Swiety Mikolaj w stolicach daje Czar Platkow Sniegu (od 60 poz.)	Eveniment Fulg de Nea - Moş Crăciun din capitale oferă Vraja Fulg de Nea (de la nv. 60)
-Event zakonczony: Event Platkow Sniegu. Swiety Mikolaj zostaje jeszcze 7 dni - wymien u niego rozdzki na Bambi i Komete.	Eveniment încheiat: Eveniment Fulg de Nea. Moş Crăciun mai rămâne 7 zile - schimbă la el baghetele pe Bambi şi Comet.
-Event Platkow Sniegu	Eveniment Fulg de Nea
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; ro machine translation (snowflake_event.cpp)
-Event Platkow Sniegu: zdobywasz czastke Zimowych Czarow (%s) - %d/4.	Eveniment Fulg de Nea: obţii o parte din Vraja de Iarnă (%s) - %d/4.
-Stopien 2.	Categoria 2
-Stopien 3.	Categoria 3.
-Stopien 4.	Categoria 4
-Kamien Metin	Piatră Metin

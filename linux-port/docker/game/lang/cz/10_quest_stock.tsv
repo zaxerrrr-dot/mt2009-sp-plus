@@ -229,7 +229,7 @@ Admirał Angmur pragnie ci podziękować. Udaj się[ENTER]do niego. 	Admirál An
 Admirał Angmur prosi cię o pomoc. Dowiedz się,[ENTER]czego on chce. 	Admirál Angmur potřebuje tvou pomoc. Zajdi za ním[ENTER]zjistit, co je to tentokrát.
 Admirał Angmur prosi cię o pomoc. Idź do niego. 	Admirál Angmur potřebuje tvou pomoc. Zajdi za ním.
 Admirał Angmur znów potrzebuje twojej pomocy. Idź[ENTER]do niego. 	Admirál Angmur znovu potřebuje tvou pomoc. Zajdi[ENTER]za ním.
-Agent Lądowy: 	SprĂˇvce pozemkĂą:
+Agent Lądowy: 	Správce pozemků:
 Agwi nie można tak po prostu zgładzić jak[ENTER]zwykłych demonów. My, Wojownicy Mroku,[ENTER]wypróbowaliśmy już wszystkiego, ale bez[ENTER]powodzenia. 	Bohužel, Agwiho nelze zabít tak, jako démony. My,[ENTER]Stínoví válečníci jsme již zkoušeli všechny možné[ENTER]způsoby, které si jen umíš představit.
 Ah! To jest to! 	Aha! To je ono.
 Ah! To wspaniałe uczucie! 	Hmm, to je pocit! Vychutnám si ho na věky věků!
@@ -1382,8 +1382,8 @@ Giganci są bardzo potężnymi przeciwnikami.[ENTER]Ale nie mamy innego wyjścia
 Gigantyczne Niedźwiedzie 	Obří tmaví medvědi
 Gildia 	Cech
 Gildia %s mam dobra szansę wygrania z gildią %s[ENTER]%d pkt.[ENTER]Na która gildię chcesz postawić? 	Cech %s má dobrou šanci porazit cech %s s %d body. Na který cech si chceš vsadit?
-Gildia nabyła teren! 	Cech koupil ĂşzemĂ­!
-Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Cech, kterĂ˝ uĹľ jeden pozemek vlastnĂ­, nemĂąĹľe[ENTER]koupit dalĹˇĂ­.
+Gildia nabyła teren! 	Cech koupil území!
+Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Cech, který už jeden pozemek vlastní, nemůže[ENTER]koupit další.
 Gilotynowe Ostrze 	Gilotinová čepel
 Giń!	Zemři!
 Giń! 	Zemři!
@@ -1804,13 +1804,13 @@ Jestem taki głodny... walcz ze mną! 	Můj žaludek rozhodne o tomto boji!
 Jestem taki silny! Potrafię udźwignąć wielki ciężar! 	Ty vidět jak já silný! Mávat silným kyjem jako nic!
 Jestem taki zajęty! 	Mám toho tolik na práci!
 Jestem Thorr Sarch! Czego ode mnie chcesz?[ENTER]Nie umarłem, wrócę do żywych. Będą mnie wspierać[ENTER]legiony wojowników![ENTER][ENTER]Zakończyłeś Wojnę Królestw.[ENTER]Wszyscy uczestnicy zostaną przeniesieni do miasta. 	Já jsem Thorr Sarch! Co ode mne žádáš? Nejsem[ENTER]mrtvý, vrátím se zpět k životu. A budou mne[ENTER]následovat legie válečníků![ENTER][ENTER]Ukončil jsi Bitvu království. Všichni budou[ENTER]dopraveni do vesnice.
-Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Jsem pouhĂ˝ sprĂˇvce pozemkĂą a nemĂąĹľu snĂ­Ĺľit cenu.[ENTER]Dones mi vĂ­c YangĂą.
+Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Jsem pouhý správce pozemků a nemůžu snížit cenu.[ENTER]Dones mi víc Yangů.
 Jestem w dużej jaskini gdzie żyją małpy, ale[ENTER]nawet tu ilość złej energii jest[ENTER]niewystarczająca. Czas ucieka... Nie ma[ENTER]specjalnych metod. Każdy jest wstrząśnięty z[ENTER]powodu strachu. Nie chcę myśleć co się może stać[ENTER]gdy zawiodę. Czy uda nam się znaleźć miejsce[ENTER]zanim nadciągnie kawaleria Lee Seop? 	Teď se nacházím v hluboké jeskyni, kterou obývají[ENTER]opice, ale ani tady nashromážděná negativní[ENTER]energie nepostačuje. Čas utíká tak rychle a jízda[ENTER]Lee Seopa se blíží tak rychle. Jsem zvědav,[ENTER]jestli to stihnu?
 Jestem Wonda-Rim, bratanek Chaegiraba. Mój wujek[ENTER]jest bardzo sławnym biologiem! Znasz go? Zajmuje[ENTER]się sporządzaniem mikstur z przeróżnych ziół.[ENTER]Odkrył, że jeśli zmiesza się 100 Wód Bo z Morwą,[ENTER]to można otrzymać bardzo silną ochronę przed[ENTER]magią. Z tego co wiem, Huahn-So jest w stanie[ENTER]przygotować taką miksturę. Wystarczy, że dasz mu[ENTER]odpowiednie składniki. 	Jsem Wonda-Rim, Chaegirabův synovec. Můj strýc je[ENTER]úžasný! Znáš ho? Hodně experimentuje s lektvary a[ENTER]bylinkami. Během svých pokusů zjistil, jak získat[ENTER]ochranu před magickou energií - smícháním 100 vod[ENTER]Bo a moruše. Pokud vím, tak Huahn-So z těch[ENTER]ingrediencí vyrábí elixíry.
 Jestem Yaholo, Strażnik Ołtarza Mocy.[ENTER]Budynek ten umożliwia posiadanie większej ilości[ENTER]członków w gildii.[ENTER]Wraz ze wzrostem potęgi gildii, możesz[ENTER]rozbudowywać Ołtarz Mocy i w ten sposób przyjąć[ENTER]więcej członków do gildii. 	Jsem Yaholo, strážce Oltáře sil.[ENTER]Oltář sil je stavba, která umožňuje cechu[ENTER]přijmout více členů. Když se tvůj cech rozroste,[ENTER]můžeš postavit ještě větší Oltář sil.[ENTER]A potom můžeš přijmout další členy.
 Jestem zajęta tutaj w sklepie i nie mogę sama jej[ENTER]zdobyć. Jeśli przyniesiesz mi Butelkę,[ENTER]odpowiednio Cię wynagrodzę. 	Já musím zůstat tady v obchodě. Nemůžu si pro ni[ENTER]dojít sama. Když mi tu láhev doneseš, odměním se[ENTER]ti za to.
 Jestem zajęty. 	Nemám čas
-Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Jsem sprĂˇvce pozemkĂą a zodpovĂ­dĂˇm za prodej[ENTER]parcel. PĂ¸edtĂ­m, neĹľ nestvĂąry obsadily zemi ve[ENTER]stĂ¸edu kontinentu, mĂ¬li jsme vĹˇichni dostatek[ENTER]ĂşzemĂ­ a vĹˇem se daĂ¸ilo dobĂ¸e. TeĂŻ prodĂˇvĂˇm[ENTER]pozemky jenom vĂądcĂąm cechĂą, kteĂ¸Ă­ je pak[ENTER]vyuĹľĂ­vajĂ­ jako cechovnĂ­ ĂşzemĂ­.[ENTER]ChceĹˇ koupit tento pozemek?
+Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Jsem správce pozemků a zodpovídám za prodej[ENTER]parcel. Předtím, než nestvůry obsadily zemi ve[ENTER]středu kontinentu, měli jsme všichni dostatek[ENTER]území a všem se dařilo dobře. Teď prodávám[ENTER]pozemky jenom vůdcům cechů, kteří je pak[ENTER]využívají jako cechovní území.[ENTER]Chceš koupit tento pozemek?
 Jesteś bardzo dzielny. Życzę ci powodzenia w[ENTER]głębi tego przerażającego miejsca... 	Jdi velmi statečný. Hodně štěstí v hlubinách toho[ENTER]děsivého místa...
 Jesteś bardzo odważny.[ENTER]Myślę, że możesz pokonać ten Gang. 	Jsi velmi odvážný![ENTER]Myslím, že dokážeš porazit bandu Černého větru!
 Jesteś dokuczliwy![ENTER]Co powiesz na służenie Królestwu? Tam gdzieś jest[ENTER]Tajemna Sekta wyznająca mroczną religię. Złap 100[ENTER]członków tej sekty i przynieś ich tu. Masz 30[ENTER]minut. 	Ty ale otravuješ![ENTER][ENTER]Jaké by bylo zase sloužit království?[ENTER]Někde existuje ezoterická sekta pochmurné víry.[ENTER]Pochytej 100 členů této ezoterické sekty a zaveď[ENTER]je sem.[ENTER]Máš na to 30 minut.
@@ -1967,7 +1967,7 @@ Joan 	Oblast Joan
 Jubiler: 	Klenotník:
 Jungrang 	Jungrang
 Już Ci ją dałem![ENTER]Zapomniałeś o tym?! 	To už jsem ti přeci dal.[ENTER]Už jsi to zapomněl?
-Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Jak uĹľ jsem Ă¸ekl, pozemek si nemĂąĹľe koupit jen[ENTER]tak nĂ¬kdo.[ENTER]DoufĂˇm, Ĺľe to chĂˇpeĹˇ.
+Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Jak už jsem řekl, pozemek si nemůže koupit jen[ENTER]tak někdo.[ENTER]Doufám, že to chápeš.
 Już inna grupa próbuje zabić Smoka. Musisz[ENTER]poczekać chwilę, aby wkroczyć do Świątyni Smoka. 	Jiná skupina se momentálně pokouší zabít draka.[ENTER]Musíš počkat, než ti bude do Dračího chrámu[ENTER]umožněn přístup.
 Już jesteś z powrotem? Ale po okolicy kręci się[ENTER]jeszcze parę Ogrów. Załatw je wszystkie! 	To už jsi zpátky? Pořád zbývají nějací zlobři.[ENTER]Vrať se tam a postarej se o ně!
 Już jesteś z powrotem? Co... co się stało? Mów! 	To jsi již zpět? Co.. něco bylo špatně? Povídej!
@@ -4957,7 +4957,7 @@ Ten przeklęty niedźwiedź zniszczył moją Wędkę! 	Tenhle zatracený medvěd
 Ten Skrypt Karapaks jest niestety uszkodzony i[ENTER]nie mogę go użyć. Przynieś mi inny. 	Tento Carapaxský rukopis je bohužel poškozen a[ENTER]nemohu jej použít. Zkus mi prosím přinést jiný.
 Ten szalony Dozorca zawsze przysyła mi dzieci![ENTER]Jesteś zbyt młody, wróć kiedy podrośniesz. 	Tenhle praštěný Správce skladiště mi sem pořád[ENTER]posílá samé utřinosy! Ty ještě nejsi vyzrálý![ENTER]Přijď až dospěješ.
 Ten tam jest fajnie tłuściutki. Jest mój! 	Tenhle je pěkně tlusssstý. Ten je můj!
-Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Tento pozemek byl prodĂˇn jinĂ©mu cechu.[ENTER]Lituji.
+Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Tento pozemek byl prodán jinému cechu.[ENTER]Lituji.
 Ten topór służy mi od ponad 20 lat. 	Tahle sekera mi už 20 let prokazuje věrnou službu.
 Ten zwiędnięty Kwiat nie jest zbyt dekoracyjny.[ENTER]Tyle prac na nic! 	Tahle květina není moc dekorativní. Tolik práce a[ENTER]žádný výsledek!
 Ten... pierścień... to moja Obrączka! Teraz mój[ENTER]mąż może spoczywać w pokoju... Schowam tą[ENTER]Obrączkę razem z listem ode mnie. Od teraz będę[ENTER]żyła samotnie. Odzyskałam chociaż Obrączkę. To[ENTER]miłe uczucie. Jestem Ci bardzo wdzięczna. 	Tento prsten... je můj snubní prsten! Mockrát[ENTER]děkuji! Teď může můj manžel odpočívat v pokoji.[ENTER]Zakopu ten prsten společně s jedním dopisem pro[ENTER]manžela.[ENTER]Ode dneška budu žít sama.[ENTER]Ale aspoň mám jeho prsten![ENTER]To je dobrý pocit.[ENTER]Děkuji ti mnohokrát.
@@ -5207,7 +5207,7 @@ Tutaj, za niewielką ilość pieniędzy będą twoje. 	Tady, za trochu peněz mo
 Twierdza Czerwonego Smoka 	Pevnost červeného draka
 Twoja broń przybrała kolor czarny. Udaj się z[ENTER]powrotem do Yon-I-Walker. 	Tvá zbraň se zabarvila do černa. Vrať se zpět k[ENTER]Yon-I-Walkerovi.
 Twoja fryzura należy jeszcze do starego systemu.[ENTER]Wymienię ją na przedmiot z fryzurą nowego systemu[ENTER]kostiumów, aby nie przepadła. Jest to bardzo[ENTER]prosta sprawa. Mam wymienić teraz twoją fryzurę? 	Tvůj účes stále patří k původnímu systému.[ENTER]Vyměním jej za účet z nového systému kostýmu,[ENTER]takže nebude ztracen. Je to snadné udělat. Mám to[ENTER]provést nyní?
-Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	TvĂąj cech jeĹˇtĂ¬ zatĂ­m nedosĂˇhl tuto ĂşroveĂ˛.[ENTER]Lituji.
+Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	Tvůj cech ještě zatím nedosáhl tuto úroveň.[ENTER]Lituji.
 Twoja grupa wkroczyła już do lochów. 	Tvoje skupina již vstoupila do bludiště.
 Twoja Inteligencja 	Vaše inteligence
 Twoja mama jest taka szczęśliwa, że jesteś zdrowy. 	Tvoje maminka má radost, že jsi tak zdravoučký.
@@ -5805,7 +5805,7 @@ Wróć na 1. Poziom 	Zpět do 1. patra
 Wróć później. 	Přijd' zas později.
 Wróć szybko do Handlarki Różności. 	Vrať se rychle k obchodnici smíšeným zbožím.
 Wróć z %s x Olejek Piżmowy. 	Vrať se zpět s %s x pižmovým olejem!
-Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	AĹľ si to rozmyslĂ­Ĺˇ, pĂ¸ijĂŻ znovu.[ENTER]Kdo dĂ¸Ă­v pĂ¸ijde, ten dĂ¸Ă­v mele.
+Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Až si to rozmyslíš, přijď znovu.[ENTER]Kdo dřív přijde, ten dřív mele.
 Wschodnia plaża 	Východní pobřeží
 Wskazana postać nie posiada wymaganego[ENTER]doświadczenia do zarządzania Gildią.[ENTER](minimum 40 poziom) 	Vybraná postava nemá dost zkušeností na vedení[ENTER]cechu.[ENTER](minimálně úroveň 40)
 Wskazówka 	Stopa
@@ -5956,7 +5956,7 @@ Wyruszam niezwłocznie! 	Okamžitě odcházím!
 Wyrzut 	Zasazení
 Wysonduj Gromiste Góry i zdaj raport Admirałowi[ENTER]Angmurowi. 	Prozkoumej Bouřné hory a pak výsledky ohlas[ENTER]Admirálovi Angmurovi.
 Wyspa, na której śpią złe smoki... Hm, chyba miał[ENTER]na myśli Skałę Mrocznego Smoka, niezbadaną wyspę,[ENTER]leżącą daleko stąd. Nie martw się, nawet jeśli[ENTER]nie osiągnęliśmy tego, co zamierzaliśmy, jesteśmy[ENTER]ci bardzo wdzięczni. Bez ciebie nigdy nie[ENTER]odkrylibyśmy przyczyny tego całego Zła, które[ENTER]czaiło się w Diabelskich Katakumbach. 	Ostrov, na kterém spí zlí draci... Hm, asi má na[ENTER]mysli Temnou dračí skálu. Je to země daleko[ENTER]odtud. A i když se nám nepodařilo dosáhnout toho,[ENTER]v co jsme doufali, dlužíme ti velké díky za to,[ENTER]co jsi pro nás udělal. Bez tvé pomoci bychom[ENTER]nikdy nebyli schopni odhalit to, co se schovávalo[ENTER]v temných hlubinách Ďáblovy katakomby.
-Wystąpił błąd podczas operacji. 	Vyskytla se chyba pĂ¸i vyĂ¸izovĂˇnĂ­ zakĂˇzky.
+Wystąpił błąd podczas operacji. 	Vyskytla se chyba při vyřizování zakázky.
 Wysyłać wiadomość na czacie gildii 	Zprávy cechu
 Wysłaliśmy już tam naszego zwiadowcę. Jednak,[ENTER]niedawno straciliśmy kontakt z nim, co mnie[ENTER]bardzo niepokoi. Czy mógłbyś po drodze zajrzeć do[ENTER]Ognistej Ziemi i poszukać go? 	Již jsme vyslali zvěda. Jenže kontakt s ním byl[ENTER]přerušen a to mě naplňuje obavami. Můžeš se po[ENTER]něm při své cestě do Ohnivé země podívat?
 Wytropienie tych skarpetek to nie taka prosta[ENTER]sprawa. Potrzebujesz Reniferka, aby tego dokonać. 	Není snadné ponožky najít. Budeš potřebovat Sobí[ENTER]mládě, aby ti je pomohlo vyčenichat.

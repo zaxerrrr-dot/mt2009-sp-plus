@@ -3,7 +3,7 @@
 # "-" = not text. Slots $NAME / {n} as in the Polish. Merged by tools/playerbot_i18n/staging.py import.
 #@codepage	1254
 an arrival radius below the navigation's own strands the bot short of it	varış yarıçapı navigasyonun kendi mesafesinden küçük olunca bot hedefin gerisinde kalıyor
-FAIL (-10% points)	BAŞARISIZ (-%10 puan)
+REMOVE (REFINE FISH_ROD)	REMOVE (REFINE FISH_ROD)
 threw away	attı
 [Rozejm] Zaatakowano bota - rozejm z botami zerwany.	[Ateşkes] Bir bota saldırıldı - botlarla ateşkes bozuldu.
 [Rozejm] Boty odpuszczaja ci na {1} minut. Rozejm skonczy sie, jesli zaatakujesz ktoregos z nich.	[Ateşkes] Botlar {1} dakika boyunca sana dokunmayacak. Herhangi birine saldırırsan ateşkes biter.
@@ -20,12 +20,34 @@ Starozytna Dzungla	Kadim Orman
 {1}({2},{3})	{1}({2},{3})
 {1}{2}@({3},{4})hp{5}	{1}{2}@({3},{4})hp{5}
 mt2009_dgbot	-
+{1} AND pid IN (	{1} AND pid IN (
+CASE mission	CASE mission
+WHEN {1} THEN {2}	WHEN {1} THEN {2}
+Battle Pass: misja powtarzalna ukonczona ({1}. raz)!{2}	Battle Pass: tekrarlanabilir görev tamamlandı ({1}. kez)!{2}
+Nagroda trafila do ekwipunku.	Ödül envanterine eklendi.
+Battle Pass: misja ukonczona!{1}	Battle Pass: görev tamamlandı!{1}
+Battle Pass: wszystkie misje sezonu ukonczone - odbierz nagrode koncowa!	Battle Pass: sezonun tüm görevleri tamamlandı - son ödülü al!
+Battle Pass: nagroda koncowa tego sezonu jest juz odebrana.	Battle Pass: bu sezonun son ödülü zaten alındı.
+Battle Pass: najpierw ukoncz wszystkie misje sezonu.	Battle Pass: önce sezonun tüm görevlerini tamamla.
+Battle Pass: misje wczytane ponownie ({1}).	Battle Pass: görevler yeniden yüklendi ({1}).
 an add stone	efsun ekleme taşı
 a change stone	efsun değiştirme taşı
+msg {1} {2}	msg {1} {2}
+attrs {1} {2}	attrs {1} {2}
+{1}:{2} {3}:{4}	{1}:{2} {3}:{4}
+{1}:{2}	{1}:{2}
+items {1} {2} {3} {4}	items {1} {2} {3} {4}
+reagent {1} id {2} vnum {3}	reagent {1} id {2} vnum {3}
+progress {1} {2}	progress {1} {2}
+done {1} {2} {3} {4} {5}	done {1} {2} {3} {4} {5}
+state {1} 0	state {1} 0
+state {1} {2}	state {1} {2}
+state {1} 1	state {1} 1
+changed {1}	changed {1}
 {1}:away	{1}:away
-{1} stoi! Zbieramy sie na niego.	{1} çıktı! Herkes toplansın.
 {1} stoi! Chodzcie {2}, zbieramy sie na niego - potrzebuje pomocy!	{1} çıktı! Gelin {2}, toplanıyoruz - yardım lazım!
 {1} stoi! Zbieramy sie na niego - potrzebuje pomocy!	{1} çıktı! Toplanıyoruz - yardım lazım!
+{1} stoi! Zbieramy sie na niego.	{1} çıktı! Herkes toplansın.
 Boty trzech krolestw pokonaly: {1} ({2} min).	Üç krallığın botları yendi: {1} ({2} dk).
 Boty z krolestwa {1} pokonaly: {2} ({3} min).	{1} krallığının botları yendi: {2} ({3} dk).
 Jasne, dodaje cie do znajomych!	Tabii, seni arkadaş ekliyorum!
@@ -37,7 +59,6 @@ Mam juz pelna liste znajomych, sorki.	Arkadaş listem zaten dolu, kusura bakma.
 {1} odrzuca zaproszenie do znajomych.	{1} arkadaşlık isteğini reddediyor.
 Dolinie Orkow	Ork Vadisi
 Lochu Pajakow	Örümcek Zindanı
-Lochu Pajakow 3	Örümcek Zindanı 3
 Lesie Duchow	Hayalet Ormanı
 Czerwonym Lesie	Kızıl Orman
 Wiezy Demonow	Şeytan Kulesi
@@ -100,6 +121,8 @@ gdzie sa metki na {1}?	{1} icin metinler nerede?
 ktos wie gdzie metiny {1} lvl?	{1} lvl metinler nerede bilen var mi?
 zwoj blogoslawienstwa	kutsama kagidi
 kamien duszy	ruh tasi
+ile teraz stoja {1}?	{1} şu an kaça gidiyor?
+po ile {1} na straganach?	{1} pazarlarda kaça?
 kto jeszcze nie spi? xd	baska uyumayan var mi? xd
 nocna zmiana melduje sie	gece vardiyasi burada
 dobranoc wszystkim, jeszcze jeden lvl i ide	herkese iyi geceler, bir lvl daha atip kaciyorum
@@ -182,15 +205,6 @@ przegralem w karty, znowu xd	kartta yine kaybettim xd
 halloween trwa, dynie leca z mobow	cadilar bayrami var, moblardan balkabagi dusuyor
 ktos juz ma maske dyni?	balkabagi maskesi olan var mi?
 Jack Pumpkin stoi w miescie, widzieliscie?	Jack Pumpkin sehirde duruyor, gordunuz mu?
-super kamienie trwaja, metiny stoja po kilka naraz	super taslar etkinligi var, metinler birkac tane birden cikiyor
-bije metina a obok jeszcze trzy xd	bir metin kesiyorum yaninda uc tane daha xd
-event na kamienie, kto idzie bic?	tas etkinligi, kim kesmeye geliyor?
-event rybacki trwa, ktos lowi?	balik etkinligi var, tutan var mi?
-ile prob wam wyszlo w puzzlach?	bulmacada kac deneme yaptiniz?
-z wedka nad wode, puzzle same sie nie ulozo xd	olta elde suya, bulmaca kendi kendine cozulmez xd
-bylem u Uriela, bonus PD wziety	Uriel e gittim, exp bonusunu aldim
-potega madrosci trwa, idzcie do Uriela	bilgelik gucu var, Uriel e gidin
-z bonusem od Uriela leci szybciej xd	Uriel bonusuyla daha hizli gidiyor xd
 event trwa, zbieram co sie da	etkinlik var, ne bulursam topluyorum
 kwiaty dzis wszedzie xd	bugun her yer cicek xd
 kto robi event? ile macie?	etkinligi kim yapiyor? kac taneniz var?
@@ -213,9 +227,6 @@ Dzieci Kwiaty	Çiçek Çocuklar
 event wielkanocny	Paskalya etkinliği
 skrzynki z mobow	moblardan sandıklar
 Halloween (dynie z mobow)	Cadılar Bayramı (moblardan balkabakları)
-super kamienie	süper taşlar
-potega madrosci u Uriela	Uriel'in bilgelik gücü
-puzzle rybackie	balık bulmacaları
 a summon's walk must end inside the distance that counts as beside the person	çağrılan yoldaşın yürüyüşü kişinin yanı sayılan mesafe içinde bitmeli
 the walk resumes past the stop distance, or it starts and stops on one step	yürüyüş durma mesafesini geçince devam eder, yoksa tek adımda başlayıp durur
 [Gildia] {1} nie moze do ciebie dojsc.	[Lonca] {1} sana ulaşamıyor.
@@ -309,6 +320,8 @@ kto ma	kimde
 kto kupi	kim alir
 ktos kupi	alan var mi
 kupi ktos	alan
+Mam {1} x{2} na straganie w {3}, {4} yang za calosc	{3} içinde pazarda {1} x{2} var, hepsi {4} yang
+Mam {1} na straganie w {2}, {3} yang	{2} içinde pazarda {1} var, {3} yang
 Kupie KU {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	Beceri Kitabi {1} alinir - Joan ya da Bokjung pazarina koy, botlar orada aliyor
 Kupie {1} - wystaw na straganie w Joan albo Bokjung, boty tam kupuja	{1} alinir - Joan ya da Bokjung pazarina koy, botlar orada aliyor
 Nie luruje dla ciebie	Senin icin mob cekmiyorum
@@ -398,6 +411,9 @@ ktos ma {1}? dam {2}/szt	{1} olan var mi? adetine {2} veririm
 {1} na {2} najlepiej {3}	{1} {2} icin en iyisi {3}
 {1}, ja na {2} expilem {3}	{1}, ben {2} iken {3} kastim
 {1} {2} lvl? {3}	{1} {2} lvl mi? {3}
+{1} {2} chodzi ok {3}	{1} {2} yaklaşık {3} civarı gidiyor
+{1}, {2} stoi teraz po {3}	{1}, {2} şu an {3} kadar
+{1} na straganach {2} jest po {3}	{2} pazarlarında {1} {3} civarı
 siema {1}	slm {1}
 elo {1}	selam {1}
 hej {1} :)	merhaba {1} :)
@@ -413,7 +429,6 @@ the client	müşteri
 {1}Hired the mercenary {2} ({3} min left)	{1}Paralı asker {2} kiralandı ({3} dk kaldı)
 {1}Ide zaoferowac pomoc {2} ({3} yang za godzine)	{1}{2} kişisine yardım teklif etmeye gidiyorum (saati {3} yang)
 {1}Going to offer {2} my help ({3} yang an hour)	{1}{2} kişisine yardım teklif etmeye gidiyorum (saati {3} yang)
-{1}:{2}	{1}:{2}
 przychodzi gracz do kowala: +9 prosze. kowal: a mial pan kiedys +9? gracz: nie. kowal: no i nie bedzie xd	oyuncu demirciye gelir: +9 lutfen. demirci: daha once hic +9 un oldu mu? oyuncu: hayir. demirci: olmayacak da xd
 czemu metin nie chodzi na imprezy? bo i tak wszyscy go tam bija :D	metin neden partilere gitmez? cunku orada da herkes ona vuruyor :D
 ilu ninja trzeba, zeby wkrecic zarowke? nie wiadomo, nikt ich nigdy nie widzial :P	bir ampulu degistirmek icin kac ninja lazim? bilinmiyor, kimse onlari gormedi :P
@@ -1605,7 +1620,12 @@ Ale czego cena?	Neyin fiyati?
 U mnie na straganie	Pazarimda
 stoi za	fiyati
 U mnie	Bende
+Na targu widzialem $ITEM po $PRICE.	Pazarda $ITEM'i $PRICE'a görmüştüm.
+$ITEM chodzi teraz po jakies $PRICE.	$ITEM şu an yaklaşık $PRICE civarı gidiyor.
+Najtaniej widzialem $ITEM za $PRICE.	En ucuz $ITEM'i $PRICE'a görmüştüm.
+Ceny sie jednak zmieniaja.	Yine de fiyatlar değişiyor.
 Nie wiem, dawno nie widzialem tego na targu.	Bilmem, uzun suredir pazarda gormedim.
+Ciezko powiedziec, nikt tego ostatnio nie wystawial.	Söylemesi zor, son zamanlarda kimse koymadı.
 Wlasnie ide na targ, zobacze co jest.	Pazara gidiyorum, bakalim ne var.
 Ceny ostatnio skacza, trzeba uwazac.	Fiyatlar son zamanlarda cok oynak, dikkatli olmak lazim.
 Handel to moja dzialka. Kupuje tanio, sprzedaje drozej.	Ticaret benim isim. Ucuza alirim, pahaliya satarim.
@@ -2456,6 +2476,9 @@ O, dzieki! Zajrze tam.	Oo, tsk! Bakarim oraya.
 No, szukam metek	He, metin ariyorum
 No, szukam spota na exp	He, kasacak yer ariyorum
 . Wiesz gdzie?	. Nerede biliyor musun?
+Dzieki, czyli	Sağ ol, yani
+. Dobrze wiedziec.	. İyi ki öğrendim.
+Pytalem ile stoi	Şunun kaça olduğunu sordum:
 Zbieramy ekipe na bossa, wbijasz?	Boss icin ekip kuruyoruz, geliyor musun?
 Tak, dalej sprzedaje	Evet, hala satiyorum
 . Chcesz kupic?	. Almak ister misin?
@@ -2620,9 +2643,9 @@ Nikt z botow nie ma 75. poziomu - Wieza konczy sie na szostym pietrze.	Hiçbir b
 Wieza Demonow! Zbiorka na parterze wiezy przy Metinie Twardosci - za {1} minut rozbijamy go razem.	Şeytan Kulesi! Kulenin zemin katında Sertlik Metini yanında toplanın - {1} dakika sonra hep beraber kırıyoruz.
 Gildia {1} ({2}) rusza na Wieze Demonow: zbiorka na parterze wiezy, start za {3} minut. Kto stoi na parterze, wchodzi razem z nimi.	{1} loncası ({2}) Şeytan Kulesi'ne gidiyor: kulenin zemin katında toplanma, başlangıç {3} dakika sonra. Zemin katta olan onlarla beraber girer.
 Rozbijamy Metin Twardosci!	Sertlik Metinini kırıyoruz!
-{1}{2}({3}{4},{5},c{6},hp{7})	{1}{2}({3}{4},{5},c{6},hp{7})
-{1}{2}(offline)	{1}{2}(offline)
-PLAYERBOT_EREBU: parties {1} of {2} - the free bots of 95+ (a healing Shaman each, {3} a party) are {4}/{5}/{6}	PLAYERBOT_EREBU: {2} grubun {1} tanesi - 95+ boştaki botlar (grup başına bir iyileştirici Şaman, grup başına {3}) {4}/{5}/{6}
+farm:{1}/{2}	farm:{1}/{2}
+{1}{2}{3}	{1}{2}{3}
+{1}{2}(lv{3}):{4}%@{5}	{1}{2}(lv{3}):{4}%@{5}
 challenged side gave up	meydan okunan taraf pes etti
 despawn preparation	kaybolma hazırlığı
 despawn duel	kaybolma düellosu
@@ -2643,8 +2666,6 @@ ruin skorpiona	akrep harabeleri
 lodowej krainy	buz diyari
 ruiny atlantydy	atlantis harabeleri
 ruin atlantydy	atlantis harabeleri
-schronienie meley	meley ini
-schronienia meley	meley ini
 wieza demonow	seytan kulesi
 jak najbardziej	kesinlikle
 pewnie ze	tabii ki
@@ -2770,8 +2791,6 @@ ok jestem w pt, idziemy	tamam pt deyim, gidelim
 git, idziemy	super, gidelim
 ok, wchodzimy?	tamam, giriyor muyuz?
 mt2009_dgrun	-
-(no cap)	(sınırsız)
-(no scaling)	(ölçeklemesiz)
 pt na $NA, szukam jeszcze $NEED, lvl $MIN+	$NA icin pt, $NEED kisi daha lazim, lvl $MIN+
 lf $NEED na $NA ($MIN-$MAX lvl)	$NA icin $NEED kisi araniyor ($MIN-$MAX lvl)
 $NA - zbieram pt, kto ma $MIN-$MAX niech pisze	$NA - pt kuruyorum, $MIN-$MAX olan yazsin
@@ -2795,27 +2814,16 @@ jest ekipa, lecimy	ekip hazir, gidelim
 gg wp, $NA za nami ($TIME min)	gg wp, $NA bitti ($TIME dk)
 gg, $TIME minut na $NA	gg, $NA $TIME dakikada
 gg ez, $NA w $TIME min	gg ez, $NA $TIME dkda
-key2_used	-
-key8_used	-
-{1}:{2}:{3}s:st{4}	{1}:{2}:{3}s:st{4}
 stone dagger	taş hançer
 backup weapon	yedek silah
 backup armor	yedek zırh
-talisman:{1}	talisman:{1}
-{1}{2}:none	{1}{2}:none
-{1}{2}:{3}	{1}{2}:{3}
-{1}:none	{1}:none
-mt2009_ss.e2	-
-mt2009_ss.map	-
-mt2009_ss.amap	-
-mt2009_ss.worn	-
-mt2009_ss.{1}{2}	mt2009_ss.{1}{2}
 ({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})	({1},{2},{3},{4},NOW(),{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15},{16},{17},{18},{19},'{20}',{21},0,{22},'',NOW(),0,0,0,{23})
 ({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})	({1},{2},{3},{4},{5},{6},{7},'{8}',NOW(),{9},{10},{11},{12})
 ({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})	({1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},'{14}','{15}',{16},{17},{18},{19},{20},'{21}','{22}',{23},{24})
 recording the bots' decisions	botların kararları kaydediliyor
 off, nothing recorded	kapalı, hiçbir şey kaydedilmiyor
 level30_anvil	-
+{1}{2}:{3}	{1}{2}:{3}
 m2_bestials	-
 m3_waryong	-
 m2_sworn	-
@@ -2873,8 +2881,6 @@ goblin.rety	-
 goblin.phase	-
 goblin.req	-
 goblin.buffs	-
-msg {1} {2}	msg {1} {2}
-goblin.earned	-
 event {1} {2}	event {1} {2}
 info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}	info {1} {2} {3} {4} {5} {6} {7} {8} {9} {10}
 slots {1}	slots {1}
@@ -3027,9 +3033,7 @@ a herb arrival inside the walk's own stopping distance strands the bot	bitki var
 konie.nm	-
 konie.nb	-
 konie.ns	-
-playerbot.ishop3_chest	-
 item:{1}:{2}:{3}:{4}:{5}	item:{1}:{2}:{3}:{4}:{5}
-juki.reviewed	-
 {1}, wychodzic! Przyszlismy po was!	{1}, çıkın dışarı! Sizin için geldik!
 Najazd na {1}! Bierzemy ta wioske!	{1} baskını! Bu köyü alıyoruz!
 Hej {1}, wasza wioska jest teraz nasza!	Hey {1}, köyünüz artık bizim!
@@ -3088,8 +3092,6 @@ Sorki, musze juz wracac do siebie.	Kusura bakmayin, eve donmem lazim.
 Ekipa z {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	{1} ekibi {2} icinde. Ilk kim yere yatacak?
 Gildia {1} melduje sie w {2}. Kto pierwszy do odstrzalu?	{1} loncasi {2} icinde. Ilk kim yere yatacak?
 playerbot.l30_dropper	-
-labirynth.__status	-
-labirynth.complete	-
 Wallander4ever	Wallander4ever
 Wyrozniajacy sie	Seçkin
 Chodzaca Legenda	Yaşayan Efsane
@@ -3211,6 +3213,7 @@ Mlodszy Hazardzista	Çırak Kumarbaz
 Starszy Hazardzista	Kıdemli Kumarbaz
 Naczelny Hazardzista	Baş Kumarbaz
 Szalony Hazardzista	Çılgın Kumarbaz
+from PLAYERBOT_LOCK_TIMEOUT_MIN	from PLAYERBOT_LOCK_TIMEOUT_MIN
 {1} lv{2}+{3} (ma lv{4}+{5})	{1} lv{2}+{3} (var: lv{4}+{5})
 {1} lv{2}+{3} (brak)	{1} lv{2}+{3} (yok)
 caly ekwipunek lv{1}+{2} ({3} lv{4}+{5})	tüm ekipman lv{1}+{2} ({3} lv{4}+{5})
@@ -3228,16 +3231,10 @@ nothing to sell	satacak bir şey yok
 offline shop visible	çevrimdışı pazar görünüyor
 sold out	tükendi
 time is up	süre doldu
+the Stajenny	Seyis
+the Dozorca	Depocu
 (the statement failed)	(sorgu başarısız)
 NOW() + INTERVAL {1} SECOND	NOW() + INTERVAL {1} SECOND
-playerbot.g67_glove	-
-playerbot.g67_rolls	-
-glove67_refused	-
-playerbot.r67_id_{1}	playerbot.r67_id_{1}
-playerbot.r67_n_{1}	playerbot.r67_n_{1}
-rare67_refused	-
-bonus_67add	-
-bonus_67change	-
 do PŻ	HP'ye
 odp strzaly	ok direnci
 odp sztylety	hançer direnci
@@ -3432,8 +3429,10 @@ Najpierw musze wstac.	Önce kalkmam lazım.
 Juz lowie ryby. Zawolaj mnie (Przywolaj), jesli mam wrocic wczesniej.	Zaten balık tutuyorum. Erken dönmemi istersen beni çağır (Çağır).
 Jestem na zakupach - najpierw mnie zawolaj.	Alışverişteyim - önce beni çağır.
 Na ryby potrzebuje {1} poziomu.	Balık tutmak için {1}. seviye lazım.
+Daj mi Karte Wedkarska (w oknie mojej torby) - bez niej nie moge lowic.	Bana Balıkçılık Ruhsatı ver (çantamın penceresine koy) - o olmadan balık tutamam.
 Stad nie dojde nad wode - zabierz mnie do pierwszej wioski, tam jest lowisko.	Buradan suya ulaşamam - beni ilk köye götür, orada balık yeri var.
-Ide na ryby. Lowie, dopoki mnie nie zawolasz (Przywolaj).	Balığa gidiyorum. Sen çağırana kadar tutarım (Çağır).
+Ide na ryby. Lowie, dopoki Karta Wedkarska nie wygasnie - zawolaj mnie (Przywolaj), jesli bede potrzebny.	Balığa gidiyorum. Balıkçılık Ruhsatı bitene kadar tutarım - gerekirse çağır (Çağır).
+Karta Wedkarska sie skonczyla - wracam do ciebie.	Balıkçılık Ruhsatı bitti - sana dönüyorum.
 Jestem na zakupach. Zawolaj mnie, jesli mam wrocic wczesniej.	Alışverişteyim. Erken dönmemi istersen çağır.
 Czekam tutaj. Zawolaj mnie, kiedy bede potrzebny.	Burada bekliyorum. İhtiyacın olunca çağır.
 Od ciebie zostawiam {1} rzeczy:	Senin eşyalarından {1} tanesini tutuyorum:
@@ -3515,7 +3514,6 @@ Ten stos jest juz pelny.	Bu yığın zaten dolu.
 Polaczone.	Birleştirildi.
 Przeniesione.	Taşındı.
 Kamieni smoka nie da sie tu przekazac.	Ejderha taşları burada verilemez.
-Broni Mlodych Bohaterow nie da sie przekazac.	Genç Kahramanların silahları verilemez.
 Nie ma tego w twojej torbie.	Bu senin çantanda yok.
 Dolozone do stosu towarzysza: {1} z {2}.	Yoldaşın yığınına eklendi: {2} içinden {1}.
 Dane towarzyszowi:	Yoldaşa verildi:
@@ -3982,14 +3980,6 @@ Zuo event: fighting a boss	Zuo etkinliği: bossla dövüşüyorum
 walks to the portal	portala yürüyor
 goes for the guardian	bekçiye gidiyor
 hunts while the guardian is away	bekçi yokken avlanıyor
-mt2009_g0.banked	-
-mt2009_g0.given	-
-mt2009_g0.given2	-
-mt2009_g0.given2_at	-
-an element a Loch spot	bir element bir zindan noktası
-fastBossSpawn{1}	fastBossSpawn{1}
-{1}{2}:{3}:{4}k	{1}{2}:{3}:{4}k
-a census slot a map	bir sayım yuvası bir harita
 revive {1}	diriltme {1}
 {1}{2}/lv{3}/{4}%{5}	{1}{2}/lv{3}/{4}%{5}
 zbieram pt do swiatyni zodiaku ({1}), jeszcze {2} osob, idziemy na {3} pietro	zodyak tapinagi icin pt kuruyorum ({1}), {2} kisi daha, {3}. kata gidiyoruz
@@ -3997,7 +3987,6 @@ zodiak {1}, {2} wolnych miejsc, kto ma animosfery?	zodyak {1}, {2} bos yer, kimd
 pt na zodiaka {1}, wbijac pod portal na dziedzincu	zodyak pt {1}, avludaki portalin onune gelin
 zrun_{1}	zrun_{1}
 do Lochu Pajakow 2	Örümcek Zindanı 2'ye
-do Lochu Pajakow 3	Örümcek Zindanı 3'e
 do Lasu	Hayalet Ormanı'na
 do Doyyumhwaji	Doyyumhwaji'ye
 do Groty Wygnancow	Sürgün Mağarası'na
@@ -4005,24 +3994,13 @@ do Groty Wygnancow 2	Sürgün Mağarası 2'ye
 do Swiatyni Ochao	Ochao Tapınağı'na
 do Doliny Cyklopow	Tepegöz Vadisi'ne
 na Pustkowie Faraona	Firavun Çorağı'na
-na Wezowe Pole	Yılan Tarlası'na
-do Krainy Gigantow	Devler Diyarı'na
 do Zakletego Lasu	Büyülü Orman'a
-do Szczeliny Czasu	Zaman Yarığı'na
-na Hydre	Hidra'ya
 na Przyladek Smoczej Glowy	Ejder Başı Burnu'na
 na Zbocze Gautama	Şafak Yamacı'na
 do Nefrytowej Zatoki	Kara Kum Koyu'na
 w Gromiste Gory	Gök Gürültüsü Dağları'na
-do Opuszczonej Twierdzy	Terk Edilmiş Kale'ye
-do Dongan	Dongan'a
-do Seoganland	Seoganland'a
-do Namgan	Namgan'a
-na Przelecz Yilad	Yilad Geçidi'ne
-do Wawozu Polnocnego Wiatru	Kuzey Rüzgarı Boğazı'na
-do Rozpadliny Dusz	Ruhlar Yarığı'na
-do Schronienia Polnocnego Wiatru	Kuzey Rüzgarı Sığınağı'na
-do Zejscia Polnocnego Wiatru	Kuzey Rüzgarı İnişi'ne
+na Wezowe Pole	Yılan Tarlası'na
+do Krainy Gigantow	Devler Diyarı'na
 $X na CH$N	$X CH$N kanalinda
 $A albo $B	$A ya da $B
 $A lub $B	$A ya da $B

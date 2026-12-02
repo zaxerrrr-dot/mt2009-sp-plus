@@ -268,7 +268,7 @@ Admirał Angmur pragnie ci podziękować. Udaj się[ENTER]do niego. 	Amiral Angm
 Admirał Angmur prosi cię o pomoc. Dowiedz się,[ENTER]czego on chce. 	Amiral Angmur senden yardım istiyor. Ne[ENTER]istediğine bir bak bakalım.
 Admirał Angmur prosi cię o pomoc. Idź do niego. 	Amiral Angmur'un yardımına ihtiyacı var. Yanına[ENTER]git.
 Admirał Angmur znów potrzebuje twojej pomocy. Idź[ENTER]do niego. 	Amiral Angmur'un yine yardımına ihtiyacı var.[ENTER]Ynaına git.
-Agent Lądowy: 	EmlakÃ§Ã½:
+Agent Lądowy: 	Emlakçı:
 Agwi nie można tak po prostu zgładzić jak[ENTER]zwykłych demonów. My, Wojownicy Mroku,[ENTER]wypróbowaliśmy już wszystkiego, ale bez[ENTER]powodzenia. 	Agwi sıradan şeytanlar gibi pek kolay[ENTER]öldürülemez. Biz Gölge Savaşçıları akla[ENTER]gelebilecek her şeyi denedik - ama hep başarısız[ENTER]olduk.
 Ah so wie ich es erwartet hatte Das ist höchst bemerkenswert Ich werde dieses Papier etwas näher untersuchen Ruhe dich solange aus 	Ah, tam da beklediğim gibi! Bu son derece dikkat[ENTER]çekici. Bu kağıdı biraz daha yakından[ENTER]inceleyeceğim. Sen bu arada dinlen. 
 Ah willkommen Du hast das Reine Lumen bei dir Phantastisch 	Ah, hoş geldin! Saf lumen yanında mı? Harika! 
@@ -624,7 +624,7 @@ Chcemy pokoju i prywatności! Prosimy! 	Barış ve mahremiyeti arıyoruz! Lütfe
 Chcesz dalej opierać się śmierci? 	Ölüme direnebildiğin kadar direnmek istiyor musun?
 Chcesz dołączyć? Oczywiście możesz też po prostu popatrzeć 	Katılmak ister misin? Tabii ki sadece izleyebilirsin de. 
 Chcesz jeszcze jedno Cor Draconis?[ENTER]Cóż, nie jestem już młodzikiem a fuzja tak[ENTER]skomplikowanego przedmiotu wymaga wielkiego[ENTER]wysiłku.[ENTER]Ale dla ciebie mogę się nieco poświęcić.[ENTER]Pamiętaj jednak, że więcej niż dziesięć sztuk[ENTER]dziennie nie wchodzi w rachubę! 	Bir Cor Draconis daha mı istiyorsun?[ENTER]Malum çok genç sayılmam artık, böylesi komplike[ENTER]bir nesneyi yapmak beni bir hayli yoruyor.[ENTER]Yine de senin hatırına deneyeceğim.[ENTER]Ama günde on taneden fazla yapamam haberin olsun!
-Chcesz kupić tą ziemię? 	Bu araziyi satÃ½n almak istiyor musun?
+Chcesz kupić tą ziemię? 	Bu araziyi satın almak istiyor musun?
 Chcesz mnie wyzwać na pojedynek? Zgadzam się! 	Bana meydan okumak mı istiyorsun? Güzel!
 Chcesz otworzyć Magazyn?[ENTER]W takim razie musisz mi zapłacić.[ENTER]Dzisiaj mam dobry humor, będzie Cię to kosztowało[ENTER]tylko 500 Yang.[ENTER][ENTER]Więc - jesteś zainteresowany, huh?[ENTER]To naprawdę tanio. 	Depoyu kullanmak istiyor musun?[ENTER]Kullanacaksan bunun için ücret ödemelisin. Ama[ENTER]bugün iyi günümdeyim. Bu yüzden sana sadece 500[ENTER]Yang ödemen karşılığında kullandıracağım. Ucuz,[ENTER]değil mi? Hahaha!
 Chcesz otworzyć Magazyn?[ENTER]W takim razie musisz mi zapłacić.[ENTER]Dzisiaj mam dobry humor, będzie Cię to kosztowało[ENTER]tylko 500 Yang.[ENTER]Więc - jesteś zainteresowany, huh? To naprawdę[ENTER]tanio. 	Depoyu kullanmak istiyor musun?[ENTER]Kullanacaksan bunun için ücret ödemelisin. Ama[ENTER]bugün iyi günümdeyim. Bu yüzden sana sadece 500[ENTER]Yang ödemen karşılığında kullandıracağım. Ucuz,[ENTER]değil mi? Hahaha!
@@ -1603,8 +1603,8 @@ Giganci są bardzo potężnymi przeciwnikami.[ENTER]Ale nie mamy innego wyjścia
 Gigantyczne Niedźwiedzie 	Dev karanlık ayılar
 Gildia 	Lonca
 Gildia %s mam dobra szansę wygrania z gildią %s[ENTER]%d pkt.[ENTER]Na która gildię chcesz postawić? 	%s loncasının %s loncasına karşı %d puanla[ENTER]kazanma şansı yüksek[ENTER]Sen hangi loncaya bahis oynayacaksın?
-Gildia nabyła teren! 	Lonca arsayÃ½ satÃ½n aldÃ½!
-Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Daha Ã¶nce arsa satÃ½n almÃ½Ã¾ olan loncalar, yeni[ENTER]bir arsa satÃ½n alamazlar.
+Gildia nabyła teren! 	Lonca arsayı satın aldı!
+Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	Daha önce arsa satın almış olan loncalar, yeni[ENTER]bir arsa satın alamazlar.
 Gilotynowe Ostrze 	Giyotin pala
 Giń!	Öl!
 Giń! 	Öl!
@@ -2083,13 +2083,12 @@ Jestem taki głodny... walcz ze mną! 	Bu dövüşe midem karar verecek!
 Jestem taki silny! Potrafię udźwignąć wielki ciężar! 	Ben çok güçlüyüm, bilmiyor musun?
 Jestem taki zajęty! 	Çok meşgulüm!
 Jestem Thorr Sarch! Czego ode mnie chcesz?[ENTER]Nie umarłem, wrócę do żywych. Będą mnie wspierać[ENTER]legiony wojowników![ENTER][ENTER]Zakończyłeś Wojnę Królestw.[ENTER]Wszyscy uczestnicy zostaną przeniesieni do miasta. 	Ahhhh! Sizi ahmaklar! Ben Thor Sarch! Daha[ENTER]acımasız olarak geri geleceğim! Ben Thor Sarch,[ENTER]ve ben ölmem![ENTER][ENTER]İmparatorluk savaşını bitirdin. Herkes şimdi[ENTER]şehre transfer edilecek.
-Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Ben sadece emlakÃ§Ã½yÃ½m, arsanÃ½n sahibi deÃ°ilim.[ENTER]Sana indirim yapamam. Daha fazla Yang Ã¶demelisin.
+Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Ben sadece emlakçıyım, arsanın sahibi değilim.[ENTER]Sana indirim yapamam. Daha fazla Yang ödemelisin.
 Jestem w dużej jaskini gdzie żyją małpy, ale[ENTER]nawet tu ilość złej energii jest[ENTER]niewystarczająca. Czas ucieka... Nie ma[ENTER]specjalnych metod. Każdy jest wstrząśnięty z[ENTER]powodu strachu. Nie chcę myśleć co się może stać[ENTER]gdy zawiodę. Czy uda nam się znaleźć miejsce[ENTER]zanim nadciągnie kawaleria Lee Seop? 	Ben maymunların yaşadığı büyük bir mağaradayım,[ENTER]ancak sanırım burada kötü enerji yetersiz. Zaman[ENTER]doluyor... Özel bir metod hala yok ve insanlar[ENTER]korkularına yenik düşmeye başladılar. Lee Seop[ENTER]bizim krallığımıza yetişmeden önce uygun bir yer[ENTER]bulabilecek miyiz acaba? Ah, aklıma korkunç[ENTER]düşünceler geliyor...
 Jestem Wonda-Rim, bratanek Chaegiraba. Mój wujek[ENTER]jest bardzo sławnym biologiem! Znasz go? Zajmuje[ENTER]się sporządzaniem mikstur z przeróżnych ziół.[ENTER]Odkrył, że jeśli zmiesza się 100 Wód Bo z Morwą,[ENTER]to można otrzymać bardzo silną ochronę przed[ENTER]magią. Z tego co wiem, Huahn-So jest w stanie[ENTER]przygotować taką miksturę. Wystarczy, że dasz mu[ENTER]odpowiednie składniki. 	Ben Wonda-Rim, Chaegirab'ın yeğeniyim. Amcam çok[ENTER]meşhur! Onu tanıyor musun? Bir çok iksiri ve[ENTER]bitkiyi araştırıyor. Araştırmaları sırasında 100[ENTER]Bo suyu ile Dutu karıştırınca büyülü enerjilere[ENTER]karşı çok güçlü bir savunma elde ettiren bir[ENTER]iksir bulmayı başardı. Bildiğim kadarıyla bu[ENTER]iksiri Huahn-So yapabiliyor.[ENTER]Kendisine gereken malzemeleri götür.
 Jestem Yaholo, Strażnik Ołtarza Mocy.[ENTER]Budynek ten umożliwia posiadanie większej ilości[ENTER]członków w gildii.[ENTER]Wraz ze wzrostem potęgi gildii, możesz[ENTER]rozbudowywać Ołtarz Mocy i w ten sposób przyjąć[ENTER]więcej członków do gildii. 	Benim adım Yaholo, güç sunağının bekçisiyim. Güç[ENTER]sunağı, loncana daha çok üye alabilmeni sağlar.[ENTER]Loncanın gücü arttıkça daha büyük güç sunağı[ENTER]yapabilir, daha çok üye kabul edebilirsin.
 Jestem zajęta tutaj w sklepie i nie mogę sama jej[ENTER]zdobyć. Jeśli przyniesiesz mi Butelkę,[ENTER]odpowiednio Cię wynagrodzę. 	Dükanımla ilgilenmem gerekiyor ve kendim[ENTER]alamıyorum. Eğer bana boş şişe getirirsen, seni[ENTER]ödüllendireceğim.
 Jestem zajęty. 	Meşgulüm.
-Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Ben bu arsanÃ½n satÃ½Ã¾ temsilcisiyim. Ã�stilacÃ½[ENTER]yaratÃ½klar, orta kÃ½tayÃ½ talan etmeden Ã¶nce arsa[ENTER]parselleme yoktu, herkesin topraÃ°Ã½ vardÃ½ ve[ENTER]insanlar mutluydu... Her neyse, arsayÃ½ lonca[ENTER]bÃ¶lgesi olarak kullanabilmeleri iÃ§in sadece lonca[ENTER]liderlerine satÃ½yorum. Arsa almak ister misin?
 Jesteś bardzo dzielny. Życzę ci powodzenia w[ENTER]głębi tego przerażającego miejsca... 	Çok yürekli çıktın. Bu kasvetli mekanın[ENTER]derinliklerinde sana başarılar dilerim...
 Jesteś bardzo odważny.[ENTER]Myślę, że możesz pokonać ten Gang. 	Gerçekten çok cesursun. Eminim Siyah Rüzgar[ENTER]Çetesini yenebilirsin!
 Jesteś chroniony przed Klątwą Małp.	Maymun Laneti'ne karşı korunuyorsun.
@@ -2266,7 +2265,7 @@ Juki Konne zostały poszerzone o dodatkowe miejsce.	At Heybesi'ne bir yuva daha 
 Juki to specjalne sakwy, które możesz zamontować na swoim koniu. Dzięki nim będziesz mógł przenosić więcej przedmiotów w trakcie swoich podróży. Bez nich twój koń nie pokaże pełni swoich możliwości!	Heybeler, atına takabileceğin özel çantalardır. Onlarla yolculuklarında daha fazla eşya taşıyabilirsin. Onlar olmadan atın potansiyelini asla tam olarak gösteremez!
 Jungrang 	Jungrang
 Już Ci ją dałem![ENTER]Zapomniałeś o tym?! 	Sana zaten verdim. Unuttun mu?
-Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Sana zaten sÃ¶ylemiÃ¾tim; arsalarÃ½ herkese[ENTER]satmÃ½yorum.[ENTER]UmarÃ½m bu defa beni anlamÃ½Ã¾sÃ½ndÃ½r.
+Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Sana zaten söylemiştim; arsaları herkese[ENTER]satmıyorum.[ENTER]Umarım bu defa beni anlamışsındır.
 Już inna grupa próbuje zabić Smoka. Musisz[ENTER]poczekać chwilę, aby wkroczyć do Świątyni Smoka. 	Ejderhayı başka bir grup öldürmeye çalışıyor.[ENTER]Ejderha Tapınağı'na girebilmen için biraz[ENTER]beklemen gerekiyor.
 Już jesteś z powrotem? Ale po okolicy kręci się[ENTER]jeszcze parę Ogrów. Załatw je wszystkie! 	Ne çabuk döndün? Ortalıkta halâ birkaç Öcü[ENTER]dolaşıyor. Lütfen hepsini yok et!
 Już jesteś z powrotem? Co... co się stało? Mów! 	Döndün mü? Ne...işler ters mi gitti? Konuş!
@@ -5651,7 +5650,7 @@ Ten przeklęty niedźwiedź zniszczył moją Wędkę! 	Bu pis ayı benim oltamı
 Ten Skrypt Karapaks jest niestety uszkodzony i[ENTER]nie mogę go użyć. Przynieś mi inny. 	Bu kabuk yazı ne yazık ki hasarlı, bunu[ENTER]kullanamam. Bana başkasını getir.
 Ten szalony Dozorca zawsze przysyła mi dzieci![ENTER]Jesteś zbyt młody, wróć kiedy podrośniesz. 	Bu çılgın depocu bana toy kişileri göndermeye[ENTER]devam ediyor. Sen daha hazır değilsin! Büyüyünce[ENTER]geri gel!
 Ten tam jest fajnie tłuściutki. Jest mój! 	Şu taraftaki güzel ve tombul. O benim!
-Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Bu arsa baÃ¾ka bir loncaya satÃ½ldÃ½. ÃœzgÃ¼nÃ¼m...
+Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Bu arsa başka bir loncaya satıldı. Üzgünüm...
 Ten topór służy mi od ponad 20 lat. 	Bu balta 20 senedir bana çalışır.
 Ten zwiędnięty Kwiat nie jest zbyt dekoracyjny.[ENTER]Tyle prac na nic! 	Bu solgun çiçekle süs yapılmaz. Bu kadar çaba[ENTER]boşuna!
 Ten... pierścień... to moja Obrączka! Teraz mój[ENTER]mąż może spoczywać w pokoju... Schowam tą[ENTER]Obrączkę razem z listem ode mnie. Od teraz będę[ENTER]żyła samotnie. Odzyskałam chociaż Obrączkę. To[ENTER]miłe uczucie. Jestem Ci bardzo wdzięczna. 	Bu.. yüzük.. Bu onun evlilik yüzüğü! Artık kocam[ENTER]huzur içinde yatacak. Bu yüzük ve ona yazdığım[ENTER]mektubu gömeceğim. Şimdiden sonra artık yalnız[ENTER]yaşayacağım. En azından evlilik yüzüğümüzü geri[ENTER]aldım. Bu daha iyi hissettirdi. Sana asla[ENTER]yeterince teşekkür edemem.
@@ -5919,7 +5918,7 @@ Twierdza Czerwonego Smoka 	Kırmızı Ejderha Kalesi
 Twoim zadaniem jest bezpieczne przetransportowanie skrzyni pełnej cennych artefaktów do %s, gdzie czeka na nią brat dozorcy. Misja jest ryzykowna, gdyż drogi te są patrolowane przez niebezpieczny gang Czarnego Wiatru, który nie zawaha się przed atakiem w celu przejęcia cennych przedmiotów. Twoje umiejętności walki, szybkość i czujność zostaną wystawione na próbę, gdyż masz zaledwie 10 minut na dotarcie do celu.	Görevin, değerli eserlerle dolu bir sandığı %s haritasında onu bekleyen Depocu'nun kardeşine sağ salim ulaştırmak. Görev risklidir, çünkü bu yollarda tehlikeli Siyah Rüzgar Çetesi devriye gezer ve değerli eşyaları ele geçirmek için saldırmaktan çekinmez. Hedefe ulaşmak için yalnızca 10 dakikan var; dövüş becerilerin, hızın ve dikkatin sınanacak.
 Twoja broń przybrała kolor czarny. Udaj się z[ENTER]powrotem do Yon-I-Walker. 	Silahın siyaha dönüştü. Yon-I Gezgini'ne dön.
 Twoja fryzura należy jeszcze do starego systemu.[ENTER]Wymienię ją na przedmiot z fryzurą nowego systemu[ENTER]kostiumów, aby nie przepadła. Jest to bardzo[ENTER]prosta sprawa. Mam wymienić teraz twoją fryzurę? 	Eski sisteme ait bir saç stili kullanıyorsun[ENTER]halâ. Yeni kostüm sistemine ait bir saç stili[ENTER]eşyasıyla değiştireceğim ki kaybolmasın. Saç[ENTER]stilini şimdi değiştireyim mi?
-Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	LoncanÃ½n kademesi henÃ¼z yeterli seviyeye ulaÃ¾mÃ½Ã¾[ENTER]deÃ°il.[ENTER]ÃœzgÃ¼nÃ¼m...
+Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	Loncanın kademesi henüz yeterli seviyeye ulaşmış[ENTER]değil.[ENTER]Üzgünüm...
 Twoja grupa wkroczyła już do lochów. 	Grubun zindana girdi.
 Twoja Inteligencja 	Zekan
 Twoja mama jest taka szczęśliwa, że jesteś zdrowy. 	Sağlıklı olduğunda annen çok mutlu oluyor.
@@ -6610,7 +6609,7 @@ Wróć pochwal się urielowi 	Geri dön ve Uriel'e hava at
 Wróć później. 	Daha sonra tekrar gel.
 Wróć szybko do Handlarki Różności. 	Çabucak Satcıya dön.
 Wróć z %s x Olejek Piżmowy. 	%s adet Misk Yağı ile geri gel.
-Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Ne yapacaÃ°Ã½na karar verdiÃ°inde tekrar gel.[ENTER]Ã–nce sen gel, Ã¶nce sen al, kaÃ§Ã½rma.
+Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Ne yapacağına karar verdiğinde tekrar gel.[ENTER]Önce sen gel, önce sen al, kaçırma.
 Wschodnia plaża 	Doğu Sahili
 Wskazana postać nie posiada wymaganego[ENTER]doświadczenia do zarządzania Gildią.[ENTER](minimum 40 poziom) 	Seçilen karakter bir loncaya liderlik yapmak için[ENTER]gereken tecrübeye sahip değil.[ENTER](minimum seviye 40)
 Wskazówka 	İpucu
@@ -6780,7 +6779,7 @@ Wyruszam niezwłocznie! 	Hemen yola çıkıyorum!
 Wyrzut 	Yerleştirme
 Wysonduj Gromiste Góry i zdaj raport Admirałowi[ENTER]Angmurowi. 	Yıldırım Dağları'ndan bilgi topla ve Amiral[ENTER]Angmur'a rapor ver.
 Wyspa, na której śpią złe smoki... Hm, chyba miał[ENTER]na myśli Skałę Mrocznego Smoka, niezbadaną wyspę,[ENTER]leżącą daleko stąd. Nie martw się, nawet jeśli[ENTER]nie osiągnęliśmy tego, co zamierzaliśmy, jesteśmy[ENTER]ci bardzo wdzięczni. Bez ciebie nigdy nie[ENTER]odkrylibyśmy przyczyny tego całego Zła, które[ENTER]czaiło się w Diabelskich Katakumbach. 	Kötü Ejderhaların uyudukları ada...[ENTER]Hm, Karanlık Ejderha Kayası kastediliyor olmalı.[ENTER]Buradan çok uzakta, keşfedilmemiş bir ada.[ENTER]İstediğimizi elde edemedik ama sana yine de büyük[ENTER]bir teşekkür borçluyuz. Sen olmasaydın Şeytan[ENTER]Katakombu'nun derinliklerindeki bu felaketin[ENTER]sebebini hiç öğrenemeyecektik.
-Wystąpił błąd podczas operacji. 	Bu iÃ¾lemin gerÃ§ekleÃ¾mesi esnasÃ½nda bir problem[ENTER]oluÃ¾tu.
+Wystąpił błąd podczas operacji. 	Bu işlemin gerçekleşmesi esnasında bir problem[ENTER]oluştu.
 Wystąpił błąd.	Bir hata oluştu.
 Wysyłać wiadomość na czacie gildii 	Lonca üyeleri arasında konuşmak
 Wysłaliśmy już tam naszego zwiadowcę. Jednak,[ENTER]niedawno straciliśmy kontakt z nim, co mnie[ENTER]bardzo niepokoi. Czy mógłbyś po drodze zajrzeć do[ENTER]Ognistej Ziemi i poszukać go? 	Oraya bir Gözcü göndermiştik ama kısa bir süre[ENTER]önce iletişim koptu. Şimdi de çok[ENTER]endişeleniyorum. Ateş Diyarı'na giderken ona da[ENTER]bir bakar mısın?

@@ -22,6 +22,7 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s يجهّز هجوماً قوياً في خط مستقيم - اهرب إلى الجانب!
 %s tys. Yang	%s ألف يانغ
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s في النافذة = خوذة دراجون، بدونها - خوذة التنانين.
+%s wyszkolił(a) Czarnego Rumaka!	%s قام(ت) بتدريب الحصان الأسود!
 %s znalazł odpowiedni klucz!	%s وجد المفتاح المناسب!
 %s, %s albo %s)	%s، %s أو %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	تم الحصول على الطابق %s في %s! الدرج يقود إلى الطابق التالي.
@@ -56,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	مكتبة المعرفة: متبقٍ %s �
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	مكتبة المعرفة: هذه المرة بدون صندوق (توزيع الغنائم: %s على %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	مكتبة المعرفة: أهداف المرحلة المفقودة تظهر مرة أخرى (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	تم استهلاك تذكرة أتلانتس. رحلة اليوم %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	علاوة الحصان: +%s%% قوي ضد الوحوش، +%s%% ضد الزعماء، +%s%% ضد أحجار ماتين.
 Bron 65 > 80: 2x %s,	سلاح 65 > 80: 2x %s،
 Bron 80 > 87: 3x %s,	سلاح 80 > 87: 3x %s،
 Bron 87 > Cyjanit: 3x %s,	سلاح 87 > كيانيت: 3x %s،
@@ -85,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	خوذة دراجون (دفاع): 5x %s، 
 Hełm Smoków (atak): 5x %s, 5x %s,	خوذة التنانين (هجوم): 5x %s، 5x %s،
 i %s Yang oszlifuję %s drogocenne Gaya.	و%s يانغ سأصقل %s غايا ثمينة.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	أنت ضعيف جداً. عُد عندما تبلغ المستوى %s.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	جوكي: مطلوب %sx ميدالية الحصان و %sx مواد حرفية.
+Juki: potrzebny %s poziom konia.	جوكي: مطلوب المستوى %s للحصان.
 Kamienie smoka: %s / %s	أحجار التنين: %s / %s
 Kamień Duszy %s	حجر الروح %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	سراديب الشيطان: ستخرج من الزنزانة بعد %s ثانية.
@@ -124,6 +128,8 @@ Nagroda: %s PD.	المكافأة: %s خبرة.
 Najpierw ukończ %s. piętro w tym sezonie.	أكمل أولاً الطابق %s في هذا الموسم.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	%s مرات دخول يومياً على الأكثر (اليوم: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	%s رحلات يومياً على الأكثر (اليوم: %s/%s).
+Nemere: %s	نمير: %s
+Nemere: otrzymujesz Skrzynie Nemere: %s.	نمير: تحصل على صناديق النمير: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	النمير: الختم محطّم. المتبقي: %s
 Nemere: Pozostało %s min.	النمير: متبقٍ %s دقيقة.
 Nemere: Szel pokonany (%s/4).	النمير: تم هزيمة شيل (%s/4).
@@ -164,6 +170,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	�
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	اهزموا 60 قرداً، ثم استخدموا ختم التل (%s/%s).
 Pokonane potwory: %s/100	الوحوش المهزومة: %s/100
 Pokonane: %s / %s	المهزومون: %s / %s
+Pokonane: %s / 20	المهزومون: %s / 20
+Pokonani Łucznicy Setaou: %s/50	رماة سيتاو المهزومون: %s/50
 Pokonani: %s / 50	المهزومون: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	ميناء القارة الجديدة متاح من المستوى %s. القارب يعيدك إلى الرأس.
 Portowy Sklep Gaya - kupiono: %s.	متجر غايا في الميناء - تم شراء: %s.
@@ -182,6 +190,8 @@ Pozostały czas: %s min.	الوقت المتبقي: %s دقيقة.
 Przy Strazniku zostaja: %s	تبقى عند الحارس: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	غبار الأفعى: +1 دقيقة. متبقٍ %s دقيقة.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	هضبة الوهم تستقبل المحاربين من المستوى %s.
+Razador: %s	رازادور: %s
+Razador: otrzymujesz Skrzynie Razadora: %s.	رازادور: تحصل على صناديق رازادور: %s.
 Razador: Pozostało %s min.	رازادور: متبقٍ %s دقيقة.
 Razador: Stela zgaszona. Pozostało: %s	رازادور: انطفأ اللوح. المتبقي: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	رازادور: أهداف المرحلة المفقودة تظهر مرة أخرى (%s).
@@ -279,6 +289,7 @@ Wzgórze Wukonga: Pozostało %s min.	تل ووكونغ: متبقٍ %s دقيقة
 Wzgórze Wukonga: Pozostało: %s	تل ووكونغ: المتبقي: %s
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: %s na %s).	تل ووكونغ: هذه المرة بدون صندوق (توزيع الغنائم: %s على %s).
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (%s).	تل ووكونغ: أهداف المرحلة المفقودة تظهر مرة أخرى (%s).
+Yang: %s	يانغ: %s
 Z %s Kamyków, Kamienia Duszy (+0 do +3)	من %s أحجار كريمة، حجر روح (+0 إلى +3)
 Z tej zbroi zrobie: %s	من هذا الدرع سأصنع: %s
 Z łusek i rogów Balathora zrobię %s,	من حراشف بالاتور وقرونه سأصنع %s،
@@ -325,6 +336,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	الماتين المدمّرة: %s / %s.
 Zniszczone: %s / 5	المدمَّر: %s / 5
 Złota Księga Konia: %s/100	كتاب الحصان الذهبي: %s/100
+Łucznicy Setaou: %s/50	رماة سيتاو: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	برد آلاستور القاتل يجمّد الأرض (%s/12) - تجنبوا الدوائر البيضاء!
 Świetnie! Oto twoja pasza: %s sztuk.	رائع! هذا علفك: %s قطعة.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	معبد الأفاعي: بدأت المعركة! الوقت: %s دقيقة. تذكروا عناصر المجموعات الأربع الأولى.

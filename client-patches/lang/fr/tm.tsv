@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (Paquet de 25)
 %s (obecnie %s/%s):	%s (actuellement %s/%s) :
 %s (poz. %d)	%s (niv. %d)
 %s - %s. LPM: tak / nie%s	%s - %s. CG : oui / non%s
+%s - bonusy działają dalej.	%s - les bonus restent actifs.
 %s - odwołana.	%s - rappelée.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - niveau %d (clic : fenêtre de l'animal)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - niveau %d, champion %d (clic : fenêtre de l'animal)
@@ -403,6 +404,7 @@ Aktywne Umiejętności	Compétences actives
 Aktywne boty	Bots actifs
 Aktywne boty: %s	Bots actifs : %s
 Aktywne boty: -	Bots actifs : -
+Aktywny pet zapomina wszystkie umiejętności (miejsca zostają otwarte).	Le familier actif oublie toutes ses compétences (les emplacements restent ouverts).
 Aktywowane tylko wtedy, gdy zostaniesz trafiony	Activée uniquement lorsque vous êtes touché
 Aktywuje Smoczy Gniew	Active la Colère du Dragon
 Aktywuje na krótki czas „Bezszelestny chód”.	Active brièvement la "Marche Silencieuse".
@@ -422,6 +424,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	S'active lorsque vous êtes attaqué
 Alastor	Alastor
 Albo inne	Ou autres
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	Ou lancez le jeu via MT2009-Patcher.exe - il les téléchargera lui-même.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ou dans le panneau : Éditeur de base de données -> Appliquer -> Télécharger les fichiers client actuels (zip),
 Alchemia	Alchimie
 Alchemia antyczna	Alchimie antique
 Alchemia jest wyłączona na tym serwerze.	L'Alchimie est désactivée sur ce serveur.
@@ -692,6 +695,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	Ticket pour un tour de la Roue de la fortune (F12). S'achète à l'ItemShop contre des Pièces du Dragon.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	Ce ticket permet d'accéder à un nouveau niveau du Donjon des araignées ainsi qu'à la Forteresse du Dragon rouge. Il suffit de le présenter au garde concerné. Cet objet est non échangeable.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	Ce ticket permet d'accéder à un nouveau niveau du Donjon des araignées.
+Bilety: %d | Koszt obrotu: %d x %s	Tickets : %d   |   Coût du tour : %d x %s
 Biolog	Biologiste
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	Le Biologiste donne des bonus permanents, et une étape supprimée est irréversible.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	Le Biologiste n'a pas besoin de temps pour analyser un échantillon de mauvaise qualité.
@@ -829,6 +833,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	Plus de plac
 Brak miejsca w EQ.	Pas de place dans l'inventaire.
 Brak miejsca w ekwipunku.	Pas de place dans l'inventaire.
 Brak misji. Zleć zbieranie poniżej.	Aucune mission. Ordonnez une récolte ci-dessous.
+Brak nagród.	Aucune récompense.
 Brak odpowiedzi serwera	Aucune réponse du serveur
 Brak odpowiedzi serwera - otworz karte ponownie.	Pas de réponse du serveur - rouvrez l'onglet.
 Brak odpowiedzi serwera, sprobuj ponownie.	Pas de réponse du serveur, réessayez.
@@ -963,6 +968,7 @@ Chegal, Goliat Cienia	Chegal, Goliath de l'ombre
 Chodząca Legenda	Légende Ambulante
 Chrobry Moa (pieczęć)	Moa vaillant (sceau)
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	Protège de l'eau, de la pression et de l'obscurité des profondeurs. Permet à une personne d'entrer dans les Ruines d'Atlantide (niveau 75+). S'achète auprès du Mage d'Atlantide dans la Vallée des Orcs, tombe parfois sur les chefs et généraux de la Grotte des Bannis.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	Protégez votre corps avec une armure sombre.|Renforcé par : Intelligence (++).
 Chryzantema: szansa na cios krytyczny +%d%%	Chrysanthème : chance de coup critique +%d%%
 Chung-Hee, Opiekun Hwang	Chung-Hee, gardien de Hwang
 Chung-Zin	Chung-Zin
@@ -1039,6 +1045,9 @@ Czapka Jokera (m)	Chapeau de Joker (h)
 Czapka z Pomp. (czerw.)	Bonnet à pompon (rouge)
 Czapka z Pomp.+ (biała)	Bonnet à pompon+ (blanc)
 Czapka z Pomp.+ (czerw.)	Bonnet à pompon+ (rouge)
+Czar Płatków Śniegu	Sort du flocon
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Sort du flocon;Vous pouvez recevoir des boules de neige et des branches de bonhomme des monstres vaincus.;Expérience +30%, chance d'obtenir des objets +5%, fort contre les monstres +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Sort du flocon;Vous pouvez recevoir des boules de neige et des branches de bonhomme des monstres vaincus.;Expérience +30%, chance d'obtenir des objets +5%, fort contre les monstres +3%;Avec le niveau Champion : +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	Le sortilège de ce sceau invoque votre monture, le majestueux Tigre du Bengale (blanc).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	Le sortilège de ce sceau invoque votre monture, le majestueux Tigre du Bengale (rouge).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	Le sortilège de ce sceau invoque votre monture, le majestueux Tigre du Bengale (bleu).
@@ -1064,6 +1073,7 @@ Czarownik Sch. Płn. W.	Sorcier du refuge du V. du Nord
 Czas blokady	Durée du bannissement
 Czas działania: %.0f s	Durée d'effet : %.0f s
 Czas działania: %s s	Durée d'effet : %s s
+Czas gry	Temps de jeu
 Czas gry (min):	Temps de jeu (min) :
 Czas minal.	Le temps est écoulé.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	Le temps est écoulé - les bots règlent leur retard.   Bots contributeurs : %d
@@ -1214,6 +1224,8 @@ Daj mu przedmiot z torby.	Donnez-lui un objet de votre sac.
 Daj przedmiot	Donner un objet
 Daj przedmiot (vnum / ilosc):	Donner un objet (vnum / quantité) :
 Daj to Yu-Hwan'owi	Donnez ceci à Yu-Hwan
+Daje aktywnemu petowi 5% doświadczenia potrzebnego na następny poziom.	Donne au familier actif 5 % de l'expérience nécessaire au niveau suivant.
+Daje aktywnemu petowi 800.000 punktów doświadczenia.	Donne 800.000 points d'expérience au familier actif.
 Daje członkom gildii obok odporność na odrzucenie i powalenie.	Confère aux membres de la guilde à proximité une résistance au repoussement et à la projection au sol.
 Daje członkom gildii obok odporność na ogłuszenie, kajdany i zamrożenie.	Confère aux membres de la guilde à proximité une résistance à l'étourdissement, aux entraves et à la congélation.
 Daje członkom gildii obok odporność na omdlenie i spowolnienie.	Confère aux membres de la guilde à proximité une résistance à l'évanouissement et au ralentissement.
@@ -1252,6 +1264,7 @@ Dni	Jours
 Dni (tylko blokada tymczasowa):	Jours (blocage temporaire uniquement) :
 Dni:	Jours :
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	Jusqu'à 5 bonus à la fois, chacun avec un seuil minimal :
+Do EQ	Dans inv.
 Do G1: Księga Umiejętności - %s (szaman).	Jusqu'à G1 : Livre de compétence - %s (chaman).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	Jusqu'à M1 : points de compétence ou livres (sans garantie).
 Do czego	Utilité
@@ -1278,6 +1291,7 @@ Dodaj przedmioty do sklepu.	Ajoutez des objets à la boutique.
 Dodaj punkt Sung Ma	Ajouter un point Sung Ma
 Dodaj ulepszacz do wymiany.	Ajoutez un objet d'amélioration à échanger.
 Dodaj znajomego	Ajouter un ami
+Dodaje aktywnemu petowi 7 dni energii życiowej (najwyżej 84). Pet bez energii nie może zostać przywołany.	Ajoute 7 jours d'énergie vitale au familier actif (84 au maximum). Un familier sans énergie ne peut pas être invoqué.
 Dodano ksiąg: %d.	Livres ajoutés : %d.
 Dodatkowa szansa na pomyślne wyłowienie ryby.	Chance supplémentaire de pêcher un poisson avec succès.
 Dodatkowe	Supplémentaires
@@ -1357,8 +1371,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	Rejoint votre
 Dośw.	XP
 Doświadczenie +%(v)s%% podczas jazdy	Expérience +%(v)s%% en chevauchant
 Doświadczenie +%d%%	Expérience +%d%%
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Expérience +30%, chance d'obtenir des objets +5%, fort contre les monstres +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	Expérience +50%, fort contre les Metins +3%
 Doświadczenie Czempiona : %.2f%%	Expérience de Champion : %.2f%%
 Doświadczenie Czempiona: %s / %s	Expérience de Champion : %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	L'expérience ne peut être offerte à la guilde que jusqu'au niveau 119 inclus (pas à partir du niveau 120).
 Doświadczenie łącznie	Expérience totale
 Doświadczenie: %d%%	Expérience : %d%%
 Doświadczenie: %d%% (%d / %d)	Expérience : %d%% (%d / %d)
@@ -1424,6 +1441,7 @@ Dwuklik: załóż	Double clic : équiper
 Dwuręczne	À deux mains
 Dwutlenek Tytanu	Dioxyde de titane
 Dykta+	Contreplaqué+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	Cette citrouille restaure des PV ou des PM. Si vous la touchez avec une Baguette magique, elle se transforme en Coffre hanté. Elle est lâchée par les monstres pendant Halloween.
 Dyniowa Maska Zombie	Masque de zombie citrouille
 Dyniowa Maska Zombie+	Masque de zombie citrouille+
 Dystans: nie	Distance : non
@@ -1451,6 +1469,7 @@ Dziki Sluga	Serviteur sauvage
 Dziki Sluga Zodiaku	Serviteur sauvage du Zodiaque
 Dziki Z. Piech. Zodiaku	Fantassin sauvage du Zodiaque
 Dziki Zolnierz Piechoty	Soldat d'infanterie sauvage
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Permet de transformer en bonshommes de neige les monstres à proximité de votre tranche de niveau (jusqu'à 8 monstres). Les boss et les pierres Metin ne peuvent pas être transformés, et la baguette ne fonctionne pas dans les donjons. Le temps de rechargement est de 30 minutes. Attention ! Même s'il n'y a pas de monstres à transformer dans les parages, la baguette est consommée après utilisation ! Évènement du flocon.
 Dzięki tej miksturze w ciągu 3 godz. gry zbierzesz 150% więcej doświadczenia. Niezdatna do handlu.	Cette potion vous fait gagner 150 % d'expérience en plus pendant 3 heures de jeu. Non échangeable.
 Dzięki tej pieczęci możesz przywołać jednorożca.	Ce sceau vous permet d'invoquer une licorne.
 Dzięki tej pieczęci możesz przywołać marę senną.	Ce sceau vous permet d'invoquer un cauchemar.
@@ -1504,7 +1523,10 @@ Dźwięk	Son
 Dźwięk Honoru	Son de l'Honneur
 Dźwięki zabójstw (boss, metin, gracz)	Sons de mise à mort (boss, Metin, joueur)
 Earrings	Boucles d'oreilles
+Echa Mocy	Échos de la puissance
 Echo Grzmotu	Écho du tonnerre
+Echo Siły	Écho de force
+Echo Umiejętności	Écho de compétence
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	Éditeur de base de données -> Appliquer -> Télécharger les fichiers client à jour (zip)
 Edytowanie sklepu	Modification de la boutique
 Edytuj	Modifier
@@ -1538,6 +1560,10 @@ Elegancka, gładka fryzura. Na stałe zmienia fryzurę Twojej postaci.	Coiffure 
 Elektryczna Wieża	Tour Électrique
 Elfie Łowy	Chasse elfique
 Eliksir Bogów	Élixir des Dieux
+Eliksir Mocy (L)	Élixir de puissance (L)
+Eliksir Mocy (M)	Élixir de puissance (M)
+Eliksir Mocy (S)	Élixir de puissance (S)
+Eliksir Mocy (XL)	Élixir de puissance (XL)
 Eliksir Mocy Płn. Wiatru	Élixir de puissance du Vent du Nord
 Eliksir Mocy Ziemi	Élixir de puissance de la terre
 Eliksir Mrocznej Mocy	Élixir de puissance des ténèbres
@@ -1554,7 +1580,16 @@ Eliksir W. SungMa (INT)	Élixir de volonté SungMa (INT)
 Eliksir W. SungMa (ODP)	Élixir de volonté SungMa (RÉS)
 Eliksir W. SungMa (SIŁA)	Élixir de volonté SungMa (FOR)
 Eliksir W. SungMa (WIT)	Élixir de volonté SungMa (VIT)
+Eliksir Walki (L)	Élixir de combat (L)
+Eliksir Walki (M)	Élixir de combat (M)
+Eliksir Walki (S)	Élixir de combat (S)
+Eliksir Walki (XL)	Élixir de combat (XL)
+Eliksir Witalności (L)	Élixir de vitalité (L)
+Eliksir Witalności (M)	Élixir de vitalité (M)
+Eliksir Witalności (S)	Élixir de vitalité (S)
+Eliksir Witalności (XL)	Élixir de vitalité (XL)
 Eliksir jest pusty,|udaj się do Alchemika.	L'élixir est vide,|allez voir l'Alchimiste.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	L'élixir améliore la qualité des objets destinés aux recherches, ce qui augmente leur chance d'être acceptés. Cet objet peut être échangé.
 Elit. Ogn. Krol Zodiaku	Roi du feu d'élite du Zodiaque
 Elit. Ork Czar. Zodiaku	Sorcier orc d'élite du Zodiaque
 Elit. Ork Gen. Zodiaku	Général orc d'élite du Zodiaque
@@ -1593,6 +1628,10 @@ Esencja Wody	Essence de l'eau
 Eskorta nie powiodła się.	L'escorte a échoué.
 Eun-Jung Zodiaku	Eun-Jung du Zodiaque
 Event Boss Świata jest teraz wyłączony.	L'événement Boss du monde est actuellement désactivé.
+Event Płatków Śniegu	Évènement du flocon
+Event Płatków Śniegu dobiegł końca.	L'évènement du flocon est terminé.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Évènement du flocon : vous recevez le sort du flocon.
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Évènement du flocon : la fenêtre de l'évènement arrivera avec une mise à jour du client. Les échanges se font auprès du Père Noël dans la capitale.
 Event doświadczenia: +%d%%	Événement d'expérience : +%d%%
 Event dropu przedmiotów: +%d%%	Événement de butin d'objets : +%d%%
 Event dropu yang: +%d%%	Événement de butin de Yang : +%d%%
@@ -1602,6 +1641,8 @@ Event wyłączony	Événement désactivé
 Eventy (bonus imperium)	Événements (bonus du royaume)
 Eventy w dniu %s:	Événements du %s :
 Eventy wylaczone	Événements désactivés
+Ewolucja	Évolution
+Ewolucja: %s	Évolution : %s
 Ewoluować szatę za %s Yang i materiał?	Faire évoluer la tenue pour %s Yang et le matériau ?
 Expimy razem	On monte en niveau ensemble
 Expimy: polują wokół ciebie.	Montée en niveau : ils chassent autour de vous.
@@ -1670,6 +1711,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	Coiffure
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	Coiffure qui ressemble à une queue de cheval. Change définitivement la coiffure de votre personnage.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Coiffure à longue queue de cheval. Change définitivement la coiffure de votre personnage.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Coiffure à queue de cheval. Change définitivement la coiffure de votre personnage.
+Fryzura znowu widoczna.	Coiffure de nouveau visible.
 Fryzury +	Coiffures +
 Funkcja	Fonction
 Funkcja będzie dostępna za: %s.	La fonction sera disponible dans : %s.
@@ -1690,6 +1732,7 @@ Gatunek: %s	Espèce : %s
 Gaya	Gaya
 Gaya za ponowną próbę	Gaya pour une nouvelle tentative
 Gaya: %d (masz %d)	Gaya : %d (vous en avez %d)
+Gałązka bałwana	Branche de bonhomme
 Gałąź wciąż bijąca życiem, tętniąca energią.	Branche encore vivante, vibrante d'énergie.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	Lorsque le Sceau sera affaibli à 100%%, Balathor tournera son regard mortel vers vous. (Affaiblissement du Sceau : %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	Lorsque vous les utilisez, la Vitesse de déplacement de votre personnage augmente de 30. Le temps s'écoule même lorsque vous êtes déconnecté.
@@ -1819,6 +1862,7 @@ Gwiazda Nocy	Étoile de la Nuit\r\n
 Gwiazda Północy (PB)	Étoile du Nord (ÉV)
 Gwiazda Północy (SZC)	Étoile du Nord (ST)
 Gwiezdny Skarb	Trésor stellaire
+Góra Grzmotów	Monts du Tonnerre
 Górnik	Mineur
 Górski Behemot	Béhémoth des montagnes
 Góry Gromu	Monts du Tonnerre
@@ -2023,10 +2067,12 @@ Jadeit Słońca	Jade du soleil
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	Les œufs et sceaux d'autres animaux renouvellent la durée.
 Jajko wielkanocne	Œuf de Pâques
 Jajo Aamona	Œuf d'Aamon
+Jajo Czerwonego Smoczka	Œuf de petit dragon rouge
 Jajo Feniksa	Œuf de phénix
 Jajo Grubego Mini Kata	Œuf du Gros Mini-Bourreau
 Jajo Hydry	Œuf d'hydre
 Jajo Mini Azraela	Œuf de Mini Azrael
+Jajo Smoczka	Œuf de petit dragon
 Jajo Smoka	Œuf de dragon
 Jajo Smoka Balathora wraca na swoje miejsce.	L'Œuf de Dragon de Balathor retourne à sa place.
 Jajo Strażnika	Œuf du Gardien
@@ -2093,6 +2139,7 @@ Jedyni w swoim rodzaju	Uniques en leur genre
 Jedzenie (max. 2)	Nourriture (max. 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Son histoire est depuis longtemps oubliée, mais son nom reste une légende. Arme pour Jeunes Héros : disparaît 15 jours après réception (même équipée). Ne peut être améliorée, modifiée, recevoir de bonus, être sertie de pierres d'âme, échangée, vendue ni stockée en entrepôt.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	Une sucette à la composition mystérieuse. Donne : +50 % d'EXP, +20 % de vitesse d'attaque, +20 % de vitesse des sorts, +30 % d'attaque, +10 % de PV max., +10 % de PM max.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	Ce coffre est gravé du visage hanté d'une citrouille. Ouvrez-le pour découvrir son précieux contenu - avec un peu de chance, vous y trouverez une Carte du masque de citrouille.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	C'est une façon de soutenir régulièrement le projet, et aussi le meilleur pack pour un joueur,[ENTER]avec le meilleur rapport prix/valeur une fois que vous rejoignez les joueurs premium.
 Jestem pewny, że nie mogę podejść bliżej.	Je suis sûr de ne pas pouvoir m'approcher davantage.
 Jesteś połączony z kanałem specjalnym.	Vous êtes connecté au canal spécial.
@@ -2114,6 +2161,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	Si vous ou le Gobelin au Trésor mourez, l'expédition échoue.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	En cas de problème graphique, choisissez 'Options système' ou 'CONFIG.exe'
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	Si la carte cachée [5] touche une carte révélée,
+Ji Jin	Ji Jin
 Jin Bing (lód)	Jin Bing (glace)
 Jin Bing (mrok)	Jin Bing (ténèbres)
 Jin-Hee Zodiaku	Jin-Hee du Zodiaque
@@ -2162,7 +2210,10 @@ Kamień Duszy Antymagii	Pierre d'âme d'antimagie
 Kamień Księżycowy	Pierre de lune
 Kamień Maat (PB)	Pierre de Maât (ÉV)
 Kamień Maat (SZC)	Pierre de Maât (ST)
+Kamień Metin	Pierre Metin
 Kamień Metin z Yohara	Pierre Metin de Yohara
+Kamień Metin: Nie otrzymano	Pierre Metin: non reçu
+Kamień Metin: Otrzymano	Pierre Metin: reçu
 Kamień Mocy Demonów	Pierre de puissance des démons
 Kamień Mocy Żywiołów	Pierre de puissance élémentaire
 Kamień Ochrony Żywiołów	Pierre de protection élémentaire
@@ -2208,6 +2259,8 @@ Karmazynowa Rosa	Rosée cramoisie
 Karmazynowa Woda	Eau cramoisie
 Karmazynowy Sok	Jus cramoisi
 Karta Matrix	Carte Matrix
+Karta Nowego Początku	Carte du nouveau départ
+Karta Nowego Układu	Carte de la nouvelle disposition
 Karta Przetasowania	Carte de mélange
 Karta Resetu	Carte de réinitialisation
 Karta Wędkarska	Permis de pêche
@@ -2228,6 +2281,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	Kentauros
 Kerberos	Kerberos
 Kiedy	Quand
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Tant que le chef du groupe est équipé de ce livre, le groupe gagne 100% de points d'expérience en plus. (Non échangeable !)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Cette coiffure brune attachée était autrefois la coiffure traditionnelle des guerriers. Change définitivement la coiffure de votre personnage.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Cette coiffure rouge attachée était autrefois la coiffure traditionnelle des guerriers. Change définitivement la coiffure de votre personnage.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Cette coiffure violette attachée était autrefois la coiffure traditionnelle des guerriers. Change définitivement la coiffure de votre personnage.
@@ -2259,15 +2313,27 @@ Kliknij na "Rzuć", by ustalić, kto zacznie.	Cliquez sur « Lancer » pour dét
 Kliknij ołówek, aby ustawić opis.	Cliquez sur le crayon pour définir une description.
 Kliknij prawym przyciskiem, aby dodać pień do gry Yutnori. 28 pni łączy się w planszę do Yutnori. Działa tylko w czasie eventu.	Faites un clic droit pour ajouter un tronc au jeu de Yutnori. 28 troncs forment un plateau de Yutnori. Actif uniquement pendant l'événement.
 Kliknij prawym przyciskiem, aby dodać planszę do gry Yutnori (okno wydarzeń lub Stół do Yutnori). Jedna gra kosztuje planszę i 30 000 Yang.	Faites un clic droit pour ajouter un plateau au jeu de Yutnori (fenêtre d'événements ou Table de Yutnori). Une partie coûte un plateau et 30 000 Yang.
+Kliknij prawym przyciskiem, aby przyjąć peta z transportera (najwyżej 3 pety na postać). Nie sprzedawaj go w sklepie NPC - pet by przepadł.	Clic droit pour sortir le familier du transporteur (3 familiers au maximum par personnage). Ne le vendez pas à un PNJ - le familier serait perdu.
+Kliknij prawym przyciskiem, aby wykluć peta (Czerwony Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Petit dragon rouge, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Małpka, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Petit singe, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Mały Baashido, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Petit Baashido, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Nemere, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Mini Nemere, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Razador, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Mini Razador, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Nessie, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Nessie, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Pajączek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Petite araignée, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Pisklę Exedyara, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Poussin d'Exedyar, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
+Kliknij prawym przyciskiem, aby wykluć peta (Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Clic droit pour faire éclore le familier (Petit dragon, 100.000 yang). Un familier invoqué à côté d'un familier de l'ItemShop gagne de l'expérience avec vous, évolue et vous donne des bonus. Fenêtre du familier : /newpet ou le bouton de la barre.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Gwiezdny Skarb.	Cliquez ici pour récupérer votre Trésor stellaire en récompense.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	Cliquez ici pour récupérer votre Trésor d'Aureolin en récompense.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	Cliquez ici pour récupérer votre Trésor d'Aventurine en récompense.
 Kliknij umiejętność powyżej.	Cliquez sur une compétence ci-dessus.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	Cliquez sur une ligne pour accéder à l'objet. Chance : recette, amélioration, coffre.
+Kliknij środek koła, aby zakręcić.	Cliquez sur le centre de la roue pour la faire tourner.
 Kliknij, aby go wyjąć.	Cliquez pour le retirer.
 Kliknij, aby pokazać.	Cliquez pour afficher.
 Kliknij, aby ukryć.	Cliquez pour masquer.
 Kliknij, aby wybrać ten przepis.	Cliquez pour choisir cette recette.
+Kliknij, aby włączyć lub wyłączyć.	Cliquez pour l'activer ou le désactiver.
 Kliknij, aby zapomnieć (Pet Revertus)	Cliquez pour oublier (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	Cliquez pour voir le temps de recharge restant.
 Kliknij: następny pet (%d/%d)	Cliquez : familier suivant (%d/%d)
@@ -2278,6 +2344,7 @@ Klipsy Jadeitu Słońca	Clips de jade du soleil
 Klucz Atlantydy	Clé de l'Atlantide
 Klucz Lod. Kwiatu (PB)	Clé de la Fleur de glace (ÉV)
 Klucz Lod. Kwiatu (SZC)	Clé de la Fleur de glace (ST)
+Klucz Miejsca Umiejętności	Clé d'emplacement de compétence
 Klucz Mrozu	Clé du givre
 Klucz Nimfy Wodnej	Clé de la Nymphe des eaux
 Klucz Wężowy	Clé du serpent
@@ -2311,6 +2378,7 @@ Kolor umiejętności %s został zapisany.	La couleur de la compétence %s a ét�
 Kolor ustawisz od poziomu P tej umiejętności.	Vous pourrez définir la couleur à partir du niveau P de cette compétence.
 Kolorowe jajko wielkanocne	Œuf de Pâques coloré
 Kolory	Couleurs
+Koloseum	Colisée
 Kolumna Węży	Colonne des serpents
 Kolumna z Muszli	Colonne de coquillages
 Komandor z Yohara	Commandant de Yohara
@@ -2435,6 +2503,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	Costume de la panoplie Arezzo (Panoplie du Viking). Actif pendant 30 jours après l'équipement.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	Costume de la panoplie Arezzo (Panoplie Dorée). Actif pendant 30 jours après l'équipement.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	Costume de la panoplie Arezzo (Panoplie du Dragon d'Or). Actif pendant 30 jours après l'équipement.
+Kostium znowu widoczny.	Costume de nouveau visible.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	Costume, coiffure, apparence d'arme, monture et étole du compagnon.
 Kostium: %s, dopóki brakuje bonusów, potem %s	Costume : %s tant qu'il manque des bonus, puis %s
 Kostiumy	Costumes
@@ -2590,11 +2659,14 @@ Koszyk napełniony jajkami wielkanocnymi.	Panier rempli d'œufs de Pâques.
 Kowadło	Enclume
 Kowadło Płn. Wiatru	Enclume du Vent du Nord
 Kowal Świątyni Węży	Forgeron du Temple des Serpents
+Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał (obrażenia jak ze Srebrnej Strzały). Działa 14 dni od zakupu.	Carquois plein de flèches qui ne s'épuisent jamais. Équipez-le à la place des flèches : l'arc du ninja tire sans consommer de flèches (dégâts équivalents à la Flèche d'argent). Dure 14 jours à partir de l'achat.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 1 dzień od zakupu.	Carquois plein de flèches qui ne s'épuisent jamais. Équipez-le à la place des flèches : l'arc du ninja tire sans consommer de flèches, et les dégâts ne diminuent pas avec la distance. Actif 1 jour à compter de l'achat.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 14 dni od zakupu.	Carquois rempli de flèches qui ne s'épuisent jamais. Équipez-le à la place des flèches : l'arc du ninja tire sans consommer de flèches et les dégâts ne diminuent pas avec la distance. Actif 14 jours après l'achat.
 Koło Cor Daemonis	Roue de Cor Daemonis
 Koło Dyniowych Płomieni	Roue des Flammes de Citrouille
 Koło Fortuny	Roue de la Fortune
+Koło Fortuny jest teraz wyłączone.	La Roue de la Fortune est désactivée pour le moment.
+Koło Fortuny: otrzymujesz %s.	Roue de la Fortune : vous recevez %s.
 Koło Księżycowego Ognia	Roue du Feu Lunaire
 Koło Księżycowego Wilka	Roue du Loup Lunaire
 Koło Losu	Roue de la Fortune
@@ -2679,6 +2751,7 @@ Księga Dzielnego Zwierza	Livre de l'animal vaillant
 Księga Dzikiego Zwierza	Livre de l'animal sauvage
 Księga Erudyty	Tome de l'érudit
 Księga Lekkie jak Piórko	Livre de légèreté de plume
+Księga Lidera+	Livre du Chef+
 Księga Misji (W.Płn.W.)	Livre de quêtes (Gorge du Vent du Nord)
 Księga Młodego Zwierza	Livre du jeune animal
 Księga Nieśmiertelności	Livre d'immortalité
@@ -2713,6 +2786,27 @@ Księga ta uczy cię umiejętności wzmacniającej Uderzenie Palcem.	Ce livre vo
 Księga ta uczy cię umiejętności wzmacniającej Wir Miecza.	Ce livre vous enseigne une compétence qui renforce le Moulinet à l'épée.
 Księga ta uczy cię umiejętności wzmacniającej Zasadzkę.	Ce livre vous enseigne une compétence qui renforce l'Embuscade.
 Księga ta umożliwia ci wybór jednej z ośmiu ripost i naukę jej 1. poziomu. Można znać tylko jedną ripostę - wybieraj mądrze! Wymaga 5. poziomu i wybranej drogi umiejętności.	Ce livre vous permet de choisir l'une des huit ripostes et d'apprendre son niveau 1. On ne peut connaître qu'une seule riposte - choisissez avec sagesse ! Nécessite le niveau 5 et une voie de compétences choisie.
+Księga umiejętności peta: blok do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : blocage jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: inteligencja do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : intelligence jusqu'à 10. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: obrażenia umiejętności do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : dégâts de compétence jusqu'à 5 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: obrona przed umiejętnościami do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : défense contre les compétences jusqu'à 5 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: obrona przed średnimi obrażeniami do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : défense contre les dégâts moyens jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: odporność na krytyczne do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : résistance aux coups critiques jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: odporność na lód, ziemię i ciemność do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : résistance à la glace, à la terre et aux ténèbres jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: odporność na przeszywające do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : résistance aux coups perforants jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: odporność na półludzi do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : résistance aux semi-humains jusqu'à 5 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: odporność na truciznę do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : résistance au poison jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: podwójne doświadczenie i przedmioty do 10%, yang do 20%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : double expérience et double objets jusqu'à 10 %, yang jusqu'à 20 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: silny przeciwko bossom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : fort contre les boss jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: silny przeciwko kamieniom Metin do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : fort contre les pierres Metin jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: silny przeciwko nieumarłym i diabłom do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : fort contre les morts-vivants et les diables jusqu'à 15 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: silny przeciwko potworom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : fort contre les monstres jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: silny przeciwko półludziom do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : fort contre les semi-humains jusqu'à 5 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: siła do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : force jusqu'à 10. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: szybkość czarowania do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : vitesse d'incantation jusqu'à 15 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: witalność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : vitalité jusqu'à 10. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: zręczność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : dextérité jusqu'à 10. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
+Księga umiejętności peta: średnie obrażenia do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Livre de compétence de familier : dégâts moyens jusqu'à 10 %. Le premier livre enseigne la compétence (niveau 1), chaque livre suivant augmente son niveau (20 au maximum). L'évolution du familier ouvre de nouveaux emplacements de compétence.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Błogosławieństwo" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Livre retiré - il ne peut plus être obtenu. Enseigne la compétence "Bénédiction" de Buffi du rang M1 à G1. Désormais, pour atteindre G1, on utilise les Livres de compétence de chamane ordinaires glissés dans la fenêtre de Buffi (touche P) sur sa compétence.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Pomoc Smoka" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Livre retiré - il ne peut plus être obtenu. Enseigne la compétence "Aide du Dragon" de Buffi du rang M1 à G1. Désormais, pour atteindre G1, on utilise les Livres de compétence de chamane ordinaires glissés dans la fenêtre de Buffi (touche P) sur sa compétence.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Szybkość" od stopnia M1 do G1. Działa, gdy Buffi ma imię. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Livre retiré - il ne peut plus être obtenu. Enseigne la compétence "Vitesse" de Buffi du rang M1 à G1. Fonctionne lorsque Buffi porte un nom. Désormais, pour atteindre G1, on utilise les Livres de compétence de chamane ordinaires glissés dans la fenêtre de Buffi (touche P) sur sa compétence.
@@ -2960,6 +3054,7 @@ Mapy	Cartes
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	Cartes issues des fichiers d'apparition et donjons (expéditions) issus de leurs boss.
 Marmur Błogosławieństwa	Bille de bénédiction
 Marmur Poli:	Bille de Poly :
+Marmur Rybaka	Marbre du pêcheur
 Marmur Rybaka jest aktywny	La Bille du pêcheur est active
 Marmur Zielarza	Bille de l'herboriste
 Marmur dodany do EQ.	Bille ajoutée à l'inventaire.
@@ -2976,6 +3071,14 @@ Maska Dziadka Mroza	Masque de Père Noël
 Maska Dziadka Mroza+	Masque de Père Noël+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	Le Masque de l'Ésotériste est un artefact mystique porté depuis des siècles par les adeptes des arts secrets liés au culte de Sabah, le Dieu Tigre. Ses motifs peints à la main, inspirés des visions spirituelles des ésotéristes, symbolisent le lien avec le monde des esprits et la compréhension des forces mystiques.
 Maska Sabaha	Masque de Sabah
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour Chamane (homme). Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour Chamane (femme). Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour Guerrière. Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour Guerrier. Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour guerrière Ninja. Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour guerrière Sura. Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour guerrier Ninja. Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Masque pour guerrier Sura. Dure 7 jours, l'attribut est choisi au hasard. Remplace votre coiffure actuelle.
 Masywna Lodowa Ściana	Massif mur de glace
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	Vous avez %d Doublons. Dépensez-les avant de revenir.
 Masz już cele misji.	Vous avez déjà des objectifs de mission.
@@ -2994,6 +3097,7 @@ Masz za mało Yang na to uszlachetnianie.	Vous n'avez pas assez de Yang pour ce 
 Masz za mało Yang na tę rozbudowę.	Vous n'avez pas assez de Yang pour cet agrandissement.
 Masz za mało Yang.	Vous n'avez pas assez de Yang.
 Masz za mało latorośli tego kwiatu.	Vous n'avez pas assez de pousses de cette fleur.
+Masz za mało śnieżek lub gałązek bałwana.	Vous n'avez pas assez de boules de neige ou de branches de bonhomme.
 Masz za niski poziom na tę rozbudowę.	Votre niveau est trop bas pour cet agrandissement.
 Masz: %d / %d	Vous avez : %d / %d
 Maszt	Mât
@@ -3076,13 +3180,17 @@ Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu
 Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu u Seon-Hae - do przedmiotów na 75. poziom. Jeden odłamek daje 2% szansy, najwyżej 10 naraz (20%).	Matériau permettant, avec une certaine probabilité, d'ajouter un 6e ou 7e bonus chez Seon-Hae - sur les objets de niveau 75. Un éclat donne 2 % de chances, 10 au maximum à la fois (20 %).
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 0-29.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 0-29.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 105-119.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 105-119.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 106-119. Objets de niveau 105 : Éclat brillant jaune.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 120 i wyżej.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 120 et plus.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 30-39.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 30-39.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 31-39. Objets de niveau 30 : Éclat brillant gris.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 40-49.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 40-49.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 50-59.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 50-59.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 60-74.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 60-74.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 75-89.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 75-89.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 76-89. Objets de niveau 75 (p. ex. Épée de rancune) : Éclat brillant vert.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 90-104.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 90-104. Armes, armures et casques de niveau 96 : Éclat brillant jaune.
 Materiały	Matériaux
 Materiały Rzemieślnicze	Matériaux d'artisanat
 Materiały ulepszeń	Matériaux d'amélioration
@@ -3362,6 +3470,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	Peut capturer les cartes : [1], [
 Może schwytać karty: [K]	Peut capturer les cartes : [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Peut faire redescendre sur terre certains rêveurs. Arme pour Jeunes Héros : disparaît 15 jours après réception (même équipée). Ne peut être améliorée, modifiée, recevoir de bonus, être sertie de pierres d'âme, échangée, vendue ni stockée en entrepôt.
 Możesz mieć najwyżej %d własnych kategorii.	Vous pouvez avoir au maximum %d catégories personnalisées.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Vous pouvez recevoir des branches de bonhomme en vainquant les monstres pendant que le sort du flocon est actif.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Vous pouvez recevoir des boules de neige en vainquant les monstres pendant que le sort du flocon est actif.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	Chez Theowahdan, vous pouvez transférer les attributs des bijoux (bracelet, collier, boucles d'oreilles) et du bouclier vers la robe d'aura, avec un certain taux d'absorption. Niveau maximal : 250 (25 % d'absorption). Échangeable.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	Chez Theowahdan, vous pouvez transférer les attributs des bijoux (bracelet, collier, boucles d'oreilles) et du bouclier vers la robe d'aura, avec un certain taux d'absorption. Les runes d'aura permettent d'améliorer la robe d'aura. Elle peut être améliorée jusqu'au niveau 49 et développée à partir du niveau 49.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	Chez Theowahdan, vous pouvez transférer les attributs des bijoux (bracelet, collier, boucles d'oreilles) et du bouclier vers la robe d'aura, avec un certain taux d'absorption. Les runes d'aura permettent d'améliorer la robe d'aura. Elle peut être développée à partir du niveau 99.
@@ -3387,6 +3497,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	Peut être transformé 
 Można przywołać Enasira.	Enasir peut être invoqué.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	On peut entendre des paroles sinistres lorsque vous bandez la corde et lâchez la flèche. Arme pour Jeunes Héros : disparaît 15 jours après réception (même équipée). Ne peut être améliorée, modifiée, recevoir de bonus, être sertie de pierres d'âme, échangée, vendue ni stockée en entrepôt.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	Utilisable uniquement dans la Tour Infernale de Sung Mahi.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Vous pouvez l'échanger contre 15 baguettes magiques du flocon.
 Można znać tylko jedną ripostę.	On ne peut connaître qu'une seule riposte.
 Mroczna Paproć	Fougère sombre
 Mroczna Wieża	Tour Obscure
@@ -3477,7 +3588,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	Écraser la position %d (%s) par votre position actuelle ?
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	Excédent %d (évanouissement et ralentissement +1 % tous les 100)
 Nadwyżka %d (prędkość ruchu +1 co 100)	Excédent %d (vitesse de déplacement +1 tous les 100)
+Nagroda jest w ekwipunku.	La récompense est dans votre inventaire.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	C'est une récompense pour le classement de héros ayant atteint la 1re place d'un niveau dans la Tour infernale de Sung Mahi.
+Nagroda specjalna	Récompense spéciale
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	Récompense pour une partie d'Attrape le roi avec un score de 550 points ou plus et pour une place dans le top dix du classement. Faites un clic droit pour l'ouvrir.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Récompense pour une partie d'Attrape le roi avec un score de 400 à 549 points. Faites un clic droit pour l'ouvrir.
 Nagroda za grę w Okey zakończoną z wynikiem 300-399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Récompense pour une partie d'Okey terminée avec un score de 300-399 points. Faites un clic droit pour l'ouvrir.
@@ -3489,6 +3602,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	Récompense pour avoir vaincu le Roi des scorpions dans les Ruines du Scorpion. Faites un clic droit pour l'ouvrir.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	Récompense pour avoir vaincu la Reine de la jungle dans la Jungle antique. Faites un clic droit pour l'ouvrir.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	Récompense pour avoir vaincu WuKong sur la Colline de Wukong. Faites un clic droit pour l'ouvrir.
+Nagrody (losowań: %d)	Récompenses (tirages : %d)
 Nagrody do odebrania: %d	Récompenses à récupérer : %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	Vous ne pouvez réinitialiser les récompenses qu'après en avoir récupéré au moins une.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	Aucune récompense n'est accordée. De nouvelles quêtes apparaîtront au prochain niveau.
@@ -3500,6 +3614,7 @@ Najbliższy	Le plus proche
 Najczęściej zabijani	Les plus souvent tués
 Najdłuższa sesja	Plus longue session
 Najedź myszką na przedmiot, aby zobaczyć opis.	Survolez un objet avec la souris pour voir sa description.
+Najemnicy	Mercenaires
 Najlepsza sesja (yang)	Meilleure session (Yang)
 Najlepszy czas: %s	Meilleur temps : %s
 Najpierw dezaktywuj Relikt Duszy.	Désactivez d'abord la Relique d'âme.
@@ -3767,10 +3882,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	Les bonus absorbés ne peuve
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	Vous ne pouvez pas activer le mode Guilde sans appartenir à une guilde.
 Nie możesz dodać tego przedmiotu.	Vous ne pouvez pas ajouter cet objet.
 Nie możesz dodać więcej przedmiotów.	Vous ne pouvez pas ajouter plus d'objets.
+Nie możesz już tego wymienić.	Vous ne pouvez plus l'échanger.
+Nie możesz już tego zrobić, ponieważ event skończył się.	L'évènement est terminé, vous ne pouvez plus faire ceci.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	Vous ne pouvez pas avoir plus de Doublons. Dépensez-en pour voir les récompenses.
 Nie możesz nakarmić zwierzaka nim samym.	Vous ne pouvez pas nourrir l'animal avec lui-même.
 Nie możesz porządkować ekwipunku po śmierci.	Vous ne pouvez pas ranger l'inventaire après votre mort.
 Nie możesz porządkować magazynu po śmierci.	Vous ne pouvez pas trier l'entrepôt une fois mort.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Vous ne pouvez pas avoir plus de branches de bonhomme.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	Vous ne pouvez pas avoir plus de boules de neige.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	Vous ne pouvez pas placer d'objet à cet emplacement de la boutique.
 Nie możesz położyć przedmiotu na innym przedmiocie.	Vous ne pouvez pas poser un objet sur un autre objet.
 Nie możesz się teleportować do NPC wrogiego królestwa.	Vous ne pouvez pas vous téléporter vers un PNJ d'un royaume ennemi.
@@ -3799,6 +3918,7 @@ Nie można teraz kupić.	Achat impossible pour le moment.
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	Impossible de ranger l'inventaire maintenant - fermez l'échange, la boutique ou une autre fenêtre.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	Impossible de trier l'entrepôt pour le moment - fermez l'échange, la boutique ou l'autre fenêtre.
 Nie należysz do żadnej gildii.	Vous n'appartenez à aucune guilde.
+Nie otrzymano	non reçu
 Nie otrzymujesz doświadczenia.	Vous ne recevez pas d'expérience.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	Ne ramasse pas les objets (Z / ~ comme toujours).
 Nie podnoszę	Je ne ramasse pas
@@ -4058,6 +4178,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	À partir du niveau 30 du cheva
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	De G1 à P : Pierre d'âme de Buffi (utilisez-la).
 Od G1 do P: Kamień Duchowy+.	De G1 à P : Pierre d'Esprit+.
 Od M1 do G1: księgi.	De M1 à G1 : livres.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Vous pouvez recevoir des boules de neige et des branches de bonhomme des monstres vaincus.
 Od:	De :
 Od: %s Do: %s	De : %s À : %s
 Odbicie Ataku Fizycznego: %.1f%%	Renvoi d'Attaque Physique : %.1f%%
@@ -4382,11 +4503,15 @@ Ostrze Złotego Smoka	Lame du Dragon d'or
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Une lame si tranchante qu'elle peut arracher l'âme du corps. Arme pour Jeunes Héros : disparaît 15 jours après réception (même équipée). Ne peut être améliorée, modifiée, recevoir de bonus, être sertie de pierres d'âme, échangée, vendue ni stockée en entrepôt.
 Ostrze wypełnione mocą mrocznego smoka.	Lame emplie du pouvoir du dragon des ténèbres.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	Une aura chargée d'énergie vous entoure. Cet anneau forgé dans le feu du dragon détruit en un clin d'œil les statues du Refuge de Meley - quand les statues s'illuminent en bleu, placez-vous près d'une statue et faites un clic droit sur l'anneau. Il disparaît à la sortie du Refuge.
+Otrzymano	reçu
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	Vous recevez 1 point de compétence d'Équitation en le lisant. Disparaît après lecture.
 Otrzymałeś %s.	Vous avez reçu %s.
+Otrzymujesz	Vous recevez
 Otrzymujesz %d Kluczy Goblina.	Vous recevez %d Clés du Gobelin.
 Otrzymujesz %s Gaya.	Vous recevez %s Gaya.
 Otrzymujesz 1 Doblona.	Vous recevez 1 Doublon.
+Otrzymujesz 1 gałązkę bałwana.	Vous avez reçu 1 branche de bonhomme.
+Otrzymujesz 1 śnieżkę.	Vous avez reçu 1 boule de neige.
 Otrzymujesz 100 Doblonów.	Vous recevez 100 Doublons.
 Otrzymujesz jedną z wymienionych nagród.	Vous recevez l'une des récompenses indiquées.
 Otrzymujesz kartę królewską.	Vous recevez une carte royale.
@@ -4409,6 +4534,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	Vous obtenez une résistance
 Otrzymujesz odporność na ziemię na %d sek. w walce	Vous obtenez une résistance à la terre pendant %d s en combat
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	Vous recevez le titre %s. Équipez-le dans la fenêtre des titres (portrait dans la fenêtre du personnage).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	Vous recevez 50 % de points d'expérience en plus au combat.
+Otrzymujesz Śnieżnego Bambi.	Vous recevez un Bambi du flocon.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Vous recevez une baguette magique du flocon.
+Otrzymujesz Śnieżną Kometę.	Vous recevez une comète du flocon.
 Otrzymujesz: %s.	Vous recevez : %s.
 Otrzymywane Obrażenia +%d%%	Dégâts subis +%d%%
 Otrzymywane obrażenia +%.0f%%	Dégâts subis +%.0f%%
@@ -4418,6 +4546,7 @@ Otwarto: %d szt.	Ouvert : %d unité(s)
 Otwiera drzwi do chwały i mocy. Nadaje wszystkie benefity Konta Premium na okres 30 dni.|Przedmiot jest zdatny do handlu.	Ouvre les portes de la gloire et de la puissance. Accorde tous les avantages du Compte Premium pendant 30 jours.|Cet objet est échangeable.
 Otwiera je ewolucja peta	Débloqué par l'évolution du familier
 Otwiera nawet najtrudniejsze zamki z lekkością.	Ouvre avec aisance même les serrures les plus difficiles.
+Otwiera nowe miejsce na umiejętność heroicznego peta od 100 poziomu.	Ouvre un nouvel emplacement de compétence pour un familier héroïque à partir du niveau 100.
 Otwiera odnośnik do strony www.	Ouvre un lien vers un site web.
 Otwiera okno Kolekcjonera z dowolnego miejsca.	Ouvre la fenêtre du Collectionneur depuis n'importe où.
 Otwieranie przerwane, otwarto skrzynek: %d.	Ouverture interrompue, coffres ouverts : %d.
@@ -4556,6 +4685,7 @@ Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Ciała.	Lot contenant 25 livres d'instructions de compétences choisis au hasard pour les Guerriers de la Voie du Corps.
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Duchowej.	Lot contenant 25 livres d'instructions de compétences choisis au hasard pour les Guerriers de la Voie Mentale.
 Pakt Krwi	Pacte de sang
+Pakuje wybranego peta (okno peta, klawisz U) do transportera, który można sprzedać, oddać w handlu albo schować do magazynu. Kto użyje pełnego transportera, dostaje peta z jego poziomem, ewolucją, bonusami i umiejętnościami.	Range le familier sélectionné (fenêtre du familier, touche U) dans un transporteur qui peut être vendu, échangé ou rangé à l'entrepôt. Celui qui utilise un transporteur plein reçoit le familier avec son niveau, son évolution, ses bonus et ses compétences.
 Palący Gniew	Courroux ardent
 Pamiątka po bracie	Souvenir du frère
 Pamiętaj jednak, że Boss Świata nie może Ci umknąć.	Souvenez-vous toutefois que le Boss du monde ne doit pas vous échapper.
@@ -4595,6 +4725,8 @@ Pergamin Więzi	Parchemin du lien
 Perłowe Wiechy	Panicules de perle
 Perły	Perles
 Pet	Familier
+Pet Reverti	Pet Reverti
+Pet Revertus	Pet Revertus
 Pety	Familiers
 Pewne zmiany wymagają restartu gry, kontynuować?	Certains changements nécessitent de redémarrer le jeu. Continuer ?
 Pełen werwy	Plein d'entrain
@@ -4736,6 +4868,7 @@ Platynowa Woda	Eau platine
 Platynowe Pudełko Kart Potwora	Boîte de cartes de monstre en platine
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	La boîte en platine contient toujours une Carte de Monstre aléatoire parmi toutes les cartes - de chacun des 18 niveaux de mission, y compris les monstres de Yohara. Utilisez la carte pour l'ajouter à votre collection (fenêtre des Cartes de Monstre, touche J). Ne peut être échangée ni stockée en entrepôt.
 Platynowy Sok	Jus platine
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Les fichiers pack\\dbdata ne sont pas ceux du zip - extrait pendant que le jeu tournait ?
 Po ewolucji:	Après évolution :
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	En présentant ce ticket au palefrenier, vous pourrez monter à cheval pendant une durée limitée.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	Une fois le niveau de champion atteint, ce parchemin vous permet de vous téléporter dans un lieu secret. N'oubliez pas qu'à votre arrivée au Temple Enigma, vous avez 1 min pour vous préparer au début de la manche. Ensuite, vous disposez de 4 min pour engager le combat avant d'être téléporté hors du temple. (Sans utilité pour le moment - viendra avec la prochaine mise à jour de Yohara.)
@@ -4791,6 +4924,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	Pendant le combat, les
 Podczas walki otrzymasz efekt eliksiru księżyca	Pendant le combat, vous recevez l'effet de l'élixir de la lune
 Podczas walki otrzymasz efekt eliksiru słońca	Pendant le combat, vous recevez l'effet de l'élixir du soleil
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Approchez l'ennemi par-derrière et portez un coup mortel.|Renforcé par : Force (++), Dextérité (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Approchez-vous vite de l'ennemi et portez un coup mortel.|Renforcé par : Force (++), Dextérité (++).
 Podglad EQ	Aperçu de l'équip.
 Podgląd niedostępny.	Aperçu indisponible.
 Podgląd skrzynki	Aperçu du coffre
@@ -4807,9 +4941,13 @@ Podnosi PE i magiczny atak.	Augmente les PM et l'attaque magique.
 Podnosi PŻ i obronę.	Augmente les PV et la défense.
 Podnosi atak i uniki.	Augmente l'attaque et l'esquive.
 Podnosi atak.	Augmente l'attaque.
+Podnosi bonus peta: maks. PŻ (do 4000) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Augmente d'un niveau le bonus du familier : PV max. (jusqu'à 4000) (niveaux 0-5, familier à partir du niveau 1).
+Podnosi bonus peta: silny przeciwko potworom (do 20%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Augmente d'un niveau le bonus du familier : fort contre les monstres (jusqu'à 20 %) (niveaux 0-5, familier à partir du niveau 1).
+Podnosi bonus peta: szansa na krytyczne uderzenie (do 10%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Augmente d'un niveau le bonus du familier : chance de coup critique (jusqu'à 10 %) (niveaux 0-5, familier à partir du niveau 1).
 Podnosi szansę na pomyślne przeczytanie następnej Księgi Umiejętności (lub Kamienia Duchowego). Niezdatna do handlu.	Augmente les chances de réussite de la lecture du prochain Livre de compétence (ou de la prochaine Pierre d'Esprit). Non échangeable.
 Podnosi szansę na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.	Augmente de 20 % les chances de porter un coup critique au combat pendant 10 minutes.
 Podnosi szansę na zadanie przeszywającego uderzenia podczas walki o 20% przez 10 minut.	Augmente de 20 % les chances de porter un coup perforant au combat pendant 10 minutes.
+Podnosi szansę pomyślnej nauki o mnożnik 1,75.	Augmente la chance de réussir l'apprentissage d'un facteur 1,75.
 Podnosi szansę pomyślnej nauki umiejętności w następnej książce o mnożnik 2,5.	Multiplie par 2,5 les chances de réussir l'apprentissage d'une compétence avec le prochain livre.
 Podnoszenie (filtr jak pod Ctrl+Z)	Ramassage (filtre comme avec Ctrl+Z)
 Podnoszenie przedmiotów z ziemii szybsze o 500%.	Le ramassage des objets au sol est 500% plus rapide.
@@ -4890,6 +5028,7 @@ Polowanie na metiny zamiast na zwykle potwory.	Chasse aux Metin au lieu des mons
 Pomarańczowa Woda	Eau orange
 Pomarańczowy Sok	Jus orange
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	%d objets sans prix disponible pour le mode choisi ont été ignorés.
+Pomiń animację	Passer l'animation
 Pomoc Smoka Buffi	Aide du Dragon de Buffi
 Pomocy!	À l'aide !
 Pomocy: walczą z tym, co cię atakuje.	À l'aide : ils combattent ce qui vous attaque.
@@ -4908,9 +5047,11 @@ Poniedziałek	Lundi
 Poniżej %d godz.	Moins de %d h
 Ponowne użycie po %s	Réutilisable dans %s
 Ponowne użycie za: %d min %d s	Réutilisation dans : %d min %d s
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	Améliore la qualité des objets destinés aux recherches, ce qui augmente leur chance d'être acceptés.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	Améliore la qualité des objets destinés à la recherche, ce qui augmente leurs chances d'être acceptés. Le prochain objet remis en recherche au biologiste Chaegirab ou à Seon-Pyeong a 90 % de chances d'être accepté au lieu de 60 %. Ne s'applique pas aux quêtes de Yohara.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	Améliore la qualité des objets destinés à la recherche, ce qui augmente leurs chances d'être acceptés. Le prochain objet remis en recherche au biologiste Chaegirab ou à Seon-Pyeong a 90 % de chances d'être accepté au lieu de 60 %. Ne s'applique pas aux quêtes de Yohara. Cet objet est non échangeable.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	Améliore la qualité des objets destinés à la recherche, ce qui augmente leurs chances d'être acceptés. Le prochain objet remis en recherche au biologiste Chaegirab ou à Seon-Pyeong a 90 % de chances d'être accepté au lieu de 60 %. Ne s'applique pas aux quêtes de Yohara. Cet objet est échangeable.
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest niezdatny do handlu.	Améliore la qualité des objets destinés aux recherches, ce qui augmente leur chance d'être acceptés. Cet objet ne peut pas être échangé.
 Poproś o nowy kod (max 2 razy)	Demander un nouveau code (max. 2 fois)
 Poprzednia	Précédente
 Poprzednia próba nieudana - ta kosztuje też Gaya i się uda.	La tentative précédente a échoué - celle-ci coûte aussi des Gaya et réussira.
@@ -4968,6 +5109,7 @@ Potrzebujesz %d Kart Nowego Początku.	Vous avez besoin de %d Cartes de Nouveau 
 Potrzebujesz Resetu Sklepu Gaya.	Il vous faut une Réinitialisation de la Boutique Gaya.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	Il vous faut une Sphère du Destin de l'Animal (Marchande d'Articles Divers).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	Vous devez être au moins niveau %d pour pouvoir utiliser le mode PvP.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Il vous faut encore 15 baguettes magiques du flocon.
 Potrzebujesz pieczęci Buffi.	Vous avez besoin d'un sceau de Buffi.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	Il vous faut une Âme de l'Épée, de la Protection, de la Parure et de la Lumière.
 Potrzebuję Wędki.	J'ai besoin d'une Canne à pêche.
@@ -5009,6 +5151,7 @@ Powszechne mięso, cenione za smak.	Viande courante, appréciée pour son goût.
 Powód	Motif
 Powód zgłoszenia:	Motif du signalement :
 Poz.	Niv. 
+Poz. / CL	Niv. / CL
 Poz. czempiona	Niv. champion
 Poziom %d	Niveau %d
 Poziom %d (%s), absorpcja %.1f%%	Niveau %d (%s), absorption %.1f%%
@@ -5054,8 +5197,10 @@ Pozostały Czas Używania	Durée d'utilisation restante
 Pozostały czas: %d	Temps restant : %d
 Pozostały czas: %d s	Temps restant : %d s
 Pozwala Ci na pokazanie przedmiotu z twojego ekwipunku na czacie.	Vous permet de montrer un objet de votre équipement dans le chat.
+Pozwala na przeczytanie następnej księgi w przypadku niepomyślnej nauki.	Permet de lire le livre suivant en cas d'échec de l'apprentissage.
 Pozwala przedłużyć Pierścień Wielkanocny o dodatkowy 1 dzień. Istnieje szansa na niepowodzenie.	Permet de prolonger l'Anneau de Pâques de 1 jour supplémentaire. Il existe un risque d'échec.
 Pozwala wylosować nowe cele misji Kart Potworów.	Permet de tirer au sort de nouveaux objectifs de quête des Cartes de monstres.
+Pozwala zapomnieć jedną umiejętność peta: kliknij ją prawym przyciskiem w oknie peta.	Permet d'oublier une compétence du familier : faites un clic droit dessus dans la fenêtre du familier.
 Pozwala zresetować misję Kart Potworów ponad darmowy reset (raz na 24 godziny).	Permet de réinitialiser la quête des Cartes de monstres en plus de la réinitialisation gratuite (une fois toutes les 24 heures).
 Pozwolenie na Wzmocn. Przedmiotu	Permis de renforcement d'objet
 Pozwolenie na Zaczar. Przedmiotu	Permis d'enchantement d'objet
@@ -5145,6 +5290,7 @@ Prosty filtr (zaawansowany: Opcje Gry -> Dodatkowe).	Filtre simple (avancé : Op
 Prosty rozpryskowy atak	Simple attaque de zone
 Proszę wpisać nazwę sklepu	Veuillez saisir le nom de la boutique
 Proszę wybrać czas trwania sklepu	Veuillez choisir la durée de la boutique
+Proteinowa Przekąska	Snack protéiné
 Prowadza stragan: %s	Tient un stand : %s
 Prowadza stragan: -	Tient un stand : -
 Prywatność	Confidentialité
@@ -5155,6 +5301,7 @@ Przeb. Księga Zwierza	Livre éveillé de l'animal
 Przebicie	Perforation
 Przebicie bloku	Perce-blocage
 Przebicie odpornosci na omdlenie	Perce la résist. évanouissement
+Przebudzenie Echa	Éveil d'écho
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	Livre éveillé rempli de savoir sur les animaux. Ouvrez-le pour obtenir un Livre d'Animal aléatoire (comme dans le Coffre de Livres de Familier).
 Przebudzony	Éveillé
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	Faites glisser une arme, une armure ou un costume dans l'un des emplacements du haut.
@@ -5554,6 +5701,7 @@ Rozmiar okna:	Taille de la fenêtre :
 Rozpadlina Dusz	Faille des Âmes
 RozpadlinaD. 1830 15794	Faille des âmes 1830 15794
 Rozpocznij	Commencer
+Rozpoczął się Event Płatków Śniegu.	L'évènement du flocon a commencé !
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	Dispersion de la Magie a %d%% de chances d'étourdir l'adversaire
 Rozszerzenie	Extension
 Rozszerzenie Sklepu Gaya	Extension de la boutique Gaya
@@ -5632,6 +5780,7 @@ Rynek: brak porownywalnych ofert.	Marché : aucune offre comparable.
 Rytualny składnik, symbol siły i odwagi.	Ingrédient rituel, symbole de force et de courage.
 Ryzykujesz utratą przedmiotu!	Vous risquez de perdre un objet !
 Rzadki	Rare
+Rzadki kamień z bossów. U Kowala przemienia broń 75. poziomu +9 w broń przebudzoną +0, zachowując bonusy i kamienie (koszt: 200 000 000 Yang).	Pierre rare lâchée par les boss. Chez le Forgeron, elle transforme une arme de niveau 75 +9 en arme éveillée +0, en conservant les bonus et les pierres (coût : 200 000 000 Yang).
 Rzadki metal, wchłaniający energię magiczną, idealny do potężnych broni i pancerzy.	Métal rare qui absorbe l'énergie magique, idéal pour des armes et armures puissantes.
 Rzadki minerał o ogromnej mocy, niezbędny do tworzenia potężnych przedmiotów alchemicznych.	Minéral rare d'une puissance immense, indispensable pour créer de puissants objets alchimiques.
 Rzadkie drewno, pulsujące magiczną energią.	Bois rare, vibrant d'énergie magique.
@@ -6078,6 +6227,7 @@ Skrzynia Nemere (PB)	Coffre de Nemere (ÉV)
 Skrzynia Nimfy Wodnej	Coffre de la Nymphe des eaux
 Skrzynia Piasków	Coffre des Sables
 Skrzynia Przebudzenia	Coffre de l'éveil
+Skrzynia Płatków Śniegu	Coffre du flocon
 Skrzynia Rankingu Wieży	Coffre de Tour infernale
 Skrzynia Razadora (PB)	Coffre de Razador (ÉV)
 Skrzynia Sierpu	Coffre du croissant
@@ -6110,6 +6260,7 @@ Skróty klawiszowe	Raccourcis clavier
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	Concentrez vos attaques sur l'Œuf de Dragon gelé avant qu'il ne disparaisse dans %d s.
 Skóra Przeklętego Niedźwiedzia	Peau d'ours maudit
 Skóra Przeklętego Tygrysa	Peau de tigre maudit
+Skórka broni znowu widoczna.	Apparence d'arme de nouveau visible.
 Skąd	Provenance
 Składnik do produkcji lekarstwa iluzji.	Ingrédient pour la fabrication du remède d'illusion.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	Ingrédient pour améliorer les Pierres d'Esprit chez le forgeron (à partir de +4) : il en faut 1, 1, 2, 2, 3 pour les rangs successifs, en plus de la Poussière magique. Obtenu sur la Puissante Sorcière des glaces (Grotte des Bannis), Beran-Setaou (Antre du Dragon) et la Reine de la jungle (Jungle antique).
@@ -6194,6 +6345,7 @@ Sprzedaż: bez powiadomienia	Vente : sans notification
 Sprzedaż: tylko linijka na czacie (bez szeptu)	Vente : uniquement une ligne dans le chat (sans chuchotement)
 Spróbować awansu konia na %d poziom?	Tenter de promouvoir le cheval au niveau %d ?
 Spróbuj awansu	Tenter la promotion
+Spróbuj ponownie za %d min.	Réessayez dans %d minutes.
 Spróbuj ponownie za chwilę.	Réessayez dans un instant.
 Spróbuj później.	Réessayez plus tard.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Lancez les clochettes sur votre adversaire et laissez l'écho retentissant lui fendre le crâne. Arme pour Jeunes Héros : disparaît 15 jours après réception (même équipée). Ne peut être améliorée, modifiée, recevoir de bonus, être sertie de pierres d'âme, échangée, vendue ni stockée en entrepôt.
@@ -6274,6 +6426,31 @@ Stone	Pierre
 Stop: główna nagroda	Stop : récompense principale
 Stopien absorpcji: %d%%	Taux d'absorption : %d%%
 Stopien absorpcji: %d%% - %d%%	Taux d'absorption : %d%% - %d%%
+Stopień 2.	Niveau 2.
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin manquant
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin reçu
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin manquant
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin reçu
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin manquant
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin reçu
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin manquant
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin reçu
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin manquant
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin reçu
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin manquant
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin reçu
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin manquant
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin reçu
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin manquant
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin reçu
+Stopień 2.: Nie otrzymano	Niveau 2.: non reçu
+Stopień 2.: Otrzymano	Niveau 2.: reçu
+Stopień 3.	Niveau 3.
+Stopień 3.: Nie otrzymano	Niveau 3.: non reçu
+Stopień 3.: Otrzymano	Niveau 3.: reçu
+Stopień 4.	Niveau 4.
+Stopień 4.: Nie otrzymano	Niveau 4.: non reçu
+Stopień 4.: Otrzymano	Niveau 4.: reçu
 Stopień absorpcji: %.1f%%	Taux d'absorption : %.1f%%
 Stopień: %s	Rang : %s
 Straszydlo Zodiaku	Épouvantail du Zodiaque
@@ -6378,6 +6555,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	Les gains totau
 Sun Herb	Herbe solaire
 Super Kamienie Metin (+%d)	Super Pierres Metin (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	Supplément (jusqu'à 5 unités) : Petit +1%, Moyen +2%, Grand +4%, Puissant +10% par unité.
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	Les Compléments (jusqu'à 5) augmentent la chance - plus il y a de Fragments, plus elle est grande.
 Sura (Broń)	Sura (Arme)
 Sura (Czarna Magia)	Sura (Magie noire)
 Sura Armor	Armure de sura
@@ -6479,6 +6657,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	Chance : %d%%
 Szansa: %s%%	Chance : %s%%
 Szansa: %s%% (+%d%%)	Chance : %s%% (+%d%%)
+Szanse na nagrody	Chances de gain
 Szara Mikstura	Potion grise
 Szara Woda	Eau grise
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	L'écharpe 2 sera détruite si la combinaison échoue.
@@ -6561,6 +6740,28 @@ Sztandar Czaszki	Étendard du crâne
 Sztuk: %d	Quantité : %d
 Sztuk: %d |	Quantité : %d | 
 Sztuk: %s	Unités : %s
+Sztuka Bogobójcy	Art du tueur de dieux
+Sztuka Bożego Błogosławieństwa	Art de la bénédiction divine
+Sztuka Cienia	Art de l'ombre
+Sztuka Mistrza Bossów	Art du maître des boss
+Sztuka Mistrza Broni	Art du maître des armes
+Sztuka Mistrza Magii	Art du maître de la magie
+Sztuka Mistrza Łowów	Art du maître chasseur
+Sztuka Najwyższego Mędrca	Art du sage suprême
+Sztuka Najwyższego Wojownika	Art du guerrier suprême
+Sztuka Siły	Art de la force
+Sztuka Wiedzy	Art du savoir
+Sztuka Łowcy Bossów	Art du chasseur de boss
+Sztuka Łowcy Broni	Art du chasseur d'armes
+Sztuka Łowcy Magii	Art du chasseur de magie
+Sztuka Łowcy Metinów	Art du chasseur de Metin
+Sztuka Łowcy Nieumarłych	Art du chasseur de morts-vivants
+Sztuka Łowcy Potworów	Art du chasseur de monstres
+Sztuka Świętego Żywiołu	Art de l'élément sacré
+Sztuka Świętej Ochrony	Art de la protection sacrée
+Sztuka Świętej Wody	Art de l'eau sacrée
+Sztuka Świętej Zbroi	Art de l'armure sacrée
+Sztuka Życia	Art de la vie
 Szturmowy Okrzyk	Cri de guerre
 Sztylet Anielski	Dague angélique
 Sztylet Arkt. Króla	Dague du Roi arctique
@@ -6650,9 +6851,11 @@ Ta opcja jest dostępna od 2. gwiazdki.	Cette option est disponible à partir de
 Ta opcja jest dostępna od 3. gwiazdki.	Cette option est disponible à partir de la 3e étoile.
 Ta opcja jest dostępna od 4. gwiazdki.	Cette option est disponible à partir de la 4e étoile.
 Ta pieczęć przywołuje uroczego Feniksa Jadeitu.	Ce sceau invoque un adorable Phénix de jade.
+Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb.	Ce coffre a été extrait du Purgatoire de feu, le repaire de Razador. Il renferme un véritable trésor royal.
 Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Ce coffre a été extrait du Purgatoire de feu, l'antre de Razador. Il renferme un véritable trésor royal. Il peut être ouvert 3 fois - à chaque fois, il donne quelque chose.
 Ta skrzynia została wydobyta z Erebu. Znajduje się w niej prawdziwy królewski skarb.	Ce coffre a été extrait de l'Érèbe. Il renferme un véritable trésor royal.
 Ta skrzynia została wydobyta z Groty Wygnańców. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 2 razy - za każdym razem coś daje.	Ce coffre a été extrait de la Grotte de l'Exil. Il renferme un véritable trésor royal. Il peut être ouvert 2 fois, et donne à chaque fois un objet.
+Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb.	Ce coffre a été extrait de la Terre de glace, le repaire de Nemere. Il renferme un véritable trésor royal.
 Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Ce coffre a été extrait du Pays de glace, l'antre de Nemere. Il renferme un véritable trésor royal. Il peut être ouvert 3 fois - à chaque fois, il donne quelque chose.
 Ta skrzynia została wydobyta ze Schronienia Królowej Smoków Meley. Znajduje się w niej prawdziwy królewski skarb. Przedmiot ten jest zdatny do handlu.	Ce coffre a été extrait du Refuge de la Reine des Dragons Meley. Il renferme un véritable trésor royal. Cet objet est échangeable.
 Ta skrzynka nic nie wydaje.	Ce coffre ne donne rien.
@@ -6736,6 +6939,7 @@ Ten legendarny kamień służy do ulepszenia mistrzowskich umiejętności dopala
 Ten magiczny klucz aktywuje portal do Świątyni Smoka (SZC). Zostawia go Generał Yonghan (SZC), który pojawia się po Kapitanie Yonghanie (SZC-110). Duch Sura (SZC) chce trzech od każdego.	Cette clé magique active le portail vers le Temple du Dragon (ST). Elle est lâchée par le Général Yonghan (ST), qui apparaît après le Capitaine Yonghan (ST-110). L'Esprit de Sura (ST) en veut trois de chaque.
 Ten magiczny marmur daje szansę na zerwanie dodatkowych kwiatów na 1 godzinę.	Cette bille magique vous donne une chance de cueillir des fleurs supplémentaires pendant 1 heure.
 Ten magiczny marmur pokazuje informacje o złowionej rybie i zwiększa szansę na udany połów o 2%.	Cette bille magique révèle des informations sur le poisson pêché et augmente de 2 % les chances de réussir une prise.
+Ten magiczny marmur pokazuje informacje o złowionej rybie. Zwiększa szansę na pomyślne wyłowienie ryby o 2%.	Ce marbre magique révèle des informations sur le poisson pêché. Il augmente de 2 % la chance de réussir à pêcher un poisson.
 Ten materiał jest potrzebny do ulepszania Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora+.	Ce matériau est nécessaire pour améliorer le Bonnet Serpent. Vous pouvez le trouver dans le Coffre Glacé de Balathor+.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora.	Ce matériau est nécessaire pour fabriquer le Bonnet Serpent. Vous pouvez le trouver dans le Coffre Glacé de Balathor.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz otrzymać go w Sklepie Gaya.	Ce matériau est nécessaire pour fabriquer le Bonnet Serpent. Vous pouvez l'obtenir dans la Boutique Gaya.
@@ -6819,6 +7023,7 @@ The store is closed. You cannot sell items.	La boutique est fermée. Vous ne pou
 Theowahdan	Theowahdan
 This item is not available for sale at this time.	Cet objet n'est pas disponible à la vente pour le moment.
 Tigris Zodiaku	Tigris du Zodiaque
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	Tranchez l'ennemi avec une vitesse incroyable.|Renforcé par : Force (++).
 To jajo straciło ważność.	Cet œuf n'est plus valable.
 To nie jest Suplement albo nie można go teraz użyć.	Ceci n'est pas un Supplément ou ne peut pas être utilisé pour le moment.
 To nie jest księga umiejętności.	Ceci n'est pas un livre de compétence.
@@ -6855,7 +7060,9 @@ Trafienia	Touches
 Transfer bonusów	Transfert de bonus
 Transfer obrazen do PM	Transfert de dégâts en PM
 Transformuj kostium	Transformer le costume
+Transporter Peta	Transporteur de familier
 Transporter jest pusty.	Le transporteur est vide.
+Transporter z Petem	Transporteur avec familier
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	Entraîne la compétence de Buffi du rang G1 à P, comme la Pierre d'Esprit pour les compétences ordinaires (points de rang, prochain essai après 12 heures, Parchemin d'exorcisme immédiatement). Lâché par les Metin et les boss à partir de la Forêt Enchantée.
 Trio z Jaskiń	Trio des Cavernes
 Troll Strzelec (mrok)	Troll tireur (ténèbres)
@@ -6912,8 +7119,10 @@ Twoje buffy: %d	Vos buffs : %d
 Twoje konto jest zablokowane.	Votre compte est bloqué.
 Twoje konto nie może być użyte.	Votre compte ne peut pas être utilisé.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	Votre place au dernier boss : %d (niveau de butin %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Ta place : %d   (Niveau de Champion : %d, exp. : %s)
 Twoje miejsce: %d (wynik: %s)	Votre place : %d   (score : %s)
 Twoje obrażenia: %s	Vos dégâts : %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	Tes fichiers proviennent d'un autre zip que les modifications actuelles du serveur.
 Twoje podarki	Vos cadeaux
 Twoje punkty i pozostałe karty zostaną zresetowane.	Vos points et les cartes restantes seront réinitialisés.
 Twoje punkty rangi w tym sezonie: %d	Vos points de rang cette saison : %d
@@ -6924,6 +7133,8 @@ Tworzenie sklepu	Création de boutique
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Votre attaque est rapide comme un projectile.|Renforcé par : Force (++), Dextérité (+), Vitalité (+).
 Twój drop	Votre butin
 Twój drop - trzyma go dla ciebie	Votre butin - il le garde pour vous
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Ton client n'est pas à jour (client %s, le serveur demande %s) - lance le patcher de Yohara.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Ton client est trop récent pour cette version du serveur (client %s, serveur %s) - mets à jour le serveur (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	Votre cheval a atteint le niveau %(a)d !
 Twój koń osiągnął najwyższy poziom.	Votre cheval a atteint le niveau maximal.
 Twój koń osiągnął najwyższy, 40 poziom.	Votre cheval a atteint le niveau maximal, 40.
@@ -6973,6 +7184,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	Titre : %s  -  vainqueurs de la sais
 Tytuły	Titres
 Tytuły rankingu:	Titres du classement :
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Cet héritage familial démoniaque est entouré d'une aura sinistre qui fait trembler bien plus que les ennemis. Arme pour Jeunes Héros : disparaît 15 jours après réception (même équipée). Ne peut être améliorée, modifiée, recevoir de bonus, être sertie de pierres d'âme, échangée, vendue ni stockée en entrepôt.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Ce coffre a été abandonné par un bonhomme de neige. Il contient différentes récompenses. Cet objet n'est pas échangeable. Évènement du flocon.
 Ubr. Krwaw. Księżyca	Tenue de la Lune de sang
 Ubr. Śmiertelnej Nocy	Tenue de la Nuit mortelle
 Ubranie Morfa	Tenue de Morphée
@@ -7027,6 +7239,7 @@ Ukończone księgi misji	Livres de quêtes terminés
 Ukończone lochy	Donjons terminés
 Ukończone wyprawy	Expéditions terminées
 Ukończone: %d / %d	Terminées : %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	Masquer les Buffi (les siens et ceux des autres ; les buffs restent actifs)
 Ukryj aury umiejętności	Masquer les auras de compétences
 Ukryj budynki i obiekty	Masquer les bâtiments et objets
 Ukryj cudze	Masquer les autres
@@ -7190,12 +7403,14 @@ Vargulf	Vargulf
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	Un coffret doré étincelant peut contenir des talismans élémentaires, des armes ou des étoles du Zodiaque.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	Aux temps anciens de notre monde, les hommes pourchassaient le gibier jusqu'à l'épuisement. Consomme des points d'endurance (barre jaune). Augmente la vitesse de déplacement jusqu'à 150 points (à pied), sans limite à cheval.
 W dół	Descendre
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Le dossier du jeu ne contient pas dbdata_stamp.txt - le zip a-t-il été extrait ailleurs ?
 W górę	Monter
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	Un coffret vert vif peut contenir des armes, des étoles ou des insignes du Zodiaque.
 W klatce: %s	Dans la cage : %s
 W magazynie nie ma stosów do połączenia.	Il n'y a aucune pile à regrouper dans l'entrepôt.
 W magazynie: %s szt.	En entrepôt : %s unité(s)
 W pobliżu jest zakryta [5].	Un [5] face cachée se trouve à proximité.
+W przypadku oddania uszkodzonego przedmiotu do analizy Biologa, będziesz mógł oddać następny bez potrzeby odczekania czasu.	Si vous remettez un objet endommagé au Biologiste pour analyse, vous pourrez remettre le suivant sans attendre.
 W przypadku użycia Burzy Szponów z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Burzy Szponów o 5 sekund.	Si vous utilisez Tempête de Griffes, %d%% de chances de réduire de 5 secondes le prochain temps de recharge de Tempête de Griffes.
 W przypadku użycia Fali Śmierci z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Fali Śmierci o 5 sekund.	Si vous utilisez Vague de Mort, %d%% de chances de réduire de 5 secondes le prochain temps de recharge de Vague de Mort.
 W przypadku użycia Meteoru z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Meteoru o 5 sekund.	Si vous utilisez Météore, %d%% de chances de réduire de 5 secondes le prochain temps de recharge de Météore.
@@ -7209,6 +7424,7 @@ W skrzyni był Bilet Skarbów!	Il y avait un Ticket au trésor dans le coffre !
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	Le coffre contient une précieuse récompense pour vous. Récompense pour avoir terminé le puzzle de pêche en 10 essais ou moins. Peut être ouvert trois fois.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	Le coffre contient une précieuse récompense pour vous. Récompense pour avoir terminé le puzzle de pêche en 11-24 essais. Peut être ouvert deux fois.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	Le coffre contient une précieuse récompense pour vous. Récompense pour avoir terminé le puzzle de pêche en 25 essais ou plus. Peut être ouvert une fois.
+W slocie	Reste
 W sprzedaży są cenne przedmioty (%d), kontynuować?	Des objets de valeur sont en vente (%d), continuer ?
 W stacku jest: %d szt.	La pile contient : %d pcs
 W stosie: %d szt. za %s	Dans le lot : %d unité(s) pour %s
@@ -7298,6 +7514,7 @@ Wartość bonusu taka albo wyższa	Valeur du bonus égale ou supérieure
 Wartość sklepu przekracza 2 miliardy Yang.	La valeur de la boutique dépasse 2 milliards de Yang.
 Warunek: bonus o co najmniej podanej wartości	Condition : bonus d'au moins la valeur indiquée
 Warunki	Conditions
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Les conditions (donjon, carte évènementielle, niveau du monstre non adapté, il n'y a aucun monstre alentour)
 Warunki Użytkowania	Conditions d'utilisation
 WawozPlnW 1106 15997	Gorge V. Nord 1106 15997
 Waz Kerberos	Serpent Kerberos
@@ -7604,9 +7821,14 @@ Wymagany poziom do zakupu: %d	Niveau requis pour l'achat : %d
 Wymagany poziom postaci: 75	Niveau de personnage requis : 75
 Wymagany poziom: %d	Niveau requis : %d
 Wymiana ksiąg umiejętności	Échange de livres de compétence
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Échanger contre 1 baguette magique du flocon
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Échange impossible. Vous pourrez à nouveau échanger dans :
 Wymiana u: %s	Échange chez : %s
 Wymiana: %s	Échange : %s
 Wymiany	Échanges
+Wymiany możesz dokonać 3x podczas eventu.	Vous pouvez en échanger 3x pendant l'évènement.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Vous pouvez en échanger 5x en 24 heures. Temps restant jusqu'à la réinitialisation :
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Vous pouvez en échanger 5x en 24 heures. Temps restant jusqu'à la réinitialisation : -
 Wymienić %d ksiąg na %d nowych za %s Yang?	Échanger %d livres contre %d nouveaux pour %s Yang ?
 Wyniki odświeżają się co minutę.	Les résultats sont actualisés toutes les minutes.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	Tombe de la Coquille des abysses dans les Ruines d'Atlantide. Remettez-le à la Colonne de coquillages correspondante.
@@ -7662,11 +7884,13 @@ Wyzwiska	Insultes
 Wył	Désact.
 Wyłowione ryby	Poissons pêchés
 Wyłączone	Désactivé
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Désactivé - Buffi ne lancera pas ce renforcement.
 Wyłączone - decydują tylko warunki poniżej	Désactivé - seules les conditions ci-dessous décident
 Wyłączono tryb edycji sklepu.	Mode d'édition de la boutique désactivé.
 Wyłączony	Désactivé
 Wyślij boty	Envoyer les bots
 Wzgórze Wukonga	Colline de Wukong
+Wziąć udział mogą tylko postaci od poziomu 60.	Seuls les personnages de niveau 60 et plus peuvent participer.
 Wzmacnia losową wolę SungMa.	Renforce une volonté SungMa aléatoire.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	Renforce une volonté SungMa aléatoire. À l'ajout, il y a une chance d'obtenir un double bonus.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	Renforce la puissance du partenaire.|Renforcé par : Intelligence (++), niveau du personnage.
@@ -7676,6 +7900,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	Renforce votre Volonté Sun
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	Renforce votre Volonté SungMa (VIT) de +5 pendant 30 min.
 Wzmacniające	Renforçantes
 Wzmocnienie (max. 5)	Renfort (max. 5)
+Wzmocnienie Echa	Renfort d'écho
 Wzmocnienie Obrony +%d%%	Renfort de défense +%d%%
 Wzmocnienie obrony	Renfort de défense
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	Renforcez votre lame avec un esprit puissant.|Renforcé par : Intelligence (++), niveau du personnage.
@@ -7733,11 +7958,13 @@ Włóż oba przedmioty.	Placez les deux objets.
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	Activer / désactiver le filtre (désactivé : vous ramassez tout)
 Włącza je właściciel serwera w launcherze.	Le propriétaire du serveur les active dans le launcher.
 Włącza tryb nocy na większości map.	Active le mode nuit sur la plupart des cartes.
+Włączone - Buffi rzuca to wzmocnienie.	Activé - Buffi lance ce renforcement.
 Włączono tryb edycji sklepu.	Mode d'édition de la boutique activé.
 Włączony	Activé
 Wściekły Cierń	Épine furieuse
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Furieux, hérissé de pointes et impitoyable. Arme pour Jeunes Héros : disparaît 15 jours après réception (même équipée). Ne peut être améliorée, modifiée, recevoir de bonus, être sertie de pierres d'âme, échangée, vendue ni stockée en entrepôt.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	X/Y en mètres globaux. Ctrl + clic sur la carte = téléportation.
+YOHARA+ i misje	YOHARA+ et missions
 Ya-Sang-Gab	Ya-Sang-Gab
 Yang na zabójstwo	Yang par kill
 Yang z potworów +%d%%	Yang des monstres +%d%%
@@ -7785,6 +8012,7 @@ Z jaja: %s	De l'œuf : %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	Dans chaque emplacement, vous pouvez acheter un article par offre.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	Avec un costume assorti : +800 PV, +15 valeur d'attaque
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	Avec une coiffure assortie : +800 PV, +15 valeur d'attaque
+Z poziomem Czempiona: +50%, +10%, +5%	Avec le niveau Champion : +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	%d%% de chance de réinitialiser le temps de recharge de vos compétences
 Z łukiem	Avec un arc
 Z. Eliksir Mocy Płn. W.	Él. doré puiss. Vent du Nord
@@ -7905,6 +8133,7 @@ Zamarznięty Wódz Wojenny	Chef de guerre gelé
 Zamarznięty Zwiadowca	Éclaireur gelé
 Zamarznięty Łowca	Chasseur gelé
 Zamek Przeznaczenia	Serrure du destin
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Ferme le jeu et lance-le via MT2009-Yohara-Patcher.exe - il téléchargera les fichiers lui-même.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	Fermez l'échange ou la fenêtre de création de boutique avant de regrouper ou de trier les objets.
 Zamknij liste	Fermer la liste
 Zamknij najpierw handel, sklep i magazyn.	Fermez d'abord l'échange, la boutique et l'entrepôt.
@@ -7964,6 +8193,7 @@ Zawiera losowy przedmiot.	Contient un objet aléatoire.
 Zawiera losowy przedmiot. Może zawierać księgę do nauki 9. umiejętności.	Contient un objet aléatoire. Peut contenir un livre pour apprendre la 9e compétence.
 Zawiera losowy rzadki przedmiot. Nagroda za pokonanie Bossa Świata.	Contient un objet rare aléatoire. Récompense pour la victoire sur un Boss du Monde.
 Zawiera losową księgę umiejętności konia.	Ce coffre contient un livre d'aptitude de monture défini au hasard.
+Zawiera losową księgę umiejętności peta.	Contient un livre de compétence de familier aléatoire.
 Zawiera misję w Wąwozie Północnego Wiatru, za którą otrzymasz nagrodę, jeśli ją pomyślnie ukończysz. Od poziomu: 120.	Contient une quête dans la Gorge du Vent du Nord, dont vous obtiendrez une récompense si vous la terminez avec succès. À partir du niveau : 120.
 Zawiera nagrody dla dzielnych wojowników służących w Dolinie Seungryong.	Contient des récompenses pour les vaillants guerriers au service de la Vallée de Seungryong.
 Zawiodłeś.	Vous avez échoué.
@@ -7974,6 +8204,8 @@ Zaznacz wszystkie	Tout sélectionner
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	Les quêtes sélectionnées disparaîtront de la liste comme si elles n'avaient jamais existé.
 Zaznaczone: %d z %d	Sélectionnées : %d sur %d
 Zaznaczony/Losowy cel	Cible sélectionnée/aléatoire
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	Rechargez vos Animasphères de 30 vies pour accéder au Temple du Zodiaque.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	Rechargez vos Animasphères de 30 vies pour accéder au Temple du Zodiaque. Objet échangeable.
 Założone części zestawu: %d/%d	Pièces de panoplie équipées : %d/%d
 Założone części zestawu: %d/2	Pièces de panoplie équipées : %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	Équipé par vous - le compagnon ne le retirera pas
@@ -7987,6 +8219,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	Collectez des insignes pour les échanger contre des coffres ou des matériaux d'amélioration.
 Zbieranie dla Biologa zamiast bicia poziomow.	Collecte pour le Biologiste au lieu de monter de niveau.
 Zbierz %(n)s ziół	Cueillez %(n)s herbes
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Rassemblez 12 boules de neige et 12 branches de bonhomme et échangez-les contre une baguette magique du flocon.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Rassemblez les quatre pour recevoir le sort du flocon.
 Zbierz yang	Récolter des yang
 Zbierz zioła	Cueillir des herbes
 Zbir Piekielnej Wieży	Brute de la Tour infernale
@@ -8052,6 +8286,8 @@ Zespawnowano bossow: %s/%s.	Boss apparus : %s/%s.
 Zestaw %d	Ensemble %d
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	Jeu de 24 cartes Okey. Faites un clic droit pour l'ajouter - une partie d'Okey coûte 1 jeu de cartes et 30 000 Yang.
 Zestaw Opieki nad Koniem	Kit de soins pour cheval
+Zestaw Płatków Śniegu (Kometa i Bambi)	Ensemble du flocon (comète et Bambi)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Ensemble du flocon (comète et Bambi);Expérience +50%, fort contre les Metins +3%
 Zestaw kostiumów	Ensemble de costumes
 Zestaw kostiumów:	Ensemble de costumes : 
 Zestaw:	Ensemble : 
@@ -8084,6 +8320,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	Terres de guilde : actual
 Ziemie neutralne	Terres neutres
 Ziemiopust 3069 10174	Terre-déserte 3069 10174
 Ziemne Pnącze	Liane terrestre
+Zimowe Czary	Enchantement d'hiver
+Zimowe Czary (cząstki czaru):	Enchantement d'hiver (fragments du sort) :
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
 Zioła	Herbes
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Herbe transformée par le pouvoir de Sung Mahi. Nécessaire à la préparation des élixirs du vent du nord. L'herboriste Huahn-So (Bokjung, Bakra, Jayang) prépare ces élixirs.
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Herbe transformée par la puissance de Sung Mahi. Nécessaire pour préparer les élixirs de terre. Les élixirs sont préparés par l'herboriste Huahn-So (Bokjung, Bakra, Jayang).
@@ -8123,6 +8377,7 @@ Zmien poziom konia	Changer le niveau du cheval
 Zmien range	Changer le rang
 Zmien skille	Changer les compétences
 Zmienia bonusy mitycznego Smoczego Kamienia w oknie Smoczej Alchemii (zakładka zmiany bonusów).	Modifie les bonus du Joyau du Dragon mythique dans la fenêtre d'Alchimie du Dragon (onglet de modification des bonus).
+Zmienia imię aktywnego peta (dodatkowo 100.000 yang).	Change le nom du familier actif (100.000 yang en plus).
 Zmienia imię zwierzaka domowego (100.000 Yang).	Change le nom de l'animal de compagnie (100.000 Yang).
 Zmienia z niewielkim prawdopodobieństwem 6. i 7. bonus. Przeciągnij na przedmiot: ma 12% szansy na zmianę 6. i 7. bonusu, pierwsze 5 bonusów pozostaje bez zmian. Przy niepowodzeniu przedmiot się zużywa, a bonusy zostają takie jak były.	Modifie avec une faible probabilité les 6e et 7e bonus. Faites-le glisser sur un objet : 12 % de chances de modifier les 6e et 7e bonus, les 5 premiers bonus restent inchangés. En cas d'échec, l'objet est consommé et les bonus restent tels qu'ils étaient.
 Zmienic ceny wszystkich przedmiotow na: %s?	Changer les prix de tous les objets en : %s ?
@@ -8223,6 +8478,7 @@ Zrzutka yang	Collecte de yang
 Zrób miejsce w ekwipunku.	Faites de la place dans votre inventaire.
 Zręczność	Dextérité
 Zsiadam po buffy	Descente pour les buffs
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Descendre range le sceau de la monture dans l'inventaire
 Zsiądź z konia, aby go rozwijać.	Descendez de cheval pour l'entraîner.
 Zung-Seon	Zung-Seon
 Zupa Grzybowa	Soupe aux champignons
@@ -8255,6 +8511,7 @@ Zwiększa Obronę	Augmente la Défense
 Zwiększa Obronę i pomaga wygrać.|Wzmacnia: Witalność (++), Siła (+).	Augmente la Défense et aide à gagner.|Renforcé par : Vitalité (++), Force (+).
 Zwiększa Szybkośc Ruchu	Augmente la vitesse de déplacement
 Zwiększa Szybkość Ruchu o 30 na 30 minut. Efekt utrzymuje się po śmierci.	Augmente la Vitesse de déplacement de 30 pendant 30 minutes. L'effet persiste après la mort.
+Zwiększa Twoją Szybkość Ataku o 10% na okres 30 minut. Niezdatna do handlu.	Augmente votre vitesse d'attaque de 10 % pendant 30 minutes. Ne peut pas être échangé.
 Zwiększa efektywność mikstur regeneracyjnych.	Augmente l'efficacité des potions de régénération.
 Zwiększa ilość Punktów Energii o 20% przez 30 min.	Augmente vos Points de mana de 20 % pendant 30 min.
 Zwiększa ilość Punktów Życia o 20% na okres 30 minut.	Augmente vos Points de vie de 20 % pendant 30 minutes.
@@ -8302,6 +8559,7 @@ Zwiększa szanse na przeszywający cios.	Augmente les chances de coup perforant.
 Zwiększa szansę na blok ciosów.	Augmente les chances de bloquer les coups.
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +12% przy 5 Suplementach i 10 Odłamkach).	Augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae (jusqu'à +12 % avec 5 Suppléments et 10 Éclats).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +24% przy 5 Suplementach i 10 Odłamkach).	Augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae (jusqu'à +24 % avec 5 Suppléments et 10 Éclats).
+Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +5% przy 5 Suplementach i 10 Odłamkach).	Augmente la chance d'ajouter un 6e ou un 7e bonus chez Seon-Hae (jusqu'à +5 % avec 5 Compléments et 10 Fragments).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +6% przy 5 Suplementach i 10 Odłamkach).	Augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae (jusqu'à +6 % avec 5 Suppléments et 10 Éclats).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +60% przy 5 Suplementach i 10 Odłamkach).	Augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae (jusqu'à +60 % avec 5 Suppléments et 10 Éclats).
 Zwiększa szansę na drop Yang.	Augmente les chances de drop de Yang.
@@ -8393,6 +8651,7 @@ Zwykły sklep	Boutique ordinaire
 Zwykły sklep | %s	Boutique ordinaire | %s
 Zwój Błyskawicy	Parchemin de la Foudre
 Zwój Imienia Buffi	Parchemin de nom de Buffi
+Zwój Imienia Peta	Parchemin de nom de familier
 Zwój Inkarnacji	Parchemin d'incarnation
 Zwój Klątwy	Parchemin de la Malédiction
 Zwój Lodu	Parchemin de la Glace
@@ -8465,7 +8724,11 @@ Złów ryby	Pêcher des poissons
 [NIE]	[NON]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[Fichiers client] Ou lancez le jeu via MT2009-Patcher.exe - il les téléchargera lui-même depuis le panneau du serveur.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[Fichiers client] Vos fichiers client sont obsolètes - les nouveaux objets peuvent ne pas fonctionner et les descriptions ne pas correspondre.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Fichiers client] Les fichiers pack\\dbdata ne sont pas ceux du zip - extrait pendant que le jeu tournait ?
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[Fichiers client] Téléchargez les fichiers client à jour dans le panneau : Éditeur de base de données -> Appliquer -> Télécharger les fichiers client à jour (zip) et décompressez-les dans le dossier du jeu.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Fichiers client] Tes fichiers proviennent d'un autre zip que les modifications actuelles du serveur.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Fichiers client] Le dossier du jeu ne contient pas dbdata_stamp.txt - le zip a-t-il été extrait ailleurs ?
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Fichiers client] Ferme le jeu et lance-le via MT2009-Yohara-Patcher.exe, ou extrais le zip du panneau (jeu fermé) directement dans le dossier de metin2client.exe.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[Chasse au trésor] Nouveau tour atteint !
 [Sklep]	[Boutique]
 [TAK]	[OUI]
@@ -8480,8 +8743,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Vous attaquez directement les ennemis.|Renforcé par : Force (++), Dextérité (+), Vitalité (+).
 autotarget: no Kolejny cel row in the game options	autotarget : aucune ligne « Cible suivante » dans les options du jeu
 bez bonusu	sans bonus
+bez limitu czasu	sans limite de temps
 bije wszystko w pobliżu	frappe tout à proximité
 bonusów 1-5 spoza warunków	bonus 1-5 hors conditions
+brak	manquant
 brak bonusu	aucun bonus
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8513,6 +8778,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	toutes les (heures)
 czas trwania wraca do 100%, bonusy i umiejętności	la durée revient à 100 %, les bonus et compétences
+czeka w miejscu	attend sur place
 czekamy na kolejnego bossa	en attente du prochain boss
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	donne jusqu'à 4 bonus - chacun s'active seul au combat, avec une chance
 dni	jours
@@ -8541,6 +8807,7 @@ i zmień na GPU TNL.	et passez en mode GPU TNL.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	de dégâts requis. Quitter la carte ou se déconnecter
 informacje o niej oraz przedmioty,	des informations sur elle ainsi que les objets
 inna mapa	autre carte
+jest	reçu
 jeśli wyprawa jest dostępna.	si l'expédition est disponible.
 kodu Captcha. Proszę o jego poprawne	d'un code Captcha. Veuillez le saisir correctement
 księga Twojej klasy i drogi. Stos liczy się cały.	aléatoire pour votre classe et votre voie. La pile entière compte.
@@ -8610,6 +8877,7 @@ rodzaj bez filtra	type sans filtre
 rodzaj wyłączony	type désactivé
 rozbijają kamień i wchodzą do wieży.	ils brisent la pierre et entrent dans la tour.
 rozdanie kończy się bez punktów.	la donne se termine sans points.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	extrais-le jeu fermé directement dans le dossier de metin2client.exe (remplace les fichiers).
 ryby i zapasowe narzędzia.	les poissons et les outils de rechange.
 ręcznie	manuellement
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	le serveur ne répond pas (correctif autohunttest manquant) - non démarré.
@@ -8664,6 +8932,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	arrêtée - la Chasse auto normale a démarré.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	armures et costumes entre eux, apparence d'arme avec une arme du même type.
 zeruje Twoje obrażenia.	remet vos dégâts à zéro.
+zmiany nie zostały spełnione.	pour la transformation ne sont pas remplies.
 zmieniła się cena albo ilość	le prix ou la quantité a changé
 zostają, a zwierzak zachowuje 80% swojego wieku.	sont conservés, et l'animal garde 80 % de son âge.
 zostanie zresetowany.	sera réinitialisé.
@@ -8736,6 +9005,8 @@ zwykłe Auto Łowy zatrzymane.	la Chasse auto normale est arrêtée.
 Łowca Snów	Attrape-rêves
 Łowienie i kopanie	Pêche et minage
 Łowienie ryb	Pêche
+Łucznicy	Archers
+Łucznicy: najpierw moby bijące z daleka	Archers : d'abord les monstres à distance
 Łucznik	Archer
 Łucznik Gong	Gong l'archer
 Łucznik P. Wieży	Archer de la Tour infernale
@@ -8786,6 +9057,9 @@ zwykłe Auto Łowy zatrzymane.	la Chasse auto normale est arrêtée.
 Śnieżna Czapa Leoparda+	Bonnet léopard des neiges+
 Śnieżna Czapa Zajęcza	Bonnet lapin des neiges
 Śnieżna Czapa Zajęcza+	Bonnet lapin des neiges+
+Śnieżna Czar. Różdżka	Baguette magique flocon
+Śnieżna Kometa	Comète du flocon
+Śnieżna kula	Boule de neige
 Śnieżny Bambi	Bambi des neiges
 Śnieżny Kwiat	Fleur des neiges\r\n
 Śnieżny Leonidas	Léonidas des neiges
@@ -8831,6 +9105,7 @@ zwykłe Auto Łowy zatrzymane.	la Chasse auto normale est arrêtée.
 Święty Efekt Zestawu	Effet de panoplie sacré
 Święty Kowal Zestawu	Forgeron d'ensemble sacré
 Święty Miecz Bogów+	Épée sacrée des dieux+
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Le Père Noël des capitales donne le sort du flocon (dès le niveau 60). Avec le sort, les monstres donnent des boules de neige et des branches de bonhomme - échangez-les contre une baguette magique du flocon, qui transforme les monstres en bonshommes de neige. Un bonhomme de neige vaincu laisse un coffre du flocon.
 Święty Odłamek	Éclat de puissance sacré
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	Fleur sacrée du jardin du Dieu Dragon. Sert à améliorer l'équipement.
 Śś	Śś
@@ -8875,142 +9150,3 @@ zwykłe Auto Łowy zatrzymane.	la Chasse auto normale est arrêtée.
 Żądza Krwi +%.0f	Soif de Sang +%.0f
 Żż	Żż
 żadne	aucun
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 31-39. Objets de niveau 30 : Éclat brillant gris.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 76-89. Objets de niveau 75 (p. ex. Épée de rancune) : Éclat brillant vert.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 90-104. Armes, armures et casques de niveau 96 : Éclat brillant jaune.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Matériau qui augmente les chances d'ajouter un 6e ou 7e bonus chez Seon-Hae. Niveau de l'objet : 106-119. Objets de niveau 105 : Éclat brillant jaune.
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	L'expérience ne peut être offerte à la guilde que jusqu'au niveau 119 inclus (pas à partir du niveau 120).
-Najemnicy	Mercenaires
-Koloseum	Colisée
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	Masquer les Buffi (les siens et ceux des autres ; les buffs restent actifs)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Ton client n'est pas à jour (client %s, le serveur demande %s) - lance le patcher de Yohara.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Ton client est trop récent pour cette version du serveur (client %s, serveur %s) - mets à jour le serveur (launcher/VPS).
-Poz. / CL	Niv. / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Ta place : %d   (Niveau de Champion : %d, exp. : %s)
-Łucznicy	Archers
-Łucznicy: najpierw moby bijące z daleka	Archers : d'abord les monstres à distance
-Echo Siły	Écho de force
-Echo Umiejętności	Écho de compétence
-Wzmocnienie Echa	Renfort d'écho
-Przebudzenie Echa	Éveil d'écho
-Echa Mocy	Échos de la puissance
-Czas gry	Temps de jeu
-Włączone - Buffi rzuca to wzmocnienie.	Activé - Buffi lance ce renforcement.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Désactivé - Buffi ne lancera pas ce renforcement.
-Kliknij, aby włączyć lub wyłączyć.	Cliquez pour l'activer ou le désactiver.
-YOHARA+ i misje	YOHARA+ et missions
-Do EQ	Dans inv.
-W slocie	Reste
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Descendre range le sceau de la monture dans l'inventaire
-Księga Lidera+	Livre du Chef+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Tant que le chef du groupe est équipé de ce livre, le groupe gagne 100% de points d'expérience en plus. (Non échangeable !)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); fr machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	Évènement du flocon
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Échanger contre 1 baguette magique du flocon
-Wymiany możesz dokonać 3x podczas eventu.	Vous pouvez en échanger 3x pendant l'évènement.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Vous pouvez en échanger 5x en 24 heures. Temps restant jusqu'à la réinitialisation :
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Vous pouvez en échanger 5x en 24 heures. Temps restant jusqu'à la réinitialisation : -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Rassemblez 12 boules de neige et 12 branches de bonhomme et échangez-les contre une baguette magique du flocon.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Vous pouvez l'échanger contre 15 baguettes magiques du flocon.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Vous pouvez recevoir des boules de neige en vainquant les monstres pendant que le sort du flocon est actif.
-Śnieżna kula	Boule de neige
-Gałązka bałwana	Branche de bonhomme
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Vous pouvez recevoir des branches de bonhomme en vainquant les monstres pendant que le sort du flocon est actif.
-Otrzymujesz 1 śnieżkę.	Vous avez reçu 1 boule de neige.
-Otrzymujesz 1 gałązkę bałwana.	Vous avez reçu 1 branche de bonhomme.
-Spróbuj ponownie za %d min.	Réessayez dans %d minutes.
-Event Płatków Śniegu dobiegł końca.	L'évènement du flocon est terminé.
-Rozpoczął się Event Płatków Śniegu.	L'évènement du flocon a commencé !
-Nie możesz już tego zrobić, ponieważ event skończył się.	L'évènement est terminé, vous ne pouvez plus faire ceci.
-Nie możesz już tego wymienić.	Vous ne pouvez plus l'échanger.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Il vous faut encore 15 baguettes magiques du flocon.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Échange impossible. Vous pourrez à nouveau échanger dans :
-Masz za mało śnieżek lub gałązek bałwana.	Vous n'avez pas assez de boules de neige ou de branches de bonhomme.
-Wziąć udział mogą tylko postaci od poziomu 60.	Seuls les personnages de niveau 60 et plus peuvent participer.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Évènement du flocon : vous recevez le sort du flocon.
-Nie możesz posiadać jeszcze większej liczby śnieżek.	Vous ne pouvez pas avoir plus de boules de neige.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Vous ne pouvez pas avoir plus de branches de bonhomme.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Les conditions (donjon, carte évènementielle, niveau du monstre non adapté, il n'y a aucun monstre alentour)
-zmiany nie zostały spełnione.	pour la transformation ne sont pas remplies.
-Czar Płatków Śniegu	Sort du flocon
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Vous pouvez recevoir des boules de neige et des branches de bonhomme des monstres vaincus.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Évènement du flocon : la fenêtre de l'évènement arrivera avec une mise à jour du client. Les échanges se font auprès du Père Noël dans la capitale.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Vous recevez une baguette magique du flocon.
-Otrzymujesz Śnieżnego Bambi.	Vous recevez un Bambi du flocon.
-Otrzymujesz Śnieżną Kometę.	Vous recevez une comète du flocon.
-bez limitu czasu	sans limite de temps
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Sort du flocon;Vous pouvez recevoir des boules de neige et des branches de bonhomme des monstres vaincus.;Expérience +30%, chance d'obtenir des objets +5%, fort contre les monstres +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Le Père Noël des capitales donne le sort du flocon (dès le niveau 60). Avec le sort, les monstres donnent des boules de neige et des branches de bonhomme - échangez-les contre une baguette magique du flocon, qui transforme les monstres en bonshommes de neige. Un bonhomme de neige vaincu laisse un coffre du flocon.
-Śnieżna Czar. Różdżka	Baguette magique flocon
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Permet de transformer en bonshommes de neige les monstres à proximité de votre tranche de niveau (jusqu'à 8 monstres). Les boss et les pierres Metin ne peuvent pas être transformés, et la baguette ne fonctionne pas dans les donjons. Le temps de rechargement est de 30 minutes. Attention ! Même s'il n'y a pas de monstres à transformer dans les parages, la baguette est consommée après utilisation ! Évènement du flocon.
-Skrzynia Płatków Śniegu	Coffre du flocon
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Ce coffre a été abandonné par un bonhomme de neige. Il contient différentes récompenses. Cet objet n'est pas échangeable. Évènement du flocon.
-Śnieżna Kometa	Comète du flocon
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; fr machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	Niveau 2.
-Stopień 3.	Niveau 3.
-Stopień 4.	Niveau 4.
-Kamień Metin	Pierre Metin
-Zimowe Czary	Enchantement d'hiver
-Zimowe Czary (cząstki czaru):	Enchantement d'hiver (fragments du sort) :
-jest	reçu
-brak	manquant
-Otrzymano	reçu
-Nie otrzymano	non reçu
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Rassemblez les quatre pour recevoir le sort du flocon.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Sort du flocon;Vous pouvez recevoir des boules de neige et des branches de bonhomme des monstres vaincus.;Expérience +30%, chance d'obtenir des objets +5%, fort contre les monstres +3%;Avec le niveau Champion : +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Expérience +30%, chance d'obtenir des objets +5%, fort contre les monstres +3%
-Z poziomem Czempiona: +50%, +10%, +5%	Avec le niveau Champion : +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Ensemble du flocon (comète et Bambi);Expérience +50%, fort contre les Metins +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	Ensemble du flocon (comète et Bambi)
-Doświadczenie +50%, silny przeciwko Metinom +3%	Expérience +50%, fort contre les Metins +3%
-Stopień 2.: Otrzymano	Niveau 2.: reçu
-Stopień 2.: Nie otrzymano	Niveau 2.: non reçu
-Stopień 3.: Otrzymano	Niveau 3.: reçu
-Stopień 3.: Nie otrzymano	Niveau 3.: non reçu
-Stopień 4.: Otrzymano	Niveau 4.: reçu
-Stopień 4.: Nie otrzymano	Niveau 4.: non reçu
-Kamień Metin: Otrzymano	Pierre Metin: reçu
-Kamień Metin: Nie otrzymano	Pierre Metin: non reçu
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: non reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin manquant
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin reçu
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. manquant, Pierre Metin reçu
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin reçu
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: non reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. manquant, Pierre Metin reçu
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Niveau 2. manquant, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin reçu
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: non reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Niveau 2. reçu, Niveau 3. manquant, Niveau 4. reçu, Pierre Metin reçu
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: non reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Niveau 2. manquant, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin reçu
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Enchantement d'hiver;Niveau 2.: reçu;Niveau 3.: reçu;Niveau 4.: reçu;Pierre Metin: reçu;Rassemblez les quatre pour recevoir le sort du flocon.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Niveau 2. reçu, Niveau 3. reçu, Niveau 4. reçu, Pierre Metin reçu
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Le dossier du jeu ne contient pas dbdata_stamp.txt - le zip a-t-il été extrait ailleurs ?
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Les fichiers pack\\dbdata ne sont pas ceux du zip - extrait pendant que le jeu tournait ?
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	Tes fichiers proviennent d'un autre zip que les modifications actuelles du serveur.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Ferme le jeu et lance-le via MT2009-Yohara-Patcher.exe - il téléchargera les fichiers lui-même.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ou dans le panneau : Éditeur de base de données -> Appliquer -> Télécharger les fichiers client actuels (zip),
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	extrais-le jeu fermé directement dans le dossier de metin2client.exe (remplace les fichiers).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Fichiers client] Ferme le jeu et lance-le via MT2009-Yohara-Patcher.exe, ou extrais le zip du panneau (jeu fermé) directement dans le dossier de metin2client.exe.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Fichiers client] Le dossier du jeu ne contient pas dbdata_stamp.txt - le zip a-t-il été extrait ailleurs ?
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Fichiers client] Les fichiers pack\\dbdata ne sont pas ceux du zip - extrait pendant que le jeu tournait ?
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Fichiers client] Tes fichiers proviennent d'un autre zip que les modifications actuelles du serveur.

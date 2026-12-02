@@ -32,6 +32,7 @@
  ma Klucz Atlantydy. Oddajcie go właściwej Kolumnie z Muszli!	 nála van az Atlantisz kulcs. Adjátok oda a megfelelő Kagylóoszlopnak!
  Metiny Drzewnych Stworzeń (PB).	 Faszörny metin (MV).
  Metinów Drzewnych Stworzeń (SZC).	 Faszörny metin (IH).
+ min)	 perc)
  min. Po czasie grupa wróci do Zaklętego Lasu.	 perc. Ezután a csapat visszatér az Elvarázsolt erdőbe.
  min. Po czasie grupa wróci na Płaskowyż Iluzji.	 perc. Ezután a csapat visszatér az Illúzió-fennsíkra.
  min. Zapamiętajcie żywioły pierwszych czterech grup.	 perc. Jegyezzétek meg az első négy csoport elemeit.
@@ -45,6 +46,7 @@
  PD.	 EXP.
  potworów głębin.	 mélységi szörnyet.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 újra felépül - Beran-Setaou ismét sebezhetetlen!
+ poziom konia.	 szintű ló szükséges.
  Ros En-Tai (PB).	 En-Tai harmat (MV).
  Ros En-Tai (SZC).	 En-Tai harmat (IH).
  s wracacie do Upiornego Strażnika po nagrodę.	 mp múlva visszatértek a Szellem őrhöz a jutalomért.
@@ -76,6 +78,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 En-Tai harcost (MV), és gyere vissza hozzám.
  Wojowników En-Tai (SZC) i wróć do mnie.	 En-Tai harcost (IH), és gyere vissza hozzám.
  wypraw dziennie (dziś: 	 expedíció naponta (ma: 
+ wyszkolił(a) Czarnego Rumaka!	 kiképezte a Fekete Mént!
  Yang - nie masz tyle przy sobie.	 Yang - nincs nálad ennyi.
  Yang - za mało przy sobie:	 Yang - nincs nálad elég:
  Yang oraz	 Yang és
@@ -95,7 +98,10 @@
  śmiałków - ma 	 kalandor - van 
 ! Pokonaj ich, by zdobyć piętro.	! Győzd le őket, hogy megszerezd az emeletet.
 ! Schody prowadzą na następne piętro.	! A lépcső a következő emeletre vezet.
+% p. Bossom, +	% a főnökök ellen, +
+% p. Metinom.	% a Metinek ellen.
 % PŻ). Antidotum SungMa ją zdejmuje.	% TP). A Sung Ma ellenméreg eltávolítja.
+% Silny p. Potworom, +	% erős a szörnyek ellen, +
 % więcej życia.	% több életerő.
 %. Kontynuować?	%. Folytatod?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. A Fénylő kődarabokat rám is húzhatod.
@@ -114,6 +120,7 @@
 . Bez czekania między wyprawami.	. Várakozás nélkül az expedíciók között.
 . Broń zniknie za 15 dni (także założona).	. A fegyver 15 nap múlva eltűnik (felszerelve is).
 . Doświadczenie z tamtych	. Az onnan származó tapasztalat
+. Limit 	. Korlát: 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	. emelet mentése most nem sikerült - a következő teljesítéskor megkapod.
 . piętro ukończone w 	. emelet teljesítve: 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	. emelet ebben a szezonban az ItemShop raktárban vár.
@@ -155,6 +162,7 @@ Biblioteka Wiedzy: Pozostało 	Tudás könyvtára: Hátravan
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Tudás könyvtára: ezúttal nincs láda (zsákmányelosztás: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Tudás könyvtára: Az eltűnt szakaszcélok újra megjelennek (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Az Atlantisz jegy felhasználva. A mai expedíció 
+Bonus konia: +	Lóbónusz: +
 Bron 65 > 80: 2x 	Fegyver 65 > 80: 2x 
 Bron 80 > 87: 3x 	Fegyver 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Fegyver 87 > Kianit: 3x 
@@ -184,6 +192,8 @@ Hełm Dragona (obrona): 5x 	Dragon sisak (védelem): 5x
 Hełm Smoków (atak): 5x 	Sárkányok sisakja (támadás): 5x 
 ich: 	közülük: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Túl gyenge vagy. Gyere vissza, ha eléred ezt a szintet: 
+Juki: potrzeba 	Juki: szükséges: 
+Juki: potrzebny 	Juki: 
 Kamienie smoka: 	Sárkánykövek: 
 Kamień Duszy 	Lélekkő 
 Katakumby Diabła: Wyjdziesz z lochu za 	Ördög katakombái: kilépsz a kazamatából ennyi idő múlva: 
@@ -216,6 +226,7 @@ Mój wynik: 	Az eredményem:
 Nadciąga grupa żywiołu 	Közeledik egy elemi csoport: 
 Najpierw ukończ 	Előbb teljesítsd: 
 Najwyżej 	Legfeljebb 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: Nemere ládákat kapsz: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: A pecsét megtört. Hátravan: 
 Nemere: Pozostało 	Nemere: Hátravan 
 Nemere: Szel pokonany (	Nemere: Szel legyőzve (
@@ -240,6 +251,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Győzzet
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Győzzetek le 60 majmot, majd használjátok a Domb pecsétjét (
 Pokonane potwory: 	Legyőzött szörnyek: 
 Pokonane: 	Legyőzve: 
+Pokonani Łucznicy Setaou: 	Legyőzött Setaou íjászok: 
 Pokonani: 	Legyőzöttek: 
 Port Nowego Kontynentu jest dostępny od poziomu 	Az Új Kontinens kikötője ettől a szinttől érhető el: 
 Portowy Sklep Gaya - kupiono: 	Kikötői Gaya bolt - megvásárolva: 
@@ -254,6 +266,7 @@ Pozostało: 	Hátravan:
 Przy Strazniku zostaja: 	Az Őrnél maradnak: 
 Pył Wężowy: +1 minuta. Zostało 	Szerpent por: +1 perc. Hátravan 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	Az Illúzió-fennsík ettől a szinttől fogad harcosokat: 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador: Razador ládákat kapsz: 
 Razador: Pozostało 	Razador: Hátravan 
 Razador: Stela zgaszona. Pozostało: 	Razador: Az emlékkő kialudt. Hátravan: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Az eltűnt szakaszcélok újra megjelennek (
@@ -340,7 +353,9 @@ Wzgórze Wukonga: Pozostało: 	Wukong dombja: Hátravan:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Wukong dombja: ezúttal nincs láda (zsákmányelosztás: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Wukong dombja: Az eltűnt szakaszcélok újra megjelennek (
 x Materiały Rzemieślnicze 	x Kézműves alapanyag 
+x Materiały Rzemieślnicze.	x Kézműves anyag.
 x Medal Konny	x Ló medál
+x Medal Konny i 	x Ló medál és 
 Z tej zbroi zrobie: 	Ebből a páncélból ezt készítem: 
 Z łusek i rogów Balathora zrobię 	Balathor pikkelyeiből és szarvaiból elkészítem a következőt: 
 Za 	Ennyiért: 
@@ -367,6 +382,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Elpusztított metinek: 
 Zniszczone: 	Elpusztítva: 
 Złota Księga Konia: 	Arany ló könyv: 
+Łucznicy Setaou: 	Setaou íjászok: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Alasztór Halálos hidege lefagyasztja a földet (
 Świetnie! Oto twoja pasza: 	Remek! Itt a takarmányod: 
 Świątynia Węży: walka się zaczęła! Czas: 	Szerpent templom: a csata megkezdődött! Idő: 

@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (Πακέτο 25)
 %s (obecnie %s/%s):	%s (τώρα %s/%s):
 %s (poz. %d)	%s (επίπ. %d)
 %s - %s. LPM: tak / nie%s	%s - %s. Αρ.Κ.: ναι / όχι%s
+%s - bonusy działają dalej.	%s - τα μπόνους συνεχίζουν να ισχύουν.
 %s - odwołana.	%s - ανακλήθηκε.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - επίπεδο %d (κλικ: παράθυρο κατοικίδιου)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - επίπεδο %d, πρωταθλητής %d (κλικ: παράθυρο κατοικίδιου)
@@ -397,6 +398,7 @@ Aktywne Umiejętności	Ενεργές Ικανότητες
 Aktywne boty	Ενεργά bot
 Aktywne boty: %s	Ενεργά bot: %s
 Aktywne boty: -	Ενεργά bot: -
+Aktywny pet zapomina wszystkie umiejętności (miejsca zostają otwarte).	Το ενεργό κατοικίδιο ξεχνά όλες τις ικανότητές του (οι θέσεις παραμένουν ανοιχτές).
 Aktywowane tylko wtedy, gdy zostaniesz trafiony	Ενεργοποιείται μόνο όταν δεχτείς χτύπημα
 Aktywuje Smoczy Gniew	Ενεργοποιεί την Οργή του Δράκου
 Aktywuje na krótki czas „Bezszelestny chód”.	Ενεργοποιεί για σύντομο χρόνο τον «Αθόρυβο Βηματισμό».
@@ -416,6 +418,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	Ενεργοποιείται όταν 
 Alastor	Αλάστορας
 Albo inne	Ή άλλα
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	Ή εκκίνησε το παιχνίδι μέσω του MT2009-Patcher.exe - θα τα κατεβάσει μόνο του.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ή στον πίνακα: Επεξεργαστής βάσης δεδομένων -> Εφαρμογή -> Λήψη τρεχόντων αρχείων πελάτη (zip),
 Alchemia	Αλχημεία
 Alchemia antyczna	Αρχαία Αλχημεία
 Alchemia jest wyłączona na tym serwerze.	Η αλχημεία είναι απενεργοποιημένη σε αυτόν τον διακομιστή.
@@ -683,6 +686,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	Εισιτήριο για μία περιστροφή του Τροχού της Τύχης (F12). Θα το αγοράσεις στο ItemShop με Δρακονομίσματα.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	Αυτό το εισιτήριο επιτρέπει την είσοδο σε νέο επίπεδο στο Μπουντρούμι των Αραχνών, καθώς και στο Φρούριο του Κόκκινου Δράκου. Αρκεί να το δείξεις στον κατάλληλο φρουρό. Αυτό το αντικείμενο δεν είναι εμπορεύσιμο.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	Αυτό το εισιτήριο επιτρέπει την είσοδο σε νέο επίπεδο στο Μπουντρούμι των Αραχνών.
+Bilety: %d | Koszt obrotu: %d x %s	Εισιτήρια: %d   |   Κόστος περιστροφής: %d x %s
 Biolog	Βιολόγος
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	Ο Βιολόγος δίνει μόνιμα μπόνους και ένα διαγραμμένο βήμα δεν αναιρείται.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	Ο Βιολόγος δεν χρειάζεται χρόνο για να αναλύσει δείγμα κακής ποιότητας.
@@ -817,6 +821,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	Δεν υπ�
 Brak miejsca w EQ.	Δεν υπάρχει χώρος στον κατάλογο.
 Brak miejsca w ekwipunku.	Δεν υπάρχει χώρος στον κατάλογο.
 Brak misji. Zleć zbieranie poniżej.	Δεν υπάρχει αποστολή. Ανάθεσε συλλογή παρακάτω.
+Brak nagród.	Καμία ανταμοιβή.
 Brak odpowiedzi serwera	Καμία απάντηση από τον διακομιστή
 Brak odpowiedzi serwera - otworz karte ponownie.	Καμία απάντηση από τον διακομιστή - άνοιξε ξανά την καρτέλα.
 Brak odpowiedzi serwera, sprobuj ponownie.	Καμία απάντηση από τον διακομιστή, δοκίμασε ξανά.
@@ -949,6 +954,7 @@ Chegal, Goliat Cienia	Chegal, Γολιάθ της Σκιάς
 Chodząca Legenda	Περπατώντας Θρύλος
 Chrobry Moa (pieczęć)	Σφραγίδα Ατρόμητου Moa
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	Προστατεύει από το νερό, την πίεση και το σκοτάδι των βυθών. Επιτρέπει σε ένα άτομο την είσοδο στα Ερείπια της Ατλαντίδας (επίπεδο 75+). Αγοράζεται από τον Μάγο της Ατλαντίδας στην Κοιλάδα των Ορκ και μερικές φορές πέφτει από διοικητές και στρατηγούς του Σπηλαίου των Εξόριστων.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	Προστάτεψε το σώμα σου με σκοτεινή πανοπλία.|Ενισχύεται από: Ευφυΐα (++).
 Chryzantema: szansa na cios krytyczny +%d%%	Χρυσάνθεμο: πιθανότητα κρίσιμου χτυπήματος +%d%%
 Chung-Hee, Opiekun Hwang	Chung-Hee, Φύλακας του Hwang
 Chung-Zin	Chung-Zin
@@ -1024,6 +1030,9 @@ Czapka Jokera (m)	Καπέλο Τζόκερ (α)
 Czapka z Pomp. (czerw.)	Σκουφάκι με Φουντίτσα (κόκκινο)
 Czapka z Pomp.+ (biała)	Σκουφάκι με Φουντίτσα+ (λευκό)
 Czapka z Pomp.+ (czerw.)	Σκουφάκι με Φουντίτσα+ (κόκκινο)
+Czar Płatków Śniegu	Μαγεία Χιονονιφάδας
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Μαγεία Χιονονιφάδας;Μπορείς να αποκτήσεις Χιονόμπαλες και Κλαδιά Χιονάνθρωπου από νικημένα τέρατα.;Εμπειρία +30%, πιθανότητα πτώσης αντικειμένων +5%, δυνατός κατά τεράτων +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Μαγεία Χιονονιφάδας;Μπορείς να αποκτήσεις Χιονόμπαλες και Κλαδιά Χιονάνθρωπου από νικημένα τέρατα.;Εμπειρία +30%, πιθανότητα πτώσης αντικειμένων +5%, δυνατός κατά τεράτων +3%;Με Επίπεδο Πρωταθλητή: +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	Το ξόρκι αυτής της σφραγίδας καλεί το άλογό σου, μια μεγαλοπρεπή Τίγρη της Βεγγάλης (λευκή).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	Το ξόρκι αυτής της σφραγίδας καλεί το άλογό σου, μια μεγαλοπρεπή Τίγρη της Βεγγάλης (κόκκινη).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	Το ξόρκι αυτής της σφραγίδας καλεί το άλογό σου, μια μεγαλοπρεπή Τίγρη της Βεγγάλης (μπλε).
@@ -1049,6 +1058,7 @@ Czarownik Sch. Płn. W.	Μάγος Καταφυγίου Β. Ανέμου
 Czas blokady	Διάρκεια αποκλεισμού
 Czas działania: %.0f s	Διάρκεια: %.0f δ.
 Czas działania: %s s	Διάρκεια: %s δ.
+Czas gry	Χρόνος παιχνιδιού
 Czas gry (min):	Χρόνος παιχνιδιού (λεπτά):
 Czas minal.	Ο χρόνος τελείωσε.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	Ο χρόνος τελείωσε - τα bot εξοφλούν το υπόλοιπο.   Bot που καταθέτουν: %d
@@ -1199,6 +1209,8 @@ Daj mu przedmiot z torby.	Δώσε του ένα αντικείμενο από �
 Daj przedmiot	Δώσε αντικείμενο
 Daj przedmiot (vnum / ilosc):	Δώσε αντικείμενο (vnum / ποσότητα):
 Daj to Yu-Hwan'owi	Δώσε αυτό στον Yu-Hwan
+Daje aktywnemu petowi 5% doświadczenia potrzebnego na następny poziom.	Δίνει στο ενεργό κατοικίδιο 5% της εμπειρίας που χρειάζεται για το επόμενο επίπεδο.
+Daje aktywnemu petowi 800.000 punktów doświadczenia.	Δίνει στο ενεργό κατοικίδιο 800.000 πόντους εμπειρίας.
 Daje członkom gildii obok odporność na odrzucenie i powalenie.	Δίνει στα κοντινά μέλη της συντεχνίας αντοχή στην απώθηση και στην ανατροπή.
 Daje członkom gildii obok odporność na ogłuszenie, kajdany i zamrożenie.	Δίνει στα κοντινά μέλη της συντεχνίας αντοχή στη ζάλη, στις αλυσίδες και στο πάγωμα.
 Daje członkom gildii obok odporność na omdlenie i spowolnienie.	Δίνει στα κοντινά μέλη της συντεχνίας αντοχή στη λιποθυμία και στην επιβράδυνση.
@@ -1236,6 +1248,7 @@ Dni	Ημέρες
 Dni (tylko blokada tymczasowa):	Ημέρες (μόνο προσωρινός αποκλεισμός):
 Dni:	Ημέρες:
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	Έως 5 μπόνους ταυτόχρονα, καθένα με ελάχιστο όριο:
+Do EQ	Στο σάκο
 Do G1: Księga Umiejętności - %s (szaman).	Έως G1: Βιβλίο Ικανοτήτων - %s (σαμάνος).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	Έως M1: πόντοι δεξιοτήτων ή βιβλία (χωρίς εγγύηση).
 Do czego	Σε τι χρησιμεύει
@@ -1262,6 +1275,7 @@ Dodaj przedmioty do sklepu.	Πρόσθεσε αντικείμενα στο κα�
 Dodaj punkt Sung Ma	Πρόσθεσε πόντο Sung Ma
 Dodaj ulepszacz do wymiany.	Πρόσθεσε αναβαθμιστικό για ανταλλαγή.
 Dodaj znajomego	Προσθήκη φίλου
+Dodaje aktywnemu petowi 7 dni energii życiowej (najwyżej 84). Pet bez energii nie może zostać przywołany.	Προσθέτει στο ενεργό κατοικίδιο 7 ημέρες ενέργειας ζωής (το πολύ 84). Ένα κατοικίδιο χωρίς ενέργεια δεν μπορεί να κληθεί.
 Dodano ksiąg: %d.	Προστέθηκαν βιβλία: %d.
 Dodatkowa szansa na pomyślne wyłowienie ryby.	Επιπλέον πιθανότητα επιτυχούς ψαρέματος.
 Dodatkowe	Πρόσθετα
@@ -1339,8 +1353,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	Μπαίνε�
 Dośw.	Εμπ.
 Doświadczenie +%(v)s%% podczas jazdy	Εμπειρία +%(v)s%% κατά την ιππασία
 Doświadczenie +%d%%	Εμπειρία +%d%%
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Εμπειρία +30%, πιθανότητα πτώσης αντικειμένων +5%, δυνατός κατά τεράτων +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	Εμπειρία +50%, ισχυρός εναντίον Metin +3%
 Doświadczenie Czempiona : %.2f%%	Εμπειρία Πρωταθλητή : %.2f%%
 Doświadczenie Czempiona: %s / %s	Εμπειρία Πρωταθλητή: %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Μπορείς να δωρίσεις εμπειρία στη συντεχνία μόνο έως και το επίπεδο 119 (από το επίπεδο 120 όχι).
 Doświadczenie łącznie	Συνολική εμπειρία
 Doświadczenie: %d%%	Εμπειρία: %d%%
 Doświadczenie: %d%% (%d / %d)	Εμπειρία: %d%% (%d / %d)
@@ -1406,6 +1423,7 @@ Dwuklik: załóż	Διπλό κλικ: φόρεσε
 Dwuręczne	Δίχειρα
 Dwutlenek Tytanu	Διοξείδιο του Τιτανίου
 Dykta+	Κόντρα Πλακέ+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	Αυτή η κολοκύθα αναπληρώνει HP ή SP. Αν την αγγίξεις με Μαγικό ραβδί, μετατρέπεται σε Σεντούκι Halloween. Πέφτει από τέρατα την περίοδο του Halloween.
 Dyniowa Maska Zombie	Μάσκα Κολοκύθας Ζόμπι
 Dyniowa Maska Zombie+	Μάσκα Κολοκύθας Ζόμπι+
 Dystans: nie	Απόσταση: όχι
@@ -1433,6 +1451,7 @@ Dziki Sluga	Άγριος Υπηρέτης
 Dziki Sluga Zodiaku	Άγριος Υπηρέτης του Ζωδιακού
 Dziki Z. Piech. Zodiaku	Άγριος Πεζ. του Ζωδιακού
 Dziki Zolnierz Piechoty	Άγριος Στρατιώτης Πεζικού
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Με αυτό μπορείς να μεταμορφώσεις σε Χιονάνθρωπους τα κοντινά τέρατα στο εύρος επιπέδων σου (έως 8 τέρατα). Δεν μπορούν να μεταμορφωθούν τέρατα-αρχηγοί ή Λίθοι Metin, και στα μπουντρούμια το ραβδί δεν λειτουργεί. Ο χρόνος ηρεμίας είναι 30 λεπτά. Προσοχή! Ακόμη κι αν δεν υπάρχουν κοντά τέρατα που μπορούν να μεταμορφωθούν, το ραβδί καταναλώνεται με τη χρήση! Event Χιονονιφάδας.
 Dzięki tej miksturze w ciągu 3 godz. gry zbierzesz 150% więcej doświadczenia. Niezdatna do handlu.	Με αυτό το φίλτρο μέσα σε 3 ώρες παιχνιδιού θα συγκεντρώσεις 150% περισσότερη εμπειρία. Μη εμπορεύσιμο.
 Dzięki tej pieczęci możesz przywołać jednorożca.	Με αυτή τη σφραγίδα μπορείς να καλέσεις έναν μονόκερο.
 Dzięki tej pieczęci możesz przywołać marę senną.	Με αυτή τη σφραγίδα μπορείς να καλέσεις έναν εφιάλτη.
@@ -1486,7 +1505,10 @@ Dźwięk	Ήχος
 Dźwięk Honoru	Ήχος της Τιμής
 Dźwięki zabójstw (boss, metin, gracz)	Ήχοι θανάτωσης (αρχηγός, Metin, παίκτης)
 Earrings	Σκουλαρίκια
+Echa Mocy	Αντίλαλοι της Δύναμης
 Echo Grzmotu	Ηχώ της Βροντής
+Echo Siły	Αντίλαλος Δύναμης
+Echo Umiejętności	Αντίλαλος Ικανότητας
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	Επεξεργαστής βάσης δεδομένων -> Εφαρμογή -> Λήψη τρεχόντων αρχείων πελάτη (zip)
 Edytowanie sklepu	Επεξεργασία καταστήματος
 Edytuj	Επεξεργασία
@@ -1520,6 +1542,10 @@ Elegancka, gładka fryzura. Na stałe zmienia fryzurę Twojej postaci.	Κομψ�
 Elektryczna Wieża	Ηλεκτρικός Πύργος
 Elfie Łowy	Κυνήγι των Ξωτικών
 Eliksir Bogów	Ελιξίριο των Θεών
+Eliksir Mocy (L)	Ελιξήριο Δύναμης (L)
+Eliksir Mocy (M)	Ελιξήριο Δύναμης (M)
+Eliksir Mocy (S)	Ελιξήριο Δύναμης (S)
+Eliksir Mocy (XL)	Ελιξήριο Δύναμης (XL)
 Eliksir Mocy Płn. Wiatru	Ελιξίριο Δύναμης Βόρειου Ανέμου
 Eliksir Mocy Ziemi	Ελιξίριο Δύναμης Γης
 Eliksir Mrocznej Mocy	Ελιξίριο Σκοτεινής Δύναμης
@@ -1536,7 +1562,16 @@ Eliksir W. SungMa (INT)	Ελιξήριο Θέλησης SungMa (ΝΟΗ)
 Eliksir W. SungMa (ODP)	Ελιξήριο Θέλησης SungMa (ΑΝΤ)
 Eliksir W. SungMa (SIŁA)	Ελιξήριο Θέλησης SungMa (ΔΥΝ)
 Eliksir W. SungMa (WIT)	Ελιξήριο Θέλησης SungMa (ΖΩΤ)
+Eliksir Walki (L)	Ελιξήριο Μάχης (L)
+Eliksir Walki (M)	Ελιξήριο Μάχης (M)
+Eliksir Walki (S)	Ελιξήριο Μάχης (S)
+Eliksir Walki (XL)	Ελιξήριο Μάχης (XL)
+Eliksir Witalności (L)	Ελιξήριο Ζωτικότητας (L)
+Eliksir Witalności (M)	Ελιξήριο Ζωτικότητας (M)
+Eliksir Witalności (S)	Ελιξήριο Ζωτικότητας (S)
+Eliksir Witalności (XL)	Ελιξήριο Ζωτικότητας (XL)
 Eliksir jest pusty,|udaj się do Alchemika.	Το ελιξίριο είναι άδειο,|πήγαινε στον Αλχημιστή.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	Το ελιξήριο βελτιώνει την ποιότητα των αντικειμένων που προορίζονται για έρευνα, αυξάνοντας την πιθανότητα να γίνουν δεκτά. Το αντικείμενο μπορεί να ανταλλαχθεί.
 Elit. Ogn. Krol Zodiaku	Επίλεκτος Φλογ. Βασιλιάς του Ζωδιακού
 Elit. Ork Czar. Zodiaku	Επίλεκτος Ορκ Μάγος του Ζωδιακού
 Elit. Ork Gen. Zodiaku	Επίλεκτος Ορκ Στρατηγός του Ζωδιακού
@@ -1575,6 +1610,10 @@ Esencja Wody	Ουσία του Νερού
 Eskorta nie powiodła się.	Η συνοδεία απέτυχε.
 Eun-Jung Zodiaku	Eun-Jung του Ζωδιακού
 Event Boss Świata jest teraz wyłączony.	Η εκδήλωση Αρχηγού του Κόσμου είναι αυτή τη στιγμή απενεργοποιημένη.
+Event Płatków Śniegu	Event Χιονονιφάδας
+Event Płatków Śniegu dobiegł końca.	Το Event Χιονονιφάδας έχει ολοκληρωθεί.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Event Χιονονιφάδας: Αποκτάς τη Μαγεία Χιονονιφάδας
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Event Χιονονιφάδας: το παράθυρο του event θα έρθει με μια ενημέρωση του client. Τις ανταλλαγές τις κάνεις στον Άγιο Βασίλη στην πρωτεύουσα.
 Event doświadczenia: +%d%%	Εκδήλωση εμπειρίας: +%d%%
 Event dropu przedmiotów: +%d%%	Εκδήλωση λείας αντικειμένων: +%d%%
 Event dropu yang: +%d%%	Εκδήλωση λείας Yang: +%d%%
@@ -1584,6 +1623,8 @@ Event wyłączony	Εκδήλωση απενεργοποιημένη
 Eventy (bonus imperium)	Εκδηλώσεις (μπόνους βασιλείου)
 Eventy w dniu %s:	Εκδηλώσεις την %s:
 Eventy wylaczone	Εκδηλώσεις απενεργοποιημένες
+Ewolucja	Εξέλιξη
+Ewolucja: %s	Εξέλιξη: %s
 Ewoluować szatę za %s Yang i materiał?	Να εξελιχθεί η στολή για %s Yang και υλικό;
 Expimy razem	Φαρμάρουμε μαζί
 Expimy: polują wokół ciebie.	Φαρμάρουμε: κυνηγούν γύρω σου.
@@ -1642,6 +1683,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	Χτέν
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	Χτένισμα που μοιάζει με ουρά αλόγου. Αλλάζει μόνιμα το χτένισμα του χαρακτήρα σου.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Χτένισμα με μακριά αλογοουρά. Αλλάζει μόνιμα το χτένισμα του χαρακτήρα σου.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	Χτένισμα με αλογοουρά. Αλλάζει μόνιμα το χτένισμα του χαρακτήρα σου.
+Fryzura znowu widoczna.	Η κόμμωση είναι ξανά ορατή.
 Fryzury +	Χτενίσματα +
 Funkcja	Λειτουργία
 Funkcja będzie dostępna za: %s.	Η λειτουργία θα είναι διαθέσιμη σε: %s.
@@ -1658,6 +1700,7 @@ Gatunek: %s	Είδος: %s
 Gaya	Γκάια
 Gaya za ponowną próbę	Gaya για επαναληπτική προσπάθεια
 Gaya: %d (masz %d)	Gaya: %d (έχεις %d)
+Gałązka bałwana	Κλαδί Χιονάνθρωπου
 Gałąź wciąż bijąca życiem, tętniąca energią.	Κλαδί που ακόμη σφύζει από ζωή και ενέργεια.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	Όταν η Σφραγίδα εξασθενήσει στο 100%%, ο Balathor θα στρέψει πάνω σας το θανατηφόρο βλέμμα του. (Εξασθένηση Σφραγίδας: %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	Όταν τα χρησιμοποιείς, η Ταχύτητα Κίνησης του χαρακτήρα σου αυξάνεται κατά 30. Ο χρόνος μετράει ακόμη και όταν είσαι αποσυνδεδεμένος.
@@ -1785,6 +1828,7 @@ Gwiazda Nocy	Αστέρι της Νύχτας\r\n
 Gwiazda Północy (PB)	Αστέρι του Βορρά (ΑΦ)
 Gwiazda Północy (SZC)	Αστέρι του Βορρά (ΡΧ)
 Gwiezdny Skarb	Αστρικός Θησαυρός
+Góra Grzmotów	Βουνό των Βροντών
 Górnik	Ανθρακωρύχος
 Górski Behemot	Βουνίσιος Μπεχεμώθ
 Góry Gromu	Βουνά της Βροντής
@@ -1986,10 +2030,12 @@ Jadeit Słońca	Νεφρίτης του Ήλιου
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	Τα αυγά και οι σφραγίδες άλλων κατοικίδιων ανανεώνουν τη διάρκεια.
 Jajko wielkanocne	Πασχαλινό Αυγό
 Jajo Aamona	Αυγό του Aamon
+Jajo Czerwonego Smoczka	Αβγό Κόκκινου Δρακάκι
 Jajo Feniksa	Αυγό Φοίνικα
 Jajo Grubego Mini Kata	Αυγό του Χοντρού Μίνι Δήμιου
 Jajo Hydry	Αυγό Ύδρας
 Jajo Mini Azraela	Αυγό του Μίνι Azrael
+Jajo Smoczka	Αβγό Δρακάκι
 Jajo Smoka	Αυγό Δράκου
 Jajo Smoka Balathora wraca na swoje miejsce.	Το Αυγό Δράκου του Balathor επιστρέφει στη θέση του.
 Jajo Strażnika	Αυγό του Φύλακα
@@ -2056,6 +2102,7 @@ Jedyni w swoim rodzaju	Μοναδικοί στο είδος τους
 Jedzenie (max. 2)	Φαγητό (μέγ. 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Η ιστορία του έχει ξεχαστεί προ πολλού, αλλά το όνομά του παραμένει θρύλος. Όπλο για Νέους Ήρωες: εξαφανίζεται 15 ημέρες μετά την παραλαβή (ακόμη και αν είναι εξοπλισμένο). Δεν μπορεί να βελτιωθεί, να αλλάξουν ή να προστεθούν μπόνους, να τοποθετηθούν Λίθοι Ψυχής, να ανταλλαγεί, να πουληθεί ή να αποθηκευτεί στην αποθήκη.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	Είναι ένα γλειφιτζούρι με μυστηριώδη σύνθεση. Δίνει: +50% EXP, +20% ταχύτητα επίθεσης, +20% ταχύτητα μαγείας, +30% επίθεση, +10% μέγ. HP, +10% μέγ. SP.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	Ένα σεντούκι χαραγμένο με το απόκοσμο πρόσωπο μιας κολοκύθας. Άνοιξέ το για να ανακαλύψεις το πολύτιμο περιεχόμενό του - με λίγη τύχη θα βρεις μέσα μια Κάρτα μάσκας-κολοκύθας.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	Είναι ένας τρόπος να υποστηρίζεις τακτικά το πρότζεκτ, αλλά και το καλύτερο πακέτο για τον παίκτη,[ENTER]με την καλύτερη τιμή σε σχέση με την αξία που λαμβάνεις μετά την ένταξή σου στους παίκτες premium.
 Jestem pewny, że nie mogę podejść bliżej.	Είμαι σίγουρος ότι δεν μπορώ να πλησιάσω περισσότερο.
 Jesteś połączony z kanałem specjalnym.	Είσαι συνδεδεμένος στο ειδικό κανάλι.
@@ -2077,6 +2124,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	Αν πεθάνεις εσύ ή ο Goblin των Θησαυρών, η αποστολή αποτυγχάνει.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	Αν παρουσιαστεί πρόβλημα με τα γραφικά, επίλεξε 'Επιλογές Συστήματος' ή 'CONFIG.exe'
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	Αν η κρυμμένη [5] συνορεύει με ανοιχτή κάρτα,
+Ji Jin	Ji Jin
 Jin Bing (lód)	Jin Bing (πάγος)
 Jin Bing (mrok)	Jin Bing (σκότος)
 Jin-Hee Zodiaku	Jin-Hee του Ζωδιακού
@@ -2123,7 +2171,10 @@ Kamień Duszy Antymagii	Πέτρα Ψυχής Αντιμαγείας
 Kamień Księżycowy	Φεγγαρόπετρα
 Kamień Maat (PB)	Πέτρα Maat (ΑΦ)
 Kamień Maat (SZC)	Πέτρα Maat (ΡΧ)
+Kamień Metin	Λίθος Metin
 Kamień Metin z Yohara	Λίθος Metin του Yohara
+Kamień Metin: Nie otrzymano	Λίθος Metin: Δεν αποκτήθηκε
+Kamień Metin: Otrzymano	Λίθος Metin: Αποκτήθηκε
 Kamień Mocy Demonów	Πέτρα Δύναμης των Δαιμόνων
 Kamień Mocy Żywiołów	Πέτρα Δύναμης των Στοιχείων
 Kamień Ochrony Żywiołów	Πέτρα Προστασίας των Στοιχείων
@@ -2169,6 +2220,8 @@ Karmazynowa Rosa	Βυσσινί Δροσιά
 Karmazynowa Woda	Βυσσινί Νερό
 Karmazynowy Sok	Βυσσινί Χυμός
 Karta Matrix	Κάρτα Matrix
+Karta Nowego Początku	Κάρτα Νέας Αρχής
+Karta Nowego Układu	Κάρτα Νέας Διάταξης
 Karta Przetasowania	Κάρτα Ανακατέματος
 Karta Resetu	Κάρτα Επαναφοράς
 Karta Wędkarska	Άδεια Ψαρέματος
@@ -2189,6 +2242,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	Κένταυρος
 Kerberos	Κέρβερος
 Kiedy	Πότε
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Όσο ο αρχηγός της ομάδας είναι εξοπλισμένος με αυτό το βιβλίο, η ομάδα κερδίζει 100% περισσότερους πόντους εμπειρίας. (Δεν μεταβιβάζεται!)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Κάποτε αυτό το καφέ δεμένο χτένισμα ήταν το παραδοσιακό χτένισμα των πολεμιστών. Αλλάζει μόνιμα το χτένισμα του χαρακτήρα σου.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Κάποτε αυτό το κόκκινο δεμένο χτένισμα ήταν το παραδοσιακό χτένισμα των πολεμιστών. Αλλάζει μόνιμα το χτένισμα του χαρακτήρα σου.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Κάποτε αυτό το μοβ δεμένο χτένισμα ήταν το παραδοσιακό χτένισμα των πολεμιστών. Αλλάζει μόνιμα το χτένισμα του χαρακτήρα σου.
@@ -2219,15 +2273,27 @@ Kliknij na "Rzuć", by ustalić, kto zacznie.	Κάνε κλικ στο "Ρίξε
 Kliknij ołówek, aby ustawić opis.	Κάνε κλικ στο μολύβι για να ορίσεις περιγραφή.
 Kliknij prawym przyciskiem, aby dodać pień do gry Yutnori. 28 pni łączy się w planszę do Yutnori. Działa tylko w czasie eventu.	Δεξί κλικ για να προσθέσεις έναν κορμό στο παιχνίδι Yutnori. 28 κορμοί συνενώνονται σε ταμπλό Yutnori. Λειτουργεί μόνο κατά τη διάρκεια του event.
 Kliknij prawym przyciskiem, aby dodać planszę do gry Yutnori (okno wydarzeń lub Stół do Yutnori). Jedna gra kosztuje planszę i 30 000 Yang.	Δεξί κλικ για να προσθέσεις ένα ταμπλό στο παιχνίδι Yutnori (παράθυρο γεγονότων ή Τραπέζι Yutnori). Ένα παιχνίδι κοστίζει ένα ταμπλό και 30 000 Yang.
+Kliknij prawym przyciskiem, aby przyjąć peta z transportera (najwyżej 3 pety na postać). Nie sprzedawaj go w sklepie NPC - pet by przepadł.	Κάνε δεξί κλικ για να βγάλεις το κατοικίδιο από τον μεταφορέα (το πολύ 3 κατοικίδια ανά χαρακτήρα). Μην τον πουλήσεις σε κατάστημα NPC - το κατοικίδιο θα χαθεί.
+Kliknij prawym przyciskiem, aby wykluć peta (Czerwony Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Κόκκινο Δρακάκι, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Małpka, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Μαϊμουδάκι, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Mały Baashido, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Μικρός Baashido, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Nemere, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Μικρός Nemere, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Mini Razador, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Μικρός Ραζαδόρ, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Nessie, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Nessie, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Pajączek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Αραχνούλα, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Pisklę Exedyara, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Νεοσσός του Exedyar, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
+Kliknij prawym przyciskiem, aby wykluć peta (Smoczek, 100.000 yang). Pet przywołany obok peta z ItemShopu zdobywa doświadczenie razem z tobą, ewoluuje i daje ci bonusy. Okno peta: /newpet albo przycisk na pasku.	Κάνε δεξί κλικ για να εκκολάψεις κατοικίδιο (Δρακάκι, 100.000 yang). Ένα κατοικίδιο που καλείται δίπλα στο κατοικίδιο του ItemShop κερδίζει εμπειρία μαζί σου, εξελίσσεται και σου δίνει μπόνους. Παράθυρο κατοικιδίου: /newpet ή το κουμπί στη γραμμή.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Gwiezdny Skarb.	Κάνε κλικ εδώ για να παραλάβεις τον Αστρικό Θησαυρό σου ως ανταμοιβή.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	Κάνε κλικ εδώ για να παραλάβεις τον Θησαυρό Aureolin σου ως ανταμοιβή.
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	Κάνε κλικ εδώ για να παραλάβεις τον Θησαυρό Aventurin σου ως ανταμοιβή.
 Kliknij umiejętność powyżej.	Κάνε κλικ σε μια ικανότητα παραπάνω.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	Κάνε κλικ σε μια γραμμή για να μεταβείς στο αντικείμενο. Πιθανότητα: συνταγής, βελτίωσης, σεντουκιού.
+Kliknij środek koła, aby zakręcić.	Κάνε κλικ στο κέντρο του τροχού για να γυρίσεις.
 Kliknij, aby go wyjąć.	Κάνε κλικ για να το βγάλεις.
 Kliknij, aby pokazać.	Κάνε κλικ για εμφάνιση.
 Kliknij, aby ukryć.	Κάνε κλικ για απόκρυψη.
 Kliknij, aby wybrać ten przepis.	Κάνε κλικ για να επιλέξεις αυτή τη συνταγή.
+Kliknij, aby włączyć lub wyłączyć.	Κάντε κλικ για ενεργοποίηση ή απενεργοποίηση.
 Kliknij, aby zapomnieć (Pet Revertus)	Κάνε κλικ για να ξεχάσεις (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	Κάνε κλικ για να δεις τον υπόλοιπο χρόνο ανανέωσης.
 Kliknij: następny pet (%d/%d)	Κάνε κλικ: επόμενο κατοικίδιο (%d/%d)
@@ -2238,6 +2304,7 @@ Klipsy Jadeitu Słońca	Κλιπ Νεφρίτη του Ήλιου
 Klucz Atlantydy	Κλειδί της Ατλαντίδας
 Klucz Lod. Kwiatu (PB)	Κλειδί Παγωμ. Λουλ. (ΑΦ)
 Klucz Lod. Kwiatu (SZC)	Κλειδί Παγωμ. Λουλ. (ΡΧ)
+Klucz Miejsca Umiejętności	Κλειδί Θέσης Ικανότητας
 Klucz Mrozu	Κλειδί του Παγετού
 Klucz Nimfy Wodnej	Κλειδί της Νύμφης των Υδάτων
 Klucz Wężowy	Φιδίσιο Κλειδί
@@ -2271,6 +2338,7 @@ Kolor umiejętności %s został zapisany.	Το χρώμα της ικανότη�
 Kolor ustawisz od poziomu P tej umiejętności.	Το χρώμα θα το ορίσεις από το επίπεδο P αυτής της ικανότητας.
 Kolorowe jajko wielkanocne	Χρωματιστό πασχαλινό αυγό
 Kolory	Χρώματα
+Koloseum	Κολοσσαίο
 Kolumna Węży	Κολώνα των Φιδιών
 Kolumna z Muszli	Κολώνα από Όστρακα
 Komandor z Yohara	Διοικητής του Yohara
@@ -2394,6 +2462,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	Φορεσιά από το σετ Arezzo (Σετ Βίκινγκ). Ισχύει 30 ημέρες από τη στιγμή που θα τη φορέσεις.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	Φορεσιά από το σετ Arezzo (Επίχρυσο Σετ). Ισχύει 30 ημέρες από τη στιγμή που θα τη φορέσεις.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	Φορεσιά από τη συλλογή Arezzo (Σετ Χρυσού Δράκου). Ισχύει 30 ημέρες από τον εξοπλισμό.
+Kostium znowu widoczny.	Η φορεσιά είναι ξανά ορατή.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	Κοστούμι, χτένισμα, εμφάνιση όπλου, ίππος και ζώνη του συντρόφου.
 Kostium: %s, dopóki brakuje bonusów, potem %s	Κοστούμι: %s όσο λείπουν μπόνους, μετά %s
 Kostiumy Buffi nie dają bonusów.	Τα κοστούμια Buffi δεν δίνουν μπόνους.
@@ -2548,11 +2617,14 @@ Koszyk napełniony jajkami wielkanocnymi.	Καλάθι γεμάτο πασχαλ
 Kowadło	Άκμονας
 Kowadło Płn. Wiatru	Άκμονας του Βόρειου Ανέμου
 Kowal Świątyni Węży	Σιδεράς του Ναού των Φιδιών
+Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał (obrażenia jak ze Srebrnej Strzały). Działa 14 dni od zakupu.	Μια φαρέτρα γεμάτη βέλη που δεν τελειώνουν ποτέ. Φόρεσέ την στη θέση των βελών: το τόξο του νίντζα εκτοξεύει χωρίς να καταναλώνει βέλη (ζημιά όπως με το Ασημένιο Βέλος). Διαρκεί 14 ημέρες από την αγορά.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 1 dzień od zakupu.	Φαρέτρα γεμάτη βέλη που δεν τελειώνουν ποτέ. Εξόπλισέ την στη θέση των βελών: το τόξο των Νίντζα βάλλει χωρίς να καταναλώνει βέλη και η ζημιά δεν μειώνεται με την απόσταση. Ισχύει 1 ημέρα από την αγορά.
 Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce strzał: łuk ninja strzela bez zużywania strzał, a obrażenia nie maleją wraz z odległością. Działa 14 dni od zakupu.	Φαρέτρα γεμάτη βέλη που δεν τελειώνουν ποτέ. Φόρεσέ την στη θέση των βελών: το τόξο του ninja πυροβολεί χωρίς να καταναλώνει βέλη και η ζημιά δεν μειώνεται με την απόσταση. Ισχύει 14 ημέρες από την αγορά.
 Koło Cor Daemonis	Τροχός του Cor Daemonis
 Koło Dyniowych Płomieni	Τροχός των Φλεγόμενων Κολοκυθιών
 Koło Fortuny	Τροχός της Τύχης
+Koło Fortuny jest teraz wyłączone.	Ο Τροχός της Τύχης είναι προς το παρόν απενεργοποιημένος.
+Koło Fortuny: otrzymujesz %s.	Τροχός της Τύχης: λαμβάνεις %s.
 Koło Księżycowego Ognia	Τροχός της Φωτιάς της Σελήνης
 Koło Księżycowego Wilka	Τροχός του Λύκου της Σελήνης
 Koło Losu	Τροχός της Τύχης
@@ -2637,6 +2709,7 @@ Księga Dzielnego Zwierza	Βιβλίο του Γενναίου Ζώου
 Księga Dzikiego Zwierza	Βιβλίο του Άγριου Ζώου
 Księga Erudyty	Βιβλίο του Λόγιου
 Księga Lekkie jak Piórko	Βιβλίο Ελαφρύ σαν Πούπουλο
+Księga Lidera+	Βιβλίο του Αρχηγού+
 Księga Misji (W.Płn.W.)	Βιβλίο Αποστολών (Φαράγγι Β. Ανέμου)
 Księga Młodego Zwierza	Βιβλίο του Νεαρού Ζώου
 Księga Nieśmiertelności	Βιβλίο Αθανασίας
@@ -2671,6 +2744,27 @@ Księga ta uczy cię umiejętności wzmacniającej Uderzenie Palcem.	Αυτό τ
 Księga ta uczy cię umiejętności wzmacniającej Wir Miecza.	Αυτό το βιβλίο σου διδάσκει μια δεξιότητα που ενισχύει τη Δίνη Ξίφους.
 Księga ta uczy cię umiejętności wzmacniającej Zasadzkę.	Αυτό το βιβλίο σου διδάσκει μια δεξιότητα που ενισχύει την Ενέδρα.
 Księga ta umożliwia ci wybór jednej z ośmiu ripost i naukę jej 1. poziomu. Można znać tylko jedną ripostę - wybieraj mądrze! Wymaga 5. poziomu i wybranej drogi umiejętności.	Αυτό το βιβλίο σου επιτρέπει να επιλέξεις μία από τις οκτώ αντεπιθέσεις και να μάθεις το επίπεδο 1 της. Μπορείς να γνωρίζεις μόνο μία αντεπίθεση - επίλεξε σοφά! Απαιτεί επίπεδο 5 και επιλεγμένο δρόμο δεξιοτήτων.
+Księga umiejętności peta: blok do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: μπλοκάρισμα έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: inteligencja do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: ευφυΐα έως 10. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: obrażenia umiejętności do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: ζημιά ικανοτήτων έως 5%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: obrona przed umiejętnościami do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: άμυνα απέναντι σε ικανότητες έως 5%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: obrona przed średnimi obrażeniami do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: άμυνα απέναντι σε μέση ζημιά έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: odporność na krytyczne do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: αντίσταση σε κρίσιμα χτυπήματα έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: odporność na lód, ziemię i ciemność do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: αντίσταση σε πάγο, γη και σκοτάδι έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: odporność na przeszywające do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: αντίσταση σε διαπερατικά χτυπήματα έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: odporność na półludzi do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: αντίσταση σε ημιανθρώπους έως 5%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: odporność na truciznę do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: αντίσταση σε δηλητήριο έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: podwójne doświadczenie i przedmioty do 10%, yang do 20%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: διπλή εμπειρία και αντικείμενα έως 10%, yang έως 20%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: silny przeciwko bossom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: δυνατό ενάντια σε αρχηγούς έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: silny przeciwko kamieniom Metin do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: δυνατό ενάντια σε πέτρες Metin έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: silny przeciwko nieumarłym i diabłom do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: δυνατό ενάντια σε απέθαντους και διαβόλους έως 15%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: silny przeciwko potworom do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: δυνατό ενάντια σε τέρατα έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: silny przeciwko półludziom do 5%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: δυνατό ενάντια σε ημιανθρώπους έως 5%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: siła do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: δύναμη έως 10. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: szybkość czarowania do 15%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: ταχύτητα ξορκιών έως 15%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: witalność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: ζωτικότητα έως 10. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: zręczność do 10. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: επιδεξιότητα έως 10. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
+Księga umiejętności peta: średnie obrażenia do 10%. Pierwsza księga uczy umiejętności (poziom 1), każda następna podnosi jej poziom (najwyżej 20). Nowe miejsca na umiejętności otwiera ewolucja peta.	Βιβλίο ικανότητας κατοικιδίου: μέση ζημιά έως 10%. Το πρώτο βιβλίο διδάσκει την ικανότητα (επίπεδο 1), κάθε επόμενο ανεβάζει το επίπεδό της (το πολύ 20). Νέες θέσεις ικανοτήτων ανοίγει η εξέλιξη του κατοικιδίου.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Błogosławieństwo" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Βιβλίο που αποσύρθηκε - δεν μπορεί πλέον να αποκτηθεί. Διδάσκει στη Buffi τη δεξιότητα «Ευλογία» από τον βαθμό M1 έως G1. Τώρα για το G1 χρησιμεύουν τα κανονικά Βιβλία Δεξιοτήτων Σαμάνου, που σύρονται στο παράθυρο της Buffi (πλήκτρο P) πάνω στη δεξιότητά της.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Pomoc Smoka" od stopnia M1 do G1. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Βιβλίο που αποσύρθηκε - δεν μπορεί πλέον να αποκτηθεί. Διδάσκει στη Buffi τη δεξιότητα «Βοήθεια του Δράκου» από τον βαθμό M1 έως G1. Τώρα για το G1 χρησιμεύουν τα κανονικά Βιβλία Δεξιοτήτων Σαμάνου, που σύρονται στο παράθυρο της Buffi (πλήκτρο P) πάνω στη δεξιότητά της.
 Księga wycofana - nie można jej już zdobyć. Uczy umiejętności Buffi "Szybkość" od stopnia M1 do G1. Działa, gdy Buffi ma imię. Teraz do G1 służą zwykłe Księgi Umiejętności szamana przeciągnięte w oknie Buffi (klawisz P) na jej umiejętność.	Βιβλίο που αποσύρθηκε - δεν μπορεί πλέον να αποκτηθεί. Διδάσκει στη Buffi τη δεξιότητα «Ταχύτητα» από τον βαθμό M1 έως G1. Λειτουργεί όταν η Buffi έχει όνομα. Τώρα για το G1 χρησιμεύουν τα κανονικά Βιβλία Δεξιοτήτων Σαμάνου, που σύρονται στο παράθυρο της Buffi (πλήκτρο P) πάνω στη δεξιότητά της.
@@ -2916,6 +3010,7 @@ Mapy	Χάρτες
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	Χάρτες από αρχεία εμφάνισης και μπουντρούμια (αποστολές) από τους αρχηγούς τους.
 Marmur Błogosławieństwa	Μάρμαρο της Ευλογίας
 Marmur Poli:	Μάρμαρο Μετ.:
+Marmur Rybaka	Μάρμαρο του Ψαρά
 Marmur Rybaka jest aktywny	Το Μάρμαρο του Ψαρά είναι ενεργό
 Marmur Zielarza	Μάρμαρο του Βοτανολόγου
 Marmur dodany do EQ.	Το μάρμαρο προστέθηκε στον κατάλογο.
@@ -2932,6 +3027,14 @@ Maska Dziadka Mroza	Μάσκα Άη Βασίλη
 Maska Dziadka Mroza+	Μάσκα Άη Βασίλη+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	Η Μάσκα του Εσωτερικού είναι ένα μυστικιστικό αντικείμενο που για αιώνες φορούσαν οι μύστες των μυστικών τεχνών που συνδέονται με τη λατρεία του Θεού Τίγρη Sabah. Τα ζωγραφισμένα στο χέρι σχέδια, εμπνευσμένα από τα πνευματικά οράματα των εσωτεριστών, συμβολίζουν τη σύνδεση με τον κόσμο των πνευμάτων και την κατανόηση των μυστικιστικών δυνάμεων.
 Maska Sabaha	Μάσκα του Sabah
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για Σαμάνο. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για Σαμάνα. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για Πολεμίστρια. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για Πολεμιστή. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για γυναίκα Νίντζα. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για γυναίκα Sura. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για άνδρα Νίντζα. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Μάσκα για άνδρα Sura. Διαρκεί 7 ημέρες, η ιδιότητα επιλέγεται τυχαία. Αντικαθιστά την τρέχουσα κόμμωση.
 Masywna Lodowa Ściana	Μαζικό Τείχος του Πάγου
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	Έχεις %d Δουβλόνια. Ξόδεψέ τα πριν μπεις ξανά.
 Masz już cele misji.	Έχεις ήδη στόχους αποστολής.
@@ -2950,6 +3053,7 @@ Masz za mało Yang na to uszlachetnianie.	Δεν έχεις αρκετά Yang γ
 Masz za mało Yang na tę rozbudowę.	Δεν έχεις αρκετά Yang για αυτή την επέκταση.
 Masz za mało Yang.	Δεν έχεις αρκετά Yang.
 Masz za mało latorośli tego kwiatu.	Δεν έχεις αρκετούς βλαστούς αυτού του λουλουδιού.
+Masz za mało śnieżek lub gałązek bałwana.	Δεν έχεις αρκετές Χιονόμπαλες ή Κλαδιά Χιονάνθρωπου.
 Masz za niski poziom na tę rozbudowę.	Το επίπεδό σου είναι πολύ χαμηλό για αυτή την επέκταση.
 Masz: %d / %d	Έχεις: %d / %d
 Maszt	Κατάρτι
@@ -3032,13 +3136,17 @@ Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu
 Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu u Seon-Hae - do przedmiotów na 75. poziom. Jeden odłamek daje 2% szansy, najwyżej 10 naraz (20%).	Υλικό που επιτρέπει με ορισμένη πιθανότητα την προσθήκη 6ου ή 7ου μπόνους στον Seon-Hae - σε αντικείμενα επιπέδου 75. Ένα θραύσμα δίνει 2% πιθανότητα, το πολύ 10 μαζί (20%).
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 0-29.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 0-29.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 105-119.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 105-119.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 106-119. Αντικείμενα επιπέδου 105: Κίτρινο Αστραφτερό Θραύσμα.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 120 i wyżej.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 120 και άνω.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 30-39.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 30-39.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 31-39. Αντικείμενα επιπέδου 30: Γκρι Αστραφτερό Θραύσμα.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 40-49.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 40-49.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 50-59.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 50-59.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 60-74.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 60-74.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 75-89.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 75-89.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 76-89. Αντικείμενα επιπέδου 75 (π.χ. Σπαθί της Μνησικακίας): Πράσινο Αστραφτερό Θραύσμα.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 90-104.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 90-104. Όπλα, πανοπλίες και κράνη επιπέδου 96: Κίτρινο Αστραφτερό Θραύσμα.
 Materiały	Υλικά
 Materiały Rzemieślnicze	Υλικά Χειροτεχνίας
 Materiały ulepszeń	Υλικά βελτίωσης
@@ -3317,6 +3425,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	Μπορεί να πιάσει κ
 Może schwytać karty: [K]	Μπορεί να αιχμαλωτίσει κάρτες: [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Μπορεί να προσγειώσει κάποιους ονειροπόλους. Όπλο για Νέους Ήρωες: εξαφανίζεται 15 ημέρες μετά την παραλαβή (ακόμη και αν είναι εξοπλισμένο). Δεν μπορεί να βελτιωθεί, να αλλάξουν ή να προστεθούν μπόνους, να τοποθετηθούν Λίθοι Ψυχής, να ανταλλαγεί, να πουληθεί ή να αποθηκευτεί στην αποθήκη.
 Możesz mieć najwyżej %d własnych kategorii.	Μπορείς να έχεις το πολύ %d δικές σου κατηγορίες.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Μπορείς να αποκτήσεις Κλαδιά Χιονάνθρωπου νικώντας τέρατα, όσο είναι ενεργή η Μαγεία Χιονονιφάδας.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Μπορείς να αποκτήσεις Χιονόμπαλες νικώντας τέρατα, όσο είναι ενεργή η Μαγεία Χιονονιφάδας.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	Μπορείς να μεταφέρεις παραμέτρους από κοσμήματα (βραχιόλια, περιδέραια, σκουλαρίκια) και ασπίδα στο ρούχο αύρας με ορισμένο βαθμό απορρόφησης - στον Theowahdan. Ανώτατο επίπεδο: 250 (25% απορρόφηση). Μπορεί να ανταλλαχθεί.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	Μπορείς να μεταφέρεις παραμέτρους από κοσμήματα (βραχιόλια, περιδέραια, σκουλαρίκια) και ασπίδα στο ρούχο αύρας με ορισμένο βαθμό απορρόφησης - στον Theowahdan. Με ρούνους αύρας μπορείς να αναβαθμίσεις το ρούχο αύρας. Μπορεί να αναβαθμιστεί έως το επίπεδο 49 και να αναπτυχθεί από το επίπεδο 49.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	Μπορείς να μεταφέρεις παραμέτρους από κοσμήματα (βραχιόλια, περιδέραια, σκουλαρίκια) και ασπίδα στο ρούχο αύρας με ορισμένο βαθμό απορρόφησης - στον Theowahdan. Με ρούνους αύρας μπορείς να αναβαθμίσεις το ρούχο αύρας. Από το επίπεδο 99 μπορεί να αναπτυχθεί.
@@ -3342,6 +3452,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	Μπορεί να με�
 Można przywołać Enasira.	Μπορεί να κληθεί ο Enasir.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Ακούγονται απειλητικά λόγια καθώς τεντώνεις τη χορδή και αφήνεις το βέλος. Όπλο για Νέους Ήρωες: εξαφανίζεται 15 ημέρες μετά την παραλαβή (ακόμη και αν είναι εξοπλισμένο). Δεν μπορεί να βελτιωθεί, να αλλάξουν ή να προστεθούν μπόνους, να τοποθετηθούν Λίθοι Ψυχής, να ανταλλαγεί, να πουληθεί ή να αποθηκευτεί στην αποθήκη.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	Μπορεί να χρησιμοποιηθεί μόνο στον Κολασμένο Πύργο του Sung Mahi.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Μπορεί να ανταλλαχθεί με 15 Μαγικά Ραβδιά Χιονονιφάδας.
 Można znać tylko jedną ripostę.	Μπορείς να γνωρίζεις μόνο μία αντεπίθεση.
 Mroczna Paproć	Σκοτεινή Φτέρη
 Mroczna Wieża	Σκοτεινός Πύργος
@@ -3432,7 +3543,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	Να αντικατασταθεί η θέση %d (%s) με την τρέχουσα τοποθεσία;
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	Πλεόνασμα %d (λιποθυμία και επιβράδυνση +1 ποσοστιαία μονάδα ανά 100)
 Nadwyżka %d (prędkość ruchu +1 co 100)	Πλεόνασμα %d (ταχύτητα κίνησης +1 ανά 100)
+Nagroda jest w ekwipunku.	Η ανταμοιβή είναι στις αποσκευές σου.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	Μια ανταμοιβή λίστας κατάταξης για ήρωες που έφτασαν στην 1η θέση σε ένα επίπεδο του Πύργου Κόλασης Sung Mahi.
+Nagroda specjalna	Ειδική ανταμοιβή
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	Ανταμοιβή για παιχνίδι Πιάσε τον Βασιλιά με σκορ 550 πόντων ή περισσότερων και για θέση στην πρώτη δεκάδα της κατάταξης. Δεξί κλικ για να ανοίξεις.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Ανταμοιβή για παιχνίδι Πιάσε τον Βασιλιά με σκορ από 400 έως 549 πόντους. Δεξί κλικ για να ανοίξεις.
 Nagroda za grę w Okey zakończoną z wynikiem 300-399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Ανταμοιβή για παιχνίδι Okey που ολοκληρώθηκε με σκορ 300-399 πόντων. Δεξί κλικ για να ανοίξεις.
@@ -3444,6 +3557,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	Ανταμοιβή για τη νίκη επί του Βασιλιά των Σκορπιών στα Ερείπια του Σκορπιού. Δεξί κλικ για να ανοίξεις.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	Ανταμοιβή για τη νίκη επί της Βασίλισσας της Ζούγκλας στην Αρχαία Ζούγκλα. Δεξί κλικ για να ανοίξεις.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	Ανταμοιβή για τη νίκη επί του WuKong στον Λόφο του Wukong. Δεξί κλικ για να ανοίξεις.
+Nagrody (losowań: %d)	Ανταμοιβές (κληρώσεις: %d)
 Nagrody do odebrania: %d	Ανταμοιβές προς παραλαβή: %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	Τις ανταμοιβές μπορείς να τις επαναφέρεις μόνο αφού παραλάβεις τουλάχιστον μία.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	Δεν δίνονται ανταμοιβές. Νέες αποστολές θα εμφανιστούν με το επόμενο επίπεδο.
@@ -3455,6 +3569,7 @@ Najbliższy	Πλησιέστερος
 Najczęściej zabijani	Συχνότερα θανατωμένα
 Najdłuższa sesja	Μακρύτερη συνεδρία
 Najedź myszką na przedmiot, aby zobaczyć opis.	Πέρασε το ποντίκι πάνω από ένα αντικείμενο για να δεις την περιγραφή.
+Najemnicy	Μισθοφόροι
 Najlepsza sesja (yang)	Καλύτερη συνεδρία (yang)
 Najlepszy czas: %s	Καλύτερος χρόνος: %s
 Najpierw dezaktywuj Relikt Duszy.	Απενεργοποίησε πρώτα το Λείψανο Ψυχής.
@@ -3722,10 +3837,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	Δεν είναι δυνατ
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	Δεν μπορείς να ενεργοποιήσεις τη Λειτουργία Συντεχνίας όταν δεν ανήκεις σε καμία Συντεχνία.
 Nie możesz dodać tego przedmiotu.	Δεν μπορείς να προσθέσεις αυτό το αντικείμενο.
 Nie możesz dodać więcej przedmiotów.	Δεν μπορείς να προσθέσεις άλλα αντικείμενα.
+Nie możesz już tego wymienić.	Δεν μπορείς πια να το ανταλλάξεις αυτό.
+Nie możesz już tego zrobić, ponieważ event skończył się.	Δεν μπορείς να το κάνεις πια αυτό, επειδή το event έληξε.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	Δεν μπορείς να έχεις περισσότερα Δουβλόνια. Ξόδεψε μερικά για να δεις τις ανταμοιβές.
 Nie możesz nakarmić zwierzaka nim samym.	Δεν μπορείς να ταΐσεις το κατοικίδιο με τον εαυτό του.
 Nie możesz porządkować ekwipunku po śmierci.	Δεν μπορείς να ταξινομείς τον κατάλογο μετά τον θάνατο.
 Nie możesz porządkować magazynu po śmierci.	Δεν μπορείς να ταξινομείς την αποθήκη όταν είσαι νεκρός.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Δεν μπορείς να έχεις περισσότερα Κλαδιά Χιονάνθρωπου.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	Δεν μπορείς να έχεις περισσότερες Χιονόμπαλες.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	Δεν μπορείς να τοποθετήσεις αντικείμενο σε αυτή τη θέση του καταστήματος.
 Nie możesz położyć przedmiotu na innym przedmiocie.	Δεν μπορείς να βάλεις αντικείμενο πάνω σε άλλο αντικείμενο.
 Nie możesz się teleportować do NPC wrogiego królestwa.	Δεν μπορείς να τηλεμεταφερθείς σε NPC εχθρικού βασιλείου.
@@ -3754,6 +3873,7 @@ Nie można teraz kupić.	Δεν είναι δυνατή η αγορά αυτή �
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	Δεν μπορείς να ταξινομήσεις τον κατάλογο τώρα - κλείσε τη συναλλαγή, το κατάστημα ή άλλο παράθυρο.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	Η αποθήκη δεν μπορεί να ταξινομηθεί αυτή τη στιγμή - κλείσε τη συναλλαγή, το κατάστημα ή άλλο παράθυρο.
 Nie należysz do żadnej gildii.	Δεν ανήκεις σε καμία συντεχνία.
+Nie otrzymano	Δεν αποκτήθηκε
 Nie otrzymujesz doświadczenia.	Δεν λαμβάνεις εμπειρία.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	Δεν συλλέγει αντικείμενα (Z / ~ όπως πάντα).
 Nie podnoszę	Δεν συλλέγω
@@ -4011,6 +4131,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	Από το επίπεδο 30 �
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	Από G1 έως P: Λίθος Ψυχής Buffi (χρησιμοποίησέ τον).
 Od G1 do P: Kamień Duchowy+.	Από G1 έως P: Λίθος Ψυχής+.
 Od M1 do G1: księgi.	Από M1 έως G1: βιβλία.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Μπορείς να αποκτήσεις Χιονόμπαλες και Κλαδιά Χιονάνθρωπου από νικημένα τέρατα.
 Od:	Από:
 Od: %s Do: %s	Από: %s Έως: %s
 Odbicie Ataku Fizycznego: %.1f%%	Ανάκλαση Σωματικής Επίθεσης: %.1f%%
@@ -4331,11 +4452,15 @@ Ostrze Złotego Smoka	Λεπίδα Χρυσού Δράκου
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Λεπίδα τόσο κοφτερή που μπορεί να κόψει την ψυχή από το σώμα. Όπλο για Νέους Ήρωες: εξαφανίζεται 15 ημέρες μετά την παραλαβή (ακόμη και αν είναι εξοπλισμένο). Δεν μπορεί να βελτιωθεί, να αλλάξουν ή να προστεθούν μπόνους, να τοποθετηθούν Λίθοι Ψυχής, να ανταλλαγεί, να πουληθεί ή να αποθηκευτεί στην αποθήκη.
 Ostrze wypełnione mocą mrocznego smoka.	Λεπίδα γεμάτη με τη δύναμη του σκοτεινού δράκου.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	Σε περιβάλλει μια αύρα γεμάτη ενέργεια. Αυτό το δαχτυλίδι, σφυρηλατημένο με φωτιά δράκου, θα καταστρέψει στο λεπτό τα αγάλματα στο Καταφύγιο της Meley - όταν τα αγάλματα λάμψουν μπλε, στάσου δίπλα σε ένα άγαλμα και κάνε δεξί κλικ στο δαχτυλίδι. Εξαφανίζεται όταν φύγεις από το Καταφύγιο.
+Otrzymano	Αποκτήθηκε
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	Θα λάβεις 1 Πόντο Δεξιότητας Ιππασίας όταν το διαβάσεις. Εξαφανίζεται μετά την ανάγνωση.
 Otrzymałeś %s.	Έλαβες %s.
+Otrzymujesz	Λαμβάνεις
 Otrzymujesz %d Kluczy Goblina.	Λαμβάνεις %d Κλειδιά Goblin.
 Otrzymujesz %s Gaya.	Λαμβάνεις %s Gaya.
 Otrzymujesz 1 Doblona.	Λαμβάνεις 1 Δουβλόνι.
+Otrzymujesz 1 gałązkę bałwana.	Έλαβες 1 Κλαδί Χιονάνθρωπου.
+Otrzymujesz 1 śnieżkę.	Έλαβες 1 Χιονόμπαλα.
 Otrzymujesz 100 Doblonów.	Λαμβάνεις 100 Δουβλόνια.
 Otrzymujesz jedną z wymienionych nagród.	Λαμβάνεις μία από τις αναφερόμενες ανταμοιβές.
 Otrzymujesz kartę królewską.	Λαμβάνεις μια βασιλική κάρτα.
@@ -4358,6 +4483,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	Αποκτάς αντοχή 
 Otrzymujesz odporność na ziemię na %d sek. w walce	Αποκτάς αντοχή στη γη για %d δευτ. στη μάχη
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	Λαμβάνεις τον τίτλο %s. Φόρεσέ τον στο παράθυρο τίτλων (πορτρέτο στο παράθυρο χαρακτήρα).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	Λαμβάνεις 50% περισσότερους Πόντους Εμπειρίας στη μάχη.
+Otrzymujesz Śnieżnego Bambi.	Αποκτάς έναν Μπάμπι Χιονονιφάδας.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Αποκτάς ένα Μαγικό Ραβδί Χιονονιφάδας.
+Otrzymujesz Śnieżną Kometę.	Αποκτάς έναν Κομήτη Χιονονιφάδας.
 Otrzymujesz: %s.	Λαμβάνεις: %s.
 Otrzymywane Obrażenia +%d%%	Ζημιά που δέχεσαι +%d%%
 Otrzymywane obrażenia +%.0f%%	Ληφθείσα ζημιά +%.0f%%
@@ -4367,6 +4495,7 @@ Otwarto: %d szt.	Ανοίχτηκαν: %d τεμ.
 Otwiera drzwi do chwały i mocy. Nadaje wszystkie benefity Konta Premium na okres 30 dni.|Przedmiot jest zdatny do handlu.	Ανοίγει την πόρτα προς τη δόξα και τη δύναμη. Παρέχει όλα τα προνόμια του Premium Λογαριασμού για 30 ημέρες.|Το αντικείμενο είναι εμπορεύσιμο.
 Otwiera je ewolucja peta	Ξεκλειδώνεται με την εξέλιξη του κατοικιδίου
 Otwiera nawet najtrudniejsze zamki z lekkością.	Ανοίγει ακόμη και τις πιο δύσκολες κλειδαριές με ευκολία.
+Otwiera nowe miejsce na umiejętność heroicznego peta od 100 poziomu.	Ανοίγει μια νέα θέση ικανότητας για ηρωικό κατοικίδιο από το επίπεδο 100.
 Otwiera odnośnik do strony www.	Ανοίγει σύνδεσμο προς ιστοσελίδα.
 Otwiera okno Kolekcjonera z dowolnego miejsca.	Ανοίγει το παράθυρο του Συλλέκτη από οποιοδήποτε σημείο.
 Otwieranie przerwane, otwarto skrzynek: %d.	Το άνοιγμα διακόπηκε, ανοίχτηκαν σεντούκια: %d.
@@ -4507,6 +4636,7 @@ Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Ciała.	Πακέτο με 25 τυχαία επιλεγμένα βιβλία οδηγιών δεξιοτήτων για Πολεμιστές Σωματικής Δύναμης.
 Pakiet zawierający 25 losowo wybranych ksiąg z instrukcjami umiejętności dla Wojowników Mocy Duchowej.	Πακέτο με 25 τυχαία επιλεγμένα βιβλία οδηγιών δεξιοτήτων για Πολεμιστές Πνευματικής Δύναμης.
 Pakt Krwi	Σύμφωνο Αίματος
+Pakuje wybranego peta (okno peta, klawisz U) do transportera, który można sprzedać, oddać w handlu albo schować do magazynu. Kto użyje pełnego transportera, dostaje peta z jego poziomem, ewolucją, bonusami i umiejętnościami.	Πακετάρει το επιλεγμένο κατοικίδιο (παράθυρο κατοικιδίου, πλήκτρο U) σε έναν μεταφορέα που μπορεί να πουληθεί, να ανταλλαχθεί ή να μπει στην αποθήκη. Όποιος χρησιμοποιήσει τον γεμάτο μεταφορέα λαμβάνει το κατοικίδιο με το επίπεδο, την εξέλιξη, τα μπόνους και τις ικανότητές του.
 Palący Gniew	Φλογερή Οργή
 Pamiątka po bracie	Ενθύμιο του Αδελφού
 Pamiętaj jednak, że Boss Świata nie może Ci umknąć.	Θυμήσου όμως ότι ο Αρχηγός του Κόσμου δεν πρέπει να σου ξεφύγει.
@@ -4544,6 +4674,8 @@ Pergamin Więzi	Περγαμηνή Δεσμού
 Perłowe Wiechy	Μαργαριταρένιες Φούντες
 Perły	Μαργαριτάρια
 Pet	Κατοικίδιο
+Pet Reverti	Pet Reverti
+Pet Revertus	Pet Revertus
 Pety	Κατοικίδια
 Pewne zmiany wymagają restartu gry, kontynuować?	Ορισμένες αλλαγές απαιτούν επανεκκίνηση του παιχνιδιού, συνέχεια;
 Pełen werwy	Γεμάτο ζωντάνια
@@ -4684,6 +4816,7 @@ Platynowa Woda	Πλατινένιο Νερό
 Platynowe Pudełko Kart Potwora	Πλατινένιο Κουτί Καρτών Τεράτων
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	Το πλατινένιο κουτί περιέχει πάντα μία τυχαία Κάρτα Τέρατος από όλες τις κάρτες - από καθένα από τα 18 επίπεδα αποστολών, συμπεριλαμβανομένων των τεράτων της Yohara. Χρησιμοποίησε την κάρτα για να την προσθέσεις στη συλλογή σου (παράθυρο Καρτών Τεράτων, πλήκτρο J). Δεν μπορεί να εμπορευτεί ούτε να φυλαχτεί στην αποθήκη.
 Platynowy Sok	Πλατινένιος Χυμός
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Τα αρχεία pack\\dbdata δεν είναι του zip - αποσυμπιέστηκε με το παιχνίδι ανοιχτό;
 Po ewolucji:	Μετά την εξέλιξη:
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	Αφού δείξεις αυτό το εισιτήριο στον Σταβλίτη, θα μπορείς να ιππεύεις για ορισμένο χρονικό διάστημα.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	Αφού φτάσεις στο επίπεδο πρωταθλητή, με αυτόν τον κύλινδρο μπορείς να μεταφερθείς σε ένα μυστικό μέρος. Θυμήσου ότι μετά την άφιξη στον Ναό Enigma έχεις 1 λεπτό για να προετοιμαστείς για την έναρξη του γύρου. Στη συνέχεια έχεις στη διάθεσή σου 4 λεπτά για να ξεκινήσεις τη μάχη πριν τηλεμεταφερθείς έξω από τον ναό. (Προς το παρόν χωρίς χρήση - θα έρθει με την επόμενη ενημέρωση του Yohara.)
@@ -4739,6 +4872,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	Κατά τη μάχη
 Podczas walki otrzymasz efekt eliksiru księżyca	Κατά τη μάχη λαμβάνεις το αποτέλεσμα του ελιξιρίου του φεγγαριού
 Podczas walki otrzymasz efekt eliksiru słońca	Κατά τη μάχη λαμβάνεις το αποτέλεσμα του ελιξιρίου του ήλιου
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Πλησίασε τον εχθρό από πίσω και καταφέρε θανάσιμο χτύπημα.|Ενισχύεται από: Δύναμη (++), Ευκινησία (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Πλησίασε γρήγορα τον εχθρό και κατάφερε θανάσιμο χτύπημα.|Ενισχύεται από: Δύναμη (++), Επιδεξιότητα (++).
 Podglad EQ	Προβολή εξοπλισμού
 Podgląd niedostępny.	Η προεπισκόπηση δεν είναι διαθέσιμη.
 Podgląd skrzynki	Προεπισκόπηση σεντουκιού
@@ -4755,9 +4889,13 @@ Podnosi PE i magiczny atak.	Αυξάνει το SP και τη μαγική επ
 Podnosi PŻ i obronę.	Αυξάνει το HP και την άμυνα.
 Podnosi atak i uniki.	Αυξάνει την επίθεση και την αποφυγή.
 Podnosi atak.	Αυξάνει την επίθεση.
+Podnosi bonus peta: maks. PŻ (do 4000) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Ανεβάζει το μπόνους κατοικιδίου: μέγ. HP (έως 4000) κατά ένα επίπεδο (επίπεδα 0-5, κατοικίδιο από επίπεδο 1).
+Podnosi bonus peta: silny przeciwko potworom (do 20%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Ανεβάζει το μπόνους κατοικιδίου: δυνατό ενάντια σε τέρατα (έως 20%) κατά ένα επίπεδο (επίπεδα 0-5, κατοικίδιο από επίπεδο 1).
+Podnosi bonus peta: szansa na krytyczne uderzenie (do 10%) o jeden poziom (poziomy 0-5, pet od 1 poziomu).	Ανεβάζει το μπόνους κατοικιδίου: πιθανότητα κρίσιμου χτυπήματος (έως 10%) κατά ένα επίπεδο (επίπεδα 0-5, κατοικίδιο από επίπεδο 1).
 Podnosi szansę na pomyślne przeczytanie następnej Księgi Umiejętności (lub Kamienia Duchowego). Niezdatna do handlu.	Αυξάνει την πιθανότητα επιτυχούς ανάγνωσης του επόμενου Βιβλίου Δεξιοτήτων (ή Λίθου Ψυχής). Δεν μπορεί να εμπορευτεί.
 Podnosi szansę na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.	Αυξάνει την πιθανότητα κρίσιμου χτυπήματος στη μάχη κατά 20% για 10 λεπτά.
 Podnosi szansę na zadanie przeszywającego uderzenia podczas walki o 20% przez 10 minut.	Αυξάνει την πιθανότητα διατρητικού χτυπήματος στη μάχη κατά 20% για 10 λεπτά.
+Podnosi szansę pomyślnej nauki o mnożnik 1,75.	Αυξάνει την πιθανότητα επιτυχούς εκμάθησης κατά συντελεστή 1,75.
 Podnosi szansę pomyślnej nauki umiejętności w następnej książce o mnożnik 2,5.	Αυξάνει την πιθανότητα επιτυχούς εκμάθησης δεξιότητας στο επόμενο βιβλίο με πολλαπλασιαστή 2,5.
 Podnoszenie (filtr jak pod Ctrl+Z)	Συλλογή (φίλτρο όπως με Ctrl+Z)
 Podnoszenie przedmiotów z ziemii szybsze o 500%.	Η συλλογή αντικειμένων από το έδαφος είναι 500% ταχύτερη.
@@ -4837,6 +4975,7 @@ Polowanie na metiny zamiast na zwykle potwory.	Κυνήγι Metin αντί γι�
 Pomarańczowa Woda	Πορτοκαλί Νερό
 Pomarańczowy Sok	Πορτοκαλί Χυμός
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	Παραλείφθηκαν %d αντικείμενα χωρίς διαθέσιμη τιμή για την επιλεγμένη λειτουργία.
+Pomiń animację	Παράλειψη animation
 Pomoc Smoka Buffi	Βοήθεια του Δράκου της Buffi
 Pomocy!	Βοήθεια!
 Pomocy: walczą z tym, co cię atakuje.	Βοήθεια: πολεμούν ό,τι σε επιτίθεται.
@@ -4855,9 +4994,11 @@ Poniedziałek	Δευτέρα
 Poniżej %d godz.	Κάτω από %d ώρες
 Ponowne użycie po %s	Επαναχρησιμοποίηση σε %s
 Ponowne użycie za: %d min %d s	Επαναχρησιμοποίηση σε: %d λεπ %d δ
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	Βελτιώνει την ποιότητα των αντικειμένων που προορίζονται για έρευνα, αυξάνοντας την πιθανότητα να γίνουν δεκτά.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	Βελτιώνει την ποιότητα των αντικειμένων που προορίζονται για έρευνα, αυξάνοντας την πιθανότητα να γίνουν δεκτά. Το επόμενο αντικείμενο που θα παραδώσεις για έρευνα στον Βιολόγο Chaegirab ή στον Seon-Pyeong έχει 90% πιθανότητα αποδοχής αντί για 60%. Δεν ισχύει για τις αποστολές στο Yohara.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	Βελτιώνει την ποιότητα των αντικειμένων που προορίζονται για έρευνα, αυξάνοντας την πιθανότητα να γίνουν δεκτά. Το επόμενο αντικείμενο που θα παραδώσεις για έρευνα στον Βιολόγο Chaegirab ή στον Seon-Pyeong έχει 90% πιθανότητα αποδοχής αντί για 60%. Δεν ισχύει για τις αποστολές στο Yohara. Αυτό το αντικείμενο δεν είναι εμπορεύσιμο.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	Βελτιώνει την ποιότητα των αντικειμένων που προορίζονται για έρευνα, αυξάνοντας την πιθανότητα να γίνουν δεκτά. Το επόμενο αντικείμενο που θα παραδώσεις για έρευνα στον Βιολόγο Χαεγκιράμπ ή στον Seon-Pyeong έχει 90% πιθανότητα αποδοχής αντί για 60%. Δεν ισχύει για τις αποστολές στο Yohara. Αυτό το αντικείμενο μπορεί να ανταλλαχθεί.
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest niezdatny do handlu.	Βελτιώνει την ποιότητα των αντικειμένων που προορίζονται για έρευνα, αυξάνοντας την πιθανότητα να γίνουν δεκτά. Το αντικείμενο δεν μπορεί να ανταλλαχθεί.
 Poproś o nowy kod (max 2 razy)	Ζήτησε νέο κωδικό (μέγ. 2 φορές)
 Poprzednia	Προηγούμενη
 Poprzednia próba nieudana - ta kosztuje też Gaya i się uda.	Η προηγούμενη προσπάθεια απέτυχε - αυτή κοστίζει και Gaya και θα πετύχει.
@@ -4915,6 +5056,7 @@ Potrzebujesz %d Kart Nowego Początku.	Χρειάζεσαι %d Κάρτες Νέ
 Potrzebujesz Resetu Sklepu Gaya.	Χρειάζεσαι Επαναφορά Καταστήματος Gaya.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	Χρειάζεσαι Σφαίρα της Μοίρας Κατοικίδιου (Πωλήτρια Διαφόρων).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	Χρειάζεσαι τουλάχιστον Επίπεδο %d για να χρησιμοποιήσεις τη Λειτουργία PvP.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Χρειάζεσαι ακόμη 15 Μαγικά Ραβδιά Χιονονιφάδας.
 Potrzebujesz pieczęci Buffi.	Χρειάζεσαι σφραγίδα Buffi.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	Χρειάζεσαι από μία Ψυχή Σπαθιού, Προστασίας, Στολιδιού και Φωτός.
 Potrzebuję Wędki.	Χρειάζομαι Καλάμι Ψαρέματος.
@@ -4956,6 +5098,7 @@ Powszechne mięso, cenione za smak.	Κοινό κρέας, που εκτιμάτ
 Powód	Λόγος
 Powód zgłoszenia:	Λόγος αναφοράς:
 Poz.	Επίπ. 
+Poz. / CL	Επίπ. / CL
 Poz. czempiona	Επίπ. πρωταθλητή
 Poziom %d	Επίπεδο %d
 Poziom %d (%s), absorpcja %.1f%%	Επίπεδο %d (%s), απορρόφηση %.1f%%
@@ -5001,8 +5144,10 @@ Pozostały Czas Używania	Υπολειπόμενος Χρόνος Χρήσης
 Pozostały czas: %d	Υπολειπόμενος χρόνος: %d
 Pozostały czas: %d s	Υπολειπόμενος χρόνος: %d δ
 Pozwala Ci na pokazanie przedmiotu z twojego ekwipunku na czacie.	Σου επιτρέπει να δείξεις στη συνομιλία ένα αντικείμενο από τον εξοπλισμό σου.
+Pozwala na przeczytanie następnej księgi w przypadku niepomyślnej nauki.	Επιτρέπει να διαβάσεις το επόμενο βιβλίο σε περίπτωση αποτυχημένης εκμάθησης.
 Pozwala przedłużyć Pierścień Wielkanocny o dodatkowy 1 dzień. Istnieje szansa na niepowodzenie.	Επιτρέπει να παρατείνεις το Πασχαλινό Δαχτυλίδι κατά 1 επιπλέον ημέρα. Υπάρχει πιθανότητα αποτυχίας.
 Pozwala wylosować nowe cele misji Kart Potworów.	Επιτρέπει να κληρώσεις νέους στόχους της αποστολής των Καρτών Τεράτων.
+Pozwala zapomnieć jedną umiejętność peta: kliknij ją prawym przyciskiem w oknie peta.	Επιτρέπει να ξεχάσεις μία ικανότητα κατοικιδίου: κάνε δεξί κλικ πάνω της στο παράθυρο κατοικιδίου.
 Pozwala zresetować misję Kart Potworów ponad darmowy reset (raz na 24 godziny).	Επιτρέπει να επαναφέρεις την αποστολή των Καρτών Τεράτων πέρα από τη δωρεάν επαναφορά (μία φορά κάθε 24 ώρες).
 Pozwolenie na Wzmocn. Przedmiotu	Άδεια Ενίσχυσης Αντικειμένου
 Pozwolenie na Zaczar. Przedmiotu	Άδεια Μαγέματος Αντικειμένου
@@ -5092,6 +5237,7 @@ Prosty filtr (zaawansowany: Opcje Gry -> Dodatkowe).	Απλό φίλτρο (πρ
 Prosty rozpryskowy atak	Απλή επίθεση διασποράς
 Proszę wpisać nazwę sklepu	Παρακαλώ εισήγαγε όνομα καταστήματος
 Proszę wybrać czas trwania sklepu	Παρακαλώ επίλεξε διάρκεια καταστήματος
+Proteinowa Przekąska	Πρωτεϊνικό Σνακ
 Prowadza stragan: %s	Διατηρεί κατάστημα: %s
 Prowadza stragan: -	Διατηρεί κατάστημα: -
 Prywatność	Απόρρητο
@@ -5102,6 +5248,7 @@ Przeb. Księga Zwierza	Βιβλίο Αφυπνισμένου Ζώου
 Przebicie	Διάτρηση
 Przebicie bloku	Διάσπαση μπλοκ
 Przebicie odpornosci na omdlenie	Διάσπαση αντοχής στη λιποθυμία
+Przebudzenie Echa	Αφύπνιση Αντίλαλου
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	Ξυπνημένο βιβλίο γεμάτο γνώση για τα ζώα. Άνοιξέ το για να πάρεις ένα τυχαίο Βιβλίο Ζώου (όπως από το Σεντούκι Βιβλίων Πετ).
 Przebudzony	Ξυπνημένος
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	Σύρε ένα όπλο, πανοπλία ή κοστούμι σε μία από τις θέσεις στο πάνω μέρος.
@@ -5498,6 +5645,7 @@ Rozmiar okna:	Μέγεθος παραθύρου:
 Rozpadlina Dusz	Ρήγμα Ψυχών
 RozpadlinaD. 1830 15794	ΡωγμήΨυχών 1830 15794
 Rozpocznij	Έναρξη
+Rozpoczął się Event Płatków Śniegu.	Το Event Χιονονιφάδας ξεκίνησε.
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	Η Διάλυση Μαγείας έχει %d%% πιθανότητα να ζαλίσει τον αντίπαλο
 Rozszerzenie	Επέκταση
 Rozszerzenie Sklepu Gaya	Επέκταση Καταστήματος Gaya
@@ -5576,6 +5724,7 @@ Rynek dla takiego stosu: %s - %s	Η αγορά για τέτοια στοίβα:
 Rynek: brak porownywalnych ofert.	Αγορά: δεν υπάρχουν συγκρίσιμες προσφορές.
 Rytualny składnik, symbol siły i odwagi.	Τελετουργικό συστατικό, σύμβολο δύναμης και θάρρους.
 Ryzykujesz utratą przedmiotu!	Κινδυνεύεις να χάσεις αντικείμενο!
+Rzadki kamień z bossów. U Kowala przemienia broń 75. poziomu +9 w broń przebudzoną +0, zachowując bonusy i kamienie (koszt: 200 000 000 Yang).	Σπάνια πέτρα που πέφτει από αρχηγούς. Στον Σιδερά μετατρέπει ένα όπλο επιπέδου 75 +9 σε ξυπνημένο όπλο +0, διατηρώντας τα μπόνους και τις πέτρες (κόστος: 200 000 000 Yang).
 Rzadki metal, wchłaniający energię magiczną, idealny do potężnych broni i pancerzy.	Σπάνιο μέταλλο που απορροφά μαγική ενέργεια, ιδανικό για ισχυρά όπλα και πανοπλίες.
 Rzadki minerał o ogromnej mocy, niezbędny do tworzenia potężnych przedmiotów alchemicznych.	Σπάνιο ορυκτό με τεράστια δύναμη, απαραίτητο για τη δημιουργία ισχυρών αλχημικών αντικειμένων.
 Rzadkie drewno, pulsujące magiczną energią.	Σπάνιο ξύλο που πάλλεται από μαγική ενέργεια.
@@ -6020,6 +6169,7 @@ Skrzynia Nemere (PB)	Σεντούκι του Nemere (ΑΦ)
 Skrzynia Nimfy Wodnej	Σεντούκι της Νύμφης των Υδάτων
 Skrzynia Piasków	Σεντούκι των Άμμων
 Skrzynia Przebudzenia	Σεντούκι Αφύπνισης
+Skrzynia Płatków Śniegu	Σεντούκι Χιονονιφάδας
 Skrzynia Rankingu Wieży	Σεντ. κατάτ. Πύρ. Κόλ.
 Skrzynia Razadora (PB)	Σεντούκι του Razador (ΑΦ)
 Skrzynia Sierpu	Σεντούκι Μισοφέγγαρου
@@ -6052,6 +6202,7 @@ Skróty klawiszowe	Συντομεύσεις πλήκτρων
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	Συγκέντρωσε τις επιθέσεις στο Παγωμένο Αυγό Δράκου πριν εξαφανιστεί σε %d δευτ.
 Skóra Przeklętego Niedźwiedzia	Δέρμα Καταραμένης Αρκούδας
 Skóra Przeklętego Tygrysa	Δέρμα Καταραμένης Τίγρης
+Skórka broni znowu widoczna.	Η όψη του όπλου είναι ξανά ορατή.
 Skąd	Πηγή
 Składnik do produkcji lekarstwa iluzji.	Συστατικό για την παρασκευή του φαρμάκου της ψευδαίσθησης.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	Συστατικό για την αναβάθμιση Λίθων Ψυχής στον Σιδερά (από +4): χρειάζονται 1, 1, 2, 2, 3 τεμάχια για τους επόμενους βαθμούς, μαζί με Μαγική Σκόνη. Πέφτει από την Ισχυρή Μάγισσα του Πάγου (Σπήλαιο των Εξόριστων), τον Beran-Setaou (Φωλιά του Δράκου) και τη Βασίλισσα της Ζούγκλας (Αρχαία Ζούγκλα).
@@ -6135,6 +6286,7 @@ Sprzedaż: bez powiadomienia	Πώληση: χωρίς ειδοποίηση
 Sprzedaż: tylko linijka na czacie (bez szeptu)	Πώληση: μόνο γραμμή στη συνομιλία (χωρίς ψίθυρο)
 Spróbować awansu konia na %d poziom?	Να δοκιμάσεις προαγωγή του ίππου στο επίπεδο %d;
 Spróbuj awansu	Δοκίμασε προαγωγή
+Spróbuj ponownie za %d min.	Παρακαλούμε δοκίμασε ξανά σε %d λεπτά.
 Spróbuj ponownie za chwilę.	Δοκίμασε ξανά σε λίγο.
 Spróbuj później.	Δοκίμασε αργότερα.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Άφησε τις καμπάνες πάνω στον αντίπαλό σου και άσε την ηχώ τους να του τσακίσει το κρανίο. Όπλο για Νέους Ήρωες: εξαφανίζεται 15 ημέρες μετά την παραλαβή (ακόμη και αν είναι εξοπλισμένο). Δεν μπορεί να βελτιωθεί, να αλλάξουν ή να προστεθούν μπόνους, να τοποθετηθούν Λίθοι Ψυχής, να ανταλλαγεί, να πουληθεί ή να αποθηκευτεί στην αποθήκη.
@@ -6215,6 +6367,31 @@ Stone	Πέτρα
 Stop: główna nagroda	Στοπ: κύρια ανταμοιβή
 Stopien absorpcji: %d%%	Βαθμός απορρόφησης: %d%%
 Stopien absorpcji: %d%% - %d%%	Βαθμός απορρόφησης: %d%% - %d%%
+Stopień 2.	Επίπεδο 2.
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
+Stopień 2.: Nie otrzymano	Επίπεδο 2.: Δεν αποκτήθηκε
+Stopień 2.: Otrzymano	Επίπεδο 2.: Αποκτήθηκε
+Stopień 3.	Επίπεδο 3.
+Stopień 3.: Nie otrzymano	Επίπεδο 3.: Δεν αποκτήθηκε
+Stopień 3.: Otrzymano	Επίπεδο 3.: Αποκτήθηκε
+Stopień 4.	Επίπεδο 4.
+Stopień 4.: Nie otrzymano	Επίπεδο 4.: Δεν αποκτήθηκε
+Stopień 4.: Otrzymano	Επίπεδο 4.: Αποκτήθηκε
 Stopień absorpcji: %.1f%%	Ποσοστό απορρόφησης: %.1f%%
 Stopień: %s	Στάδιο: %s
 Straszydlo Zodiaku	Μπαμπούλας του Ζωδιακού
@@ -6318,6 +6495,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	Τα συνολ
 Sun Herb	Βότανο του Ήλιου
 Super Kamienie Metin (+%d)	Super Λίθοι Metin (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	Συμπλήρωμα (έως 5 τεμ.): Μικρό +1%, Μεσαίο +2%, Μεγάλο +4%, Ισχυρό +10% ανά τεμάχιο.
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	Οι Συμπληρώσεις (έως 5) αυξάνουν την πιθανότητα - όσο περισσότερα Θραύσματα, τόσο περισσότερο.
 Sura (Broń)	Sura (Όπλο)
 Sura (Czarna Magia)	Sura (Μαύρη Μαγεία)
 Sura Armor	Πανοπλία Σούρα
@@ -6418,6 +6596,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	Πιθανότητα: %d%%
 Szansa: %s%%	Πιθανότητα: %s%%
 Szansa: %s%% (+%d%%)	Πιθανότητα: %s%% (+%d%%)
+Szanse na nagrody	Πιθανότητες ανταμοιβών
 Szara Mikstura	Γκρι Φίλτρο
 Szara Woda	Γκρι Νερό
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	Η Ζώνη 2 θα καταστραφεί, αν ο συνδυασμός αποτύχει.
@@ -6499,6 +6678,28 @@ Sztandar Czaszki	Λάβαρο του Κρανίου
 Sztuk: %d	Τεμάχια: %d
 Sztuk: %d |	Τεμάχια: %d | 
 Sztuk: %s	Τεμάχια: %s
+Sztuka Bogobójcy	Τέχνη του Θεοκτόνου
+Sztuka Bożego Błogosławieństwa	Τέχνη της Θείας Ευλογίας
+Sztuka Cienia	Τέχνη της Σκιάς
+Sztuka Mistrza Bossów	Τέχνη του Αφέντη Αρχηγών
+Sztuka Mistrza Broni	Τέχνη του Αφέντη Όπλων
+Sztuka Mistrza Magii	Τέχνη του Αφέντη Μαγείας
+Sztuka Mistrza Łowów	Τέχνη του Αφέντη Κυνηγών
+Sztuka Najwyższego Mędrca	Τέχνη του Ύψιστου Σοφού
+Sztuka Najwyższego Wojownika	Τέχνη του Ύψιστου Πολεμιστή
+Sztuka Siły	Τέχνη της Δύναμης
+Sztuka Wiedzy	Τέχνη της Γνώσης
+Sztuka Łowcy Bossów	Τέχνη του Κυνηγού Αρχηγών
+Sztuka Łowcy Broni	Τέχνη του Κυνηγού Όπλων
+Sztuka Łowcy Magii	Τέχνη του Κυνηγού Μαγείας
+Sztuka Łowcy Metinów	Τέχνη του Κυνηγού Metin
+Sztuka Łowcy Nieumarłych	Τέχνη του Κυνηγού Απέθαντων
+Sztuka Łowcy Potworów	Τέχνη του Κυνηγού Τεράτων
+Sztuka Świętego Żywiołu	Τέχνη του Ιερού Στοιχείου
+Sztuka Świętej Ochrony	Τέχνη της Ιερής Προστασίας
+Sztuka Świętej Wody	Τέχνη του Ιερού Νερού
+Sztuka Świętej Zbroi	Τέχνη της Ιερής Πανοπλίας
+Sztuka Życia	Τέχνη της Ζωής
 Szturmowy Okrzyk	Πολεμική Κραυγή
 Sztylet Anielski	Αγγελικό Στιλέτο
 Sztylet Arkt. Króla	Στιλέτο Αρκτικού Βασιλιά
@@ -6588,9 +6789,11 @@ Ta opcja jest dostępna od 2. gwiazdki.	Αυτή η επιλογή είναι δ
 Ta opcja jest dostępna od 3. gwiazdki.	Αυτή η επιλογή είναι διαθέσιμη από το 3ο αστέρι.
 Ta opcja jest dostępna od 4. gwiazdki.	Αυτή η επιλογή είναι διαθέσιμη από το 4ο αστέρι.
 Ta pieczęć przywołuje uroczego Feniksa Jadeitu.	Αυτή η σφραγίδα καλεί τον αξιολάτρευτο Φοίνικα του Νεφρίτη.
+Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb.	Αυτό το σεντούκι ανασύρθηκε από το Καθαρτήριο της Φωτιάς, τη φωλιά του Ραζαδόρ. Περιέχει έναν αληθινό βασιλικό θησαυρό.
 Ta skrzynia została wydobyta z Czyśćca Ognia, legowiska Razadora. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Αυτό το σεντούκι ανασύρθηκε από το Καθαρτήριο της Φωτιάς, τη φωλιά του Razador. Μέσα του βρίσκεται ένας αληθινός βασιλικός θησαυρός. Μπορεί να ανοιχτεί 3 φορές - κάθε φορά δίνει κάτι.
 Ta skrzynia została wydobyta z Erebu. Znajduje się w niej prawdziwy królewski skarb.	Αυτό το σεντούκι ανασύρθηκε από τον Erebos. Περιέχει έναν αληθινό βασιλικό θησαυρό.
 Ta skrzynia została wydobyta z Groty Wygnańców. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 2 razy - za każdym razem coś daje.	Αυτό το σεντούκι ανασύρθηκε από το Σπήλαιο των Εξόριστων. Μέσα του βρίσκεται ένας αληθινός βασιλικός θησαυρός. Μπορεί να ανοιχτεί 2 φορές - κάθε φορά δίνει κάτι.
+Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb.	Αυτό το σεντούκι ανασύρθηκε από την Παγωμένη Χώρα, τη φωλιά του Nemere. Περιέχει έναν αληθινό βασιλικό θησαυρό.
 Ta skrzynia została wydobyta z Lodowej Krainy, legowiska Nemere. Znajduje się w niej prawdziwy królewski skarb. Można ją otworzyć 3 razy - za każdym razem coś daje.	Αυτό το σεντούκι ανασύρθηκε από τη Χώρα του Πάγου, τη φωλιά της Nemere. Μέσα του βρίσκεται ένας αληθινός βασιλικός θησαυρός. Μπορεί να ανοιχτεί 3 φορές - κάθε φορά δίνει κάτι.
 Ta skrzynia została wydobyta ze Schronienia Królowej Smoków Meley. Znajduje się w niej prawdziwy królewski skarb. Przedmiot ten jest zdatny do handlu.	Αυτό το σεντούκι ανασύρθηκε από το Καταφύγιο της Βασίλισσας των Δράκων Meley. Περιέχει έναν αληθινό βασιλικό θησαυρό. Αυτό το αντικείμενο μπορεί να εμπορευτεί.
 Ta skrzynka nic nie wydaje.	Αυτό το σεντούκι δεν δίνει τίποτα.
@@ -6674,6 +6877,7 @@ Ten legendarny kamień służy do ulepszenia mistrzowskich umiejętności dopala
 Ten magiczny klucz aktywuje portal do Świątyni Smoka (SZC). Zostawia go Generał Yonghan (SZC), który pojawia się po Kapitanie Yonghanie (SZC-110). Duch Sura (SZC) chce trzech od każdego.	Αυτό το μαγικό κλειδί ενεργοποιεί την πύλη προς τον Ναό του Δράκου (ΡΧ). Το αφήνει ο Στρατηγός Yonghan (ΡΧ), που εμφανίζεται μετά τον Λοχαγό Yonghan (ΡΧ-110). Το Πνεύμα της Sura (ΡΧ) θέλει τρία από κάθε παίκτη.
 Ten magiczny marmur daje szansę na zerwanie dodatkowych kwiatów na 1 godzinę.	Αυτός ο μαγικός μαρμαρόλιθος σου δίνει τη δυνατότητα να μαζέψεις επιπλέον λουλούδια για 1 ώρα.
 Ten magiczny marmur pokazuje informacje o złowionej rybie i zwiększa szansę na udany połów o 2%.	Αυτός ο μαγικός μαρμαρόλιθος δείχνει πληροφορίες για το ψάρι που έπιασες και αυξάνει κατά 2% την πιθανότητα επιτυχούς ψαρέματος.
+Ten magiczny marmur pokazuje informacje o złowionej rybie. Zwiększa szansę na pomyślne wyłowienie ryby o 2%.	Αυτό το μαγικό μάρμαρο δείχνει πληροφορίες για το ψάρι που έπιασες. Αυξάνει κατά 2% την πιθανότητα επιτυχούς ψαρέματος.
 Ten materiał jest potrzebny do ulepszania Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora+.	Αυτό το υλικό χρειάζεται για τη βελτίωση του Σκούφου του Φιδιού. Μπορείς να το βρεις στο Παγωμένο Σεντούκι του Balathor+.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz go znaleźć w Mroźnej Skrzyni Balathora.	Αυτό το υλικό απαιτείται για την κατασκευή του Σκούφου του Φιδιού. Μπορείς να το βρεις στο Παγωμένο Σεντούκι του Balathor.
 Ten materiał jest wymagany do wytworzenia Wężowego Czepca. Możesz otrzymać go w Sklepie Gaya.	Αυτό το υλικό απαιτείται για την κατασκευή του Σκούφου του Φιδιού. Μπορείς να το αποκτήσεις στο Κατάστημα Gaya.
@@ -6757,6 +6961,7 @@ The store is closed. You cannot sell items.	Το κατάστημα είναι �
 Theowahdan	Θεοβάνταν
 This item is not available for sale at this time.	Αυτό το αντικείμενο δεν είναι διαθέσιμο για πώληση αυτή τη στιγμή.
 Tigris Zodiaku	Tigris του Ζωδιακού
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	Κόψε τον εχθρό με απίστευτη ταχύτητα.|Ενισχύεται από: Δύναμη (++).
 To jajo straciło ważność.	Αυτό το αυγό έχει λήξει.
 To nie jest Suplement albo nie można go teraz użyć.	Αυτό δεν είναι Συμπλήρωμα ή δεν μπορεί να χρησιμοποιηθεί αυτή τη στιγμή.
 To nie jest księga umiejętności.	Αυτό δεν είναι βιβλίο ικανοτήτων.
@@ -6793,7 +6998,9 @@ Trafienia	Επιτυχίες
 Transfer bonusów	Μεταφορά μπόνους
 Transfer obrazen do PM	Μεταφορά ζημιάς σε SP
 Transformuj kostium	Μεταμόρφωση φορεσιάς
+Transporter Peta	Μεταφορέας Κατοικιδίου
 Transporter jest pusty.	Ο μεταφορέας είναι άδειος.
+Transporter z Petem	Μεταφορέας με Κατοικίδιο
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	Εκπαιδεύει μια δεξιότητα της Buffi από τον βαθμό G1 έως P, όπως ο Λίθος Ψυχής στις κανονικές δεξιότητες (πόντοι βαθμού, επόμενη προσπάθεια μετά από 12 ώρες, Πάπυρος Εξορκισμού για άμεση). Πέφτει από Metin και αρχηγούς από το Μαγεμένο Δάσος και πάνω.
 Trio z Jaskiń	Τρίο των Σπηλαίων
 Troll Strzelec (mrok)	Τοξότης Τρολ (σκότος)
@@ -6849,8 +7056,10 @@ Twoje buffy: %d	Οι ενισχύσεις σου: %d
 Twoje konto jest zablokowane.	Ο λογαριασμός σου είναι αποκλεισμένος.
 Twoje konto nie może być użyte.	Ο λογαριασμός σου δεν μπορεί να χρησιμοποιηθεί.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	Η θέση σου στον τελευταίο αρχηγό: %d (επίπεδο λείας %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Η θέση σου: %d   (Επίπεδο Πρωταθλητή: %d, εμπ.: %s)
 Twoje miejsce: %d (wynik: %s)	Η θέση σου: %d   (αποτέλεσμα: %s)
 Twoje obrażenia: %s	Η ζημιά σου: %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	Τα αρχεία σου είναι από άλλο zip από τις τρέχουσες αλλαγές του διακομιστή.
 Twoje podarki	Τα δώρα σου
 Twoje punkty i pozostałe karty zostaną zresetowane.	Οι πόντοι σου και οι υπόλοιπες κάρτες θα μηδενιστούν.
 Twoje punkty rangi w tym sezonie: %d	Οι πόντοι βαθμίδας σου αυτή τη σεζόν: %d
@@ -6861,6 +7070,8 @@ Tworzenie sklepu	Δημιουργία καταστήματος
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Η επίθεσή σου είναι γρήγορη σαν βλήμα.|Ενισχύεται από: Δύναμη (++), Ευκινησία (+), Ζωτικότητα (+).
 Twój drop	Η λεία σου
 Twój drop - trzyma go dla ciebie	Η λεία σου - την κρατά για σένα
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Το πρόγραμμα-πελάτης σου είναι παλιό (πελάτης %s, ο διακομιστής απαιτεί %s) - εκτέλεσε το patcher της Yohara.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Το πρόγραμμα-πελάτης σου είναι πολύ νέο για αυτή την έκδοση διακομιστή (πελάτης %s, διακομιστής %s) - ενημέρωσε τον διακομιστή (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	Ο ίππος σου έφτασε στο επίπεδο %(a)d!
 Twój koń osiągnął najwyższy poziom.	Ο ίππος σου έφτασε στο ανώτατο επίπεδο.
 Twój koń osiągnął najwyższy, 40 poziom.	Ο ίππος σου έφτασε στο ανώτατο, 40ό επίπεδο.
@@ -6910,6 +7121,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	Τίτλος: %s  -  νικητές 
 Tytuły	Τίτλοι
 Tytuły rankingu:	Τίτλοι κατάταξης:
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Αυτό το δαιμονικό οικογενειακό κειμήλιο περιβάλλεται από μια απειλητική αύρα, που κάνει να τρέμουν όχι μόνο οι εχθροί σου. Όπλο για Νέους Ήρωες: εξαφανίζεται 15 ημέρες μετά την παραλαβή (ακόμη και αν είναι εξοπλισμένο). Δεν μπορεί να βελτιωθεί, να αλλάξουν ή να προστεθούν μπόνους, να τοποθετηθούν Λίθοι Ψυχής, να ανταλλαγεί, να πουληθεί ή να αποθηκευτεί στην αποθήκη.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Αυτό το σεντούκι με διάφορες ανταμοιβές το άφησε ένας Χιονάνθρωπος. Μη εμπορεύσιμο. Event Χιονονιφάδας.
 Ubr. Krwaw. Księżyca	Ένδ. Ματωμένου Φεγγαριού
 Ubr. Śmiertelnej Nocy	Ένδ. Θανάσιμης Νύχτας
 Ubranie Morfa	Ένδυμα Morph
@@ -6964,6 +7176,7 @@ Ukończone księgi misji	Ολοκληρωμένα βιβλία αποστολώ�
 Ukończone lochy	Ολοκληρωμένα μπουντρούμια
 Ukończone wyprawy	Ολοκληρωμένες Εκστρατείες
 Ukończone: %d / %d	Ολοκληρώθηκαν: %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	Απόκρυψη Buffi (δικών σου και άλλων· οι ενισχύσεις συνεχίζουν να λειτουργούν)
 Ukryj aury umiejętności	Απόκρυψη αυρών ικανοτήτων
 Ukryj budynki i obiekty	Απόκρυψη κτιρίων και αντικειμένων
 Ukryj cudze	Απόκρυψη ξένων
@@ -7126,12 +7339,14 @@ Vargulf	Βάργκουλφ
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	Στη λαμπερή χρυσή κασετίνα μπορεί να βρίσκονται φυλαχτά στοιχείων, όπλα ή σάρπες του Ζωδιακού.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	Στα παλιά χρόνια του κόσμου μας, οι άνθρωποι κυνηγούσαν το θήραμα μέχρι θανάτου. Καταναλώνει πόντους αντοχής (κίτρινη μπάρα). Αυξάνει την ταχύτητα κίνησης έως 150 πόντους (πεζός), έφιππος χωρίς όριο.
 W dół	Κάτω
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Στον φάκελο του παιχνιδιού δεν υπάρχει dbdata_stamp.txt - αποσυμπιέστηκε το zip αλλού;
 W górę	Πάνω
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	Στην έντονα πράσινη κασετίνα μπορεί να βρίσκονται όπλα, σάρπες ή εμβλήματα του Ζωδιακού.
 W klatce: %s	Στο κλουβί: %s
 W magazynie nie ma stosów do połączenia.	Στην αποθήκη δεν υπάρχουν στοίβες προς ένωση.
 W magazynie: %s szt.	Στην αποθήκη: %s τεμ.
 W pobliżu jest zakryta [5].	Κοντά υπάρχει μια κλειστή [5].
+W przypadku oddania uszkodzonego przedmiotu do analizy Biologa, będziesz mógł oddać następny bez potrzeby odczekania czasu.	Αν δώσεις ένα χαλασμένο αντικείμενο στον Βιολόγο για ανάλυση, θα μπορείς να δώσεις το επόμενο χωρίς να περιμένεις.
 W przypadku użycia Burzy Szponów z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Burzy Szponów o 5 sekund.	Όταν χρησιμοποιείς την Καταιγίδα Νυχιών, με πιθανότητα από %d%% μειώνεται ο επόμενος χρόνος επαναφοράς της Καταιγίδας Νυχιών κατά 5 δευτερόλεπτα.
 W przypadku użycia Fali Śmierci z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Fali Śmierci o 5 sekund.	Όταν χρησιμοποιείς το Κύμα Θανάτου, με πιθανότητα από %d%% μειώνεται ο επόμενος χρόνος επαναφοράς του Κύματος Θανάτου κατά 5 δευτερόλεπτα.
 W przypadku użycia Meteoru z prawdopodobieństwem od %d%% skraca kolejny czas regeneracji Meteoru o 5 sekund.	Όταν χρησιμοποιείς τον Μετεωρίτη, με πιθανότητα από %d%% μειώνεται ο επόμενος χρόνος επαναφοράς του Μετεωρίτη κατά 5 δευτερόλεπτα.
@@ -7145,6 +7360,7 @@ W skrzyni był Bilet Skarbów!	Στο σεντούκι υπήρχε Εισιτή
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	Στο σεντούκι υπάρχει μια πολύτιμη ανταμοιβή για σένα. Ανταμοιβή για την ολοκλήρωση του παζλ ψαρέματος σε 10 ή λιγότερες προσπάθειες. Μπορεί να ανοιχτεί τρεις φορές.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	Στο σεντούκι υπάρχει μια πολύτιμη ανταμοιβή για σένα. Ανταμοιβή για την ολοκλήρωση του παζλ ψαρέματος σε 11-24 προσπάθειες. Μπορεί να ανοιχτεί δύο φορές.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	Στο σεντούκι υπάρχει μια πολύτιμη ανταμοιβή για σένα. Ανταμοιβή για την ολοκλήρωση του παζλ ψαρέματος σε 25 ή περισσότερες προσπάθειες. Μπορεί να ανοιχτεί μία φορά.
+W slocie	Μένει
 W sprzedaży są cenne przedmioty (%d), kontynuować?	Προς πώληση υπάρχουν πολύτιμα αντικείμενα (%d), να συνεχίσω;
 W stacku jest: %d szt.	Στη στοίβα: %d τεμ.
 W stosie: %d szt. za %s	Στη στοίβα: %d τεμ. για %s
@@ -7234,6 +7450,7 @@ Wartość bonusu taka albo wyższa	Αυτή η τιμή μπόνους ή υψη
 Wartość sklepu przekracza 2 miliardy Yang.	Η αξία του καταστήματος ξεπερνά τα 2 δισεκατομμύρια Yang.
 Warunek: bonus o co najmniej podanej wartości	Συνθήκη: μπόνους με τουλάχιστον την δοσμένη τιμή
 Warunki	Συνθήκες
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Οι προϋποθέσεις (μπουντρούμι, χάρτης event, ακατάλληλο επίπεδο τεράτων, κανένα τέρας κοντά)
 Warunki Użytkowania	Όροι Χρήσης
 WawozPlnW 1106 15997	ΦαράγγιΒΑ 1106 15997
 Waz Kerberos	Φίδι του Κέρβερου
@@ -7539,9 +7756,14 @@ Wymagany poziom do zakupu: %d	Απαιτούμενο επίπεδο για αγ�
 Wymagany poziom postaci: 75	Απαιτούμενο επίπεδο χαρακτήρα: 75
 Wymagany poziom: %d	Απαιτούμενο επίπεδο: %d
 Wymiana ksiąg umiejętności	Ανταλλαγή βιβλίων ικανοτήτων
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Ανταλλαγή με 1 Μαγικό Ραβδί Χιονονιφάδας
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Η ανταλλαγή δεν είναι δυνατή. Μπορείς να ανταλλάξεις ξανά σε:
 Wymiana u: %s	Ανταλλαγή στον/στην: %s
 Wymiana: %s	Ανταλλαγή: %s
 Wymiany	Ανταλλαγές
+Wymiany możesz dokonać 3x podczas eventu.	Μπορείς να ανταλλάξεις 3x κατά τη διάρκεια του event.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Μπορείς να ανταλλάξεις 5x μέσα σε 24 ώρες. Υπόλοιπος χρόνος μέχρι τον μηδενισμό:
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Μπορείς να ανταλλάξεις 5x μέσα σε 24 ώρες. Υπόλοιπος χρόνος μέχρι τον μηδενισμό: -
 Wymienić %d ksiąg na %d nowych za %s Yang?	Να ανταλλαχθούν %d βιβλία με %d νέα για %s Yang;
 Wyniki odświeżają się co minutę.	Τα αποτελέσματα ανανεώνονται κάθε λεπτό.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	Πέφτει από το Όστρακο των Βαθέων στα Ερείπια της Ατλαντίδας. Δώσε το στην κατάλληλη Κολώνα από Όστρακα.
@@ -7598,11 +7820,13 @@ Wył	Απεν
 Wyłowione ryby	Ψάρια που ψαρεύτηκαν
 Wyłącz	Απενεργοποίηση
 Wyłączone	Απενεργοποιημένο
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Ανενεργό - Η Buffi δεν θα ρίχνει αυτή την ενίσχυση.
 Wyłączone - decydują tylko warunki poniżej	Απενεργοποιημένο - αποφασίζουν μόνο οι παρακάτω συνθήκες
 Wyłączono tryb edycji sklepu.	Η λειτουργία επεξεργασίας καταστήματος απενεργοποιήθηκε.
 Wyłączony	Απενεργοποιημένη
 Wyślij boty	Αποστολή bot
 Wzgórze Wukonga	Λόφος του Wukong
+Wziąć udział mogą tylko postaci od poziomu 60.	Μόνο χαρακτήρες από το επίπεδο 60 και πάνω μπορούν να λάβουν μέρος.
 Wzmacnia losową wolę SungMa.	Ενισχύει μια τυχαία θέληση SungMa.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	Ενισχύει μια τυχαία Θέληση του SungMa. Κατά την προσθήκη υπάρχει πιθανότητα διπλού μπόνους.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	Ενισχύει τη δύναμη του συντρόφου.|Ενισχύεται από: Ευφυΐα (++), επίπεδο χαρακτήρα.
@@ -7612,6 +7836,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	Ενισχύει τη Θέ�
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	Ενισχύει τη Θέληση του SungMa (ΖΩΤ) κατά +5 για 30 λεπτά.
 Wzmacniające	Ενισχυτικά
 Wzmocnienie (max. 5)	Ενίσχυση (μέγ. 5)
+Wzmocnienie Echa	Ενίσχυση Αντίλαλου
 Wzmocnienie Obrony +%d%%	Ενίσχυση Άμυνας +%d%%
 Wzmocnienie obrony	Ενίσχυση άμυνας
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	Ενίσχυσε τη λεπίδα σου με ένα ισχυρό πνεύμα.|Ενισχύεται από: Ευφυΐα (++), επίπεδο χαρακτήρα.
@@ -7670,11 +7895,13 @@ Włącz	Ενεργοποίηση
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	Ενεργοποίηση / απενεργοποίηση φίλτρου (απενεργοποιημένο: συλλέγεις τα πάντα)
 Włącza je właściciel serwera w launcherze.	Τα ενεργοποιεί ο ιδιοκτήτης του διακομιστή στο launcher.
 Włącza tryb nocy na większości map.	Ενεργοποιεί τη λειτουργία νύχτας στους περισσότερους χάρτες.
+Włączone - Buffi rzuca to wzmocnienie.	Ενεργό - Η Buffi ρίχνει αυτή την ενίσχυση.
 Włączono tryb edycji sklepu.	Η λειτουργία επεξεργασίας καταστήματος ενεργοποιήθηκε.
 Włączony	Ενεργοποιημένη
 Wściekły Cierń	Μαινόμενο Αγκάθι
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Μανιασμένο, αγκαθωτό και αλύπητο. Όπλο για Νέους Ήρωες: εξαφανίζεται 15 ημέρες μετά την παραλαβή (ακόμη και αν είναι εξοπλισμένο). Δεν μπορεί να βελτιωθεί, να αλλάξουν ή να προστεθούν μπόνους, να τοποθετηθούν Λίθοι Ψυχής, να ανταλλαγεί, να πουληθεί ή να αποθηκευτεί στην αποθήκη.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	X/Y σε παγκόσμια μέτρα. Ctrl + κλικ στον χάρτη = τηλεμεταφορά.
+YOHARA+ i misje	YOHARA+ και αποστολές
 Ya-Sang-Gab	Ya-Sang-Gab
 Yang na zabójstwo	Yang ανά kill
 Yang z potworów +%d%%	Yang από τέρατα +%d%%
@@ -7720,6 +7947,7 @@ Z jaja: %s	Από αυγό: %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	Από κάθε θέση μπορείς να αγοράσεις ένα πράγμα ανά προσφορά.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	Με ταιριαστό κοστούμι: +800 HP, +15 τιμή επίθεσης
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	Με ταιριαστό χτένισμα: +800 HP, +15 τιμή επίθεσης
+Z poziomem Czempiona: +50%, +10%, +5%	Με Επίπεδο Πρωταθλητή: +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	Με πιθανότητα %d%% μηδενίζει τον χρόνο επαναφόρτισης των δεξιοτήτων σου
 Z łukiem	Με τόξο
 Z. Eliksir Mocy Płn. W.	Χρ. Ελιξίριο Δύναμης Β. Ανέμου
@@ -7840,6 +8068,7 @@ Zamarznięty Wódz Wojenny	Παγωμένος Πολέμαρχος
 Zamarznięty Zwiadowca	Παγωμένος Ανιχνευτής
 Zamarznięty Łowca	Παγωμένος Κυνηγός
 Zamek Przeznaczenia	Κλειδαριά της Μοίρας
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Κλείσε το παιχνίδι και ξεκίνα το μέσω MT2009-Yohara-Patcher.exe - θα κατεβάσει μόνο του τα αρχεία.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	Κλείσε τη συναλλαγή ή το παράθυρο δημιουργίας καταστήματος πριν ενώσεις ή ταξινομήσεις αντικείμενα.
 Zamknij liste	Κλείσιμο λίστας
 Zamknij najpierw handel, sklep i magazyn.	Κλείσε πρώτα τη συναλλαγή, το κατάστημα και την αποθήκη.
@@ -7899,6 +8128,7 @@ Zawiera losowy przedmiot.	Περιέχει ένα τυχαίο αντικείμ�
 Zawiera losowy przedmiot. Może zawierać księgę do nauki 9. umiejętności.	Περιέχει ένα τυχαίο αντικείμενο. Μπορεί να περιέχει βιβλίο για την εκμάθηση της 9ης δεξιότητας.
 Zawiera losowy rzadki przedmiot. Nagroda za pokonanie Bossa Świata.	Περιέχει ένα τυχαίο σπάνιο αντικείμενο. Ανταμοιβή για τη νίκη επί του Αρχηγού του Κόσμου.
 Zawiera losową księgę umiejętności konia.	Περιέχει ένα τυχαίο Βιβλίο Ικανοτήτων Αλόγου.
+Zawiera losową księgę umiejętności peta.	Περιέχει ένα τυχαίο βιβλίο ικανότητας κατοικιδίου.
 Zawiera misję w Wąwozie Północnego Wiatru, za którą otrzymasz nagrodę, jeśli ją pomyślnie ukończysz. Od poziomu: 120.	Περιέχει μια αποστολή στο Φαράγγι του Βόρειου Ανέμου, για την οποία θα λάβεις ανταμοιβή αν την ολοκληρώσεις με επιτυχία. Από επίπεδο: 120.
 Zawiera nagrody dla dzielnych wojowników służących w Dolinie Seungryong.	Περιέχει ανταμοιβές για τους γενναίους πολεμιστές που υπηρετούν στην Κοιλάδα Seungryong.
 Zawiodłeś.	Απέτυχες.
@@ -7909,6 +8139,8 @@ Zaznacz wszystkie	Επιλογή όλων
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	Οι επιλεγμένες αποστολές θα εξαφανιστούν από τη λίστα σαν να μην υπήρξαν ποτέ.
 Zaznaczone: %d z %d	Επιλεγμένα: %d από %d
 Zaznaczony/Losowy cel	Επιλεγμένος/Τυχαίος στόχος
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	Φόρτωσε τις Ανιμασφαίρες σου με 30 ζωές για να αποκτήσεις πρόσβαση στον Ναό του Ζωδιακού.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	Φόρτωσε τις Ανιμασφαίρες σου με 30 ζωές για να αποκτήσεις πρόσβαση στον Ναό του Ζωδιακού. Το αντικείμενο μπορεί να ανταλλαχθεί.
 Założone części zestawu: %d/%d	Εξοπλισμένα μέρη σετ: %d/%d
 Założone części zestawu: %d/2	Εξοπλισμένα μέρη σετ: %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	Φορέθηκε από σένα - ο σύντροφος δεν θα το βγάλει
@@ -7922,6 +8154,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	Μάζεψε εμβλήματα για να τα ανταλλάξεις με σεντούκια ή υλικό αναβάθμισης.
 Zbieranie dla Biologa zamiast bicia poziomow.	Συλλογή για τον Βιολόγο αντί για ανέβασμα επιπέδων.
 Zbierz %(n)s ziół	Μάζεψε %(n)s βότανα
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Μάζεψε 12 Χιονόμπαλες και 12 Κλαδιά Χιονάνθρωπου κι αντάλλαξέ τα με ένα Μαγικό Ραβδί Χιονονιφάδας.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
 Zbierz yang	Μάζεψε yang
 Zbierz zioła	Μάζεψε βότανα
 Zbir Piekielnej Wieży	Μπράβος του Κολαστήριου Πύργου
@@ -7987,6 +8221,8 @@ Zespawnowano bossow: %s/%s.	Έγινε spawn αφεντικών: %s/%s.
 Zestaw %d	Σετ %d
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	Σετ 24 καρτών Okey. Δεξί κλικ για να το προσθέσεις - ένα παιχνίδι Okey κοστίζει 1 σετ καρτών και 30 000 Yang.
 Zestaw Opieki nad Koniem	Κιτ Φροντίδας Αλόγου
+Zestaw Płatków Śniegu (Kometa i Bambi)	Σετ Χιονονιφάδας (Κομήτης και Μπάμπι)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Σετ Χιονονιφάδας (Κομήτης και Μπάμπι);Εμπειρία +50%, ισχυρός εναντίον Metin +3%
 Zestaw kostiumów	Σετ κοστουμιών
 Zestaw kostiumów:	Σετ κοστουμιών: 
 Zestaw:	Σετ: 
@@ -8019,6 +8255,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	Εδάφη συντεχν
 Ziemie neutralne	Ουδέτερα εδάφη
 Ziemiopust 3069 10174	Γηερημιά 3069 10174
 Ziemne Pnącze	Αναρριχώμενο της Γης
+Zimowe Czary	Χειμερινή Μαγεία
+Zimowe Czary (cząstki czaru):	Χειμερινή Μαγεία (κομμάτια του ξορκιού):
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
 Zioła	Βότανα
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Βότανο που άλλαξε από τη δύναμη του Sung Mahi. Απαιτείται για την παρασκευή ελιξιρίων του βόρειου ανέμου. Τα ελιξίρια τα φτιάχνει ο βοτανολόγος Huahn-So (Bokjung, Bakra, Jayang).
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Βότανο που άλλαξε από τη δύναμη του Sung Mahi. Απαιτείται για την παρασκευή ελιξιρίων της γης. Τα ελιξίρια τα φτιάχνει ο βοτανολόγος Huahn-So (Bokjung, Bakra, Jayang).
@@ -8058,6 +8312,7 @@ Zmien poziom konia	Άλλαξε επίπεδο αλόγου
 Zmien range	Αλλαγή βαθμού
 Zmien skille	Αλλαγή δεξιοτήτων
 Zmienia bonusy mitycznego Smoczego Kamienia w oknie Smoczej Alchemii (zakładka zmiany bonusów).	Αλλάζει τα μπόνους ενός μυθικού Δρακόλιθου στο παράθυρο της Αλχημείας Δρακόλιθων (καρτέλα αλλαγής μπόνους).
+Zmienia imię aktywnego peta (dodatkowo 100.000 yang).	Αλλάζει το όνομα του ενεργού κατοικιδίου (επιπλέον 100.000 yang).
 Zmienia imię zwierzaka domowego (100.000 Yang).	Αλλάζει το όνομα του κατοικίδιου (100.000 Yang).
 Zmienia z niewielkim prawdopodobieństwem 6. i 7. bonus. Przeciągnij na przedmiot: ma 12% szansy na zmianę 6. i 7. bonusu, pierwsze 5 bonusów pozostaje bez zmian. Przy niepowodzeniu przedmiot się zużywa, a bonusy zostają takie jak były.	Με μικρή πιθανότητα αλλάζει το 6ο και το 7ο μπόνους. Σύρε το πάνω σε αντικείμενο: έχει 12% πιθανότητα να αλλάξει το 6ο και το 7ο μπόνους, ενώ τα πρώτα 5 μπόνους μένουν αμετάβλητα. Σε περίπτωση αποτυχίας το αντικείμενο καταναλώνεται και τα μπόνους μένουν όπως ήταν.
 Zmienic ceny wszystkich przedmiotow na: %s?	Να αλλάξουν οι τιμές όλων των αντικειμένων σε: %s;
@@ -8158,6 +8413,7 @@ Zrzutka yang	Έρανος Yang
 Zrób miejsce w ekwipunku.	Άδειασε χώρο στο απόθεμά σου.
 Zręczność	Δεξιοτεχνία
 Zsiadam po buffy	Κατεβαίνω για buffs
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Το ξεκαβάλημα βγάζει τη σφραγίδα του υποζυγίου στον εξοπλισμό
 Zsiądź z konia, aby go rozwijać.	Κατέβα από τον ίππο για να τον εκπαιδεύσεις.
 Zung-Seon	Zung-Seon
 Zupa Grzybowa	Μανιταρόσουπα
@@ -8190,6 +8446,7 @@ Zwiększa Obronę	Αυξάνει την Άμυνα
 Zwiększa Obronę i pomaga wygrać.|Wzmacnia: Witalność (++), Siła (+).	Αυξάνει την Άμυνα και βοηθά να νικήσεις.|Ενισχύεται από: Ζωτικότητα (++), Δύναμη (+).
 Zwiększa Szybkośc Ruchu	Αυξάνει την Ταχύτητα Κίνησης
 Zwiększa Szybkość Ruchu o 30 na 30 minut. Efekt utrzymuje się po śmierci.	Αυξάνει την Ταχύτητα Κίνησης κατά 30 για 30 λεπτά. Το αποτέλεσμα διατηρείται μετά τον θάνατο.
+Zwiększa Twoją Szybkość Ataku o 10% na okres 30 minut. Niezdatna do handlu.	Αυξάνει την Ταχύτητα Επίθεσής σου κατά 10% για 30 λεπτά. Δεν ανταλλάσσεται.
 Zwiększa efektywność mikstur regeneracyjnych.	Αυξάνει την αποτελεσματικότητα των φίλτρων αναγέννησης.
 Zwiększa ilość Punktów Energii o 20% przez 30 min.	Αυξάνει τους Πόντους Ενέργειας κατά 20% για 30 λεπτά.
 Zwiększa ilość Punktów Życia o 20% na okres 30 minut.	Αυξάνει τους Πόντους Ζωής κατά 20% για 30 λεπτά.
@@ -8237,6 +8494,7 @@ Zwiększa szanse na przeszywający cios.	Αυξάνει τις πιθανότη�
 Zwiększa szansę na blok ciosów.	Αυξάνει την πιθανότητα να μπλοκάρεις χτυπήματα.
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +12% przy 5 Suplementach i 10 Odłamkach).	Αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae (έως +12% με 5 Συμπληρώματα και 10 Θραύσματα).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +24% przy 5 Suplementach i 10 Odłamkach).	Αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae (έως +24% με 5 Συμπληρώματα και 10 Θραύσματα).
+Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +5% przy 5 Suplementach i 10 Odłamkach).	Αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στη Seon-Hae (έως +5% με 5 Συμπληρώσεις και 10 Θραύσματα).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +6% przy 5 Suplementach i 10 Odłamkach).	Αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae (έως +6% με 5 Συμπληρώματα και 10 Θραύσματα).
 Zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae (do +60% przy 5 Suplementach i 10 Odłamkach).	Αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae (έως +60% με 5 Συμπληρώματα και 10 Θραύσματα).
 Zwiększa szansę na drop Yang.	Αυξάνει την πιθανότητα drop Yang.
@@ -8327,6 +8585,7 @@ Zwykły sklep	Απλό κατάστημα
 Zwykły sklep | %s	Απλό κατάστημα | %s
 Zwój Błyskawicy	Πάπυρος του Κεραυνού
 Zwój Imienia Buffi	Πάπυρος Ονόματος Buffi
+Zwój Imienia Peta	Πάπυρος Ονόματος Κατοικιδίου
 Zwój Inkarnacji	Πάπυρος Ενσάρκωσης
 Zwój Klątwy	Πάπυρος της Κατάρας
 Zwój Lodu	Πάπυρος του Πάγου
@@ -8394,7 +8653,11 @@ Złów ryby	Ψάρεψε
 [NIE]	[ΟΧΙ]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[Αρχεία πελάτη] Ή εκκίνησε το παιχνίδι μέσω του MT2009-Patcher.exe - θα τα κατεβάσει μόνο του από τον πίνακα του διακομιστή.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[Αρχεία πελάτη] Έχεις παλιά αρχεία πελάτη - τα νέα αντικείμενα μπορεί να μη λειτουργούν και οι περιγραφές να μην ταιριάζουν.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Αρχεία πελάτη] Τα αρχεία pack\\dbdata δεν είναι του zip - αποσυμπιέστηκε με το παιχνίδι ανοιχτό;
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[Αρχεία πελάτη] Κατέβασε τα τρέχοντα αρχεία πελάτη στον πίνακα: Επεξεργαστής βάσης δεδομένων -> Εφαρμογή -> Λήψη τρεχόντων αρχείων πελάτη (zip) και αποσυμπίεσέ τα στον φάκελο του παιχνιδιού.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Αρχεία πελάτη] Τα αρχεία σου είναι από άλλο zip από τις τρέχουσες αλλαγές του διακομιστή.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Αρχεία πελάτη] Στον φάκελο του παιχνιδιού δεν υπάρχει dbdata_stamp.txt - αποσυμπιέστηκε το zip αλλού;
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Αρχεία πελάτη] Κλείσε το παιχνίδι και ξεκίνα το μέσω MT2009-Yohara-Patcher.exe ή αποσυμπίεσε το zip του πίνακα (με κλειστό παιχνίδι) απευθείας στον φάκελο του metin2client.exe.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[Αναζήτηση Θησαυρού] Έφτασες σε νέο γύρο!
 [Sklep]	[Κατάστημα]
 [TAK]	[ΝΑΙ]
@@ -8409,8 +8672,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	επιτίθεσαι άμεσα στους εχθρούς.|Ενισχύεται από: Δύναμη (++), Ευκινησία (+), Ζωτικότητα (+).
 autotarget: no Kolejny cel row in the game options	autotarget: δεν υπάρχει γραμμή Επόμενος στόχος στις επιλογές παιχνιδιού
 bez bonusu	χωρίς μπόνους
+bez limitu czasu	χωρίς χρονικό όριο
 bije wszystko w pobliżu	χτυπά ό,τι βρίσκεται κοντά
 bonusów 1-5 spoza warunków	μπόνους 1-5 εκτός των συνθηκών
+brak	λείπει
 brak bonusu	κανένα μπόνους
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8442,6 +8707,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	κάθε (ώρες)
 czas trwania wraca do 100%, bonusy i umiejętności	η διάρκεια επιστρέφει στο 100%, τα μπόνους και οι δεξιότητες
+czeka w miejscu	περιμένει στη θέση του
 czekamy na kolejnego bossa	περιμένουμε τον επόμενο αρχηγό
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	δίνει έως 4 μπόνους - το καθένα ενεργοποιείται μόνο του στη μάχη, με πιθανότητα
 dni	ημέρες
@@ -8470,6 +8736,7 @@ i zmień na GPU TNL.	και άλλαξε σε GPU TNL.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	απαιτούμενη ζημιά. Η έξοδος από τον χάρτη ή η αποσύνδεση
 informacje o niej oraz przedmioty,	πληροφορίες για αυτή και τα αντικείμενα,
 inna mapa	άλλος χάρτης
+jest	υπάρχει
 jeśli wyprawa jest dostępna.	αν η εξόρμηση είναι διαθέσιμη.
 kodu Captcha. Proszę o jego poprawne	κωδικού Captcha. Παρακαλώ εισήγαγέ τον σωστά
 księga Twojej klasy i drogi. Stos liczy się cały.	βιβλίο της τάξης και του μονοπατιού σου. Μετράει ολόκληρη η στοίβα.
@@ -8539,6 +8806,7 @@ rodzaj bez filtra	ο τύπος χωρίς φίλτρο
 rodzaj wyłączony	ο τύπος είναι απενεργοποιημένος
 rozbijają kamień i wchodzą do wieży.	σπάνε την πέτρα και μπαίνουν στον πύργο.
 rozdanie kończy się bez punktów.	η διανομή τελειώνει χωρίς πόντους.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	αποσυμπίεσέ το με κλειστό παιχνίδι απευθείας στον φάκελο του metin2client.exe (αντικατάσταση αρχείων).
 ryby i zapasowe narzędzia.	ψάρια και εφεδρικά εργαλεία.
 ręcznie	χειροκίνητα
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	ο διακομιστής δεν απαντά (λείπει η διόρθωση autohunttest) - δεν ξεκίνησε.
@@ -8593,6 +8861,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	σταμάτησε - ξεκίνησε το κανονικό Αυτόματο Κυνήγι.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	πανοπλίες και κοστούμια μεταξύ τους, εμφανίσεις όπλων με όπλα του ίδιου τύπου.
 zeruje Twoje obrażenia.	μηδενίζει τη ζημιά σου.
+zmiany nie zostały spełnione.	για τη μεταμόρφωση δεν έχουν εκπληρωθεί.
 zmieniła się cena albo ilość	άλλαξε η τιμή ή η ποσότητα
 zostają, a zwierzak zachowuje 80% swojego wieku.	διατηρούνται και το κατοικίδιο κρατά το 80% της ηλικίας του.
 zostanie zresetowany.	θα μηδενιστεί.
@@ -8665,6 +8934,8 @@ zwykłe Auto Łowy zatrzymane.	το κανονικό Αυτόματο Κυνήγ
 Łowca Snów	Παγιδευτής Ονείρων
 Łowienie i kopanie	Ψάρεμα και εξόρυξη
 Łowienie ryb	Ψάρεμα
+Łucznicy	Τοξότες
+Łucznicy: najpierw moby bijące z daleka	Τοξότες: πρώτα τα τέρατα εξ αποστάσεως
 Łucznik	Τοξότης
 Łucznik Gong	Τοξότης Gong
 Łucznik P. Wieży	Τοξότης Κολ. Πύργου
@@ -8715,6 +8986,9 @@ zwykłe Auto Łowy zatrzymane.	το κανονικό Αυτόματο Κυνήγ
 Śnieżna Czapa Leoparda+	Χιονισμένο Καπέλο Λεοπάρδαλης+
 Śnieżna Czapa Zajęcza	Χιονισμένο Καπέλο Λαγού
 Śnieżna Czapa Zajęcza+	Χιονισμένο Καπέλο Λαγού+
+Śnieżna Czar. Różdżka	Μαγικό Ραβδί Χιονονιφάδ.
+Śnieżna Kometa	Κομήτης Χιονονιφάδας
+Śnieżna kula	Χιονόμπαλα
 Śnieżny Bambi	Χιονισμένο Bambi
 Śnieżny Kwiat	Λουλούδι του Χιονιού\r\n
 Śnieżny Leonidas	Χιονισμένος Leonidas
@@ -8760,6 +9034,7 @@ zwykłe Auto Łowy zatrzymane.	το κανονικό Αυτόματο Κυνήγ
 Święty Efekt Zestawu	Ιερό Εφέ Σετ
 Święty Kowal Zestawu	Ιερός Σιδεράς Σετ
 Święty Miecz Bogów+	Ιερό Ξίφος των Θεών+
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Ο Άγιος Βασίλης στις πρωτεύουσες δίνει τη Μαγεία Χιονονιφάδας (από το επίπεδο 60). Με τη μαγεία, τα τέρατα ρίχνουν Χιονόμπαλες και Κλαδιά Χιονάνθρωπου - αντάλλαξέ τα με ένα Μαγικό Ραβδί Χιονονιφάδας, που μεταμορφώνει τα τέρατα σε Χιονάνθρωπους. Ένας νικημένος Χιονάνθρωπος αφήνει ένα Σεντούκι Χιονονιφάδας.
 Święty Odłamek	Ιερό Θραύσμα Δύναμης
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	Ιερό λουλούδι από τον κήπο του Θεού Δράκου. Χρησιμεύει για τη βελτίωση εξοπλισμού.
 Śś	Śś
@@ -8804,142 +9079,3 @@ zwykłe Auto Łowy zatrzymane.	το κανονικό Αυτόματο Κυνήγ
 Żądza Krwi +%.0f	Δίψα για Αίμα +%.0f
 Żż	Żż
 żadne	κανένα
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 31-39. Αντικείμενα επιπέδου 30: Γκρι Αστραφτερό Θραύσμα.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 76-89. Αντικείμενα επιπέδου 75 (π.χ. Σπαθί της Μνησικακίας): Πράσινο Αστραφτερό Θραύσμα.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 90-104. Όπλα, πανοπλίες και κράνη επιπέδου 96: Κίτρινο Αστραφτερό Θραύσμα.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Υλικό που αυξάνει την πιθανότητα προσθήκης 6ου ή 7ου μπόνους στον Seon-Hae. Επίπεδο αντικειμένου: 106-119. Αντικείμενα επιπέδου 105: Κίτρινο Αστραφτερό Θραύσμα.
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Μπορείς να δωρίσεις εμπειρία στη συντεχνία μόνο έως και το επίπεδο 119 (από το επίπεδο 120 όχι).
-Najemnicy	Μισθοφόροι
-Koloseum	Κολοσσαίο
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	Απόκρυψη Buffi (δικών σου και άλλων· οι ενισχύσεις συνεχίζουν να λειτουργούν)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Το πρόγραμμα-πελάτης σου είναι παλιό (πελάτης %s, ο διακομιστής απαιτεί %s) - εκτέλεσε το patcher της Yohara.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Το πρόγραμμα-πελάτης σου είναι πολύ νέο για αυτή την έκδοση διακομιστή (πελάτης %s, διακομιστής %s) - ενημέρωσε τον διακομιστή (launcher/VPS).
-Poz. / CL	Επίπ. / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Η θέση σου: %d   (Επίπεδο Πρωταθλητή: %d, εμπ.: %s)
-Łucznicy	Τοξότες
-Łucznicy: najpierw moby bijące z daleka	Τοξότες: πρώτα τα τέρατα εξ αποστάσεως
-Echo Siły	Αντίλαλος Δύναμης
-Echo Umiejętności	Αντίλαλος Ικανότητας
-Wzmocnienie Echa	Ενίσχυση Αντίλαλου
-Przebudzenie Echa	Αφύπνιση Αντίλαλου
-Echa Mocy	Αντίλαλοι της Δύναμης
-Czas gry	Χρόνος παιχνιδιού
-Włączone - Buffi rzuca to wzmocnienie.	Ενεργό - Η Buffi ρίχνει αυτή την ενίσχυση.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Ανενεργό - Η Buffi δεν θα ρίχνει αυτή την ενίσχυση.
-Kliknij, aby włączyć lub wyłączyć.	Κάντε κλικ για ενεργοποίηση ή απενεργοποίηση.
-YOHARA+ i misje	YOHARA+ και αποστολές
-Do EQ	Στο σάκο
-W slocie	Μένει
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Το ξεκαβάλημα βγάζει τη σφραγίδα του υποζυγίου στον εξοπλισμό
-Księga Lidera+	Βιβλίο του Αρχηγού+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Όσο ο αρχηγός της ομάδας είναι εξοπλισμένος με αυτό το βιβλίο, η ομάδα κερδίζει 100% περισσότερους πόντους εμπειρίας. (Δεν μεταβιβάζεται!)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); gr machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	Event Χιονονιφάδας
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Ανταλλαγή με 1 Μαγικό Ραβδί Χιονονιφάδας
-Wymiany możesz dokonać 3x podczas eventu.	Μπορείς να ανταλλάξεις 3x κατά τη διάρκεια του event.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Μπορείς να ανταλλάξεις 5x μέσα σε 24 ώρες. Υπόλοιπος χρόνος μέχρι τον μηδενισμό:
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Μπορείς να ανταλλάξεις 5x μέσα σε 24 ώρες. Υπόλοιπος χρόνος μέχρι τον μηδενισμό: -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Μάζεψε 12 Χιονόμπαλες και 12 Κλαδιά Χιονάνθρωπου κι αντάλλαξέ τα με ένα Μαγικό Ραβδί Χιονονιφάδας.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Μπορεί να ανταλλαχθεί με 15 Μαγικά Ραβδιά Χιονονιφάδας.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Μπορείς να αποκτήσεις Χιονόμπαλες νικώντας τέρατα, όσο είναι ενεργή η Μαγεία Χιονονιφάδας.
-Śnieżna kula	Χιονόμπαλα
-Gałązka bałwana	Κλαδί Χιονάνθρωπου
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Μπορείς να αποκτήσεις Κλαδιά Χιονάνθρωπου νικώντας τέρατα, όσο είναι ενεργή η Μαγεία Χιονονιφάδας.
-Otrzymujesz 1 śnieżkę.	Έλαβες 1 Χιονόμπαλα.
-Otrzymujesz 1 gałązkę bałwana.	Έλαβες 1 Κλαδί Χιονάνθρωπου.
-Spróbuj ponownie za %d min.	Παρακαλούμε δοκίμασε ξανά σε %d λεπτά.
-Event Płatków Śniegu dobiegł końca.	Το Event Χιονονιφάδας έχει ολοκληρωθεί.
-Rozpoczął się Event Płatków Śniegu.	Το Event Χιονονιφάδας ξεκίνησε.
-Nie możesz już tego zrobić, ponieważ event skończył się.	Δεν μπορείς να το κάνεις πια αυτό, επειδή το event έληξε.
-Nie możesz już tego wymienić.	Δεν μπορείς πια να το ανταλλάξεις αυτό.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Χρειάζεσαι ακόμη 15 Μαγικά Ραβδιά Χιονονιφάδας.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Η ανταλλαγή δεν είναι δυνατή. Μπορείς να ανταλλάξεις ξανά σε:
-Masz za mało śnieżek lub gałązek bałwana.	Δεν έχεις αρκετές Χιονόμπαλες ή Κλαδιά Χιονάνθρωπου.
-Wziąć udział mogą tylko postaci od poziomu 60.	Μόνο χαρακτήρες από το επίπεδο 60 και πάνω μπορούν να λάβουν μέρος.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Event Χιονονιφάδας: Αποκτάς τη Μαγεία Χιονονιφάδας
-Nie możesz posiadać jeszcze większej liczby śnieżek.	Δεν μπορείς να έχεις περισσότερες Χιονόμπαλες.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Δεν μπορείς να έχεις περισσότερα Κλαδιά Χιονάνθρωπου.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Οι προϋποθέσεις (μπουντρούμι, χάρτης event, ακατάλληλο επίπεδο τεράτων, κανένα τέρας κοντά)
-zmiany nie zostały spełnione.	για τη μεταμόρφωση δεν έχουν εκπληρωθεί.
-Czar Płatków Śniegu	Μαγεία Χιονονιφάδας
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Μπορείς να αποκτήσεις Χιονόμπαλες και Κλαδιά Χιονάνθρωπου από νικημένα τέρατα.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Event Χιονονιφάδας: το παράθυρο του event θα έρθει με μια ενημέρωση του client. Τις ανταλλαγές τις κάνεις στον Άγιο Βασίλη στην πρωτεύουσα.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Αποκτάς ένα Μαγικό Ραβδί Χιονονιφάδας.
-Otrzymujesz Śnieżnego Bambi.	Αποκτάς έναν Μπάμπι Χιονονιφάδας.
-Otrzymujesz Śnieżną Kometę.	Αποκτάς έναν Κομήτη Χιονονιφάδας.
-bez limitu czasu	χωρίς χρονικό όριο
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Μαγεία Χιονονιφάδας;Μπορείς να αποκτήσεις Χιονόμπαλες και Κλαδιά Χιονάνθρωπου από νικημένα τέρατα.;Εμπειρία +30%, πιθανότητα πτώσης αντικειμένων +5%, δυνατός κατά τεράτων +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Ο Άγιος Βασίλης στις πρωτεύουσες δίνει τη Μαγεία Χιονονιφάδας (από το επίπεδο 60). Με τη μαγεία, τα τέρατα ρίχνουν Χιονόμπαλες και Κλαδιά Χιονάνθρωπου - αντάλλαξέ τα με ένα Μαγικό Ραβδί Χιονονιφάδας, που μεταμορφώνει τα τέρατα σε Χιονάνθρωπους. Ένας νικημένος Χιονάνθρωπος αφήνει ένα Σεντούκι Χιονονιφάδας.
-Śnieżna Czar. Różdżka	Μαγικό Ραβδί Χιονονιφάδ.
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Με αυτό μπορείς να μεταμορφώσεις σε Χιονάνθρωπους τα κοντινά τέρατα στο εύρος επιπέδων σου (έως 8 τέρατα). Δεν μπορούν να μεταμορφωθούν τέρατα-αρχηγοί ή Λίθοι Metin, και στα μπουντρούμια το ραβδί δεν λειτουργεί. Ο χρόνος ηρεμίας είναι 30 λεπτά. Προσοχή! Ακόμη κι αν δεν υπάρχουν κοντά τέρατα που μπορούν να μεταμορφωθούν, το ραβδί καταναλώνεται με τη χρήση! Event Χιονονιφάδας.
-Skrzynia Płatków Śniegu	Σεντούκι Χιονονιφάδας
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Αυτό το σεντούκι με διάφορες ανταμοιβές το άφησε ένας Χιονάνθρωπος. Μη εμπορεύσιμο. Event Χιονονιφάδας.
-Śnieżna Kometa	Κομήτης Χιονονιφάδας
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; gr machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	Επίπεδο 2.
-Stopień 3.	Επίπεδο 3.
-Stopień 4.	Επίπεδο 4.
-Kamień Metin	Λίθος Metin
-Zimowe Czary	Χειμερινή Μαγεία
-Zimowe Czary (cząstki czaru):	Χειμερινή Μαγεία (κομμάτια του ξορκιού):
-jest	υπάρχει
-brak	λείπει
-Otrzymano	Αποκτήθηκε
-Nie otrzymano	Δεν αποκτήθηκε
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Μαγεία Χιονονιφάδας;Μπορείς να αποκτήσεις Χιονόμπαλες και Κλαδιά Χιονάνθρωπου από νικημένα τέρατα.;Εμπειρία +30%, πιθανότητα πτώσης αντικειμένων +5%, δυνατός κατά τεράτων +3%;Με Επίπεδο Πρωταθλητή: +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Εμπειρία +30%, πιθανότητα πτώσης αντικειμένων +5%, δυνατός κατά τεράτων +3%
-Z poziomem Czempiona: +50%, +10%, +5%	Με Επίπεδο Πρωταθλητή: +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Σετ Χιονονιφάδας (Κομήτης και Μπάμπι);Εμπειρία +50%, ισχυρός εναντίον Metin +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	Σετ Χιονονιφάδας (Κομήτης και Μπάμπι)
-Doświadczenie +50%, silny przeciwko Metinom +3%	Εμπειρία +50%, ισχυρός εναντίον Metin +3%
-Stopień 2.: Otrzymano	Επίπεδο 2.: Αποκτήθηκε
-Stopień 2.: Nie otrzymano	Επίπεδο 2.: Δεν αποκτήθηκε
-Stopień 3.: Otrzymano	Επίπεδο 3.: Αποκτήθηκε
-Stopień 3.: Nie otrzymano	Επίπεδο 3.: Δεν αποκτήθηκε
-Stopień 4.: Otrzymano	Επίπεδο 4.: Αποκτήθηκε
-Stopień 4.: Nie otrzymano	Επίπεδο 4.: Δεν αποκτήθηκε
-Kamień Metin: Otrzymano	Λίθος Metin: Αποκτήθηκε
-Kamień Metin: Nie otrzymano	Λίθος Metin: Δεν αποκτήθηκε
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Δεν αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin λείπει
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Δεν αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. λείπει, Λίθος Metin υπάρχει
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Δεν αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. λείπει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Δεν αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. λείπει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Χειμερινή Μαγεία;Επίπεδο 2.: Αποκτήθηκε;Επίπεδο 3.: Αποκτήθηκε;Επίπεδο 4.: Αποκτήθηκε;Λίθος Metin: Αποκτήθηκε;Μάζεψε και τα τέσσερα και θα λάβεις τη Μαγεία Χιονονιφάδας.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Επίπεδο 2. υπάρχει, Επίπεδο 3. υπάρχει, Επίπεδο 4. υπάρχει, Λίθος Metin υπάρχει
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	Στον φάκελο του παιχνιδιού δεν υπάρχει dbdata_stamp.txt - αποσυμπιέστηκε το zip αλλού;
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Τα αρχεία pack\\dbdata δεν είναι του zip - αποσυμπιέστηκε με το παιχνίδι ανοιχτό;
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	Τα αρχεία σου είναι από άλλο zip από τις τρέχουσες αλλαγές του διακομιστή.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Κλείσε το παιχνίδι και ξεκίνα το μέσω MT2009-Yohara-Patcher.exe - θα κατεβάσει μόνο του τα αρχεία.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Ή στον πίνακα: Επεξεργαστής βάσης δεδομένων -> Εφαρμογή -> Λήψη τρεχόντων αρχείων πελάτη (zip),
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	αποσυμπίεσέ το με κλειστό παιχνίδι απευθείας στον φάκελο του metin2client.exe (αντικατάσταση αρχείων).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Αρχεία πελάτη] Κλείσε το παιχνίδι και ξεκίνα το μέσω MT2009-Yohara-Patcher.exe ή αποσυμπίεσε το zip του πίνακα (με κλειστό παιχνίδι) απευθείας στον φάκελο του metin2client.exe.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Αρχεία πελάτη] Στον φάκελο του παιχνιδιού δεν υπάρχει dbdata_stamp.txt - αποσυμπιέστηκε το zip αλλού;
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Αρχεία πελάτη] Τα αρχεία pack\\dbdata δεν είναι του zip - αποσυμπιέστηκε με το παιχνίδι ανοιχτό;
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Αρχεία πελάτη] Τα αρχεία σου είναι από άλλο zip από τις τρέχουσες αλλαγές του διακομιστή.

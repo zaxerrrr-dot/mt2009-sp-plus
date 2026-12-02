@@ -229,7 +229,6 @@ Admirał Angmur pragnie ci podziękować. Udaj się[ENTER]do niego. 	L'Ammiragli
 Admirał Angmur prosi cię o pomoc. Dowiedz się,[ENTER]czego on chce. 	L'Ammiraglio Angmur ha bisogno di te. Scopri di[ENTER]cosa ha bisogno.
 Admirał Angmur prosi cię o pomoc. Idź do niego. 	L'Ammiraglio Angmur ha richiesto il tuo aiuto.[ENTER]Raggiungilo.
 Admirał Angmur znów potrzebuje twojej pomocy. Idź[ENTER]do niego. 	L'Ammiraglio Angmur ha bisogno nuovamente del tuo[ENTER]aiuto.[ENTER]Raggiungilo.
-Agent Lądowy: 	Ã„Ã©Ã¡Ã·Ã¥Ã©Ã±Ã©Ã³Ã´ÃžÃ² ÃŠÃ´Ã§Ã¬ÃœÃ´Ã¹Ã­:
 Agwi nie można tak po prostu zgładzić jak[ENTER]zwykłych demonów. My, Wojownicy Mroku,[ENTER]wypróbowaliśmy już wszystkiego, ale bez[ENTER]powodzenia. 	Diversamente dagli altri demoni, gli Agwi non[ENTER]sono facili da uccidere. Noi Guerrieri dell'Ombra[ENTER]abbiamo tentato l'impossibile, ma non ci siamo[ENTER]mai riusciti.
 Ah! To jest to! 	Ah, ecco.
 Ah! To wspaniałe uczucie! 	Ah, questa sensazione! Me la gusto in eterno!
@@ -521,7 +520,6 @@ Chce, abyś z tych trzech elementów zrobił Łzę[ENTER]Niebios. 	Vorrebbe che 
 Chce, żebym uporządkował te wachlarze według siły[ENTER]ataku? To proste! Wachlarz Ptasi, Wachlarz[ENTER]Potrójny, Wachlarz Wodny i Wachlarz Żurawi. Masz? 	Vuole una lista dei ventagli ordinati per valore[ENTER]di attacco?[ENTER]È davvero semplice: ventaglio paradisiaco,[ENTER]ventaglio triplo, ventaglio acquatico e ventaglio[ENTER]della gru.
 Chcemy pokoju i prywatności! Prosimy! 	Chiediamo pace e serenità! Per favore!
 Chcesz dalej opierać się śmierci? 	Vuoi resistere ancora a lungo alla morte?
-Chcesz kupić tą ziemię? 	ÃˆÃ�Ã«Ã¥Ã©Ã² Ã­Ã¡ Ã¡Ã£Ã¯Ã±ÃœÃ³Ã¥Ã©Ã² Ã´Ã¯ ÃªÃ´ÃžÃ¬Ã¡;
 Chcesz mnie wyzwać na pojedynek? Zgadzam się! 	Osi affrontarmi? Ma bravo!
 Chcesz otworzyć Magazyn?[ENTER]W takim razie musisz mi zapłacić.[ENTER]Dzisiaj mam dobry humor, będzie Cię to kosztowało[ENTER]tylko 500 Yang.[ENTER][ENTER]Więc - jesteś zainteresowany, huh?[ENTER]To naprawdę tanio. 	Vuoi usare il magazzino?[ENTER]Dovrai pagare per l'utilizzo, ma mi trovi di buon[ENTER]umore oggi, e te lo farò utilizzare per 500 yang.[ENTER]Cosa ne pensi? È un buon prezzo, no?[ENTER]Hahaha!
 Chcesz otworzyć Magazyn?[ENTER]W takim razie musisz mi zapłacić.[ENTER]Dzisiaj mam dobry humor, będzie Cię to kosztowało[ENTER]tylko 500 Yang.[ENTER]Więc - jesteś zainteresowany, huh? To naprawdę[ENTER]tanio. 	Vuoi usare il magazzino?[ENTER]Dovrai pagare per l'utilizzo, ma mi trovi di buon[ENTER]umore oggi, e te lo farò utilizzare per 500 yang.[ENTER]Cosa ne pensi? È un buon prezzo, no?[ENTER]Hahaha!
@@ -1382,8 +1380,6 @@ Giganci są bardzo potężnymi przeciwnikami.[ENTER]Ale nie mamy innego wyjścia
 Gigantyczne Niedźwiedzie 	Orsi scuri giganti
 Gildia 	Gilda
 Gildia %s mam dobra szansę wygrania z gildią %s[ENTER]%d pkt.[ENTER]Na która gildię chcesz postawić? 	La gilda %s ha buone possibilità di vincere[ENTER]contro la gilda %s con %d punto/i.[ENTER]Su quale gilda vuoi scommettere?
-Gildia nabyła teren! 	Ã‡ Ã³ÃµÃ­Ã´Ã¥Ã·Ã­ÃŸÃ¡ Ã¡Ã£Ã¼Ã±Ã¡Ã³Ã¥ Ã´Ã¯ ÃªÃ´ÃžÃ¬Ã¡!
-Gildia, która posiada już swój teren nie może[ENTER]kupić następnego. 	ÃŒÃ©Ã¡ Ã³ÃµÃ­Ã´Ã¥Ã·Ã­ÃŸÃ¡, Ã°Ã¯Ãµ Ã�Ã·Ã¥Ã© ÃžÃ¤Ã§ Ã�Ã­Ã¡ ÃªÃ´ÃžÃ¬Ã¡, Ã¤Ã¥ Ã¬Ã°Ã¯Ã±Ã¥ÃŸ[ENTER]Ã­Ã¡ Ã¡Ã£Ã¯Ã±ÃœÃ³Ã¥Ã© ÃªÃ© ÃœÃ«Ã«Ã¯.
 Gilotynowe Ostrze 	Lama della decapitazione
 Giń!	Muori!
 Giń! 	Muori!
@@ -1804,13 +1800,11 @@ Jestem taki głodny... walcz ze mną! 	La mia pancia deciderà questa lotta!
 Jestem taki silny! Potrafię udźwignąć wielki ciężar! 	Guarda come sono forte: riesco a sventolare questa gigante clava!
 Jestem taki zajęty! 	Sono così occupato!
 Jestem Thorr Sarch! Czego ode mnie chcesz?[ENTER]Nie umarłem, wrócę do żywych. Będą mnie wspierać[ENTER]legiony wojowników![ENTER][ENTER]Zakończyłeś Wojnę Królestw.[ENTER]Wszyscy uczestnicy zostaną przeniesieni do miasta. 	Io sono Thorr Sarch! Cosa avete intenzione di[ENTER]fare? Non sono morto, il mio esercito mi seguirà![ENTER]Avete concluso la battaglia del regno. Tutti[ENTER]verranno riportati al villaggio.
-Jestem tylko Agentem Lądowym.[ENTER]Nie mogę obniżyć ceny.[ENTER]Proszę, przynieś mi więcej Yang. 	Ã…ÃŸÃ¬Ã¡Ã© Ã¬Ã¼Ã­Ã¯ Ã„Ã©Ã¡Ã·Ã¥Ã©Ã±Ã©Ã³Ã´ÃžÃ² ÃŠÃ´Ã§Ã¬ÃœÃ´Ã¹Ã­, Ã¤Ã¥ Ã¬Ã°Ã¯Ã±Ã¾ Ã­Ã¡[ENTER]Ã·Ã¡Ã¬Ã§Ã«Ã¾Ã³Ã¹ Ã´Ã§Ã­ Ã´Ã©Ã¬Ãž. Ã–Ã�Ã±Ã¥ Ã°Ã¥Ã±Ã©Ã³Ã³Ã¼Ã´Ã¥Ã±Ã¡ Yang.
 Jestem w dużej jaskini gdzie żyją małpy, ale[ENTER]nawet tu ilość złej energii jest[ENTER]niewystarczająca. Czas ucieka... Nie ma[ENTER]specjalnych metod. Każdy jest wstrząśnięty z[ENTER]powodu strachu. Nie chcę myśleć co się może stać[ENTER]gdy zawiodę. Czy uda nam się znaleźć miejsce[ENTER]zanim nadciągnie kawaleria Lee Seop? 	Sono nel cuore della grotta abitata dalle[ENTER]scimmie. I miei compagni tremano di paura, ma[ENTER]l'energia negativa accumulata non basta nemmeno[ENTER]qui.[ENTER]Il tempo scorre velocissimo e l'esercito di Lee[ENTER]Seop si avvicina sempre più. Chissà se ce la[ENTER]faremo...
 Jestem Wonda-Rim, bratanek Chaegiraba. Mój wujek[ENTER]jest bardzo sławnym biologiem! Znasz go? Zajmuje[ENTER]się sporządzaniem mikstur z przeróżnych ziół.[ENTER]Odkrył, że jeśli zmiesza się 100 Wód Bo z Morwą,[ENTER]to można otrzymać bardzo silną ochronę przed[ENTER]magią. Z tego co wiem, Huahn-So jest w stanie[ENTER]przygotować taką miksturę. Wystarczy, że dasz mu[ENTER]odpowiednie składniki. 	Sono Wonda-Rim, il nipote di Chaegirab. Mio zio è[ENTER]famosissimo! Lo conosci? Fa molti esperimenti con[ENTER]pozioni ed erbe. Durante uno dei suoi esperimenti[ENTER]ha scoperto che, mischiando 100 unità di acqua Bo[ENTER]con un albero di more, si ottiene una pozione in[ENTER]grado di proteggere dall'energia magica. A quanto[ENTER]pare, se gli porti gli ingredienti giusti,[ENTER]Huahn-So è in grado di produrre pozioni di questo[ENTER]tipo.
 Jestem Yaholo, Strażnik Ołtarza Mocy.[ENTER]Budynek ten umożliwia posiadanie większej ilości[ENTER]członków w gildii.[ENTER]Wraz ze wzrostem potęgi gildii, możesz[ENTER]rozbudowywać Ołtarz Mocy i w ten sposób przyjąć[ENTER]więcej członków do gildii. 	Sono Yaholo, il guardiano dell'altare. Questa[ENTER]struttura ti permetterà di includere ulteriori[ENTER]membri. Al crescere della forza della tua gilda,[ENTER]sarai in grado di migliorare l'altare e di[ENTER]conseguenza di includere sempre più membri.
 Jestem zajęta tutaj w sklepie i nie mogę sama jej[ENTER]zdobyć. Jeśli przyniesiesz mi Butelkę,[ENTER]odpowiednio Cię wynagrodzę. 	Sono occupata qui e non posso andarci da sola. Se[ENTER]mi porti la bottiglia,ti ricompenserò.
 Jestem zajęty. 	Ho da fare.
-Jestem Zarządcą tego terenu i odpowiadam za jego[ENTER]sprzedaż. Zanim potwory opanowały ląd na[ENTER]kontynencie, nie brakowało nam ziemi i wszyscy[ENTER]ludzie byli zadowoleni. Teraz sprzedaję ziemie[ENTER]tylko pod tereny dla gildii. Robię interesy tylko[ENTER]z przywódcami gildii.[ENTER]Czy chcesz kupić ten teren? 	Ã…ÃŸÃ¬Ã¡Ã© Ã„Ã©Ã¡Ã·Ã¥Ã©Ã±Ã©Ã³Ã´ÃžÃ² ÃŠÃ´Ã§Ã¬ÃœÃ´Ã¹Ã­ ÃªÃ¡Ã© ÃµÃ°Ã¥Ã½Ã¨ÃµÃ­Ã¯Ã² Ã£Ã©Ã¡ Ã´Ã§Ã­[ENTER]Ã°Ã¾Ã«Ã§Ã³Ã§ Ã´Ã¹Ã­ ÃªÃ´Ã§Ã¬ÃœÃ´Ã¹Ã­. Ã�Ã±Ã©Ã­ Ã´Ã¡ Ã´Ã�Ã±Ã¡Ã´Ã¡ ÃªÃ¡Ã´Ã¡Ã«ÃœÃ¢Ã¯ÃµÃ­ Ã´Ã§[ENTER]Ã£Ã§ Ã³Ã´Ã¯ ÃªÃ�Ã­Ã´Ã±Ã¯ Ã´Ã§Ã² Ã§Ã°Ã¥ÃŸÃ±Ã¯Ãµ, Ã¤Ã¥Ã­ Ã¥ÃŸÃ·Ã¡Ã¬Ã¥ Ã�Ã«Ã«Ã¥Ã©Ã¸Ã§ Ã£Ã§Ã²[ENTER]ÃªÃ¡Ã© Ã¼Ã«Ã¯Ã© ÃžÃ´Ã¡Ã­ Ã©ÃªÃ¡Ã­Ã¯Ã°Ã¯Ã©Ã§Ã¬Ã�Ã­Ã¯Ã©. Ã”Ã¾Ã±Ã¡ Ã°Ã¯ÃµÃ«ÃœÃ¹ Ã£Ã§ Ã¬Ã¼Ã­Ã¯[ENTER]Ã³Ã¥ Ã¡Ã±Ã·Ã§Ã£Ã¯Ã½Ã² Ã³ÃµÃ­Ã´Ã¥Ã·Ã­Ã©Ã¾Ã­, Ã°Ã¯Ãµ Ã·Ã±Ã§Ã³Ã©Ã¬Ã¯Ã°Ã¯Ã©Ã¯Ã½Ã­ Ã´Ã§ Ã£Ã§[ENTER]Ã£Ã©Ã¡ Ã´Ã§Ã­ Ã³ÃµÃ­Ã´Ã¥Ã·Ã­ÃŸÃ¡. ÃˆÃ�Ã«Ã¥Ã©Ã² Ã­Ã¡ Ã¡Ã£Ã¯Ã±ÃœÃ³Ã¥Ã©Ã² Ã´Ã¯ ÃªÃ´ÃžÃ¬Ã¡;
 Jesteś bardzo dzielny. Życzę ci powodzenia w[ENTER]głębi tego przerażającego miejsca... 	Sei davvero molto coraggioso. Ti auguro buona[ENTER]fortuna nelle viscere di questo luogo[ENTER]terribile...
 Jesteś bardzo odważny.[ENTER]Myślę, że możesz pokonać ten Gang. 	Sei davvero in gamba. Credo che saprai[ENTER]sconfiggere la banda del vento oscuro.
 Jesteś dokuczliwy![ENTER]Co powiesz na służenie Królestwu? Tam gdzieś jest[ENTER]Tajemna Sekta wyznająca mroczną religię. Złap 100[ENTER]członków tej sekty i przynieś ich tu. Masz 30[ENTER]minut. 	Sei noioso![ENTER][ENTER]Come sarebbe servire di nuovo il regno? Da[ENTER]qualche parte, c'è una setta esoterica, che segue[ENTER]una fede oscura. Cattura 100 membri di questa[ENTER]setta e portali qui. Hai a disposizione 30[ENTER]minuti.
@@ -1967,7 +1961,6 @@ Joan 	Joan
 Jubiler: 	Gioielliere:
 Jungrang 	Jungrang
 Już Ci ją dałem![ENTER]Zapomniałeś o tym?! 	Te l'ho già dato, te ne sei dimenticato?
-Już Ci mówiłem, nie mogę sprzedawać terenów[ENTER]każdemu. Mam nadzieję, że mnie rozumiesz... 	Ã“Ã¯Ãµ Ã¥ÃŸÃ°Ã¡ ÃžÃ¤Ã§ Ã¼Ã´Ã©, Ã¤Ã¥Ã­ Ã°Ã¯ÃµÃ«ÃœÃ¹ ÃªÃ´ÃžÃ¬Ã¡Ã´Ã¡ Ã³Ã´Ã¯Ã­[ENTER]Ã¯Ã°Ã¯Ã©Ã¯Ã­Ã¤ÃžÃ°Ã¯Ã´Ã¥. Ã…Ã«Ã°ÃŸÃ¦Ã¹ Ã­Ã¡ ÃªÃ¡Ã´Ã¡Ã«Ã¡Ã¢Ã¡ÃŸÃ­Ã¥Ã©Ã².
 Już inna grupa próbuje zabić Smoka. Musisz[ENTER]poczekać chwilę, aby wkroczyć do Świątyni Smoka. 	Un altro gruppo sta tentando di uccidere il[ENTER]Drago. Dovrai aspettare un attimo prima di poter[ENTER]entrare nel Tempio del Drago.
 Już jesteś z powrotem? Ale po okolicy kręci się[ENTER]jeszcze parę Ogrów. Załatw je wszystkie! 	Sei già di ritorno? Ci sono ancora degli Ogre in[ENTER]giro. Annientali tutti, dai!
 Już jesteś z powrotem? Co... co się stało? Mów! 	Sei già rientrato? Come dici? Qualcosa è andato[ENTER]storto? Racconta!
@@ -4951,7 +4944,6 @@ Ten przeklęty niedźwiedź zniszczył moją Wędkę! 	Quel dannato orso mi ha r
 Ten Skrypt Karapaks jest niestety uszkodzony i[ENTER]nie mogę go użyć. Przynieś mi inny. 	Purtroppo questo Manoscritto di Carapax è stato[ENTER]danneggiato e non posso utilizzarlo. Portamene un[ENTER]altro.
 Ten szalony Dozorca zawsze przysyła mi dzieci![ENTER]Jesteś zbyt młody, wróć kiedy podrośniesz. 	Questo strampalato magazziniere mi manda sempre[ENTER]dei ragazzini. Non sei ancora pronto! Torna[ENTER]quando sarai cresciuto!
 Ten tam jest fajnie tłuściutki. Jest mój! 	Quello lì è bello grasso. Sarà mio!
-Ten teren został już sprzedany innej gildii.[ENTER]Przykro mi. 	Ã�ÃµÃ´Ã¼ Ã´Ã¯ ÃªÃ´ÃžÃ¬Ã¡ Ã�Ã·Ã¥Ã© Ã°Ã¹Ã«Ã§Ã¨Ã¥ÃŸ ÃžÃ¤Ã§ Ã³Ã¥ ÃœÃ«Ã«Ã§ Ã³ÃµÃ­Ã´Ã¥Ã·Ã­ÃŸÃ¡.[ENTER]Ã‹ÃµÃ°ÃœÃ¬Ã¡Ã©.
 Ten topór służy mi od ponad 20 lat. 	Questa ascia mi ha ben servito per 20 anni.
 Ten zwiędnięty Kwiat nie jest zbyt dekoracyjny.[ENTER]Tyle prac na nic! 	È impensabile usare questo fiore appassito per la[ENTER]decorazione. Tanto lavoro per niente!
 Ten... pierścień... to moja Obrączka! Teraz mój[ENTER]mąż może spoczywać w pokoju... Schowam tą[ENTER]Obrączkę razem z listem ode mnie. Od teraz będę[ENTER]żyła samotnie. Odzyskałam chociaż Obrączkę. To[ENTER]miłe uczucie. Jestem Ci bardzo wdzięczna. 	Questo anello... è la fede nuziale![ENTER]Ora mio marito può riposare in pace. Nasconderò[ENTER]questo anello insieme ad una mia lettera. D'ora[ENTER]in poi vivrò da sola, ma almeno ho riavuto la sua[ENTER]fede.[ENTER]È confortante. Non riuscirò mai a ringraziarti[ENTER]abbastanza.
@@ -5201,7 +5193,6 @@ Tutaj, za niewielką ilość pieniędzy będą twoje. 	Ecco, in cambio di una pi
 Twierdza Czerwonego Smoka 	Fortezza del Drago Rosso
 Twoja broń przybrała kolor czarny. Udaj się z[ENTER]powrotem do Yon-I-Walker. 	La tua arma si è colorata di nero. Torna da[ENTER]Camminatore Yon-I.
 Twoja fryzura należy jeszcze do starego systemu.[ENTER]Wymienię ją na przedmiot z fryzurą nowego systemu[ENTER]kostiumów, aby nie przepadła. Jest to bardzo[ENTER]prosta sprawa. Mam wymienić teraz twoją fryzurę? 	La tua pettinatura rientra nel vecchio sistema.[ENTER]La scambierò con un item-pettinatura del nuovo[ENTER]Sistema dei Costumi in modo che tu non la perda.[ENTER]È un procedimento molto semplice. Vuoi scambiare[ENTER]la pettinatura adesso?
-Twoja gildia nie osiągnęła jeszcze odpowiedniego[ENTER]poziomu. Przykro mi. 	Ã‡ Ã³ÃµÃ­Ã´Ã¥Ã·Ã­ÃŸÃ¡ Ã³Ã¯Ãµ Ã¤Ã¥Ã­ Ã�Ã·Ã¥Ã© Ã´Ã¯ Ã¡Ã°Ã¡Ã©Ã´Ã¯Ã½Ã¬Ã¥Ã­Ã¯ Ã¥Ã°ÃŸÃ°Ã¥Ã¤Ã¯[ENTER]Ã¡ÃªÃ¼Ã¬Ã§. Ã‹ÃµÃ°ÃœÃ¬Ã¡Ã©.
 Twoja grupa wkroczyła już do lochów. 	Il tuo gruppo è già entrato nel sotterraneo.
 Twoja Inteligencja 	La tua intelligenza
 Twoja mama jest taka szczęśliwa, że jesteś zdrowy. 	La tua mamma è così felice che stai bena.
@@ -5800,7 +5791,6 @@ Wróć na 1. Poziom 	Ritorno al primo piano
 Wróć później. 	Torna dopo
 Wróć szybko do Handlarki Różności. 	Torna subito dalla Bottegaia.
 Wróć z %s x Olejek Piżmowy. 	Torna con %s unità di Olio al muschio!
-Wróć, gdy zdecydujesz co chcesz zrobić...[ENTER]Kto pierwszy ten lepszy. 	Â¸Ã«Ã¡ Ã®Ã¡Ã­Ãœ Ã¼Ã´Ã¡Ã­ Ã¡Ã°Ã¯Ã¶Ã¡Ã³ÃŸÃ³Ã¥Ã©Ã² Ã´Ã© Ã­Ã¡ ÃªÃœÃ­Ã¥Ã©Ã². Ã�Ã±Ã¾Ã´Ã¡[ENTER]Ã�Ã«Ã¡, Ã¬Ã¥Ã´Ãœ Ã¡Ã£Ã¼Ã±Ã¡Ã³Ã¥.
 Wschodnia plaża 	Spiaggia est
 Wskazana postać nie posiada wymaganego[ENTER]doświadczenia do zarządzania Gildią.[ENTER](minimum 40 poziom) 	Il giocatore scelto non ha abbastanza esperienza[ENTER]per poter assumere il ruolo di capo gilda[ENTER](livello minimo 40)
 Wskazówka 	L'indizio
@@ -5951,7 +5941,6 @@ Wyruszam niezwłocznie! 	Me ne vado subito!
 Wyrzut 	Penetrazione
 Wysonduj Gromiste Góry i zdaj raport Admirałowi[ENTER]Angmurowi. 	Esplora i Monti Tonanti e fai un resoconto[ENTER]all'Ammiraglio Angmur.
 Wyspa, na której śpią złe smoki... Hm, chyba miał[ENTER]na myśli Skałę Mrocznego Smoka, niezbadaną wyspę,[ENTER]leżącą daleko stąd. Nie martw się, nawet jeśli[ENTER]nie osiągnęliśmy tego, co zamierzaliśmy, jesteśmy[ENTER]ci bardzo wdzięczni. Bez ciebie nigdy nie[ENTER]odkrylibyśmy przyczyny tego całego Zła, które[ENTER]czaiło się w Diabelskich Katakumbach. 	L'isola sulla quale dormono i draghi...[ENTER]Hmm, credo si intenda la Roccia del Drago Scuro,[ENTER]un'isola inesplorata lontana da qui.[ENTER]Anche se non siamo riusciti ad ottenere ciò che[ENTER]volevamo, ti dobbiamo tutta la nostra[ENTER]riconoscenza. Senza di te non saremmo riusciti a[ENTER]scoprire l'origine del male che si cela nella[ENTER]Catacomba del Diavolo.
-Wystąpił błąd podczas operacji. 	Ã•Ã°ÃžÃ±Ã®Ã¥ Ã«ÃœÃ¨Ã¯Ã² Ã³Ã´Ã§ Ã¤Ã©Ã¡Ã¤Ã©ÃªÃ¡Ã³ÃŸÃ¡.
 Wysyłać wiadomość na czacie gildii 	Mandare messaggi in gilda
 Wysłaliśmy już tam naszego zwiadowcę. Jednak,[ENTER]niedawno straciliśmy kontakt z nim, co mnie[ENTER]bardzo niepokoi. Czy mógłbyś po drodze zajrzeć do[ENTER]Ognistej Ziemi i poszukać go? 	Abbiamo già inviato una spia. Tuttavia, i[ENTER]contatti si sono interrotti e io sono abbastanza[ENTER]preoccupato. Non è che durante il tuo viaggio[ENTER]nella Terra del Fuoco potresti cercarla?
 Wytropienie tych skarpetek to nie taka prosta[ENTER]sprawa. Potrzebujesz Reniferka, aby tego dokonać. 	Le Calze non sono facilissime da trovare. Ti[ENTER]servirà la Baby-renna per rintracciarle.

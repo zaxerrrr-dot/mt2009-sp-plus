@@ -29,6 +29,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(πέρασε το ποντίκι πάνω από το αντικείμενο). Αν αποτύχει, τα υλικά χάνονται.
 (PB) od każdego z was.	(ΑΦ) από τον καθένα σας.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(ΑΦ). Γύρνα όταν ολοκληρωθεί η αποστολή.
+(poziom trudnosci swiata).	(επίπεδο δυσκολίας του κόσμου).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(δεξί κλικ στο κειμήλιο) και πρόσθεσέ του μπόνους με ψυχές.
 (SZC) od każdego z was.	(ΡΧ) από τον καθένα σας.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(ΡΧ). Γύρνα όταν ολοκληρωθεί η αποστολή.
@@ -38,6 +39,9 @@
 +120 Obrony	+120 Άμυνα
 +140 Obrony	+140 Άμυνα
 +5% albo +10%. Każda maska jest inna. 	+5% ή +10%. Κάθε μάσκα είναι διαφορετική. 
++5% p. Bossom, +5% p. Metinom.	+5% ενάντια σε Αρχηγούς, +5% ενάντια σε Metin.
++5% p. Metinom - na stałe.	+5% ενάντια σε Metin - μόνιμα.
++5% Silny p. Potworom, +5% p. Bossom,	+5% Δυνατό ενάντια σε Τέρατα, +5% ενάντια σε Αρχηγούς,
 +51 Wartości Ataku	+51 Τιμή Επίθεσης
 +60 Wartości Ataku	+60 Τιμή Επίθεσης
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- Παπούτσια ευφορίας +5..+9 - θα φτιάξω από αυτά Ωκεανοπάπουτσα.
@@ -58,7 +62,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 Νεφρίτες της Νύχτας και για όπλα 5 Αμόνια Βορείου Ανέμου
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 Αμόνια, 5 σχέδια όπλων, 5 Λειαντικά,
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 Yang ή εμπειρία,
+12 + 12 na Różdżkę 	12 + 12 για ένα Ραβδί 
 120 i Championem 4, 600 pkt rankingu gildii	120 και Champion 4, 600 πόντοι κατάταξης συντεχνίας
+15 Różdżek na Bambi 	15 Ραβδιά για τον Μπάμπι 
+15 Różdżek na Kometę 	15 Ραβδιά για τον Κομήτη 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	2 κομμάτια: +500 HP, +1% δύναμη κατά τεράτων· 3 κομμάτια: +1500 HP, +5% δύναμη κατά τεράτων
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	2 κομμάτια: +500 HP, +3% ταχύτητα κίνησης· 3 κομμάτια: +1500 HP, +7% ταχύτητα κίνησης
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	2 κομμάτια: +500 HP, +5% EXP· 3 κομμάτια: +1500 HP, +15% EXP
@@ -71,13 +78,20 @@
 300 - 399 punktow - srebrna	300 - 399 πόντοι - ασημένιο
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	4η - 10η θέση: 1x Χρυσό Τρόπαιο Γιουτνόρι
 400 punktow i wiecej - zlota	400 πόντοι και πάνω - χρυσό
+5 Skarpetek 	5 Κάλτσες 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 Ατσάλια, μια πέτρα αφύπνισης και 2 500 000 Yang.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 Yang, εμπειρία ή
+50% more drops, and you drop items when you die, as the	50% περισσότερα drops, και ρίχνεις αντικείμενα όταν πεθαίνεις, όπως
 550 punktów i więcej	550 πόντοι και πάνω
+6 Grzańców 	6 Οινόμελα 
 6. i 7. bonus (Seon-Hae)	6ο και 7ο μπόνους (Seon-Hae)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	επίπεδο αντικειμένου 75 και αναβάθμιση τουλάχιστον +7.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 ή 16000 πόντοι - ανάλογα με το είδος της.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[Συντεχνία] Από το ταμείο της συντεχνίας πληρώθηκαν %d Yang, από το σακίδιό σου %d Yang.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Risk] Υψηλός Κίνδυνος: +50% εμπειρία, +50% drops. Άλλοι σε Υψηλό Κίνδυνο μπορούν να σε σκοτώσουν οπουδήποτε, ακόμα και στο βασίλειό σου, και ρίχνεις αντικείμενα όταν το κάνουν. Οι παίκτες Χωρίς Κίνδυνο δεν μπορούν να σε πολεμήσουν, ούτε εσύ αυτούς.
+[Risk] No Risk: the ordinary rules apply.	[Risk] Χωρίς Κίνδυνο: ισχύουν οι συνηθισμένοι κανόνες.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Risk] Είσαι σε Υψηλό Κίνδυνο: +50% εμπειρία, +50% drops, και ο καθένας μπορεί να σε σκοτώσει. Οποιοσδήποτε Φρουρός ή Φρουρός της Πόλης θα το αλλάξει.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	και θα πάρεις τη Μαγεία Χιονονιφάδας. Χο χο χο! 
 a kto polegnie, wraca do portu.	και όποιος πέσει, επιστρέφει στο λιμάνι.
 a nie każdy nadaje się do badań.	και δεν κάνουν όλοι για έρευνες.
 a obecne bonusy celu zostana nadpisane.	και τα τωρινά μπόνους του στόχου θα αντικατασταθούν.
@@ -99,6 +113,7 @@ albo trzy kolejne liczby daja punkty - seria	ή τρεις συνεχόμενο�
 albo u Statuy Wojownika (z odłamków I).	ή στο Άγαλμα του Πολεμιστή (από κομμάτια I).
 Alchemia to nieobliczalna nauka i każdy kolejny	Η αλχημεία είναι μια απρόβλεπτη επιστήμη και κάθε επόμενη
 Alchemik w Dongan potrzebuje pomocy.	Ο Αλχημιστής στην Πεδιάδα Dongan χρειάζεται βοήθεια.
+and it shows. Any Guardian or City Guard will take	και φαίνεται. Οποιοσδήποτε Φρουρός ή Φρουρός της Πόλης θα το πάρει
 Appaloosa bedzie z toba o 7 dni dluzej.	Η Απαλούζα θα είναι μαζί σου 7 μέρες παραπάνω.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	Ιατρική Τσάντα! Θαυμάζω το θάρρος σου - πώς κατάφερες
 Apteczka! W ostatniej chwili - dziękuję.	Ιατρική Τσάντα! Την τελευταία στιγμή - ευχαριστώ.
@@ -130,10 +145,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	Ο Balathor, ο Λευκός Δρ
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	Η Βαρώνη Αράχνη νικήθηκε σε %d:%02d! Το μπουντρούμι ολοκληρώθηκε.
 Baronówny zagnieździły się między regałami i nikt	Οι Βαρώνες φώλιασαν ανάμεσα στα ράφια και κανείς
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	βαφή και πλάκες ανάλογα με την επιλεγμένη πανοπλία, 10 000 000 Yang
+bałwan zostawia Skrzynię Płatków Śniegu.	Χιονάνθρωπος αφήνει ένα Σεντούκι Χιονονιφάδας.
 Beran-Setaou (PB) został pokonany!	Ο Beran-Setaou (ΑΦ) νικήθηκε!
 Beran-Setaou (SZC) został pokonany!	Ο Beran-Setaou (ΡΧ) νικήθηκε!
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	Ο Beran-Setaou είναι νεκρός. Σύντομα όλοι θα επιστρέψετε
 Beran-Setaou został pokonany!	Ο Beran-Setaou νικήθηκε!
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	Beran-Setaou: λαμβάνεις Λέπι δράκου και Νύχι δράκου.
 BETA: czas skrocony do 10s	BETA: ο χρόνος μειώθηκε στα 10δ
 BETA: DT jest dostepne od 2 etapu.	BETA: το DT είναι διαθέσιμο από το 2ο στάδιο.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	Χωρίς Εισιτήριο για την Ατλαντίδα δεν θα επιζήσεις στα βάθη. Αγόρασέ το από τον Μάγο της Ατλαντίδας.
@@ -219,6 +236,7 @@ Błyskawicy	Αστραπής
 błyskawicę, lód, wiatr, ziemię albo mrok.	αστραπή, πάγο, άνεμο, γη ή σκοτάδι.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	Λαμπερό - 10x Όμορφος Λίθος Χάους και 5 000 000 Yang,
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	Το να σφάλλεις είναι ανθρώπινο - διάλεγε με σύνεση.
+cannot touch them. In exchange, 50% more experience and	δεν μπορούν να τους αγγίξουν. Σε αντάλλαγμα, 50% περισσότερη εμπειρία και
 całą drużynę stojącą obok.	ολόκληρη την ομάδα που στέκεται δίπλα σου.
 Cel (otrzyma bonusy zrodla):	Στόχος (θα πάρει τα μπόνους της πηγής):
 Chaegirab ciągle jeszcze zajęty jest swoimi	Ο Chaegirab είναι ακόμα απασχολημένος με τις
@@ -226,12 +244,15 @@ Chaegirab w Dongan potrzebuje pomocy.	Ο Chaegirab στην Πεδιάδα Donga
 Chaos w Zaklętym Lesie	Χάος στο Μαγεμένο Δάσος
 Chcesz opuścić Kryptę Balathora?	Θέλεις να φύγεις από την Κρύπτη του Balathor;
 Chcesz teraz wymienić Kartę Maski Dyni	Θέλεις να ανταλλάξεις τώρα την Κάρτα Μάσκας Κολοκύθας
+Chcę Czar Płatków Śniegu 	Θέλω τη Μαγεία Χιονονιφάδας 
 Chcę zabić tego smoka!	Θέλω να σκοτώσω αυτόν τον δράκο!
+cheat?	να κλέψεις;
 choć jeden, żaden cios go nie zrani.	έστω και ένα, κανένα χτύπημα δεν θα τον πληγώσει.
 Cialo (Body)	Σώμα (Body)
 ciebie ekwipunek Smoka Mroku.	σε σένα τον εξοπλισμό του Δράκου του Σκότους.
 cię wieczne potępienie.	σε περιμένει αιώνια κατάρα.
 Co mam zrobic?	Τι να κάνω;
+Co mi przynosisz? 	Τι μου έφερες; 
 co najmniej jednego towarzysza z grupy.	τουλάχιστον έναν σύντροφο από την ομάδα.
 Co się dzieje?! Morze się wzburzyło... Czyżby	Τι συμβαίνει;! Η θάλασσα φουσκώνει... Μήπως
 Codzienna misja Świat Iluzji: Nemere pokonany.	Ημερήσια αποστολή Κόσμος της Ψευδαίσθησης: ο Nemere νικήθηκε.
@@ -239,11 +260,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	Ημερήσια αποστολ
 Codzienna misja: Świat Iluzji	Ημερήσια αποστολή: Κόσμος της Ψευδαίσθησης
 Cor Draconis (zwyczajne, szlachetne), perły,	Cor Draconis (κοινά, ευγενή), μαργαριτάρια,
 Cos poszlo nie tak.	Κάτι πήγε στραβά.
+cruellest do.	οι πιο σκληροί.
+Czar Płatków Śniegu. 	τη Μαγεία Χιονονιφάδας. 
 Czarna Magia	Μαύρη Μαγεία
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	χρόνος - από 10 έως 60 λεπτά. Η Φιδόσκονη προσθέτει ένα λεπτό.
 Czas minął - Alastor wypędza was z Głębi.	Ο χρόνος τελείωσε - ο Άλαστωρ σας διώχνει από τα Βάθη.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	Ο χρόνος τελείωσε! Ο Sung Mahi σε πετάει έξω από τον πύργο.
 Czas minął. Możesz spróbować jeszcze raz.	Ο χρόνος τελείωσε. Μπορείς να δοκιμάσεις ξανά.
+Czas minął. Wróć do Stajennego.	Ο χρόνος τελείωσε. Γύρνα στον Σταβλίτη.
 Czas oczekiwania został skrócony.	Ο χρόνος αναμονής μειώθηκε.
 Czas odbioru nagrod juz minal.	Ο χρόνος παραλαβής των ανταμοιβών έχει ήδη περάσει.
 czeka Morkhot, władca głębin.	περιμένει ο Morkhot, άρχοντας των βαθέων.
@@ -280,6 +304,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	Είστε έτοιμοι να
 Czy jesteście gotowi stanąć przed Nemere (SZC),	Είστε έτοιμοι να σταθείτε μπροστά στον Nemere (ΡΧ),
 Czy na pewno chcesz zregenerować wszystkie portale?	Σίγουρα θέλεις να αναγεννήσεις όλες τις πύλες;
 Czy na pewno chcesz zregenerować?	Σίγουρα θέλεις να κάνεις αναγέννηση;
+Czy przyniosles ze soba odpowiednie przedmioty,	Έφερες μαζί σου τα κατάλληλα αντικείμενα,
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	Θυμάσαι ακόμα τις Σπηλιές των Γκνολ
 Czy znasz legendę o Świątyni Zodiaku?	Ξέρεις τον θρύλο του Ναού του Ζωδιακού;
 czyste egzemplarze.	καθαρά δείγματα.
@@ -347,10 +372,13 @@ Dopalacz: Wir Miecza	Ενισχυτής Στροβιλ. σπαθ.
 Dopalacz: Zasadzka	Ενισχυτής Ενέδρας
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	Θα μάθεις τον Ενισχυτή όταν αναπτύξεις οποιαδήποτε απόκρουση στο επίπεδο P.
 dopiero początek. Teraz potrzebuję Klejnotów	μόνο η αρχή. Τώρα χρειάζομαι Πετράδια
+Dopóki działa czar, pokonane potwory dają 	Όσο η μαγεία είναι ενεργή, τα νικημένα τέρατα 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	Όσο στέκεται έστω και ένα από αυτά, ο δράκος δεν μπορεί να πληγωθεί.
 Doskonały okaz! Dziękuję.	Εξαιρετικό δείγμα! Ευχαριστώ.
 dostajesz jeden taki Łup za każdą postawioną talię.	παίρνεις ένα τέτοιο Λάφυρο για κάθε τράπουλα που ποντάρεις.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	θα πάρεις 1 Δουβλόνι, και όταν βρούμε το σωστό
+dostaniesz magiczną nagrodę. 	θα πάρεις μια μαγική ανταμοιβή. 
+dostaniesz nagrodę. Wesołych Świąt! 	θα πάρεις μια ανταμοιβή. Καλά Χριστούγεννα! 
 dostaniesz ode mnie maski! He he! 	θα πάρεις από μένα μάσκες! Χε χε! 
 Dostarcz apteczkę Zwiadowcy	Παράδωσε την ιατρική τσάντα στον Κατάσκοπο
 doszedł na szczyt i obronił statek przed Hydrą.	έφτασε στην κορυφή και υπερασπίστηκε το πλοίο από την Ύδρα.
@@ -391,6 +419,8 @@ Dziekuje! Oto twoje szkatulki.	Ευχαριστώ! Ορίστε οι κασετ�
 Dziekuje, ze mnie tu odprowadziles.	Ευχαριστώ που με συνόδευσες μέχρι εδώ.
 Dziesieciu graczy z najwieksza suma punktow	Οι δέκα παίκτες με το μεγαλύτερο σύνολο πόντων
 Dziesięciu graczy z najwyższym łącznym wynikiem	Οι δέκα παίκτες με το υψηλότερο συνολικό σκορ
+Dzisiaj już dostałeś ode mnie Grzaniec.	Σήμερα πήρες ήδη Οινόμελο από μένα.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Σήμερα αντάλλαξες ήδη 5 ραβδιά. Έλα ξανά αργότερα. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	Με τη δύναμή μου θα μπεις στις Μπουντρούμια Αφύπνισης.
 Dzięki temu skróci się czas oczekiwania. Wybierz	Έτσι θα μειωθεί ο χρόνος αναμονής. Διάλεξε
 Dzięki tobie moje badania są ukończone.	Χάρη σε σένα οι έρευνές μου ολοκληρώθηκαν.
@@ -435,6 +465,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	Σ
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	Στάδιο 2: κατάστρεψε τον σωστό λίθο Metin! Έχεις μία ευκαιρία.
 Etap ukończony - przejdź przez portal	Το στάδιο ολοκληρώθηκε - πέρασε από την πύλη
 Event jeszcze trwa - nagrody za ranking	Το event συνεχίζεται ακόμα - ανταμοιβές κατάταξης
+Event Płatków Śniegu - co to jest? 	Event Χιονονιφάδας - τι είναι; 
+Event się skończył, ale wymiany są jeszcze	Το event έληξε, αλλά οι ανταλλαγές είναι ακόμη
+Event się skończył. 	Το event τελείωσε. 
+Event teraz nie trwa. 	Το event δεν είναι ενεργό τώρα. 
+Event właśnie trwa. Wesołych Świąt! 	Το event είναι σε εξέλιξη. Καλά Χριστούγεννα! 
 eventu odbiera tu po jego końcu (przez 7 dni):	του event παραλαμβάνονται εδώ μετά το τέλος του (για 7 μέρες):
 Ewolucja zawsze się udaje i daje +1 poziom,	Η εξέλιξη πετυχαίνει πάντα και δίνει +1 επίπεδο,
 Fabuła	Πλοκή
@@ -445,6 +480,7 @@ Gardziel Am-heha	Στόμα του Αμ Xέχ
 Gaya biorę sam z twojego licznika Gaya.	Τα Gaya τα παίρνω εγώ από τον μετρητή Gaya σου.
 Gaya biorę z twojego licznika Gaya.	Τα Gaya τα παίρνω από τον μετρητή Gaya σου.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	Τα Gaya τα παίρνω από τον μετρητή Gaya σου. Κάνε κλικ σε μια συνταγή,
+gałązek dostaniesz Śnieżną Czarodziejską 	Χιονόμπαλες και 12 Κλαδιά παίρνεις ένα Μαγικό 
 gdy się nie uda, hełm i materiały przepadają.	αν αποτύχει, το κράνος και τα υλικά χάνονται.
 gdy skończę.	όταν τελειώσω.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	Μόλις το πλοίο σαλπάρει, δεν υπάρχει γυρισμός - η Ύδρα
@@ -492,6 +528,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	Σπήλαιο τω
 Grota Wygnańców 2 (zablokowane)	Σπήλαιο των Εξορίστων 2 (κλειδωμένο)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	Το Σπήλαιο των Εξορίστων 2 είναι προσβάσιμο μόνο από το Σπήλαιο των Εξορίστων.
 Grrr, to nie jest kryształ Metin, lecz kawałek	Γρρρ, αυτό δεν είναι κρύσταλλος Metin, αλλά ένα κομμάτι
+Grzaniec dostaną postaci od %d poziomu.	Οινόμελο παίρνουν χαρακτήρες από επίπεδο %d.
+Grzańce daję ci sam raz na 24 godziny, a	Το Οινόμελο σού το δίνω εγώ κάθε 24 ώρες, ενώ
 Głębie (silny)	Βάθη (δυνατό)
 Głębie (słaby)	Βάθη (αδύναμο)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	Τα Βάθη δεν θα σας δεχτούν τώρα. Δοκίμασε σε λίγο.
@@ -508,8 +546,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	Ε! Ξέρω ότι με μετέ�
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	Ε, εσύ! Ναι, εσύ! Μοιάζεις με κάποιον που ξέρει
 hełm 120. poziomu dla każdej klasy. Połóż materiały	κράνος επιπέδου 120 για κάθε κλάση. Βάλε τα υλικά
 Hełmy na 100 poziom	Κράνη για επίπεδο 100
+High Risk	Υψηλός Κίνδυνος
+High Risk: others who chose it may kill you, anywhere,	Υψηλός Κίνδυνος: άλλοι που τον επέλεξαν μπορούν να σε σκοτώσουν, οπουδήποτε,
 Hmm... Nie mam maski, która pasowałaby	Χμμ... Δεν έχω μάσκα που να ταιριάζει
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	Χμμμ, αυτή η φτέρη είναι δυστυχώς κατεστραμμένη. Δεν υπάρχει
+Ho ho ho! W czasie Eventu Płatków Śniegu	Χο χο χο! Στη διάρκεια του Event Χιονονιφάδας
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Χο χο χο, μάζεψες αρκετές Κάλτσες. Χμμ,
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	Το Hwacha δεν είναι ακόμα έτοιμο (χρειάζονται Φλεγόμενα Βέλη).
 Hydra pokonana! Statek może teraz dopłynąć do	Η Ύδρα νικήθηκε! Το πλοίο μπορεί τώρα να πλεύσει προς
 i 400 000 Yang. Szansa zależy od plusa butów:	και 400 000 Yang. Η πιθανότητα εξαρτάται από το συν των παπουτσιών:
@@ -523,6 +565,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	και υλικά - όλε�
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	και μπορεί να μη λειτουργεί σωστά. Το ενεργοποιεί ο ιδιοκτήτης
 i Podziemnych Lodowych Golemów w Grocie.	και τους Υπόγειους Γκόλεμ Πάγου στο Σπήλαιο.
 i Starożytna Dżungla (wiatr). Odporność	και η Αρχαία Ζούγκλα (άνεμος). Η αντοχή
+i stały bonus konia: +5% Silny p. Potworom,	και μόνιμο μπόνους αλόγου: +5% Δυνατό ενάντια σε Τέρατα,
 i te dodane. Im wyższy poziom szaty, tym większa	και τα προστιθέμενα. Όσο ψηλότερο το επίπεδο της ρόμπας, τόσο μεγαλύτερο
 i wrócić do Portu Nowego Kontynentu?	και να γυρίσεις στο Λιμάνι της Νέας Ηπείρου;
 i Zaczarowanego Lasu (wiatr) oraz lochy:	και το Μαγεμένο Δάσος (άνεμος) καθώς και τα μπουντρούμια:
@@ -544,7 +587,9 @@ innym... Czegoś takiego na pewno jeszcze nie	άλλα... Κάτι τέτοιο 
 Inteligencja %d.	Ευφυΐα %d.
 Inteligencja - trucizna, ogień i krwawienie	Ευφυΐα - δηλητήριο, φωτιά και αιμορραγία
 Inteligencja Sung Ma	Ευφυΐα Sung Ma
+it back.	ξανά.
 ja wyrzucasz. Trzy karty o tej samej liczbie	την πετάς. Τρεις κάρτες με τον ίδιο αριθμό
+Jack Pumpkin:	Τζακ Κολοκύθα:
 Jak grac w Okey?	Πώς παίζεται το Okey;
 Jak ma sie nazywac?	Πώς θα λέγεται;
 Jak ma walczyc?	Πώς θα πολεμά;
@@ -616,6 +661,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	Αν η εκστρατε
 Jotun Thrym (PB) przybył do Erebu!	Ο Jotun Thrym (ΑΦ) έφτασε στο Erebu!
 Jotun Thrym (SZC) przybył do Erebu!	Ο Jotun Thrym (ΡΧ) έφτασε στο Erebu!
 Jotun Thrym przybył do Erebu!	Ο Jotun Thrym έφτασε στο Erebu!
+Juki: odblokowano kolejny rząd.	Juki: ξεκλειδώθηκε μια ακόμα σειρά.
 Juz mam to blogoslawienstwo.	Έχω ήδη αυτή την ευλογία.
 ją pokonali.	την νίκησαν.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	Λίθων θα φτιάξω Μυστηριώδες Φυλαχτό. Στο παράθυρο κατασκευής
@@ -637,6 +683,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	Ο Λίθ�
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	Ο Λίθος Metin Yohara απαιτεί το 1ο Επίπεδο Champion.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	λίθο αφύπνισης και 2 500 000 Yang. Ο λίθος καθορίζει
 Kamień użyty na złej steli się rozpadnie.	Ένας λίθος που χρησιμοποιήθηκε σε λάθος στήλη θα θρυμματιστεί.
+Karta Wedkarska	Άδεια Ψαρέματος
+Karte Wedkarska sprzedaje od 30 poziomu.	Την Άδεια Ψαρέματος την πουλάει από το επίπεδο 30.
 karty Okey. 24 karty tworza zestaw kart.	κάρτες Okey. 24 κάρτες αποτελούν ένα σετ καρτών.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	Κατακόμβη του Διαβόλου: Θα βγεις από το μπουντρούμι σε 1 δευτερόλεπτο.
 Każda klasa i droga ma swój dopalacz - twój to:	Κάθε κλάση και δρόμος έχει τον δικό της ενισχυτή - ο δικός σου είναι:
@@ -645,6 +693,7 @@ Każde pełne 10% Siły daje też +1% do	Κάθε πλήρες 10% Δύναμη�
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	Κάθε μέρα ανοίγουν πάντα δύο διαφορετικοί[ENTER]ναοί.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	Ο καθένας πρέπει να έχει επίπεδο %d, Champion 4 και να είναι στη συντεχνία εδώ και 24 ώρες. Δεν πληρούν τις προϋποθέσεις:
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	Κάθε πολεμιστής μπορεί να διαλέξει ανταμοιβή από το Χρυσό Σεντούκι του Δράκου - έχετε ένα λεπτό.
+kieszenie na mikstury - im wyżej go	θήκες για φίλτρα - όσο ψηλότερα το
 Klejnoty dla Seona-Pyeonga	Πετράδια για τον Seon-Pyeong
 Klejnoty Zawiści wypadają z Podziemnych Lod.	Τα Πετράδια του Φθόνου πέφτουν από τους Υπόγειους Πάγους.
 Klejnoty Zawiści zdradziły mi wiele, ale to	Τα Πετράδια του Φθόνου μου αποκάλυψαν πολλά, αλλά αυτό
@@ -762,6 +811,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	Φωλιά του Δράκ�
 Leże Smoka: przejście się otwiera...	Φωλιά του Δράκου: το πέρασμα ανοίγει...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	πολλές μάχες. Βρες τον Άρχοντα Εν Τάι (ΡΧ) και
 Liczy się łączna liczba punktów ze wszystkich gier	Μετράει το συνολικό σύνολο πόντων από όλα τα παιχνίδια
+Limit odnowi się za %d godz. %d min.	Το όριο μηδενίζεται σε %d ώρ. %d λεπ.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	Το μπουντρούμι δεν μπορεί να σας δεχτεί τώρα. Δοκίμασε σε λίγο.
 Loch Pająków 1 (Kuahklo Dong)	Αραχνοσπηλιά 1 (Kuahklo Dong)
 Lochy Przebudzenia	Μπουντρούμια Αφύπνισης
@@ -800,8 +850,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	Έχεις το Φάρμακο. 
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	Έχεις το Φάρμακο. Πήγαινέ το στον: Έμπορο Όπλων (Πεδιάδα Dongan).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	Έχεις το Φάρμακο. Πήγαινέ το στον: Έμπορο Πανοπλιών (Πεδιάδα Dongan).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	Έχεις το Φάρμακο. Πήγαινέ το στον: Uriel (Πεδιάδα Dongan).
+Masz za mało miejsca w ekwipunku. 	Δεν έχεις αρκετό χώρο στον Κατάλογό σου. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	Έχεις πολύ λίγους πόντους κατάταξης - η κατάταξη θα έπεφτε κάτω από το μηδέν.
 Masz za mało Yang.	Δεν έχεις αρκετά Yang.
+Masz za mało śnieżek lub gałązek bałwana. 	Δεν έχεις αρκετές Χιονόμπαλες ή Κλαδιά Χιονάνθρωπου. 
 Masz za niski poziom.	Το επίπεδό σου είναι πολύ χαμηλό.
 materialy, Yang i szanse (najedz na przedmiot).	υλικά, Yang και πιθανότητες (πέρασε το ποντίκι πάνω από το αντικείμενο).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	Υλικά, Yang και πιθανότητες - στο παράθυρο (πέρασε το ποντίκι πάνω από το αντικείμενο).
@@ -868,6 +920,7 @@ mozesz wybrac od razu.	μπορείς να διαλέξεις αμέσως.
 Mozesz zabrac w droge stalego towarzysza: postac,	Μπορείς να πάρεις μαζί σου έναν μόνιμο σύντροφο: χαρακτήρα,
 Może później	Ίσως αργότερα
 może się nie udać.	μπορεί να αποτύχει.
+możesz ode mnie dostać Czar Płatków Śniegu.	παίρνεις από μένα τη Μαγεία Χιονονιφάδας.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	Μπορείς να μπεις μόνος ή με ομάδα· τα bot της ομάδας μπαίνουν χωρίς εισιτήριο.
 możesz znaleźć Kartę Maski Dyni. 	μπορείς να βρεις Κάρτα Μάσκας Κολοκύθας. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	Μπορείς να έχεις μόνο μία απόκρουση. Ένας Πάπυρος Αλλαγής Εκπαίδ.
@@ -884,6 +937,7 @@ mu apteczkę.	του την ιατρική τσάντα.
 musi najpierw osiągnąć stopień G1 (księgami).	πρέπει πρώτα να φτάσει στον βαθμό G1 (με βιβλία).
 Musisz dalej szukać.	Πρέπει να συνεχίσεις να ψάχνεις.
 Musisz jeszcze trochę potrenować! Wróć, gdy	Πρέπει να εξασκηθείς λίγο ακόμα! Γύρνα όταν
+Musisz mieć %d poziom, aby otrzymać 	Πρέπει να είσαι επίπεδο %d για να πάρεις 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	Πρέπει να φορτώσεις τουλάχιστον 12 Ανιμόσφαιρες για να[ENTER]μπεις.
 Mój przyjaciel Chaegirab bada teraz nowy	Ο φίλος μου ο Chaegirab ερευνά τώρα ένα νέο
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	Λένε ότι ο Σιδερένιος Δράκος έχτισε τον ναό[ENTER]με μία μόνο ανάσα φωτιάς προς τιμήν των 12 φρουρών[ENTER]του Ζωδιακού. Δόξα, τιμή και ανείπωτος πλούτος[ENTER]περιμένουν τους γενναίους που θα επιστρέψουν από[ENTER]τις ιερές αίθουσες των φρουρών.
@@ -903,6 +957,7 @@ Na nagrodę jest jeszcze za wcześnie.	Είναι ακόμα πολύ νωρίς
 na niej już żadnych zarodników. Przynieś mi inną.	δεν έχει πια σπόρια. Φέρε μου ένα άλλο.
 na nowym kontynencie.	στη νέα ήπειρο.
 Na pewno poddać wyprawę?	Σίγουρα να τα παρατήσετε την εκστρατεία;
+na pewno te właściwe! Wesołych Świąt! 	σίγουρα οι σωστές! Καλά Χριστούγεννα! 
 Na pewno? Towarzysz odejdzie, a jego postac	Σίγουρα; Ο σύντροφος θα φύγει, και ο χαρακτήρας του
 Na pokład!	Όλοι στο κατάστρωμα!
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	στο επίπεδο 10, 20, 30, 40, 50, 60 και 70 - πάντα
@@ -937,6 +992,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	Ανταμοιβή: 5 825 000 EXP κ
 Nagroda: 7 766 000 PD i 10 Wód Young.	Ανταμοιβή: 7 766 000 EXP και 10 Νερά Young.
 Nagroda: 7 766 000 PD.	Ανταμοιβή: 7 766 000 EXP.
 Nagroda: 776 600 PD.	Ανταμοιβή: 776 600 EXP.
+Nagroda: Czarny Rumak (30 poziom)	Ανταμοιβή: Μαύρο Άτι (επίπεδο 30)
 Nagroda: Książka Przebudzenia. Misję można	Ανταμοιβή: Βιβλίο Αφύπνισης. Την αποστολή μπορείς
 Nagrody dla najlepszych	Ανταμοιβές για τους καλύτερους
 Nagrody w Łupach Królewskich	Ανταμοιβές στα Βασιλικά Λάφυρα
@@ -990,6 +1046,7 @@ Nemere: Klucz Mrozu otworzył przejście.	Nemere: Το Κλειδί του Πα�
 Nemere: Lodowy Klucz otworzył przejście.	Nemere: Το Παγωμένο Κλειδί άνοιξε το πέρασμα.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	Nemere: Μίλα με το Πέτρινο Λιοντάρι για να ξεκινήσεις την εκστρατεία.
 Nic	Τίποτα
+Nic, dziękuję 	Τίποτα, ευχαριστώ 
 Nie atakuje pierwszy	Δεν επιτίθεται πρώτο
 nie bedzie mi szkodzic.	δεν θα μου κάνει κακό.
 Nie będziesz żałować, że zostałem przez ciebie	Δεν θα το μετανιώσεις που έγινα εξαιτίας σου
@@ -1061,6 +1118,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	επικίνδυνα.
 Niebieskie Pudło Zodiaku	Μπλε ζωδιακή κασετίνα
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	Ας σου εξηγήσει ο/η %s πώς να φτιάξεις πρίσμα[ENTER]αφύπνισης.
 Niech moje błogosławieństwo ci w tym pomoże.	Είθε η ευλογία μου να σε βοηθήσει σε αυτό.
+niech no zobaczę. Fuj, co za zapach! Ale to	για να δω. Πφ, τι μυρωδιά! Αλλά αυτές είναι
 niedopracowana. Tak to już bywa z alchemią.	ημιτελές. Έτσι είναι η αλχημεία.
 Niedziela (WSZYSTKIE)	Κυριακή (ΟΛΑ)
 niego wrócić?	να επιστρέψεις σε αυτό;
@@ -1084,11 +1142,14 @@ nieudana: od -%d do -%d punktów rangi.	αποτυχημένη: από -%d έω�
 Nikogo nie wpuszczam lekkomyślnie - tam jest	Δεν αφήνω κανέναν να μπει επιπόλαια - εκεί υπάρχει
 Nikt jeszcze nie zagral w tym sezonie.	Κανείς δεν έχει παίξει ακόμα αυτή τη σεζόν.
 Nikt jeszcze nie zagrał w tym evencie.	Κανείς δεν έχει παίξει ακόμα σε αυτό το event.
+Ninja	Νίντζα
 niosą Książkę Przebudzenia. Udowodnij swoją siłę:	κουβαλούν Βιβλίο Αφύπνισης. Απόδειξε τη δύναμή σου:
 Niszczyciele En-Tai noszą Rosę En-Tai - z niej	Οι Γιγάντιοι Στρατιώτες Εν Τάι κουβαλούν Δροσιά Εν Τάι - από αυτήν
 Niszczycieli En-Tai.	Γιγάντιων Στρατιωτών Εν Τάι.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	με αυτό τον κρυμμένο μηχανισμό της Στήλης της Ισφέτ (ΑΦ). Το γρανάζι το κουβαλούν οι δαίμονες.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	με αυτό τον κρυμμένο μηχανισμό της Στήλης της Ισφέτ (ΡΧ). Το γρανάζι το κουβαλούν οι δαίμονες.
+No Risk	Χωρίς Κίνδυνο
+No Risk: the ordinary rules.	Χωρίς Κίνδυνο: οι συνηθισμένοι κανόνες.
 Nowa wyprawa	Νέα εκστρατεία
 Nowego Kontynentu.	της Νέας Ηπείρου.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	Το νέο κράνος είναι +0, τα μπόνους και οι πέτρες του παλιού χάνονται.
@@ -1169,6 +1230,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	Επισκέψου με αύρι�
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	Το κομμάτι θρυμματίζεται - το Κεφάλι φιδιού δεν κουνιέται.
 Odłamek Smoczego Kamienia?!	Κομμάτι Δρακόπετρας;!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	κομμάτι χρειάζομαι ακόμα 10 στάχτες. Μάζεψέ τες
+Odłamki Energii wydobywa Alchemik	Τα Θραύσματα Ενέργειας τα εξορύσσει ο Αλχημιστής
 Ogień i wiatr (mapa 2)	Φωτιά και άνεμος (χάρτης 2)
 Ognia	Φωτιάς
 Ognioszczyt	Φλογοκορφή
@@ -1183,6 +1245,7 @@ Opusc Swiatynie	Φύγε από τον Ναό
 Opuszczona Twierdza	Εγκαταλελειμμένο Φρούριο
 Opuść Leże Smoka	Φύγε από τη Φωλιά του Δράκου
 Opuść Schronienie	Φύγε από το Καταφύγιο
+oraz zbroje w legendarny, potezniejszy ekwipunek.	και τις πανοπλίες σε θρυλικό, πιο ισχυρό εξοπλισμό.
 Ornament i drugi Talizman +0 tego	Κόσμημα και ένα δεύτερο Φυλαχτό +0 του
 osiągniesz co najmniej poziom 35.	φτάσεις τουλάχιστον το επίπεδο 35.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	Το τελευταίο Metin έπεσε - ο Beran-Setaou (ΑΦ) έχασε την ασπίδα του!
@@ -1201,6 +1264,7 @@ Otrzymujesz kwiaty żywiołu: %d	Λαμβάνεις στοιχειακά άνθ�
 Otrzymujesz niebieskie pudła Zodiaku: %d	Λαμβάνεις μπλε ζωδιακές κασετίνες: %d
 Otrzymujesz Złotą Księgę Konia!	Λαμβάνεις το Χρυσό Βιβλίο Αλόγου!
 Otrzymujesz: %dx Złote Trofeum Yutnori	Λαμβάνεις: %dx Χρυσό Τρόπαιο Γιουτνόρι
+otwarte. 	ανοιχτές. 
 Otworz okno ulepszania	Άνοιγμα παραθύρου βελτίωσης
 Otworz okno wytwarzania	Άνοιγμα παραθύρου κατασκευής
 Otworz skrzynie	Άνοιγμα σεντουκιών
@@ -1218,6 +1282,7 @@ Otwórz przejście	Άνοιγμα περάσματος
 Otwórz przejście do Lodowej Krainy	Άνοιγμα περάσματος προς τη Χώρα του Πάγου
 Otwórz sklep	Άνοιγμα καταστήματος
 ożyły - wojownicy En-Tai napadają na strażników lasu.	ζωντάνεψαν - οι πολεμιστές Εν Τάι επιτίθενται στους φρουρούς του δάσους.
+palców. Na zdrowie! Wesołych Świąt! 	των δαχτύλων. Στην υγειά σου! Καλά Χριστούγεννα! 
 Panel wypraw pokaże ci ranking każdego lochu.	Ο πίνακας εκστρατειών θα σου δείξει την κατάταξη κάθε μπουντρουμιού.
 Pasza dla konia	Τροφή αλόγων
 Pasza dla konia: 30/30 - wróć do Stajennego.	Τροφή αλόγων: 30/30 - γύρνα στον Σταβλίτη.
@@ -1263,6 +1328,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	από έναν. Πέφτουν α
 po jednym. Wypadają z Łuczników i Komendantów	από έναν. Πέφτουν από Τοξότες και Διοικητές
 po prostu mój kostium. Jestem nieco rozkojarzony,	απλώς τη στολή μου. Είμαι λίγο αφηρημένος,
 po prostu przeciagnac na mnie.	απλώς σύρε το πάνω μου.
+pobliżu, z twojego przedziału poziomu. Pokonany	κοντινά τέρατα του επιπέδου σου. Ένας νικημένος
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	Περίμενε λίγο μετά από συναλλαγή ή συζήτηση και δοκίμασε ξανά.
 Poczekaj chwilę po handlu lub rozmowie.	Περίμενε λίγο μετά από συναλλαγή ή συζήτηση.
 Poczekaj tu na niego - zabierze całą drużynę.	Περίμενε εδώ να έρθει - θα πάρει ολόκληρη την ομάδα.
@@ -1336,6 +1402,7 @@ ponownie 2 godziny po zakończeniu.	ξανά 2 ώρες μετά το τέλος
 ponownie jutro.	ξανά αύριο.
 Popioły	Στάχτες
 Popiół: %d / 10	Στάχτη: %d / 10
+Poproszę Grzaniec 	Ένα Οινόμελο, παρακαλώ 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	Το προηγούμενο ψάρι εμπειρίας σταμάτησε να δρα - το αντικατέστησε ένα καλύτερο.
 Poprzednia strona	Προηγούμενη σελίδα
 poprzedniej próbki. Wróć do mnie trochę później!	προηγούμενου δείγματος. Γύρνα σε μένα λίγο αργότερα!
@@ -1362,6 +1429,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	Απαιτούνται: κ�
 potrzebny 75. poziom	απαιτείται επίπεδο 75
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	χρειάζεται ένα Ρολόι Τσέπης από την Έμπορο των Ψευδαισθήσεων.
 Potrzebujesz %d poziomu i Championa 4.	Χρειάζεσαι επίπεδο %d και Champion 4.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	Χρειάζεσαι 15 Μαγικά Ραβδιά
 Potrzebujesz 300 PE.	Χρειάζεσαι 300 MP.
 potrzebujesz przedmiotu:	χρειάζεσαι το αντικείμενο:
 Potrzebujesz Przepustki.	Χρειάζεσαι Πάσο.
@@ -1386,8 +1454,10 @@ Powodzenia!	Καλή τύχη!
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	Σιγά σιγά σου τελειώνουν οι δυνάμεις, ε; Μην δουλεύεις τόσο σκληρά,
 powtarzać co 24 godziny.	επανάληψη κάθε 24 ώρες.
 Poziom	Επίπεδο
+poziom 30 - Czarny Rumak	επίπεδο 30 - Μαύρο Άτι
 Poziom Czempiona	Επίπεδο Champion
 Poziom Czempiona: %d, doświadczenie %d / %d.	Επίπεδο Champion: %d, εμπειρία %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	Επίπεδο της συντεχνίας σου: %d. Απαιτούμενο επίπεδο: %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	επιπέδου): 10 Κοινά Δέρματα, 5 σχέδια, 5 Λεπτά
 Pozniej	Αργότερα
 pozwala zapomnieć ją i wybrać nową.	σου επιτρέπει να την ξεχάσεις και να διαλέξεις νέα.
@@ -1402,8 +1472,10 @@ proba zaliczona	η δοκιμασία ολοκληρώθηκε
 Projekty Zestawu i odłamki I wypadają w Królestwie	Τα Σχέδια Σετ και τα κομμάτια I πέφτουν στο Βασίλειο
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	Ακτινοβόλο - 20x Λαμπρός Λίθος Χάους και 10 000 000 Yang.
 Prosta - 10x Agat i 5 000 000 Yang,	Απλό - 10x Αχάτης και 5 000 000 Yang,
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Ορίστε, 6 Οινόμελα. Φέρε μου τα πίσω
 Proszę, oto ona. Załóż ją w oknie kostiumów -	Ορίστε, να την. Φόρεσέ την στο παράθυρο στολών -
 Proszę, oto twój Kryształ Energii. Pamiętaj	Ορίστε ο Κρύσταλλος ενέργειάς σου. Θυμήσου
+Proszę, to dla ciebie. Wesołych Świąt! 	Ορίστε, αυτό είναι για σένα. Καλά Χριστούγεννα! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	Ορίστε. Είθε τα βάθη να σου φερθούν ευγενικά.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	οδηγεί η πύλη του Φρουρού Εν Τάι στον Ναό Ochao.
 prowadzić badania. Pracuję nad czymś zupełnie	να κάνω έρευνα. Δουλεύω σε κάτι τελείως
@@ -1463,6 +1535,9 @@ Przynieś mi 10 fragmentów duszy światła.	Φέρε μου 10 θραύσματ
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	Φέρε μου 10 Πετράδια της Ζηλοφθονίας. Φέρνε τα
 Przynieś mi 10 popiołów z potworów w Dongan,	Φέρε μου 10 στάχτες από τέρατα στην Πεδιάδα Dongan,
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	Φέρε μου 20 Πετράδια της Σοφίας, ένα ένα.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	Φέρε μου 5 Κάλτσες ή 6 Οινόμελα.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Φέρε μου 6 Οινόμελα ή 5 Κάλτσες και
+Przynieś mi co najmniej 5 Skarpetek, a	Φέρε μου τουλάχιστον 5 Κάλτσες και
 przynieś mi jego szlachetne drewno.	φέρε μου το ευγενές ξύλο του.
 Przynieś mi jeszcze %d szt.	Φέρε μου ακόμα %d τεμ.
 Przynieś mi kryształy Metin - małe odłamki	Φέρε μου κρυστάλλους Metin - μικρά κομμάτια
@@ -1472,12 +1547,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	Φέρε στον Seon-Pyeong
 Przywolaj do mnie	Κάλεσε σε μένα
 Przywołaj konia, aby go nakarmić.	Κάλεσε το άλογό σου για να το ταΐσεις.
 Przywołaj konia, aby go szkolić.	Κάλεσε το άλογό σου για να το εκπαιδεύσεις.
+Przywołaj konia, aby odebrać nagrodę.	Κάλεσε το άλογό σου για να πάρεις την ανταμοιβή.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	Ο Αρχηγός των Φρουρών του Δάσους (ΑΦ) θα σε πάει εκεί.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	Ο Αρχηγός των Φρουρών του Δάσους (ΑΦ) θα σας πάει στο Erebu.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	Ο Αρχηγός των Φρουρών του Δάσους (ΡΧ) θα σε πάει εκεί.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	Ο Αρχηγός των Φρουρών του Δάσους (ΡΧ) θα σας πάει στο Erebu.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	Νήμα, 5 Παράσημα Δόξας (πανοπλία) ή 5 Ατσάλια (κράνος),
 Próba Czarnego Rumaka	Δοκιμασία του Μαύρου Επιβήτορα
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	Η Δοκιμασία του Μαύρου Ατιού ολοκληρώθηκε! Γύρνα στον Σταβλίτη.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	Δοκιμασία του Μαύρου Ατιού: ο χρόνος τελείωσε. Δοκίμασε ξανά στον Σταβλίτη.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	Δοκιμασία: νίκησε 50 Τοξότες Setaou μέσα σε 30 λεπτά (Σπηλιά των Εξορίστων).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	Η Δοκιμασία του Μαύρου Επιβήτορα δεν υπάρχει πια - μίλα μου για την ανάπτυξη του αλόγου.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	Το ρεύμα θα σε πάει εκεί όπου πολεμά η ομάδα σου.
 Punkty jednej statystyki odda Nowa Wola.	Τους πόντους ενός στατιστικού θα τους επιστρέψει η Νέα Θέληση.
@@ -1490,9 +1569,11 @@ Płaskowyż Iluzji	Οροπέδιο της Ψευδαίσθησης
 Płaskowyż Iluzji otwiera się przed wojownikami od	Το Οροπέδιο της Ψευδαίσθησης ανοίγει στους πολεμιστές από
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	Οροπέδιο των Αρχαίων Δυνάμεων: τα HP σου θα μειώνονται συνεχώς. Το Μετάλλιο Αρχαίων Δυνάμ. προστατεύει για 10 λεπτά.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	Οροπέδιο των Αρχαίων Δυνάμεων: χρησιμοποίησε το Δαχτυλίδι Αρχαίων
+Płomienia znajdziesz w skrzyniach	της Φλόγας θα βρεις στα σεντούκια
 Płyń do portu	Πλεύσε στο λιμάνι
 Płyń na Przylądek	Πλεύσε στο Ακρωτήρι
 Raczej nie	Μάλλον όχι
+Ranking	Κατάταξη
 Ranking lochów	Κατάταξη μπουντρουμιών
 Ranking nie jest jeszcze zamknięty.	Η κατάταξη δεν έχει κλείσει ακόμα.
 Ranking Okey	Κατάταξη Okey
@@ -1508,6 +1589,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	Ραζαδόρ: 
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	Ραζαδόρ: Όλες οι σφραγίδες έσπασαν. Γύρνα στο άγαλμα του Am-heh για να ξυπνήσεις το φαράγγι.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	Ραζαδόρ: Το φαράγγι του Am-heh ξυπνά! Σε λίγο θα σταθείτε μπροστά στον Ραζαδόρ.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	Ραζαδόρ: Η αποστολή ολοκληρώθηκε. Γύρνα στο άγαλμα του Am-heh για την επόμενη.
+Razadora i Nemere.	του Ραζαδόρ και του Nemere.
 Regeneracja PE +30%	Αναγέννηση MP +30%
 Regeneracja PE -30%	Αναγέννηση MP -30%
 Regeneracja PŻ +30%	Αναγέννηση HP +30%
@@ -1527,6 +1609,7 @@ Riposta: Strzelający Smok	Απόκρουση: Δράκος που Πυροβο�
 Riposta: Uderzenie Palcem	Απόκρουση: Χτύπημα με το Δάχτυλο
 Riposta: Wir Miecza	Απόκρουση Στροβιλ. σπαθ.
 Riposta: Zasadzka	Απόκρουση Ενέδρας
+Risk mode	Λειτουργία Κινδύνου
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	Φτιάχνω χυμούς, βιβλία Ειδικού, Φάρμακο Ψευδαισθήσεων και Ρόμπα Αύρας.
 Robie soki, wody i rosy.	Φτιάχνω χυμούς, νερά και δροσιές.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	Φτιάχνω χυμούς, νερά, ζώνες και Ρούνους Σφυρηλάτησης (από δύο ρούνους - ένας ρούνος με ένα αστέρι παραπάνω).
@@ -1534,6 +1617,7 @@ Rosy En-Tai	Δροσιές Εν Τάι
 Rosy En-Tai (PB)	Δροσιές Εν Τάι (ΑΦ)
 Rosy En-Tai (SZC)	Δροσιές Εν Τάι (ΡΧ)
 Rozpocznij obronę masztu	Ξεκίνα την άμυνα του καταρτιού
+Rozpocznij próbę 	Ξεκίνα τη δοκιμασία 
 Rozpocznij walkę!	Ξεκίνα τη μάχη!
 Rozpocznij wyprawę na Nemere	Ξεκίνα την εκστρατεία προς τον Nemere
 Rozpocznij zadanie	Ξεκίνα την αποστολή
@@ -1578,7 +1662,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	Ερείπια
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	Οι ρούνοι αύρας ανεβάζουν το επίπεδο της ρόμπας: Ρούνος πάγου της Αύρας
 Ruszajmy w droge!	Ας ξεκινήσουμε!
 Rycerski	Ιπποτικό
+Różdżek. 	Χιονονιφάδας. 
+Różdżka zamienia w bałwany do 8 potworów w	Το ραβδί μεταμορφώνει σε Χιονάνθρωπους έως 8
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	Ραβδιά από λίθους Metin. Άγγιξε την κολοκύθα με το ραβδί,
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Ραβδιά από ανταλλαγές σε 24 ώρες: %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	Ραβδί Χιονονιφάδας - έως 5 μέσα σε 24 ώρες. 
 rękawic Sung Ma.	γάντια Sung Ma.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	γάντια χωρίς αναβαθμιστικά... αλλά δεν βλέπω σε σένα
 Sala tronowa Nemere	Αίθουσα θρόνου του Nemere
@@ -1621,6 +1709,7 @@ Siły żywiołowe	Στοιχειακές δυνάμεις
 Skarb Królowej Meley należy do tych, którzy	Ο Θησαυρός της Βασίλισσας Μέλεϊ ανήκει σε όσους
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	Ο θησαυρός άνοιξε! Κάθε μέλος της συντεχνίας που βρίσκεται στην Κρύπτη
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	Το ταμείο της συντεχνίας πρέπει να έχει τουλάχιστον 500 000 Yang.
+Skarpetki zostawiają potwory. 	τις Κάλτσες τις ρίχνουν τα τέρατα. 
 Sklep	Κατάστημα
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	Το Εμπόριο Gaya το ανοίγεις στο Άγαλμα του Πολεμιστή στο Λιμάνι της Νέας Ηπείρου.
 Skrytobojca (sztylety)	Δολοφόνος (στιλέτα)
@@ -1643,11 +1732,13 @@ Spirala Czasu (20%)	Επιταχυντής (20%)
 Spirala Czasu (30%)	Επιταχυντής (30%)
 Spirala Czasu może skrócić czas oczekiwania.	Ένας Επιταχυντής μπορεί να μειώσει τον χρόνο αναμονής.
 Spróbuj ponownie później.	Δοκίμασε ξανά αργότερα.
+Spróbuj za chwilę. 	Δοκίμασε ξανά σε λίγο. 
 Spytaj go o nią w pierwszej wiosce.	Ρώτα τον γι' αυτό στο πρώτο χωριό.
 Srebrna skrzynia (300 - 399 punktow)	Ασημένιο σεντούκι (300 - 399 πόντοι)
 Srebrne Trofeum Yutnori	Ασημ. Τρόπαιο Γιουτνόρι
 Stajenny	Σταβλίτης
 Stajenny - pasza dla konia	Σταβλίτης - τροφή αλόγων
+Stajenny - Próba Czarnego Rumaka	Σταβλίτης - Δοκιμασία του Μαύρου Ατιού
 Stajenny - rozwój konia	Σταβλίτης - ανάπτυξη αλόγου
 Stajenny - szkolenie konia	Σταβλίτης - εκπαίδευση αλόγου
 Stajenny - umiejętności konia	Σταβλίτης - δεξιότητες αλόγου
@@ -1796,12 +1887,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	Ένα φυλαχτό στοιχ�
 Talizmany wypadają z bossów swojego	Τα φυλαχτά πέφτουν από τα αφεντικά του
 Tamta wyprawa już się skończyła.	Εκείνη η εκστρατεία έχει ήδη τελειώσει.
 Tarcza Eteru	Ασπίδα του Αιθέρα
+Tego nie wymienisz już w tym evencie. 	Δεν μπορείς πια να το ανταλλάξεις σε αυτό το event. 
 Tego przedmiotu może użyć tylko Czempion.	Αυτό το αντικείμενο μπορεί να το χρησιμοποιήσει μόνο ένας Champion.
 Tego przedmiotu teraz nie przekuje.	Αυτό το αντικείμενο δεν μπορώ να το σφυρηλατήσω ξανά τώρα.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	Αυτός ο χάρτης δεν υπάρχει στις αποθηκευμένες θέσεις (τα μπουντρούμια, τα event και οι ειδικοί χάρτες είναι εξαιρεμένα).
 Tej umiejętności nie możesz się nauczyć.	Δεν μπορείς να μάθεις αυτή τη δεξιότητα.
 Tej umiejętności nie można się nauczyć.	Αυτή η δεξιότητα δεν μπορεί να μαθευτεί.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	Η τηλεμεταφορά απέτυχε - ο πάπυρος επέστρεψε στο σακίδιο.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	Η τηλεμεταφορά απαιτεί έναν καθαρό Πάπυρο Επιστροφής (ItemShop) στον εξοπλισμό σου.
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	Η τηλεμεταφορά απαιτεί έναν καθαρό Πάπυρο Επιστροφής στο σακίδιο.
 Teleportacja: %s (zużyto 1 zwój).	Τηλεμεταφορά: %s (χρησιμοποιήθηκε 1 πάπυρος).
 Teleportuj do portu	Τηλεμεταφορά στο λιμάνι
@@ -1812,9 +1905,14 @@ Ten list zostaje: to menu twojego towarzysza.	Αυτό το γράμμα μέν�
 Ten loch został już ukończony.	Αυτό το μπουντρούμι έχει ήδη ολοκληρωθεί.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	Αυτό το δαχτυλίδι ξεκουράζεται - θα χρησιμοποιήσεις ένα άλλο, έτοιμο.
 Ten pierścień upuściła Hydra, konając.	Αυτό το δαχτυλίδι το άφησε η Ύδρα καθώς πέθαινε.
+Ten pyszny napój rozgrzeje cię aż po czubki	Αυτό το νόστιμο ποτό θα σε ζεστάνει ως τις άκρες
 Ten slot już kupiono - poczekaj na nową ofertę.	Αυτή η θέση έχει ήδη αγοραστεί - περίμενε τη νέα προσφορά.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	Αυτή η διαδικασία κοστίζει %d Yang. Θα πληρώσεις;
 Teraz nie ma nagród do odebrania.	Τώρα δεν υπάρχουν ανταμοιβές για παραλαβή.
+That is a choice for grown men and women. Come back	Αυτή είναι επιλογή για ενήλικες. Γύρνα
+The ordinary rules, then. Come back if you change	Τότε ισχύουν οι συνηθισμένοι κανόνες. Γύρνα αν αλλάξεις
+Then you are free game to the others who chose it,	Τότε είσαι λεία για τους άλλους που τον επέλεξαν,
+Those who did not choose it cannot touch you -- and you	Όσοι δεν τον επέλεξαν δεν μπορούν να σε αγγίξουν -- και εσύ
 To był zły klucz. Znajdź właściwy!	Ήταν λάθος κλειδί. Βρες το σωστό!
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	Πίσω από αυτό κρύβονται οι Δρυίδες Εν Τάι. Πάρε τους την ιατρική τσάντα.
 To dziwna kreatura jest wszystkiemu winna - Druid	Φταίει για όλα αυτό το παράξενο πλάσμα - ο Δρυίδης
@@ -1879,10 +1977,13 @@ Twój bonus potrwa jeszcze: %s	Το μπόνους σου θα διαρκέσε�
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	Το πνεύμα σου πρέπει ακόμα να ξεκουραστεί μετά την τελευταία εκπαίδευση.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	Το άλογό σου είναι έτοιμο για δοκιμή ανέλιξης. Μίλα μου για την ανέλιξη του αλόγου.
 Twój koń jest już przywołany.	Το άλογό σου έχει ήδη κληθεί.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	Το άλογό σου μπορεί να γίνει Μαύρο Άτι - το πιο γρήγορο άλογο του βασιλείου.
+Twój koń nie jest gotów do awansu.	Το άλογό σου δεν είναι έτοιμο για προαγωγή.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	Το άλογό σου δεν έχει ελεύθερη θέση (μία από το επίπεδο 21, δύο από το 31). Ο Σταβλίτης θα σε βοηθήσει να ξεχάσεις.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	Το άλογό σου δεν ξέρει καμία δεξιότητα. Διάβασε βιβλίο δεξιότητας αλόγου (μία από το επίπεδο 21 του αλόγου, δύο από το 31).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	Το άλογό σου είναι νεκρό - θα το αναστήσει το Ευγενικό Βότανο.
 Twój koń osiągnął najwyższy, 40 poziom.	Το άλογό σου έφτασε στο ανώτατο, 40ό επίπεδο.
+Twój koń stał się Czarnym Rumakiem!	Το άλογό σου έγινε Μαύρο Άτι!
 Twój koń wrócił do życia. Przywołaj go ponownie.	Το άλογό σου ξαναζωντάνεψε. Κάλεσέ το ξανά.
 Twój koń zapomniał tę umiejętność.	Το άλογό σου ξέχασε αυτή τη δεξιότητα.
 Twój koń zna już tę umiejętność.	Το άλογό σου ξέρει ήδη αυτή τη δεξιότητα.
@@ -1929,9 +2030,11 @@ Udało się! Weź tę duszę.	Τα κατάφερες! Πάρε αυτή την 
 Ulepsz rękawice	Βελτίωση γαντιών
 Ulepsz wędkę za darmo	Βελτίωση καλαμιού ψαρέματος δωρεάν
 ulepsza je do +200: 10 Kwiatów Żywiołu,	τα βελτιώνει μέχρι +200: 10 Στοιχειακά άνθη,
+ulepszacze oraz wystarczajaca ilosc Yang?	αναβαθμιστικά και αρκετά Yang;
 Ulepszenie przedmiotu usuwa transmutację.	Η βελτίωση ενός αντικειμένου αφαιρεί τη μεταμόρφωση.
 ulepszona: SIŁA, ODP, WIT lub INT.	βελτιωμένη: ΔΥΝ, ΑΝΤ, ΖΩΤ ή ΕΥΦ.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	Τις βελτιώνεις στο παράθυρο ανάπτυξης αλόγου (1000 Gaya και 20 000 000 Yang ανά επίπεδο). Η λήθη είναι δωρεάν.
+ulepszysz u Kowala, tym więcej kieszeni.	το αναβαθμίσεις στον Σιδερά, τόσο περισσότερες θήκες.
 Umiejętności konia	Δεξιότητες αλόγου
 Umiejętności konne zna dopiero koń od 21 poziomu.	Δεξιότητες αλόγου ξέρει μόνο άλογο από το επίπεδο 21.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	δεξιότητες του αντιπάλου. Μπορείς να ξέρεις μόνο μία απόκρουση -
@@ -2030,6 +2133,7 @@ Wejść do Krypty Balathora?	Να μπεις στην Κρύπτη του Balath
 wejść do środka?	να μπεις μέσα;
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	Μπορείς να μπεις μόνο σε ομάδα: το άγαλμα μεταφέρει[ENTER]όλα τα μέλη της που βρίσκονται σε αυτό το επίπεδο.
 wezwany! Chętnie zaoferuję ci swoje usługi.	με κάλεσες! Θα σου προσφέρω με χαρά τις υπηρεσίες μου.
+when you have reached level 15.	όταν φτάσεις στο επίπεδο 15.
 Wiatru	Ανέμου
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	Ανέμου - άνεμος, Γεώφυλλο - γη,
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	Ανέμου. Μπορώ να σας ανοίξω τον δρόμο - έναν πιο αδύναμο ή
@@ -2059,6 +2163,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	Πύρ�
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	Πύργος του Sung Mahi: αυτή η ανάβαση έχει ήδη τελειώσει.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	Πύργος του Sung Mahi: οι καβάλες δεν μπαίνουν στον πύργο.
 WIT	ΖΩΤ
+Witaj! Potrafie przekuc na wyzsze poziomy bron	Χαίρε! Μπορώ να σφυρηλατήσω σε ανώτερα επίπεδα όπλα
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	Χαίρε, οδοιπόρε! Από καλά παπούτσια μπορώ να ράψω
 Witaj, wojowniku! Z dobrze ulepszonej broni	Χαίρε, πολεμιστή! Από ένα καλά βελτιωμένο όπλο
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	Γεια σου. Όπως βλέπω με το πρώτο επίπεδο δεν είχες[ENTER]προβλήματα.
@@ -2067,6 +2172,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	Χαίρε! Χαίρομαι που είσαι εδώ.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	Χαίρε! Έχω ένα δώρο για σένα, αλλά πρώτα πρέπει[ENTER]να σου ζητήσω μια χάρη. Στον Ναό του Ζωδιακού[ENTER]η δύναμη της σκοτεινής ενέργειας αυξήθηκε απότομα.[ENTER]Ευτυχώς μπορεί να απορροφηθεί με[ENTER]Ανιμόσφαιρες. Πήγαινε στον ναό και χρησιμοποίησε 24[ENTER]Ανιμόσφαιρες για να μειώσεις ξανά το επίπεδο ενέργειας.[ENTER]Προσοχή: δεν μπορείς να ολοκληρώσεις την αποστολή αν έχεις[ENTER]ενεργοποιημένο σύμβολο των φυλάκων.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	όψης όπλου, πανοπλίας και στολής - όψη πανοπλίας ή
+Wlacza je wlasciciel serwera w launcherze	Τα ενεργοποιεί ο ιδιοκτήτης του server στον launcher
 Wojownicy En-Tai	Πολεμιστές Εν Τάι
 Wojownicy En-Tai (PB)	Πολεμιστές Εν Τάι (ΑΦ)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	Οι Πολεμιστές Εν Τάι (ΑΦ) τριγυρνούν ακόμα στο δάσος. Νίκησε
@@ -2103,6 +2209,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	Γύρνα αύριο, ότ�
 Wróć na 1. poziom Świątyni	Επιστροφή στον 1ο όροφο του Ναού
 Wróć na Przełęcz Yilad	Επιστροφή στο Πέρασμα Γιλάντ
 Wróć na Przylądek Smoczego Ognia	Επιστροφή στο Ακρωτήρι της Δρακοφωτιάς
+Wróć za %d godz. %d min. 	Έλα ξανά σε %d ώρ. %d λεπ. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	Γύρνα όταν έχεις τουλάχιστον 24 Ανιμόσφαιρες.
 Wróć, gdy osiągniesz 75 poziom.	Γύρνα όταν φτάσεις στο επίπεδο 75.
 Wróć, gdy osiągniesz najwyższy poziom.	Γύρνα όταν φτάσεις στο ανώτατο επίπεδο.
@@ -2150,6 +2257,7 @@ wyjdź z lochu.	βγες από τη δοκιμασία.
 Wyjdź z wieży	Έξοδος από τον πύργο
 wyjścia nie ma.	δεν υπάρχει διέξοδος.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	Θα σου σφυρηλατήσω όπλο του Δράκου του Σκότους (από το επίπεδο 96):
+wykuję dla ciebie pas. Każdy pas ma	θα σου σφυρηλατήσω μια ζώνη. Κάθε ζώνη έχει
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	Θα σου σφυρηλατήσω πανοπλία ή κράνος δράκου (από το 96
 Wylogowanie albo zmiana mapy w trakcie gry	Αποσύνδεση ή αλλαγή χάρτη κατά τη διάρκεια του παιχνιδιού
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	Απαιτείται Επίπεδο Πρωταθλητή 1 και Μυστηριώδες Εισιτήριο.
@@ -2157,6 +2265,8 @@ Wymagany jest co najmniej 5. poziom postaci.	Απαιτείται τουλάχι
 Wymagany Poziom Czempiona: 1	Απαιτούμενο Επίπεδο Πρωταθλητή: 1
 Wymagany poziom postaci: 75	Απαιτούμενο επίπεδο χαρακτήρα: 75
 Wymiana ksiąg umiejętności	Ανταλλαγή βιβλίων ικανοτήτων
+Wymiana od %d poziomu. 	Ανταλλαγή από το επίπεδο %d. 
+Wymiana Śnieżnych Różdżek 	Ανταλλαγή Μαγικών Ραβδιών 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	Ανταλλάξτε εμβλήματα με τους θησαυρούς Αουρεολίνης, Αβεντουρίνης[ENTER]και τον Αστρικό Θησαυρό στο 'Εξαργύρωση σεντουκιού'.[ENTER]Σύρε τα εμβλήματα κατευθείαν πάνω μου και θα[ENTER]ανταλλάξω κάθε 10 εμβλήματα του ίδιου είδους με[ENTER]ένα κόκκινο κουτί Ζωδιακού ή ένα άνθος στοιχείου (τα εμβλήματα[ENTER]Ζωδιακού και με μπλε κουτί Ζωδιακού). Με[ENTER]τα άνθη στοιχείου μπορείς να βελτιώσεις φυλαχτά[ENTER]στοιχείων! Για 10 εμβλήματα σου δίνω ένα άνθος.
 Wynagrodzę cię za pomoc.	Θα σε ανταμείψω για τη βοήθειά σου.
 Wynik badań 	Αποτέλεσμα έρευνας 
@@ -2175,10 +2285,12 @@ Wyspowiatr	Ανεμονήσι
 Wystapil blad (fishing_drop_success).	Παρουσιάστηκε σφάλμα (fishing_drop_success).
 Wystapil blad (kod bledu: fish_no_pool_found)	Παρουσιάστηκε σφάλμα (κωδικός σφάλματος: fish_no_pool_found)
 Wystapil blad (kod: fishing_predict).	Παρουσιάστηκε σφάλμα (κωδικός: fishing_predict).
+Wytwarzanie	Κατασκευή
 Wytwarzanie broni	Κατασκευή όπλων
 Wytwarzanie Butow	Κατασκευή Μποτών
 Wytwarzanie Ekwipunku	Κατασκευή Εξοπλισμού
 Wytwarzanie mikstur	Κατασκευή φίλτρων
+Wytwarzanie pasów	Κατασκευή ζωνών
 Wytwarzanie wężowego ekwipunku	Κατασκευή εξοπλισμού φιδιού
 Wytwarzanie zbroi i hełmów	Κατασκευή πανοπλιών και κρανών
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	Εκλεπτυσμένο - 10x Υπέροχη Πέτρα του Χάους και 8 000 000 Yang,
@@ -2196,6 +2308,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	Λόφος του Wukong: Αυτή η δοκιμασία έχει ήδη ολοκληρωθεί.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	Λόφος του Wukong: Καλώς ήρθατε. Σε 5 δευτερόλεπτα οι πίθηκοι επιτίθενται.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	Λόφος του Wukong: Ο χαμένος Υπερασπιστής των Σύννεφων επιστρέφει στη θέση του.
+Wziąć udział mogą postaci od %d poziomu.	Συμμετέχουν χαρακτήρες από το επίπεδο %d.
 Wzmocnij goblina	Δυνάμωσε το γκόμπλιν
 wzrosna o 20% (do 225 000).	θα αυξηθούν κατά 20% (έως 225 000).
 wzrosnie o 50.	θα αυξηθεί κατά 50.
@@ -2220,6 +2333,10 @@ Władcę En-Tai jeszcze raz.	τον Άρχοντα Εν Τάι άλλη μία �
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	Το σωστό κλειδί! Σε λίγο θα μεταφερθείτε στον 3ο όροφο.
 Wśród potworów czeka Ignitor. Pokonaj go.	Ανάμεσα στα τέρατα περιμένει ο Ignitor. Νίκησέ τον.
 Wśród ziół znaleziono Złote Zioło!	Ανάμεσα στα βότανα βρέθηκε ένα Χρυσό Βότανο!
+You are living in High Risk.	Ζεις σε Υψηλό Κίνδυνο.
+You are living in No Risk.	Ζεις Χωρίς Κίνδυνο.
+your mind.	γνώμη σου.
+your own empire included, and they pay no price for it.	ακόμα και στο δικό σου βασίλειο, και δεν πληρώνουν τίποτα γι' αυτό.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	από 10 Βασιλικά - Μεγαλοπρεπές (5 000 000 Yang).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	Από το 2ο επίπεδο δεν υπάρχει επιστροφή στο 1ο επίπεδο.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	Από 20 Φύλλα Ζωής θα σου φτιάξω Φάρμακο της Ψευδαίσθησης -
@@ -2231,8 +2348,10 @@ z Beran-Setaou i Generała Huashin.	από τον Beran-Setaou και τον Σ�
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	Από τέσσερα Φυλαχτά Θέλησης (ΔΥΝ, ΖΩΤ, ΑΝΤ, ΝΟΗ)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	Από τα μέρη κατασκευής θα σφυρηλατήσω όπλο ή πανοπλία φιδιού (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	από κόκαλα τίγρης και δράκου, ένα Φίλτρο Σοφίας
+Z kruszców, pereł i Odłamków Energii	Από μετάλλευμα, μαργαριτάρια και Θραύσματα Ενέργειας
 Z kwiatow i ziol zrobie ci soki.	Από λουλούδια και βότανα θα σου φτιάξω χυμούς.
 z potworów w Dongan.	από τέρατα στο Dongan.
+z rozebranych przedmiotów, a Kamienie	από διαλυμένα αντικείμενα, και οι Λίθοι
 Z tego miejsca nie mozna sie teleportowac.	Από αυτό το μέρος δεν μπορείς να τηλεμεταφερθείς.
 Z tego miejsca nie można się teleportować.	Από αυτό το μέρος δεν μπορείς να τηλεμεταφερθείς.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	Με αυτό το θραύσμα μπορώ να εξευγενίσω το Κειμήλιο της Ψυχής
@@ -2248,6 +2367,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	Σε 1 δευτερ�
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	Σε 1 δευτερόλεπτο θα τηλεμεταφερθείς στον Ναό Οχάο.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	Σε 1 δευτερόλεπτο θα τηλεμεταφερθείς στο Όρος Σοχάν.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	Σε 1 δευτερόλεπτο θα τηλεμεταφερθείς στη Φλεγόμενη Γη.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	Για 15 ραβδιά σού δίνω Μπάμπι Χιονονιφάδας ή
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	Σε 3 λεπτά όλοι επιστρέφουν στο Μαγεμένο Δάσος.
 Za chwile odesle cie z wyspy. Do zobaczenia!	Σε λίγο θα σε στείλω έξω από το νησί. Τα λέμε!
 Za chwilę zaczyna się walka	Σε λίγο ξεκινά η μάχη
@@ -2278,6 +2398,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	Πίσω από αυτή τη�
 Za Świątynią Ochao rośnie Starożytna Dżungla.	Πέρα από τον Ναό Οχάο φυτρώνει η Αρχαία Ζούγκλα.
 Zabierz mnie	Πάρε με
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	Πάρε το ως ανταμοιβή για τα κατορθώματά σου.[ENTER]Ελπίζω να σου φανεί πραγματικά χρήσιμο.
+Zabij 20 potworów w otwartej komnacie.	Σκότωσε 20 τέρατα στον ανοιχτό θάλαμο.
+Zabij 20 potworów.	Σκότωσε 20 τέρατα.
 Zabij władcę En-Tai	Σκότωσε τον Άρχοντα Εν Τάι
 zachowują się co najmniej dziwnie.	φέρονται τουλάχιστον περίεργα.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	Μαγεία και Ενίσχυση Αντικειμένου, Παπούτσια του Ανέμου,
@@ -2349,6 +2471,7 @@ Zamień Kartę Maski Dyni 	Αντάλλαξε Κάρτα Μάσκας Κολοκ
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	Κλείσε τη συναλλαγή, το κατάστημα και την αποθήκη, περίμενε λίγο και δοκίμασε ξανά.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	Κλείσε τη συναλλαγή, το κατάστημα και την αποθήκη. Περίμενε λίγο.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	Κλείσε τη συναλλαγή, το κατάστημα, την αποθήκη και τα παράθυρα βελτίωσης και μετά διάλεξε ξανά.
+Zamknij inne okna (handel, sklep, magazyn). 	Κλείσε τα άλλα παράθυρα (εμπόριο, μαγαζί, αποθήκη). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	Σύγχυση! Για λίγο δεν ελέγχεις τον χαρακτήρα σου.
 zanieczyszczonych. Przynieś mi tylko całkowicie	μολυσμένα. Φέρε μου μόνο εντελώς
 zaniesiesz ją moim braciom.	θα τη μεταφέρεις στους αδελφούς μου.
@@ -2363,6 +2486,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	Πήγαινε αυτό το
 Zanieś Szlachetne Drewno Badaczowi Lasu.	Πήγαινε το Εκλεκτό Ξύλο στον Ανιχνευτή του Δάσους.
 zanim któryś z nich powstanie na nowo.	προτού κάποιος από αυτούς αναστηθεί ξανά.
 Zanim ruszymy, mozesz mnie poblogoslawic.	Πριν ξεκινήσουμε, μπορείς να με ευλογήσεις.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	Οι αποθηκευμένες θέσεις λειτουργούν μόνο με καθαρό Πάπυρο Επιστροφής (ItemShop) στον εξοπλισμό σου.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	Οι αποθηκευμένες θέσεις λειτουργούν μόνο με καθαρό Ειλητό Επιστροφής στο ιματιοφυλάκιο.
 Zapisane pozycje są teraz wyłączone.	Οι αποθηκευμένες θέσεις είναι τώρα απενεργοποιημένες.
 Zapisano pozycję %d: %s.	Η θέση %d αποθηκεύτηκε: %s.
@@ -2390,6 +2514,7 @@ Zbroja 105 > Cyjanit: to samo co bron 87	Πανοπλία 105 > Κυανίτης
 Zbroja nie lezy juz tam, gdzie byla.	Η πανοπλία δεν βρίσκεται πια εκεί που ήταν.
 Zbroje 66. poziomu ulepszone na +9 przekuje	Πανοπλίες επιπέδου 66 βελτιωμένες σε +9 θα τις μεταφορμάρω
 Zdejmij pieczęcie Kamieniem Pieczęci we właściwej kolejności	Αφαίρεσε τις σφραγίδες με την Πέτρα Σφραγίδας με τη σωστή σειρά
+Zdobyłeś Kamień Duchowy Lasu. 	Απέκτησες τον Λίθο Ψυχής του Κόκκινου Δάσους. 
 Zdobądź 5 Ros En-Tai od Niszczycieli En-Tai.	Απόκτησε 5 Δροσιές Εν Τάι από τους Καταστροφείς Εν Τάι.
 Zdobądź Kamień Dusz Beran-Setaou: wypada	Απόκτησε την Πέτρα Ψυχών του Beran-Setaou: πέφτει
 Zdobądź Klucz Mrozu z potworów i użyj go.	Απόκτησε το Κλειδί του Παγετού από τέρατα και χρησιμοποίησέ το.
@@ -2426,11 +2551,13 @@ Znajdź i pokonaj Szela (SZC), władcę lodu i zimna - trzy z czterech to sobowt
 Znajdź odpowiedni Zagadkowy Klucz	Βρες το κατάλληλο Αινιγματικό Κλειδί
 Znajdź prawdziwą.	Βρες την αληθινή.
 Znak żywiołu widać przy pasku życia celu.	Το σημάδι του στοιχείου φαίνεται δίπλα στη μπάρα ζωής του στόχου.
+Znalazłeś Konar Zelkova. 	Βρήκες ένα Κλαδί Zelkova. 
 Znalazłeś Lekarstwo. Wróć do: Alchemik.	Βρήκες το Φάρμακο. Επιστροφή σε: Αλχημιστή.
 Znalazłeś Lekarstwo. Wróć do: Chaegirab.	Βρήκες το Φάρμακο. Επιστροφή σε: Chaegirab.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Bronią.	Βρήκες το Φάρμακο. Επιστροφή σε: Έμπορο Όπλων.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Zbrojami.	Βρήκες το Φάρμακο. Επιστροφή σε: Έμπορο Πανοπλιών.
 Znalazłeś Lekarstwo. Wróć do: Uriel.	Βρήκες το Φάρμακο. Επιστροφή σε: Ουριήλ.
+Znalazłeś Notatkę Przywódcy. 	Βρήκες τα Σημειώματα Αρχηγών. 
 Znasz już dopalacz: %s (%s).	Ξέρεις ήδη το ενισχυτικό: %s (%s).
 Znasz już ripostę: %s (%s).	Ξέρεις ήδη την αντεπίθεση: %s (%s).
 Znasz już tę umiejętność - wystarczy ją rozwijać.	Ξέρεις ήδη αυτή την ικανότητα - αρκεί να την εξελίσσεις.
@@ -2477,6 +2604,7 @@ Zrodlo (zostanie zniszczone):	Πηγή (θα καταστραφεί):
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	η πηγή και μία Μεταφορά Μπόνους χρησιμοποιήθηκαν.
 Zrób miejsce w ekwipunku i wróć.	Άδειασε χώρο στο ιματιοφυλάκιο και γύρνα.
 Zrób miejsce w ekwipunku.	Άδειασε χώρο στο ιματιοφυλάκιο.
+Zrób miejsce w ekwipunku. 	Κάνε χώρο στον Κατάλογό σου. 
 Zsiądź z wierzchowca, by wejść.	Κατέβα από το άλογο για να μπεις.
 Zuzyjesz 1x Transfer bonusow.	Θα χρησιμοποιήσεις 1x Μεταφορά Μπόνους.
 Zużyto %d punktów rangi.	Χρησιμοποιήθηκαν %d πόντοι κατάταξης.
@@ -2511,6 +2639,10 @@ Złóż Kryształ Energii	Συναρμολόγησε Κρύσταλλο Ενέρ
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	Συνέχισε το ψάρεμα - όταν μαζέψεις όλους τους πόντους, θα το βελτιώσω δωρεάν.
 Łączna liczba punktów	Συνολικός αριθμός πόντων
 Łączny wynik	Συνολικό αποτέλεσμα
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	δίνουν Χιονόμπαλες και Κλαδιά Χιονάνθρωπου. Για 12
+Śnieżki: %d, gałązki bałwana: %d.	Χιονόμπαλες: %d, Κλαδιά Χιονάνθρωπου: %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Μπάμπι Χιονονιφάδας: %d / 3, Κομήτης: %d / 3.
+Śnieżną Kometę (każde 3 razy w evencie). 	Κομήτη Χιονονιφάδας (το καθένα 3 φορές/event). 
 Środa (Chen-Si)	Τετάρτη (Τσεν-Σι)
 Świat Iluzji otwiera się przed wojownikami od	Ο Κόσμος της Ψευδαίσθησης ανοίγει για τους πολεμιστές από
 Światło Gwiazd	Φως των Αστέρων
@@ -2537,6 +2669,7 @@ Złóż Kryształ Energii	Συναρμολόγησε Κρύσταλλο Ενέρ
 Świątynia Zodiaku	Ναός του Ζωδιακού
 świętować Halloween! 	να γιορτάσουμε το Χάλογουιν! 
 Święty	Άγιο
+Święty Mikołaj:	Άγιος Βασίλης:
 że się uda.	ότι θα πετύχει.
 żołnierzy, a Statua Węży prowadzi głębiej.	στρατιωτών, και το Άγαλμα των Φιδιών οδηγεί βαθύτερα.
 Żywioł mają bossowie, potwory Groty	Στοιχείο έχουν τα αφεντικά, τα τέρατα της Σπηλιάς
@@ -2544,72 +2677,3 @@ Złóż Kryształ Energii	Συναρμολόγησε Κρύσταλλο Ενέρ
 żywiołu, a Talizman Ognia i Lodu także	στοιχείου, και το Φυλαχτό Φωτιάς και Πάγου επίσης
 Żywioły i talizmany	Στοιχεία και φυλαχτά
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	Στοιχείων, θραύσματα II στο Οροπέδιο των Δυνάμεων της Φύσης
-# MT2009_PLUS_LANGUAGE_QUESTINFO_V1: the collect quests' letters (titles) the stock texts lack
-Zdobyłeś Kamień Duchowy Lasu. 	Απέκτησες τον Λίθο Ψυχής του Κόκκινου Δάσους. 
-Znalazłeś Konar Zelkova. 	Βρήκες ένα Κλαδί Zelkova. 
-Znalazłeś Notatkę Przywódcy. 	Βρήκες τα Σημειώματα Αρχηγών. 
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	Επίπεδο της συντεχνίας σου: %d. Απαιτούμενο επίπεδο: %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); gr machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	Event Χιονονιφάδας - τι είναι; 
-Święty Mikołaj:	Άγιος Βασίλης:
-Ho ho ho! W czasie Eventu Płatków Śniegu	Χο χο χο! Στη διάρκεια του Event Χιονονιφάδας
-możesz ode mnie dostać Czar Płatków Śniegu.	παίρνεις από μένα τη Μαγεία Χιονονιφάδας.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	Φέρε μου 5 Κάλτσες ή 6 Οινόμελα.
-Grzańce daję ci sam raz na 24 godziny, a	Το Οινόμελο σού το δίνω εγώ κάθε 24 ώρες, ενώ
-Skarpetki zostawiają potwory. 	τις Κάλτσες τις ρίχνουν τα τέρατα. 
-Dopóki działa czar, pokonane potwory dają 	Όσο η μαγεία είναι ενεργή, τα νικημένα τέρατα 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	δίνουν Χιονόμπαλες και Κλαδιά Χιονάνθρωπου. Για 12
-gałązek dostaniesz Śnieżną Czarodziejską 	Χιονόμπαλες και 12 Κλαδιά παίρνεις ένα Μαγικό 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	Ραβδί Χιονονιφάδας - έως 5 μέσα σε 24 ώρες. 
-Różdżka zamienia w bałwany do 8 potworów w	Το ραβδί μεταμορφώνει σε Χιονάνθρωπους έως 8
-pobliżu, z twojego przedziału poziomu. Pokonany	κοντινά τέρατα του επιπέδου σου. Ένας νικημένος
-bałwan zostawia Skrzynię Płatków Śniegu.	Χιονάνθρωπος αφήνει ένα Σεντούκι Χιονονιφάδας.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	Για 15 ραβδιά σού δίνω Μπάμπι Χιονονιφάδας ή
-Śnieżną Kometę (każde 3 razy w evencie). 	Κομήτη Χιονονιφάδας (το καθένα 3 φορές/event). 
-Wziąć udział mogą postaci od %d poziomu.	Συμμετέχουν χαρακτήρες από το επίπεδο %d.
-Event właśnie trwa. Wesołych Świąt! 	Το event είναι σε εξέλιξη. Καλά Χριστούγεννα! 
-Event się skończył, ale wymiany są jeszcze	Το event έληξε, αλλά οι ανταλλαγές είναι ακόμη
-Event teraz nie trwa. 	Το event δεν είναι ενεργό τώρα. 
-Chcę Czar Płatków Śniegu 	Θέλω τη Μαγεία Χιονονιφάδας 
-Musisz mieć %d poziom, aby otrzymać 	Πρέπει να είσαι επίπεδο %d για να πάρεις 
-Czar Płatków Śniegu. 	τη Μαγεία Χιονονιφάδας. 
-Co mi przynosisz? 	Τι μου έφερες; 
-5 Skarpetek 	5 Κάλτσες 
-6 Grzańców 	6 Οινόμελα 
-Nic, dziękuję 	Τίποτα, ευχαριστώ 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Χο χο χο, μάζεψες αρκετές Κάλτσες. Χμμ,
-niech no zobaczę. Fuj, co za zapach! Ale to	για να δω. Πφ, τι μυρωδιά! Αλλά αυτές είναι
-na pewno te właściwe! Wesołych Świąt! 	σίγουρα οι σωστές! Καλά Χριστούγεννα! 
-Przynieś mi co najmniej 5 Skarpetek, a	Φέρε μου τουλάχιστον 5 Κάλτσες και
-dostaniesz nagrodę. Wesołych Świąt! 	θα πάρεις μια ανταμοιβή. Καλά Χριστούγεννα! 
-Ten pyszny napój rozgrzeje cię aż po czubki	Αυτό το νόστιμο ποτό θα σε ζεστάνει ως τις άκρες
-palców. Na zdrowie! Wesołych Świąt! 	των δαχτύλων. Στην υγειά σου! Καλά Χριστούγεννα! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Φέρε μου 6 Οινόμελα ή 5 Κάλτσες και
-dostaniesz magiczną nagrodę. 	θα πάρεις μια μαγική ανταμοιβή. 
-Poproszę Grzaniec 	Ένα Οινόμελο, παρακαλώ 
-Grzaniec dostaną postaci od %d poziomu.	Οινόμελο παίρνουν χαρακτήρες από επίπεδο %d.
-Dzisiaj już dostałeś ode mnie Grzaniec.	Σήμερα πήρες ήδη Οινόμελο από μένα.
-Wróć za %d godz. %d min. 	Έλα ξανά σε %d ώρ. %d λεπ. 
-Zrób miejsce w ekwipunku. 	Κάνε χώρο στον Κατάλογό σου. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Ορίστε, 6 Οινόμελα. Φέρε μου τα πίσω
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	και θα πάρεις τη Μαγεία Χιονονιφάδας. Χο χο χο! 
-Wymiana Śnieżnych Różdżek 	Ανταλλαγή Μαγικών Ραβδιών 
-Śnieżki: %d, gałązki bałwana: %d.	Χιονόμπαλες: %d, Κλαδιά Χιονάνθρωπου: %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Ραβδιά από ανταλλαγές σε 24 ώρες: %d / 5.
-Limit odnowi się za %d godz. %d min.	Το όριο μηδενίζεται σε %d ώρ. %d λεπ.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Μπάμπι Χιονονιφάδας: %d / 3, Κομήτης: %d / 3.
-12 + 12 na Różdżkę 	12 + 12 για ένα Ραβδί 
-15 Różdżek na Bambi 	15 Ραβδιά για τον Μπάμπι 
-15 Różdżek na Kometę 	15 Ραβδιά για τον Κομήτη 
-Proszę, to dla ciebie. Wesołych Świąt! 	Ορίστε, αυτό είναι για σένα. Καλά Χριστούγεννα! 
-Event się skończył. 	Το event τελείωσε. 
-Masz za mało śnieżek lub gałązek bałwana. 	Δεν έχεις αρκετές Χιονόμπαλες ή Κλαδιά Χιονάνθρωπου. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	Χρειάζεσαι 15 Μαγικά Ραβδιά
-Różdżek. 	Χιονονιφάδας. 
-Tego nie wymienisz już w tym evencie. 	Δεν μπορείς πια να το ανταλλάξεις σε αυτό το event. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Σήμερα αντάλλαξες ήδη 5 ραβδιά. Έλα ξανά αργότερα. 
-Masz za mało miejsca w ekwipunku. 	Δεν έχεις αρκετό χώρο στον Κατάλογό σου. 
-Wymiana od %d poziomu. 	Ανταλλαγή από το επίπεδο %d. 
-Zamknij inne okna (handel, sklep, magazyn). 	Κλείσε τα άλλα παράθυρα (εμπόριο, μαγαζί, αποθήκη). 
-Spróbuj za chwilę. 	Δοκίμασε ξανά σε λίγο. 
-otwarte. 	ανοιχτές. 

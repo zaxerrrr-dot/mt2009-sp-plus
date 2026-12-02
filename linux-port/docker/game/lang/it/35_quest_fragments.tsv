@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - pieces our quests glue to values (tools/i18n/data/quest_fragments_pl.tsv) - replaced inside a line
-# Polish<TAB>it (by hand; UTF-8). tools/i18n/extract_server_texts.py --check it lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>it (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
  (Czyściec Ognia)	 (Purgatorio del Fuoco)
  (dzisiejsze wejścia)	 (ingressi di oggi)
  (Kamień Driad)	 (Pietra delle Driadi)
@@ -46,6 +45,7 @@
  PD.	 EXP.
  potworów głębin.	 mostri degli abissi.
  powstaje na nowo - Beran-Setaou znów jest nietykalny!	 risorge - Beran-Setaou è di nuovo invulnerabile!
+ poziom konia.	 del cavallo.
  Ros En-Tai (PB).	 Rugiade En-Tai (RSV).
  Ros En-Tai (SZC).	 Rugiade En-Tai (FT).
  s wracacie do Upiornego Strażnika po nagrodę.	 s tornate dal Guardiano spettrale per la ricompensa.
@@ -77,6 +77,7 @@
  Wojowników En-Tai (PB) i wróć do mnie.	 Guerrieri En-Tai (RSV) e torna da me.
  Wojowników En-Tai (SZC) i wróć do mnie.	 Guerrieri En-Tai (FT) e torna da me.
  wypraw dziennie (dziś: 	 spedizioni al giorno (oggi: 
+ wyszkolił(a) Czarnego Rumaka!	 ha addestrato un Cavallo nero!
  Yang - nie masz tyle przy sobie.	 Yang - non ne hai così tanti con te.
  Yang - za mało przy sobie:	 Yang - non ne hai abbastanza con te:
  Yang oraz	 Yang e
@@ -96,7 +97,10 @@
  śmiałków - ma 	 avventurieri - ha 
 ! Pokonaj ich, by zdobyć piętro.	! Sconfiggili per conquistare il piano.
 ! Schody prowadzą na następne piętro.	! Le scale portano al piano successivo.
+% p. Bossom, +	% contro i Boss, +
+% p. Metinom.	% contro i Metin.
 % PŻ). Antidotum SungMa ją zdejmuje.	% PV). L'Antidoto SungMa la rimuove.
+% Silny p. Potworom, +	% forte contro i mostri, +
 % więcej życia.	% di vita in più.
 %. Kontynuować?	%. Continuare?
 %. Możesz też przeciągnąć Kamyki na mnie.	%. Puoi anche trascinare le Gemme su di me.
@@ -115,6 +119,7 @@
 . Bez czekania między wyprawami.	. Senza attesa tra le spedizioni.
 . Broń zniknie za 15 dni (także założona).	. L'arma scompare dopo 15 giorni (anche se indossata).
 . Doświadczenie z tamtych	. L'esperienza da quei
+. Limit 	. Limite 
 . piętro nie udało się teraz zapisać - dostaniesz ją przy następnym ukończeniu tego piętra.	° piano non si è potuto salvare ora - la riceverai al prossimo completamento di questo piano.
 . piętro ukończone w 	° piano completato in 
 . piętro w tym sezonie czeka w Magazynie ItemShop.	° piano di questa stagione ti aspetta nel Magazzino Item Shop.
@@ -156,6 +161,7 @@ Biblioteka Wiedzy: Pozostało 	Biblioteca del Sapere: Rimangono
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: 	Biblioteca del Sapere: questa volta niente forziere (divisione bottino: 
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (	Biblioteca del Sapere: Gli obiettivi mancanti della fase riappaiono (
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa 	Biglietto per Atlantide usato. La spedizione di oggi 
+Bonus konia: +	Bonus cavallo: +
 Bron 65 > 80: 2x 	Arma 65 > 80: 2x 
 Bron 80 > 87: 3x 	Arma 80 > 87: 3x 
 Bron 87 > Cyjanit: 3x 	Arma 87 > Cianite: 3x 
@@ -185,6 +191,8 @@ Hełm Dragona (obrona): 5x 	Elmo Dragon (difesa): 5x
 Hełm Smoków (atak): 5x 	Elmo dei Draghi (attacco): 5x 
 ich: 	di loro: 
 Jesteś za słaby. Wróć, gdy osiągniesz poziom 	Sei troppo debole. Torna quando raggiungi il livello 
+Juki: potrzeba 	Juki: servono 
+Juki: potrzebny 	Juki: serve il livello 
 Kamienie smoka: 	Pietre del drago: 
 Kamień Duszy 	Pietra Spirituale 
 Katakumby Diabła: Wyjdziesz z lochu za 	Catacombe del Diavolo: Uscirai dal dungeon tra 
@@ -217,6 +225,7 @@ Mój wynik: 	Il mio punteggio:
 Nadciąga grupa żywiołu 	Si avvicina un gruppo dell'elemento 
 Najpierw ukończ 	Prima completa 
 Najwyżej 	Al massimo 
+Nemere: otrzymujesz Skrzynie Nemere: 	Nemere: ricevi i Forzieri di Nemere: 
 Nemere: Pieczęć złamana. Pozostało: 	Nemere: Sigillo spezzato. Rimangono: 
 Nemere: Pozostało 	Nemere: Rimangono 
 Nemere: Szel pokonany (	Nemere: Szel sconfitto (
@@ -241,6 +250,7 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (	Sconfigg
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (	Sconfiggete 60 scimmie, poi usate il Sigillo della Collina (
 Pokonane potwory: 	Mostri sconfitti: 
 Pokonane: 	Sconfitti: 
+Pokonani Łucznicy Setaou: 	Arcieri Setaou sconfitti: 
 Pokonani: 	Sconfitti: 
 Port Nowego Kontynentu jest dostępny od poziomu 	Il Porto del Nuovo Continente è accessibile dal livello 
 Portowy Sklep Gaya - kupiono: 	Negozio di Gaya del porto - acquistato: 
@@ -255,6 +265,7 @@ Pozostało: 	Rimangono:
 Przy Strazniku zostaja: 	Restano con il Guardiano: 
 Pył Wężowy: +1 minuta. Zostało 	Polvere Serpens: +1 minuto. Rimangono 
 Płaskowyż Iluzji przyjmuje wojowników od poziomu 	L'Altopiano delle Illusioni accoglie i guerrieri dal livello 
+Razador: otrzymujesz Skrzynie Razadora: 	Razador: ricevi i Forzieri di Razador: 
 Razador: Pozostało 	Razador: Rimangono 
 Razador: Stela zgaszona. Pozostało: 	Razador: Stele spenta. Rimangono: 
 Razador: Zaginione cele etapu pojawiają się ponownie (	Razador: Gli obiettivi mancanti della fase riappaiono (
@@ -341,7 +352,9 @@ Wzgórze Wukonga: Pozostało: 	Collina di Wukong: Rimangono:
 Wzgórze Wukonga: tym razem bez skrzyni (podział łupu: 	Collina di Wukong: questa volta niente forziere (divisione bottino: 
 Wzgórze Wukonga: Zaginione cele etapu pojawiają się ponownie (	Collina di Wukong: Gli obiettivi mancanti della fase riappaiono (
 x Materiały Rzemieślnicze 	x Materiali di Produzione 
+x Materiały Rzemieślnicze.	x Materiali artigianali.
 x Medal Konny	x Medaglia d'Equitazione
+x Medal Konny i 	x Medaglia d'Equitazione e 
 Z tej zbroi zrobie: 	Da questa armatura farò: 
 Z łusek i rogów Balathora zrobię 	Con scaglie e corna di Balathor farò 
 Za 	Per 
@@ -368,6 +381,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: 	Metin distrutti: 
 Zniszczone: 	Distrutti: 
 Złota Księga Konia: 	Libro Cavallo dorato: 
+Łucznicy Setaou: 	Arcieri Setaou: 
 Śmiertelny Chłód Alastora skuwa ziemię (	Il Gelo Mortale di Alastor congela il suolo (
 Świetnie! Oto twoja pasza: 	Ottimo! Ecco il tuo foraggio: 
 Świątynia Węży: walka się zaczęła! Czas: 	Templum Serpens: la battaglia è iniziata! Tempo: 

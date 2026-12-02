@@ -88,6 +88,7 @@ $ITEM_NAME (Paczka 25)	$ITEM_NAME (Pachet 25)
 %s (obecnie %s/%s):	%s (acum %s/%s):
 %s (poz. %d)	%s (niv. %d)
 %s - %s. LPM: tak / nie%s	%s - %s. LPM: da / nu%s
+%s - bonusy działają dalej.	%s - bonusurile rămân active.
 %s - odwołana.	%s - retras.
 %s - poziom %d (kliknij: okno zwierzaka)	%s - nivel %d (clic: fereastra animalului)
 %s - poziom %d, czempion %d (kliknij: okno zwierzaka)	%s - nivel %d, campion %d (clic: fereastra animalului)
@@ -418,6 +419,7 @@ Aktywuje się, gdy zostaniesz zaatakowany	Se activează când ești atacat
 Alastor	Alastor
 Albo inne	Sau altele
 Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam.	Sau pornește jocul prin MT2009-Patcher.exe - le descarcă singur.
+Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Sau în panou: Editor bază de date -> Aplică -> Descarcă fișierele actuale ale clientului (zip),
 Alchemia	Alchimie
 Alchemia antyczna	Alchimie antică
 Alchemia jest wyłączona na tym serwerze.	Alchimia este dezactivată pe acest server.
@@ -690,6 +692,7 @@ Bilet na Auto Łowy: 8 godzin automatycznego polowania (klawisz K). Czas leci ty
 Bilet na jeden obrót Kołem Fortuny (F12). Kupisz go w ItemShopie za Smocze Monety.	Un bilet pentru o rotire a Roții Norocului (F12). Îl poți cumpăra din ItemShop cu Monede Dragon.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.	Acest bilet îți permite să intri la un nou nivel al Temniței Păianjenilor, precum și al Fortăreței Dragonului Roșu. Este suficient să-l arăți gardianului potrivit. Obiectul nu poate fi negociat.
 Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków.	Acest bilet îți permite să intri la un nou nivel al Temniței Păianjenilor.
+Bilety: %d | Koszt obrotu: %d x %s	Bilete: %d   |   Cost rotire: %d x %s
 Biolog	Biolog
 Biolog daje stałe bonusy, a usuniętego kroku nie da się cofnąć.	Biologul oferă bonusuri permanente, iar un pas șters nu poate fi anulat.
 Biolog nie potrzebuje czasu na przeanalizowanie próbki złej jakości.	Biologul nu are nevoie de timp pentru a analiza o mostră de calitate slabă.
@@ -826,6 +829,7 @@ Brak miejsca w Alchemii (zakładka %d, strona %d), otwarto: %d szt.	Nu este loc 
 Brak miejsca w EQ.	Nu este loc în inventar.
 Brak miejsca w ekwipunku.	Nu este loc în inventar.
 Brak misji. Zleć zbieranie poniżej.	Nicio misiune. Comandă colectarea mai jos.
+Brak nagród.	Nicio recompensă.
 Brak odpowiedzi serwera	Serverul nu răspunde
 Brak odpowiedzi serwera - otworz karte ponownie.	Serverul nu răspunde - deschide din nou fila.
 Brak odpowiedzi serwera, sprobuj ponownie.	Serverul nu răspunde, încearcă din nou.
@@ -962,6 +966,7 @@ Chegal, Goliat Cienia	Chegal, Goliatul Umbrei
 Chodząca Legenda	Legendă Ambulantă
 Chrobry Moa (pieczęć)	Moa Viteaz (sigiliu)
 Chroni przed wodą, ciśnieniem i ciemnością głębin. Wpuszcza jedną osobę do Ruin Atlantydy (poziom 75+). Do kupienia u Maga Atlantydy w Dolinie Orków, czasem wypada dowódcom i generałom Groty Wygnańców.	Protejează împotriva apei, presiunii și întunericului adâncurilor. Permite unei persoane să intre în Ruinele Atlantidei (nivel 75+). Se poate cumpăra de la Magul Atlantidei din Valea Orcilor, iar uneori pică de la comandanții și generalii din Grota Exilaților.
+Chroń swoje ciało mrocznym pancerzem.|Wzmacnia: Inteligencja (++).	Protejează-ţi corpul cu o armură întunecată.|Întăreşte: Inteligenţa (++).
 Chryzantema: szansa na cios krytyczny +%d%%	Crizantemă: șansa de lovitură critică +%d%%
 Chung-Hee, Opiekun Hwang	Chung-Hee, Păzitorul Hwang
 Chung-Zin	Chung-Zin
@@ -1052,6 +1057,9 @@ Czapka Jokera (m)	Pălăria Jokerului (m)
 Czapka z Pomp. (czerw.)	Căciulă cu Ciucure (roșie)
 Czapka z Pomp.+ (biała)	Căciulă cu Ciucure+ (albă)
 Czapka z Pomp.+ (czerw.)	Căciulă cu Ciucure+ (roșie)
+Czar Płatków Śniegu	Vrajă Fulg de Nea
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Vrajă Fulg de Nea;Poţi colecta Bulgări de Zăpadă şi Crenguţe Om de Zăpadă de la monştrii ucişi.;Experienţă +30%, şansă de drop +5%, puternic contra monştrilor +3%
+Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Vrajă Fulg de Nea;Poţi colecta Bulgări de Zăpadă şi Crenguţe Om de Zăpadă de la monştrii ucişi.;Experienţă +30%, şansă de drop +5%, puternic contra monştrilor +3%;Cu Nivel de Campion: +50%, +10%, +5%
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (biały).	Vraja acestui sigiliu îți cheamă armăsarul, maiestuosul Tigru Bengal (alb).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (czerwony).	Vraja acestui sigiliu îți cheamă armăsarul, maiestuosul Tigru Bengal (roșu).
 Czar tej pieczęci przywołuje twojego wierzchowca, majestatycznego Tygrysa Bengalskiego (niebieski).	Vraja acestui sigiliu îți cheamă armăsarul, maiestuosul Tigru Bengal (albastru).
@@ -1077,6 +1085,7 @@ Czarownik Sch. Płn. W.	Vrăjitor din Adăp. Vântului de Nord
 Czas blokady	Durata blocării
 Czas działania: %.0f s	Durata efectului: %.0f s
 Czas działania: %s s	Durată de acțiune: %s s
+Czas gry	Timp de joc
 Czas gry (min):	Timp de joc (min):
 Czas minal.	Timpul a expirat.
 Czas minął - boty wyrównują zaległość. Wpłacających botów: %d	Timpul a expirat - boții acoperă restanța.   Boți care depun: %d
@@ -1266,6 +1275,7 @@ Dni	Zile
 Dni (tylko blokada tymczasowa):	Zile (doar blocare temporară):
 Dni:	Zile:
 Do 5 bonusow naraz, kazdy z minimalnym progiem:	Până la 5 bonusuri deodată, fiecare cu un prag minim:
+Do EQ	În inv.
 Do G1: Księga Umiejętności - %s (szaman).	Până la G1: Cartea de Abilități - %s (șaman).
 Do M1: punkty umiejętności lub księgi (bez gwarancji).	Până la M1: puncte de abilitate sau cărți (fără garanție).
 Do czego	Pentru ce
@@ -1372,8 +1382,11 @@ Dołącza do twojej grupy, także prowadzonej przez kogoś innego.	Se alătură 
 Dośw.	EXP
 Doświadczenie +%(v)s%% podczas jazdy	Experiență +%(v)s%% în timpul călăriei
 Doświadczenie +%d%%	Experiență +%d%%
+Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Experienţă +30%, şansă de drop +5%, puternic contra monştrilor +3%
+Doświadczenie +50%, silny przeciwko Metinom +3%	Experienţă +50%, puternic împotriva Metin-urilor +3%
 Doświadczenie Czempiona : %.2f%%	Experiența de Campion : %.2f%%
 Doświadczenie Czempiona: %s / %s	Experiența de Campion: %s / %s
+Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Poți dona experiență breslei doar până la nivelul 119 inclusiv (de la nivelul 120 nu).
 Doświadczenie łącznie	Experiență totală
 Doświadczenie: %d%%	Experiență: %d%%
 Doświadczenie: %d%% (%d / %d)	Experiență: %d%% (%d / %d)
@@ -1439,6 +1452,7 @@ Dwuklik: załóż	Dublu clic: echipează
 Dwuręczne	Cu Două Mâini
 Dwutlenek Tytanu	Dioxid de Titan
 Dykta+	Placaj+
+Dynia ta regeneruje PŻ lub PE. Jeśli dotkniesz ją Czarodziejską Różdżką, zamieni się w Upiorną Skrzynię. Wypada z potworów w czasie Halloween.	Dovleacul acesta regenerează PV sau PM. Dacă îl atingi cu Bagheta Magică, se transformă într-un Cufăr Înfricoşător. Cade de la monştri în timpul Halloween-ului.
 Dyniowa Maska Zombie	Masca Zombi din Dovleac
 Dyniowa Maska Zombie+	Masca Zombi din Dovleac+
 Dystans: nie	Distanță: nu
@@ -1467,6 +1481,7 @@ Dziki Sluga	Slujitor Sălbatic
 Dziki Sluga Zodiaku	Slujitor Sălbatic Zodiac
 Dziki Z. Piech. Zodiaku	Infanterist Sălbatic Zodiac
 Dziki Zolnierz Piechoty	Soldat de Infanterie Sălbatic
+Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Foloseşte-o pentru a transforma în oameni de zăpadă monştrii din apropiere din intervalul tău de nivel (până la 8 monştri). Şefii şi pietrele Metin nu pot fi transformaţi, iar bagheta nu funcţionează în temniţe. Timp de reîncărcare: 30 de minute. Atenţie! Bagheta se consumă la folosire, chiar dacă niciun monstru din apropiere nu a putut fi transformat! Eveniment Fulg de Nea.
 Dzięki tej miksturze w ciągu 3 godz. gry zbierzesz 150% więcej doświadczenia. Niezdatna do handlu.	Datorită acestei licori vei aduna cu 150% mai multă experiență în 3 ore de joc. Nu poate fi negociată.
 Dzięki tej pieczęci możesz przywołać jednorożca.	Cu ajutorul acestui sigiliu poți chema un unicorn.
 Dzięki tej pieczęci możesz przywołać marę senną.	Cu ajutorul acestui sigiliu poți chema un coșmar.
@@ -1520,7 +1535,10 @@ Dźwięk	Sunet
 Dźwięk Honoru	Sunetul Onoarei
 Dźwięki zabójstw (boss, metin, gracz)	Sunete de ucidere (boss, metin, jucător)
 Earrings	Cercei
+Echa Mocy	Ecoul Puterii
 Echo Grzmotu	Ecoul Tunetului
+Echo Siły	Ecoul Forței
+Echo Umiejętności	Ecoul Abilității
 Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip)	Editor de baze de date -> Aplică -> Descarcă fișierele de client actuale (zip)
 Edytowanie sklepu	Editarea magazinului
 Edytuj	Editează
@@ -1554,6 +1572,10 @@ Elegancka, gładka fryzura. Na stałe zmienia fryzurę Twojej postaci.	O coafur�
 Elektryczna Wieża	Turnul Electric
 Elfie Łowy	Vânătoarea Elfilor
 Eliksir Bogów	Elixirul Zeilor
+Eliksir Mocy (L)	Elixirul Puterii (L)
+Eliksir Mocy (M)	Elixirul Puterii (M)
+Eliksir Mocy (S)	Elixirul Puterii (S)
+Eliksir Mocy (XL)	Elixirul Puterii (XL)
 Eliksir Mocy Płn. Wiatru	Elixirul Puterii Vântului de Nord
 Eliksir Mocy Ziemi	Elixirul Puterii Pământului
 Eliksir Mrocznej Mocy	Elixirul Puterii Întunecate
@@ -1570,7 +1592,16 @@ Eliksir W. SungMa (INT)	Elixirul Voinței SungMa (INT)
 Eliksir W. SungMa (ODP)	Elixirul Voinței SungMa (REZ)
 Eliksir W. SungMa (SIŁA)	Elixirul Voinței SungMa (FOR)
 Eliksir W. SungMa (WIT)	Elixirul Voinței SungMa (VIT)
+Eliksir Walki (L)	Elixirul Luptei (L)
+Eliksir Walki (M)	Elixirul Luptei (M)
+Eliksir Walki (S)	Elixirul Luptei (S)
+Eliksir Walki (XL)	Elixirul Luptei (XL)
+Eliksir Witalności (L)	Elixirul Vitalităţii (L)
+Eliksir Witalności (M)	Elixirul Vitalităţii (M)
+Eliksir Witalności (S)	Elixirul Vitalităţii (S)
+Eliksir Witalności (XL)	Elixirul Vitalităţii (XL)
 Eliksir jest pusty,|udaj się do Alchemika.	Elixirul este gol,|mergi la Alchimist.
+Eliksir poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest zdatny do handlu.	Elixirul îmbunătăţeşte calitatea obiectelor destinate cercetării, ceea ce creşte şansa de acceptare a acestora. Acest obiect poate fi tranzacţionat.
 Elit. Ogn. Krol Zodiaku	Rege de Foc Elită Zodiac
 Elit. Ork Czar. Zodiaku	Orc de Elită Vrăjitor Zodiac
 Elit. Ork Gen. Zodiaku	Orc de Elită General Zodiac
@@ -1610,6 +1641,10 @@ Esencja Wody	Esența Apei
 Eskorta nie powiodła się.	Escorta a eșuat.
 Eun-Jung Zodiaku	Eun-Jung Zodiac
 Event Boss Świata jest teraz wyłączony.	Evenimentul Bossul Lumii este acum dezactivat.
+Event Płatków Śniegu	Eveniment Fulg de Nea
+Event Płatków Śniegu dobiegł końca.	Evenimentul Fulg de Nea a luat sfârşit.
+Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Eveniment Fulg de Nea: Primeşti Vrajă Fulg de Nea.
+Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Eveniment Fulg de Nea: fereastra evenimentului va veni cu o actualizare a clientului. Schimburile le faci la Moş Crăciun în capitală.
 Event doświadczenia: +%d%%	Eveniment de experiență: +%d%%
 Event dropu przedmiotów: +%d%%	Eveniment de obiecte căzute: +%d%%
 Event dropu yang: +%d%%	Eveniment de Yang căzut: +%d%%
@@ -1619,6 +1654,8 @@ Event wyłączony	Eveniment dezactivat
 Eventy (bonus imperium)	Evenimente (bonus de imperiu)
 Eventy w dniu %s:	Evenimente în ziua %s:
 Eventy wylaczone	Evenimente oprite
+Ewolucja	Evoluţie
+Ewolucja: %s	Evoluţie: %s
 Ewoluować szatę za %s Yang i materiał?	Evoluezi roba pentru %s Yang și material?
 Expimy razem	Facem EXP împreună
 Expimy: polują wokół ciebie.	Facem EXP: vânează în jurul tău.
@@ -1687,6 +1724,7 @@ Fryzura układana warstwami. Na stałe zmienia fryzurę Twojej postaci.	O coafur
 Fryzura wyglądająca jak ogonek kucyka. Na stałe zmienia fryzurę Twojej postaci.	O coafură care arată ca o coadă de ponei. Schimbă definitiv coafura caracterului tău.
 Fryzura z długim kucykiem. Na stałe zmienia fryzurę Twojej postaci.	O coafură cu o coadă de cal lungă. Schimbă definitiv coafura caracterului tău.
 Fryzura z kucykiem. Na stałe zmienia fryzurę Twojej postaci.	O coafură cu coadă de cal. Schimbă definitiv coafura caracterului tău.
+Fryzura znowu widoczna.	Frizura este din nou vizibilă.
 Fryzury +	Coafuri +
 Funkcja	Funcție
 Funkcja będzie dostępna za: %s.	Funcția va fi disponibilă peste: %s.
@@ -1705,6 +1743,7 @@ Gatunek: %s	Specie: %s
 Gaya	Gaya
 Gaya za ponowną próbę	Gaya pentru reîncercare
 Gaya: %d (masz %d)	Gaya: %d (ai %d)
+Gałązka bałwana	Crenguţă Om de Zăpadă
 Gałąź wciąż bijąca życiem, tętniąca energią.	O ramură în care încă bate viața, pulsând de energie.
 Gdy Pieczęć osłabnie do 100%%, Balathor skieruje na was swój zabójczy wzrok. (Osłabienie Pieczęci: %d%%)	Când Sigiliul se slăbește până la 100%%, Balathor își va îndrepta privirea ucigașă asupra voastră. (Slăbirea Sigiliului: %d%%)
 Gdy ich używasz, Szybkość Ruchu twojej postaci jest zwiększona o 30. Czas upływa nawet gdy jesteś wylogowany.	Cât timp îi porți, Viteza de Mișcare a caracterului tău crește cu 30. Timpul curge chiar și când ești deconectat.
@@ -1839,6 +1878,7 @@ Gwiazda Nocy	Steaua Nopții\r\n
 Gwiazda Północy (PB)	Steaua Nordului (RX)
 Gwiazda Północy (SZC)	Steaua Nordului (TR)
 Gwiezdny Skarb	Comoara Stelară
+Góra Grzmotów	Munţii Tunetului
 Górnik	Miner
 Górski Behemot	Behemotul Muntelui
 Góry Gromu	Munții Tunetului
@@ -2044,10 +2084,12 @@ Jadeit Słońca	Jadul Soarelui
 Jaja i pieczęcie innych zwierzaków odnawiają czas trwania.	Ouăle și sigiliile altor animale reînnoiesc durata.
 Jajko wielkanocne	Ou de Paște
 Jajo Aamona	Oul lui Aamon
+Jajo Czerwonego Smoczka	Ou de Dragonaş Roşu
 Jajo Feniksa	Oul Phoenixului
 Jajo Grubego Mini Kata	Oul lui Mini Călău Grăsuțul
 Jajo Hydry	Oul Hidrei
 Jajo Mini Azraela	Oul lui Mini Azrael
+Jajo Smoczka	Ou de Dragonaş
 Jajo Smoka	Oul Dragonului
 Jajo Smoka Balathora wraca na swoje miejsce.	Oul Dragonului lui Balathor se întoarce la locul său.
 Jajo Strażnika	Oul Paznicului
@@ -2114,6 +2156,7 @@ Jedyni w swoim rodzaju	Unici în felul lor
 Jedzenie (max. 2)	Mâncare (max. 2)
 Jego historia jest już dawno zapomniana, ale jego nazwa nadal jest legendą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Povestea lui a fost de mult uitată, dar numele lui este încă o legendă. Armă pentru Tinerii Eroi: dispare la 15 zile după primire (chiar și echipată). Nu poate fi îmbunătățită, nu i se pot schimba sau adăuga bonusuri, nu i se pot introduce pietre ale spiritului, nu poate fi tranzacționată, vândută sau depusă în depozit.
 Jest to lizak o tajemniczym składzie. Daje: +50% PD, +20% szybkości ataku, +20% szybkości zaklęć, +30% ataku, +10% maks. PŻ, +10% maks. PE.	O acadea cu o compoziție misterioasă. Oferă: +50% EXP, +20% viteză de atac, +20% viteză de vrăjire, +30% atac, +10% PV max., +10% PM max.
+Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość - przy odrobinie szczęścia znajdziesz w niej Kartę Maski Dyni.	Acesta este un cufăr gravat cu chipul înfricoşător al unui dovleac. Deschide-l pentru a-i afla conţinutul valoros - cu puţin noroc vei găsi în el un Card Mască Dovleac.
 Jest to sposób na regularne wspieranie projektu, a także najlepszy pakiet dla gracza,[ENTER]z najlepszą ceną do wartości jakie otrzymasz, po dołączeniu do graczy premium.	Este o modalitate de a sprijini regulat proiectul și totodată cel mai bun pachet pentru jucător,[ENTER]cu cel mai bun raport preț-valoare după ce te alături jucătorilor premium.
 Jestem pewny, że nie mogę podejść bliżej.	Sunt sigur că nu pot să mă apropii mai mult.
 Jesteś połączony z kanałem specjalnym.	Ești conectat la canalul special.
@@ -2134,6 +2177,7 @@ Jeśli tego użyjesz, otrzymasz buff, który pozwoli ci przywołać Enasira, aby
 Jeśli ty albo Goblin Skarbów zginiecie, wyprawa się nie uda.	Dacă tu sau Goblinul Comorilor muriți, expediția eșuează.
 Jeśli zaistnieją problem z grafiką, wybierz 'Opcje Systemu' lub 'CONFIG.exe'	Dacă apar probleme cu grafica, alege 'Opțiuni de sistem' sau 'CONFIG.exe'
 Jeżeli zakryta [5] graniczy z odkrywaną kartą,	Dacă [5] acoperită se învecinează cu o carte descoperită,
+Ji Jin	Ji Jin
 Jin Bing (lód)	Jin Bing (gheață)
 Jin Bing (mrok)	Jin Bing (întuneric)
 Jin-Hee Zodiaku	Jin-Hee Zodiac
@@ -2183,7 +2227,10 @@ Kamień Duszy Antymagii	Piatra Sufletului Antimagie
 Kamień Księżycowy	Piatra Lunii
 Kamień Maat (PB)	Piatra Maat (RX)
 Kamień Maat (SZC)	Piatra Maat (TR)
+Kamień Metin	Piatră Metin
 Kamień Metin z Yohara	Piatra Metin din Yohara
+Kamień Metin: Nie otrzymano	Piatră Metin: Neprimit
+Kamień Metin: Otrzymano	Piatră Metin: Primit
 Kamień Mocy Demonów	Piatra Puterii Demonilor
 Kamień Mocy Żywiołów	Piatra Puterii Elementelor
 Kamień Ochrony Żywiołów	Piatra Protecției Elementelor
@@ -2228,6 +2275,8 @@ Karmazynowa Mikstura	Poțiune Purpurie
 Karmazynowa Rosa	Rouă Purpurie
 Karmazynowa Woda	Apă Purpurie
 Karmazynowy Sok	Suc Purpuriu
+Karta Nowego Początku	Card Început Nou
+Karta Nowego Układu	Card Aranjare Nouă
 Karta Przetasowania	Cartela de Amestecare
 Karta Resetu	Cartela de Resetare
 Karta Wędkarska	Permis de Pescuit
@@ -2249,6 +2298,7 @@ Każdy potwór na mapach Nowego Kontynentu ma ukrytą wartość precyzji. Im wy�
 Kentauros	Kentauros
 Kerberos	Kerberos
 Kiedy	Când
+Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Cât timp liderul grupului poartă această carte, grupul primește cu 100% mai multe puncte de experiență. (Nu poate fi transferată!)
 Kiedyś ta brązowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Cândva, această coafură legată, castanie, era pieptănătura tradițională a războinicilor. Schimbă definitiv coafura caracterului tău.
 Kiedyś ta czerwona wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Cândva, această coafură legată, roșie, era pieptănătura tradițională a războinicilor. Schimbă definitiv coafura caracterului tău.
 Kiedyś ta fioletowa wiązana fryzura była tradycyjnym uczesaniem wojowników. Na stałe zmienia fryzurę Twojej postaci.	Cândva, această coafură legată, violetă, era pieptănătura tradițională a războinicilor. Schimbă definitiv coafura caracterului tău.
@@ -2293,10 +2343,12 @@ Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aureolin.	Apasă aici p
 Kliknij tutaj, aby w ramach nagrody odebrać swój Skarb Aventurin.	Apasă aici pentru a-ți revendica Comoara Aventurin ca recompensă.
 Kliknij umiejętność powyżej.	Fă clic pe o abilitate de mai sus.
 Kliknij wiersz, by przejść do przedmiotu. Szansa: receptury, ulepszenia, skrzyni.	Fă clic pe rând pentru a trece la obiect. Șansă: rețete, îmbunătățiri, cufăr.
+Kliknij środek koła, aby zakręcić.	Apasă pe centrul roţii pentru a o învârti.
 Kliknij, aby go wyjąć.	Fă clic pentru a-l scoate.
 Kliknij, aby pokazać.	Fă clic pentru a arăta.
 Kliknij, aby ukryć.	Fă clic pentru a ascunde.
 Kliknij, aby wybrać ten przepis.	Fă clic pentru a alege această rețetă.
+Kliknij, aby włączyć lub wyłączyć.	Fă clic pentru a activa sau dezactiva.
 Kliknij, aby zapomnieć (Pet Revertus)	Fă clic pentru a uita (Pet Revertus)
 Kliknij, aby zobaczyć pozostały czas odnowienia.	Fă clic pentru a vedea timpul rămas până la reînnoire.
 Kliknij: następny pet (%d/%d)	Clic: următorul animal (%d/%d)
@@ -2307,6 +2359,7 @@ Klipsy Jadeitu Słońca	Cercei de Jad al Soarelui
 Klucz Atlantydy	Cheia Atlantidei
 Klucz Lod. Kwiatu (PB)	Cheia Florii de Gheață (RX)
 Klucz Lod. Kwiatu (SZC)	Cheia Florii de Gheață (TR)
+Klucz Miejsca Umiejętności	Cheia Slotului de Abilităţi
 Klucz Mrozu	Cheia Gerului
 Klucz Nimfy Wodnej	Cheia Nimfei Apelor
 Klucz Wężowy	Cheia Șarpelui
@@ -2340,6 +2393,7 @@ Kolor umiejętności %s został zapisany.	Culoarea abilității %s a fost salvat
 Kolor ustawisz od poziomu P tej umiejętności.	Culoarea o poți seta de la nivelul P al acestei abilități.
 Kolorowe jajko wielkanocne	Ou de Paște colorat
 Kolory	Culori
+Koloseum	Colosseum
 Kolumna Węży	Coloana Șerpilor
 Kolumna z Muszli	Coloana de Scoici
 Komandor z Yohara	Comandantul din Yohara
@@ -2464,6 +2518,7 @@ Kostium z zestawu Arezzo (Zestaw Upiornej Nocy). Działa 30 dni od założenia.	
 Kostium z zestawu Arezzo (Zestaw Wikinga). Działa 30 dni od założenia.	Costum din colecția Arezzo (Setul Vikingului). Durează 30 de zile de la echipare.
 Kostium z zestawu Arezzo (Zestaw Zlocisty). Działa 30 dni od założenia.	Costum din colecția Arezzo (Setul Auriu). Durează 30 de zile de la echipare.
 Kostium z zestawu Arezzo (Zestaw Zlotego Smoka). Działa 30 dni od założenia.	Costum din colecția Arezzo (Setul Dragonului de Aur). Durează 30 de zile de la echipare.
+Kostium znowu widoczny.	Costumul este din nou vizibil.
 Kostium, fryzura, skórka broni, wierzchowiec i szarfa towarzysza.	Costumul, coafura, aspectul armei, montura și eșarfa însoțitorului.
 Kostium: %s, dopóki brakuje bonusów, potem %s	Costum: %s cât timp lipsesc bonusuri, apoi %s
 Kostiumy Buffi nie dają bonusów.	Costumele Buffi nu oferă bonusuri.
@@ -2624,6 +2679,8 @@ Kołczan pełen strzał, które nigdy się nie kończą. Załóż go w miejsce s
 Koło Cor Daemonis	Roata Cor Daemonis
 Koło Dyniowych Płomieni	Roata Flăcărilor de Dovleac
 Koło Fortuny	Roata Norocului
+Koło Fortuny jest teraz wyłączone.	Roata Norocului este dezactivată momentan.
+Koło Fortuny: otrzymujesz %s.	Roata Norocului: primeşti %s.
 Koło Księżycowego Ognia	Roata Focului Lunii
 Koło Księżycowego Wilka	Roata Lupului Lunii
 Koło Losu	Roata Sorții
@@ -2708,6 +2765,7 @@ Księga Dzielnego Zwierza	Cartea Animalului Curajos
 Księga Dzikiego Zwierza	Cartea Animalului Sălbatic
 Księga Erudyty	Tomul Eruditului
 Księga Lekkie jak Piórko	Cartea Ușor ca Pana
+Księga Lidera+	Cartea Comandantului+
 Księga Misji (W.Płn.W.)	Cartea Misiunilor (Cheiul Vântului de Nord)
 Księga Młodego Zwierza	Cartea Animalului Tânăr
 Księga Nieśmiertelności	Cartea Nemuririi
@@ -3011,6 +3069,7 @@ Mapy	Hărți
 Mapy z plików odrodzeń i lochy (wyprawy) z ich bossów.	Hărți din fișierele de apariție și temnițe (expediții) de la bossii lor.
 Marmur Błogosławieństwa	Marmura Binecuvântării
 Marmur Poli:	Bila Polimorfiei:
+Marmur Rybaka	Marmură de pescuit
 Marmur Rybaka jest aktywny	Marmura Pescarului este activă
 Marmur Zielarza	Marmura Ierbarului
 Marmur dodany do EQ.	Bila a fost adăugată în inventar.
@@ -3027,6 +3086,14 @@ Maska Dziadka Mroza	Masca lui Moș Crăciun
 Maska Dziadka Mroza+	Masca lui Moș Crăciun+
 Maska Ezoteryka jest mistycznym artefaktem, który od wieków noszony był przez adeptów tajemnych sztuk związanych z kultem Boga Tygrysa Sabaha. Ręcznie malowane wzory, inspirowane duchowymi wizjami ezoteryków, symbolizują połączenie ze światem duchów i zrozumienie mistycznych sił.	Masca Ezotericului este un artefact mistic, purtat de secole de adepții artelor oculte legate de cultul Zeului Tigru Sabah. Modelele pictate de mână, inspirate de viziunile spirituale ale ezotericilor, simbolizează legătura cu lumea spiritelor și înțelegerea forțelor mistice.
 Maska Sabaha	Masca lui Sabah
+Maska dla Szamana. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru Şaman. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
+Maska dla Szamanki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru Şamană. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
+Maska dla Wojowniczki. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru Războinică. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
+Maska dla Wojownika. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru Războinic. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
+Maska dla wojowniczki Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru războinica Ninja. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
+Maska dla wojowniczki Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru războinica Sura. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
+Maska dla wojownika Ninja. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru războinicul Ninja. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
+Maska dla wojownika Sura. Działa 7 dni, atrybut jest ustalany losowo. Zastępuje obecną fryzurę.	Mască pentru războinicul Sura. Durează 7 zile, atributul este stabilit aleatoriu. Înlocuieşte frizura actuală.
 Masywna Lodowa Ściana	Zid Masiv de Gheață
 Masz %d Doblonów. Wykorzystaj je, zanim wejdziesz ponownie.	Ai %d Dublone. Folosește-le înainte de a intra din nou.
 Masz już cele misji.	Ai deja ținte de misiune.
@@ -3045,6 +3112,7 @@ Masz za mało Yang na to uszlachetnianie.	Nu ai destui Yang pentru această rafi
 Masz za mało Yang na tę rozbudowę.	Ai prea puțini Yang pentru această extindere.
 Masz za mało Yang.	Nu ai destui Yang.
 Masz za mało latorośli tego kwiatu.	Ai prea puțini lăstari ai acestei flori.
+Masz za mało śnieżek lub gałązek bałwana.	Nu ai destui Bulgări de Zăpadă sau Crenguţe Om de Zăpadă.
 Masz za niski poziom na tę rozbudowę.	Ai un nivel prea mic pentru această extindere.
 Masz: %d / %d	Ai: %d / %d
 Maszt	Catarg
@@ -3126,13 +3194,17 @@ Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu
 Materiał umożliwiający z pewnym prawdopodobieństwem dodanie 6. lub 7. bonusu u Seon-Hae - do przedmiotów na 30. poziom. Jeden odłamek daje 2% szansy, najwyżej 10 naraz (20%).	Material care oferă o anumită șansă de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae - pentru obiectele de nivel 30. O așchie oferă 2% șanse, cel mult 10 odată (20%).
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 0-29.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 0-29.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 105-119.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 105-119.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 106-119. Obiecte de nivel 105: Fragment Lucios Galben.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 120 i wyżej.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 120 și peste.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 30-39.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 30-39.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 31-39. Obiecte de nivel 30: Fragment Lucios Gri.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 40-49.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 40-49.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 50-59.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 50-59.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 60-74.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 60-74.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 75-89.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 75-89.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 76-89. Obiecte de nivel 75 (de ex. Sabia mâniei): Fragment Lucios Verde.
 Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 90-104.
+Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 90-104. Arme, armuri și coifuri de nivel 96: Fragment Lucios Galben.
 Materiały	Materiale
 Materiały Rzemieślnicze	Materiale de Meșteșug
 Materiały ulepszeń	Materiale de îmbunătățire
@@ -3412,6 +3484,8 @@ Może schwytać karty: [1], [2], [3], [4], [5]	Poate captura cărțile: [1], [2]
 Może schwytać karty: [K]	Poate captura cărțile: [K]
 Może ściągnąć na ziemię niektórych marzycieli. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Poate readuce pe pământ unii visători. Armă pentru Tinerii Eroi: dispare la 15 zile după primire (chiar și echipată). Nu poate fi îmbunătățită, nu i se pot schimba sau adăuga bonusuri, nu i se pot introduce pietre ale spiritului, nu poate fi tranzacționată, vândută sau depusă în depozit.
 Możesz mieć najwyżej %d własnych kategorii.	Poți avea cel mult %d categorii proprii.
+Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Poţi obţine Crenguţe Om de Zăpadă omorând monştri în timp ce Vraja Fulg de Nea este activă.
+Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Poţi obţine Bulgări de Zăpadă omorând monştri în timp ce Vraja Fulg de Nea este activă.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Najwyższy poziom: 250 (25% absorpcji). Można nią handlować.	La Theowahdan poți transfera parametrii bijuteriilor (brățară, colier, cercei) și ai scutului pe costumul aurei, cu un anumit grad de absorbție. Nivel maxim: 250 (25% absorbție). Poate fi tranzacționat.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Można ją ulepszać do poziomu 49 i rozwijać od poziomu 49.	La Theowahdan poți transfera parametrii bijuteriilor (brățară, colier, cercei) și ai scutului pe costumul aurei, cu un anumit grad de absorbție. Cu ajutorul runelor aurei poți îmbunătăți costumul aurei. Poate fi îmbunătățit până la nivelul 49 și dezvoltat de la nivelul 49.
 Możesz przenosić parametry z biżuterii (bransolety, naszyjnika, kolczyków) i tarczy na szatę aury z pewnym stopniem absorpcji - u Theowahdana. Za pomocą run aury możesz ulepszać szatę aury. Od poziomu 99 można ją rozwijać.	La Theowahdan poți transfera parametrii bijuteriilor (brățară, colier, cercei) și ai scutului pe costumul aurei, cu un anumit grad de absorbție. Cu ajutorul runelor aurei poți îmbunătăți costumul aurei. De la nivelul 99 poate fi dezvoltat.
@@ -3437,6 +3511,7 @@ Można przerobić na obszarze gildii na jadeit słońca.	Poate fi prelucrat în 
 Można przywołać Enasira.	Enasir poate fi chemat.
 Można usłyszeć złowieszcze słowa, gdy naciągasz cięciwę i wypuszczasz strzałę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Se aud cuvinte amenințătoare când întinzi coarda și slobozi o săgeată. Armă pentru Tinerii Eroi: dispare la 15 zile după primire (chiar și echipată). Nu poate fi îmbunătățită, nu i se pot schimba sau adăuga bonusuri, nu i se pot introduce pietre ale spiritului, nu poate fi tranzacționată, vândută sau depusă în depozit.
 Można użyć tylko w Piekielnej Wieży Sunga Mahi.	Poate fi folosit doar în Turnul Infernal al lui Sung Mahi.
+Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Se poate obţine cu 15 Baghete Fulg de Nea.
 Można znać tylko jedną ripostę.	Se poate cunoaște o singură ripostă.
 Mroczna Paproć	Ferigă Întunecată
 Mroczna Wieża	Turnul Întunecat
@@ -3527,7 +3602,9 @@ Nadaje imię przywołanej Buffi (imię zostaje przy jej pieczęci). Buffi z imie
 Nadpisać pozycję %d (%s) obecnym miejscem?	Suprascrii poziția %d (%s) cu locul curent?
 Nadwyżka %d (omdlenie i spowolnienie +1 proc. co 100)	Surplus %d (leșin și încetinire +1 proc. la fiecare 100)
 Nadwyżka %d (prędkość ruchu +1 co 100)	Surplus %d (viteza de mișcare +1 la fiecare 100)
+Nagroda jest w ekwipunku.	Recompensa este în inventar.
 Nagroda rankingu dla bohaterów, którzy zajęli 1. miejsce na piętrze w Piekielnej Wieży Sunga Mahi.	O recompensă de rang pentru eroii care au ajuns pe locul 1 la un nivel în Turnul Sung Mahi.
+Nagroda specjalna	Recompensă specială
 Nagroda za grę Złap Króla z wynikiem 550 punktów lub więcej i za miejsce w pierwszej dziesiątce rankingu. Kliknij prawym przyciskiem, aby otworzyć.	Recompensă pentru un joc Prinde Regele cu un scor de 550 de puncte sau mai mult și pentru un loc în primii zece din clasament. Click dreapta pentru a deschide.
 Nagroda za grę Złap Króla z wynikiem od 10 do 399 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Recompensă pentru un joc Prinde Regele cu un scor între 10 și 399 de puncte. Click dreapta pentru a deschide.
 Nagroda za grę Złap Króla z wynikiem od 400 do 549 punktów. Kliknij prawym przyciskiem, aby otworzyć.	Recompensă pentru un joc Prinde Regele cu un scor între 400 și 549 de puncte. Click dreapta pentru a deschide.
@@ -3540,6 +3617,7 @@ Nagroda za pokonanie Baronówny Pająków w Bibliotece Wiedzy. Kliknij prawym pr
 Nagroda za pokonanie Króla Skorpionów w Ruinach Skorpiona. Kliknij prawym przyciskiem, aby otworzyć.	Recompensă pentru înfrângerea Regelui Scorpionilor în Ruinele Scorpionului. Click dreapta pentru a deschide.
 Nagroda za pokonanie Królowej Dżungli w Starożytnej Dżungli. Kliknij prawym przyciskiem, aby otworzyć.	Recompensă pentru înfrângerea Reginei Junglei în Jungla Străveche. Click dreapta pentru a deschide.
 Nagroda za pokonanie WuKonga na Wzgórzu Wukonga. Kliknij prawym przyciskiem, aby otworzyć.	Recompensă pentru înfrângerea lui WuKong pe Dealul lui Wukong. Click dreapta pentru a deschide.
+Nagrody (losowań: %d)	Recompense (extrageri: %d)
 Nagrody do odebrania: %d	Recompense de ridicat: %d
 Nagrody możesz zresetować dopiero po odebraniu co najmniej jednej.	Recompensele le poți reseta abia după ce ridici cel puțin una.
 Nagrody nie są przyznawane. Nowe misje pojawią się z kolejnym poziomem.	Recompensele nu se acordă. Misiunile noi vor apărea cu nivelul următor.
@@ -3551,6 +3629,7 @@ Najbliższy	Cel mai apropiat
 Najczęściej zabijani	Cei mai des uciși
 Najdłuższa sesja	Cea mai lungă sesiune
 Najedź myszką na przedmiot, aby zobaczyć opis.	Poziționează cursorul pe un obiect pentru a vedea descrierea.
+Najemnicy	Mercenari
 Najlepsza sesja (yang)	Cea mai bună sesiune (yang)
 Najlepszy czas: %s	Cel mai bun timp: %s
 Najpierw dezaktywuj Relikt Duszy.	Mai întâi dezactivează Relicva Sufletului.
@@ -3822,10 +3901,14 @@ Nie mozna usunac wchlonietych bonusow z tej szarfy.	Bonusurile absorbite nu pot 
 Nie możesz aktywować Trybu Gildii kiedy nie należysz do żadnej Gildii.	Nu poți activa Modul Breaslă dacă nu aparții niciunei Bresle.
 Nie możesz dodać tego przedmiotu.	Nu poți adăuga acest obiect.
 Nie możesz dodać więcej przedmiotów.	Nu mai poți adăuga alte obiecte.
+Nie możesz już tego wymienić.	Nu mai poţi schimba asta.
+Nie możesz już tego zrobić, ponieważ event skończył się.	Evenimentul a luat sfârşit. Nu mai poţi face asta.
 Nie możesz mieć więcej Doblonów. Wydaj część, aby zobaczyć nagrody.	Nu poți avea mai multe Dublone. Cheltuiește o parte pentru a vedea recompensele.
 Nie możesz nakarmić zwierzaka nim samym.	Nu poți hrăni animalul cu el însuși.
 Nie możesz porządkować ekwipunku po śmierci.	Nu poți ordona inventarul după moarte.
 Nie możesz porządkować magazynu po śmierci.	Nu poți ordona depozitul după moarte.
+Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Nu poţi deţine mai multe Crenguţe Om de Zăpadă.
+Nie możesz posiadać jeszcze większej liczby śnieżek.	Nu poţi deţine mai mulţi Bulgări de Zăpadă.
 Nie możesz postawić przedmiotu na tym miejscu w sklepie.	Nu poți pune un obiect pe acest loc din magazin.
 Nie możesz położyć przedmiotu na innym przedmiocie.	Nu poți pune un obiect peste alt obiect.
 Nie możesz się teleportować do NPC wrogiego królestwa.	Nu te poți teleporta la un NPC al unui regat inamic.
@@ -3854,6 +3937,7 @@ Nie można teraz kupić.	Acum nu se poate cumpăra.
 Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.	Acum nu se poate ordona inventarul - închide schimbul, magazinul sau altă fereastră.
 Nie można teraz uporządkować magazynu - zamknij handel, sklep lub inne okno.	Acum nu se poate ordona depozitul - închide schimbul, magazinul sau altă fereastră.
 Nie należysz do żadnej gildii.	Nu faci parte din nicio breaslă.
+Nie otrzymano	Neprimit
 Nie otrzymujesz doświadczenia.	Nu primești experiență.
 Nie podnosi przedmiotów (Z / ~ jak zawsze).	Nu ridică obiecte (Z / ~ ca de obicei).
 Nie podnoszę	Nu ridic
@@ -4116,6 +4200,7 @@ Od 30 poziomu konia: wymagany Poziom Czempiona 1	De la nivelul 30 al calului: es
 Od G1 do P: Kamień Duchowy Buffi (użyj go).	De la G1 la P: Piatra Spirituală a Buffi (folosește-o).
 Od G1 do P: Kamień Duchowy+.	De la G1 la P: Piatra Spirituală+.
 Od M1 do G1: księgi.	De la M1 la G1: cărți.
+Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Poţi colecta Bulgări de Zăpadă şi Crenguţe Om de Zăpadă de la monştrii ucişi.
 Od:	De la:
 Od: %s Do: %s	De la: %s Până la: %s
 Odbicie Ataku Fizycznego: %.1f%%	Reflectarea Atacului Fizic: %.1f%%
@@ -4437,11 +4522,15 @@ Ostrze Złotego Smoka	Lama Dragonului de Aur
 Ostrze tak ostre, że może wyciąć duszę z ciała. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	O lamă atât de ascuțită încât poate tăia sufletul din trup. Armă pentru Tinerii Eroi: dispare la 15 zile după primire (chiar și echipată). Nu poate fi îmbunătățită, nu i se pot schimba sau adăuga bonusuri, nu i se pot introduce pietre ale spiritului, nu poate fi tranzacționată, vândută sau depusă în depozit.
 Ostrze wypełnione mocą mrocznego smoka.	Lamă plină de puterea dragonului întunecat.
 Otacza cię aura przepełniona energią. Pierścień wykuty ze smoczego ognia zniszczy w mgnieniu oka statuy w Schronieniu Meley - gdy statuy zaświecą na niebiesko, stań przy statui i kliknij pierścień prawym przyciskiem myszy. Znika po wyjściu ze Schronienia.	Ești înconjurat de o aură plină de energie. Acest inel făurit din focul dragonului va distruge într-o clipă statuile din Vizuina lui Meley - când statuile strălucesc în albastru, stai lângă o statuie și dă clic dreapta pe inel. Dispare când părăsești Vizuina.
+Otrzymano	Primit
 Otrzymasz 1 Punkt Umiejętności Jeździectwa kiedy ją przeczytasz. Znika po przeczytaniu.	Primești 1 Punct de Abilitate la Călărit când o citești. Dispare după citire.
 Otrzymałeś %s.	Ai primit %s.
+Otrzymujesz	Primeşti
 Otrzymujesz %d Kluczy Goblina.	Primești %d Chei ale Goblinului.
 Otrzymujesz %s Gaya.	Primești %s Gaya.
 Otrzymujesz 1 Doblona.	Primești 1 Dublon.
+Otrzymujesz 1 gałązkę bałwana.	Ai primit 1 Crenguţă Om de Zăpadă.
+Otrzymujesz 1 śnieżkę.	Ai primit 1 Bulgăre de Zăpadă.
 Otrzymujesz 100 Doblonów.	Primești 100 de Dublone.
 Otrzymujesz jedną z wymienionych nagród.	Primești una dintre recompensele enumerate.
 Otrzymujesz kartę królewską.	Primești o carte regală.
@@ -4464,6 +4553,9 @@ Otrzymujesz odporność na wiatr na %d sek. w walce	Primești rezistență la v�
 Otrzymujesz odporność na ziemię na %d sek. w walce	Primești rezistență la pământ pentru %d sec. în luptă
 Otrzymujesz tytuł %s. Załóż go w oknie tytułów (portret w oknie postaci).	Primești titlul %s. Echipează-l în fereastra titlurilor (portretul din fereastra personajului).
 Otrzymujesz w walce 50% więcej Punktów Doświadczenia.	Primești în luptă cu 50% mai multe Puncte de Experiență.
+Otrzymujesz Śnieżnego Bambi.	Primeşti un Bambi Fulg de Nea.
+Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Primeşti o Baghetă Fulg de Nea.
+Otrzymujesz Śnieżną Kometę.	Primeşti un Comet Fulg de Nea.
 Otrzymujesz: %s.	Primești: %s.
 Otrzymywane Obrażenia +%d%%	Daune primite +%d%%
 Otrzymywane obrażenia +%.0f%%	Daune primite +%.0f%%
@@ -4652,6 +4744,8 @@ Pergamin Więzi	Pergamentul Legăturii
 Perłowe Wiechy	Panicule de Perlă
 Perły	Perle
 Pet	Însoțitor
+Pet Reverti	Pet Reverti
+Pet Revertus	Pet Revertus
 Pety	Animale de companie
 Pewne zmiany wymagają restartu gry, kontynuować?	Unele modificări necesită repornirea jocului, continui?
 Pełen werwy	Plin de energie
@@ -4793,6 +4887,7 @@ Platynowa Woda	Apă de Platină
 Platynowe Pudełko Kart Potwora	Cutia de Platină cu Cărți de Monștri
 Platynowe pudełko zawsze zawiera jedną losową Kartę Potwora spośród wszystkich kart - z każdego z 18 poziomów misji, także potworów Yohary. Użyj karty, by dodać ją do swojej kolekcji (okno Kart Potworów, klawisz J). Nie można nim handlować ani go przechować w magazynie.	Cutia de platină conține mereu o Carte de Monstru aleatorie dintre toate cărțile - din fiecare dintre cele 18 niveluri de misiune, inclusiv monștrii din Yohara. Folosește cartea pentru a o adăuga în colecția ta (fereastra Cărților de Monștri, tasta J). Nu poate fi tranzacționată și nici păstrată în depozit.
 Platynowy Sok	Suc de Platină
+Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Fișierele pack\\dbdata nu sunt din zip - extras cu jocul pornit?
 Po ewolucji:	După evoluție:
 Po okazaniu tego biletu Stajennemu, będziesz mógł jeździć konno przez określony czas.	Dacă arăți acest bilet Grăjdarului, vei putea călări un cal pentru o anumită perioadă.
 Po osiągnięciu poziomu czempiona, używając tego zwoju możesz przenieść się w tajne miejsce. Pamiętaj, że po dotarciu do Świątyni Enigma masz 1 min. na przygotowanie się do rozpoczęcia rundy. Następnie masz do dyspozycji 4 min., by rozpocząć walkę, zanim zostaniesz teleportowany ze świątyni. (Na razie bez zastosowania - przyjdzie z kolejną aktualizacją Yohary.)	După atingerea nivelului de campion, folosind acest sul poți călători într-un loc secret. Reține că, după sosirea în Templul Enigma, ai 1 min. să te pregătești pentru începutul rundei. Apoi ai la dispoziție 4 min. pentru a începe lupta înainte de a fi teleportat din templu. (Deocamdată fără utilizare - va veni odată cu următoarea actualizare Yohara.)
@@ -4848,6 +4943,7 @@ Podczas walki liczone są zadane przez Ciebie obrażenia.	În timpul luptei se n
 Podczas walki otrzymasz efekt eliksiru księżyca	În luptă primești efectul elixirului lunii
 Podczas walki otrzymasz efekt eliksiru słońca	În luptă primești efectul elixirului soarelui
 Podejdź wroga od tyłu i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Apropie-te de dușman din spate și dă o lovitură mortală.|Întărit de: Forță (++), Dexteritate (++).
+Podejdź wroga szybko i zadaj śmiertelny cios.|Wzmacnia: Siła (++), Zręczność (++).	Apropie-te rapid de duşman şi aplică o lovitură mortală.|Întăreşte: Forţa (++), Dexteritatea (++).
 Podglad EQ	Previzualizare EQ
 Podgląd niedostępny.	Previzualizare indisponibilă.
 Podgląd skrzynki	Previzualizarea cutiei
@@ -4961,6 +5057,7 @@ Polowanie na metiny zamiast na zwykle potwory.	Vânătoare de metin-uri în loc 
 Pomarańczowa Woda	Apă Portocalie
 Pomarańczowy Sok	Suc Portocaliu
 Pominieto %d przedmiotow bez dostepnej ceny dla wybranego trybu.	Au fost omise %d obiecte fără preț disponibil pentru modul ales.
+Pomiń animację	Sari peste animaţie
 Pomoc Smoka Buffi	Ajutorul Dragonului al lui Buffi
 Pomocy!	Ajutor!
 Pomocy: walczą z tym, co cię atakuje.	Ajutor: luptă cu ceea ce te atacă.
@@ -4979,6 +5076,7 @@ Poniedziałek	Luni
 Poniżej %d godz.	Sub %d ore
 Ponowne użycie po %s	Poate fi folosit din nou peste %s
 Ponowne użycie za: %d min %d s	Reutilizare peste: %d min %d s
+Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie.	Îmbunătăţeşte calitatea obiectelor destinate cercetării, ceea ce creşte şansa de acceptare a acestora.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara.	Îmbunătățește calitatea obiectelor destinate cercetării, ceea ce crește șansa ca acestea să fie acceptate. Următorul obiect predat pentru cercetare Biologului Chaegirab sau lui Seon-Pyeong are 90% șanse să fie acceptat în loc de 60%. Nu se aplică misiunilor din Yohara.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest niezdatny do handlu.	Îmbunătățește calitatea obiectelor destinate cercetării, ceea ce crește șansa ca acestea să fie acceptate. Următorul obiect predat pentru cercetare Biologului Chaegirab sau lui Seon-Pyeong are 90% șanse să fie acceptat în loc de 60%. Nu se aplică misiunilor din Yohara. Acest obiect nu poate fi tranzacționat.
 Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Następny przedmiot oddany do badań Biologowi Chaegirabowi lub Seonowi-Pyeongowi ma 90% szans na przyjęcie zamiast 60%. Nie dotyczy misji na Yohara. Przedmiot ten jest zdatny do handlu.	Îmbunătățește calitatea obiectelor destinate cercetării, ceea ce crește șansa ca acestea să fie acceptate. Următorul obiect predat pentru cercetare Biologului Chaegirab sau lui Seon-Pyeong are 90% șanse să fie acceptat în loc de 60%. Nu se aplică misiunilor din Yohara. Acest obiect poate fi tranzacționat.
@@ -5040,6 +5138,7 @@ Potrzebujesz %d Kart Nowego Początku.	Ai nevoie de %d Cărți ale Noului Încep
 Potrzebujesz Resetu Sklepu Gaya.	Ai nevoie de Resetarea Magazinului Gaya.
 Potrzebujesz Sfery Losu Zwierzaka (Handlarka Różności).	Ai nevoie de o Sferă a Sorții a Animalului (Negustoarea de Diverse).
 Potrzebujesz conajmniej Poziomu %d aby móć używać Trybu PvP.	Ai nevoie de cel puțin Nivelul %d pentru a folosi Modul PvP.
+Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Mai ai nevoie de 15 Baghete Fulg de Nea.
 Potrzebujesz pieczęci Buffi.	Ai nevoie de sigiliul Buffi.
 Potrzebujesz po jednej Duszy Miecza, Ochrony, Ozdoby i Światła.	Ai nevoie de câte un Suflet al Sabiei, Protecției, Ornamentului și Luminii.
 Potrzebuję Wędki.	Am nevoie de o Undiță.
@@ -5081,6 +5180,7 @@ Powszechne mięso, cenione za smak.	Carne obișnuită, prețuită pentru gustul 
 Powód	Motiv
 Powód zgłoszenia:	Motivul raportării:
 Poz.	Poz. 
+Poz. / CL	Niv. / CL
 Poz. czempiona	Niv. campion
 Poziom %d	Nivel %d
 Poziom %d (%s), absorpcja %.1f%%	Nivel %d (%s), absorbție %.1f%%
@@ -5219,6 +5319,7 @@ Prosty filtr (zaawansowany: Opcje Gry -> Dodatkowe).	Filtru simplu (avansat: Op�
 Prosty rozpryskowy atak	Atac simplu cu împrăștiere
 Proszę wpisać nazwę sklepu	Te rog introdu numele magazinului
 Proszę wybrać czas trwania sklepu	Te rog alege durata magazinului
+Proteinowa Przekąska	Gustare proteică
 Prowadza stragan: %s	Ține taraba: %s
 Prowadza stragan: -	Ține taraba: -
 Prywatność	Confidențialitate
@@ -5229,6 +5330,7 @@ Przeb. Księga Zwierza	Cartea Trezită a Animalului
 Przebicie	Străpungere
 Przebicie bloku	Străpungerea blocului
 Przebicie odpornosci na omdlenie	Străpungerea rezistenței la leșin
+Przebudzenie Echa	Trezirea Ecoului
 Przebudzona księga pełna wiedzy o zwierzętach. Otwórz ją, aby otrzymać losową Księgę Zwierza (jak ze Skrzyni Ksiąg Peta).	O carte trezită, plină de cunoștințe despre animale. Deschide-o pentru a primi o Carte a Bestiei aleatorie (ca din Cufărul Cărților Pet).
 Przebudzony	Trezit
 Przeciągnij broń, zbroję lub kostium do jednego z pól u góry.	Trage o armă, o armură sau un costum într-unul din câmpurile de sus.
@@ -5630,6 +5732,7 @@ Rozmiar okna:	Dimensiunea ferestrei:
 Rozpadlina Dusz	Prăpastia Sufletelor
 RozpadlinaD. 1830 15794	Faliile Sufletelor 1830 15794
 Rozpocznij	Începe
+Rozpoczął się Event Płatków Śniegu.	Evenimentul Fulg de Nea a început!
 Rozproszenie magii ma %d%% szans na ogłuszenie przeciwnika	Împrăștierea magiei are %d%% șanse să năucească adversarul
 Rozszerzenie	Extindere
 Rozszerzenie Sklepu Gaya	Extindere Magazin Gaya
@@ -6158,6 +6261,7 @@ Skrzynia Nemere (PB)	Cufărul lui Nemere (RX)
 Skrzynia Nimfy Wodnej	Cufărul Nimfei Apelor
 Skrzynia Piasków	Cufărul Nisipurilor
 Skrzynia Przebudzenia	Cufărul Trezirii
+Skrzynia Płatków Śniegu	Cutie Masivă Fulg de Nea
 Skrzynia Rankingu Wieży	Cufăr Rang Turn
 Skrzynia Razadora (PB)	Cufărul lui Razador (RX)
 Skrzynia Sierpu	Cufărul Semilunii
@@ -6190,6 +6294,7 @@ Skróty klawiszowe	Taste rapide
 Skup ataki na Zamrożonym Jaju Smoka, zanim zniknie za %d sek.	Concentrează atacurile asupra Oului Înghețat al Dragonului înainte să dispară în %d sec.
 Skóra Przeklętego Niedźwiedzia	Pielea Ursului Blestemat
 Skóra Przeklętego Tygrysa	Pielea Tigrului Blestemat
+Skórka broni znowu widoczna.	Aspectul armei este din nou vizibil.
 Skąd	De unde
 Składnik do produkcji lekarstwa iluzji.	Ingredient pentru fabricarea medicamentului iluziei.
 Składnik ulepszania Kamieni Duszy u Kowala (od +4): potrzeba 1, 1, 2, 2, 3 sztuk na kolejne stopnie, obok Magicznego Pyłu. Wypada z Silnej Lodowej Wiedźmy (Grota Wygnańców), Beran-Setaou (Leże Smoka) i Królowej Dżungli (Starożytna Dżungla).	Ingredient pentru îmbunătățirea Pietrelor Spiritului la Fierar (de la +4): sunt necesare 1, 1, 2, 2, 3 bucăți pentru treptele următoare, alături de Praful Magic. Cade de la Vrăjitoarea Rea de Gheață (Grota Exilului), Beran-Setaou (Bârlogul Dragonului) și Regina Junglei (Jungla Străveche).
@@ -6280,6 +6385,7 @@ Sprzedaż: bez powiadomienia	Vânzare: fără notificare
 Sprzedaż: tylko linijka na czacie (bez szeptu)	Vânzare: doar o linie în chat (fără șoaptă)
 Spróbować awansu konia na %d poziom?	Încerci avansarea calului la nivelul %d?
 Spróbuj awansu	Încearcă avansarea
+Spróbuj ponownie za %d min.	Încearcă din nou în %d minute.
 Spróbuj ponownie za chwilę.	Încearcă din nou peste puțin timp.
 Spróbuj później.	Încearcă mai târziu.
 Spuść na przeciwnika dzwonki i niech rozbrzmiewające echo rozwali mu czachę. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Dezlănțuie clopotele asupra adversarului și lasă ecoul răsunător să-i zdrobească țeasta. Armă pentru Tinerii Eroi: dispare la 15 zile după primire (chiar și echipată). Nu poate fi îmbunătățită, nu i se pot schimba sau adăuga bonusuri, nu i se pot introduce pietre ale spiritului, nu poate fi tranzacționată, vândută sau depusă în depozit.
@@ -6360,6 +6466,31 @@ Stone	Piatră
 Stop: główna nagroda	Stop: recompensa principală
 Stopien absorpcji: %d%%	Rata de absorbție: %d%%
 Stopien absorpcji: %d%% - %d%%	Rata de absorbție: %d%% - %d%%
+Stopień 2.	Categoria 2
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin lipseşte
+Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin primit
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin lipseşte
+Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin primit
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin lipseşte
+Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin primit
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 primit, Piatră Metin lipseşte
+Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 primit, Piatră Metin primit
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin lipseşte
+Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin primit
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin lipseşte
+Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin primit
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Categoria 2 primit, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin lipseşte
+Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Categoria 2 primit, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin primit
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Categoria 2 primit, Categoria 3. primit, Categoria 4 primit, Piatră Metin lipseşte
+Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Categoria 2 primit, Categoria 3. primit, Categoria 4 primit, Piatră Metin primit
+Stopień 2.: Nie otrzymano	Categoria 2: Neprimit
+Stopień 2.: Otrzymano	Categoria 2: Primit
+Stopień 3.	Categoria 3.
+Stopień 3.: Nie otrzymano	Categoria 3.: Neprimit
+Stopień 3.: Otrzymano	Categoria 3.: Primit
+Stopień 4.	Categoria 4
+Stopień 4.: Nie otrzymano	Categoria 4: Neprimit
+Stopień 4.: Otrzymano	Categoria 4: Primit
 Stopień absorpcji: %.1f%%	Gradul de absorbție: %.1f%%
 Stopień: %s	Treapta: %s
 Straszydlo Zodiaku	Sperietoare Zodiac
@@ -6464,6 +6595,7 @@ Suma zarobków sklepu nie może przekroczyć 2.000.000.000 Yang.	Câștigurile t
 Sun Herb	Plantă a Soarelui
 Super Kamienie Metin (+%d)	Super Pietre Metin (+%d)
 Suplement (do 5 szt.): Mały +1%, Średni +2%, Duży +4%, Silny +10% za sztukę.	Supliment (până la 5 buc.): Mic +1%, Mediu +2%, Mare +4%, Puternic +10% pe bucată.
+Suplementy (do 5) zwiększają szansę - im więcej Odłamków, tym bardziej.	Aditivii (până la 5) cresc şansa - cu cât mai multe Cioburi, cu atât mai mult.
 Sura (Broń)	Sura (Armă)
 Sura (Czarna Magia)	Sura (Magie Neagră)
 Sura Armor	Armură Sura
@@ -6565,6 +6697,7 @@ Szansa, że zwykły cios wywoła krwawienie: 5% PŻ co 3 sek. (potwór wg stopni
 Szansa: %d%%	Șansă: %d%%
 Szansa: %s%%	Șansă: %s%%
 Szansa: %s%% (+%d%%)	Șansă: %s%% (+%d%%)
+Szanse na nagrody	Şanse recompense
 Szara Mikstura	Poțiune Gri
 Szara Woda	Apă Gri
 Szarfa 2 zostanie zniszczona, jesli laczenie sie nie powiedzie.	Eșarfa 2 va fi distrusă dacă îmbinarea eșuează.
@@ -6646,6 +6779,28 @@ Sztandar Czaszki	Stindardul Craniului
 Sztuk: %d	Bucăți: %d
 Sztuk: %d |	Bucăți: %d | 
 Sztuk: %s	Bucăți: %s
+Sztuka Bogobójcy	Arta Ucigaşului de Zei
+Sztuka Bożego Błogosławieństwa	Arta Binecuvântării Divine
+Sztuka Cienia	Arta Umbrei
+Sztuka Mistrza Bossów	Arta Maestrului Boşilor
+Sztuka Mistrza Broni	Arta Maestrului Armelor
+Sztuka Mistrza Magii	Arta Maestrului Magiei
+Sztuka Mistrza Łowów	Arta Maestrului Vânător
+Sztuka Najwyższego Mędrca	Arta Înţeleptului Suprem
+Sztuka Najwyższego Wojownika	Arta Războinicului Suprem
+Sztuka Siły	Arta Forţei
+Sztuka Wiedzy	Arta Cunoaşterii
+Sztuka Łowcy Bossów	Arta Vânătorului de Boşi
+Sztuka Łowcy Broni	Arta Vânătorului de Arme
+Sztuka Łowcy Magii	Arta Vânătorului de Magie
+Sztuka Łowcy Metinów	Arta Vânătorului de Metin
+Sztuka Łowcy Nieumarłych	Arta Vânătorului de Nemorţi
+Sztuka Łowcy Potworów	Arta Vânătorului de Monştri
+Sztuka Świętego Żywiołu	Arta Elementului Sfânt
+Sztuka Świętej Ochrony	Arta Protecţiei Sfinte
+Sztuka Świętej Wody	Arta Apei Sfinte
+Sztuka Świętej Zbroi	Arta Armurii Sfinte
+Sztuka Życia	Arta Vieţii
 Szturmowy Okrzyk	Strigăt de Luptă
 Sztylet Anielski	Pumnal Angelic
 Sztylet Arkt. Króla	Pumnalul Regelui Arctic
@@ -6906,6 +7061,7 @@ The store is closed. You cannot sell items.	Magazinul este închis. Nu poți vin
 Theowahdan	Theowahdan
 This item is not available for sale at this time.	Acest obiect nu este disponibil pentru vânzare în acest moment.
 Tigris Zodiaku	Tigris Zodiac
+Tnij wroga z niesamowitą szybkością.|Wzmacnia: Siła (++).	Loveşte-ţi duşmanul cu o viteză incredibilă.|Întăreşte: Forţa (++).
 To jajo straciło ważność.	Acest ou și-a pierdut valabilitatea.
 To nie jest Suplement albo nie można go teraz użyć.	Aceasta nu este un Supliment sau nu poate fi folosit acum.
 To nie jest księga umiejętności.	Aceasta nu este o carte de abilități.
@@ -6942,7 +7098,9 @@ Trafienia	Lovituri reușite
 Transfer bonusów	Transferul bonusurilor
 Transfer obrazen do PM	Transfer daune în PM
 Transformuj kostium	Transformă costumul
+Transporter Peta	Transportor Pet
 Transporter jest pusty.	Transportorul este gol.
+Transporter z Petem	Transportor cu Pet
 Trenuje umiejętność Buffi od stopnia G1 do P, jak Kamień Duchowy zwykłe umiejętności (punkty rangi, następna próba po 12 godzinach, Zwój Egzorcyzmu od razu). Wypada z Metinów i bossów od Zaklętego Lasu wzwyż.	Antrenează o abilitate a lui Buffi de la gradul G1 la P, așa cum face Piatra Spiritului pentru abilitățile obișnuite (puncte de rang, următoarea încercare după 12 ore, Pergamentul Exorcismului pentru una imediată). Pică de la Metine și bossi începând din Pădurea Vrăjită.
 Trio z Jaskiń	Trio-ul din Peșteri
 Troll Strzelec (mrok)	Trol Arcaș (întuneric)
@@ -7001,8 +7159,10 @@ Twoje buffy: %d	Buff-urile tale: %d
 Twoje konto jest zablokowane.	Contul tău este blocat.
 Twoje konto nie może być użyte.	Contul tău nu poate fi folosit.
 Twoje miejsce na ostatnim bossie: %d (poziom łupu %s)	Locul tău la ultimul boss: %d (nivelul prăzii %s)
+Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Locul tău: %d   (Nivel de Campion: %d, exp.: %s)
 Twoje miejsce: %d (wynik: %s)	Locul tău: %d   (rezultat: %s)
 Twoje obrażenia: %s	Daunele tale: %s
+Twoje pliki są z innego zipa niż obecne zmiany serwera.	Fișierele tale sunt dintr-un alt zip decât modificările actuale ale serverului.
 Twoje podarki	Cadourile tale
 Twoje punkty i pozostałe karty zostaną zresetowane.	Punctele tale și cărțile rămase vor fi resetate.
 Twoje punkty rangi w tym sezonie: %d	Punctele tale de rang în acest sezon: %d
@@ -7013,6 +7173,8 @@ Tworzenie sklepu	Creare magazin
 Twój atak jest szybki jak pocisk.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Atacul tău este rapid ca un glonț.|Întărit de: Forță (++), Dexteritate (+), Vitalitate (+).
 Twój drop	Obiectele tale căzute
 Twój drop - trzyma go dla ciebie	Obiectele tale căzute - le păstrează pentru tine
+Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Clientul tău este învechit (client %s, serverul cere %s) - pornește patcher-ul Yohara.
+Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Clientul tău este prea nou pentru această versiune a serverului (client %s, server %s) - actualizează serverul (launcher/VPS).
 Twój koń osiągnął %(a)d poziom!	Calul tău a atins nivelul %(a)d!
 Twój koń osiągnął najwyższy poziom.	Calul tău a atins nivelul maxim.
 Twój koń osiągnął najwyższy, 40 poziom.	Calul tău a atins cel mai înalt nivel, al 40-lea.
@@ -7062,6 +7224,7 @@ Tytuł: %s - zwycięzcy poprzedniego sezonu	Titlu: %s  -  câștigătorii sezonu
 Tytuły	Titluri
 Tytuły rankingu:	Titlurile clasamentului:
 Tę demoniczną pamiątkę rodzinną otacza złowieszcza aura, przed którą nie tylko wrogowie drżą. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Această moștenire de familie demonică este înconjurată de o aură sinistră, în fața căreia nu tremură doar dușmanii. Armă pentru Tinerii Eroi: dispare la 15 zile după primire (chiar și echipată). Nu poate fi îmbunătățită, nu i se pot schimba sau adăuga bonusuri, nu i se pot introduce pietre ale spiritului, nu poate fi tranzacționată, vândută sau depusă în depozit.
+Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Acest cufăr a fost lăsat de un Om de Zăpadă şi conţine diverse recompense. Nu se poate negocia. Eveniment Fulg de Nea.
 Ubr. Krwaw. Księżyca	Veșm. Lunii Însângerate
 Ubr. Śmiertelnej Nocy	Veșm. Nopții Mortale
 Ubranie Morfa	Veșmântul lui Morf
@@ -7116,6 +7279,7 @@ Ukończone księgi misji	Cărți de misiuni finalizate
 Ukończone lochy	Temnițe finalizate
 Ukończone wyprawy	Expediții finalizate
 Ukończone: %d / %d	Finalizate: %d / %d
+Ukryj Buffi (swoje i cudze; buffy działają dalej)	Ascunde Buffi (proprii și ale altora; buff-urile funcționează în continuare)
 Ukryj aury umiejętności	Ascunde aurele abilităților
 Ukryj budynki i obiekty	Ascunde clădirile și obiectele
 Ukryj cudze	Ascunde pe ale altora
@@ -7279,6 +7443,7 @@ Vargulf	Vargulf
 W błyszczącej złotej szkatułce mogą znajdować się talizmany żywiołowe, broń lub szarfy Zodiaku.	Într-o casetă aurie strălucitoare se pot afla talismane elementare, arme sau eșarfe ale Zodiacului.
 W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.	În vremurile străvechi ale lumii noastre, oamenii hăituiau vânatul până la moarte. Consumă puncte de stamina (bara galbenă). Crește viteza de mișcare până la 150 de puncte (pe jos), călare fără limită.
 W dół	În jos
+W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	În folderul jocului lipsește dbdata_stamp.txt - zip-ul a fost extras în alt loc?
 W górę	În sus
 W jaskrawo zielonej szkatułce mogą znajdować się broń, szarfy lub insygnia Zodiaku.	Într-o casetă verde aprins se pot afla arme, eșarfe sau însemne ale Zodiacului.
 W klatce: %s	În cușcă: %s
@@ -7299,6 +7464,7 @@ W skrzyni był Bilet Skarbów!	În cufăr era un Bilet de Comoară!
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 10 lub mniej próbach. Można otworzyć trzy razy.	În cufăr se află o recompensă valoroasă pentru tine. Recompensă pentru completarea puzzle-ului de pescuit în 10 sau mai puține încercări. Poate fi deschis de trei ori.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 11-24 próbach. Można otworzyć dwa razy.	În cufăr se află o recompensă valoroasă pentru tine. Recompensă pentru completarea puzzle-ului de pescuit în 11-24 de încercări. Poate fi deschis de două ori.
 W skrzyni znajduje się cenna nagroda dla ciebie. Nagroda za ułożenie wędkarskich puzzli w 25 lub więcej próbach. Można otworzyć jeden raz.	În cufăr se află o recompensă valoroasă pentru tine. Recompensă pentru completarea puzzle-ului de pescuit în 25 sau mai multe încercări. Poate fi deschis o singură dată.
+W slocie	Rămâne
 W sprzedaży są cenne przedmioty (%d), kontynuować?	În vânzare sunt obiecte valoroase (%d), continui?
 W stacku jest: %d szt.	În stivă sunt: %d buc.
 W stosie: %d szt. za %s	În stivă: %d buc. pentru %s
@@ -7388,6 +7554,7 @@ Wartość bonusu taka albo wyższa	Valoarea bonusului aceasta sau mai mare
 Wartość sklepu przekracza 2 miliardy Yang.	Valoarea magazinului depășește 2 miliarde de Yang.
 Warunek: bonus o co najmniej podanej wartości	Condiție: bonus cu cel puțin valoarea indicată
 Warunki	Condiții
+Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Condiţiile de transformare (temniţă, hartă eveniment, nivel nepotrivit al monştrilor, niciun monstru în apropiere)
 Warunki Użytkowania	Termeni de utilizare
 WawozPlnW 1106 15997	Defileul Vântului de Nord 1106 15997
 Waz Kerberos	Șarpe Kerberos
@@ -7694,9 +7861,14 @@ Wymagany poziom do zakupu: %d	Nivel necesar pentru cumpărare: %d
 Wymagany poziom postaci: 75	Nivel necesar al personajului: 75
 Wymagany poziom: %d	Nivel necesar: %d
 Wymiana ksiąg umiejętności	Schimbul cărților de abilități
+Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Schimbă cu 1 Baghetă Fulg de Nea
+Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Schimbul nu este posibil. Poţi schimba din nou peste:
 Wymiana u: %s	Schimb la: %s
 Wymiana: %s	Schimb: %s
 Wymiany	Schimburi
+Wymiany możesz dokonać 3x podczas eventu.	Poţi schimba de 3x în timpul evenimentului.
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Poţi schimba de 5x în 24 de h. Timp rămas până la resetare:
+Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Poţi schimba de 5x în 24 de h. Timp rămas până la resetare: -
 Wymienić %d ksiąg na %d nowych za %s Yang?	Schimbi %d cărți cu %d noi pentru %s Yang?
 Wyniki odświeżają się co minutę.	Rezultatele se reîmprospătează la fiecare minut.
 Wypada z Głębinowej Muszli w Ruinach Atlantydy. Oddaj go właściwej Kolumnie z Muszli.	Pică din Scoica din Adâncuri din Ruinele Atlantidei. Predă-l Coloanei de Scoici potrivite.
@@ -7752,11 +7924,13 @@ Wyzwiska	Insulte
 Wył	Oprit
 Wyłowione ryby	Pești prinși
 Wyłączone	Dezactivat
+Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Dezactivat - Buffi nu va arunca această întărire.
 Wyłączone - decydują tylko warunki poniżej	Oprit - decid doar condițiile de mai jos
 Wyłączono tryb edycji sklepu.	Modul de editare a magazinului a fost dezactivat.
 Wyłączony	Dezactivat
 Wyślij boty	Trimite boții
 Wzgórze Wukonga	Dealul lui Wukong
+Wziąć udział mogą tylko postaci od poziomu 60.	Pot participa doar caracterele de la nivelul 60.
 Wzmacnia losową wolę SungMa.	Întărește o voință aleatorie a lui SungMa.
 Wzmacnia losową wolę SungMa. Przy dodaniu istnieje szansa na podwójny bonus.	Întărește o voință aleatorie a lui SungMa. La adăugare există șansa unui bonus dublu.
 Wzmacnia siłę partnera.|Wzmacnia: Inteligencja (++), poziom postaci.	Întărește forța partenerului.|Întărit de: Inteligență (++), nivelul personajului.
@@ -7766,6 +7940,7 @@ Wzmacnia twoją Wolę SungMa (SIŁA) o +5 na 30 min.	Îți întărește Voința 
 Wzmacnia twoją Wolę SungMa (WIT) o +5 na 30 min.	Îți întărește Voința SungMa (VIT) cu +5 timp de 30 min.
 Wzmacniające	Întăritoare
 Wzmocnienie (max. 5)	Întărire (max. 5)
+Wzmocnienie Echa	Întărirea Ecoului
 Wzmocnienie Obrony +%d%%	Întărirea apărării +%d%%
 Wzmocnienie obrony	Apărare întărită
 Wzmocnij swoje ostrze potężnym duchem.|Wzmacnia: Inteligencja (++), poziom postaci.	Întărește-ți lama cu un spirit puternic.|Întărit de: Inteligență (++), nivelul personajului.
@@ -7823,11 +7998,13 @@ Włóż oba przedmioty.	Pune ambele obiecte.
 Włącz / wyłącz filtr (wyłączony: podnosisz wszystko)	Pornește / oprește filtrul (oprit: ridici tot)
 Włącza je właściciel serwera w launcherze.	Îl pornește proprietarul serverului în launcher.
 Włącza tryb nocy na większości map.	Activează modul noapte pe majoritatea hărților.
+Włączone - Buffi rzuca to wzmocnienie.	Activat - Buffi aruncă această întărire.
 Włączono tryb edycji sklepu.	Modul de editare a magazinului a fost activat.
 Włączony	Activat
 Wściekły Cierń	Spinul Furios
 Wściekły, kolczasty i bezlitosny. Broń dla Młodych Bohaterów: znika 15 dni po otrzymaniu (także założona). Nie można jej ulepszać, zmieniać ani dodawać bonusów, wkładać kamieni duszy, wymieniać, sprzedawać ani odkładać do magazynu.	Furios, țepos și fără milă. Armă pentru Tinerii Eroi: dispare la 15 zile după primire (chiar și echipată). Nu poate fi îmbunătățită, nu i se pot schimba sau adăuga bonusuri, nu i se pot introduce pietre ale spiritului, nu poate fi tranzacționată, vândută sau depusă în depozit.
 X/Y w metrach globalnych. Ctrl + klik na mapie = teleport.	X/Y în metri globali. Ctrl + clic pe hartă = teleportare.
+YOHARA+ i misje	YOHARA+ și misiuni
 Ya-Sang-Gab	Ya-Sang-Gab
 Yang na zabójstwo	Yang per ucidere
 Yang z potworów +%d%%	Yang de la monștri +%d%%
@@ -7875,6 +8052,7 @@ Z jaja: %s	Din ou: %s
 Z każdego slotu kupisz jedną rzecz na ofertę.	Din fiecare loc cumperi un singur lucru pe ofertă.
 Z pasującym kostiumem: +800 PŻ, +15 wartości ataku	Cu costumul potrivit: +800 PV, +15 la valoarea de atac
 Z pasującą fryzurą: +800 PŻ, +15 wartości ataku	Cu coafura potrivită: +800 PV, +15 la valoarea de atac
+Z poziomem Czempiona: +50%, +10%, +5%	Cu Nivel de Campion: +50%, +10%, +5%
 Z szansą %d%% resetuje czas odnowienia twoich umiejętności	Cu %d%% șanse resetează timpul de reîncărcare al abilităților tale
 Z łukiem	Cu arcul
 Z. Eliksir Mocy Płn. W.	Elixirul Auriu al Puterii Vântului de Nord
@@ -7995,6 +8173,7 @@ Zamarznięty Wódz Wojenny	Căpetenie de Război Înghețată
 Zamarznięty Zwiadowca	Iscoadă Înghețată
 Zamarznięty Łowca	Vânător Înghețat
 Zamek Przeznaczenia	Castelul Destinului
+Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Închide jocul și pornește-l prin MT2009-Yohara-Patcher.exe - va descărca singur fișierele.
 Zamknij handel lub okno zakładania sklepu, zanim połączysz lub posortujesz przedmioty.	Închide schimbul sau fereastra de înființare a magazinului înainte de a îmbina sau sorta obiectele.
 Zamknij liste	Închide lista
 Zamknij najpierw handel, sklep i magazyn.	Mai întâi închide schimbul, magazinul și depozitul.
@@ -8066,6 +8245,8 @@ Zaznacz wszystkie	Bifează toate
 Zaznaczone misje znikną z listy tak, jakby ich nigdy nie było.	Misiunile bifate vor dispărea din listă ca și cum nu ar fi existat niciodată.
 Zaznaczone: %d z %d	Bifate: %d din %d
 Zaznaczony/Losowy cel	Țintă marcată/aleatorie
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku.	Încarcă-ţi Animasferele cu 30 de vieţi pentru a primi acces la Templul Zodiacului.
+Załaduj swoje Animosfery o 30 żyć, by dzięki nim otrzymać dostęp do Świątyni Zodiaku. Przedmiot zdatny do handlu.	Încarcă-ţi Animasferele cu 30 de vieţi pentru a primi acces la Templul Zodiacului. Obiect tranzacţionabil.
 Założone części zestawu: %d/%d	Piese ale setului echipate: %d/%d
 Założone części zestawu: %d/2	Piese ale setului echipate: %d/2
 Założone przez ciebie - towarzysz tego nie zdejmie	Echipat de tine - însoțitorul nu îl va scoate
@@ -8079,6 +8260,8 @@ Zbieraj Kamyki i oszlifuj je u Statuy Wojownika w Porcie Nowego Kontynentu w dro
 Zbieraj insygnia, by wymieniać je na skrzynie lub materiał do ulepszenia.	Adună însemne pentru a le schimba pe cufere sau pe material de îmbunătățire.
 Zbieranie dla Biologa zamiast bicia poziomow.	Colectare pentru Biolog în loc de ridicat nivelul.
 Zbierz %(n)s ziół	Adună %(n)s plante
+Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Colectează 12 Bulgări de Zăpadă şi 12 Crenguţe Om de Zăpadă şi schimbă-le pe o Baghetă Fulg de Nea.
+Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Adună toate patru şi primeşti Vraja Fulg de Nea.
 Zbierz yang	Adună yang
 Zbierz zioła	Adună plante
 Zbir Piekielnej Wieży	Bătăușul Turnului Infernal
@@ -8144,6 +8327,8 @@ Zespawnowano bossow: %s/%s.	Boți spawnați: %s/%s.
 Zestaw %d	Setul %d
 Zestaw 24 kart Okey. Kliknij prawym przyciskiem, aby go dodać - jedna gra w Okey kosztuje 1 zestaw kart i 30 000 Yang.	Un set de 24 de cărți Okey. Dă click dreapta pentru a-l adăuga - un joc de Okey costă 1 set de cărți și 30 000 Yang.
 Zestaw Opieki nad Koniem	Set de Îngrijire a Calului
+Zestaw Płatków Śniegu (Kometa i Bambi)	Set Fulg de Nea (Comet şi Bambi)
+Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Set Fulg de Nea (Comet şi Bambi);Experienţă +50%, puternic împotriva Metin-urilor +3%
 Zestaw kostiumów	Set de costume
 Zestaw kostiumów:	Set de costume: 
 Zestaw:	Set: 
@@ -8176,6 +8361,24 @@ Ziemie gildii: odświeża informacje (raz na minutę).	Ținuturile breslei: reî
 Ziemie neutralne	Ținuturi neutre
 Ziemiopust 3069 10174	Pustiul Pământului 3069 10174
 Ziemne Pnącze	Cățărătoare de Pământ
+Zimowe Czary	Vrajă de Iarnă
+Zimowe Czary (cząstki czaru):	Vrajă de Iarnă (părţi ale vrăjii):
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
+Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
 Zioła	Ierburi
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów północnego wiatru. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Plantă transformată de puterea lui Sung Mahi. Necesară pentru prepararea elixirelor vântului de nord. Elixirele sunt preparate de ierbarul Huahn-So (Bokjung, Bakra, Jayang).
 Zioło zmienione przez moc Sunga Mahi. Wymagane do sporządzania eliksirów ziemi. Eliksiry sporządza zielarz Huahn-So (Bokjung, Bakra, Jayang).	Plantă transformată de puterea lui Sung Mahi. Necesară pentru prepararea elixirelor pământului. Elixirele sunt preparate de ierbarul Huahn-So (Bokjung, Bakra, Jayang).
@@ -8316,6 +8519,7 @@ Zrzutka yang	Colectă yang
 Zrób miejsce w ekwipunku.	Fă loc în inventar.
 Zręczność	Dexteritate
 Zsiadam po buffy	Descalec pentru buff-uri
+Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Coborârea scoate sigiliul montei în inventar
 Zsiądź z konia, aby go rozwijać.	Descalecă pentru a-l dezvolta.
 Zung-Seon	Zung-Seon
 Zupa Grzybowa	Supă de Ciuperci
@@ -8488,6 +8692,7 @@ Zwykły sklep	Magazin obișnuit
 Zwykły sklep | %s	Magazin obișnuit | %s
 Zwój Błyskawicy	Pergamentul Fulgerului
 Zwój Imienia Buffi	Pergamentul Numelui Buffi
+Zwój Imienia Peta	Pergament Nume Pet
 Zwój Inkarnacji	Pergamentul Reîncarnării
 Zwój Klątwy	Pergamentul Blestemului
 Zwój Lodu	Pergamentul Gheții
@@ -8555,7 +8760,11 @@ Złów ryby	Pescuiește pește
 [NIE]	[NU]
 [Pliki klienta] Albo uruchom grę przez MT2009-Patcher.exe - pobierze je sam z panelu serwera.	[Fișiere client] Sau pornește jocul prin MT2009-Patcher.exe - le descarcă singur din panoul serverului.
 [Pliki klienta] Masz nieaktualne pliki klienta - nowe przedmioty mogą nie działać, a opisy się nie zgadzać.	[Fișiere client] Ai fișiere de client învechite - obiectele noi pot să nu funcționeze, iar descrierile să nu se potrivească.
+[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Fișierele clientului] Fișierele pack\\dbdata nu sunt din zip - extras cu jocul pornit?
 [Pliki klienta] Pobierz aktualne pliki klienta w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip) i rozpakuj je do folderu gry.	[Fișiere client] Descarcă fișierele de client actuale în panou: Editor de baze de date -> Aplică -> Descarcă fișierele de client actuale (zip) și dezarhivează-le în folderul jocului.
+[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Fișierele clientului] Fișierele tale sunt dintr-un alt zip decât modificările actuale ale serverului.
+[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Fișierele clientului] În folderul jocului lipsește dbdata_stamp.txt - zip-ul a fost extras în alt loc?
+[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Fișierele clientului] Închide jocul și pornește-l prin MT2009-Yohara-Patcher.exe sau extrage zip-ul din panou (cu jocul închis) direct în folderul cu metin2client.exe.
 [Poszukiwanie skarbów] Osiągnięto nową turę!	[Căutarea comorilor] S-a atins o rundă nouă!
 [Sklep]	[Magazin]
 [TAK]	[DA]
@@ -8570,8 +8779,10 @@ aoe_tree_small	aoe_tree_small
 atakujesz wrogów bezpośrednio.|Wzmacnia: Siła (++), Zręczność (+), Witalność (+).	Îți atingi dușmanii direct.|Întărit de: Forță (++), Dexteritate (+), Vitalitate (+).
 autotarget: no Kolejny cel row in the game options	autotarget: nu există rândul Ținta următoare în opțiunile jocului
 bez bonusu	fără bonus
+bez limitu czasu	fără limită de timp
 bije wszystko w pobliżu	lovește tot ce e în apropiere
 bonusów 1-5 spoza warunków	bonusuri 1-5 în afara condițiilor
+brak	lipseşte
 brak bonusu	fără bonus
 bush_ancientlichen	bush_ancientlichen
 bush_blacklotus	bush_blacklotus
@@ -8603,6 +8814,7 @@ bush_terrocone	bush_terrocone
 bush_thornroot	bush_thornroot
 co (godzin)	la fiecare (ore)
 czas trwania wraca do 100%, bonusy i umiejętności	durata revine la 100%, bonusurile și abilitățile
+czeka w miejscu	aşteaptă pe loc
 czekamy na kolejnego bossa	așteptăm următorul boss
 daje do 4 bonusów - każdy włącza się sam w walce, z szansą	oferă până la 4 bonusuri - fiecare se activează singur în luptă, cu o șansă
 dni	zile
@@ -8631,6 +8843,7 @@ i zmień na GPU TNL.	și schimbă pe GPU TNL.
 ilość wymaganych obrażeń. Opuszczenie mapy lub wylogowanie	de daune necesare. Părăsirea hărții sau deconectarea
 informacje o niej oraz przedmioty,	informații despre ea și obiectele
 inna mapa	altă hartă
+jest	primit
 jeśli wyprawa jest dostępna.	dacă expediția este disponibilă.
 kodu Captcha. Proszę o jego poprawne	unui cod Captcha. Te rog să-l introduci corect
 księga Twojej klasy i drogi. Stos liczy się cały.	a clasei și căii tale. Stiva se numără întreagă.
@@ -8700,6 +8913,7 @@ rodzaj bez filtra	tip fără filtru
 rodzaj wyłączony	tip oprit
 rozbijają kamień i wchodzą do wieży.	sparg piatra și intră în turn.
 rozdanie kończy się bez punktów.	mâna se termină fără puncte.
+rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	extrage-l cu jocul închis direct în folderul cu metin2client.exe (înlocuiește fișierele).
 ryby i zapasowe narzędzia.	peștii și uneltele de rezervă.
 ręcznie	manual
 serwer nie odpowiada (brak poprawki autohunttest) - nie wystartowano.	serverul nu răspunde (lipsește corecția autohunttest) - nu a pornit.
@@ -8754,6 +8968,7 @@ zapisz %d %s	zapisz %d %s
 zatrzymane - ruszyły zwykłe Auto Łowy.	oprit - a pornit Vânătoarea Automată obișnuită.
 zbroje i kostiumy między sobą, wizerunek broni z bronią tego rodzaju.	armurile și costumele între ele, aspectul armei cu o armă de același fel.
 zeruje Twoje obrażenia.	îți resetează daunele.
+zmiany nie zostały spełnione.	nu au fost îndeplinite.
 zmieniła się cena albo ilość	prețul sau cantitatea s-a schimbat
 zostają, a zwierzak zachowuje 80% swojego wieku.	rămân, iar animalul păstrează 80% din vârsta sa.
 zostanie zresetowany.	va fi resetat.
@@ -8827,6 +9042,8 @@ zwykłe Auto Łowy zatrzymane.	Vânătoarea Automată obișnuită s-a oprit.
 Łowca Snów	Prinzătorul de Vise
 Łowienie i kopanie	Pescuit și minerit
 Łowienie ryb	Pescuit
+Łucznicy	Arcași
+Łucznicy: najpierw moby bijące z daleka	Arcași: întâi monștrii la distanță
 Łucznik	Arcaș
 Łucznik Gong	Arcașul Gong
 Łucznik P. Wieży	Arcașul Turnului Infernal
@@ -8877,6 +9094,9 @@ zwykłe Auto Łowy zatrzymane.	Vânătoarea Automată obișnuită s-a oprit.
 Śnieżna Czapa Leoparda+	Căciulă de Leopard de Zăpadă+
 Śnieżna Czapa Zajęcza	Căciulă de Iepure de Zăpadă
 Śnieżna Czapa Zajęcza+	Căciulă de Iepure de Zăpadă+
+Śnieżna Czar. Różdżka	Baghetă Fulg de Nea
+Śnieżna Kometa	Comet Fulg de Nea
+Śnieżna kula	Bulgăre de Zăpadă
 Śnieżny Bambi	Bambi de Zăpadă
 Śnieżny Kwiat	Floarea Zăpezii\r\n
 Śnieżny Leonidas	Leonidas de Zăpadă
@@ -8922,6 +9142,7 @@ zwykłe Auto Łowy zatrzymane.	Vânătoarea Automată obișnuită s-a oprit.
 Święty Efekt Zestawu	Efect Sfânt de Set
 Święty Kowal Zestawu	Fierarul Sfânt al Setului
 Święty Miecz Bogów+	Sabia Sfântă a Zeilor+
+Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Moş Crăciun din capitale oferă Vraja Fulg de Nea (de la nivelul 60). Cu vraja, monştrii lasă Bulgări de Zăpadă şi Crenguţe Om de Zăpadă - schimbă-le pe o Baghetă Fulg de Nea, care transformă monştrii în oameni de zăpadă. Un om de zăpadă învins lasă o Cutie Masivă Fulg de Nea.
 Święty Odłamek	Fragment Sfânt
 Święty kwiat z ogrodu Smoczego Boga. Służy do ulepszania ekwipunku.	O floare sacră din grădina Zeului Dragon. Este folosită la îmbunătățirea echipamentului.
 Śś	Śś
@@ -8966,142 +9187,3 @@ zwykłe Auto Łowy zatrzymane.	Vânătoarea Automată obișnuită s-a oprit.
 Żądza Krwi +%.0f	Setea de Sânge +%.0f
 Żż	Żż
 żadne	niciuna
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 31-39. Przedmioty na 30. poziom: Szary Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 31-39. Obiecte de nivel 30: Fragment Lucios Gri.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 76-89. Przedmioty na 75. poziom (np. Miecz Żalu): Zielony Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 76-89. Obiecte de nivel 75 (de ex. Sabia mâniei): Fragment Lucios Verde.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 90-104. Broń, zbroje i hełmy na 96. poziom: Żółty Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 90-104. Arme, armuri și coifuri de nivel 96: Fragment Lucios Galben.
-Materiał, który zwiększa szansę na dodanie 6. lub 7. bonusu u Seon-Hae. Poziom przedmiotu: 106-119. Przedmioty na 105. poziom: Żółty Lśniący Odłamek.	Material care crește șansa de a adăuga al 6-lea sau al 7-lea bonus la Seon-Hae. Nivelul obiectului: 106-119. Obiecte de nivel 105: Fragment Lucios Galben.
-Doświadczenie gildii można oddawać tylko do 119 poziomu włącznie (od 120 poziomu nie można).	Poți dona experiență breslei doar până la nivelul 119 inclusiv (de la nivelul 120 nu).
-Najemnicy	Mercenari
-Koloseum	Colosseum
-Ukryj Buffi (swoje i cudze; buffy działają dalej)	Ascunde Buffi (proprii și ale altora; buff-urile funcționează în continuare)
-Twój klient jest nieaktualny (klient %s, serwer wymaga %s) - uruchom patcher Yohary.	Clientul tău este învechit (client %s, serverul cere %s) - pornește patcher-ul Yohara.
-Twój klient jest za nowy dla wersji serwera (klient %s, serwer %s) - zaktualizuj serwer (launcher/VPS).	Clientul tău este prea nou pentru această versiune a serverului (client %s, server %s) - actualizează serverul (launcher/VPS).
-Poz. / CL	Niv. / CL
-Twoje miejsce: %d   (Poziom Czempiona: %d, dośw.: %s)	Locul tău: %d   (Nivel de Campion: %d, exp.: %s)
-Łucznicy	Arcași
-Łucznicy: najpierw moby bijące z daleka	Arcași: întâi monștrii la distanță
-Echo Siły	Ecoul Forței
-Echo Umiejętności	Ecoul Abilității
-Wzmocnienie Echa	Întărirea Ecoului
-Przebudzenie Echa	Trezirea Ecoului
-Echa Mocy	Ecoul Puterii
-Czas gry	Timp de joc
-Włączone - Buffi rzuca to wzmocnienie.	Activat - Buffi aruncă această întărire.
-Wyłączone - Buffi nie będzie rzucać tego wzmocnienia.	Dezactivat - Buffi nu va arunca această întărire.
-Kliknij, aby włączyć lub wyłączyć.	Fă clic pentru a activa sau dezactiva.
-YOHARA+ i misje	YOHARA+ și misiuni
-Do EQ	În inv.
-W slocie	Rămâne
-Zsiadanie zdejmuje pieczęć wierzchowca do ekwipunku	Coborârea scoate sigiliul montei în inventar
-Księga Lidera+	Cartea Comandantului+
-Kiedy przedmiot noszony jest przez lidera grupy, Punkty Doświadczenia zdobywane przez grupę są zwiększone o 100%. (Brak możliwości przekazywania!)	Cât timp liderul grupului poartă această carte, grupul primește cu 100% mai multe puncte de experiență. (Nu poate fi transferată!)
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); ro machine translation (root python: uisnowflakestickevent, uiingameevent, uiaffectbar, uigmpanel; items 70612/70613 from tools/snowflake/items.json, 70614)
-Event Płatków Śniegu	Eveniment Fulg de Nea
-Wymiana na 1 Śnieżną Czarodziejską Różdżkę	Schimbă cu 1 Baghetă Fulg de Nea
-Wymiany możesz dokonać 3x podczas eventu.	Poţi schimba de 3x în timpul evenimentului.
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu:	Poţi schimba de 5x în 24 de h. Timp rămas până la resetare:
-Wymiany możesz dokonać 5x w ciągu 24h. Pozostały czas do resetu: -	Poţi schimba de 5x în 24 de h. Timp rămas până la resetare: -
-Zbierz 12 śnieżek i 12 gałązek bałwana i wymień je na Śnieżną Czarodziejską Różdżkę.	Colectează 12 Bulgări de Zăpadă şi 12 Crenguţe Om de Zăpadă şi schimbă-le pe o Baghetă Fulg de Nea.
-Można wymienić na 15 Śnieżnych Czarodziejskich Różdżek.	Se poate obţine cu 15 Baghete Fulg de Nea.
-Możesz otrzymać śnieżki, pokonując potwory, gdy działa Czar Płatków Śniegu.	Poţi obţine Bulgări de Zăpadă omorând monştri în timp ce Vraja Fulg de Nea este activă.
-Śnieżna kula	Bulgăre de Zăpadă
-Gałązka bałwana	Crenguţă Om de Zăpadă
-Możesz otrzymać gałązki bałwana, pokonując potwory, gdy działa Czar Płatków Śniegu.	Poţi obţine Crenguţe Om de Zăpadă omorând monştri în timp ce Vraja Fulg de Nea este activă.
-Otrzymujesz 1 śnieżkę.	Ai primit 1 Bulgăre de Zăpadă.
-Otrzymujesz 1 gałązkę bałwana.	Ai primit 1 Crenguţă Om de Zăpadă.
-Spróbuj ponownie za %d min.	Încearcă din nou în %d minute.
-Event Płatków Śniegu dobiegł końca.	Evenimentul Fulg de Nea a luat sfârşit.
-Rozpoczął się Event Płatków Śniegu.	Evenimentul Fulg de Nea a început!
-Nie możesz już tego zrobić, ponieważ event skończył się.	Evenimentul a luat sfârşit. Nu mai poţi face asta.
-Nie możesz już tego wymienić.	Nu mai poţi schimba asta.
-Potrzebujesz jeszcze 15 Śnieżnych Czarodziejskich Różdżek.	Mai ai nevoie de 15 Baghete Fulg de Nea.
-Wymiana niemożliwa. Możesz ponownie wymieniać się za:	Schimbul nu este posibil. Poţi schimba din nou peste:
-Masz za mało śnieżek lub gałązek bałwana.	Nu ai destui Bulgări de Zăpadă sau Crenguţe Om de Zăpadă.
-Wziąć udział mogą tylko postaci od poziomu 60.	Pot participa doar caracterele de la nivelul 60.
-Event Płatków Śniegu: Otrzymujesz Czar Płatków Śniegu	Eveniment Fulg de Nea: Primeşti Vrajă Fulg de Nea.
-Nie możesz posiadać jeszcze większej liczby śnieżek.	Nu poţi deţine mai mulţi Bulgări de Zăpadă.
-Nie możesz posiadać jeszcze większej liczby gałązek bałwana.	Nu poţi deţine mai multe Crenguţe Om de Zăpadă.
-Warunki (loch, mapa eventu, nieodpowiedni poziom potworów, brak potworów w pobliżu)	Condiţiile de transformare (temniţă, hartă eveniment, nivel nepotrivit al monştrilor, niciun monstru în apropiere)
-zmiany nie zostały spełnione.	nu au fost îndeplinite.
-Czar Płatków Śniegu	Vrajă Fulg de Nea
-Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.	Poţi colecta Bulgări de Zăpadă şi Crenguţe Om de Zăpadă de la monştrii ucişi.
-Event Płatków Śniegu: okno eventu pojawi się z aktualizacją klienta. Wymiany zrobisz u Świętego Mikołaja w stolicy.	Eveniment Fulg de Nea: fereastra evenimentului va veni cu o actualizare a clientului. Schimburile le faci la Moş Crăciun în capitală.
-Otrzymujesz Śnieżną Czarodziejską Różdżkę.	Primeşti o Baghetă Fulg de Nea.
-Otrzymujesz Śnieżnego Bambi.	Primeşti un Bambi Fulg de Nea.
-Otrzymujesz Śnieżną Kometę.	Primeşti un Comet Fulg de Nea.
-bez limitu czasu	fără limită de timp
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Vrajă Fulg de Nea;Poţi colecta Bulgări de Zăpadă şi Crenguţe Om de Zăpadă de la monştrii ucişi.;Experienţă +30%, şansă de drop +5%, puternic contra monştrilor +3%
-Święty Mikołaj w stolicach daje Czar Płatków Śniegu (od 60 poziomu). Z czarem potwory dają śnieżki i gałązki bałwana - wymień je na Czarodziejską Różdżkę, która zamienia potwory w bałwany. Pokonany bałwan zostawia Skrzynię Płatków Śniegu.	Moş Crăciun din capitale oferă Vraja Fulg de Nea (de la nivelul 60). Cu vraja, monştrii lasă Bulgări de Zăpadă şi Crenguţe Om de Zăpadă - schimbă-le pe o Baghetă Fulg de Nea, care transformă monştrii în oameni de zăpadă. Un om de zăpadă învins lasă o Cutie Masivă Fulg de Nea.
-Śnieżna Czar. Różdżka	Baghetă Fulg de Nea
-Dzięki niej możesz zmienić w bałwany potwory będące w pobliżu w twoim przedziale poziomu (do 8 potworów). Nie można zmienić bossów ani Kamieni Metin, a w lochach różdżka nie działa. Czas regeneracji wynosi 30 minut. Uwaga! Nawet jeśli w pobliżu nie ma żadnych zmienialnych potworów, różdżka zużywa się w trakcie jej używania! Event Płatków Śniegu.	Foloseşte-o pentru a transforma în oameni de zăpadă monştrii din apropiere din intervalul tău de nivel (până la 8 monştri). Şefii şi pietrele Metin nu pot fi transformaţi, iar bagheta nu funcţionează în temniţe. Timp de reîncărcare: 30 de minute. Atenţie! Bagheta se consumă la folosire, chiar dacă niciun monstru din apropiere nu a putut fi transformat! Eveniment Fulg de Nea.
-Skrzynia Płatków Śniegu	Cutie Masivă Fulg de Nea
-Tę zawierającą różne nagrody skrzynię zostawił bałwan. Brak możliwości handlu. Event Płatków Śniegu.	Acest cufăr a fost lăsat de un Om de Zăpadă şi conţine diverse recompense. Nu se poate negocia. Eveniment Fulg de Nea.
-Śnieżna Kometa	Comet Fulg de Nea
-# MT2009_PLUS_SNOWFLAKE_PIECES_V1 - Event Płatków Śniegu: Zimowe Czary (the pieces), the Champion values, the set; ro machine translation (uisnowflakestickevent.py, uiaffectbar.py)
-Stopień 2.	Categoria 2
-Stopień 3.	Categoria 3.
-Stopień 4.	Categoria 4
-Kamień Metin	Piatră Metin
-Zimowe Czary	Vrajă de Iarnă
-Zimowe Czary (cząstki czaru):	Vrajă de Iarnă (părţi ale vrăjii):
-jest	primit
-brak	lipseşte
-Otrzymano	Primit
-Nie otrzymano	Neprimit
-Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Adună toate patru şi primeşti Vraja Fulg de Nea.
-Czar Płatków Śniegu;Od pokonanych potworów można zdobyć śnieżki i gałązki bałwana.;Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%;Z poziomem Czempiona: +50%, +10%, +5%	Vrajă Fulg de Nea;Poţi colecta Bulgări de Zăpadă şi Crenguţe Om de Zăpadă de la monştrii ucişi.;Experienţă +30%, şansă de drop +5%, puternic contra monştrilor +3%;Cu Nivel de Campion: +50%, +10%, +5%
-Doświadczenie +30%, szansa na przedmioty +5%, silny przeciwko potworom +3%	Experienţă +30%, şansă de drop +5%, puternic contra monştrilor +3%
-Z poziomem Czempiona: +50%, +10%, +5%	Cu Nivel de Campion: +50%, +10%, +5%
-Zestaw Płatków Śniegu (Kometa i Bambi);Doświadczenie +50%, silny przeciwko Metinom +3%	Set Fulg de Nea (Comet şi Bambi);Experienţă +50%, puternic împotriva Metin-urilor +3%
-Zestaw Płatków Śniegu (Kometa i Bambi)	Set Fulg de Nea (Comet şi Bambi)
-Doświadczenie +50%, silny przeciwko Metinom +3%	Experienţă +50%, puternic împotriva Metin-urilor +3%
-Stopień 2.: Otrzymano	Categoria 2: Primit
-Stopień 2.: Nie otrzymano	Categoria 2: Neprimit
-Stopień 3.: Otrzymano	Categoria 3.: Primit
-Stopień 3.: Nie otrzymano	Categoria 3.: Neprimit
-Stopień 4.: Otrzymano	Categoria 4: Primit
-Stopień 4.: Nie otrzymano	Categoria 4: Neprimit
-Kamień Metin: Otrzymano	Piatră Metin: Primit
-Kamień Metin: Nie otrzymano	Piatră Metin: Neprimit
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin brak	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin brak	Categoria 2 primit, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin brak	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 primit, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Nie otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Neprimit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin brak	Categoria 2 primit, Categoria 3. primit, Categoria 4 primit, Piatră Metin lipseşte
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin primit
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. brak, Kamień Metin jest	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 lipseşte, Piatră Metin primit
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin primit
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Nie otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Neprimit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. brak, Kamień Metin jest	Categoria 2 primit, Categoria 3. primit, Categoria 4 lipseşte, Piatră Metin primit
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin primit
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Nie otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Neprimit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. brak, Stopień 4. jest, Kamień Metin jest	Categoria 2 primit, Categoria 3. lipseşte, Categoria 4 primit, Piatră Metin primit
-Zimowe Czary;Stopień 2.: Nie otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Neprimit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. brak, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Categoria 2 lipseşte, Categoria 3. primit, Categoria 4 primit, Piatră Metin primit
-Zimowe Czary;Stopień 2.: Otrzymano;Stopień 3.: Otrzymano;Stopień 4.: Otrzymano;Kamień Metin: Otrzymano;Zbierz wszystkie cztery, a otrzymasz Czar Płatków Śniegu.	Vrajă de Iarnă;Categoria 2: Primit;Categoria 3.: Primit;Categoria 4: Primit;Piatră Metin: Primit;Adună toate patru şi primeşti Vraja Fulg de Nea.
-Stopień 2. jest, Stopień 3. jest, Stopień 4. jest, Kamień Metin jest	Categoria 2 primit, Categoria 3. primit, Categoria 4 primit, Piatră Metin primit
-W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	În folderul jocului lipsește dbdata_stamp.txt - zip-ul a fost extras în alt loc?
-Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	Fișierele pack\\dbdata nu sunt din zip - extras cu jocul pornit?
-Twoje pliki są z innego zipa niż obecne zmiany serwera.	Fișierele tale sunt dintr-un alt zip decât modificările actuale ale serverului.
-Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe - pobierze pliki sam.	Închide jocul și pornește-l prin MT2009-Yohara-Patcher.exe - va descărca singur fișierele.
-Albo w panelu: Edytor bazy danych -> Zastosuj -> Pobierz aktualne pliki klienta (zip),	Sau în panou: Editor bază de date -> Aplică -> Descarcă fișierele actuale ale clientului (zip),
-rozpakuj go przy zamkniętej grze prosto do folderu z metin2client.exe (zastąp pliki).	extrage-l cu jocul închis direct în folderul cu metin2client.exe (înlocuiește fișierele).
-[Pliki klienta] Zamknij grę i uruchom ją przez MT2009-Yohara-Patcher.exe albo rozpakuj zip z panelu (przy zamkniętej grze) prosto do folderu z metin2client.exe.	[Fișierele clientului] Închide jocul și pornește-l prin MT2009-Yohara-Patcher.exe sau extrage zip-ul din panou (cu jocul închis) direct în folderul cu metin2client.exe.
-[Pliki klienta] W folderze gry nie ma pliku dbdata_stamp.txt - zip trafił do innego folderu?	[Fișierele clientului] În folderul jocului lipsește dbdata_stamp.txt - zip-ul a fost extras în alt loc?
-[Pliki klienta] Pliki pack\\dbdata nie są z zipa - rozpakowany przy włączonej grze?	[Fișierele clientului] Fișierele pack\\dbdata nu sunt din zip - extras cu jocul pornit?
-[Pliki klienta] Twoje pliki są z innego zipa niż obecne zmiany serwera.	[Fișierele clientului] Fișierele tale sunt dintr-un alt zip decât modificările actuale ale serverului.

@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - our quests and quest libraries (tools/i18n/data/quest_custom_pl.tsv)
-# Polish<TAB>it (by hand; UTF-8). tools/i18n/extract_server_texts.py --check it lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>it (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
     2 Ładne + Dusza = Zacny (30%)	    2 Belle + Anima = Pregiata (30%)
     3 Drobne + Dusza = Ładny (35%)	    3 Sottili + Anima = Bella (35%)
     5 Małych + Dusza = Drobny (45%)	    5 Piccole + Anima = Sottile (45%)
@@ -30,6 +29,7 @@
 (najedź na przedmiot). Gdy się nie uda, materiały przepadają.	(passa il mouse sull'oggetto). Se fallisce, i materiali vanno persi.
 (PB) od każdego z was.	(RSV) da ognuno di voi.
 (PB). Wróć, gdy zadanie zostanie wykonane.	(RSV). Torna quando il compito sarà svolto.
+(poziom trudnosci swiata).	(livello di difficoltà del mondo).
 (prawy klik na relikt) i dodaj mu bonusy duszami.	(clic destro sulla reliquia) e aggiungile bonus con le anime.
 (SZC) od każdego z was.	(FT) da ognuno di voi.
 (SZC). Wróć, gdy zadanie zostanie wykonane.	(FT). Torna quando il compito sarà svolto.
@@ -39,6 +39,9 @@
 +120 Obrony	+120 Difesa
 +140 Obrony	+140 Difesa
 +5% albo +10%. Każda maska jest inna. 	+5% o +10%. Ogni maschera è diversa. 
++5% p. Bossom, +5% p. Metinom.	+5% contro i Boss, +5% contro i Metin.
++5% p. Metinom - na stałe.	+5% contro i Metin, permanente.
++5% Silny p. Potworom, +5% p. Bossom,	+5% forte contro i mostri, +5% contro i Boss,
 +51 Wartości Ataku	+51 Valore d'attacco
 +60 Wartości Ataku	+60 Valore d'attacco
 - Buty Euforii +5..+9 - zrobie z nich Buty Oceanu.	- Scarpe dell'Euforia +5..+9 - ne farò Scarpe Oceano.
@@ -59,7 +62,10 @@
 10 Jadeitów Nocy oraz do broni 5 Kowadeł Płn. Wiatru	10 Giada Notte e per le armi 5 Incudini boreali
 10 Kowadeł, 5 planów broni, 5 Środków Ściernych,	10 Incudini, 5 progetti d'arma, 5 Abrasivi,
 100 000 - 500 000 yang lub doświadczenie,	100 000 - 500 000 Yang o esperienza,
+12 + 12 na Różdżkę 	12 + 12 per una Bacchetta 
 120 i Championem 4, 600 pkt rankingu gildii	120 e Campione 4, 600 punti classifica gilda
+15 Różdżek na Bambi 	15 Bacchette per il Bambi 
+15 Różdżek na Kometę 	15 Bacchette per la Cometa 
 2 części: +500 PŻ, +1% siły przeciw potworom; 3 części: +1500 PŻ, +5% siły przeciw potworom	2 pezzi: +500 HP, +1% forza contro i mostri; 3 pezzi: +1500 HP, +5% forza contro i mostri
 2 części: +500 PŻ, +3% szybkości ruchu; 3 części: +1500 PŻ, +7% szybkości ruchu	2 pezzi: +500 HP, +3% velocità di movimento; 3 pezzi: +1500 HP, +7% velocità di movimento
 2 części: +500 PŻ, +5% PD; 3 części: +1500 PŻ, +15% PD	2 pezzi: +500 HP, +5% EXP; 3 pezzi: +1500 HP, +15% EXP
@@ -72,13 +78,20 @@
 300 - 399 punktow - srebrna	300 - 399 punti - argento
 4. - 10. miejsce: 1x Złote Trofeum Yutnori	4° - 10° posto: 1x Trofeo Yutnori dorato
 400 punktow i wiecej - zlota	400 punti e oltre - oro
+5 Skarpetek 	5 Calze 
 5 Stali, kamień przebudzenia i 2 500 000 Yang.	5 Acciaio, una pietra del risveglio e 2 500 000 Yang.
 50 000 - 100 000 yang, doświadczenie albo	50 000 - 100 000 Yang, esperienza o
+50% more drops, and you drop items when you die, as the	50% di drop in più, e quando muori lasci cadere degli oggetti, come
 550 punktów i więcej	550 punti e oltre
+6 Grzańców 	6 Vin Brulé 
 6. i 7. bonus (Seon-Hae)	6° e 7° bonus (Seon-Hae)
 75. poziom przedmiotu i ulepszenie co najmniej +7.	livello oggetto 75 e un miglioramento di almeno +7.
 8000 albo 16000 punktów - zależnie od jej rodzaju.	8000 o 16000 punti - a seconda del suo tipo.
 [Gildia] Ze skarbca gildii zapłacono %d Yang, z Twojego ekwipunku %d Yang.	[Gilda] Dal tesoro della gilda sono stati pagati %d Yang, dal tuo inventario %d Yang.
+[Risk] High Risk: +50% experience, +50% drops. Others in High Risk may kill you anywhere, your own empire included, and you drop items when they do. No Risk players cannot fight you, and you cannot fight them.	[Risk] Rischio Alto: +50% esperienza, +50% drop. Altri giocatori in Rischio Alto possono ucciderti ovunque, anche nel tuo regno, e tu lasci cadere oggetti quando succede. I giocatori in Nessun Rischio non possono combatterti e tu non puoi combattere loro.
+[Risk] No Risk: the ordinary rules apply.	[Risk] Nessun Rischio: valgono le regole normali.
+[Risk] You are in High Risk: +50% experience, +50% drops, and anyone may kill you. Any Guardian or City Guard will change it.	[Risk] Sei in Rischio Alto: +50% esperienza, +50% drop, e chiunque può ucciderti. Qualsiasi Guardiano o Guardia cittadina cambierà la tua scelta.
+a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	e avrai l'Incantesimo Fiocco di neve. Oh oh oh! 
 a kto polegnie, wraca do portu.	e chi cade torna al porto.
 a nie każdy nadaje się do badań.	e non tutti sono adatti alla ricerca.
 a obecne bonusy celu zostana nadpisane.	e gli attuali bonus del bersaglio saranno sovrascritti.
@@ -100,6 +113,7 @@ albo trzy kolejne liczby daja punkty - seria	o tre numeri consecutivi danno punt
 albo u Statuy Wojownika (z odłamków I).	o presso la Statua del guerriero (dai frammenti I).
 Alchemia to nieobliczalna nauka i każdy kolejny	L'alchimia è una scienza imprevedibile e ogni nuovo
 Alchemik w Dongan potrzebuje pomocy.	L'Alchimista nella Piana Dongan ha bisogno di aiuto.
+and it shows. Any Guardian or City Guard will take	e si vede. Qualsiasi Guardiano o Guardia cittadina te la
 Appaloosa bedzie z toba o 7 dni dluzej.	Appaloosa resterà con te 7 giorni in più.
 Apteczka! Podziwiam twoją odwagę - jak ci się udało	Borsa medica! Ammiro il tuo coraggio - come sei riuscito
 Apteczka! W ostatniej chwili - dziękuję.	Borsa medica! All'ultimo momento - grazie.
@@ -131,10 +145,12 @@ Balathor, Biały Smok, śpi w lodowej krypcie.	Balathor, il Drago Bianco, dorme 
 Baronówna Pająków pokonana w %d:%02d! Loch został ukończony.	Baronessa Ragno sconfitta in %d:%02d! Il sotterraneo è completato.
 Baronówny zagnieździły się między regałami i nikt	Le Baronesse si sono annidate tra gli scaffali e nessuno
 barwnik i plyty wedlug wybranej zbroi, 10 000 000 Yang	tintura e piastre in base all'armatura scelta, 10 000 000 Yang
+bałwan zostawia Skrzynię Płatków Śniegu.	sconfitto lascia uno Scrigno Fiocco di neve.
 Beran-Setaou (PB) został pokonany!	Beran-Setaou (RSV) è stato sconfitto!
 Beran-Setaou (SZC) został pokonany!	Beran-Setaou (FT) è stato sconfitto!
 Beran-Setaou nie żyje. Wkrótce wszyscy wrócicie	Beran-Setaou è morto. Presto tornerete tutti
 Beran-Setaou został pokonany!	Beran-Setaou è stato sconfitto!
+Beran-Setaou: otrzymujesz Smoczą Łuskę i Smoczy Szpon.	Beran-Setaou: ricevi una Squama di Drago e un Artiglio di Drago.
 BETA: czas skrocony do 10s	BETA: tempo ridotto a 10s
 BETA: DT jest dostepne od 2 etapu.	BETA: DT è disponibile dalla fase 2.
 Bez Biletu do Atlantydy nie przetrwasz w głębinach. Kup go u Maga Atlantydy.	Senza Biglietto per Atlantide non sopravviverai negli abissi. Compralo dal Mago di Atlantide.
@@ -220,6 +236,7 @@ Błyskawicy	Fulmine
 błyskawicę, lód, wiatr, ziemię albo mrok.	fulmine, ghiaccio, vento, terra o oscurità.
 Błyszcząca - 10x Ładny Kamień Chaosu i 5 000 000 Yang,	Scintillante - 10x Pietra del caos bella e 5 000 000 Yang,
 Błądzić jest rzeczą ludzką - wybieraj rozważnie.	Errare è umano - scegli con saggezza.
+cannot touch them. In exchange, 50% more experience and	non possono toccarli. In cambio, 50% di esperienza in più e
 całą drużynę stojącą obok.	tutto il gruppo che ti sta accanto.
 Cel (otrzyma bonusy zrodla):	Bersaglio (riceverà i bonus della fonte):
 Chaegirab ciągle jeszcze zajęty jest swoimi	Chaegirab è ancora occupato con le sue
@@ -227,12 +244,15 @@ Chaegirab w Dongan potrzebuje pomocy.	Chaegirab a Dongan ha bisogno di aiuto.
 Chaos w Zaklętym Lesie	Caos nella Foresta Incantata
 Chcesz opuścić Kryptę Balathora?	Vuoi lasciare la Cripta di Balathor?
 Chcesz teraz wymienić Kartę Maski Dyni	Vuoi scambiare ora la Carta Maschera zucca
+Chcę Czar Płatków Śniegu 	Voglio l'Incantesimo Fiocco di neve 
 Chcę zabić tego smoka!	Voglio uccidere questo drago!
+cheat?	imbrogliare?
 choć jeden, żaden cios go nie zrani.	anche uno solo, nessun colpo lo ferirà.
 Cialo (Body)	Corpo (Body)
 ciebie ekwipunek Smoka Mroku.	te l'equipaggiamento del Drago scuro.
 cię wieczne potępienie.	te la dannazione eterna.
 Co mam zrobic?	Cosa devo fare?
+Co mi przynosisz? 	Che cosa mi hai portato? 
 co najmniej jednego towarzysza z grupy.	almeno un compagno del gruppo.
 Co się dzieje?! Morze się wzburzyło... Czyżby	Cosa succede?! Il mare è in tempesta... Che sia
 Codzienna misja Świat Iluzji: Nemere pokonany.	Missione giornaliera Mondo delle Illusioni: Nemere sconfitto.
@@ -240,11 +260,14 @@ Codzienna misja Świat Iluzji: Razador pokonany.	Missione giornaliera Mondo dell
 Codzienna misja: Świat Iluzji	Missione giornaliera: Mondo delle Illusioni
 Cor Draconis (zwyczajne, szlachetne), perły,	Cor draconis (comuni, nobili), perle,
 Cos poszlo nie tak.	Qualcosa è andato storto.
+cruellest do.	fanno i più crudeli.
+Czar Płatków Śniegu. 	l'Incantesimo Fiocco di neve. 
 Czarna Magia	Magia Nera
 czas - od 10 do 60 minut. Pył Wężowy dodaje minutę.	tempo - da 10 a 60 minuti. La Polvere Serpens aggiunge un minuto.
 Czas minął - Alastor wypędza was z Głębi.	Tempo scaduto - Alastor vi caccia dagli Abissi.
 Czas minął! Sung Mahi wyrzuca cię z wieży.	Tempo scaduto! Sung Mahi ti butta fuori dalla torre.
 Czas minął. Możesz spróbować jeszcze raz.	Tempo scaduto. Puoi riprovare.
+Czas minął. Wróć do Stajennego.	Tempo scaduto. Torna dallo Stalliere.
 Czas oczekiwania został skrócony.	Il tempo d'attesa è stato ridotto.
 Czas odbioru nagrod juz minal.	Il tempo per ritirare le ricompense è già scaduto.
 czeka Morkhot, władca głębin.	ti aspetta Morkhot, signore degli abissi.
@@ -281,6 +304,7 @@ Czy jesteście gotowi stanąć przed Nemere (PB),	Siete pronti ad affrontare Nem
 Czy jesteście gotowi stanąć przed Nemere (SZC),	Siete pronti ad affrontare Nemere (FT),
 Czy na pewno chcesz zregenerować wszystkie portale?	Sei sicuro di voler rigenerare tutti i portali?
 Czy na pewno chcesz zregenerować?	Sei sicuro di voler rigenerare?
+Czy przyniosles ze soba odpowiednie przedmioty,	Hai portato con te gli oggetti giusti,
 Czy przypominasz sobie jeszcze Jaskinie Gnolli	Ti ricordi ancora delle Grotte degli Gnoll
 Czy znasz legendę o Świątyni Zodiaku?	Conosci la leggenda del Tempio dello Zodiaco?
 czyste egzemplarze.	esemplari puliti.
@@ -348,10 +372,13 @@ Dopalacz: Wir Miecza	Boost: Vortice di spada
 Dopalacz: Zasadzka	Boost: Tranello
 Dopalacza nauczysz się, gdy rozwiniesz dowolną ripostę do poziomu P.	Imparerai il boost quando porterai una qualsiasi risposta al livello P.
 dopiero początek. Teraz potrzebuję Klejnotów	solo l'inizio. Ora mi servono le Gemme
+Dopóki działa czar, pokonane potwory dają 	Finché l'incantesimo è attivo, i mostri sconfitti 
 Dopóki stoi choć jeden z nich, smoka nie da się zranić.	Finché ne resta in piedi anche uno, il drago non può essere ferito.
 Doskonały okaz! Dziękuję.	Un esemplare perfetto! Grazie.
 dostajesz jeden taki Łup za każdą postawioną talię.	ricevi un bottino così per ogni mazzo che punti.
 dostaniesz 1 Doblona, a gdy znajdziemy wlasciwa	riceverai 1 Doblone, e quando troveremo quella giusta
+dostaniesz magiczną nagrodę. 	riceverai una ricompensa magica. 
+dostaniesz nagrodę. Wesołych Świąt! 	riceverai una ricompensa. Buon Natale! 
 dostaniesz ode mnie maski! He he! 	riceverai da me delle maschere! Eh eh! 
 Dostarcz apteczkę Zwiadowcy	Consegna la borsa medica all'Esploratore
 doszedł na szczyt i obronił statek przed Hydrą.	è arrivato in cima e ha difeso la nave dall'Idra.
@@ -392,6 +419,8 @@ Dziekuje! Oto twoje szkatulki.	Grazie! Ecco i tuoi scrigni.
 Dziekuje, ze mnie tu odprowadziles.	Grazie per avermi accompagnato fin qui.
 Dziesieciu graczy z najwieksza suma punktow	I dieci giocatori con il punteggio totale più alto
 Dziesięciu graczy z najwyższym łącznym wynikiem	I dieci giocatori con il risultato totale più alto
+Dzisiaj już dostałeś ode mnie Grzaniec.	Oggi hai già ricevuto un Vin Brulé da me.
+Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Oggi hai già scambiato 5 bacchette. Torna dopo. 
 Dzięki mojej mocy wejdziesz do Lochów Przebudzenia.	Grazie al mio potere entrerai nei Sotterranei del Risveglio.
 Dzięki temu skróci się czas oczekiwania. Wybierz	Così si accorcerà il tempo d'attesa. Scegli
 Dzięki tobie moje badania są ukończone.	Grazie a te la mia ricerca è completata.
@@ -436,6 +465,11 @@ Etap 2: znajdź parę potworów, które do siebie nie pasują, i pokonaj ją!	Se
 Etap 2: zniszcz prawidłowy kamień metin! Masz jedną szansę.	Sezione 2: distruggi la Roccia Metin giusta! Hai una sola possibilità.
 Etap ukończony - przejdź przez portal	Fase completata - attraversa il portale
 Event jeszcze trwa - nagrody za ranking	L'evento è ancora in corso - le ricompense della classifica
+Event Płatków Śniegu - co to jest? 	Evento Fiocchi di neve - che cos'è? 
+Event się skończył, ale wymiany są jeszcze	L'evento è finito, ma gli scambi sono ancora
+Event się skończył. 	L'evento è finito. 
+Event teraz nie trwa. 	L'evento ora non è in corso. 
+Event właśnie trwa. Wesołych Świąt! 	L'evento è in corso proprio ora. Buon Natale! 
 eventu odbiera tu po jego końcu (przez 7 dni):	dell'evento si ritirano qui dopo la fine (per 7 giorni):
 Ewolucja zawsze się udaje i daje +1 poziom,	L'evoluzione riesce sempre e dà +1 livello,
 Fabuła	Storia
@@ -446,6 +480,7 @@ Gardziel Am-heha	Fauci di Am-heh
 Gaya biorę sam z twojego licznika Gaya.	Il Gaya lo prendo io dal tuo contatore Gaya.
 Gaya biorę z twojego licznika Gaya.	Il Gaya lo prendo dal tuo contatore Gaya.
 Gaya biorę z twojego licznika Gaya. Kliknij przepis,	Il Gaya lo prendo dal tuo contatore Gaya. Clicca una ricetta,
+gałązek dostaniesz Śnieżną Czarodziejską 	Palle e 12 Rami ricevi una Bacchetta magica 
 gdy się nie uda, hełm i materiały przepadają.	se fallisce, l'elmo e i materiali vanno persi.
 gdy skończę.	quando avrò finito.
 Gdy statek wypłynie, nie będzie odwrotu - Hydra	Quando la nave salperà, non si torna indietro - l'Idra
@@ -493,6 +528,8 @@ Grota Wygnańców 2 (SZC): ta wyprawa już się skończyła.	Grotta dell'Esilio 
 Grota Wygnańców 2 (zablokowane)	Grotta dell'Esilio 2 (bloccata)
 Grota Wygnańców 2 jest dostępna tylko z Groty Wygnańców.	La Grotta dell'Esilio 2 è raggiungibile solo dalla Grotta dell'Esilio.
 Grrr, to nie jest kryształ Metin, lecz kawałek	Grrr, questo non è un cristallo Metin, ma un pezzo
+Grzaniec dostaną postaci od %d poziomu.	Il Vin Brulé spetta ai personaggi dal livello %d.
+Grzańce daję ci sam raz na 24 godziny, a	Il Vin Brulé te lo do io una volta ogni 24 ore,
 Głębie (silny)	Abissi (forte)
 Głębie (słaby)	Abissi (debole)
 Głębie nie przyjmą was teraz. Spróbuj za chwilę.	Gli Abissi non vi accolgono adesso. Riprova tra poco.
@@ -509,8 +546,12 @@ Hej! Wiem, że zamieniono mnie w kamień - to	Ehi! So che mi hanno trasformato i
 Hej, ty! Tak, ty! Wygladasz na kogos, kto umie	Ehi, tu! Sì, tu! Sembri qualcuno che sa
 hełm 120. poziomu dla każdej klasy. Połóż materiały	un elmo di livello 120 per ogni classe. Metti i materiali
 Hełmy na 100 poziom	Elmi di livello 100
+High Risk	Rischio Alto
+High Risk: others who chose it may kill you, anywhere,	Rischio Alto: chi lo ha scelto può ucciderti, ovunque,
 Hmm... Nie mam maski, która pasowałaby	Mmm... Non ho una maschera che si adatti
 Hmmm, ta paproć jest niestety uszkodzona. Nie ma	Mmmh, questa felce purtroppo è danneggiata. Non c'è
+Ho ho ho! W czasie Eventu Płatków Śniegu	Oh oh oh! Durante l'Evento Fiocchi di neve
+Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Oh oh oh, hai raccolto abbastanza Calze. Mmm,
 Hwacha nie jest jeszcze gotowa (potrzeba Ognistych Strzał).	La Hwacha non è ancora pronta (servono Frecce di fuoco).
 Hydra pokonana! Statek może teraz dopłynąć do	L'Idra è sconfitta! Ora la nave può arrivare a
 i 400 000 Yang. Szansa zależy od plusa butów:	e 400 000 Yang. La probabilità dipende dal più delle scarpe:
@@ -524,6 +565,7 @@ i materiały - wszystkie przepisy zobaczysz w oknie.	e i materiali - vedrai tutt
 i moze niewlasciwie dzialac. Wlacza go wlasciciel	e potrebbe non funzionare bene. Lo attiva il proprietario
 i Podziemnych Lodowych Golemów w Grocie.	e Golem Ghiaccio d. Abissi nella Grotta.
 i Starożytna Dżungla (wiatr). Odporność	e Giungla Antica (vento). Resistenza
+i stały bonus konia: +5% Silny p. Potworom,	e il bonus permanente del cavallo: +5% forte contro i mostri,
 i te dodane. Im wyższy poziom szaty, tym większa	e quelli aggiunti. Più alto è il livello della veste, maggiore
 i wrócić do Portu Nowego Kontynentu?	e tornare al Porto del Nuovo Continente?
 i Zaczarowanego Lasu (wiatr) oraz lochy:	e Foresta Incantata (vento) e i sotterranei:
@@ -545,6 +587,7 @@ innym... Czegoś takiego na pewno jeszcze nie	altro... Qualcosa del genere di si
 Inteligencja %d.	Intelligenza %d.
 Inteligencja - trucizna, ogień i krwawienie	Intelligenza - veleno, fuoco e sanguinamento
 Inteligencja Sung Ma	Intelligenza Sung Ma
+it back.	toglierà.
 ja wyrzucasz. Trzy karty o tej samej liczbie	la scarti. Tre carte con lo stesso numero
 Jak grac w Okey?	Come si gioca a Okey?
 Jak ma sie nazywac?	Come deve chiamarsi?
@@ -617,6 +660,7 @@ Jeśli wyprawa wciąż trwa, prąd zaraz cię zabierze.	Se la spedizione è anco
 Jotun Thrym (PB) przybył do Erebu!	Jotun Thrym (RSV) è arrivato in Erebos!
 Jotun Thrym (SZC) przybył do Erebu!	Jotun Thrym (FT) è arrivato in Erebos!
 Jotun Thrym przybył do Erebu!	Jotun Thrym è arrivato in Erebos!
+Juki: odblokowano kolejny rząd.	Juki: sbloccata un'altra riga.
 Juz mam to blogoslawienstwo.	Ho già questa benedizione.
 ją pokonali.	l'hanno sconfitta.
 Kamieni stworzę Tajemniczy Talizman. W oknie wytwarzania	Pietre creerò un Talismano misterioso. Nella finestra di creazione
@@ -638,6 +682,8 @@ Kamień Metin z Yohara działa tylko na mapach Yohary z Wolą SungMa.	La Roccia 
 Kamień Metin z Yohara wymaga 1. Poziomu Czempiona.	La Roccia Metin Yohara richiede il Livello Campione 1.
 kamień przebudzenia i 2 500 000 Yang. Kamień decyduje	una pietra del risveglio e 2 500 000 Yang. La pietra decide
 Kamień użyty na złej steli się rozpadnie.	Una pietra usata sulla stele sbagliata si sgretolerà.
+Karta Wedkarska	Licenza di pesca
+Karte Wedkarska sprzedaje od 30 poziomu.	La Licenza di pesca si vende dal livello 30.
 karty Okey. 24 karty tworza zestaw kart.	carte Okey. 24 carte formano un set di carte.
 Katakumby Diabła: Wyjdziesz z lochu za 1 sekundę.	Catacombe del Diavolo: Uscirai dal sotterraneo tra 1 secondo.
 Każda klasa i droga ma swój dopalacz - twój to:	Ogni classe e via ha il suo boost - il tuo è:
@@ -646,6 +692,7 @@ Każde pełne 10% Siły daje też +1% do	Ogni 10% pieno di Forza dà anche +1% d
 Każdego dnia otwierają się zawsze dwie różne[ENTER]świątynie.	Ogni giorno sono sempre aperti due templi[ENTER]diversi.
 Każdy musi mieć %d poziom, Champion 4 i być w gildii od 24 godzin. Nie spełniają:	Tutti devono essere di livello %d, Campione 4 e nella gilda da 24 ore. Non soddisfano:
 Każdy wojownik może wybrać nagrodę u Złotej Smoczej Skrzyni - macie na to minutę.	Ogni guerriero può scegliere una ricompensa al Baule d'oro dei draghi - avete un minuto.
+kieszenie na mikstury - im wyżej go	tasche per le pozioni: più in alto lo
 Klejnoty dla Seona-Pyeonga	Gioielli per Seon-Pyeong
 Klejnoty Zawiści wypadają z Podziemnych Lod.	I Gioielli dell'Invidia cadono dai Golem Ghiaccio
 Klejnoty Zawiści zdradziły mi wiele, ale to	I Gioielli dell'Invidia mi hanno rivelato molto, ma è
@@ -763,6 +810,7 @@ Leże Smoka: przejście prowadzi przez poczekalnię.	Tana del Drago: il passaggi
 Leże Smoka: przejście się otwiera...	Tana del Drago: il passaggio si sta aprendo...
 licznych walkach. Odnajdź Władcę En-Tai (SZC) i	molte battaglie. Trova il Sovrano En-Tai (FT) e
 Liczy się łączna liczba punktów ze wszystkich gier	Conta il totale dei punti di tutte le partite
+Limit odnowi się za %d godz. %d min.	Il limite si azzera tra %d h %d min.
 Loch nie przyjmie was teraz. Spróbuj za chwilę.	Il sotterraneo non vi accoglie adesso. Riprova tra poco.
 Loch Pająków 1 (Kuahklo Dong)	Sotterraneo dei Ragni 1 (Kuahklo Dong)
 Lochy Przebudzenia	Sotterranei del Risveglio
@@ -801,8 +849,10 @@ Masz Lekarstwo. Zanieś je: Chaegirab (Dongan).	Hai la Medicina. Portala a: Chae
 Masz Lekarstwo. Zanieś je: Handlarz Bronią (Dongan).	Hai la Medicina. Portala a: Mercante d'Armi (Dongan).
 Masz Lekarstwo. Zanieś je: Handlarz Zbrojami (Dongan).	Hai la Medicina. Portala a: Mercante d'Armature (Dongan).
 Masz Lekarstwo. Zanieś je: Uriel (Dongan).	Hai la Medicina. Portala a: Uriel (Dongan).
+Masz za mało miejsca w ekwipunku. 	Non hai abbastanza spazio nell'inventario. 
 Masz za mało punktów rangi - ranga spadnie poniżej zera.	Hai troppi pochi punti rango - il rango scenderebbe sotto zero.
 Masz za mało Yang.	Non hai abbastanza Yang.
+Masz za mało śnieżek lub gałązek bałwana. 	Ti mancano Palle di neve o Rami Pupazzo di neve. 
 Masz za niski poziom.	Il tuo livello è troppo basso.
 materialy, Yang i szanse (najedz na przedmiot).	materiali, Yang e probabilità (passa il mouse sull'oggetto).
 Materialy, Yang i szanse - w oknie (najedz na przedmiot).	Materiali, Yang e probabilità - nella finestra (passa il mouse sull'oggetto).
@@ -869,6 +919,7 @@ mozesz wybrac od razu.	puoi scegliere subito.
 Mozesz zabrac w droge stalego towarzysza: postac,	Puoi portare con te un compagno fisso: un personaggio,
 Może później	Magari più tardi
 może się nie udać.	potrebbe fallire.
+możesz ode mnie dostać Czar Płatków Śniegu.	puoi ricevere da me l'Incantesimo Fiocco di neve.
 Możesz wejść sam albo z drużyną; boty z drużyny wchodzą bez biletu.	Puoi entrare da solo o con il gruppo; i bot del gruppo entrano senza biglietto.
 możesz znaleźć Kartę Maski Dyni. 	puoi trovare una Carta Maschera zucca. 
 Można mieć tylko jedną ripostę. Zwój Zmiany Treningu	Si può avere una sola risposta. Il Pergam. tramuta-conosc.
@@ -885,6 +936,7 @@ mu apteczkę.	gli la borsa medica.
 musi najpierw osiągnąć stopień G1 (księgami).	deve prima raggiungere il grado G1 (con i libri).
 Musisz dalej szukać.	Devi continuare a cercare.
 Musisz jeszcze trochę potrenować! Wróć, gdy	Devi allenarti ancora un po'! Torna quando
+Musisz mieć %d poziom, aby otrzymać 	Devi essere di livello %d per ricevere 
 Musisz załadować co najmniej 12 Animosfer, by[ENTER]wejść.	Devi caricare almeno 12 Animasfere per[ENTER]entrare.
 Mój przyjaciel Chaegirab bada teraz nowy	Il mio amico Chaegirab ora sta studiando un nuovo
 Mówi się, że Żelazny Smok wzniósł świątynię[ENTER]jedynym ognistym oddechem na cześć 12 strażników[ENTER]Zodiaku. Śmiałków, którzy powrócą ze świętych[ENTER]komnat strażników oczekuje sława, honor i[ENTER]niezmierzone bogactwa.	Si dice che il Drago di Ferro abbia eretto il tempio[ENTER]con un solo soffio di fuoco in onore dei 12 guardiani[ENTER]dello Zodiaco. Fama, onore e ricchezze immense[ENTER]attendono i coraggiosi che tornano dalle sacre[ENTER]stanze dei guardiani.
@@ -904,6 +956,7 @@ Na nagrodę jest jeszcze za wcześnie.	È ancora troppo presto per la ricompensa
 na niej już żadnych zarodników. Przynieś mi inną.	più nessuna spora. Portamene un'altra.
 na nowym kontynencie.	sul nuovo continente.
 Na pewno poddać wyprawę?	Abbandonare davvero la spedizione?
+na pewno te właściwe! Wesołych Świąt! 	sono proprio quelle giuste! Buon Natale! 
 Na pewno? Towarzysz odejdzie, a jego postac	Sei sicuro? Il compagno se ne andrà, e il suo personaggio
 Na pokład!	Tutti a bordo!
 na poziomie 10, 20, 30, 40, 50, 60 i 70 - zawsze	al livello 10, 20, 30, 40, 50, 60 e 70 - sempre
@@ -938,6 +991,7 @@ Nagroda: 5 825 000 PD i 5 Róż Alpejskich.	Ricompensa: 5 825 000 EXP e 5 Rose a
 Nagroda: 7 766 000 PD i 10 Wód Young.	Ricompensa: 7 766 000 EXP e 10 Acque Young.
 Nagroda: 7 766 000 PD.	Ricompensa: 7 766 000 EXP.
 Nagroda: 776 600 PD.	Ricompensa: 776 600 EXP.
+Nagroda: Czarny Rumak (30 poziom)	Ricompensa: Cavallo nero (livello 30)
 Nagroda: Książka Przebudzenia. Misję można	Ricompensa: Libro del risveglio. La missione si può
 Nagrody dla najlepszych	Ricompense per i migliori
 Nagrody w Łupach Królewskich	Ricompense nel Bottino reale
@@ -991,6 +1045,7 @@ Nemere: Klucz Mrozu otworzył przejście.	Nemere: la Chiave del gelo ha aperto i
 Nemere: Lodowy Klucz otworzył przejście.	Nemere: la Chiave di ghiaccio ha aperto il passaggio.
 Nemere: Porozmawiaj z Kamiennym Lwem, aby rozpocząć wyprawę.	Nemere: parla con il Leone di pietra per iniziare la spedizione.
 Nic	Niente
+Nic, dziękuję 	Niente, grazie 
 Nie atakuje pierwszy	Non attacca per primo
 nie bedzie mi szkodzic.	non mi farà del male.
 Nie będziesz żałować, że zostałem przez ciebie	Non ti pentirai di essere stato da me
@@ -1062,6 +1117,7 @@ niebezpiecznie. Jeśli jesteś gotów, przeprowadzę cię.	pericoloso. Se sei pr
 Niebieskie Pudło Zodiaku	Cofanetto Zodiaco blu
 Niech ci %s wyjaśni, jak stworzyć pryzmat[ENTER]ożywienia.	Lascia che %s ti spieghi come creare un prisma[ENTER]della rinascita.
 Niech moje błogosławieństwo ci w tym pomoże.	Che la mia benedizione ti aiuti.
+niech no zobaczę. Fuj, co za zapach! Ale to	fammi dare un'occhiata. Puah, che odore! Ma
 niedopracowana. Tak to już bywa z alchemią.	imperfetta. Così va l'alchimia.
 Niedziela (WSZYSTKIE)	Domenica (TUTTI)
 niego wrócić?	tornarci?
@@ -1090,6 +1146,8 @@ Niszczyciele En-Tai noszą Rosę En-Tai - z niej	Gli Annientatori En-Tai portano
 Niszczycieli En-Tai.	Annientatori En-Tai.
 nią ukryty mechanizm Steli Isfet (PB). Zębatkę noszą demony.	essa il meccanismo nascosto della Stele di Isfet (RSV). L'ingranaggio lo portano i demoni.
 nią ukryty mechanizm Steli Isfet (SZC). Zębatkę noszą demony.	essa il meccanismo nascosto della Stele di Isfet (FT). L'ingranaggio lo portano i demoni.
+No Risk	Nessun Rischio
+No Risk: the ordinary rules.	Nessun Rischio: valgono le regole normali.
 Nowa wyprawa	Nuova spedizione
 Nowego Kontynentu.	del Nuovo Continente.
 Nowy hełm jest +0, bonusy i kamienie starego przepadają.	Il nuovo elmo è +0, i bonus e le pietre del vecchio vanno persi.
@@ -1170,6 +1228,7 @@ Odwiedź mnie jutro, po tym jak zniszczysz %s.	Torna da me domani, dopo aver dis
 Odłamek rozsypuje się - Głowa Węża ani drgnie.	Il frammento si sbriciola - la Testa Serpens non si muove.
 Odłamek Smoczego Kamienia?!	Una Scheggia di Pietra del drago?!
 odłamka potrzebuję jeszcze 10 popiołów. Zbierz je	frammento mi servono altre 10 ceneri. Raccoglile
+Odłamki Energii wydobywa Alchemik	Le Schegge di Energia le estrae l'Alchimista
 Ogień i wiatr (mapa 2)	Fuoco e vento (mappa 2)
 Ognia	Fuoco
 Ognioszczyt	Picco di Fuoco
@@ -1184,6 +1243,7 @@ Opusc Swiatynie	Lascia il Tempio
 Opuszczona Twierdza	Fortezza abbandonata
 Opuść Leże Smoka	Lascia la Tana del Drago
 Opuść Schronienie	Lascia il Rifugio
+oraz zbroje w legendarny, potezniejszy ekwipunek.	e le armature in equipaggiamento leggendario, più potente.
 Ornament i drugi Talizman +0 tego	Ornamento e un secondo Talismano +0 dello
 osiągniesz co najmniej poziom 35.	raggiungerai almeno il livello 35.
 Ostatni Metin padł - Beran-Setaou (PB) stracił swoją tarczę!	L'ultimo Metin è caduto - Beran-Setaou (RSV) ha perso lo scudo!
@@ -1202,6 +1262,7 @@ Otrzymujesz kwiaty żywiołu: %d	Ricevi fiori dell'elemento: %d
 Otrzymujesz niebieskie pudła Zodiaku: %d	Ricevi cofanetti Zodiaco blu: %d
 Otrzymujesz Złotą Księgę Konia!	Ricevi il Libro Cavallo dorato!
 Otrzymujesz: %dx Złote Trofeum Yutnori	Ricevi: %dx Trofeo Yutnori dorato
+otwarte. 	aperti. 
 Otworz okno ulepszania	Apri finestra miglioramento
 Otworz okno wytwarzania	Apri finestra creazione
 Otworz skrzynie	Apri le casse
@@ -1219,6 +1280,7 @@ Otwórz przejście	Apri passaggio
 Otwórz przejście do Lodowej Krainy	Apri il passaggio verso la Terra dei Ghiacci
 Otwórz sklep	Apri negozio
 ożyły - wojownicy En-Tai napadają na strażników lasu.	si sono animati - i guerrieri En-Tai attaccano i guardiani della foresta.
+palców. Na zdrowie! Wesołych Świąt! 	punta dei piedi. Salute! Buon Natale! 
 Panel wypraw pokaże ci ranking każdego lochu.	Il pannello spedizioni ti mostra la classifica di ogni dungeon.
 Pasza dla konia	Cibo per cavalli
 Pasza dla konia: 30/30 - wróć do Stajennego.	Cibo per cavalli: 30/30 - torna dallo Stalliere.
@@ -1264,6 +1326,7 @@ po jednym. Wypadają z Podziemnych Lod. Ludzi	uno alla volta. Cadono dagli Uomin
 po jednym. Wypadają z Łuczników i Komendantów	uno alla volta. Cadono da Arcieri e Comandanti
 po prostu mój kostium. Jestem nieco rozkojarzony,	semplicemente il mio costume. Sono un po' distratto,
 po prostu przeciagnac na mnie.	semplicemente trascinarlo su di me.
+pobliżu, z twojego przedziału poziomu. Pokonany	8 mostri vicini del tuo livello. Un pupazzo
 Poczekaj chwilę po handlu lub rozmowie i spróbuj ponownie.	Aspetta un attimo dopo uno scambio o un dialogo e riprova.
 Poczekaj chwilę po handlu lub rozmowie.	Aspetta un attimo dopo uno scambio o un dialogo.
 Poczekaj tu na niego - zabierze całą drużynę.	Aspettalo qui - porterà tutto il gruppo.
@@ -1337,6 +1400,7 @@ ponownie 2 godziny po zakończeniu.	di nuovo 2 ore dopo la fine.
 ponownie jutro.	di nuovo domani.
 Popioły	Ceneri
 Popiół: %d / 10	Ceneri: %d / 10
+Poproszę Grzaniec 	Un Vin Brulé, per favore 
 Poprzednia ryba na doświadczenie przestała działać - zastąpiła ją lepsza.	Il pesce esperienza precedente ha smesso di agire - uno migliore l'ha sostituito.
 Poprzednia strona	Pagina precedente
 poprzedniej próbki. Wróć do mnie trochę później!	campione precedente. Torna da me un po' più tardi!
@@ -1363,6 +1427,7 @@ Potrzebne: część (wykon.), 10 Wzorów Wężowych,	Richiesti: parte (creata), 
 potrzebny 75. poziom	richiesto livello 75
 potrzebuje Zegarka Kieszonkowego od Handlarki Iluzji.	serve un Orologio da tasca dal Mercante delle Illusioni.
 Potrzebujesz %d poziomu i Championa 4.	Ti servono il livello %d e Campione 4.
+Potrzebujesz 15 Śnieżnych Czarodziejskich	Ti servono 15 Bacchette magiche Fiocco
 Potrzebujesz 300 PE.	Ti servono 300 PM.
 potrzebujesz przedmiotu:	ti serve l'oggetto:
 Potrzebujesz Przepustki.	Ti serve un Biglietto del passaggio.
@@ -1387,8 +1452,10 @@ Powodzenia!	Buona fortuna!
 Powoli opadasz z sił, co? Nie pracuj tak ciężko,	Stai perdendo le forze, eh? Non lavorare così tanto,
 powtarzać co 24 godziny.	ripetere ogni 24 ore.
 Poziom	Livello
+poziom 30 - Czarny Rumak	livello 30 - Cavallo nero
 Poziom Czempiona	Livello Campione
 Poziom Czempiona: %d, doświadczenie %d / %d.	Livello Campione: %d, esperienza %d / %d.
+Poziom Twojej gildii: %d. Wymagany poziom: %d.	Livello della tua gilda: %d. Livello richiesto: %d.
 poziomu): 10 Zwykłych Skór, 5 planów, 5 Cienkich	livello): 10 Pelle semplice, 5 progetti, 5 Sottili
 Pozniej	Più tardi
 pozwala zapomnieć ją i wybrać nową.	ti permette di dimenticarla e sceglierne una nuova.
@@ -1403,8 +1470,10 @@ proba zaliczona	prova superata
 Projekty Zestawu i odłamki I wypadają w Królestwie	I Progetti del set e i frammenti I cadono nel Regno
 Promienista - 20x Wspaniały Kamień Chaosu i 10 000 000 Yang.	Radiosa - 20x Pietra del caos sontuosa e 10 000 000 Yang.
 Prosta - 10x Agat i 5 000 000 Yang,	Semplice - 10x Agata e 5 000 000 Yang,
+Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Ecco a te 6 Vin Brulé. Ridammeli indietro
 Proszę, oto ona. Załóż ją w oknie kostiumów -	Ecco, tieni. Indossala nella finestra dei costumi -
 Proszę, oto twój Kryształ Energii. Pamiętaj	Ecco il tuo Cristallo di energia. Ricorda
+Proszę, to dla ciebie. Wesołych Świąt! 	Ecco, questo è per te. Buon Natale! 
 Proszę. Niech głębiny będą dla ciebie łaskawe.	Ecco. Che gli abissi ti siano benevoli.
 prowadzi portal Strażnika En-Tai w Świątyni Ochao.	conduce il portale del Guardiano En-Tai nel Tempio di Ochao.
 prowadzić badania. Pracuję nad czymś zupełnie	fare ricerca. Sto lavorando a qualcosa di completamente
@@ -1464,6 +1533,9 @@ Przynieś mi 10 fragmentów duszy światła.	Portami 10 frammenti di Anima della
 Przynieś mi 10 Klejnotów Zawiści. Przynoś je	Portami 10 Gioielli dell'Invidia. Portameli
 Przynieś mi 10 popiołów z potworów w Dongan,	Portami 10 ceneri dei mostri di Dongan,
 Przynieś mi 20 Klejnotów Mądrości, po jednym.	Portami 20 Gioielli della saggezza, uno alla volta.
+Przynieś mi 5 Skarpetek albo 6 Grzańców.	Portami 5 Calze o 6 Vin Brulé.
+Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Portami 6 Vin Brulé o 5 Calze e
+Przynieś mi co najmniej 5 Skarpetek, a	Portami almeno 5 Calze e
 przynieś mi jego szlachetne drewno.	portami il suo legno pregiato.
 Przynieś mi jeszcze %d szt.	Portamene altri %d.
 Przynieś mi kryształy Metin - małe odłamki	Portami cristalli Metin - piccole schegge
@@ -1473,12 +1545,16 @@ Przynieś Seon-Pyeongowi 20 Klejnotów Mądrości,	Porta a Seon-Pyeong 20 Gioiel
 Przywolaj do mnie	Evoca da me
 Przywołaj konia, aby go nakarmić.	Evoca il cavallo per nutrirlo.
 Przywołaj konia, aby go szkolić.	Evoca il cavallo per addestrarlo.
+Przywołaj konia, aby odebrać nagrodę.	Evoca il cavallo per ritirare la ricompensa.
 Przywódca Straży Lasu (PB) cię tam zaprowadzi.	Il Capo delle Guardie della foresta (RSV) ti ci porterà.
 Przywódca Straży Lasu (PB) zaprowadzi was do Erebu.	Il Capo delle Guardie della foresta (RSV) vi porterà a Erebos.
 Przywódca Straży Lasu (SZC) cię tam zaprowadzi.	Il Capo delle Guardie della foresta (FT) ti ci porterà.
 Przywódca Straży Lasu (SZC) zaprowadzi was do Erebu.	Il Capo delle Guardie della foresta (FT) vi porterà a Erebos.
 Przędz, 5 Oznak Sławy (zbroja) albo 5 Stali (hełm),	Filato, 5 Distintivi della fama (armatura) o 5 Acciaio (elmo),
 Próba Czarnego Rumaka	Prova del Destriero nero
+Próba Czarnego Rumaka zaliczona! Wróć do Stajennego.	Prova del Cavallo nero superata! Torna dallo Stalliere.
+Próba Czarnego Rumaka: czas minął. Spróbuj ponownie u Stajennego.	Prova del Cavallo nero: tempo scaduto. Riprova dallo Stalliere.
+Próba: pokonaj 50 Łuczników Setaou w ciągu 30 minut (Grota Wygnańców).	Prova: sconfiggi 50 Arcieri Setaou entro 30 minuti (Grotta degli Esiliati).
 Próby Czarnego Rumaka już nie ma - porozmawiaj ze mną o rozwoju konia.	La Prova del Destriero nero non c'è più - parla con me della crescita del cavallo.
 Prąd zabierze cię tam, gdzie walczy twoja drużyna.	La corrente ti porterà dove combatte il tuo gruppo.
 Punkty jednej statystyki odda Nowa Wola.	Volontà nuova restituisce i punti di una statistica.
@@ -1491,9 +1567,11 @@ Płaskowyż Iluzji	Altopiano delle Illusioni
 Płaskowyż Iluzji otwiera się przed wojownikami od	L'Altopiano delle Illusioni si apre ai guerrieri dal
 Płaskowyż Sił Natury: twoje PŻ będą stale spadać. Medal Siły Natury chroni przez 10 minut.	Altopiano della Forza elementale: i tuoi HP caleranno di continuo. L'Orda Forza elementale protegge per 10 minuti.
 Płaskowyż Sił Natury: użyj Pierścienia Siły	Altopiano della Forza elementale: usa l'Anello Forza
+Płomienia znajdziesz w skrzyniach	della Fiamma le troverai nei forzieri
 Płyń do portu	Salpa verso il porto
 Płyń na Przylądek	Salpa verso il Promontorio
 Raczej nie	Meglio di no
+Ranking	Classifica
 Ranking lochów	Classifica dungeon
 Ranking nie jest jeszcze zamknięty.	La classifica non è ancora chiusa.
 Ranking Okey	Classifica Okey
@@ -1509,6 +1587,7 @@ Razador: Porozmawiaj z posągiem Am-heh, aby otrzymać zadanie.	Razador: parla c
 Razador: Wszystkie pieczęcie złamane. Wróć do posągu Am-heh, aby obudzić wąwóz.	Razador: tutti i sigilli spezzati. Torna alla statua di Am-heh per risvegliare le fauci.
 Razador: Wąwóz Am-heh budzi się! Za chwilę staniecie przed Razadorem.	Razador: le Fauci di Am-heh si risvegliano! Tra poco affronterete Razador.
 Razador: Zadanie wykonane. Wróć do posągu Am-heh po następne.	Razador: compito svolto. Torna alla statua di Am-heh per il prossimo.
+Razadora i Nemere.	di Razador e Nemere.
 Regeneracja PE +30%	Rigenerazione PM +30%
 Regeneracja PE -30%	Rigenerazione PM -30%
 Regeneracja PŻ +30%	Rigenerazione HP +30%
@@ -1528,6 +1607,7 @@ Riposta: Strzelający Smok	Contrattacco: Tiro del drago
 Riposta: Uderzenie Palcem	Contrattacco: Schiocco di dita
 Riposta: Wir Miecza	Contrattacco: Vortice di spada
 Riposta: Zasadzka	Contrattacco: Tranello
+Risk mode	Modalità Rischio
 Robie soki, ksiegi Eksperta, Lekarstwo Iluzji i Szate Aury.	Preparo succhi, libri dell'Esperto, Medicina delle illusioni e la Veste dell'Aura.
 Robie soki, wody i rosy.	Preparo succhi, acque e rugiade.
 Robie soki, wody, pasy i Runy Wykuwania (z dwoch run - runa o gwiazdke wyzsza).	Preparo succhi, acque, cinture e Rune di forgia (da due rune - una runa di una stella superiore).
@@ -1535,6 +1615,7 @@ Rosy En-Tai	Rugiade En-Tai
 Rosy En-Tai (PB)	Rugiade En-Tai (RSV)
 Rosy En-Tai (SZC)	Rugiade En-Tai (FT)
 Rozpocznij obronę masztu	Inizia la difesa dell'albero
+Rozpocznij próbę 	Inizia la prova 
 Rozpocznij walkę!	Inizia la battaglia!
 Rozpocznij wyprawę na Nemere	Inizia la spedizione contro Nemere
 Rozpocznij zadanie	Inizia il compito
@@ -1579,7 +1660,11 @@ Ruiny Skorpiona: Witajcie. Za 5 sekund z piasku wyjdą skorpiony.	Rovine dello S
 Runy aury podnoszą poziom szaty: Lodowa Runa Aury	Le rune dell'aura alzano il livello della veste: Runa glaciale Aura
 Ruszajmy w droge!	Mettiamoci in cammino!
 Rycerski	Cavalleresco
+Różdżek. 	di neve. 
+Różdżka zamienia w bałwany do 8 potworów w	La bacchetta trasforma in pupazzi di neve fino a
 Różdżki z kamieni Metin. Dotknij dyni różdżką,	Bacchette dalle pietre Metin. Tocca la zucca con la bacchetta,
+Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Bacchette scambiate nelle ultime 24 ore: %d / 5.
+Różdżkę - najwyżej 5 w ciągu 24 godzin. 	Fiocco di neve - al massimo 5 ogni 24 ore. 
 rękawic Sung Ma.	guanti Sung Ma.
 rękawice bez ulepszaczy... ale nie widzę u ciebie	guanti senza oggetti di miglioramento... ma non vedo che tu
 Sala tronowa Nemere	Sala del trono di Nemere
@@ -1622,6 +1707,7 @@ Siły żywiołowe	Forze elementali
 Skarb Królowej Meley należy do tych, którzy	Il Tesoro della Regina Meley appartiene a coloro che
 Skarb otwarty! Każdy członek gildii obecny w Krypcie	Tesoro aperto! Ogni membro della gilda presente nella Cripta
 Skarbiec gildii musi mieć co najmniej 500 000 Yang.	Il tesoro della gilda deve avere almeno 500 000 Yang.
+Skarpetki zostawiają potwory. 	mentre le Calze le lasciano i mostri. 
 Sklep	Negozio
 Sklep Gaya otworzysz przy Statui Wojownika w Porcie Nowego Kontynentu.	Il Negozio Gaya lo apri presso la Statua del guerriero nel Porto del Nuovo Continente.
 Skrytobojca (sztylety)	Assassino (pugnali)
@@ -1644,11 +1730,13 @@ Spirala Czasu (20%)	Acceleratore (20%)
 Spirala Czasu (30%)	Acceleratore (30%)
 Spirala Czasu może skrócić czas oczekiwania.	Un Acceleratore può ridurre il tempo di attesa.
 Spróbuj ponownie później.	Riprova più tardi.
+Spróbuj za chwilę. 	Riprova tra un attimo. 
 Spytaj go o nią w pierwszej wiosce.	Chiediglielo nel primo villaggio.
 Srebrna skrzynia (300 - 399 punktow)	Cassa d'argento (300 - 399 punti)
 Srebrne Trofeum Yutnori	Trofeo Yutnori argentato
 Stajenny	Stalliere
 Stajenny - pasza dla konia	Stalliere - cibo per cavalli
+Stajenny - Próba Czarnego Rumaka	Stalliere - Prova del Cavallo nero
 Stajenny - rozwój konia	Stalliere - crescita del cavallo
 Stajenny - szkolenie konia	Stalliere - addestramento cavallo
 Stajenny - umiejętności konia	Stalliere - abilità del cavallo
@@ -1797,12 +1885,14 @@ Talizman żywiołu daje Siłę tego żywiołu:	Un talismano dell'elemento dà la
 Talizmany wypadają z bossów swojego	I talismani cadono dai boss del loro
 Tamta wyprawa już się skończyła.	Quella spedizione è già finita.
 Tarcza Eteru	Scudo etereo
+Tego nie wymienisz już w tym evencie. 	Non puoi più scambiarlo in questo evento. 
 Tego przedmiotu może użyć tylko Czempion.	Solo un Campione può usare questo oggetto.
 Tego przedmiotu teraz nie przekuje.	Ora non posso riforgiare questo oggetto.
 Tej mapy nie ma w zapisanych pozycjach (lochy, eventy i mapy specjalne są wyłączone).	Questa mappa non è tra le posizioni salvate (dungeon, eventi e mappe speciali sono escluse).
 Tej umiejętności nie możesz się nauczyć.	Non puoi imparare questa abilità.
 Tej umiejętności nie można się nauczyć.	Questa abilità non si può imparare.
 Teleportacja nie powiodła się - zwój wrócił do ekwipunku.	Teletrasporto fallito - il papiro è tornato nell'inventario.
+Teleportacja wymaga czystego Zwoju Powrotu (ItemShop) w ekwipunku.	Il teletrasporto richiede un Papiro del Luogo vergine (ItemShop) nell'inventario.
 Teleportacja wymaga czystego Zwoju Powrotu w ekwipunku.	Per teletrasportarti serve un Papiro del Luogo vuoto nell'inventario.
 Teleportacja: %s (zużyto 1 zwój).	Teletrasporto: %s (usato 1 papiro).
 Teleportuj do portu	Teletrasporto al porto
@@ -1813,9 +1903,14 @@ Ten list zostaje: to menu twojego towarzysza.	Questa lettera resta: è il menu d
 Ten loch został już ukończony.	Questo dungeon è già stato completato.
 Ten pierścień odpoczywa - użyjesz innego, gotowego.	Questo anello riposa - userai un altro anello pronto.
 Ten pierścień upuściła Hydra, konając.	Questo anello l'ha lasciato cadere l'Idra morendo.
+Ten pyszny napój rozgrzeje cię aż po czubki	Questa bevanda deliziosa ti scalderà fino alla
 Ten slot już kupiono - poczekaj na nową ofertę.	Questo slot è già stato comprato - aspetta una nuova offerta.
 Ten zabieg kosztuje %d Yang. Zapłacisz?	Questo trattamento costa %d Yang. Paghi?
 Teraz nie ma nagród do odebrania.	Ora non ci sono ricompense da ritirare.
+That is a choice for grown men and women. Come back	È una scelta da adulti. Torna
+The ordinary rules, then. Come back if you change	Allora valgono le regole normali. Torna se cambi
+Then you are free game to the others who chose it,	Allora sei preda libera per gli altri che lo hanno scelto,
+Those who did not choose it cannot touch you -- and you	chi non lo ha scelto non può toccarti -- e tu
 To był zły klucz. Znajdź właściwy!	Era la chiave sbagliata. Trova quella giusta!
 To Druidzi En-Tai za tym stoją. Odbierz im apteczkę.	Dietro c'entrano i Druidi En-Tai. Togli loro la borsa medica.
 To dziwna kreatura jest wszystkiemu winna - Druid	È questa strana creatura la colpevole di tutto - il Druido
@@ -1880,10 +1975,13 @@ Twój bonus potrwa jeszcze: %s	Il tuo bonus durerà ancora: %s
 Twój duch musi jeszcze odpocząć po ostatnim treningu.	Il tuo spirito deve ancora riposare dall'ultimo addestramento.
 Twój koń jest gotów na próbę awansu. Porozmawiaj ze mną o awansie konia.	Il tuo cavallo è pronto per la prova di promozione. Parla con me della promozione del cavallo.
 Twój koń jest już przywołany.	Il tuo cavallo è già evocato.
+Twój koń może stać się Czarnym Rumakiem - najszybszym koniem królestwa.	Il tuo cavallo può diventare un Cavallo nero, il più veloce del regno.
+Twój koń nie jest gotów do awansu.	Il tuo cavallo non è pronto per la promozione.
 Twój koń nie ma wolnego miejsca (od 21 poziomu jedno, od 31 dwa). Stajenny pomoże zapomnieć.	Il tuo cavallo non ha slot liberi (uno dal livello 21, due dal 31). Lo Stalliere ti aiuta a dimenticare.
 Twój koń nie zna żadnej umiejętności. Przeczytaj księgę umiejętności konnej (od 21 poziomu konia jedna, od 31 dwie).	Il tuo cavallo non conosce abilità. Leggi un libro di abilità equestri (uno dal livello cavallo 21, due dal 31).
 Twój koń nie żyje - wskrzesi go Szlachetna Trawa.	Il tuo cavallo è morto - l'Erba nobile lo rianimerà.
 Twój koń osiągnął najwyższy, 40 poziom.	Il tuo cavallo ha raggiunto il livello massimo, 40.
+Twój koń stał się Czarnym Rumakiem!	Il tuo cavallo è diventato un Cavallo nero!
 Twój koń wrócił do życia. Przywołaj go ponownie.	Il tuo cavallo è tornato in vita. Evocalo di nuovo.
 Twój koń zapomniał tę umiejętność.	Il tuo cavallo ha dimenticato questa abilità.
 Twój koń zna już tę umiejętność.	Il tuo cavallo conosce già questa abilità.
@@ -1930,9 +2028,11 @@ Udało się! Weź tę duszę.	Riuscito! Prendi quest'anima.
 Ulepsz rękawice	Migliora guanti
 Ulepsz wędkę za darmo	Migliora gratis la canna da pesca
 ulepsza je do +200: 10 Kwiatów Żywiołu,	li migliora a +200: 10 Fiori elementali,
+ulepszacze oraz wystarczajaca ilosc Yang?	i potenziatori e abbastanza Yang?
 Ulepszenie przedmiotu usuwa transmutację.	Migliorare un oggetto rimuove la trasmutazione.
 ulepszona: SIŁA, ODP, WIT lub INT.	migliorata: FOR, RES, VIT o INT.
 Ulepszysz je w oknie rozwoju konia (1000 Gaya i 20 000 000 Yang za poziom). Zapomnienie jest darmowe.	Le migliori nella finestra crescita del cavallo (1000 Gaya e 20 000 000 Yang per livello). Dimenticare è gratis.
+ulepszysz u Kowala, tym więcej kieszeni.	potenzi dal Fabbro, più tasche avrai.
 Umiejętności konia	Abilità del cavallo
 Umiejętności konne zna dopiero koń od 21 poziomu.	Solo un cavallo dal livello 21 può conoscere abilità equestri.
 umiejętności przeciwnika. Możesz znać tylko jedną ripostę -	abilità dell'avversario. Puoi conoscere un solo contrattacco -
@@ -2031,6 +2131,7 @@ Wejść do Krypty Balathora?	Entrare nella Cripta di Balathor?
 wejść do środka?	entrare?
 Wejść można tylko w grupie: statua przenosi[ENTER]wszystkich jej członków, którzy są na tym poziomie.	Si può entrare solo in gruppo: la statua trasporta[ENTER]tutti i membri che si trovano su questo piano.
 wezwany! Chętnie zaoferuję ci swoje usługi.	evocato! Ti offro volentieri i miei servigi.
+when you have reached level 15.	quando avrai raggiunto il livello 15.
 Wiatru	Vento
 Wiatru - wiatr, Ziemne Pnącze - ziemia,	boreale - vento, Viticcio di terra - terra,
 Wiatru. Mogę otworzyć wam drogę - słabszą albo	del Nord. Posso aprirvi la strada - più debole o
@@ -2060,6 +2161,7 @@ Wieża Sung Mahi: ta pieczęć jeszcze się nie poddaje - najpierw inna.	Torre d
 Wieża Sung Mahi: ta wspinaczka już się skończyła.	Torre di Sung Mahi: questa scalata è già finita.
 Wieża Sung Mahi: wierzchowce nie wchodzą do wieży.	Torre di Sung Mahi: le cavalcature non entrano nella torre.
 WIT	VIT
+Witaj! Potrafie przekuc na wyzsze poziomy bron	Salve! So potenziare le armi a livelli più alti
 Witaj, wedrowcze! Z dobrych butow potrafie uszyc	Salve, viandante! Da buoni stivali so cucire
 Witaj, wojowniku! Z dobrze ulepszonej broni	Salve, guerriero! Da un'arma ben migliorata
 Witaj. Jak widzę z pierwszym poziomem nie było[ENTER]problemów.	Salve. Vedo che il primo livello non ti ha dato[ENTER]problemi.
@@ -2068,6 +2170,7 @@ Witam! Czy chcesz dowiedzieć się czegoś więcej o[ENTER]pryzmacie ożywienia?
 Witam! Dobrze, że jesteś.	Salve! Meno male che sei qui.
 Witam! Mam dla ciebie prezent, ale najpierw muszę[ENTER]poprosić cię o przysługę. W Świątyni Zodiaku[ENTER]gwałtownie wzrosła moc mrocznej energii. Na[ENTER]szczęście można ją absorbować za pomocą[ENTER]Animosfer. Udaj się do świątyni i użyj 24[ENTER]Animosfer, by ponownie obniżyć poziom energii.[ENTER]Uwaga: nie możesz ukończyć misji, jeśli masz[ENTER]aktywowany znak strażnika.	Salve! Ho un regalo per te, ma prima devo[ENTER]chiederti un favore. Nel Tempio dello Zodiaco[ENTER]il potere dell'energia oscura è aumentato. Per[ENTER]fortuna si può assorbire con le[ENTER]Animasfere. Va' al tempio e usa 24[ENTER]Animasfere per abbassare di nuovo l'energia.[ENTER]Attenzione: non puoi completare la missione se hai[ENTER]attivo il marchio del guardiano.
 wizerunku broni, zbroja i kostium - wygląd zbroi albo	aspetto arma, armatura e costume - aspetto armatura o
+Wlacza je wlasciciel serwera w launcherze	Il proprietario del server li attiva nel launcher
 Wojownicy En-Tai	Guerrieri En-Tai
 Wojownicy En-Tai (PB)	Guerrieri En-Tai (RSV)
 Wojownicy En-Tai (PB) wciąż krążą po lesie. Pokonaj	I Guerrieri En-Tai (RSV) vagano ancora nella foresta. Sconfiggi
@@ -2104,6 +2207,7 @@ Wróć jutro, gdy ponownie zbierzesz 24 Animosfery.	Torna domani quando avrai di
 Wróć na 1. poziom Świątyni	Torna al 1° piano del Tempio
 Wróć na Przełęcz Yilad	Torna al Passo di Yilad
 Wróć na Przylądek Smoczego Ognia	Torna al Promontorio del Fuoco di Drago
+Wróć za %d godz. %d min. 	Torna tra %d h %d min. 
 Wróć, gdy będziesz miał co najmniej 24 Animosfery.	Torna quando avrai almeno 24 Animasfere.
 Wróć, gdy osiągniesz 75 poziom.	Torna quando raggiungerai il livello 75.
 Wróć, gdy osiągniesz najwyższy poziom.	Torna quando raggiungerai il livello massimo.
@@ -2151,6 +2255,7 @@ wyjdź z lochu.	esci dal dungeon.
 Wyjdź z wieży	Esci dalla torre
 wyjścia nie ma.	non c'è via d'uscita.
 Wykuję dla ciebie broń Smoka Mroku (od 96 poziomu):	Ti forgerò un'arma del Drago Oscuro (dal livello 96):
+wykuję dla ciebie pas. Każdy pas ma	forgerò una cintura per te. Ogni cintura ha
 Wykuję dla ciebie zbroję albo hełm smoka (od 96	Ti forgerò un'armatura o un elmo del drago (dal livello 96
 Wylogowanie albo zmiana mapy w trakcie gry	Disconnettersi o cambiare mappa durante il gioco
 Wymagany 1. Poziom Czempiona i Tajemniczy Bilet.	Richiede il Livello Campione 1 e un Biglietto Mysterium.
@@ -2158,6 +2263,8 @@ Wymagany jest co najmniej 5. poziom postaci.	Devi essere almeno di livello 5.
 Wymagany Poziom Czempiona: 1	Livello Campione richiesto: 1
 Wymagany poziom postaci: 75	Livello del personaggio richiesto: 75
 Wymiana ksiąg umiejętności	Scambio di libri delle abilità
+Wymiana od %d poziomu. 	Scambio dal livello %d. 
+Wymiana Śnieżnych Różdżek 	Scambio Bacchette Fiocco di neve 
 Wymień insygnia na skarby Aureolin, Aventurin[ENTER]oraz Gwiezdny Skarb pod 'Zrealizuj szkatułkę'.[ENTER]Przeciągnij insygnia bezpośrednio na mnie, to[ENTER]wymienię każde 10 insygniów jednego rodzaju na[ENTER]czerwone pudło Zodiaku lub kwiat żywiołu (insygnia[ENTER]Zodiaku także na niebieskie pudło Zodiaku). Za[ENTER]pomocą kwiatów żywiołu możesz ulepszać talizmany[ENTER]żywiołowe! Za 10 insygniów dam ci jeden kwiat.	Scambia le insegne con i tesori Aureolin, Aventurina[ENTER]e il Tesoro stellare sotto 'Riscatta lo scrigno'.[ENTER]Trascina le insegne direttamente su di me e[ENTER]scambierò ogni 10 insegne dello stesso tipo con[ENTER]una scatola rossa dello Zodiaco o un Fiore elementale[ENTER](le insegne dello Zodiaco anche con una scatola blu). Con[ENTER]i Fiori elementali puoi migliorare i talismani[ENTER]elementali! Per 10 insegne ti darò un fiore.
 Wynagrodzę cię za pomoc.	Ti ricompenserò per il tuo aiuto.
 Wynik badań 	Risultato della ricerca 
@@ -2176,10 +2283,12 @@ Wyspowiatr	Isolavento
 Wystapil blad (fishing_drop_success).	Si è verificato un errore (fishing_drop_success).
 Wystapil blad (kod bledu: fish_no_pool_found)	Si è verificato un errore (codice errore: fish_no_pool_found)
 Wystapil blad (kod: fishing_predict).	Si è verificato un errore (codice: fishing_predict).
+Wytwarzanie	Creazione
 Wytwarzanie broni	Creazione di armi
 Wytwarzanie Butow	Creazione di stivali
 Wytwarzanie Ekwipunku	Creazione di equipaggiamento
 Wytwarzanie mikstur	Creazione di pozioni
+Wytwarzanie pasów	Creazione cinture
 Wytwarzanie wężowego ekwipunku	Creazione di equipaggiamento Serpens
 Wytwarzanie zbroi i hełmów	Creazione di armature ed elmi
 Wytworna - 10x Wspaniały Kamień Chaosu i 8 000 000 Yang,	Sontuosa - 10x Pietra del caos sontuosa e 8 000 000 Yang,
@@ -2197,6 +2306,7 @@ Wzgórze Wukonga: Ta wyprawa już się zakończyła. Porozmawiaj ze strażnikiem
 Wzgórze Wukonga: Ten loch został już ukończony.	Collina di Wukong: Questo dungeon è già stato completato.
 Wzgórze Wukonga: Witajcie. Za 5 sekund małpy ruszą do ataku.	Collina di Wukong: Benvenuti. Tra 5 secondi le scimmie attaccheranno.
 Wzgórze Wukonga: Zaginiony Obrońca Chmur wraca na swoje miejsce.	Collina di Wukong: Il Difensore delle Nuvole scomparso torna al suo posto.
+Wziąć udział mogą postaci od %d poziomu.	Possono partecipare i personaggi dal livello %d.
 Wzmocnij goblina	Potenzia il goblin
 wzrosna o 20% (do 225 000).	aumentano del 20% (fino a 225 000).
 wzrosnie o 50.	aumenta di 50.
@@ -2221,6 +2331,10 @@ Władcę En-Tai jeszcze raz.	il Sovrano En-Tai ancora una volta.
 Właściwy klucz! Za chwilę zostaniecie przeniesieni na 3. piętro.	La chiave giusta! A breve sarete trasferiti al 3° piano.
 Wśród potworów czeka Ignitor. Pokonaj go.	Tra i mostri ti attende Ignator. Sconfiggilo.
 Wśród ziół znaleziono Złote Zioło!	Tra le erbe è stata trovata un'Erba d'oro!
+You are living in High Risk.	Sei in Rischio Alto.
+You are living in No Risk.	Sei in Nessun Rischio.
+your mind.	idea.
+your own empire included, and they pay no price for it.	compreso il tuo regno, e non ne pagano alcun prezzo.
 z 10 Książęcych - Majestatyczny (5 000 000 Yang).	da 10 Regali - Maestoso (5 000 000 Yang).
 Z 2. poziomu nie ma już powrotu na 1. poziom.	Dal livello 2 non si torna più al livello 1.
 Z 20 Liści Życia przygotuję ci Lekarstwo Iluzji -	Con 20 Foglie della vita ti preparerò la Medicina delle illusioni -
@@ -2232,8 +2346,10 @@ z Beran-Setaou i Generała Huashin.	da Beran-Setaou e dal Generale Huashin.
 Z czterech Talizmanów Woli (SIŁA, WIT, ODP, INT)	Da quattro Talismani della Volontà (FOR, VIT, RES, INT)
 Z części do wykonania wykuję wężową broń albo zbroję (+0).	Con le parti di creazione forgerò un'arma o un'armatura Serpens (+0).
 z kości tygrysa i smoka, Miksturę Mądrości	da ossa di tigre e di drago, una Pozione della saggezza
+Z kruszców, pereł i Odłamków Energii	Da minerali, perle e Schegge di Energia
 Z kwiatow i ziol zrobie ci soki.	Con fiori ed erbe ti preparerò dei succhi.
 z potworów w Dongan.	dai mostri della Piana Dongan.
+z rozebranych przedmiotów, a Kamienie	dagli oggetti smontati, mentre le Pietre
 Z tego miejsca nie mozna sie teleportowac.	Non puoi teletrasportarti da questo luogo.
 Z tego miejsca nie można się teleportować.	Non puoi teletrasportarti da questo luogo.
 Z tego odłamka mogę uszlachetnić Relikt Duszy	Con questo frammento posso nobilitare la Reliquia dell'Anima
@@ -2249,6 +2365,7 @@ Za 1 sekundę zostaniesz teleportowany do Świątyni Hwang.	Tra 1 secondo sarai 
 Za 1 sekundę zostaniesz teleportowany do Świątyni Ochao.	Tra 1 secondo sarai teletrasportato al Tempio Ochao.
 Za 1 sekundę zostaniesz teleportowany na Górę Sohan.	Tra 1 secondo sarai teletrasportato sul Monte Sohan.
 Za 1 sekundę zostaniesz teleportowany na Ognistą Ziemię.	Tra 1 secondo sarai teletrasportato nella Terra del Fuoco.
+Za 15 różdżek dam ci Śnieżnego Bambi albo	Per 15 bacchette ti do un Bambi Fiocco di neve o
 Za 3 minuty wszyscy wrócą do Zaklętego Lasu.	Tra 3 minuti tutti torneranno nella Foresta Incantata.
 Za chwile odesle cie z wyspy. Do zobaczenia!	Tra poco ti rimanderò via dall'isola. A presto!
 Za chwilę zaczyna się walka	Tra poco inizia la battaglia
@@ -2279,6 +2396,8 @@ Za tą bramą śpi Królowa Smoków Meley. Cztery	Dietro questa porta dorme Mele
 Za Świątynią Ochao rośnie Starożytna Dżungla.	Oltre il Tempio Ochao cresce la Giungla Antica.
 Zabierz mnie	Portami
 Zabierz to w nagrodę za swoje czyny. Mam[ENTER]nadzieję, że to ci się naprawdę przyda.	Prendi questo come ricompensa per le tue gesta.[ENTER]Spero che ti sia davvero utile.
+Zabij 20 potworów w otwartej komnacie.	Uccidi 20 mostri nella camera aperta.
+Zabij 20 potworów.	Uccidi 20 mostri.
 Zabij władcę En-Tai	Uccidi il Sovrano En-Tai
 zachowują się co najmniej dziwnie.	si comportano in modo a dir poco strano.
 Zaczarowanie i Wzmocnienie Przedmiotu, Buty Wiatru,	Incanta e Rinforza Oggetto, Scarpe del Vento,
@@ -2350,6 +2469,7 @@ Zamień Kartę Maski Dyni 	Scambia la Carta Maschera zucca
 Zamknij handel, sklep i magazyn, odczekaj chwilę i spróbuj ponownie.	Chiudi scambio, negozio e magazzino, aspetta un attimo e riprova.
 Zamknij handel, sklep i magazyn; odczekaj chwile.	Chiudi scambio, negozio e magazzino; aspetta un attimo.
 Zamknij handel, sklep, magazyn i okna ulepszania, a potem wybierz jeszcze raz.	Chiudi scambio, negozio, magazzino e finestre di miglioramento, poi scegli di nuovo.
+Zamknij inne okna (handel, sklep, magazyn). 	Chiudi altre finestre (scambio, negozio, magazzino). 
 Zamęt! Przez chwilę nie panujesz nad postacią.	Confusione! Per un attimo non controlli il tuo personaggio.
 zanieczyszczonych. Przynieś mi tylko całkowicie	contaminati. Portami solo quelli completamente
 zaniesiesz ją moim braciom.	la porterai ai miei fratelli.
@@ -2364,6 +2484,7 @@ Zanieś Strażnikowi Lasu tego Ducha Ziemi. Do lasu	Porta questo Spirito della t
 Zanieś Szlachetne Drewno Badaczowi Lasu.	Porta il Legno pregiato al Perlustratore d. foresta.
 zanim któryś z nich powstanie na nowo.	prima che uno di loro risorga.
 Zanim ruszymy, mozesz mnie poblogoslawic.	Prima di partire, puoi benedirmi.
+Zapisane pozycje działają tylko z czystym Zwojem Powrotu (ItemShop) w ekwipunku.	Le posizioni salvate funzionano solo con un Papiro del Luogo vergine (ItemShop) nell'inventario.
 Zapisane pozycje działają tylko z czystym Zwojem Powrotu w ekwipunku.	Le posizioni salvate funzionano solo con un Papiro del Luogo pulito nell'inventario.
 Zapisane pozycje są teraz wyłączone.	Le posizioni salvate ora sono disattivate.
 Zapisano pozycję %d: %s.	Posizione %d salvata: %s.
@@ -2391,6 +2512,7 @@ Zbroja 105 > Cyjanit: to samo co bron 87	Armatura 105 > Cianite: come l'arma 87
 Zbroja nie lezy juz tam, gdzie byla.	L'armatura non è più dove si trovava.
 Zbroje 66. poziomu ulepszone na +9 przekuje	Le armature di livello 66 migliorate a +9 le riforgerò
 Zdejmij pieczęcie Kamieniem Pieczęci we właściwej kolejności	Rimuovi i sigilli con la Pietra del Sigillo nell'ordine giusto
+Zdobyłeś Kamień Duchowy Lasu. 	Hai ottenuto la Pietra Spirituale Spettro di Bosco. 
 Zdobądź 5 Ros En-Tai od Niszczycieli En-Tai.	Ottieni 5 Rugiade En-Tai dagli Annientatori En-Tai.
 Zdobądź Kamień Dusz Beran-Setaou: wypada	Ottieni la Pietra Spirituale di Beran-Setaou: cade
 Zdobądź Klucz Mrozu z potworów i użyj go.	Ottieni la Chiave del gelo dai mostri e usala.
@@ -2427,11 +2549,13 @@ Znajdź i pokonaj Szela (SZC), władcę lodu i zimna - trzy z czterech to sobowt
 Znajdź odpowiedni Zagadkowy Klucz	Trova la Chiave enigmatica giusta
 Znajdź prawdziwą.	Trova quella vera.
 Znak żywiołu widać przy pasku życia celu.	Il simbolo dell'elemento appare accanto alla barra vita del bersaglio.
+Znalazłeś Konar Zelkova. 	Hai trovato un Ramo di Zelkova. 
 Znalazłeś Lekarstwo. Wróć do: Alchemik.	Hai trovato la Medicina. Torna da: Alchimista.
 Znalazłeś Lekarstwo. Wróć do: Chaegirab.	Hai trovato la Medicina. Torna da: Chaegirab.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Bronią.	Hai trovato la Medicina. Torna da: Mercante d'Armi.
 Znalazłeś Lekarstwo. Wróć do: Handlarz Zbrojami.	Hai trovato la Medicina. Torna da: Mercante d'Armature.
 Znalazłeś Lekarstwo. Wróć do: Uriel.	Hai trovato la Medicina. Torna da: Uriel.
+Znalazłeś Notatkę Przywódcy. 	Hai trovato le Notizie dei Capi. 
 Znasz już dopalacz: %s (%s).	Conosci già il boost: %s (%s).
 Znasz już ripostę: %s (%s).	Conosci già il contrattacco: %s (%s).
 Znasz już tę umiejętność - wystarczy ją rozwijać.	Conosci già questa abilità - basta svilupparla.
@@ -2478,6 +2602,7 @@ Zrodlo (zostanie zniszczone):	Sorgente (sarà distrutto):
 zrodlowy i jeden Transfer bonusow zostaly zuzyte.	sorgente e un Trasferimento bonus sono stati consumati.
 Zrób miejsce w ekwipunku i wróć.	Fai spazio nell'inventario e torna.
 Zrób miejsce w ekwipunku.	Fai spazio nell'inventario.
+Zrób miejsce w ekwipunku. 	Fai spazio nell'inventario. 
 Zsiądź z wierzchowca, by wejść.	Scendi dalla cavalcatura per entrare.
 Zuzyjesz 1x Transfer bonusow.	Consumerai 1x Trasferimento bonus.
 Zużyto %d punktów rangi.	Usati %d punti grado.
@@ -2512,6 +2637,10 @@ Złóż Kryształ Energii	Assembla Cristallo di energia
 Łów dalej - gdy zbierzesz wszystkie punkty, ulepszę ją za darmo.	Continua a pescare - quando avrai raccolto tutti i punti, la migliorerò gratis.
 Łączna liczba punktów	Punti totali
 Łączny wynik	Punteggio totale
+śnieżki i gałązki bałwana. Za 12 śnieżek i 12	danno Palle di neve e Rami Pupazzo di neve. Per 12
+Śnieżki: %d, gałązki bałwana: %d.	Palle di neve: %d, Rami Pupazzo di neve: %d.
+Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Bambi Fiocco di neve: %d / 3, Cometa: %d / 3.
+Śnieżną Kometę (każde 3 razy w evencie). 	una Cometa Fiocco di neve (3 volte per evento). 
 Środa (Chen-Si)	Mercoledì (Chen-Si)
 Świat Iluzji otwiera się przed wojownikami od	Il Mondo delle Illusioni si apre ai guerrieri dal
 Światło Gwiazd	Luce delle stelle
@@ -2538,6 +2667,7 @@ Złóż Kryształ Energii	Assembla Cristallo di energia
 Świątynia Zodiaku	Tempio dello Zodiaco
 świętować Halloween! 	festeggiare Halloween! 
 Święty	Sacro
+Święty Mikołaj:	Babbo Natale:
 że się uda.	che riesca.
 żołnierzy, a Statua Węży prowadzi głębiej.	soldati, e la Statua Serpens conduce più in profondità.
 Żywioł mają bossowie, potwory Groty	Hanno un elemento i boss e i mostri della Grotta
@@ -2545,72 +2675,3 @@ Złóż Kryształ Energii	Assembla Cristallo di energia
 żywiołu, a Talizman Ognia i Lodu także	elemento, e il Talismano fuoco e ghiaccio anche
 Żywioły i talizmany	Elementi e talismani
 Żywiołów, odłamki II na Płaskowyżu Sił Natury	Elementi, frammenti II sull'Altopiano delle Forze della Natura
-# MT2009_PLUS_LANGUAGE_QUESTINFO_V1: the collect quests' letters (titles) the stock texts lack
-Zdobyłeś Kamień Duchowy Lasu. 	Hai ottenuto la Pietra Spirituale Spettro di Bosco. 
-Znalazłeś Konar Zelkova. 	Hai trovato un Ramo di Zelkova. 
-Znalazłeś Notatkę Przywódcy. 	Hai trovato le Notizie dei Capi. 
-Poziom Twojej gildii: %d. Wymagany poziom: %d.	Livello della tua gilda: %d. Livello richiesto: %d.
-# MT2009_PLUS_SNOWFLAKE_V1 - Event Płatków Śniegu (Owsap's Snowflake Stick Event); it machine translation (quest/snowflake_stick_event.quest)
-Event Płatków Śniegu - co to jest? 	Evento Fiocchi di neve - che cos'è? 
-Święty Mikołaj:	Babbo Natale:
-Ho ho ho! W czasie Eventu Płatków Śniegu	Oh oh oh! Durante l'Evento Fiocchi di neve
-możesz ode mnie dostać Czar Płatków Śniegu.	puoi ricevere da me l'Incantesimo Fiocco di neve.
-Przynieś mi 5 Skarpetek albo 6 Grzańców.	Portami 5 Calze o 6 Vin Brulé.
-Grzańce daję ci sam raz na 24 godziny, a	Il Vin Brulé te lo do io una volta ogni 24 ore,
-Skarpetki zostawiają potwory. 	mentre le Calze le lasciano i mostri. 
-Dopóki działa czar, pokonane potwory dają 	Finché l'incantesimo è attivo, i mostri sconfitti 
-śnieżki i gałązki bałwana. Za 12 śnieżek i 12	danno Palle di neve e Rami Pupazzo di neve. Per 12
-gałązek dostaniesz Śnieżną Czarodziejską 	Palle e 12 Rami ricevi una Bacchetta magica 
-Różdżkę - najwyżej 5 w ciągu 24 godzin. 	Fiocco di neve - al massimo 5 ogni 24 ore. 
-Różdżka zamienia w bałwany do 8 potworów w	La bacchetta trasforma in pupazzi di neve fino a
-pobliżu, z twojego przedziału poziomu. Pokonany	8 mostri vicini del tuo livello. Un pupazzo
-bałwan zostawia Skrzynię Płatków Śniegu.	sconfitto lascia uno Scrigno Fiocco di neve.
-Za 15 różdżek dam ci Śnieżnego Bambi albo	Per 15 bacchette ti do un Bambi Fiocco di neve o
-Śnieżną Kometę (każde 3 razy w evencie). 	una Cometa Fiocco di neve (3 volte per evento). 
-Wziąć udział mogą postaci od %d poziomu.	Possono partecipare i personaggi dal livello %d.
-Event właśnie trwa. Wesołych Świąt! 	L'evento è in corso proprio ora. Buon Natale! 
-Event się skończył, ale wymiany są jeszcze	L'evento è finito, ma gli scambi sono ancora
-Event teraz nie trwa. 	L'evento ora non è in corso. 
-Chcę Czar Płatków Śniegu 	Voglio l'Incantesimo Fiocco di neve 
-Musisz mieć %d poziom, aby otrzymać 	Devi essere di livello %d per ricevere 
-Czar Płatków Śniegu. 	l'Incantesimo Fiocco di neve. 
-Co mi przynosisz? 	Che cosa mi hai portato? 
-5 Skarpetek 	5 Calze 
-6 Grzańców 	6 Vin Brulé 
-Nic, dziękuję 	Niente, grazie 
-Ho ho ho, uzbierałeś dość Skarpetek. Hmm,	Oh oh oh, hai raccolto abbastanza Calze. Mmm,
-niech no zobaczę. Fuj, co za zapach! Ale to	fammi dare un'occhiata. Puah, che odore! Ma
-na pewno te właściwe! Wesołych Świąt! 	sono proprio quelle giuste! Buon Natale! 
-Przynieś mi co najmniej 5 Skarpetek, a	Portami almeno 5 Calze e
-dostaniesz nagrodę. Wesołych Świąt! 	riceverai una ricompensa. Buon Natale! 
-Ten pyszny napój rozgrzeje cię aż po czubki	Questa bevanda deliziosa ti scalderà fino alla
-palców. Na zdrowie! Wesołych Świąt! 	punta dei piedi. Salute! Buon Natale! 
-Przynieś mi 6 Grzańców albo 5 Skarpetek, a	Portami 6 Vin Brulé o 5 Calze e
-dostaniesz magiczną nagrodę. 	riceverai una ricompensa magica. 
-Poproszę Grzaniec 	Un Vin Brulé, per favore 
-Grzaniec dostaną postaci od %d poziomu.	Il Vin Brulé spetta ai personaggi dal livello %d.
-Dzisiaj już dostałeś ode mnie Grzaniec.	Oggi hai già ricevuto un Vin Brulé da me.
-Wróć za %d godz. %d min. 	Torna tra %d h %d min. 
-Zrób miejsce w ekwipunku. 	Fai spazio nell'inventario. 
-Proszę, oto 6 Grzańców. Daj mi je z powrotem,	Ecco a te 6 Vin Brulé. Ridammeli indietro
-a dostaniesz Czar Płatków Śniegu. Ho ho ho! 	e avrai l'Incantesimo Fiocco di neve. Oh oh oh! 
-Wymiana Śnieżnych Różdżek 	Scambio Bacchette Fiocco di neve 
-Śnieżki: %d, gałązki bałwana: %d.	Palle di neve: %d, Rami Pupazzo di neve: %d.
-Różdżki z wymiany w ciągu 24 godzin: %d / 5.	Bacchette scambiate nelle ultime 24 ore: %d / 5.
-Limit odnowi się za %d godz. %d min.	Il limite si azzera tra %d h %d min.
-Śnieżny Bambi: %d / 3, Śnieżna Kometa: %d / 3.	Bambi Fiocco di neve: %d / 3, Cometa: %d / 3.
-12 + 12 na Różdżkę 	12 + 12 per una Bacchetta 
-15 Różdżek na Bambi 	15 Bacchette per il Bambi 
-15 Różdżek na Kometę 	15 Bacchette per la Cometa 
-Proszę, to dla ciebie. Wesołych Świąt! 	Ecco, questo è per te. Buon Natale! 
-Event się skończył. 	L'evento è finito. 
-Masz za mało śnieżek lub gałązek bałwana. 	Ti mancano Palle di neve o Rami Pupazzo di neve. 
-Potrzebujesz 15 Śnieżnych Czarodziejskich	Ti servono 15 Bacchette magiche Fiocco
-Różdżek. 	di neve. 
-Tego nie wymienisz już w tym evencie. 	Non puoi più scambiarlo in questo evento. 
-Dzisiaj wymieniłeś już 5 różdżek. Wróć później. 	Oggi hai già scambiato 5 bacchette. Torna dopo. 
-Masz za mało miejsca w ekwipunku. 	Non hai abbastanza spazio nell'inventario. 
-Wymiana od %d poziomu. 	Scambio dal livello %d. 
-Zamknij inne okna (handel, sklep, magazyn). 	Chiudi altre finestre (scambio, negozio, magazzino). 
-Spróbuj za chwilę. 	Riprova tra un attimo. 
-otwarte. 	aperti. 

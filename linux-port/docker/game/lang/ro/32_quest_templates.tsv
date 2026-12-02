@@ -1,5 +1,4 @@
-# MT2009_PLUS_LANGUAGE_V1 - the lines our quests glue together, as formats (tools/i18n/data/quest_templates_pl.tsv)
-# Polish<TAB>ro (by hand; UTF-8). tools/i18n/extract_server_texts.py --check ro lists what is missing.
+# MT2009_PLUS_LANGUAGE_V1 - Polish<TAB>ro (by hand; UTF-8; tools/i18n/handoff/import_staging.py)
   %sx Materiały Rzemieślnicze 	  %sx Materiale de Meşteşug 
   %sx Medal Konny	  %sx Medalie de cal
 %s (Czyściec Ognia)	%s (Purgatoriul de Foc)
@@ -23,6 +22,7 @@
 %s szykuje potężny atak w linii - uciekaj w bok!	%s pregăteşte un atac puternic în linie - fugi într-o parte!
 %s tys. Yang	%s mii Yang
 %s w oknie = hełm Dragona, bez nich - hełm Smoków.	%s în fereastră = Coif Dragoneer, fără ele - Coif Dragon.
+%s wyszkolił(a) Czarnego Rumaka!	%s a dresat un Armăsar Negru!
 %s znalazł odpowiedni klucz!	%s a găsit cheia potrivită!
 %s, %s albo %s)	%s, %s sau %s)
 %s. piętro zdobyte w %s! Schody prowadzą na następne piętro.	Etajul %s cucerit în %s! Scările duc la etajul următor.
@@ -57,6 +57,7 @@ Biblioteka Wiedzy: Pozostało %s min.	Biblioteca Cunoaşterii: Au rămas %s min.
 Biblioteka Wiedzy: tym razem bez skrzyni (podział łupu: %s na %s).	Biblioteca Cunoaşterii: de data asta fără cufăr (împărţirea prăzii: %s la %s).
 Biblioteka Wiedzy: Zaginione cele etapu pojawiają się ponownie (%s).	Biblioteca Cunoaşterii: Ţintele dispărute ale etapei apar din nou (%s).
 Bilet do Atlantydy zużyty. Dzisiejsza wyprawa %s/%s.	Biletul spre Atlantida a fost folosit. Expediţia de azi %s/%s.
+Bonus konia: +%s%% Silny p. Potworom, +%s%% p. Bossom, +%s%% p. Metinom.	Bonus cal: +%s%% Puternic vs. Monştri, +%s%% vs. Boss, +%s%% vs. Metin.
 Bron 65 > 80: 2x %s,	Armă 65 > 80: 2x %s,
 Bron 80 > 87: 3x %s,	Armă 80 > 87: 3x %s,
 Bron 87 > Cyjanit: 3x %s,	Armă 87 > Cianit: 3x %s,
@@ -86,6 +87,8 @@ Hełm Dragona (obrona): 5x %s, 5x %s,	Coif Dragoneer (apărare): 5x %s, 5x %s,
 Hełm Smoków (atak): 5x %s, 5x %s,	Coif Dragon (atac): 5x %s, 5x %s,
 i %s Yang oszlifuję %s drogocenne Gaya.	şi %s Yang îţi şlefuiesc %s preţioasă Gaya.
 Jesteś za słaby. Wróć, gdy osiągniesz poziom %s.	Eşti prea slab. Revino când ajungi la nivelul %s.
+Juki: potrzeba %sx Medal Konny i %sx Materiały Rzemieślnicze.	Juki: ai nevoie de %sx Medalie de cal şi %sx Materiale de Meşteşug.
+Juki: potrzebny %s poziom konia.	Juki: este necesar nivelul %s al calului.
 Kamienie smoka: %s / %s	Pietre de dragon: %s / %s
 Kamień Duszy %s	Piatra Spiritului %s
 Katakumby Diabła: Wyjdziesz z lochu za %s sekund.	Catacomba Diavolului: Vei ieşi din temniţă peste %s secunde.
@@ -125,6 +128,7 @@ Nagroda: %s PD.	Recompensă: %s EXP.
 Najpierw ukończ %s. piętro w tym sezonie.	Mai întâi termină etajul %s în acest sezon.
 Najwyżej %s wejść dziennie (dziś: %s/%s).	Cel mult %s intrări pe zi (azi: %s/%s).
 Najwyżej %s wypraw dziennie (dziś: %s/%s).	Cel mult %s expediţii pe zi (azi: %s/%s).
+Nemere: otrzymujesz Skrzynie Nemere: %s.	Nemere: primeşti Cufere Nemere: %s.
 Nemere: Pieczęć złamana. Pozostało: %s	Nemere: Sigiliu spart. Au rămas: %s
 Nemere: Pozostało %s min.	Nemere: Au rămas %s min.
 Nemere: Szel pokonany (%s/4).	Nemere: Szel învins (%s/4).
@@ -165,6 +169,8 @@ Pokonajcie 40 stworzeń dżungli, a potem użyjcie Pieczęci Dżungli (%s/%s).	�
 Pokonajcie 60 małp, a potem użyjcie Pieczęci Wzgórza (%s/%s).	Învingeţi 60 de maimuţe, apoi folosiţi Sigiliul Dealului (%s/%s).
 Pokonane potwory: %s/100	Monştri învinşi: %s/100
 Pokonane: %s / %s	Învinse: %s / %s
+Pokonane: %s / 20	Învinşi: %s / 20
+Pokonani Łucznicy Setaou: %s/50	Arcaşi Setaou învinşi: %s/50
 Pokonani: %s / 50	Învinşi: %s / 50
 Port Nowego Kontynentu jest dostępny od poziomu %s. Łódź zabiera cię z powrotem na Przylądek.	Portul Noului Continent e accesibil de la nivelul %s. Barca te duce înapoi pe Promontoriu.
 Portowy Sklep Gaya - kupiono: %s.	Piaţa Gaya din Port - cumpărat: %s.
@@ -183,6 +189,7 @@ Pozostały czas: %s min.	Timp rămas: %s min.
 Przy Strazniku zostaja: %s	La Gardian rămân: %s
 Pył Wężowy: +1 minuta. Zostało %s min.	Praf de Şarpe: +1 minut. Au rămas %s min.
 Płaskowyż Iluzji przyjmuje wojowników od poziomu %s.	Platoul Iluziei primeşte războinici de la nivelul %s.
+Razador: otrzymujesz Skrzynie Razadora: %s.	Razador: primeşti Cufere Razador: %s.
 Razador: Pozostało %s min.	Razador: Au rămas %s min.
 Razador: Stela zgaszona. Pozostało: %s	Razador: Stelă stinsă. Au rămas: %s
 Razador: Zaginione cele etapu pojawiają się ponownie (%s).	Razador: Ţintele dispărute ale etapei apar din nou (%s).
@@ -326,6 +333,7 @@ Zniszczcie Głębinową Muszlę i oddajcie Klucz Atlantydy właściwej Kolumnie 
 Zniszczone Metiny: %s / %s.	Metine distruse: %s / %s.
 Zniszczone: %s / 5	Distruse: %s / 5
 Złota Księga Konia: %s/100	Cartea Cal de Aur: %s/100
+Łucznicy Setaou: %s/50	Arcaşi Setaou: %s/50
 Śmiertelny Chłód Alastora skuwa ziemię (%s/12) - omijajcie białe kręgi!	Frigul Mortal al lui Alastor îngheaţă pământul (%s/12) - evitaţi cercurile albe!
 Świetnie! Oto twoja pasza: %s sztuk.	Excelent! Iată furajul tău: %s bucăţi.
 Świątynia Węży: walka się zaczęła! Czas: %s min. Zapamiętajcie żywioły pierwszych czterech grup.	Templul Şarpelui: lupta a început! Timp: %s min. Ţineţi minte elementele primelor patru grupuri.
