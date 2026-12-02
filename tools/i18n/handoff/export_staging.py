@@ -8,7 +8,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LANG = os.path.abspath(os.path.join(HERE, "..", "..", "..", "linux-port", "docker", "game", "lang"))
 OUT = "/opt/metin2/cache/i18n-staging-2x/quest"  # the 2.x line (claude/n-i18n)
 FILES = {"Q": "30_quest_custom.tsv", "T": "32_quest_templates.tsv", "F": "35_quest_fragments.tsv",
-         "S": "40_server_custom.tsv", "L": "22_server_locale_more.tsv"}
+         "S": "40_server_custom.tsv", "L": "22_server_locale_more.tsv",
+         # the 2.x line: stock quest texts the language's 10_quest_stock.tsv (generated) lacks - by hand, read after it
+         "G": "12_quest_stock_more.tsv"}
 CHUNK = 300
 
 
