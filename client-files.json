@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2.0.71",
+  "version": "2.0.72",
   "files": [
     {
       "path": "Dolacz.bat",
@@ -14,8 +14,8 @@
     },
     {
       "path": "metin2client.exe",
-      "size": 13697536,
-      "sha256": "82E3952728D68AA1E4171CFEC433A69786770B33B0077D2C387DF0B9CD945C47"
+      "size": 13702656,
+      "sha256": "79C4685645715F9FB1D02352AE0C33C5DD2BD67CCDB7F161C2588D60E9E0500A"
     },
     {
       "path": "MT2009-Patcher.exe",
@@ -239,13 +239,18 @@
     },
     {
       "path": "pack/Index",
-      "size": 1212,
-      "sha256": "8664E9867BBD070CA880713934F8AAF659023E3BD21A189C5F3AC14AD4A0A1B4"
+      "size": 1222,
+      "sha256": "B995912F52E2C470D01C11041604F8316AD4C713DA3274B95D8A03D30CCEF88D"
+    },
+    {
+      "path": "pack/lang.index",
+      "size": 7540,
+      "sha256": "A8EB79AEBF0738B0497697662E05AFCC13D2483E43D7079104B51F07D2A05C04"
     },
     {
       "path": "pack/locale.index",
-      "size": 23500,
-      "sha256": "8F3A2554C3B62898C3FFFFF710FBCBBAD80AF9EE63D9FC4592A96FEDE915E730"
+      "size": 23284,
+      "sha256": "D26E52CAF6E40B93490CCA1848DEB035F18426EC10877C44CDEF96D36F5A2C1C"
     },
     {
       "path": "pack/maps.index",
@@ -274,8 +279,8 @@
     },
     {
       "path": "pack/root.index",
-      "size": 33388,
-      "sha256": "389D86D4D424298F819021113A378DBF9714C3D7DA83D1D4BD1794F19B2C0E14"
+      "size": 33452,
+      "sha256": "8D8E183940ECA764C5350DC92B05ADB72108B8059636025A5FF2AE9F61AB9EB4"
     },
     {
       "path": "pack/wiki_nowe.index",

@@ -17,6 +17,37 @@ every version here.
 
 ---
 
+## 2.44.0 — 2026-12-02 — Gra w 13 językach
+
+Wymaga nowego klienta **2.0.72** (sekcja „Klient 2.0.72” niżej) – MT2009-Patcher pobierze go sam. Ze starym klientem 2.0.71 serwer działa jak dotąd, po polsku.
+
+### 13 języków w całej grze
+Polski oraz **angielski, niemiecki, turecki, rumuński, hiszpański, włoski, francuski, portugalski, czeski, węgierski, grecki i arabski** – w kliencie, w tekstach serwera, w misjach, w rozmowach z botami, w panelach i w ItemShopie. Każdy gracz gra w swoim języku: wybiera go w kliencie, a serwer zapamiętuje go przy postaci.
+
+- **Wybór języka** – w kliencie przycisk **„Language”** na ekranie logowania, w Ustawieniach (Język) i w Opcjach gry (Esc). Nowy język działa po ponownym uruchomieniu klienta (okno zaproponuje restart). Po wejściu do gry klient sam przekazuje serwerowi wybrany język.
+- **Komenda `/lang`** – `/lang en`, `/lang de`, `/lang tr` … zmienia język tekstów serwera dla Twojej postaci; samo `/lang` pokazuje bieżący język i listę dostępnych, `/lang default` wraca do języka serwera.
+- **Domyślny język serwera** – nowe ustawienie `M2_DEFAULT_LANGUAGE` (launcher pyta o nie przy instalacji i zmianie ustawień, instalator VPS: `--language` / `--jezyk`, panel zaawansowany: Ustawienia serwera (.env)). W nim grają gracze, którzy sami nie wybrali języka, i w nim boty piszą na krzyku i w handlu. Domyślnie polski – nic się nie zmienia, dopóki go nie przestawisz. Wybór gracza zawsze ma pierwszeństwo.
+- **Teksty serwera i misje** – okna misji (tytuły, zegary, liczniki), rozmowy z NPC, listy, ogłoszenia i komunikaty na czacie przychodzą w języku czytającego; ogłoszenie dla wszystkich każdy widzi w swoim języku. Nazwy NPC i szyldy straganów botów też są tłumaczone.
+- **Boty** – szepty bota przychodzą w języku gracza, a bot rozumie, co do niego piszesz po angielsku, niemiecku czy turecku (handel, drużyna, wezwania do lochów). Na krzyku i w handlu boty mówią w języku serwera, a część z nich w językach graczy, którzy są w grze.
+- **Panele i ItemShop** – panel zaawansowany, panel klasyczny i ItemShop mają przełącznik języka; ItemShop otwarty z gry sam wybiera język Twojej postaci, a nazwy przedmiotów w katalogu są w języku gracza.
+- **Nazwa świata w misjach** – quiz OX, pierwszy list, rozmowa strażnika i ogłoszenie serwera testowego mówią teraz „MT2009 PLUS”.
+
+### Poprawki
+- Poprawiony opis Pozwoleń na Wzmocnienie / Zaczarowanie Przedmiotu (30368–30370) – teraz ten sam we wszystkich językach.
+- Linie botów zbierających ekipę do lochów i nazwy przedmiotów ze skrótami w ogłoszeniach ulepszeń są tłumaczone jak reszta czatu botów.
+- Nowa kolumna `player.language` dokłada się sama przy pierwszym starcie (baza zostaje).
+
+---
+
+## Klient 2.0.72 — 2026-12-02 — 13 języków
+
+- **13 języków klienta** (polski, angielski, niemiecki, turecki, rumuński, hiszpański, włoski, francuski, portugalski, czeski, węgierski, grecki, arabski): okna, przedmioty, potwory, opisy, umiejętności i misje. Nowa paczka `lang`.
+- **Wybór języka** – przycisk „Language” na ekranie logowania, Ustawienia → Język i Opcje gry; nowe exe przełącza stronę kodową razem z językiem (grecki, turecki, arabski, języki zachodnie), a zmiana działa po restarcie klienta.
+- Nowe exe: poprawka rzadkiego zamknięcia klienta przy opisie umiejętności spoza listy.
+- Zmieniły się dane przedmiotów – po aktualizacji pobierz ponownie zip z edytora bazy danych (gra przypomni o tym po zalogowaniu; MT2009-Patcher pobierze go sam).
+
+---
+
 ## 2.43.0 — 2026-11-14 — Odblokowana automatyczna aktualizacja do Yohary, nowy wygląd launchera
 
 Nie wymaga nowego klienta 2.x – wystarczy klient **2.0.71**. Ta aktualizacja zmienia launcher; serwer, boty i baza 2.x zostają bez zmian. Najważniejsze: od tej wersji każdy serwer 2.x może sam, jednym przyciskiem, przejść na **Yoharę (linia 3.x)**. Poniżej najpierw to, co zmienia sama 2.43.0, a dalej pełny opis wszystkiego, co wnosi Yohara.

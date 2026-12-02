@@ -1,0 +1,36 @@
+{
+ "client": "2.0.72",
+ "files": {
+  "gamedata/item_extra_apply.txt": {
+   "ctype": 2,
+   "sha256": "CBD5339A0C21EC97396792B0993C0A50640532D075B8F77A9105F1C7C96039C8",
+   "size": 185
+  },
+  "gamedata/item_proto": {
+   "ctype": 0,
+   "sha256": "79FB075B1289B07CF9165B4A2C22C758F8CF8FE4705E6F1347EDFCD08AB3BB90",
+   "size": 278708
+  },
+  "gamedata/skilltable.txt": {
+   "ctype": 2,
+   "sha256": "8F3A154EADE98805EEC26196E8B6262E6ADDB1921AECB3328AD29B3552E592E1",
+   "size": 12944
+  },
+  "locale/pl/itemdesc.txt": {
+   "ctype": 2,
+   "sha256": "5A8A2818B615E99554619DADDD0658D370736EA632DF03B53E31ABE19D602F44",
+   "size": 476692
+  },
+  "locale/pl/skilldesc.txt": {
+   "ctype": 2,
+   "sha256": "F94551D95001C3DB541930EA1E7AC611EB22E926B1AFCDCD32BE24FCEC1CF3EE",
+   "size": 22403
+  }
+ },
+ "pack": {
+  "dataSha256": "82606A862FF9B22804596E3C83EEE688C2BC7A2C1D24ABAD5254D0C8D00467CB",
+  "dataSize": 408832,
+  "indexSha256": "04B08F73A1E992ECE078FC41C8003998E6C6F76B70554459F3D204272E840DFE",
+  "indexSize": 292
+ }
+}
