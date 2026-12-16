@@ -99,3 +99,65 @@ m2_difficulty.exchange_chance = function(kind, package_chance)
 	end
 	return package_chance
 end
+
+-- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1: the seconds between a dungeon's last boss
+-- and everybody being sent out (d.exit_all), one world setting for every
+-- dungeon quest that counts down after its boss (the player report of
+-- 16 December: ten seconds did not leave the time to pick up the drop).
+-- The event flag m2_dungeon_exit_delay (the classic panel's "Lochy: czas do
+-- wyjscia" page sets it live; no row or 0 = the default) is clamped to
+-- 5-600. The default is 60 s, or the dungeon's own longer wait (Erebu 180 s).
+-- A run with no person inside - the bots' own runs (dungeon flag
+-- mt2009_dgrun), the Arezzo test cohort (mt2009_dgbot), a bots' party with no
+-- person of it in the instance (the tower, the catacombs) - keeps bot_sec,
+-- the quest's old short wait, so the bots never wait longer than before.
+-- Called where the boss falls (a kill handler: pc is the killer, d its
+-- dungeon). Plain globals, because qc only admits dotted calls it knows.
+M2_DUNGEON_EXIT_DEFAULT = 60
+
+function m2_dungeon_people_inside()
+	if d.getf("mt2009_dgrun") == 1 or d.getf("mt2009_dgbot") == 1 then
+		return false
+	end
+	if not pc.is_playerbot() then
+		return true
+	end
+	if not party.is_party() then
+		return false
+	end
+	local here = pc.get_map_index()
+	local pids = {party.get_member_pids()}
+	local found = false
+	for i, pid in next, pids, nil do
+		if not found then
+			q.begin_other_pc_block(pid)
+			if pc.get_player_id() == pid and not pc.is_playerbot() and pc.get_map_index() == here then
+				found = true
+			end
+			q.end_other_pc_block()
+		end
+	end
+	return found
+end
+
+function m2_dungeon_exit_delay(bot_sec, own_default)
+	if bot_sec == nil then
+		bot_sec = 10
+	end
+	if not m2_dungeon_people_inside() then
+		return bot_sec
+	end
+	local v = game.get_event_flag("m2_dungeon_exit_delay")
+	if v == nil or v <= 0 then
+		v = M2_DUNGEON_EXIT_DEFAULT
+		if own_default ~= nil and own_default > v then
+			v = own_default
+		end
+	end
+	if v < 5 then
+		v = 5
+	elseif v > 600 then
+		v = 600
+	end
+	return v
+end

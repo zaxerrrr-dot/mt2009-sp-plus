@@ -962,7 +962,7 @@ quest ruiny_skorpiona begin
 				-- and ten seconds later everyone is out (was a minute, then five seconds).
 				ruiny_skorpiona.mark_ended()
 				d.notice(string.format("Król Skorpionów pokonany! Czas: %d:%02d. Loch zosta³ ukoñczony.", math.floor(took / 60), math.mod(took, 60)))
-				ruiny_skorpiona.end_count(10) -- MT2009_PLUS_DUNGEON_BOSS_EXIT_10S_V1
+				ruiny_skorpiona.end_count(m2_dungeon_exit_delay(10)) -- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1 (m2_difficulty.lua; bots alone: 10 s)
 				return
 			end
 		end

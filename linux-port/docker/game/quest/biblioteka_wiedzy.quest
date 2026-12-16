@@ -1024,7 +1024,7 @@ quest biblioteka_wiedzy begin
 			-- and ten seconds later everyone is out (was a minute, then five seconds).
 			biblioteka_wiedzy.mark_ended()
 			d.notice(string.format("Baronówna Paj¹ków pokonana w %d:%02d! Loch zosta³ ukoñczony.", math.floor(took / 60), math.mod(took, 60)))
-			biblioteka_wiedzy.end_count(10) -- MT2009_PLUS_DUNGEON_BOSS_EXIT_10S_V1
+			biblioteka_wiedzy.end_count(m2_dungeon_exit_delay(10)) -- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1 (m2_difficulty.lua; bots alone: 10 s)
 		end
 	end
 end

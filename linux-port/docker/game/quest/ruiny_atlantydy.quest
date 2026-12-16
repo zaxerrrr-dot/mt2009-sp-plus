@@ -1148,7 +1148,7 @@ quest ruiny_atlantydy begin
 			ruiny_atlantydy.mark_ended()
 			d.notice(string.format("Morkhot pokonany! Czas: %d:%02d. Ruiny Atlantydy zosta³y ukoñczone.", math.floor(took / 60), math.mod(took, 60)))
 			-- The owner, 8 October: twenty seconds here (the other dungeons keep ten).
-			ruiny_atlantydy.end_count(20)
+			ruiny_atlantydy.end_count(m2_dungeon_exit_delay(20)) -- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1 (m2_difficulty.lua; bots alone: 20 s)
 		end
 	end
 end

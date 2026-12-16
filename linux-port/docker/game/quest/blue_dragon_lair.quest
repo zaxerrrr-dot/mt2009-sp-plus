@@ -703,7 +703,7 @@ quest blue_dragon_lair begin
 			d.clear_regen()
 			blue_dragon_lair.purge_mobs()
 			d.notice("Beran-Setaou zosta³ pokonany!")
-			blue_dragon_lair.end_count(c.end_sec) -- MT2009_PLUS_DUNGEON_BOSS_EXIT_10S_V1 (was 3 minutes)
+			blue_dragon_lair.end_count(m2_dungeon_exit_delay(c.end_sec)) -- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1 (m2_difficulty.lua; bots alone: c.end_sec)
 		end
 	end
 end

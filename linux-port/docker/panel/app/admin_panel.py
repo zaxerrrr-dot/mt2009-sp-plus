@@ -3968,6 +3968,27 @@ T = {
  "tpm_intro":    {"pl":"Moduł dobrowolny (autor: Mur4s): klawisz TAB otwiera mapę świata z 18 punktami (miasta królestw, Dolina, Pustynia, Góra Sohan, Świątynia, Wieża Demonów, Las Duchów, Czerwony Las, Kraina Gigantów, Piekło, Loch Pająków V1, Dolina Cyklopów i Pustkowie Faraona przy włączonym Arezzo). Kliknięcie teleportuje za darmo, bez pierścienia. Wymaga klienta z mapą. Zapis działa od razu, bez restartu. Ustawienie z panelu zostaje po restarcie, dopóki ktoś nie zmieni M2_TELEPORT_MAP w .env.","en":"An optional module (author: Mur4s): the TAB key opens a world map with 18 points (the kingdoms' towns, Orc Valley, Desert, Mount Sohan, Temple, Demon Tower, Ghost Forest, Red Forest, Land of Giants, Hell, Spider Dungeon V1, and the Cyclops Valley and Pharaoh's Wasteland with Arezzo on). A click teleports for free, no ring. Needs the client with the map. Saving takes effect immediately, no restart. The panel's setting survives restarts until M2_TELEPORT_MAP in .env is changed."},
  "tpm_enable":   {"pl":"Mapa teleportacji (TAB) włączona","en":"Teleport map (TAB) on"},
  "tpm_help":     {"pl":"Włączona: TAB (bez Ctrl) otwiera mapę, Ctrl+TAB dalej ukrywa interfejs; nie działa w trakcie handlu, pojedynku, na arenie wojny gildii, OX i mapach wojny. Wyłączona: TAB działa jak dawniej (Slot 6 paska), a serwer ignoruje teleporty z mapy. Gracze w grze dostają zmianę w ciągu kilku sekund.","en":"On: TAB (without Ctrl) opens the map, Ctrl+TAB still hides the interface; not during a trade or a duel, nor from the guild war arena, OX or the war maps. Off: TAB works as before (quick slot 6) and the server ignores the map's teleports. Players in game get the change within seconds."},
+ "dgx_nav":      {"pl":"⏳ Lochy: czas do wyjścia po bossie","en":"⏳ Dungeons: time to the exit after the boss"},
+ "dgx_open":     {"pl":"⏳ Ustaw czas wyjścia z lochów","en":"⏳ Set the dungeon exit time"},
+ "tip_dgx":      {"pl":"Ile sekund gracze zostają w lochu po pokonaniu ostatniego bossa, zanim gra przeniesie ich na zewnątrz (czas na zebranie dropu). Działa od razu, bez restartu serwera.","en":"How many seconds players stay in a dungeon after the last boss falls before the game moves them out (time to pick up the drop). Takes effect immediately, no server restart."},
+ "dgx_dash_hint":{"pl":"Czas między pokonaniem ostatniego bossa a przeniesieniem graczy z lochu (domyślnie 60 s).","en":"The time between the last boss's fall and players being moved out of the dungeon (default 60 s)."},
+ "dgx_intro":    {"pl":"Po pokonaniu ostatniego bossa gra odlicza czas i przenosi wszystkich z lochu na zewnątrz. Ten czas jest jeden dla wszystkich lochów: Wieża Demonów (Żniwiarz), Katakumby Diabła (Azrael), Leże Smoka (Beran-Setaou), Razador, Nemere, Biblioteka Wiedzy, Wzgórze Wukonga, Ruiny Skorpiona, Starożytna Dżungla, Ruiny Atlantydy i Erebu. Gracze widzą odliczanie na środku ekranu co 10 sekund i w ostatnich 5 sekundach. Boty, które idą do lochu same (bez gracza), wychodzą jak dotąd po 10 sekundach – to ustawienie ich nie spowalnia; boty w drużynie z graczem wychodzą razem z nim.","en":"After the last boss falls the game counts down and moves everybody out of the dungeon. This time is one for all dungeons: Demon Tower (Reaper), Devil's Catacomb (Azrael), Dragon's Lair (Beran-Setaou), Razador, Nemere, Library of Knowledge, Wukong's Hill, Scorpion Ruins, Ancient Jungle, Atlantis Ruins and Erebu. Players see the countdown in the middle of the screen every 10 seconds and in the last 5 seconds. Bots that go into a dungeon on their own (without a player) still leave after 10 seconds – this setting does not slow them down; bots in a party with a player leave together with him."},
+ "dgx_label":    {"pl":"Czas do wyjścia z lochu (sekundy, od 5 do 600; 0 = domyślnie 60 s, Erebu 180 s)","en":"Time to the dungeon exit (seconds, 5 to 600; 0 = default 60 s, Erebu 180 s)"},
+ "dgx_now":      {"pl":"Teraz","en":"Now"},
+ "dgx_default":  {"pl":"domyślnie","en":"default"},
+ "dgx_help":     {"pl":"Zmiana działa od razu dla lochów, w których boss padnie po zapisaniu (trwające odliczanie kończy się po staremu). Przy 0 każdy loch używa wartości domyślnej.","en":"The change works at once for dungeons whose boss falls after saving (a countdown already running ends the old way). At 0 every dungeon uses the default."},
+ "dgx_bad":      {"pl":"Podaj liczbę sekund od 5 do 600 (albo 0 = domyślnie).","en":"Enter a number of seconds from 5 to 600 (or 0 = default)."},
+ "hc_nav":       {"pl":"🐴 Koszty szkolenia konia","en":"🐴 Horse training costs"},
+ "hc_open":      {"pl":"🐴 Ustaw koszty szkolenia konia","en":"🐴 Set the horse training costs"},
+ "tip_hc":       {"pl":"Medale Konne, Materiały Rzemieślnicze i Yang, które gracz płaci Stajennemu za każdy poziom konia. Działa od razu, bez restartu serwera.","en":"The Riding Medals, Crafting Materials and Yang a player pays the stable keeper for each horse level. Takes effect immediately, no server restart."},
+ "hc_dash_hint": {"pl":"Ile kosztuje szkolenie konia u Stajennego (poziomy 1–9, 11–19, 21–28).","en":"What the horse training at the stable keeper costs (levels 1–9, 11–19, 21–28)."},
+ "hc_intro":     {"pl":"Stajenny (opcja „Szkolenie konia”) podnosi poziom konia o 1 za Medale Konne, Materiały Rzemieślnicze i Yang. Tu zmienisz te koszty osobno dla trzech przedziałów. Puste pole = wartość z gry (w nawiasie). 0 = nic (np. bez materiałów). Yang ustawiasz w procentach ceny z gry (100 = bez zmian, 50 = połowa, 0 = za darmo) – cena rośnie z poziomem konia jak dotąd. Awanse 10→11 (Koń Bojowy) i 20→21 (Koń Wojskowy) to osobne misje Stajennego (Księga Konia i próba) i tu się nie zmieniają. Boty płacą jak dotąd.","en":"The stable keeper (option \"Horse training\") raises the horse's level by 1 for Riding Medals, Crafting Materials and Yang. Here you change those costs separately for three ranges. Empty field = the game's value (in brackets). 0 = nothing (e.g. no materials). Yang is set as a percent of the game's price (100 = unchanged, 50 = half, 0 = free) – the price still grows with the horse's level. The promotions 10→11 (Battle Horse) and 20→21 (Military Horse) are the stable keeper's separate missions (Horse Book and trial) and do not change here. Bots pay as before."},
+ "hc_band":      {"pl":"Poziomy konia","en":"Horse levels"},
+ "hc_medals":    {"pl":"Medale Konne","en":"Riding Medals"},
+ "hc_mats":      {"pl":"Materiały Rzemieślnicze","en":"Crafting Materials"},
+ "hc_yang":      {"pl":"Yang (% ceny z gry)","en":"Yang (% of the game's price)"},
+ "hc_yang_game": {"pl":"cena z gry","en":"game's price"},
+ "hc_bad":       {"pl":"Medale i materiały: od 0 do 200; Yang: od 0 do 1000%. Puste pole = wartość z gry.","en":"Medals and materials: 0 to 200; Yang: 0 to 1000%. Empty field = the game's value."},
  "seon_intro":   {"pl":"System dobrowolny (z Owsapa): gracz oddaje Seon-Hae (NPC 20095 w pierwszych wioskach) broń albo zbroję/biżuterię z pięcioma bonusami, Odłamki poziomu przedmiotu (39070–39077, 39081; 2% szansy za każdy, do 10) i Suplementy (72064–72067; do 5, do +50%). Seon-Hae trzyma przedmiot przez ustawiony czas i oddaje go z nowym bonusem albo bez. Wymaga klienta z oknem Seon-Hae. Zapis działa od razu, bez restartu. Włączenie z panelu zostaje po restarcie, dopóki ktoś nie zmieni M2_SEONHAE w .env.","en":"An optional system (from Owsap): a player hands Seon-Hae (NPC 20095 in the first villages) a weapon or an armour/jewel with five bonuses, Powershards of the item's level (39070-39077, 39081; 2% chance each, up to 10) and Additives (72064-72067; up to 5, up to +50%). Seon-Hae keeps the item for the set time and gives it back with a new bonus or without. Needs the client with the Seon-Hae window. Saving takes effect immediately, no restart. Switching on here survives restarts until M2_SEONHAE in .env is changed."},
  "seon_enable":  {"pl":"Seon-Hae przyjmuje przedmioty","en":"Seon-Hae takes items"},
  "seon_help":    {"pl":"Wyłączenie zatrzymuje tylko nowe zlecenia — przedmiot, który Seon-Hae już trzyma, zawsze można odebrać. Suplementy wypadają z Metinów i bossów, a Odłamki ze zwykłych potworów w Grocie Wygnańców, Świątyni Ochao i Zaczarowanym Lesie (reguły niżej).","en":"Switching off stops new hand-ins only - an item Seon-Hae already keeps can always be collected. The Additives drop from Metins and bosses, the Powershards from ordinary monsters, in the Grotto of Exile, the Temple of Ochao and the Enchanted Forest (the rules below)."},
@@ -6131,6 +6152,69 @@ def persist_teleport_map(cur, on):
     cur.execute("REPLACE INTO player.quest (dwPID, szName, szState, lValue) "
                 "VALUES (0, 'm2_teleport_map_on', '', %s)", (1 if on else 0,))
 
+# MT2009_PLUS_DUNGEON_EXIT_DELAY_V1: the seconds between a dungeon's last boss and
+# everybody out, one world setting - the event flag m2_dungeon_exit_delay
+# (no row or 0 = the default, 60 s; Erebu keeps its own 180 s then). The
+# quests ask m2_dungeon_exit_delay() (quest/m2_difficulty.lua), which clamps
+# it to 5-600; a bots' run with no person inside keeps its short wait.
+DUNGEON_EXIT_DEFAULT = 60
+DUNGEON_EXIT_MIN, DUNGEON_EXIT_MAX = 5, 600
+
+def read_dungeon_exit():
+    with db() as c, c.cursor() as cur:
+        cur.execute("SELECT lValue FROM player.quest WHERE dwPID = 0 "
+                    "AND szName = 'm2_dungeon_exit_delay' LIMIT 1")
+        row = cur.fetchone()
+    try:
+        sec = int(row["lValue"]) if row is not None else 0
+    except (TypeError, ValueError, KeyError):
+        sec = 0
+    if sec < 0:
+        sec = 0
+    eff = DUNGEON_EXIT_DEFAULT if sec == 0 else max(DUNGEON_EXIT_MIN, min(DUNGEON_EXIT_MAX, sec))
+    return {"sec": sec, "effective": eff, "is_default": sec == 0}
+
+def persist_dungeon_exit(cur, sec):
+    """The event-flag row the db core reads at its next start."""
+    cur.execute("REPLACE INTO player.quest (dwPID, szName, szState, lValue) "
+                "VALUES (0, 'm2_dungeon_exit_delay', '', %s)", (int(sec),))
+
+# MT2009_PLUS_HORSE_COST_PANEL_V1: the horse training's price at the stable keeper
+# (quest konie, konie.koszt), per band 1: 1-9, 2: 11-19, 3: 21-28 - event flags
+# m2_horse_t<b>_medal / _mat (a count) and _yang (a percent of the quest's Yang),
+# each stored as value + 1 (0 / no row = the quest's own number). Players only.
+HORSE_COST_BANDS = (
+    (1, "1–9", 1, 5, "200 tys. – 1 kk"),
+    (2, "11–19", 2, 10, "2 – 10 kk"),
+    (3, "21–28", 3, 20, "15 – 50 kk"),
+)
+HORSE_COST_KINDS = ("medal", "mat", "yang")
+HORSE_COST_MAX = {"medal": 200, "mat": 200, "yang": 1000}
+
+def read_horse_costs():
+    names = ["m2_horse_t%d_%s" % (b[0], k) for b in HORSE_COST_BANDS for k in HORSE_COST_KINDS]
+    with db() as c, c.cursor() as cur:
+        cur.execute("SELECT szName, lValue FROM player.quest WHERE dwPID = 0 AND szName IN (%s)"
+                    % ",".join(["%s"] * len(names)), names)
+        rows = cur.fetchall()
+    got = {}
+    for row in rows:
+        try:
+            got[row["szName"]] = int(row["lValue"])
+        except (TypeError, ValueError, KeyError):
+            pass
+    out = {}
+    for name in names:
+        v = got.get(name, 0)
+        out[name] = "" if v <= 0 else str(v - 1)
+    return out
+
+def persist_horse_costs(cur, values):
+    """values: {flag name: stored value (count/percent + 1, 0 = the quest's own)}."""
+    for name, v in values.items():
+        cur.execute("REPLACE INTO player.quest (dwPID, szName, szState, lValue) "
+                    "VALUES (0, %s, '', %s)", (name, int(v)))
+
 # MT2009_PLUS_SEONHAE_V1: Seon-Hae's 6th/7th bonus (playerbot_seonhae.h), the
 # event flags m2_seonhae_on (1 = on; no row = off, apply.sh writes it from
 # M2_SEONHAE, default 0) and m2_seonhae_wait_min (0 or no row = 24 h).
@@ -7474,6 +7558,16 @@ TPL_DASH = BASE.replace("__BODY__", """
 <a class="btn" href="{{url_for('teleport_map')}}" title="{{t('tip_tpm')}}">{{t('tpm_open')}}</a>
 </div>
 <div class="card">
+<h3 class="help" title="{{t('tip_dgx')}}">{{t('dgx_nav')}}</h3>
+<p class="muted">{{t('dgx_dash_hint')}}</p>
+<a class="btn" href="{{url_for('dungeon_exit')}}" title="{{t('tip_dgx')}}">{{t('dgx_open')}}</a>
+</div>
+<div class="card">
+<h3 class="help" title="{{t('tip_hc')}}">{{t('hc_nav')}}</h3>
+<p class="muted">{{t('hc_dash_hint')}}</p>
+<a class="btn" href="{{url_for('horse_costs')}}" title="{{t('tip_hc')}}">{{t('hc_open')}}</a>
+</div>
+<div class="card">
 <h3 class="help" title="{{t('tip_fl')}}">{{t('fl_nav')}}</h3>
 <p class="muted">{{t('fl_dash_hint')}}</p>
 <a class="btn" href="{{url_for('flower_event')}}" title="{{t('tip_fl')}}">{{t('fl_open')}}</a>
@@ -8065,6 +8159,47 @@ TPL_TELEPORT_MAP = BASE.replace("__BODY__", """
 <input type="hidden" name="_csrf" value="{{csrf_token}}">
 <p class="muted">{{t('tpm_help')}}</p>
 <label><input type="checkbox" name="on" value="1" {% if cur['on'] %}checked{% endif %}> {{t('tpm_enable')}}</label>
+<button class="big" style="margin-top:18px">{{t('easter_save')}}</button>
+</form></div>""")
+
+# MT2009_PLUS_DUNGEON_EXIT_DELAY_V1: the dungeon exit time's page, the teleport map page's shape.
+TPL_DUNGEON_EXIT = BASE.replace("__BODY__", """
+<p><a href="{{url_for('dash')}}">{{t('back_players')}}</a></p>
+<div class="card">
+<h3>{{t('dgx_nav')}}</h3>
+<p class="muted">{{t('dgx_intro')}}</p>
+<p><span class="badge">⏳ {{t('dgx_now')}}: {{cur['effective']}} s{% if cur['is_default'] %} ({{t('dgx_default')}}){% endif %}</span></p>
+</div>
+
+<div class="card">
+<form method="post">
+<input type="hidden" name="_csrf" value="{{csrf_token}}">
+<p class="muted">{{t('dgx_help')}}</p>
+<label>{{t('dgx_label')}}<br>
+<input type="number" name="sec" min="0" max="600" step="1" value="{{cur['sec']}}" style="max-width:160px"></label>
+<button class="big" style="margin-top:18px">{{t('easter_save')}}</button>
+</form></div>""")
+
+# MT2009_PLUS_HORSE_COST_PANEL_V1: the horse training costs' page.
+TPL_HORSE_COSTS = BASE.replace("__BODY__", """
+<p><a href="{{url_for('dash')}}">{{t('back_players')}}</a></p>
+<div class="card">
+<h3>{{t('hc_nav')}}</h3>
+<p class="muted">{{t('hc_intro')}}</p>
+</div>
+
+<div class="card">
+<form method="post">
+<input type="hidden" name="_csrf" value="{{csrf_token}}">
+<table>
+<tr><th>{{t('hc_band')}}</th><th>{{t('hc_medals')}}</th><th>{{t('hc_mats')}}</th><th>{{t('hc_yang')}}</th></tr>
+{% for b in bands %}
+<tr><td><b>{{b[1]}}</b></td>
+<td><input type="number" name="m2_horse_t{{b[0]}}_medal" min="0" max="200" value="{{cur['m2_horse_t%d_medal' % b[0]]}}" placeholder="{{b[2]}}" style="max-width:90px"> <span class="muted">({{b[2]}})</span></td>
+<td><input type="number" name="m2_horse_t{{b[0]}}_mat" min="0" max="200" value="{{cur['m2_horse_t%d_mat' % b[0]]}}" placeholder="{{b[3]}}" style="max-width:90px"> <span class="muted">({{b[3]}})</span></td>
+<td><input type="number" name="m2_horse_t{{b[0]}}_yang" min="0" max="1000" value="{{cur['m2_horse_t%d_yang' % b[0]]}}" placeholder="100" style="max-width:90px"> % <span class="muted">({{t('hc_yang_game')}}: {{b[4]}})</span></td></tr>
+{% endfor %}
+</table>
 <button class="big" style="margin-top:18px">{{t('easter_save')}}</button>
 </form></div>""")
 
@@ -19601,6 +19736,107 @@ def teleport_map():
     except Exception:
         flash(t("db_down"), "error")
     return render_template_string(TPL_TELEPORT_MAP, cur=cur_tp)
+
+# MT2009_PLUS_DUNGEON_EXIT_DELAY_V1: the dungeon exit time. Live immediately, no restart.
+@app.route("/dungeon-exit", methods=["GET", "POST"])
+@login_required
+def dungeon_exit():
+    if not ENGINE_MT2009:
+        flash(t("rates_no_script"), "error")
+        return redirect(url_for("dash"))
+    if request.method == "POST":
+        raw = (request.form.get("sec") or "").strip()
+        try:
+            sec = int(raw) if raw else 0
+        except ValueError:
+            sec = -1
+        if sec != 0 and not (DUNGEON_EXIT_MIN <= sec <= DUNGEON_EXIT_MAX):
+            flash(t("dgx_bad"), "error")
+            return redirect(url_for("dungeon_exit"))
+        try:
+            with db() as c, c.cursor() as cur:
+                persist_dungeon_exit(cur, sec)
+        except Exception:
+            flash(t("db_down"), "error")
+            return redirect(url_for("dungeon_exit"))
+        try:
+            status, qid = queue_and_wait("", "DGEXIT", str(sec), "", wait=RARE_LIVE_WAIT)
+        except Exception:
+            status, qid = "failed", 0
+        if status == "done":
+            flash(t("az_saved_live"))
+        else:
+            if status == "timeout":
+                try:
+                    with db() as c, c.cursor() as cur:
+                        cur.execute("UPDATE player.web_admin_queue SET status='cancelled' "
+                                    "WHERE id=%s AND status='pending'", (qid,))
+                except Exception:
+                    pass
+            flash(t("easter_saved_persisted"))
+        return redirect(url_for("dungeon_exit"))
+
+    cur_dx = {"sec": 0, "effective": DUNGEON_EXIT_DEFAULT, "is_default": True}
+    try:
+        cur_dx = read_dungeon_exit()
+    except Exception:
+        flash(t("db_down"), "error")
+    return render_template_string(TPL_DUNGEON_EXIT, cur=cur_dx)
+
+# MT2009_PLUS_HORSE_COST_PANEL_V1: the horse training costs. Live immediately, no restart.
+@app.route("/horse-costs", methods=["GET", "POST"])
+@login_required
+def horse_costs():
+    if not ENGINE_MT2009:
+        flash(t("rates_no_script"), "error")
+        return redirect(url_for("dash"))
+    if request.method == "POST":
+        stored = {}
+        for b in HORSE_COST_BANDS:
+            for k in HORSE_COST_KINDS:
+                name = "m2_horse_t%d_%s" % (b[0], k)
+                raw = (request.form.get(name) or "").strip()
+                if raw == "":
+                    stored[name] = 0
+                    continue
+                try:
+                    v = int(raw)
+                except ValueError:
+                    v = -1
+                if v < 0 or v > HORSE_COST_MAX[k]:
+                    flash(t("hc_bad"), "error")
+                    return redirect(url_for("horse_costs"))
+                stored[name] = v + 1
+        try:
+            with db() as c, c.cursor() as cur:
+                persist_horse_costs(cur, stored)
+        except Exception:
+            flash(t("db_down"), "error")
+            return redirect(url_for("horse_costs"))
+        arg = ",".join(str(stored["m2_horse_t%d_%s" % (b[0], k)]) for b in HORSE_COST_BANDS for k in HORSE_COST_KINDS)
+        try:
+            status, qid = queue_and_wait("", "HORSECOST", arg, "", wait=RARE_LIVE_WAIT)
+        except Exception:
+            status, qid = "failed", 0
+        if status == "done":
+            flash(t("az_saved_live"))
+        else:
+            if status == "timeout":
+                try:
+                    with db() as c, c.cursor() as cur:
+                        cur.execute("UPDATE player.web_admin_queue SET status='cancelled' "
+                                    "WHERE id=%s AND status='pending'", (qid,))
+                except Exception:
+                    pass
+            flash(t("easter_saved_persisted"))
+        return redirect(url_for("horse_costs"))
+
+    cur_hc = {"m2_horse_t%d_%s" % (b[0], k): "" for b in HORSE_COST_BANDS for k in HORSE_COST_KINDS}
+    try:
+        cur_hc = read_horse_costs()
+    except Exception:
+        flash(t("db_down"), "error")
+    return render_template_string(TPL_HORSE_COSTS, cur=cur_hc, bands=HORSE_COST_BANDS)
 
 @app.route("/rates", methods=["GET", "POST"])
 @login_required

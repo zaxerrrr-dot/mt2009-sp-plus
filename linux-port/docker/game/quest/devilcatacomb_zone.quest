@@ -780,8 +780,11 @@ quest devilcatacomb_zone begin
 				clear_server_timer ("devilcatacomb_30m_left_timer", d.get_map_index())
 				clear_server_timer ("devilcatacomb_45m_left_timer", d.get_map_index())
 				say_in_map (d.get_map_index(), gameforge.devilcatacomb_zone._340_say)
-				d.setf("end_in", 10)
-				d.notice(devilcatacomb_zone.end_text(10))
+				-- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1: the world's setting (m2_difficulty.lua), told every 10 s and at 5-1;
+				-- a bots' raid alone keeps 10 s.
+				local n0 = m2_dungeon_exit_delay(10)
+				d.setf("end_in", n0)
+				d.notice(devilcatacomb_zone.end_text(n0))
 				server_timer ("devilcatacomb_end_count", 1, d.get_map_index())
 			end
 		end
@@ -791,7 +794,7 @@ quest devilcatacomb_zone begin
 				local n = d.getf("end_in") - 1
 				if n > 0 then
 					d.setf("end_in", n)
-					if n <= 5 then
+					if n <= 5 or math.mod(n, 10) == 0 then
 						d.notice(devilcatacomb_zone.end_text(n))
 					end
 				end

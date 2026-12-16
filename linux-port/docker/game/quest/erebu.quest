@@ -40,6 +40,29 @@ quest erebu begin
 			d.exit_all()
 		end
 
+		-- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1: after Jotun Thrym a countdown, a second at a time (the world's setting,
+		-- m2_difficulty.lua; its default here stays Erebu's own 3 minutes), told every 10 s and at 5-1, then finish.
+		function end_text(n)
+			if n == 1 then
+				return "Erebu: Za 1 sekundê wrócisz do Zaklêtego Lasu."
+			elseif n >= 2 and n <= 4 then
+				return "Erebu: Za "..n.." sekundy wrócisz do Zaklêtego Lasu."
+			end
+			return "Erebu: Za "..n.." sekund wrócisz do Zaklêtego Lasu."
+		end
+
+		function end_count(n)
+			if n <= 0 then
+				erebu.finish(nil)
+				return
+			end
+			if n <= 5 or math.mod(n, 10) == 0 then
+				d.notice(erebu.end_text(n))
+			end
+			d.setf("end_in", n - 1)
+			server_timer("erebu_end", 1, d.get_map_index())
+		end
+
 		-- Przywódca Stra¿y Lasu: the way in
 		function enter()
 			local c = erebu.cfg()
@@ -212,13 +235,15 @@ quest erebu begin
 			d.setqf2("erebu", "end", get_global_time())
 			d.update_ranking("erebu", get_global_time() - d.getf("start"))
 			d.notice("Pokonaliœcie Jotuna Thryma!")
-			d.notice("Za 3 minuty wszyscy wróc¹ do Zaklêtego Lasu.")
-			server_timer("erebu_end", c.end_sec, d.get_map_index())
+			erebu.end_count(m2_dungeon_exit_delay(c.end_sec, c.end_sec)) -- MT2009_PLUS_DUNGEON_EXIT_DELAY_V1
 		end
 
 		when erebu_end.server_timer begin
 			if d.select(get_server_timer_arg()) then
-				erebu.finish(nil)
+				if d.getf("closed") == 1 then
+					return
+				end
+				erebu.end_count(d.getf("end_in"))
 			end
 		end
 

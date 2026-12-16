@@ -18,16 +18,41 @@
 -- Plik w cp1250, ¿aden litera³ nie koñczy siê polsk¹ liter¹ (qc).
 quest konie begin
 	state start begin
+		-- MT2009_PLUS_HORSE_COST_PANEL_V1: the owner of the world may change the training's price in the classic
+		-- panel ("Koszty szkolenia konia"), per band t (1: 1-9, 2: 11-19, 3: 21-28) - event flags
+		-- m2_horse_t<t>_medal / _mat (how many, stored +1: 1 = none) and m2_horse_t<t>_yang (the percent of the
+		-- Yang below, stored +1); no row (0) = the numbers below. Players only: the bots keep their own
+		-- (playerbot_horse30.h, half the Yang). The 10->11 and 20->21 promotions stay the stock missions.
 		function koszt(l)
 			-- { Medale, karma, ile karmy, Materia³y, Yang }
+			local t = 0
+			local k = nil
 			if l >= 1 and l <= 9 then
-				return { 1, 50054, 0, 5, 100000 * (l + 1) }
+				t = 1
+				k = { 1, 50054, 0, 5, 100000 * (l + 1) }
 			elseif l >= 11 and l <= 19 then
-				return { 2, 50055, 0, 10, 2000000 + (l - 11) * 1000000 }
+				t = 2
+				k = { 2, 50055, 0, 10, 2000000 + (l - 11) * 1000000 }
 			elseif l >= 21 and l <= 28 then
-				return { 3, 50056, 0, 20, 15000000 + (l - 21) * 5000000 }
+				t = 3
+				k = { 3, 50056, 0, 20, 15000000 + (l - 21) * 5000000 }
 			end
-			return nil
+			if k == nil then
+				return nil
+			end
+			local v = game.get_event_flag("m2_horse_t" .. t .. "_medal")
+			if v > 0 then
+				k[1] = v - 1
+			end
+			v = game.get_event_flag("m2_horse_t" .. t .. "_mat")
+			if v > 0 then
+				k[4] = v - 1
+			end
+			v = game.get_event_flag("m2_horse_t" .. t .. "_yang")
+			if v > 0 then
+				k[5] = math.floor(k[5] * (v - 1) / 100000 + 0.5) * 1000
+			end
+			return k
 		end
 
 		function nazwa_karmy(v)
@@ -153,12 +178,18 @@ quest konie begin
 			end
 			say("Poziom konia: " .. l .. " -> " .. (l + 1))
 			say_reward("Koszt szkolenia:")
-			say("  " .. k[1] .. "x Medal Konny")
+			if k[1] > 0 then
+				say("  " .. k[1] .. "x Medal Konny")
+			end
 			if k[3] > 0 then
 				say("  " .. k[3] .. "x " .. konie.nazwa_karmy(k[2]))
 			end
-			say("  " .. k[4] .. "x Materia³y Rzemieœlnicze ")
-			say("  " .. konie.yang(k[5]))
+			if k[4] > 0 then
+				say("  " .. k[4] .. "x Materia³y Rzemieœlnicze ")
+			end
+			if k[5] > 0 then
+				say("  " .. konie.yang(k[5]))
+			end
 			if not (horse.is_summon() or horse.is_riding()) then
 				say_reward("Przywo³aj konia, aby go szkoliæ.")
 				return
@@ -176,12 +207,18 @@ quest konie begin
 				say("Masz za ma³o Yang.")
 				return
 			end
-			pc.removeitem(50050, k[1])
+			if k[1] > 0 then
+				pc.removeitem(50050, k[1])
+			end
 			if k[3] > 0 then
 				pc.removeitem(k[2], k[3])
 			end
-			pc.removeitem(30378, k[4])
-			pc.change_gold(-k[5])
+			if k[4] > 0 then
+				pc.removeitem(30378, k[4])
+			end
+			if k[5] > 0 then
+				pc.change_gold(-k[5])
+			end
 			konie.awansuj()
 			konie.synchronizuj()
 			char_log(0, "KONIE_SZKOLENIE", "poziom " .. horse.get_level())
